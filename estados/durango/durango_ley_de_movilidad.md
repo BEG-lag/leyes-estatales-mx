@@ -7,18 +7,18 @@ jurisdiction: Durango
 published: '2023-07-27'
 last_reform: '2025-10-23'
 articles: 80
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=167082&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
+source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20MOVILIDAD%20Y%20SEGURIDAD%20VIAL.docx
+publisher: H. Congreso del Estado de Durango
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Ley de Movilidad y Seguridad Vial para el Estado de Durango
 
-### Título PRIMERO · DISPOSICIONES GENERALES
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 
-#### Capítulo I · OBJETO DE LA LEY
+#### CAPÍTULO I · OBJETO DE LA LEY
 
 ###### Artículo 1.
 
@@ -198,7 +198,7 @@ LVII. Víctima de siniestro de tránsito: Personas físicas que hayan sufrido al
 
 LVIII. Zona Metropolitana: Centros de Población o conurbaciones que, por su complejidad, interacciones, relevancia social y económica, conforman una unidad territorial de influencia dominante y revisten importancia estratégica para el desarrollo nacional.
 
-#### Capítulo II · DE LA CULTURA DE LA MOVILIDAD Y SEGURIDAD VIAL
+#### CAPÍTULO II · DE LA CULTURA DE LA MOVILIDAD Y SEGURIDAD VIAL
 
 ###### Artículo 6.
 
@@ -230,7 +230,7 @@ III. Priorizar el uso de la infraestructura para la movilidad conforme a la jera
 
 IV. Informar y fomentar el respeto irrestricto de la ciudadanía, personas operadoras de los sistemas de movilidad, y autoridades, a las niñas, adolescentes y mujeres en la vía pública, con el fin de prevenir y erradicar las violencias de género en sus desplazamientos por las vías, así como a las personas con discapacidad y con movilidad limitada.
 
-#### Capítulo III · DEL DERECHO A LA MOVILIDAD Y SUS CONDICIONES
+#### CAPÍTULO III · DEL DERECHO A LA MOVILIDAD Y SUS CONDICIONES
 
 ###### Artículo 11.
 
@@ -276,7 +276,7 @@ V. Atención médica prehospitalaria: Las autoridades competentes deberán estab
 
 VI. Seguimiento, gestión y coordinación: Las autoridades competentes deberán establecer las estrategias necesarias para el fortalecimiento de la seguridad vial, dándoles seguimiento y evaluación. Asimismo, se coordinarán entre ellas para gestionar de manera eficaz las acciones de prevención, atención durante y posterior a los siniestros viales.
 
-#### Capítulo IV · DE LA JERARQUÍA DE MOVILIDAD
+#### CAPÍTULO IV · DE LA JERARQUÍA DE MOVILIDAD
 
 ###### Artículo 15.
 
@@ -296,7 +296,7 @@ V. Personas usuarias de vehículos motorizados particulares.
 
 Las autoridades de los tres órdenes de gobierno establecerán en sus respectivos reglamentos el uso prioritario de la vía a vehículos que presten servicios de emergencia, cuando la situación así lo requiera.
 
-#### Capítulo V · DEL ENFOQUE SISTÉMICO
+#### CAPÍTULO V · DEL ENFOQUE SISTÉMICO
 
 ###### Artículo 17.
 
@@ -324,7 +324,7 @@ VIII. Las acciones de concertación son necesarias entre los sectores público, 
 
 IX. El diseño vial y los servicios de transporte deben ser modificados o adaptados, sin que se imponga una carga desproporcionada o indebida, a fin de que se garantice la seguridad y accesibilidad de las personas usuarias.
 
-#### Capítulo VI · ENFOQUE DEL SISTEMA DE MOVILIDAD INTEGRADA
+#### CAPÍTULO VI · ENFOQUE DEL SISTEMA DE MOVILIDAD INTEGRADA
 
 ###### Artículo 19.
 
@@ -346,9 +346,9 @@ V. Promover que los prestadores de servicios de economía compartida, en materia
 
 VI. Gestionar subsidios, créditos, facilidades administrativas y modelos colaborativos de financiamiento, para la obtención e implementación de aditamentos, el uso de tecnologías de la información y comunicación, así como apoyos técnicos para que las personas prestadoras de servicios de transporte local en sus diferentes modalidades, realicen las adecuaciones, a fin de que brinden un servicio sustentable, accesible y de calidad.
 
-### Título SEGUNDO · DE LA CONCURRENCIA, COORDINACIÓN Y CONCERTACIÓN ENTRE ÓRDENES DE GOBIERNO
+### TÍTULO SEGUNDO · DE LA CONCURRENCIA, COORDINACIÓN Y CONCERTACIÓN ENTRE ÓRDENES DE GOBIERNO
 
-#### Capítulo I · DE LA CONCURRENCIA
+#### CAPÍTULO I · DE LA CONCURRENCIA
 
 ###### Artículo 21.
 
@@ -362,7 +362,7 @@ El Estado y los municipios podrán establecer vínculos de colaboración y coord
 
 Para el debido cumplimiento de sus atribuciones, el Estado y los municipios podrán suscribir, además, convenios de concertación con organizaciones de la sociedad civil, del sector privado, universidades e institutos de investigación científica y/o tecnológica.
 
-#### Capítulo II · DE LAS AUTORIDADES Y SUS ATRIBUCIONES
+#### CAPÍTULO II · DE LAS AUTORIDADES Y SUS ATRIBUCIONES
 
 ###### Artículo 24.
 
@@ -398,17 +398,17 @@ IV. Celebrar los instrumentos jurídicos, así como coordinar y promover las acc
 
 V. Expedir el Programa Estatal;
 
-VI. Expedir, por conducto de la Subsecretaría de Movilidad y Transportes, las normas técnicas y demás disposiciones administrativas de carácter general en la materia;
+Expedir, por conducto de la Subsecretaría de Movilidad y Transportes, las normas técnicas y demás disposiciones administrativas de carácter general en la materia;
 
-VII. Proponer las partidas necesarias en el Presupuesto de Egresos del Estado para el cumplimiento del objeto previsto en la presente Ley;
+VI. Proponer las partidas necesarias en el Presupuesto de Egresos del Estado para el cumplimiento del objeto previsto en la presente Ley;
 
-VIII. Garantizar que las vías públicas de su jurisdicción proporcionen un nivel de servicio adecuado para todas las personas, sin importar el modo de transporte que utilicen;
+VII. Garantizar que las vías públicas de su jurisdicción proporcionen un nivel de servicio adecuado para todas las personas, sin importar el modo de transporte que utilicen;
 
-IX. Designar a la persona que representará al Estado, en el Sistema Nacional de Movilidad y Seguridad Vial;
+VIII. Designar a la persona que representará al Estado, en el Sistema Nacional de Movilidad y Seguridad Vial;
 
-X. Fomentar la participación del sector social en la materia; y
+IX. Fomentar la participación del sector social en la materia; y
 
-XI. Las demás que señale esta Ley y otras disposiciones jurídicas aplicables.
+X. Las demás que señale esta Ley y otras disposiciones jurídicas aplicables.
 
 ###### Artículo 26.
 
@@ -528,8 +528,6 @@ III. Las demás previstas para el cumplimiento de la presente Ley.
 
 Corresponde a los ayuntamientos, las siguientes atribuciones:
 
-*REFORMADA, P.O. 23 DE OCTUBRE DE 2025*
-
 I. Formular, conducir y evaluar la política municipal en materia de movilidad y seguridad vial, en concordancia con lo previsto en esta Ley, en los planes municipales de desarrollo, y conforme a las políticas en materia de planeación, desarrollo urbano, desarrollo rural y ordenamiento territorial, que se emitan en el ámbito municipal;
 
 II. Coordinarse con otros municipios para alcanzar los objetivos y prioridades previstos en programas en materia de movilidad, seguridad vial, y los demás que de estos deriven;
@@ -537,8 +535,6 @@ II. Coordinarse con otros municipios para alcanzar los objetivos y prioridades p
 III. Gestionar y administrar recursos para ejecutar acciones enfocadas a garantizar el derecho a la movilidad y la seguridad vial;
 
 IV. Elaborar, evaluar y vigilar el cumplimiento de los planes y programas de su competencia, en materia de movilidad y seguridad vial;
-
-*REFORMADA, P.O. 23 DE OCTUBRE DE 2025*
 
 V. Promover el diseño y ejecución en materia de movilidad urbana no motorizada, programas de recuperación y habilitación de espacios urbanos y rurales para el desplazamiento peatonal y vehicular y la construcción y mantenimiento de infraestructura ciclista en los términos de la presente Ley;
 
@@ -548,37 +544,29 @@ VII. Establecer programas de seguridad vial en los entornos escolares y áreas h
 
 VIII. Vigilar que las dependencias o los particulares que realicen trabajos o eventos en las aceras impidiendo la movilidad peatonal, coloquen dispositivos que permitan la circulación de peatones con comodidad y seguridad por el arroyo vehicular;
 
-*REFORMADA, P.O. 23 DE OCTUBRE DE 2025*
-
 IX. Fomentar la movilidad activa y el uso cotidiano, masivo y seguro de vehículos no motorizados, los vehículos eléctricos ligeros y la micromovilidad dentro de sus respectivos territorios;
 
 X. Realizar los operativos de alcoholimetría en el ámbito de su respectiva competencia;
 
-*REFORMADA, P.O. 6 DE JULIO DE 2025*
-
 XI. Vigilar el cumplimiento de las disposiciones de seguridad vial y vehicular;
-
-*REFORMADA, P.O. 23 DE OCTUBRE DE 2025*
 
 XII. Promover, incentivar e impulsar la participación de las mujeres como operadoras de vehículos de transporte público, en un marco de igualdad, seguridad y respeto a sus derechos humanos;
 
-*ADICIONADA, P.O. 23 DE OCTUBRE DE 2025*
-
 XIII. Diseñar los preceptos reglamentarios relacionados con la circulación en avenidas, con prioridad a la libre circulación y la no obstaculización de vías primarias y avenidas principales, fomentando el uso de espacios de estacionamiento adecuados conforme a las necesidades y características del municipio;
 
-*ADICIONADA, P.O. 23 DE OCTUBRE DE 2025*
-
 XIV. Promover y fomentar la accesibilidad y seguridad de las personas adultas mayores y de los grupos en situación de vulnerabilidad en sus desplazamientos en zonas rurales, así como el adecuado ejercicio del derecho a la movilidad;
-
-*ADICIONADA, P.O. 23 DE OCTUBRE DE 2025*
 
 XV. Establecer las prioridades para el ejercicio del derecho a la movilidad de la población de las zonas rurales y promover las soluciones respectivas para que sean contempladas en las políticas públicas, programas y acciones de movilidad correspondientes; y
 
 XVI. Las demás que les otorguen la presente Ley, sus Reglamentos y demás disposiciones administrativas.
 
-### Título TERCERO · DEL SISTEMA ESTATAL DE MOVILIDAD Y SEGURIDAD VIAL
+*ARTÍCULO REFORMADO POR DEC. 177 P.O. 54 DEL 06 DE JULIO DE 2025.*
 
-#### Capítulo I · DEL SISTEMA ESTATAL
+*ARTÍCULO REFORMADO POR DEC. 198 P.O. 85 DEL 23 DE OCTUBRE DE 2025.*
+
+### TÍTULO TERCERO · DEL SISTEMA ESTATAL DE MOVILIDAD Y SEGURIDAD VIAL
+
+#### CAPÍTULO I · DEL SISTEMA ESTATAL
 
 ###### Artículo 33.
 
@@ -612,7 +600,7 @@ h) Tres personas representantes de organizaciones de la sociedad civil, cuyo obj
 
 i) Un representante de la academia con experiencia comprobada en materia de movilidad.
 
-#### Capítulo II · DEL FUNCIONAMIENTO Y ATRIBUCIONES DEL SISTEMA ESTATAL
+#### CAPÍTULO II · DEL FUNCIONAMIENTO Y ATRIBUCIONES DEL SISTEMA ESTATAL
 
 ###### Artículo 35.
 
@@ -662,7 +650,7 @@ X. Realizar el seguimiento, revisión y evaluación de programas, planes y proye
 
 XI. Las demás que se establezcan para el funcionamiento del Sistema y el cumplimiento del objeto de la presente Ley, los lineamientos y demás disposiciones en materia de movilidad y seguridad vial.
 
-#### Capítulo III · DE LA ESTRATEGIA ESTATAL
+#### CAPÍTULO III · DE LA ESTRATEGIA ESTATAL
 
 ###### Artículo 37.
 
@@ -692,7 +680,9 @@ VIII. Información sobre la movilidad y la seguridad vial que permita integrar i
 
 La Estrategia Estatal tendrá una visión con un horizonte a corto, mediano y largo plazo del desarrollo estatal de la movilidad y la seguridad vial. Tendrá como objetivo gestionar, desde un enfoque de sistemas seguros, la movilidad y seguridad vial, con la premisa que el cambio en su instrumentación será progresivo, las acciones y políticas deberán obedecer a un proceso iterativo. Podrá ser revisada y, en su caso, actualizada cada cuatro años o cuando ocurran cambios profundos que puedan afectar la estructura de movilidad del estado.
 
-#### Capítulo IV · DEL SISTEMA ESTATAL DE INFORMACIÓN Y EL SUBSISTEMA ESTATAL DE INFORMACIÓN
+#### CAPÍTULO IV · DEL SISTEMA ESTATAL DE INFORMACIÓN
+
+Y EL SUBSISTEMA ESTATAL DE INFORMACIÓN
 
 ###### Artículo 40.
 
@@ -732,7 +722,7 @@ La información del Subsistema, estará disponible en la Plataforma Estatal de I
 
 Los datos generados en materia de movilidad deberán ser públicos, en cumplimiento a lo establecido por la Ley de Transparencia y Acceso a la Información Pública del Estado de Durango, como mecanismo para el seguimiento de planes, programas y proyectos desarrollados en materia de movilidad por el Estado.
 
-#### Capítulo V · DE LA PLANEACIÓN DE MOVILIDAD Y SEGURIDAD VIAL
+#### CAPÍTULO V · DE LA PLANEACIÓN DE MOVILIDAD Y SEGURIDAD VIAL
 
 ###### Artículo 46.
 
@@ -756,7 +746,9 @@ I. Fortalecer la información disponible y los diagnósticos que promuevan la im
 
 II. Considerar acciones afirmativas y con perspectiva de género, en la planeación de la movilidad y seguridad vial, para prevenir y erradicar la violencia de género, para lo cual se promoverá la capacitación en la materia y sensibilización de género de las personas responsables de diseñar, operar y evaluar los sistemas de movilidad.
 
-#### Capítulo VI · DE LOS INSTRUMENTOS DE PLANEACIÓN DE MOVILIDAD Y SEGURIDAD VIAL
+#### CAPÍTULO VI · DE LOS INSTRUMENTOS DE PLANEACIÓN DE MOVILIDAD
+
+Y SEGURIDAD VIAL
 
 ###### Artículo 49.
 
@@ -862,7 +854,7 @@ Evaluación social de proyectos. En los procedimientos y metodologías de evalua
 
 En la evaluación del retorno social de la inversión, se considerarán los impactos y ahorros futuros en tiempos de recorrido por demanda inducida por el propio proyecto, en emisiones contaminantes y de efecto invernadero, en muertes y lesiones por siniestros de tránsito, por enfermedades relativas a falta de actividad física, y por inequidad en el acceso a los sistemas de movilidad.
 
-#### Capítulo VII · DE LOS PRESUPUESTOS Y PROGRAMAS OPERATIVOS
+#### CAPÍTULO VII · DE LOS PRESUPUESTOS Y PROGRAMAS OPERATIVOS
 
 ###### Artículo 57.
 
@@ -882,7 +874,7 @@ II. Que los impuestos, aprovechamientos y tarifas relativas a la movilidad o por
 
 III. Promoción de campañas encaminadas a eficientar la progresividad tributaria para financiar el gasto público en materia de movilidad.
 
-### Título CUARTO · DEL DISEÑO DE LA INFRAESTRUCTURA VIAL
+### TÍTULO CUARTO · DEL DISEÑO DE LA INFRAESTRUCTURA VIAL
 
 ###### Artículo 60.
 
@@ -916,7 +908,7 @@ II. Pacificación del tránsito. Los diseños en infraestructura vial, sentidos 
 
 III. Diseño universal en calles. Todo nuevo proyecto para la construcción de calles deberá considerar espacios de calidad, accesibles para todas las personas. Por tal motivo se deberán proveer franjas peatonales y ciclistas con dimensiones adecuadas, continuas, libres de obstáculos y con superficies a nivel; tiempos de cruce adecuados, secciones, señales horizontales y verticales, diseños geométricos, infraestructura de soporte y todos los elementos de las vías públicas deben estar diseñados para todas las personas usuarias, sin discriminación alguna. Se deberá evitar la construcción de pasos elevados o subterráneos cuando haya la posibilidad de adecuar el diseño para hacer el cruce peatonal y ciclista a nivel de calle o de banqueta;
 
-IV. Calles completas. La construcción de infraestructura vial deberá tomar en cuenta y ofrecer la infraestructura necesaria para proteger la multiplicidad de las personas usuarias de la vía pública, con especial énfasis en la jerarquía establecida en esta Ley. Los proyectos de nuevas calles o de rediseño de las existentes considerarán el criterio de calle completa, asignando secciones adecuadas a peatones; carriles exclusivos para bicicletas y carriles exclusivos al transporte publico cuando se trate de un corredor de alta demanda;
+IV. Calles completas. La construcción de infraestructura vial deberá tomar en cuenta y ofrecer la infraestructura necesaria para proteger la multiplicidad de las personas usuarias de la vía pública, con especial énfasis en la jerarquía establecida en esta Ley. Los proyectos de nuevas calles o de rediseño de las existentes considerarán el criterio de calle completa, asignando secciones adecuadas a peatones; carriles exclusivos para bicicletas y carriles exclusivos al transporte público cuando se trate de un corredor de alta demanda;
 
 V. Intersecciones seguras. Las intersecciones deberán estar diseñadas para garantizar la seguridad de todas las personas usuarias, especialmente los peatones; por lo que es necesario reducir velocidades vehiculares en las mismas, establecer cruces a nivel de calle o de banqueta y diseñar fases cortas de semáforo para los vehículos automotores; y
 
@@ -1030,9 +1022,11 @@ Cuando exista un libramiento como alternativa vial y una vía atraviese un asent
 
 La Subsecretaría de Movilidad y Transportes emitirá los instrumentos que considere para establecer los estándares de diseño vial y dispositivos de control del tránsito, que serán obligatorios en las políticas, programas, proyectos y obras relativas a la infraestructura y operación vial del Estado y los municipios, y los cuales se basarán en los manuales y normas oficiales mexicanas expedidas para tal efecto.
 
-### Título QUINTO · DE LA PROMOCIÓN PARA LA PARTICIPACIÓN SOCIAL Y EVALUACIÓN DE PROYECTOS
+### TÍTULO QUINTO · DE LA PROMOCIÓN PARA LA PARTICIPACIÓN SOCIAL
 
-#### Capítulo I · DE LA PARTICIPACIÓN
+Y EVALUACIÓN DE PROYECTOS
+
+#### CAPÍTULO I · DE LA PARTICIPACIÓN
 
 ###### Artículo 74.
 
@@ -1048,7 +1042,7 @@ IV. Impulsar de manera anual, en el mes de mayo, actividades durante la Semana d
 
 V. Celebrar convenios con las asociaciones empresariales en el Estado, así como con instituciones educativas de nivel superior, en materia de tecnologías de la información y la comunicación, con el fin de fomentar la investigación y desarrollo tecnológico de aplicaciones y apoyos técnicos que favorezcan la accesibilidad en la movilidad, en sus diferentes modalidades.
 
-#### Capítulo II · DEL OBSERVATORIO ESTATAL DE MOVILIDAD Y SEGURIDAD VIAL
+#### CAPÍTULO II · DEL OBSERVATORIO ESTATAL DE MOVILIDAD Y SEGURIDAD VIAL
 
 ###### Artículo 75.
 
@@ -1070,9 +1064,9 @@ La Coordinación General de Gestión Gubernamental, y las instancias municipales
 
 La instancia metropolitana de participación, a fin de garantizar la colaboración efectiva de la población en las políticas de movilidad, los municipios deben prever la creación de un observatorio metropolitano de movilidad, observando el principio de paridad de género y garantizando una diversa representación de sectores sociales.
 
-### Título SEXTO · DE LA ATENCIÓN MÉDICA PREHOSPITALARIA
+### TÍTULO SEXTO · DE LA ATENCIÓN MÉDICA PREHOSPITALARIA
 
-#### Capítulo I · DE LA OBSERVANCIA DE GUÍAS Y PROTOCOLOS PREHOSPITALARIOS
+#### CAPÍTULO I · DE LA OBSERVANCIA DE GUÍAS Y PROTOCOLOS PREHOSPITALARIOS
 
 ###### Artículo 78.
 
@@ -1086,7 +1080,9 @@ II. Promover programas de capacitación para el personal de salud en la materia.
 
 La atención médica prehospitalaria será ejercida por profesionales y técnicos de la salud, en el ámbito de su competencia y responsabilidad; en conformidad con las competencias, habilidades y destrezas correspondientes a su nivel de estudios, estos últimos deberán estar acreditados mediante documentos legalmente expedidos y registrados por las autoridades educativas competentes.
 
-#### Capítulo II · DE LOS DERECHOS DE LAS VÍCTIMAS DE SINIESTROS DE TRÁNSITO
+#### CAPÍTULO II · DE LOS DERECHOS DE LAS VÍCTIMAS DE
+
+SINIESTROS DE TRÁNSITO
 
 ###### Artículo 80.
 
@@ -1106,96 +1102,62 @@ Para tal efecto, las autoridades emitirán protocolos de actuación, que garanti
 
 ## TRANSITORIOS
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO. – El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
+ARTÍCULO SEGUNDO. – La persona Titular del Poder Ejecutivo, expedirá dentro de los 180 días hábiles siguientes a la entrada en vigor del presente Decreto, el Reglamento derivado de la presente Ley.
 
-**Artículo SEGUNDO.**
+ARTÍCULO TERCERO. – Las personas titulares de los Municipios, a través de sus respectivos Ayuntamientos, aprobarán y expedirán los Reglamentos en materia de movilidad y seguridad, o en su caso, armonizar los existentes de conformidad con lo dispuesto por la presente Ley, en un plazo no mayor a 120 días hábiles siguientes a la entrada del presente Decreto.
 
-La persona Titular del Poder Ejecutivo, expedirá dentro de los 180 días hábiles siguientes a la entrada en vigor del presente Decreto, el Reglamento derivado de la presente Ley.
+ARTÍCULO CUARTO. – El Sistema Estatal de Movilidad y Seguridad Vial deberá integrarse y emitir los lineamientos para su organización y operación, así como los lineamientos de calles del Estado, en un plazo no mayor a 180 días hábiles contados a partir de la entrada en vigor de la presente Ley.
 
-**Artículo TERCERO.**
+ARTÍCULO QUINTO. – La persona Titular del Poder Ejecutivo del Estado, en un plazo de 90 días hábiles contados a partir de la integración del Sistema Estatal de Movilidad y Seguridad Vial, designará la persona representante del Sistema Nacional de Movilidad y Seguridad Vial.
 
-Las personas titulares de los Municipios, a través de sus respectivos Ayuntamientos, aprobarán y expedirán los Reglamentos en materia de movilidad y seguridad, o en su caso, armonizar los existentes de conformidad con lo dispuesto por la presente Ley, en un plazo no mayor a 120 días hábiles siguientes a la entrada del presente Decreto.
+ARTÍCULO SEXTO. – La Subsecretaría de Movilidad y Transportes del Estado de Durango, en un plazo de 90 días hábiles contados a partir de la integración del Sistema Estatal de Movilidad y Seguridad Vial, elaborará el Programa Estatal de Movilidad y Seguridad Vial.
 
-**Artículo CUARTO.**
+ARTÍCULO SÉPTIMO. – La operación del Subsistema Estatal de Información, estará a cargo de la Subsecretaría de Movilidad y Transportes, la cual se coordinará con la Secretaría de Comunicaciones y Obras Públicas del Estado de Durango, a efecto de que la información del mismo, sea integrada al Sistema Estatal de Información Territorial y Urbano.
 
-El Sistema Estatal de Movilidad y Seguridad Vial deberá integrarse y emitir los lineamientos para su organización y operación, así como los lineamientos de calles del Estado, en un plazo no mayor a 180 días hábiles contados a partir de la entrada en vigor de la presente Ley.
+ARTÍCULO OCTAVO. – En un plazo de 120 días hábiles siguientes a la entrada en vigor del presente Decreto, el Congreso del Estado de Durango llevará a cabo los trabajos legislativos correspondientes a fin de armonizar las disposiciones legales necesarias en la materia, de conformidad con lo dispuesto en la presente Ley, de manera particular a la regulación de las Empresas que operan a través de Plataformas Tecnológicas o Digitales.
 
-**Artículo QUINTO.**
+ARTÍCULO NOVENO. - Para el cumplimiento a lo previsto en el presente Decreto, las personas titulares del Poder Ejecutivo del Estado y de los Ayuntamientos del Estado, en el ámbito de sus respectivas competencias, de acuerdo a la disponibilidad presupuestaria, destinarán los recursos necesarios en el Presupuesto de Egresos del Ejercicio Fiscal anual correspondiente.
 
-La persona Titular del Poder Ejecutivo del Estado, en un plazo de 90 días hábiles contados a partir de la integración del Sistema Estatal de Movilidad y Seguridad Vial, designará la persona representante del Sistema Nacional de Movilidad y Seguridad Vial.
-
-**Artículo SEXTO.**
-
-La Subsecretaría de Movilidad y Transportes del Estado de Durango, en un plazo de 90 días hábiles contados a partir de la integración del Sistema Estatal de Movilidad y Seguridad Vial, elaborará el Programa Estatal de Movilidad y Seguridad Vial.
-
-**Artículo SÉPTIMO.**
-
-La operación del Subsistema Estatal de Información, estará a cargo de la Subsecretaría de Movilidad y Transportes, la cual se coordinará con la Secretaría de Comunicaciones y Obras Públicas del Estado de Durango, a efecto de que la información del mismo, sea integrada al Sistema Estatal de Información Territorial y Urbano.
-
-**Artículo OCTAVO.**
-
-En un plazo de 120 días hábiles siguientes a la entrada en vigor del presente Decreto, el Congreso del Estado de Durango llevará a cabo los trabajos legislativos correspondientes a fin de armonizar las disposiciones legales necesarias en la materia, de conformidad con lo dispuesto en la presente Ley, de manera particular a la regulación de las Empresas que operan a través de Plataformas Tecnológicas o Digitales.
-
-**Artículo NOVENO.**
-
-Para el cumplimiento a lo previsto en el presente Decreto, las personas titulares del Poder Ejecutivo del Estado y de los Ayuntamientos del Estado, en el ámbito de sus respectivas competencias, de acuerdo a la disponibilidad presupuestaria, destinarán los recursos necesarios en el Presupuesto de Egresos del Ejercicio Fiscal anual correspondiente.
-
-**Artículo DÉCIMO.**
-
-Se derogan todas aquellas disposiciones legales, reglamentarias y administrativas que contravengan a lo dispuesto en el presente Decreto.
+ARTÍCULO DÉCIMO. - Se derogan todas aquellas disposiciones legales, reglamentarias y administrativas que contravengan a lo dispuesto en el presente Decreto.
 
 El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se publique, circule y observe.
 
-Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (14) catorce días del mes de julio del año (2023) dos mil veintitrés.
+Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (14.) catorce días del mes de julio del año (2023) dos mil veintitrés.
 
-DIP. MARISOL CARRILLO QUIROGA
+DIP. MARISOL CARRILLO QUIROGA VICEPRESIDENTA. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
 
-VICEPRESIDENTA
+DECRETO 403, LXIX LEGISLATURA, PERIODICO OFICIAL No. 60 DE FECHA 27 DE JULIO DE 2023.
 
-DIP. ROSA MARÍA TRIANA MARTÍNEZ
+DECRETO 177, LXX LEGISLATURA, PERIODICO OFICIAL No. 54 DE FECHA 06 DE JULIO DE 2025.
 
-SECRETARIA.
+ARTÍCULO ÚNICO: Se reforma la fracción XI y se adiciona una fracción XII, recorriéndose la anterior de manera subsecuente para pasar a ser fracción XIII del artículo 32, de la Ley de Movilidad y Seguridad Vial para el Estado de Durango.
 
-DIP. SILVIA PATRICIA JIMÉNEZ DELGADO
+**ARTÍCULOS TRANSITORIOS**
 
-SECRETARIA.
+PRIMERO. - El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
-POR TANTO MANDO, SE IMPRIMA, PUBLIQUE, CIRCULE Y COMUNÍQUESE A QUIENES CORRESPONDA PARA SU EXACTA OBSERVANCIA.
+SEGUNDO. - Se derogan todas las disposiciones legales y administrativas que contravengan al presente decreto.
 
-DADO EN EL PALACIO DEL PODER EJECUTIVO, EN VICTORIA DE DURANGO, DGO. A LOS (19) DIECINUEVE DÍAS DEL MES DE JULIO DEL AÑO (2023) DOS MIL VEINTITRÉS.
+El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se publique, circule y observe.
 
-EL C. GOBERNADOR DEL ESTADO DE DURANGO
+Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (27) veintisiete días del mes de mayo del año (2025) dos mil veinticinco.
 
-DR. ESTEBAN ALEJANDRO VILLEGAS VILLARREAL
+DIP. SUGHEY ADRIANA TORRES RODRÍGUEZ PRESIDENTA DIP. DELIA LETICIA ENRÍQUEZ ARRIAGA SECRETARIA. DIP. VERÓNICA GONZÁLEZ OLGUÍN SECRETARIA.
 
-EL SECRETARIO GENERAL DE GOBIERNO
+DECRETO 198, LXX LEGISLATURA, PERIODICO OFICIAL No. 85 DE FECHA 23 DE OCTUBRE DE 2025.
 
-ING. HÉCTOR EDUARDO VELA VALENZUELA.
+ARTÍCULO ÚNICO: Se reforman las fracciones I, V, IX y XII y se adicionan las fracciones XIII, XIV y XV y la anterior XIII se recorre y pasa a ser la fracción XVI, todas del artículo 32 de la Ley de Movilidad y Seguridad Vial para el Estado de Durango.
 
-*[N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.]*
+**TRANSITORIOS**
 
-P.O. 6 DE JULIO DE 2025.
+PRIMERO. - El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 177 QUE CONTIENEN REFORMAS Y ADICIONES A LA LEY DE MOVILIDAD Y SEGURIDAD VIAL PARA EL ESTADO DE DURANGO”.]*
+SEGUNDO. - Se derogan todas las disposiciones legales y administrativas que contravengan al presente decreto.
 
-**Transitorio PRIMERO.**
+El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se publique, circule y observe.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
+Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (07) siete días del mes de octubre del año 2025 (dos mil veinticinco).
 
-**Transitorio SEGUNDO.**
-
-Se derogan todas las disposiciones legales y administrativas que contravengan al presente decreto.
-
-P.O. 23 DE OCTUBRE DE 2025.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO 198 QUE CONTIENE REFORMAS Y ADICIONES A LA LEY DE MOVILIDAD Y SEGURIDAD VIAL PARA EL ESTADO DE DURANGO”.]*
-
-**Transitorio PRIMERO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
-
-**Transitorio SEGUNDO.**
-
-Se derogan todas las disposiciones legales y administrativas que contravengan al presente decreto.
+DIP. GABRIELA VÁZQUEZ CHACÓN PRESIDENTA. DIP. ANA MARÍA DURÓN PÉREZ SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO SECRETARIO.

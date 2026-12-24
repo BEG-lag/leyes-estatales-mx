@@ -10,7 +10,7 @@
 | [Codigo de Procedimientos Penales para el Estado de San Luis Potosi](san_luis_potosi_codigo_de_procedimientos_penales_para_el_estado_de_san_luis_potosi.md) | 2017-02-07 | 548 | Coincide · con aviso |
 | [Código Civil para el Estado de San Luis Potosí](san_luis_potosi_codigo_civil.md) | 2026-11-19 | 2,940 | Coincide |
 | [Código de Procedimientos Civiles para el Estado de San Luis Potosí](san_luis_potosi_codigo_de_procedimientos_civiles.md) | 2019-11-12 | 1,224 | Coincide |
-| [Código Familiar para el Estado de San Luis Potosí](san_luis_potosi_codigo_familiar.md) | 2026-12-03 | 569 | **Atrasado** (2026-12-17) |
+| [Código Familiar para el Estado de San Luis Potosí](san_luis_potosi_codigo_familiar.md) | 2026-12-03 | 569 | **Atrasado** (2026-12-22) |
 | [Código Fiscal del Estado de San Luis Potosí](san_luis_potosi_codigo_fiscal.md) | 2025-12-24 | 193 | Coincide |
 | [Código Penal del Estado de San Luis Potosí](san_luis_potosi_codigo_penal.md) | 2026-12-01 | 441 | **Atrasado** (2026-12-17) |
 | [Ley Agricola para el Estado de San Luis Potosi](san_luis_potosi_ley_agricola_para_el_estado_de_san_luis_potosi.md) | 2026-03-03 | 98 | Coincide |
@@ -49,7 +49,7 @@
 | [Ley de Fomento para la Lectura y el Libro del Estado y Municipios de San Luis Potosi](san_luis_potosi_ley_de_fomento_para_la_lectura_y_el_libro_del_estado_y_municipios_de_san_luis_potosi.md) | 2026-12-03 | 14 | Coincide |
 | [Ley de Fomento y Proteccion del Maiz Criollo en el Estado de San Luis Potosi](san_luis_potosi_ley_de_fomento_y_proteccion_del_maiz_criollo_en_el_estado_de_san_luis_potosi.md) | 2026-11-18 | 67 | Coincide |
 | [Ley de Ganaderia del Estado de San Luis Potosi](san_luis_potosi_ley_de_ganaderia_del_estado_de_san_luis_potosi.md) | 2026-06-04 | 190 | **Atrasado** (2026-12-16) |
-| [Ley de Hacienda para el Estado de San Luis Potosí](san_luis_potosi_ley_de_hacienda.md) | 2026-11-20 | 168 | Coincide |
+| [Ley de Hacienda para el Estado de San Luis Potosí](san_luis_potosi_ley_de_hacienda.md) | 2026-11-20 | 168 | **Atrasado** (2026-12-23) |
 | [Ley de Hacienda para los Municipios de San Luis Potosí](san_luis_potosi_ley_de_hacienda_municipal.md) | 2026-11-19 | 106 | Coincide |
 | [Ley de Instituciones de Desarrollo Humano y de Bienestar Social para el Estado de San Luis Potosi](san_luis_potosi_ley_de_instituciones_de_desarrollo_humano_y_de_bienestar_social_para_el_estado_de_san_luis.md) | 2020-10-24 | 76 | Coincide |
 | [Ley de Juicio Politico del Estado de San Luis Potosi](san_luis_potosi_ley_de_juicio_politico_del_estado_de_san_luis_potosi.md) | 2026-04-15 | 56 | Coincide |
@@ -86,7 +86,7 @@
 | [Ley de Servicios de Seguridad Privada para el Estado de San Luis Potosi](san_luis_potosi_ley_de_servicios_de_seguridad_privada_para_el_estado_de_san_luis_potosi.md) | 2024-12-04 | 51 | Coincide |
 | [Ley de Transparencia y Acceso a la Información Pública del Estado de San Luis Potosí](san_luis_potosi_ley_de_transparencia.md) | 2025-10-02 | 219 | Coincide |
 | [Ley de Transporte Publico del Estado de San Luis Potosi](san_luis_potosi_ley_de_transporte_publico_del_estado_de_san_luis_potosi.md) | 2025-11-14 | 149 | Coincide |
-| [Ley de Tránsito del Estado de San Luis Potosí](san_luis_potosi_ley_de_transito.md) | 2026-11-20 | 126 | Coincide |
+| [Ley de Tránsito del Estado de San Luis Potosí](san_luis_potosi_ley_de_transito.md) | 2026-11-20 | 126 | **Atrasado** (2026-12-22) |
 | [Ley de Turismo del Estado de San Luis Potosi](san_luis_potosi_ley_de_turismo_del_estado_de_san_luis_potosi.md) | 2026-12-15 | 106 | **Atrasado** (2026-12-16) |
 | [Ley del Instituto de las Mujeres del Estado de San Luis Potosi](san_luis_potosi_ley_del_instituto_de_las_mujeres_del_estado_de_san_luis_potosi.md) | 2024-03-13 | 40 | Coincide |
 | [Ley del Mezcal para el Estado de San Luis Potosi](san_luis_potosi_ley_del_mezcal_para_el_estado_de_san_luis_potosi.md) | 2026-11-24 | 21 | Coincide |

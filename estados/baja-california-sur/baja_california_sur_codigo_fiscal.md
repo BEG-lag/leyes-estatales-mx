@@ -7,18 +7,18 @@ jurisdiction: Baja California Sur
 published: '2005-12-28'
 last_reform: '2024-12-20'
 articles: 320
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=47668&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-10-15'
+source: https://www.cbcs.gob.mx/LEYES-BCS/CFiscalBCS.doc
+publisher: H. Congreso del Estado de Baja California Sur
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Código Fiscal del Estado y Municipios del Estado de Baja California Sur
 
-### Título I · Título I
+### Título I
 
-#### Capítulo Primero · Disposiciones Generales
+#### Capitulo Primero · Disposiciones Generales
 
 ###### Artículo 1.
 
@@ -28,7 +28,7 @@ Las personas físicas y morales, mexicanas o extranjeras que se encuentren en la
 
 Ninguna contribución podrá recaudarse, si no está prevista en la Ley de Ingresos del Estado, en la correspondiente de los municipios, o en sus respectivas modificaciones.
 
-*DEROGADO CUARTO PÁRRAFO, B.O. 11 DE MARZO DE 2008*
+Se deroga.
 
 Cuando por cualquier circunstancia no llegare a aprobarse la Ley de Ingresos de alguno o algunos de los municipios del Estado, así como la del Estado, se aplicarán respectivamente las que se hayan aprobado y publicado con la fecha más reciente en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
@@ -38,19 +38,17 @@ Quien efectúe el pago de créditos fiscales, deberá obtener de las autoridades
 
 ###### Artículo 1 Bis.
 
-*ADICIONADO, B.O. 11 DE MARZO DE 2008*
+Los ingresos a que se refiere el presente Código, solamente podrán afectarse o cederse, cuando lo permita la legislación aplicable y así lo establezca la Legislatura del Estado, mediante Ley o Decreto, en los siguientes casos:
 
-Los ingresos q que se refiere el presente Código, solamente podrán afectarse o cederse, cuando lo permita la legislación aplicable y así lo Establezca la Legislatura del Estado, mediante Ley o Decreto, en los siguientes casos:
+I.- Cuando la afectación o cesión se realice como medio de pago o garantía de las obligaciones o de la deuda pública de las Entidades Públicas a que se refiere la Ley de Deuda Pública para el Estado;
 
-I. Cuando la afectación o cesión se realice como medio de pago o garantía de las obligaciones o de la deuda pública de las Entidades Públicas a que se refiere la Ley de Deuda Pública para el Estado;
+II.- Para constituir el patrimonio de los fideicomisos a que se refiere el Capítulo V de a Ley de Deuda Pública para el Estado, en los términos y previo cumplimiento de los requisitos que la misma Ley establece;
 
-II. Para constituir el patrimonio de los fideicomisos a que se refiere el Capítulo V de la Ley de Deuda Pública para el Estado, en los términos y previo cumplimiento de los requisitos que la misma Ley establece;
+III.- Para la realización de cualquier otra atribución que le corresponda a las Entidades Públicas a que se refiere la Ley de Deuda Pública para el Estado;
 
-III. Para la realización de cualquier otra atribución que le corresponda a las Entidades Públicas a que se refiere la Ley de Deuda Pública para el Estado;
+IV.- Para el cumplimiento de cualquier otra obligación de estos últimos; o
 
-IV. Para el cumplimiento de cualquier otra obligación de estos últimos; o
-
-V. En cualquier otro caso, que así lo determine la Legislatura del Estado.
+V.- En cualquier otro caso, que así lo determine la Legislatura del Estado.
 
 ###### Artículo 2.
 
@@ -94,7 +92,7 @@ Son ingresos extraordinarios los empréstitos, los subsidios y los percibidos ex
 
 Son créditos fiscales los que tenga derecho a percibir el Estado, los municipios, o sus organismos descentralizados, que provengan de contribuciones, de aprovechamientos o de sus accesorios, incluyendo los que deriven de responsabilidades que tengan derecho a exigir de sus servidores públicos o de los particulares, así como aquellos a los que las leyes les den ese carácter y el Estado, los municipios o sus organismos, tengan derecho a percibir por cuenta ajena.
 
-*REFORMADO, B.O. 11 DE MARZO DE 2008*
+La Administración y la recaudación de todos los ingresos del Estado y municipios, aún cuando sean destinados para un fin específico, serán competencia de la Secretaría de Finanzas o de las tesorerías en el caso de los municipios, las cuales podrán ser auxiliadas por otras dependencias que tengan facultades para administrar ingresos fiscales, o bien, por organismos públicos o privados, por disposición de la ley, o por autorización de la Secretaría de Finanzas del Estado o de las tesorerías de los municipios, mediante convenios relativos.
 
 Asimismo, la propia Secretaría de Finanzas del Gobierno del Estado y los Municipios podrán establecer, de conformidad con el párrafo anterior, que el pago deba efectuarse en las sucursales o a través de los medios electrónicos que al efecto proporcionen los bancos y entidades financieras; así como en las sucursales de casas comerciales, oficinas postales y otros organismos públicos o privados, y que cumplan con todos los requisitos de seguridad y control que, en su caso, determine la Secretaría de Finanzas del Gobierno del Estado, y los Municipios, según corresponda, como auxiliares en la administración y recaudación de los ingresos mencionados, considerando al efecto la mayor cobertura y eficiencia posibles; debiendo recabar quien realice el pago, el comprobante correspondiente. Al efecto, la Secretaría de Finanzas y los Municipios, según sea el caso, podrá celebrar los acuerdos, contratos y convenios que sean necesarios o convenientes con los entes privados y públicos antes señalados.
 
@@ -120,9 +118,7 @@ Son disposiciones de carácter fiscal aquéllas que sin reunir la naturaleza de 
 
 El Estado y sus municipios regularán su gasto público, por sus respectivos presupuestos.
 
-*ADICIONADO, B.O. 6 DE JUNIO DE 2011*
-
-Cuando las autoridades fiscales del Estado, actúen en funciones de autoridad fiscal federal con motivo del ejercicio de las facultades delegadas en el Convenio de Colaboración Administrativa en Materia Fiscal Federal celebrado con la Secretaria de Hacienda y Crédito Público y sus respectivos anexos se aplicaran la Leyes, Reglamentos y demás disposiciones reglamentarias de carácter general en materia fiscal federal que correspondan.
+Cuando las autoridades fiscales del Estado, actúen en funciones de autoridad fiscal federal, con motivo del ejercicio de las facultades delegadas en el Convenio de Colaboración Administrativa en Materia Fiscal Federal celebrado con la Secretaria de Hacienda y Crédito Público y sus respectivos anexos se aplicaran la Leyes, Reglamentos y demás disposiciones reglamentarias de carácter general, en materia fiscal federal que correspondan.
 
 ###### Artículo 10.
 
@@ -130,49 +126,31 @@ Las leyes fiscales, sus reglamentos y las disposiciones administrativas de cará
 
 ###### Artículo 11.
 
-*REFORMADO PRIMER PÁRRAFO, B.O. 6 DE JUNIO DE 2011*
+Son autoridades Fiscales del Estado y municipios:
 
-Son autoridades Fiscales del Estado y Municipios.
-
-I. Del Estado:
+I.- Del Estado:
 
 a) El Gobernador;
 
 b) El Secretario de Finanzas;
 
-*REFORMADO, B.O. 6 DE JUNIO DE 2011*
-
 c) El Subsecretario de Finanzas;
-
-*REFORMADO, B.O. 6 DE JUNIO DE 2011*
 
 d) El Procurador Fiscal;
 
-*REFORMADO, B.O. 6 DE JUNIO DE 2011*
-
 e) El Director de Fiscalización Aduanera;
-
-*REFORMADO, B.O. 6 DE JUNIO DE 2011*
 
 f) El Director de Control de Créditos y Cobranza Coactiva;
 
-*REFORMADO, B.O. 6 DE JUNIO DE 2011*
-
-g) El Director de Auditoría Fiscal;
-
-*REFORMADO, B.O. 6 DE JUNIO DE 2011*
+g) El Director de Auditoria Fiscal;
 
 h) El Director de Ingresos;
 
-*REFORMADO [N. DE E. ADICIONADO], B.O. 6 DE JUNIO DE 2011*
-
 i) Los titulares de las oficinas recaudadoras de la Dirección de Ingresos; y
-
-*REFORMADO [N. DE E. ADICIONADO], B.O. 6 DE JUNIO DE 2011*
 
 j) Quienes conforme a las disposiciones estatales, tengan facultades para recaudar y administrar ingresos fiscales.
 
-II. De los municipios:
+II.- De los municipios:
 
 a) Los Presidentes Municipales;
 
@@ -186,19 +164,11 @@ e) Quienes conforme a las disposiciones municipales, tengan facultades para reca
 
 Son auxiliares de las autoridades fiscales del Estado y los municipios, los siguientes:
 
-(F. DE E., B.O. 30 DE JUNIO DE 2011)
-
 a) Los visitadores o inspectores fiscales;
-
-(F. DE E., B.O. 30 DE JUNIO DE 2011)
 
 b) Los notificadores y ejecutores fiscales;
 
-(F. DE E., B.O. 30 DE JUNIO DE 2011)
-
 c) Quienes conforme a las disposiciones estatales y municipales, tengan facultades similares a las señaladas en los incisos anteriores.
-
-*ADICIONADO, B.O. 6 DE JUNIO DE 2011*
 
 Las autoridades a que se refiere éste artículo ejercerán sus facultades dentro de la circunscripción territorial del Estado de Baja California Sur.
 
@@ -252,7 +222,7 @@ d) Cuando se trate de créditos fiscales que tengan relación con bienes inmuebl
 
 e) En los demás casos, la casa en que habiten.
 
-II. Tratándose de personas morales:
+II.- Tratándose de personas morales:
 
 a) Cuando realicen actividades empresariales y/o presten servicios, el local donde se encuentra establecida la administración principal en el Estado, o el lugar que utilicen como base fija o permanente para el desarrollo de sus actividades en el Estado, en términos del reglamento de este Código;
 
@@ -261,8 +231,6 @@ b) Cuando no tengan domicilio en el Estado y realicen actividades a través de r
 Todas las diligencias o notificaciones deberán practicarse en el lugar del domicilio fiscal declarado al Registro Estatal o Municipal de Contribuyentes; sin embargo, las propias autoridades fiscales podrán practicar diligencias en el lugar que conforme a este artículo se considere domicilio fiscal de los contribuyentes, en aquellos casos en que éstos hubieran designado como domicilio fiscal un lugar distinto al que le corresponda de acuerdo con lo dispuesto en este mismo artículo.
 
 ###### Artículo 18.
-
-*REFORMADO PRIMER PÁRRAFO, B.O. 6 DE JUNIO DE 2011*
 
 En los plazos fijados en días no se computarán los sábados, los domingos, ni el 1° de enero; el primer lunes de febrero en conmemoración del 5 de febrero; el tercer lunes de marzo en conmemoración del 21 de marzo; el 1° y 5 de mayo; el 10 de septiembre de cada 6 años, cuando corresponda la transmisión del Poder Ejecutivo Estatal; el 16 de septiembre; el 12 de octubre; 2 de noviembre así como el tercer lunes de noviembre en conmemoración del 20 de noviembre, y 25 de diciembre.
 
@@ -291,8 +259,6 @@ La práctica de diligencias por las autoridades fiscales deberá efectuarse en d
 Una diligencia de notificación iniciada en horas hábiles, podrá concluirse en hora inhábil sin afectar su validez. Tratándose de intervención a contribuyentes que exploten espectáculos públicos o diversiones públicas en forma eventual o ambulante, se considerarán hábiles todos los días del año y las 24 horas del día.
 
 Las autoridades fiscales, para la práctica de visitas domiciliarias, del procedimiento administrativo de ejecución, de notificaciones y de aseguramiento de bienes, podrán habilitar los días y horas inhábiles. Una diligencia de notificación iniciada en horas hábiles, podrá concluirse en hora inhábil sin afectar su validez; también se podrá continuar en días u horas inhábiles, cuando la continuación tenga por objeto el aseguramiento de contabilidad o de bienes del particular.
-
-*ADICIONADO, B.O. 20 DE DICIEMBRE DE 2024*
 
 El buzón tributario se regirá conforme al horario de la zona pacifico de conformidad con la Ley del Sistema de Horario de los Estados Unidos Mexicanos.
 
@@ -384,9 +350,9 @@ Arrendamiento financiero es el contrato por el cual se otorga el uso o goce temp
 
 I. Que se establezca un plazo forzoso que sea igual o superior al mínimo para deducir la inversión en los términos de las disposiciones fiscales federales o cuando el plazo sea menor, se permita a quien recibe el bien, que al término del plazo ejerza cualquiera de las siguientes opciones:
 
-a). - Transferir la propiedad del bien objeto del contrato mediante el pago de una cantidad determinada, al término del arrendamiento que deberá ser inferior al valor de mercado del bien al momento de ejercer la opción;
+a) Transferir la propiedad del bien objeto del contrato mediante el pago de una cantidad determinada, al término del arrendamiento que deberá ser inferior al valor de mercado del bien al momento de ejercer la opción;
 
-b). - Prorrogar el contrato por un plazo cierto durante el cual los pagos serán por un monto inferior al que se fijó durante el plazo inicial del contrato.
+b) Prorrogar el contrato por un plazo cierto durante el cual los pagos serán por un monto inferior al que se fijó durante el plazo inicial del contrato.
 
 II. Que la contraprestación sea equivalente o superior al valor del bien al momento de otorgar su uso o goce;
 
@@ -418,39 +384,29 @@ Cuando se perciba el ingreso o se remunere el trabajo personal subordinado en bi
 
 ###### Artículo 24.
 
-*REFORMADO, B.O. 31 DE OCTUBRE DE 2016*
-
 Cuando las leyes fiscales hagan referencia a la Unidad de Medida y Actualización, se entenderá el valor diario de la Unidad de Medida y Actualización, dado a conocer por el Instituto Nacional de Estadística y Geografía, en el momento de la realización de la situación jurídica o de hecho prevista en las mismas.
 
 ###### Artículo 25.
 
-*REFORMADO, B.O. 30 DE JUNIO DE 2014*
+El monto de las contribuciones, aprovechamientos o de las devoluciones a cargo del fisco estatal o de los municipios, se actualizarán por el transcurso del tiempo y con motivo de los cambios de precios en el país, para lo cual se aplicará el factor de actualización a las cantidades que se deban actualizar. Dicho factor se obtendrá dividiendo el Índice Nacional de Precios al Consumidor del mes anterior al más reciente del periodo, entre el citado índice correspondiente al mes anterior al más antiguo de dicho periodo, el cual será calculado hasta el diezmilésimo. Las contribuciones no se actualizarán por fracciones de mes. El citado índice Nacional de Precios al Consumidor es el que calcula el Instituto Nacional de Estadística y Geográfica y publica en el Diario Oficial de la Federación dentro de los diez primeros días de cada mes siguiente al que corresponda.
 
-El monto de las contribuciones, aprovechamientos o de las devoluciones a cargo del fisco estatal o de los municipios, se actualizarán por el transcurso del tiempo y con motivo de los cambios de precios en el país, para lo cual se aplicará el factor de actualización a las cantidades que se deban actualizar. Dicho factor se obtendrá dividiendo el Índice Nacional de Precios al Consumidor del mes anterior al más reciente del periodo, entre el citado índice correspondiente al mes anterior al más antiguo de dicho periodo, el cual será calculado hasta el diezmilésimo. Las contribuciones no se actualizarán por fracciones de mes. El citado índice Nacional de Precios al Consumidor es el que calcula el Instituto Nacional de Estadística y Geografía y publica en el Diario Oficial de la Federación dentro de los diez primeros días de cada mes siguiente al que corresponda.
-
-En los casos en que el Índice Nacional de Precios al Consumidor del mes anterior al más reciente del periodo, no haya sido emitido por el Instituto Nacional de Estadística y Geografía o publicado en el Diario Oficial de la Federación, la actualización de que se trate se realizará aplicando el último índice mensual publicado;
+En los casos en que el Índice Nacional de Precios al Consumidor del mes anterior al más reciente del periodo, no haya sido emitido por el Instituto Nacional de Estadística y Geografía o publicado en el Diario Oficial de la Federación, la actualización de que se trate se realizará aplicando el último índice mensual publicado.
 
 Las cantidades actualizadas conservan la naturaleza jurídica que tenían antes de la actualización. El monto de ésta, determinado en los pagos provisionales, definitivos y del ejercicio, no será deducible ni acreditable.
 
 Cuando el resultado de la operación a que se refiere el primer párrafo de este Artículo sea menor a 1, el factor de actualización que se aplicará al monto de las contribuciones, aprovechamientos y devoluciones a cargo del fisco estatal o municipal, así como a los valores de bienes u operaciones de que se traten, será 1.
 
-#### Capítulo Segundo · De los medios electrónicos
+#### Capitulo Segundo · De los medios electrónicos
 
 ###### Artículo 26.
 
 Cuando las leyes fiscales obliguen a presentar documentos digitales, éstos deberán contener una firma electrónica avanzada del autor, salvo los casos que establezcan una regla diferente. Las autoridades fiscales, mediante reglas de carácter general, podrán autorizar el uso de otras firmas electrónicas.
 
-*REFORMADO, B.O. 20 DE DICIEMBRE DE 2024*
-
-Para los efectos mencionados en el párrafo anterior, se deberá contar con un certificado vigente que confirme el vínculo entre un firmante y los datos de creación de una firma electrónica avanzada, expedido por la Secretaría de Finanzas y Administración o por las Tesorerías Municipales, o en su caso, por el Servicio de Administración Tributaria de la Secretaría de Hacienda y Crédito Público, de conformidad con las leyes, reglamentos y demás disposiciones reglamentarias de carácter general que en materia fiscal federal correspondan.
-
-*REFORMADO, B.O. 20 DE DICIEMBRE DE 2024*
+Para los efectos mencionados en el párrafo anterior, se deberá contar con un certificado vigente que confirme el vínculo entre un firmante y los datos de creación de una firma electrónica avanzada, expedido por la Secretaría de Finanzas y Administración o por las Tesorerías Municipales, o en su caso, por el Servicio de Administración Tributaria de la Secretaría de Hacienda y Credito Público, de conformidad con las leyes, reglamentos y demás disposiciones reglamentarias de carácter general que en materia fiscal federal correspondan.
 
 En los documentos digitales, una firma electrónica avanzada amparada por un certificado vigente sustituirá a la firma autógrafa del firmante, garantizará la integridad del documento y producirá los mismos efectos que las leyes otorgan a los documentos con firma autógrafa, teniendo el mismo valor probatorio.
 
 Se entiende por documento digital todo mensaje de datos que contiene información o escritura generada, enviada, recibida o archivada por medios electrónicos, ópticos o de cualquier otra tecnología.
-
-*REFORMADO, B.O. 20 DE DICIEMBRE DE 2024*
 
 Los datos de creación de firmas electrónicas avanzadas podrán ser tramitados por los contribuyentes ante la Secretaría de Finanzas y Administración o en su caso ante las Tesorerías Municipales.
 
@@ -458,21 +414,15 @@ Los interesados deberán de comparecer personalmente ante la Secretaría de Fina
 
 La comparecencia de las personas físicas a que se refiere el párrafo anterior, no podrá efectuarse mediante apoderado o representante legal, sino únicamente para los efectos de tramitar la firma electrónica avanzada de las personas morales de conformidad con lo dispuesto en el artículo 36 de este Código, caso en el que se requerirá el poder previsto en dicho artículo.
 
-*REFORMADO [N. DE E. ADICIONADO], B.O. 20 DE DICIEMBRE DE 2024*
-
 Cuando los datos de creación de firmas electrónicas avanzadas se tramiten ante el Servicio de Administración Tributaria de conformidad con las Leyes, Reglamentos y demás disposiciones reglamentarias de carácter general que en materia fiscal federal correspondan, la identidad del interesado se tendrá por acreditada ante la Secretaría de Finanzas y Administración o en su caso ante las Tesorerías Municipales.
-
-*ADICIONADO [N. DE E. REFORMADO], B.O. 20 DE DICIEMBRE DE 2024*
 
 Para los efectos fiscales, los certificados expedidos por la Secretaría de Finanzas y Administración o en su caso por las Tesorerías Municipales, tendrán una vigencia máxima de cuatro años, contados a partir de la fecha en que se hayan expedido. Antes de que concluya el período de vigencia de un certificado, su titular podrá solicitar uno nuevo. En el supuesto mencionado la Secretaría de Finanzas y Administración o en su caso las tesorerías municipales podrán, mediante reglas de carácter general, relevar a los titulares del certificado de la comparecencia personal ante dichas autoridades para acreditar su identidad y, en el caso de las personas morales, la representación legal correspondiente, cuando los contribuyentes cumplan con los requisitos que se establezcan en las propias reglas. Si dichas autoridades no emiten las reglas de carácter general, se estará a lo dispuesto en los párrafos sexto y séptimo de este artículo.
 
 ###### Artículo 26 Bis.
 
-(DEROGADO, B.O. 30 DE JUNIO DE 2014)
+Se deroga.
 
 ###### Artículo 27.
-
-*REFORMADO, B.O. 20 DE DICIEMBRE DE 2024*
 
 Cuando los contribuyentes remitan un documento digital a las autoridades fiscales, recibirán el acuse de recibo electrónico que contenga el sello digital. El sello digital es el mensaje electrónico que acredita que un documento digital fue recibido por la autoridad correspondiente y estará sujeto a la misma regulación aplicable al uso de una firma electrónica avanzada. En este caso, el sello digital identificará a la dependencia que recibió el documento y se presumirá, salvo prueba en contrario, que el documento digital fue recibido en la hora y fecha que se consignen en el acuse de recibo mencionado. La Secretaría de Finanzas y Administración y las tesorerías municipales establecerán los medios para que los contribuyentes puedan verificar la autenticidad de los acuses de recibo con sello digital.
 
@@ -509,8 +459,6 @@ a) Proporcionar información sobre los certificados emitidos por la Secretaría 
 7\) Si se ofrece un servicio de terminación de vigencia de los certificados;
 
 b) Proporcionar los servicios de acceso al registro de certificados. A dicho registro podrá accederse por medios electrónicos.
-
-*ADICIONADO, B.O. 20 DE DICIEMBRE DE 2024*
 
 La Secretaría de Finanzas y Administración podrá autorizar a personas que cumplan con los requisitos que para tales efectos se publiquen, así como a los prestadores o proveedores de servicios de certificación autorizados por la Secretaría de Economía o el Servicio de Administración Tributaria, previa acreditación de tener dicha autorización y que la misma no haya sido revocada, para que proporcionen los servicios mencionados en la fracción VI sin perjuicio de que dichos servicios puedan ser prestados directamente en cualquier tiempo por la Secretaría de Finanzas y Administración o en su caso por las Tesorerías Municipales, pudiendo hacerlo en forma separada o conjunta con las personas autorizadas en los términos de este párrafo.
 
@@ -580,15 +528,13 @@ El titular del certificado será responsable de las consecuencias jurídicas que
 
 ###### Artículo 32 A.
 
-*ADICIONADO, B.O. 20 DE DICIEMBRE DE 2024*
-
 Las personas físicas y morales inscritas en el Registro Estatal o Municipal de contribuyentes tendrán asignado un buzón tributario, consistente en un sistema de comunicación electrónico ubicado en la página de internet de la Secretaría de Finanzas y Administración o las de los Ayuntamientos según corresponda, a través del cual:
 
 I. La Autoridad Fiscal realizará la notificación de cualquier acto o resolución administrativa que emita, en documentos digitales, incluyendo cualquiera que pueda ser recurrido y podrá enviar mensajes de interés; y
 
 II. Los contribuyentes presentarán promociones, solicitudes, avisos, o darán cumplimiento a requerimientos de la autoridad, a través de documentos digitales.
 
-Las personas físicas y morales que tengan asignado un buzón tributario deberán consultarlo dentro de los tres días siguientes a aquél en que reciban un aviso electrónico enviado por la Secretaría de Finanzas y Administración o en su caso por las Tesorerías Municipales, a cualquiera de los mecanismos de comunicación que el contribuyente registre. La Autoridad Fiscal enviará por única ocasión, mediante los mecanismos elegidos, un aviso de confirmación que servirá para corroborar la autenticidad y correcto funcionamiento de éste.
+Las personas físicas y morales que tengan asignado un buzón tributario deberán consultarlo dentro de los tres días siguientes a aquél en que reciban un aviso electrónico enviado por la Secretaría de Finanzas y Administración o en su caso por las Tesorerías Municipales. a cualquiera de los mecanismos de comunicación que el contribuyente registre. La Autoridad Fiscal enviará por única ocasión, mediante los mecanismos elegidos, un aviso de confirmación que servirá para corroborar la autenticidad y correcto funcionamiento de éste.
 
 Para efectos de lo previsto en el párrafo anterior, los contribuyentes deberán habilitar el buzón tributario, registrar y mantener actualizados los medios de contacto, los cuales son dirección de correo electrónico y número de teléfono móvil, de acuerdo con el procedimiento que para tales efectos publique la Secretaría de Finanzas y Administración o en su caso las Tesorerías Municipales, en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
@@ -596,7 +542,7 @@ Cuando el contribuyente no habilite el buzón tributario o señale medios de con
 
 ### Título II · De los derechos y obligaciones de los contribuyentes
 
-#### Capítulo único · Capítulo único
+#### Capitulo único
 
 ###### Artículo 33.
 
@@ -619,8 +565,6 @@ Lo dispuesto en este artículo no es aplicable a las declaraciones, solicitudes 
 ###### Artículo 34.
 
 Toda promoción dirigida a las autoridades fiscales, deberá presentarse mediante documento digital que contenga firma electrónica avanzada. La Secretaría de Finanzas y las tesorerías municipales, mediante reglas de carácter general, podrá determinar las promociones que se presentarán mediante documento impreso.
-
-REFORMADO [N. DE E. ESTE PÁRRAFO], B.O. 20 DE DICIEMBRE DE 2024)
 
 Las promociones deberán enviarse a través del buzón tributario y deberán tener por lo menos los siguientes requisitos:
 
@@ -684,7 +628,7 @@ Cuando las leyes fiscales establezcan que las contribuciones se paguen mediante 
 
 ###### Artículo 38.
 
-Cuando no se cubran las contribuciones en la fecha o dentro del plazo fijado por las leyes y disposiciones fiscales, deberán pagarse recargos en concepto de indemnización al fisco estatal o municipal según corresponda, por la falta de pago oportuno. Dichos recargos se calcularán aplicando al monto de las contribuciones actualizadas por el periodo a que se refiere este párrafo, la tasa que resulte de sumar las aplicables en cada año para cada uno de los meses transcurridos en el periodo de actualización de la contribución de que se trate. La tasa de recargos para cada uno de los meses de mora, será la que resulte de incrementar en 50 %, a la que mediante Ley fije anualmente el Congreso del Estado.
+Cuando no se cubran las contribuciones en la fecha o dentro del plazo fijado por las leyes y disposiciones fiscales, deberán pagarse recargos en concepto de indemnización al fisco estatal o municipal según corresponda, por la falta de pago oportuno. Dichos recargos se calcularán aplicando al monto de las contribuciones actualizadas por el periodo a que se refiere este párrafo, la tasa que resulte de sumar las aplicables en cada año para cada uno de los meses transcurridos en el periodo de actualización de la contribución de que se trate. La tasa de recargos para cada uno de los meses de mora, será la que resulte de incrementar en 50%, a la que mediante Ley fije anualmente el Congreso del Estado.
 
 Los recargos se causarán hasta por 5 años y se calcularán sobre el total del crédito fiscal, excluyendo los propios recargos, la indemnización a que se refiere el penúltimo párrafo de este artículo, los gastos de ejecución y las multas por infracción a disposiciones fiscales.
 
@@ -704,9 +648,7 @@ Con excepción de lo previsto en la fracción I del artículo 65, en ningún otr
 
 ###### Artículo 39.
 
-*REFORMADO PRIMER PÁRRAFO, B.O. 30 DE JUNIO DE 2014*
-
-Las autoridades fiscales están obligadas a devolver las cantidades pagadas indebidamente. La devolución deberá hacerse a petición del interesado mediante cheque nominativo o depósito en cuenta bancaria, conforme a las disposiciones siguientes:
+Las autoridades fiscales están obligadas a devolver las cantidades pagadas indebidamente. La devolución deberá hacerse a petición del interesado mediante cheque nominativo o deposito en cuenta bancaria, conforme a las disposiciones siguientes:
 
 I. Si el pago de lo indebido se hubiera efectuado en cumplimiento de acto de autoridad, el derecho a la devolución nace cuando dicho acto hubiera quedado insubsistente;
 
@@ -716,11 +658,7 @@ En el caso de contribuciones que se hubieran retenido o trasladado, la devoluci�
 
 Cuando se solicite la devolución, ésta deberá efectuarse dentro de los tres meses siguientes a la fecha de presentación de la solicitud con todos los datos, informes y documentos que señale la forma oficial respectiva, ante la autoridad fiscal competente. Si la devolución no se hubiera efectuado en el plazo a que se refiere este párrafo, las autoridades fiscales deberán pagar las cantidades actualizando su monto y además pagarán intereses, calculando ambos a partir del día siguiente al de vencimiento del plazo antes mencionado, conforme a lo previsto en los artículos 25 y 38 de este Código.
 
-*ADICIONADO, B.O. 30 DE JUNIO DE 2014*
-
 Para efectos de los depósitos en cuenta bancaria, los estados de cuenta que expidan las instituciones financieras serán considerados como comprobante del pago de la devolución respectiva. En los casos en los que el día que venza el plazo a que se refiere el precepto citado, no sea posible efectuar el depósito por causas imputables a la institución financiera designada por el contribuyente, dicho plazo se suspenderá hasta en tanto pueda efectuarse el depósito.
-
-*ADICIONADO, B.O. 30 DE JUNIO DE 2014*
 
 También se suspenderá el plazo mencionado cuando no sea posible efectuar el depósito en la cuenta proporcionada por el contribuyente por ser ésta inexistente o haberse cancelado o cuando el número de la cuenta proporcionado por el contribuyente sea erróneo, hasta en tanto el contribuyente proporcione un número de cuenta válido.
 
@@ -729,8 +667,6 @@ En ningún caso los intereses a cargo del fisco estatal y de los municipios, exc
 La obligación de devolver prescribe en los mismos términos y condiciones que el crédito fiscal.
 
 ###### Artículo 40.
-
-*REFORMADO, B.O. 30 DE JUNIO DE 2014*
 
 Las autoridades fiscales podrán compensar de oficio las cantidades que los contribuyentes estén obligados a pagar por adeudos propios o por retención a terceros cuando éstos hayan quedado firmes por cualquier causa, aun en el caso de que la devolución hubiera sido o no solicitada, contra las cantidades que las autoridades fiscales estén obligadas a devolver al mismo contribuyente en los términos de lo dispuesto en el Artículo 39 de este Código. La compensación también se podrá aplicar contra créditos fiscales cuyo pago se haya autorizado a plazos; en este último caso, la compensación deberá realizarse sobre el saldo insoluto al momento de efectuarse dicha compensación.
 
@@ -758,11 +694,11 @@ III. Los liquidadores y síndicos por las contribuciones que debieron pagar a ca
 
 La persona o personas cualquiera que sea el nombre con que se les designe, que tengan conferida la dirección general, la gerencia general, los contadores, auditores y/o la administración única de las personas físicas y morales, serán responsables solidarios por las contribuciones causadas por dichas personas durante su gestión, así como por las que debieron pagarse durante la misma, en la parte del interés fiscal que no alcance a ser garantizada con los bienes de la persona moral que representa; adicionalmente cuando incurran en cualquiera de los siguientes supuestos:
 
-a). - No solicite su inscripción en el Registro Estatal o Municipal de Contribuyentes;
+a).- No solicite su inscripción en el Registro Estatal o Municipal de Contribuyentes;
 
-b). - Cambie su domicilio sin presentar el aviso correspondiente en los términos de este Código, siempre que dicho cambio se efectúe después de que se le hubiera notificado el inicio de las facultades de comprobación y antes de que se haya notificado la resolución que se dicte respecto de la misma, o cuando el cambio se realice después de que se le hubiera notificado un crédito fiscal y antes de que éste se haya cubierto o hubiera quedado sin efectos;
+b).- Cambie su domicilio sin presentar el aviso correspondiente en los términos de este Código, siempre que dicho cambio se efectúe después de que se le hubiera notificado el inicio de las facultades de comprobación y antes de que se haya notificado la resolución que se dicte respecto de la misma, o cuando el cambio se realice después de que se le hubiera notificado un crédito fiscal y antes de que éste se haya cubierto o hubiera quedado sin efectos;
 
-c). - No lleve contabilidad, la oculte, la altere, destruya, permita u ordene cualquiera de estos supuestos;
+c).- No lleve contabilidad, la oculte, la altere, destruya, permita u ordene cualquiera de estos supuestos;
 
 IV. Los adquirentes de negociaciones, respecto de las contribuciones que se hubieran causado en relación con las actividades realizadas en la negociación, cuando pertenecía a otra persona, sin que la responsabilidad exceda del valor de la misma negociación;
 
@@ -906,7 +842,7 @@ Estos avisos deberán presentarse ante la autoridad recaudadora correspondiente 
 
 Los avisos a que se refiere la fracción V y VI del artículo 45 se presentarán en los siguientes supuestos:
 
-I. El aviso de concurso deberá presentarse ante la autoridad recaudadora correspondiente del domicilio fiscal del contribuyente, dentro de los 15 días siguientes a aquel en el cual se interpuso la demanda correspondiente;
+I. El aviso de concurso deberá presentarse ante la autoridad recaudadora correspondiente del domicilio fiscal del contribuyente, dentro de los 15 días siguientes a aquel en el cual se interpuso la demanda correspondiente.
 
 II. El aviso liquidación deberá darse ante la autoridad recaudadora correspondiente al domicilio fiscal del contribuyente;
 
@@ -964,7 +900,7 @@ Su nombre, denominación o razón social, la clave del Registro Federal, Estatal
 
 ###### Artículo 55.
 
-Las personas deberán presentar las solicitudes en materia de registro estatal o municipal de contribuyentes, declaraciones, avisos o informes, en documentos digitales con firma electrónica avanzada a través de los medios y formatos electrónicos que señale la Secretaría de Finanzas o las tesorerías municipales mediante reglas de carácter general, enviándolos a las autoridades correspondientes o a las oficinas autorizadas, según sea el caso, debiendo cumplir los requisitos que se establezcan en dichas reglas para tal efecto y, en su caso, pagar mediante transferencia electrónica de fondos. Cuando las disposiciones fiscales establezcan que se acompañe un documento distinto a escrituras o poderes notariales, y éste no sea digitalizado, la solicitud o el aviso se podrá presentar en medios impresos.
+Las personas deberán presentar las solicitudes en materia de registro estatal o municipal de contribuyentes, declaraciones, avisos o informes, en documentos digitales con firma electrónica avanzada a través de los medios y formatos electrónicos que señale la Secretaría de Finanzas o las tesorerías municipales mediante reglas de carácter general, enviándolos a las autoridades correspondientes o a las oficinas autorizadas, según sea el caso, debiendo cumplir los requisitos que se establezcan en dichas reglas para tal efecto y, en su caso, pagar mediante transferencia electrónica de fondos. Cuando las disposiciones fiscales establezcan que se acompañe un documento distinto a escrituras o poderes notariales, y éste no sea digitalizado, la solicitud o el aviso se podrá presentar en medios impresos
 
 En los casos en que las formas para la presentación de las declaraciones y expedición de constancias, que prevengan las disposiciones fiscales, no hubieran sido aprobadas por la Secretaría de Finanzas o las tesorerías municipales a más tardar un mes antes de la fecha en que el contribuyente esté obligado a utilizarlas, los obligados a presentarlas deberán utilizar las últimas formas publicadas por dichas autoridades fiscales y, si no existiera forma publicada, las formularán en escrito que contenga su nombre, denominación o razón social, domicilio y clave del Registro Estatal o Municipal de Contribuyentes, así como el ejercicio y los datos relativos a la obligación que pretendan cumplir; en el caso de que se trate de la obligación de pago, se deberá señalar además el monto del mismo.
 
@@ -998,9 +934,7 @@ Los contribuyentes que tomen esta opción, deberán presentar el aviso respectiv
 
 Los contribuyentes a que se refiere este artículo deberán presentar dentro de los plazos autorizados el dictamen formulado por contador público registrado, incluyendo la información y documentación, de acuerdo con lo dispuesto en el Reglamento de este Código, a más tardar el 31 de mayo del año inmediato posterior a la terminación del ejercicio fiscal de que se trate.
 
-###### Artículo 57-Bis.
-
-*ADICIONADO, B.O. 30 DE JUNIO DE 2014*
+###### Artículo 57 Bis.
 
 La Administración Pública Estatal, Centralizada y Paraestatal, así como las Administraciones Públicas Municipales, en ningún caso contratarán adquisiciones, arrendamientos, servicios u obra pública con los particulares que:
 
@@ -1026,9 +960,9 @@ Los particulares que tengan derecho al otorgamiento de subsidio o estímulos y q
 
 ### Título III · De las facultades de las autoridades fiscales
 
-#### Capítulo Único · Capítulo Único
+#### Capitulo Único
 
-##### Sección I · Sección I
+##### Sección I
 
 ###### Artículo 58.
 
@@ -1050,11 +984,11 @@ VII. Publicar anualmente en el Boletín Oficial del Gobierno del Estado de Baja 
 
 VIII. Las autoridades fiscales sólo están obligadas a contestar las consultas que sobre situaciones reales y concretas les hagan los interesados individualmente; de su resolución favorable se derivan derechos para el particular, en los casos en que la consulta se haya referido a circunstancias reales y concretas y la resolución se haya emitido por escrito por autoridad competente para ello.
 
-Las autoridades fiscales no resolverán las consultas efectuadas por los particulares cuando las mismas versen sobre la interpretación o aplicación directa de la Constitución Política de los Estados Unidos Mexicanos. En estos casos, no procederá la negativa ficta a que se refiere el primer párrafo de (sic) artículo 60 de este Código.
+Las autoridades fiscales no resolverán las consultas efectuadas por los particulares cuando las mismas versen sobre la interpretación o aplicación directa de la Constitución Política de los Estados Unidos Mexicanos. En estos casos, no procederá la negativa ficta a que se refiere el primer párrafo de artículo 60 de este Código.
 
 IX. Promover la colaboración de los organismos empresariales y profesionales, para el estudio de los problemas de carácter general que aquejan a los contribuyentes en el cumplimiento de sus obligaciones fiscales y buscar la solución de los mismos.
 
-Para este fin, se creará un Comité de Contribuyentes que tendrá a su cargo plantear dichos problemas y formular sugerencias en materia fiscal, el cual estará integrado por el Secretario de Finanzas, el Director (sic) la Unidad Jurídica Fiscal, el Director de Ingresos y el Director de Auditoria Fiscal, un representante de cada uno de los municipios del Estado, un representante de cada una de las Cámaras Comerciales, Industriales y de Servicios del Estado debidamente constituidas, por un representante del (sic) Colegios de Contadores Públicos de Baja California Sur, A. C., por un representante del Colegio de Abogados, A. C., y por un representante de la Asociación de Abogados Litigantes, A. C., cada uno de ellos tendrá un suplente. El ejecutivo del Estado convocará a dichos integrantes a una primera reunión para sentar las bases de dicha creación en términos de organización y operatividad de dicho Comité, así como establecer la periodicidad de las sesiones, quórum para la celebración de las mismas y demás aspectos de funcionamiento del Comité, que el Gobierno del Estado y los municipios consideren pertinentes, para la consecución de los fines establecidos por este Código
+Para este fin, se creará un Comité de Contribuyentes que tendrá a su cargo plantear dichos problemas y formular sugerencias en materia fiscal, el cual estará integrado por el Secretario de Finanzas, el Director la Unidad Jurídica Fiscal, el Director de Ingresos y el Director de Auditoria Fiscal, un representante de cada uno de los municipios del Estado, un representante de cada una de las Cámaras Comerciales, Industriales y de Servicios del Estado debidamente constituidas, por un representante del Colegios de Contadores Públicos de Baja California Sur, A. C., por un representante del Colegio de Abogados, A. C., y por un representante de la Asociación de Abogados Litigantes, A.C., cada uno de ellos tendrá un suplente. El ejecutivo del Estado convocara a dichos integrantes a una primera reunión para sentar las bases de dicha creación en términos de organización y operatividad de dicho Comité, así como establecer la periodicidad de las sesiones, quórum para la celebración de las mismas y demás aspectos de funcionamiento del Comité, que el Gobierno del Estado y los municipios consideren pertinentes, para la consecución de los fines establecidos por este Código
 
 Los representantes de todas las cámaras y colegios profesionales, serán nombrados por los propios organismos.
 
@@ -1102,8 +1036,6 @@ Los actos administrativos que se deban notificar, deberán tener por lo menos lo
 
 I. Constar por escrito en documento impreso o digital.
 
-*REFORMADO, B.O. 20 DE DICIEMBRE DE 2024*
-
 Tratándose de actos administrativos que consten en documentos digitales y deban ser notificados personalmente o por medio de buzón tributario deberán transmitirse codificados a los destinatarios;
 
 II. Señalar la autoridad que lo emite;
@@ -1112,25 +1044,15 @@ III. Estar fundado y motivado y expresar la resolución, objeto o propósito de 
 
 IV. Ostentar la firma del funcionario competente y el nombre o nombres de las personas físicas o morales a las que vaya dirigido y su domicilio fiscal o aquel que hubieren designado para oír y recibir notificaciones. Cuando se ignore el nombre o domicilio de la persona a la que va dirigido, se señalarán los datos suficientes que permitan su identificación;
 
-*REFORMADO, B.O. 20 DE DICIEMBRE DE 2024*
-
 En caso de resoluciones administrativas que consten en documentos impresos, el funcionario competente podrá expresar su voluntad para emitir la resolución plasmando en el documento impreso un sello expresado en caracteres generado mediante el uso de su firma electrónica avanzada y amparada por un certificado vigente a la fecha de la resolución.
 
 Si se trata de resoluciones administrativas que determinen la responsabilidad solidaria, se señalará además la causa legal de la responsabilidad.
 
-*ADICIONADO, B.O. 20 DE DICIEMBRE DE 2024*
-
 Para dichos efectos, la impresión de caracteres consistente en el sello resultado del acto de firmar con la firma electrónica avanzada amparada por un certificado vigente a la fecha de la resolución, que se encuentre contenida en el documento impreso, producirá los mismos efectos que las leyes otorgan a los documentos con firma autógrafa, teniendo el mismo valor probatorio.
-
-*ADICIONADO, B.O. 20 DE DICIEMBRE DE 2024*
 
 La integridad y autoría del documento que contenga el sello resultado de la firma electrónica avanzada y amparada por un certificado vigente a la fecha de la resolución, podrá ser comprobada a través de los medios que la Secretaría de Finanzas y Administración o en su caso, las Tesorerías Municipales establezcan.
 
-*ADICIONADO, B.O. 20 DE DICIEMBRE DE 2024*
-
 Si se trata de resoluciones administrativas que determinen la responsabilidad solidaria, se señalará además la causa legal de la responsabilidad.
-
-*ADICIONADO, B.O. 20 DE DICIEMBRE DE 2024*
 
 Las autoridades fiscales podrán utilizar su firma electrónica avanzada en cualquier documento que emitan en ejercicio de sus atribuciones, además de las resoluciones administrativas que se deban notificar, o en su caso, de manera personal, dependiendo las circunstancias particulares, siendo aplicable para tal efecto lo dispuesto en los párrafos segundo a quinto del presente artículo.
 
@@ -1184,13 +1106,11 @@ Las autoridades fiscales, a fin de comprobar que los contribuyentes, responsable
 
 I. Rectificar los errores aritméticos, omisiones u otros que aparezcan en las declaraciones, solicitudes o avisos, para lo cual las autoridades fiscales podrán requerir al contribuyente la presentación de la documentación que proceda, para la rectificación del error u omisión de que se trate;
 
-*REFORMADA, B.O. 20 DE DICIEMBRE DE 2024*
-
 II. Requerir a los contribuyentes, responsables solidarios o terceros con ellos relacionados, para que exhiban en su domicilio fiscal, establecimientos, o en las oficinas de las propias autoridades o dentro del buzón tributario, dependiendo de la forma en que se efectuó el requerimiento, su contabilidad para efectos de su revisión, así como proporcionar los datos, documentos o informes que les requieran;
 
 III. Practicar visitas domiciliarias a los contribuyentes, los responsables solidarios o terceros relacionados con ellos, revisar su contabilidad, bienes, mercancías, y asegurarlos previo inventario que al efecto se formule;
 
-III. (sic) Revisar los dictámenes presentados por los Contadores Públicos, sobre los estados financieros de los contribuyentes y su relación con el cumplimiento de leyes y disposiciones fiscales;
+III. Revisar los dictámenes presentados por los Contadores Públicos, sobre los estados financieros de los contribuyentes y su relación con el cumplimiento de leyes y disposiciones fiscales;
 
 V. Practicar u ordenar se practique avalúo o verificación física tanto de lugares, como de toda clase de bienes, incluso durante su transporte.
 
@@ -1203,8 +1123,6 @@ VII. Allegarse las pruebas necesarias para formular la denuncia, querella o decl
 VIII. Ejecutar los convenios de colaboración administrativa que el Estado celebre con la Federación, y en su caso con los Municipios;
 
 IX. Practicar visitas domiciliarias a los contribuyentes, a fin de verificar el cumplimiento de las obligaciones fiscales en materia de expedición de comprobantes fiscales y de presentación de solicitudes o avisos en materia del registro estatal o municipal de contribuyentes, de conformidad con el procedimiento previsto en el artículo 79 de este Código.
-
-*ADICIONADA, B.O. 20 DE DICIEMBRE DE 2024*
 
 X. Practicar revisiones electrónicas a los contribuyentes, responsables solidarios o terceros con ellos relacionados, basándose en el análisis de la información y documentación que obre en poder de la autoridad, sobre uno o más rubros o conceptos específicos de una o varias contribuciones.
 
@@ -1308,13 +1226,7 @@ VII. Las actas parciales se entenderá que forman parte integrante del acta fina
 
 ###### Artículo 75.
 
-*REFORMADO PRIMER PÁRRAFO, B.O. 6 DE JUNIO DE 2011*
-
 Las autoridades fiscales deberán concluir la visita que se desarrolle en el domicilio fiscal o establecimientos de los contribuyentes, así como la revisión de la contabilidad de los mismos que se lleve a cabo en las oficinas de las autoridades, dentro de un plazo máximo de doce meses, contados a partir de que se notifique a los contribuyentes el inicio de las facultades de comprobación.
-
-*DEROGADO SEGUNDO PÁRRAFO, B.O. 6 DE JUNIO DE 2011*
-
-*REFORMADO, B.O. 6 DE JUNIO DE 2011*
 
 El plazo para concluir las visitas domiciliarias o las revisiones de gabinete a que se refiere el primer párrafo de este artículo se suspenderán en los casos de:
 
@@ -1328,13 +1240,11 @@ IV. Si durante el plazo para concluir la visita domiciliaria o la revisión de l
 
 En los casos señalados en las fracciones anteriores el plazo a que se refiere este artículo estará a lo siguiente:
 
-a). Se contarán los días naturales que debieron de transcurrir desde el inicio de la facultad de comprobación o en su caso del inicio de la primera prorroga y hasta que las mismas debieron terminar en caso de no haberse suspendido el plazo.
+a) Se contarán los días naturales que debieron de transcurrir desde el inicio de la facultad de comprobación o en su caso del inicio de la primera prorroga y hasta que las mismas debieron terminar en caso de no haberse suspendido el plazo.
 
-b). Se contarán los días naturales que transcurrieron desde el inicio de la facultad de comprobación o en su caso del inicio de la primera prorroga hasta la fecha en que se dio cualquiera de los supuestos que establecen las fracciones de este articulo.
+b) Se contarán los días naturales que transcurrieron desde el inicio de la facultad de comprobación o en su caso del inicio de la primera prorroga hasta la fecha en que se dio cualquiera de los supuestos que establecen las fracciones de este artículo.
 
 c) Se tomarán los días naturales que resulten en términos del inciso a) y se descontarán los señalados en el inciso b), el resultado serán los días naturales con que cuenta la autoridad para concluir sus facultades de comprobación o en su caso para emitir la prorroga correspondiente, los cuales comenzarán a correr a partir del momento en que el plazo se reanude de acuerdo con las fracciones anteriores.
-
-*REFORMADO, B.O. 6 DE JUNIO DE 2011*
 
 Cuando las autoridades no concluyan la visita o la revisión de la contabilidad dentro de las oficinas de la autoridad levantando el acta final de visita, notificando el oficio de observaciones, o en su caso, el de conclusión de la revisión dentro del plazo mencionado, ésta se entenderá concluida en esa fecha, quedando sin efectos la orden y las actuaciones que de ella se derivaron durante dicha visita o revisión.
 
@@ -1345,8 +1255,6 @@ Las autoridades fiscales deberán concluir anticipadamente las visitas en los do
 En el caso de conclusión anticipada a que se refiere el párrafo anterior se deberá levantar acta en la que se señale la razón de tal hecho, quedando a salvo las facultades de comprobación de las autoridades fiscales.
 
 ###### Artículo 77.
-
-*REFORMADO PRIMER PÁRRAFO, B.O. 6 DE JUNIO DE 2011*
 
 Las actas de visita domiciliaria que se deban levantar, deberán contener por lo menos los siguientes requisitos:
 
@@ -1368,9 +1276,9 @@ VIII. La designación de dos testigos, sus nombres e identificaciones;
 
 IX. El acta deberá contener además:
 
-a). - Generalidades del contribuyente respecto de su situación fiscal del o de los ejercicios materia de la revisión;
+a).- Generalidades del contribuyente respecto de su situación fiscal del o de los ejercicios materia de la revisión;
 
-b). - Descripción de los hechos observados y realizados durante el cumplimiento del mandato en forma circunstanciada, así como las declaraciones en su caso;
+b).- Descripción de los hechos observados y realizados durante el cumplimiento del mandato en forma circunstanciada, así como las declaraciones en su caso;
 
 X. Si por cualquier causa alguno o algunos de los que intervinieron se negaran a firmar o se ausentaran en el momento de la diligencia, se hará constar en la propia acta este hecho;
 
@@ -1382,8 +1290,6 @@ XII. Al final contener las firmas y nombres de las personas que intervinieron en
 
 Cuando las autoridades soliciten de los contribuyentes, responsables solidarios o terceros, informes, datos o documentos o pidan la presentación de la contabilidad o parte de ella, para el ejercicio de sus facultades de comprobación, fuera de una visita domiciliaria, se estará a lo siguiente:
 
-*REFORMADA, B.O. 20 DE DICIEMBRE DE 2024*
-
 I. La solicitud se notificará al contribuyente de conformidad con lo establecido en el artículo 165 del presente ordenamiento;
 
 II. En la solicitud se indicará el lugar y el plazo en el cual se debe proporcionar los informes o documentos;
@@ -1394,25 +1300,17 @@ IV. Como consecuencia de la revisión de los informes, datos, documentos o conta
 
 V. Cuando no hubiera observaciones, la autoridad fiscalizadora comunicará al contribuyente, mediante oficio, la conclusión de la revisión de los documentos presentados;
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], B.O. 20 DE DICIEMBRE DE 2024*
-
 VI. El oficio de observaciones a que se refiere la fracción IV de este artículo se notificará por buzón tributario, o bien, cumpliendo con lo señalado en la fracción I de este artículo y en el lugar especificado en esta última fracción citada. El contribuyente o el responsable solidario, contará con un plazo de quince días, contados a partir del día siguiente al que surta efectos la notificación del oficio de observaciones, para presentar los documentos, libros o registros que desvirtúen los hechos u omisiones asentados en el mismo, así como para optar por corregir su situación fiscal. Cuando se trate de más de un ejercicio revisado, se ampliará el plazo por diez días más, siempre que el contribuyente presente aviso dentro del plazo inicial de 15 días.
 
 Se tendrán por consentidos los hechos u omisiones consignados en el oficio de observaciones, si en el plazo probatorio el contribuyente no presenta documentación comprobatoria que los desvirtúe.
 
-*REFORMADO, B.O. 6 DE JUNIO DE 2011*
+El plazo que se señala en el primero y segundo párrafos de esta fracción es independiente del que se establece en el artículo 75 de esta Código.
 
-El plazo que se señala en el primero y segundo párrafos de esta fracción es independiente del que se establece en el Artículo 75 de esta (sic) Código.
-
-*REFORMADA, B.O. 6 DE JUNIO DE 2011*
-
-VII. Dentro del plazo para desvirtuar los hechos u omisiones asentados en el oficio de observaciones a que se refiere la fracción VI de este Artículo, el contribuyente podrá optar por corregir su situación fiscal en las distintas contribuciones objeto de la revisión, mediante la presentación de la forma de corrección de su situación fiscal, de la que proporcionará copia a la autoridad revisora;
+VII. Dentro del plazo para desvirtuar los hechos u omisiones asentados en el oficio de observaciones a que se refiere la fracción VI de este Artículo, el contribuyente podrá optar por corregir su situación fiscal en las distintas contribuciones objeto de la revisión, mediante la presentación de la forma de corrección de su situación fiscal, de la que proporcionará copia a la autoridad revisora.
 
 VIII. Cuando el contribuyente no corrija totalmente su situación fiscal conforme al oficio de observaciones o no desvirtúe los hechos u omisiones consignados en dicho oficio, la autoridad fiscal emitirá y notificará al contribuyente auditado la resolución que determine las contribuciones omitidas y su situación fiscal.
 
 La resolución que determine las contribuciones omitidas, se notificará al contribuyente cumpliendo con lo señalado en la fracción I de este artículo.
-
-*REFORMADO, B.O. 6 DE JUNIO DE 2011*
 
 Cuando las autoridades fiscales conozcan de terceros, hechos u omisiones que puedan entrañar incumplimiento de las obligaciones fiscales de un contribuyente o responsable solidario sujeto a las facultades de comprobación a que se refiere este artículo, le darán a conocer a éste, el resultado de aquella actuación mediante oficio de observaciones para que pueda presentar documentación a fin de desvirtuar los hechos consignados en el mismo dentro de los plazos a que se refiere la fracción VI de éste artículo.
 
@@ -1434,11 +1332,9 @@ VI. Si con motivo de la visita domiciliaria a que se refiere este artículo, las
 
 ###### Artículo 80.
 
-*REFORMADO PRIMER PÁRRAFO, B.O. 20 DE DICIEMBRE DE 2024*
-
 Las autoridades fiscales que al practicar visitas a los contribuyentes o al ejercer las facultades de comprobación a que se refiere el artículo 78 de este Código, conozcan de hechos u omisiones que entrañen incumplimiento de las disposiciones fiscales, determinarán las contribuciones omitidas mediante resolución que se notificará personalmente al contribuyente o por medio del buzón tributario, dentro de un plazo máximo de seis meses contado a partir de la fecha en que se levante el acta final de la visita o, tratándose de la revisión de la contabilidad de los contribuyentes que se efectúe en las oficinas de las autoridades fiscales, a partir de la fecha en que concluyan los plazos a que se refiere la fracción VI del artículo 78 de este Código.
 
-El plazo para emitir la resolución a que se refiere este artículo se suspenderá en los casos previstos en las fracciones I, II, III y IV del artículo 75 de este Código y se reanudaran de acuerdo a lo señalado en los incisos del numeral mencionado.
+El plazo para emitir la resolución a que se refiere este artículo se suspenderá en los casos previstos en las fracciones I, II III y IV del artículo 75 de este Código y se reanudaran de acuerdo a lo señalado en los incisos del numeral mencionado.
 
 Cuando las autoridades no emitan la resolución correspondiente dentro del plazo mencionado, quedará sin efectos la orden y las actuaciones que se derivaron durante la visita o revisión de que se trate.
 
@@ -1446,11 +1342,11 @@ Cuando las autoridades no emitan la resolución correspondiente dentro del plazo
 
 En el caso de que con motivo de sus facultades de comprobación, las autoridades fiscales soliciten datos, informes o documentos del contribuyente, responsable solidario o tercero, se estará a lo siguiente y se tendrán los siguientes plazos para su presentación:
 
-a). - Los libros y registros que formen parte de su contabilidad, solicitados en el curso de una visita, deberán presentarse de inmediato, así como los diagramas y el diseño del sistema de registro electrónico, en su caso;
+a).- Los libros y registros que formen parte de su contabilidad, solicitados en el curso de una visita, deberán presentarse de inmediato, así como los diagramas y el diseño del sistema de registro electrónico, en su caso;
 
-b). - Seis días contados a partir del siguiente a aquél en que se le notificó la solicitud respectiva, cuando los documentos sean de los que deba tener en su poder el contribuyente y se los soliciten durante el desarrollo de una visita;
+b).- Seis días contados a partir del siguiente a aquél en que se le notificó la solicitud respectiva, cuando los documentos sean de los que deba tener en su poder el contribuyente y se los soliciten durante el desarrollo de una visita;
 
-c). - 15 días contados a partir del siguiente a aquél en que se le notificó la solicitud respectiva, en los demás casos.
+c).- 15 días contados a partir del siguiente a aquél en que se le notificó la solicitud respectiva, en los demás casos.
 
 Los plazos a que se refiere este inciso, se podrán ampliar por las autoridades fiscales por 10 días más, cuando se trate de informes cuyo contenido sea difícil de proporcionar o de difícil obtención.
 
@@ -1507,8 +1403,6 @@ I. Seis días, tratándose de papeles de trabajo elaborados con motivo del dicta
 II. Quince días, tratándose de otra documentación o información relacionada con el dictamen que este en poder del contribuyente.
 
 ###### Artículo 85 A.
-
-*ADICIONADO, B.O. 20 DE DICIEMBRE DE 2024*
 
 Para los efectos de lo dispuesto en el artículo 69, fracción X de este Código, las revisiones electrónicas se realizarán conforme a lo siguiente:
 
@@ -1634,8 +1528,6 @@ Las contribuciones omitidas que las autoridades fiscales determinen como consecu
 
 ###### Artículo 95.
 
-*REFORMADO, B.O. 30 DE JUNIO DE 2014*
-
 Las autoridades fiscales, a petición de los contribuyentes, podrán autorizar el pago a plazos, ya sea diferido o en parcialidades, de las contribuciones omitidas y de sus accesorios sin que dicho plazo exceda de doce meses para pago diferido y de treinta y seis meses para pago en parcialidades, siempre y cuando los contribuyentes:
 
 I. Presenten el formato que para tales efectos establezca la Secretaría de Finanzas del Gobierno del Estado de Baja California Sur.
@@ -1653,8 +1545,6 @@ c) Los accesorios distintos de las multas que tenga a su cargo el contribuyente 
 La actualización que corresponda al periodo mencionado se efectuará conforme a lo previsto por el Artículo 25 de este Código.
 
 ###### Artículo 96.
-
-*REFORMADO, B.O. 30 DE JUNIO DE 2014*
 
 Para los efectos de la autorización a que se refiere el Artículo anterior se estará a lo siguiente:
 
@@ -1686,7 +1576,7 @@ d) Tratándose del pago diferido, se venza el plazo para realizar el pago y ést
 
 En los supuestos señalados en los incisos anteriores las autoridades fiscales requerirán y harán exigible el saldo mediante el procedimiento administrativo de ejecución.
 
-El saldo no cubierto en el pago a plazos se actualizará y causará recargos, de conformidad con lo establecido en los Artículo (sic) 25 y 38 de este Código, desde la fecha en que se haya efectuado el último pago conforme a la autorización respectiva.
+El saldo no cubierto en el pago a plazos se actualizará y causará recargos, de conformidad con lo establecido en los Artículo 25 y 38 de este Código, desde la fecha en que se haya efectuado el último pago conforme a la autorización respectiva.
 
 V. Los pagos efectuados durante la vigencia de la autorización se deberán aplicar al periodo más antiguo, en el siguiente orden:
 
@@ -1720,7 +1610,7 @@ Durante el periodo que el contribuyente se encuentre pagando a plazos en los té
 
 ###### Artículo 97.
 
-(DEROGADO, B.O. 30 DE JUNIO DE 2014)
+Se deroga.
 
 ###### Artículo 98.
 
@@ -1758,7 +1648,7 @@ Para los efectos señalados, las autoridades fiscales municipales, como integran
 
 ### Título IV · De las infracciones y delitos fiscales
 
-#### Capítulo primero · De las infracciones
+#### Capitulo primero · De las infracciones
 
 ###### Artículo 102.
 
@@ -1818,21 +1708,21 @@ I. Se considerará como agravante el hecho de que el infractor sea reincidente.
 
 Se da la reincidencia cuando:
 
-a). - Tratándose de infracciones que tengan como consecuencia la omisión en el pago de contribuciones, incluyendo las retenidas o recaudadas, la segunda o posteriores veces que se sancione al infractor por la comisión de una infracción que tenga esa consecuencia;
+a).- Tratándose de infracciones que tengan como consecuencia la omisión en el pago de contribuciones, incluyendo las retenidas o recaudadas, la segunda o posteriores veces que se sancione al infractor por la comisión de una infracción que tenga esa consecuencia;
 
-b). - Tratándose de infracciones que no impliquen omisión en el pago de contribuciones, la segunda o posteriores veces que se sancione al infractor por la comisión de una infracción establecida en el mismo artículo de este Código.
+b).- Tratándose de infracciones que no impliquen omisión en el pago de contribuciones, la segunda o posteriores veces que se sancione al infractor por la comisión de una infracción establecida en el mismo artículo de este Código.
 
 Para determinar la reincidencia, se considerarán únicamente las infracciones cometidas dentro de los últimos cinco años.
 
 II. También será agravante en la comisión de una infracción, cuando se dé cualquiera de los siguientes supuestos:
 
-a). - Que se haga uso de documentos falsos o en los que se hagan constar operaciones inexistentes, así como cualquier acción tendiente a evadir al fisco estatal o municipal;
+a).- Que se haga uso de documentos falsos o en los que se hagan constar operaciones inexistentes, así como cualquier acción tendiente a evadir al fisco estatal o municipal;
 
-b). - Que se lleven dos o más sistemas de contabilidad con distinto contenido;
+b).- Que se lleven dos o más sistemas de contabilidad con distinto contenido;
 
-c). - Que se destruya, ordene o permita la destrucción total o parcial de la contabilidad;
+c).- Que se destruya, ordene o permita la destrucción total o parcial de la contabilidad;
 
-d). - Que se microfilmen o graben en discos ópticos o en cualquier otro medio, documentos para efectos fiscales sin cumplir con los requisitos que establecen las disposiciones relativas.
+d).- Que se microfilmen o graben en discos ópticos o en cualquier otro medio, documentos para efectos fiscales sin cumplir con los requisitos que establecen las disposiciones relativas.
 
 III. Se considera también agravante, la omisión en el entero de contribuciones que se hayan retenido o recaudado de los contribuyentes;
 
@@ -1860,19 +1750,19 @@ También se aplicarán las multas a que se refiere este precepto, cuando las inf
 
 ###### Artículo 109.
 
-En los casos a que se refiere el artículo 108 de este Código, las multas se aumentarán o disminuirán conforme a las siguientes reglas:
+En los casos a que se refiere el artículo 108 de este Código, las multas se aumentarán o disminuirán conforme a las siguientes reglas
 
-I. Se aumentarán;
+I. Se aumentarán:
 
-a). - En un 20% a un 30% del monto de las contribuciones omitidas o del beneficio indebido, cada vez que el infractor haya reincidido o cuando se trate del agravante señalado en la fracción IV del artículo 107 de este Código;
+a).- En un 20% a un 30% del monto de las contribuciones omitidas o del beneficio indebido, cada vez que el infractor haya reincidido o cuando se trate del agravante señalado en la fracción IV del artículo 107 de este Código;
 
-b). - En un 50% a un 70% del importe de las contribuciones retenidas o recaudadas y no enteradas, cuando se incurra en la agravante a que se refiere la fracción II del artículo 107 de este Código;
+b).- En un 50% a un 70% del importe de las contribuciones retenidas o recaudadas y no enteradas, cuando se incurra en la agravante a que se refiere la fracción II del artículo 107 de este Código;
 
-c). - En un 60% a un 90 % del monto de las contribuciones omitidas o del beneficio indebido, cuando en la comisión de la infracción, se dé alguno de los agravantes señalados en la fracción III del artículo 107 de este Código, así como en los casos en que se omita el entero de las contribuciones provenientes de retención o recaudación.
+c).- En un 60% a un 90 % del monto de las contribuciones omitidas o del beneficio indebido, cuando en la comisión de la infracción, se dé alguno de los agravantes señalados en la fracción III del artículo 107 de este Código, así como en los casos en que se omita el entero de las contribuciones provenientes de retención o recaudación.
 
 Tratándose de los casos comprendidos en las fracciones I y II del artículo anterior, el aumento de las multas a que se refiere esta fracción, se determinará por la autoridad correspondiente, aún después de que el infractor hubiera pagado las multas en los términos del artículo precedente.
 
-II. Se disminuirán;
+II. Se disminuirán:
 
 En un 20 % del monto de las contribuciones omitidas siempre que el infractor pague las mismas con sus accesorios, dentro de los 30 días hábiles siguientes a la fecha en que surta efectos la notificación de la resolución respectiva. A juicio de las autoridades fiscales, para la aplicación de esta reducción, no se requerirá modificar la resolución que impuso la multa.
 
@@ -1904,17 +1794,11 @@ VIII. No verificar que la clave del registro estatal o municipal de contribuyent
 
 A quien cometa las infracciones relacionadas con el Registro Estatal o Municipal de Contribuyentes a que se refiere el artículo 111 de este Código se impondrán las siguientes multas:
 
-*REFORMADA, B.O. 31 DE OCTUBRE DE 2016*
-
 I. De 8 a 20 veces el valor diario de la Unidad de Medida y Actualización a las comprendidas en las fracciones I, II, III, V y VI;
-
-*REFORMADA, B.O. 31 DE OCTUBRE DE 2016*
 
 II. Para la señalada en la fracción IV, de 2 a 20 veces el valor diario de la Unidad de Medida y Actualización;
 
-*REFORMADA, B.O. 31 DE OCTUBRE DE 2016*
-
-III. De 8 a 10 veces el valor diario de la Unidad de Medida y Actualización tratándose de la omisión y citación a que se refiere las fracciones VII y VII (sic);
+III. De 8 a 10 veces el valor diario de la Unidad de Medida y Actualización tratándose de la omisión y citación a que se refiere las fracciones VII y VII;
 
 ###### Artículo 113.
 
@@ -1936,41 +1820,23 @@ A quien cometa las infracciones relacionadas con la obligación de presentar dec
 
 I. Para la señalada en la fracción I:
 
-*REFORMADO, B.O. 31 DE OCTUBRE DE 2016*
+a).- De 5 a 10 veces el valor diario de la Unidad de Medida y Actualización, tratándose de declaraciones, por cada una de las obligaciones no declaradas. Si dentro de los 6 meses siguientes a la fecha en que se presentó la declaración por la cual se impuso la multa, el contribuyente presenta declaración complementaria de aquella, declarando contribuciones adicionales, sobre la misma se le aplicará también la multa a que se refiere este inciso;
 
-a). - De 5 a 10 veces el valor diario de la Unidad de Medida y Actualización, tratándose de declaraciones, por cada una de las obligaciones no declaradas. Si dentro de los 6 meses siguientes a la fecha en que se presentó la declaración por la cual se impuso la multa, el contribuyente presenta declaración complementaria de aquella, declarando contribuciones adicionales, sobre la misma se le aplicará también la multa a que se refiere este inciso;
+b).- De 3 a 15 veces el valor diario de la Unidad de Medida y Actualización, por cada obligación a que esté afecto, al presentar una declaración, solicitud, aviso o constancia, fuera del plazo señalado en el requerimiento o por su incumplimiento.
 
-*REFORMADO, B.O. 31 DE OCTUBRE DE 2016*
-
-b). - De 3 a 15 veces el valor diario de la Unidad de Medida y Actualización, por cada obligación a que esté afecto, al presentar una declaración, solicitud, aviso o constancia, fuera del plazo señalado en el requerimiento o por su incumplimiento.
-
-*REFORMADO, B.O. 31 DE OCTUBRE DE 2016*
-
-c). - De 3 a 5 veces el valor diario de la Unidad de Medida y Actualización en los demás documentos;
+c).- De 3 a 5 veces el valor diario de la Unidad de Medida y Actualización en los demás documentos;
 
 II. Respecto de la señalada en la fracción II:
 
-*REFORMADO, B.O. 31 DE OCTUBRE DE 2016*
+a).- De 2 a 5 veces el valor diario de la Unidad de Medida y Actualización por no señalar el nombre o ponerlo equivocadamente;
 
-a). - De 2 a 5 veces el valor diario de la Unidad de Medida y Actualización por no señalar el nombre o ponerlo equivocadamente;
+b).- De 1 a 3 veces el valor diario de la Unidad de Medida y Actualización por no señalar el domicilio o ponerlo equivocadamente;
 
-*REFORMADO, B.O. 31 DE OCTUBRE DE 2016*
+c).- De 1 a 2 veces el valor diario de la Unidad de Medida y Actualización por cada dato no asentado o asentado incorrectamente. Siempre que se omita la presentación de anexos, se calculará la multa en los términos del este inciso, por cada dato que contenga el anexo presentado;
 
-b). - De 1 a 3 veces el valor diario de la Unidad de Medida y Actualización por no señalar el domicilio o ponerlo equivocadamente;
-
-*REFORMADO, B.O. 31 DE OCTUBRE DE 2016*
-
-c). - De 1 a 2 veces el valor diario de la Unidad de Medida y Actualización por cada dato no asentado o asentado incorrectamente. Siempre que se omita la presentación de anexos, se calculará la multa en los términos del (sic) este inciso, por cada dato que contenga el anexo presentado;
-
-*REFORMADO, B.O. 31 DE OCTUBRE DE 2016*
-
-d). - De 1 a 3 veces el valor diario de la Unidad de Medida y Actualización en los demás casos.
-
-*REFORMADA, B.O. 31 DE OCTUBRE DE 2016*
+d).- De 1 a 3 veces el valor diario de la Unidad de Medida y Actualización en los demás casos.
 
 III. Tratándose de la señalada en la fracción III, de 10 a 50 veces el valor diario de la Unidad de Medida y Actualización además de la contribución omitida;
-
-*REFORMADA, B.O. 31 DE OCTUBRE DE 2016*
 
 IV. Para las señaladas en la fracción IV y V la multa será de 3 a 9 veces el valor diario de la Unidad de Medida y Actualización.
 
@@ -2000,19 +1866,11 @@ IX. No presentar el dictamen dentro del término previsto por las leyes fiscales
 
 A quien cometa las infracciones relacionadas con las obligaciones de llevar contabilidad a que se refiere el artículo 115 de este Código se impondrán las siguientes sanciones:
 
-*REFORMADA, B.O. 31 DE OCTUBRE DE 2016*
-
 I. De 10 a 45 veces el valor diario de la Unidad de Medida y Actualización a la comprendida en la fracción I y VIII;
-
-*REFORMADA, B.O. 31 DE OCTUBRE DE 2016*
 
 II. De 5 a 25 veces el valor diario de la Unidad de Medida y Actualización a las establecidas en las fracciones II, III, IV y VI;
 
-*REFORMADA, B.O. 31 DE OCTUBRE DE 2016*
-
 III. De 10 a 30 veces el valor diario de la Unidad de Medida y Actualización a la comprendida en la fracción V;
-
-*REFORMADA, B.O. 31 DE OCTUBRE DE 2016*
 
 IV. De 10 a 40 veces el valor diario de la Unidad de Medida y Actualización a la señalada en la fracción VII y IX.
 
@@ -2032,23 +1890,15 @@ IV. No proporcionar los datos e informes sobre las erogaciones efectuadas por co
 
 A quien cometa las infracciones relacionadas con el ejercicio de las facultades de comprobación a que se refiere el artículo 117 de este Código, se impondrán las siguientes multas:
 
-*REFORMADA, B.O. 31 DE OCTUBRE DE 2016*
-
 I. De 40 a 140 veces el valor diario de la Unidad de Medida y Actualización para las comprendidas en las fracciones I, III y IV;
-
-*REFORMADA, B.O. 31 DE OCTUBRE DE 2016*
 
 II. De 50 a 200 veces el valor diario de la Unidad de Medida y Actualización a la establecida en la fracción II;
 
 ###### Artículo 118 A.
 
-*ADICIONADO, B.O. 20 DE DICIEMBRE DE 2024*
-
 Se considera infracción en la que pueden incurrir los contribuyentes conforme lo previsto en el artículo 32-A de este Código, el no habilitar el buzón tributario, no registrar o no mantener actualizados los medios de contacto conforme lo previsto en el mismo.
 
 ###### Artículo 118 B.
-
-*ADICIONADO, B.O. 20 DE DICIEMBRE DE 2024*
 
 A quien cometa la infracción relacionada con la no habilitación del buzón tributario, el no registro o actualización de los medios de contacto conforme a lo previsto en el artículo 118-A, se impondrá una multa de 50 a 200 veces el valor diario de la unidad de medida y actualización.
 
@@ -2080,11 +1930,7 @@ VI. Revelar a terceros, la información que las instituciones que componen el si
 
 A quien cometa las infracciones a las disposiciones fiscales a que se refiere el artículo 121 de este Código, se impondrán las siguientes multas:
 
-*REFORMADA, B.O. 31 DE OCTUBRE DE 2016*
-
 I. De 10 a 100 veces el valor diario de la Unidad de Medida y Actualización a la comprendida en la fracción I, V, y VI;
-
-*REFORMADA, B.O. 31 DE OCTUBRE DE 2016*
 
 II. De 50 a 200 veces el valor diario de la Unidad de Medida y Actualización, a las comprendidas en las fracciones II, III y IV.
 
@@ -2094,23 +1940,17 @@ Son infracciones cuya responsabilidad recae sobre terceros, las siguientes:
 
 I. Asesorar o aconsejar a los contribuyentes para omitir el pago de una contribución; colaborar a la alteración, inscripción de cuentas, asientos o datos falsos en la contabilidad o en los documentos que se expidan;
 
-II. Ser cómplice en cualquier forma, en la comisión de infracciones fiscales previstas por la ley.
+II. Ser cómplice en cualquier forma, en la comisión de infracciones fiscales previstas por la ley;
 
 ###### Artículo 124.
 
 A quien cometa las infracciones señaladas en el artículo 123 de este Código, se impondrán las siguientes multas:
 
-*REFORMADA, B.O. 31 DE OCTUBRE DE 2016*
-
 I. De 10 a 100 veces el valor diario de la Unidad de Medida y Actualización a la comprendida en la fracción I;
-
-*REFORMADA, B.O. 31 DE OCTUBRE DE 2016*
 
 II. De 10 a 70 veces el valor diario de la Unidad de Medida y Actualización a la establecida en la fracción II.
 
 ###### Artículo 125.
-
-*REFORMADO, B.O. 31 DE OCTUBRE DE 2016*
 
 La infracción en cualquier forma a las leyes fiscales, diversa a las previstas en este Capítulo, se sancionará con multa de 3 a 30 veces el valor diario de la Unidad de Medida y Actualización.
 
@@ -2124,7 +1964,7 @@ No se incurrirá en la infracción a que se refiere el párrafo anterior, cuando
 
 Al contador público que cometa las infracciones a que se refiere el artículo 126 de este Código, se le aplicará una multa del 10% al 20% de las contribuciones omitidas a que se refiere el citado precepto, sin que dicha multa exceda del doble de los honorarios cobrados por la elaboración del dictamen.
 
-#### Capítulo segundo · De los delitos fiscales
+#### Capitulo segundo · De los delitos fiscales
 
 ###### Artículo 128.
 
@@ -2164,9 +2004,7 @@ IV. Induzcan dolosamente a otro a cometerlo;
 
 V. Ayuden dolosamente a otro para su comisión;
 
-VI. Auxilien a otro después de su ejecución cumpliendo una promesa
-
-Anterior.
+VI. Auxilien a otro después de su ejecución cumpliendo una promesa Anterior.
 
 ###### Artículo 132.
 
@@ -2186,9 +2024,9 @@ Si un servidor público estatal o municipal comete o en cualquier forma particip
 
 La tentativa de los delitos previstos en este Código es punible, cuando un hecho se traduce en un principio de su ejecución en la realización total de los actos que debieran producirlo, si la interrupción de éstos o la no producción del resultado se debe a causas ajenas a la voluntad del agente.
 
-La tentativa se sancionará con prisión de hasta las dos terceras partes que la que corresponda por el delito de que trate, si éste se hubiese consumado.
+La tentativa se sancionará con prisión de hasta las dos terceras partes que la que corresponda por el delito de que trate, si éste se hubiese consumado
 
-Si el autor desistiera de la ejecución o impidiere la consumación del delito, no se impondrá sanción alguna, a no ser que los actos ejecutados constituyan por sí mismo delito.
+Si el autor desistiera de a ejecución o impidiere la consumación del delito, no se impondrá sanción alguna, a no ser que los actos ejecutados constituyan por sí mismo delito.
 
 ###### Artículo 135.
 
@@ -2208,8 +2046,6 @@ Para que proceda la condena condicional, la sustitución y conmutación de sanci
 
 Comete el delito de defraudación fiscal quien con uso de engaños o aprovechamiento de errores, omita total o parcialmente el pago de alguna contribución u obtenga un beneficio indebido con perjuicio del fisco estatal o municipal.
 
-*REFORMADO, B.O. 31 DE OCTUBRE DE 2016*
-
 El delito de defraudación fiscal se sancionará con prisión de 3 meses a 6 años, si el monto de lo defraudado sin incluir actualización y accesorios legales, no excede de 300 veces el valor diario de la Unidad de Medida y Actualización; cuando exceda, la pena será de 3 a 9 años de prisión.
 
 Cuando no se pueda determinar la cuantía de lo que se defraudó, la pena será de 3 meses a 6 años de prisión.
@@ -2226,7 +2062,7 @@ I. Consigne en las declaraciones que presente para efectos fiscales, ingresos o 
 
 II. Omita enterar a las autoridades fiscales, dentro del plazo que la ley establezca, las cantidades que por concepto de contribuciones hubiere recaudado;
 
-III. Realice 2 o más actos relacionados entre ellos con el único propósito de obtener un beneficio indebido con perjuicio del Fisco Estatal o municipal;
+III. Realice 2 o mas actos relacionados entre ellos con el único propósito de obtener un beneficio indebido con perjuicio del Fisco Estatal o municipal;
 
 IV. Sea responsable por omitir presentar, por más de 6 meses, una declaración que establezcan las disposiciones fiscales, dejando de pagar la contribución correspondiente.
 
@@ -2248,8 +2084,6 @@ VI. Al que proporcione o presente informes falsos al Registro Estatal o Municipa
 
 VII. Omita manifestar actividades por las que deba pagar contribuciones.
 
-*ADICIONADA, B.O. 20 DE DICIEMBRE DE 2024*
-
 VIII. Modifique, destruya o provoque la pérdida de la información que contenga el buzón tributario con el objeto de obtener indebidamente un beneficio propio o para terceras personas en perjuicio del fisco Estatal, o bien, ingrese de manera no autorizada a dicho buzón, a fin de obtener información de terceros.
 
 No se formulará querella si, quien encontrándose en los supuestos anteriores, subsana la omisión o informa del hecho a la autoridad fiscal antes de que ésta lo descubra o medie requerimiento, orden de visita, o cualquier otra gestión notificada por la misma, tendiente a la comprobación del cumplimiento de las disposiciones fiscales, o si el contribuyente conserva otros establecimientos en los lugares manifestados al Registro Estatal o Municipal de Contribuyentes en el caso de la fracción V de este artículo.
@@ -2265,8 +2099,6 @@ II. Registre sus operaciones contables, fiscales o sociales en 2 o mas libros o 
 III. Oculte, altere o destruya total o parcialmente los sistemas y registros contables, así como la documentación relativa a los asientos respectivos, que conforme a las leyes fiscales esté obligado a llevar.
 
 ###### Artículo 142.
-
-*REFORMADO PRIMER PÁRRAFO, B.O. 31 DE OCTUBRE DE 2016*
 
 Se impondrá sanción de 6 meses a 3 años de prisión, al depositario o interventor designado por las autoridades fiscales que, con perjuicio de Fisco Estatal o municipal, disponga para sí o para otro, el bien depositado, de sus productos o de las garantías que de cualquier crédito fiscal se hubieren constituido, si el valor de lo dispuesto no excede de 900 veces el valor diario de la Unidad de Medida y Actualización, cuando exceda, la sanción será de 3 a 6 años de prisión.
 
@@ -2294,15 +2126,13 @@ Se impondrá sanción de 6 meses a 6 años de prisión, a los servidores públic
 
 ###### Artículo 146.
 
-*REFORMADO PRIMER PÁRRAFO, B.O. 31 DE OCTUBRE DE 2016*
-
 Se impondrá sanción de 3 años a 6 años de prisión, al que se apodere de mercancías, artículos o bienes muebles que hayan sido embargados por la autoridad fiscal o ya secuestrados se encuentren bajo su guarda, si el valor de lo dispuesto no excede de 900 veces el valor diario de la Unidad de Medida y Actualización; cuando exceda, la sanción será de 3 a 9 años de prisión.
 
 La misma pena se impondrá a quien dolosamente los destruya o deteriore.
 
 ### Título V · De los procedimientos administrativos
 
-#### Capítulo primero · Capítulo primero
+#### Capitulo primero
 
 ##### Sección I · Del recurso administrativo de revocación
 
@@ -2316,21 +2146,21 @@ El recurso de revocación procederá contra:
 
 I. Las resoluciones definitivas dictadas por las autoridades fiscales que:
 
-a). - Determinen contribuciones, accesorios o aprovechamientos;
+a).- Determinen contribuciones, accesorios o aprovechamientos;
 
-b). - Nieguen la devolución de cantidades que procedan conforme a la ley;
+b).- Nieguen la devolución de cantidades que procedan conforme a la ley;
 
-c). - Cualquier resolución de carácter definitivo que cause agravio al particular en materia fiscal, salvo aquéllas a que se refieren los artículos 59, 63 y 106 de este Código.
+c).- Cualquier resolución de carácter definitivo que cause agravio al particular en materia fiscal, salvo aquéllas a que se refieren los artículos 59, 63 y 106 de este Código.
 
 II. Los actos de autoridades fiscales que:
 
-a). - Exijan el pago de créditos fiscales, cuando se alegue que éstos se han extinguido o que su monto real es inferior al exigido, siempre que el cobro en exceso sea imputable a la autoridad ejecutora o se refiera a recargos, gastos de ejecución o a la indemnización a que se refiere el artículo 38 de este Código;
+a).- Exijan el pago de créditos fiscales, cuando se alegue que éstos se han extinguido o que su monto real es inferior al exigido, siempre que el cobro en exceso sea imputable a la autoridad ejecutora o se refiera a recargos, gastos de ejecución o a la indemnización a que se refiere el artículo 38 de este Código;
 
-b). - Se dicten en el procedimiento administrativo de ejecución, cuando se alegue que éste no se ha ajustado a la ley;
+b).- Se dicten en el procedimiento administrativo de ejecución, cuando se alegue que éste no se ha ajustado a la ley;
 
-c). - Afecten el interés jurídico de terceros, en los casos a que se refiere el artículo 158 de este Código;
+c).- Afecten el interés jurídico de terceros, en los casos a que se refiere el artículo 158 de este Código;
 
-d). - Determinen el valor de los bienes embargados a que se refiere el artículo 219 este Código.
+d).- Determinen el valor de los bienes embargados a que se refiere el artículo 219 este Código.
 
 ###### Artículo 149.
 
@@ -2406,7 +2236,7 @@ Procede el sobreseimiento en los casos siguientes:
 
 I. Cuando el promovente se desista expresamente de su recurso;
 
-II. Cuando durante la tramitación del procedimiento del recurso de revocación sobrevenga alguna de las causas de improcedencia a que se refiere el artículo 153 de este Código;
+II. Cuando durante la tramitación del procedimiento del recurso de revocación sobrevenga alguna de las causas de improcedencia a que se refiere el artículo 153 de este código;
 
 III. Cuando de las constancias que obran en el expediente administrativo quede demostrado que no existe el acto o resolución impugnada;
 
@@ -2426,7 +2256,7 @@ El recurso de revocación no procederá contra actos que tengan por objeto hacer
 
 Cuando el recurso de revocación se interponga porque el procedimiento administrativo de ejecución no se ajustó a la Ley, las violaciones cometidas antes del remate podrán hacerse valer en cualquier tiempo antes de la publicación de la convocatoria en primera almoneda, salvo que se trate de actos de ejecución sobre bienes legalmente inembargables, de actos de imposible reparación material o de lo previsto por el artículo 159, casos en que el plazo para interponer el recurso se computará a partir del día siguiente al en que surta efectos la notificación del requerimiento de pago o del día siguiente al de la diligencia de embargo.
 
-Si las violaciones tuvieren lugar con posterioridad a la mencionada convocatoria o se tratare de venta de bienes fuera de subasta, el recurso se hará valer contra la resolución que finque el remate o la que autorice la venta fuera de subasta.
+Si las violaciones tuvieren lugar con posterioridad a la mencionada convocatoria o se tratare de venta de bienes fuera de subasta, el recurso se hará valer contra la resolución que finque el remate o la que autorice la venta fuera de subasta
 
 ###### Artículo 158.
 
@@ -2508,7 +2338,7 @@ En los casos en los que la resolución deje sin efectos el acto impugnado y ést
 
 a) Si tiene su causa en un vicio de forma de la resolución impugnada, ésta se puede reponer subsanando el vicio que produjo su revocación; en el caso de revocación por vicios del procedimiento, éste se puede reanudar reponiendo el acto viciado y a partir del mismo.
 
-b). En ambos casos, la autoridad demandada cuenta con un plazo perentorio de cuatro meses para reponer el procedimiento y dictar una nueva resolución definitiva, aún cuando hayan transcurrido los plazos señalados en los artículos 75 y 98 de este Código.
+En ambos casos, la autoridad demandada cuenta con un plazo perentorio de cuatro meses para reponer el procedimiento y dictar una nueva resolución definitiva, aún cuando hayan transcurrido los plazos señalados en los artículos 75 y 98 de este Código.
 
 En el caso previsto en el párrafo anterior, cuando sea necesario solicitar información a terceros para corroborar datos relacionados con las operaciones efectuadas con los contribuyentes en el plazo de cuatro meses no se contará el tiempo transcurrido entre la petición de la información y aquél en el que se proporcione dicha información. Transcurrido dicho plazo sin dictar la resolución definitiva, la autoridad no podrá reponer el procedimiento o dictar una nueva resolución sobre los mismos hechos que dieron lugar a la resolución impugnada en el recurso, salvo en los casos en los que el particular, con motivo de la resolución del recurso, tenga derecho a una resolución definitiva que le confiera una prestación, le confirme un derecho o le abra la posibilidad de obtenerlo.
 
@@ -2524,43 +2354,27 @@ Cuando se interponga un medio de impugnación, se suspenderá el efecto de la re
 
 Los plazos para el cumplimiento de la resolución que establece este artículo, empezarán a correr a partir del día hábil siguiente a aquél en el que haya quedado firme la resolución para el obligado a cumplirla.
 
-#### Capítulo segundo · De las notificaciones y la garantía del interés fiscal
+#### Capitulo segundo · De las notificaciones y la garantía del interés fiscal
 
 ###### Artículo 165.
 
 Las notificaciones de los actos administrativos se harán:
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], B.O. 20 DE DICIEMBRE DE 2024*
-
 I. Personalmente, por buzón tributario o por correo certificado o electrónico con acuse de recibo, cuando se trate de citatorios, requerimientos, solicitudes de informes o documentos y de actos administrativos que puedan ser recurridos;
 
 En el caso de notificaciones por correo electrónico, el acuse de recibo consistirá en el documento digital con firma electrónica que transmita el destinatario al abrir el documento digital que le hubiera sido enviado. Para los efectos de este párrafo, se entenderá como firma electrónica del particular notificado, la que se genere al utilizar la clave que la Secretaría de Finanzas o las tesorerías municipales le proporcione para abrir el documento digital que le hubiere sido enviado.
 
-*ADICIONADO, B.O. 20 DE DICIEMBRE DE 2024*
-
 La notificación electrónica de documentos digitales se realizará en el buzón tributario. Las notificaciones en el buzón tributario serán emitidas anexando el sello digital correspondiente, conforme a lo señalado en los artículos 27 y 64, Fracción IV, segundo párrafo de este Código.
-
-*ADICIONADO, B.O. 20 DE DICIEMBRE DE 2024*
 
 El acuse de recibo consistirá en el documento digital con firma electrónica que transmita el destinatario al autenticarse y abrir el documento digital que le hubiera sido enviado.
 
-*ADICIONADO, B.O. 20 DE DICIEMBRE DE 2024*
-
 Las notificaciones electrónicas, se tendrán por realizadas cuando se genere el acuse de recibo electrónico en el que conste la fecha y hora en que el contribuyente se autenticó para abrir el documento a notificar.
-
-*ADICIONADO, B.O. 20 DE DICIEMBRE DE 2024*
 
 En caso de que el contribuyente ingrese a su buzón tributario para consultar los documentos digitales pendientes de notificar en día u hora inhábil, generando el acuse de recibo electrónico, la notificación se tendrá por practicada al día hábil siguiente.
 
-*ADICIONADO, B.O. 20 DE DICIEMBRE DE 2024*
-
 Previo a la realización de la notificación electrónica, al contribuyente le será enviado un aviso mediante el mecanismo designado por éste en términos del tercer párrafo del artículo 32-A de este Código.
 
-*ADICIONADO, B.O. 20 DE DICIEMBRE DE 2024*
-
 Los contribuyentes contarán con tres días para abrir los documentos digitales pendientes de notificar. Dicho plazo se contará a partir del día siguiente a aquél en que le sea enviado el aviso al que se refiere el párrafo anterior.
-
-*ADICIONADO, B.O. 20 DE DICIEMBRE DE 2024*
 
 En caso de que el contribuyente no abra el documento digital en el plazo señalado, la notificación electrónica se tendrá por realizada al cuarto día, contado a partir del día siguiente a aquél en que le fue enviado el referido aviso.
 
@@ -2568,27 +2382,17 @@ II. Por correo ordinario o por telegrama, cuando se trate de actos distintos de 
 
 III. Por estrados, en los casos previstos en el artículo 170 de este Código;
 
-*REFORMADA, B.O. 11 DE JULIO DE 2024*
-
 IV. Por edictos, únicamente en el caso de que la persona a quien deba notificarse hubiera fallecido y no se conozca al albacea;
 
 V. Por instructivos, solamente en los casos y con las formalidades a que se refiere el segundo párrafo del artículo 168 de este Código.
 
-*ADICIONADO, B.O. 30 DE JUNIO DE 2014*
-
 La Secretaría de Finanzas, así como los Municipios a través de sus Tesorerías, podrán habilitar a terceros para que realicen las notificaciones previstas en la fracción I de este Artículo, cumpliendo con las formalidades previstas en este Código.
-
-*ADICIONADO, B.O. 30 DE JUNIO DE 2014*
 
 Dicha habilitación de terceros se dará a conocer a través del Boletín Oficial del Gobierno del Estado de Baja California Sur y en la página de Internet de la Secretaría de Finanzas o de las tesorerías municipales, según corresponda.
 
-*ADICIONADO, B.O. 30 DE JUNIO DE 2014*
-
 Los terceros habilitados para realizar las notificaciones, están obligados a guardar absoluta reserva de los datos de los contribuyentes que las autoridades fiscales les suministren para ese fin.
 
-*ADICIONADO, B.O. 30 DE JUNIO DE 2014*
-
-Para los efectos de los Artículo (sic) 166, 167 y 168 de este Código, el notificador de los terceros habilitados para realizar las notificaciones en los términos del párrafo segundo de este Artículo, deberá identificarse ante la persona con quien se entienda la diligencia, mediante el oficio de habilitación que para tales actos emita la empresa tercera contratada por la Secretaría de Finanzas o por las tesorerías municipales.
+Para los efectos de los Artículo 166, 167 y 168 de este Código, el notificador de los terceros habilitados para realizar las notificaciones en los términos del párrafo segundo de este Artículo, deberá identificarse ante la persona con quien se entienda la diligencia, mediante el oficio de habilitación que para tales actos emita la empresa tercera contratada por la Secretaría de Finanzas o por las tesorerías municipales.
 
 ###### Artículo 166.
 
@@ -2616,55 +2420,31 @@ Si las notificaciones se refieren a requerimientos para el cumplimiento de oblig
 
 ###### Artículo 169.
 
-*REFORMADO, B.O. 31 DE OCTUBRE DE 2016*
-
 Cuando se deje sin efectos una notificación practicada ilegalmente, se impondrá al notificador una multa de 5 a 10 veces el valor diario de la Unidad de Medida y Actualización.
 
 ###### Artículo 170.
 
-*REFORMADO PRIMER PÁRRAFO, B.O. 11 DE JULIO DE 2024*
-
 Las notificaciones por estrados procederán en los casos en que la persona a quien deba notificarse no sea localizable en el domicilio que haya señalado para efectos del Registro Estatal o Municipal de contribuyentes, se ignore su domicilio o el de su representante, desaparezca, se oponga a la diligencia de notificación, se coloque en los supuestos previstos de la fracción V del artículo 140 de este Código y en los demás casos que señalen las leyes fiscales y este ordenamiento legal.
-
-*REFORMADO, B.O. 11 DE JULIO DE 2024*
 
 Las notificaciones por estrados se realizarán:
 
-*ADICIONADA, B.O. 11 DE JULIO DE 2024*
-
 I. Publicando el documento que se pretenda notificar durante diez días en la página electrónica que al efecto establezcan las autoridades fiscales.
 
-*ADICIONADA, B.O. 11 DE JULIO DE 2024*
-
 II. El plazo se contará a partir del día siguiente a aquél en que el documento fue publicado; la autoridad dejará constancia de ello en el expediente respectivo.
-
-*ADICIONADA, B.O. 11 DE JULIO DE 2024*
 
 III. En estos casos, se tendrá como fecha de notificación la del décimo primer día contado a partir del día siguiente a aquél en el que se hubiera publicado el documento.
 
 ###### Artículo 171.
 
-*REFORMADO PRIMER PÁRRAFO, B.O. 11 DE JULIO DE 2024*
-
 Las notificaciones por Edictos se harán mediante publicaciones en cualquiera de los siguientes medios:
-
-*ADICIONADA, B.O. 11 DE JULIO DE 2024*
 
 I. Mediante tres publicaciones con un espacio de diez días, entre cada una, en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
-*ADICIONADA, B.O. 11 DE JULIO DE 2024*
-
 II. Por un día en un diario de mayor circulación en el Estado.
-
-*ADICIONADA, B.O. 11 DE JULIO DE 2024*
 
 III. Durante quince días en la página electrónica que al efecto establezcan las autoridades fiscales, mediante reglas de carácter general.
 
-*REFORMADO, B.O. 11 DE JULIO DE 2024*
-
 Las publicaciones a que se refiere este artículo contendrán un extracto de los actos que se notifican.
-
-*ADICIONADO, B.O. 11 DE JULIO DE 2024*
 
 Se tendrá como fecha de notificación la de la última publicación.
 
@@ -2690,7 +2470,7 @@ La Secretaría de Finanzas y las tesorerías municipales vigilarán que sean gar
 
 En ningún caso las autoridades fiscales podrán dispensar el otorgamiento de la garantía.
 
-La garantía deberá constituirse dentro de los treinta días siguientes a la fecha en que se hubiere notificado por la autoridad fiscal correspondiente la resolución sobre la cual deba garantizar el interés fiscal, salvo en los casos en que se indique un plazo diferente en otros preceptos de este Código.
+La garantía deberá constituirse dentro de los treinta días siguientes a la fecha en que se hubiere notificado por la autoridad fiscal correspondiente la resolución sobre la cual deba garantizar el interés fiscal, salvo en los casos en que se indique un plazo diferente en otros preceptos de este código.
 
 ###### Artículo 173.
 
@@ -2790,11 +2570,11 @@ Si la garantía consiste en depósito de dinero en las propias oficinas de la Se
 
 Tratándose de fianza a favor del Estado o de los municipios, otorgada para garantizar obligaciones fiscales a cargo de terceros, al hacerse exigible, se aplicará el procedimiento administrativo de ejecución con las siguientes modalidades:
 
-a). - La autoridad ejecutora requerirá de pago a la afianzadora, acompañando copia de los documentos que justifiquen el crédito garantizado y su exigibilidad. Para ello la afianzadora designará, en la Capital del Estado, un apoderado para recibir requerimientos de pago y el domicilio para dicho efecto, debiendo informar de los cambios que se produzcan a la Secretaría de Finanzas o tesorería municipal, dentro de los 15 días siguientes en que ocurran.
+a).- La autoridad ejecutora requerirá de pago a la afianzadora, acompañando copia de los documentos que justifiquen el crédito garantizado y su exigibilidad. Para ello la afianzadora designará, en la Capital del Estado, un apoderado para recibir requerimientos de pago y el domicilio para dicho efecto, debiendo informar de los cambios que se produzcan a la Secretaría de Finanzas o tesorería municipal, dentro de los 15 días siguientes en que ocurran.
 
 Se notificará el requerimiento por estrados cuando la afianzadora no haga alguno de los señalamientos mencionados.
 
-b). - Si no se paga dentro de los treinta días naturales siguientes a la fecha en que surta efectos la notificación del requerimiento, la propia ejecutora ordenará a la autoridad competente de la Secretaría de Finanzas o de las tesorerías municipales en su caso, que soliciten al organismo correspondiente de la Secretaría de Hacienda y Crédito Público, el remate en bolsa, de valores propiedad de la afianzadora, suficientes para cubrir el importe de lo requerido y hasta el límite de lo garantizado, y le envíe de inmediato su producto.
+b).- Si no se paga dentro de los treinta días naturales siguientes a la fecha en que surta efectos la notificación del requerimiento, la propia ejecutora ordenará a la autoridad competente de la Secretaría de Finanzas o de las tesorerías municipales en su caso, que soliciten al organismo correspondiente de la Secretaría de Hacienda y Crédito Público, el remate en bolsa, de valores propiedad de la afianzadora, suficientes para cubrir el importe de lo requerido y hasta el límite de lo garantizado, y le envíe de inmediato su producto.
 
 ###### Artículo 184.
 
@@ -2822,8 +2602,6 @@ En ningún caso se aplicará el procedimiento administrativo de ejecución para 
 
 ###### Artículo 186.
 
-*REFORMADO, B.O. 30 DE JUNIO DE 2014*
-
 El crédito fiscal se extingue por prescripción en el término de cinco años.
 
 El término de la prescripción se inicia a partir de la fecha en que el pago pudo ser legalmente exigido y se podrá oponer como excepción en los recursos administrativos. El término para que se consume la prescripción se interrumpe con cada gestión de cobro que el acreedor notifique o haga saber al deudor o por el reconocimiento expreso o tácito de éste respecto de la existencia del crédito. Se considera gestión de cobro cualquier actuación de la autoridad dentro del procedimiento administrativo de ejecución, siempre que se haga del conocimiento del deudor.
@@ -2834,9 +2612,7 @@ Asimismo, se interrumpirá el plazo a que se refiere este Artículo cuando el co
 
 La declaratoria de prescripción de los créditos fiscales podrá realizarse de oficio por la autoridad recaudadora o a petición del contribuyente.
 
-###### Artículo 186-Bis.
-
-*ADICIONADO, B.O. 30 DE JUNIO DE 2014*
+###### Artículo 186 Bis.
 
 La Secretaría de Finanzas o las tesorerías municipales, podrán cancelar créditos fiscales en las cuentas públicas, por incosteabilidad en el cobro o por insolvencia del deudor o de los responsables solidarios.
 
@@ -2884,11 +2660,7 @@ II. Por la de embargo, incluyendo el señalado en el artículo 172 fracción V d
 
 III. Por la de remate, enajenación fuera de remate o adjudicación al fisco estatal o municipal.
 
-*REFORMADO, B.O. 31 DE OCTUBRE DE 2016*
-
-Cuando en los casos de las fracciones anteriores, el 2 % del crédito sea inferior a 3 veces el valor diario de la Unidad de Medida y Actualización, se cobrará esta cantidad en vez del 2 % del crédito.
-
-*REFORMADO, B.O. 31 DE OCTUBRE DE 2016*
+Cuando en los casos de las fracciones anteriores, el 2% del crédito sea inferior a 3 veces el valor diario de la Unidad de Medida y Actualización, se cobrará esta cantidad en vez del 2% del crédito.
 
 En ningún caso los gastos de ejecución, por cada una de las diligencias a que se refiere este artículo, excluyendo las erogaciones extraordinarias, podrán exceder de 250 veces el valor diario de la Unidad de Medida y Actualización.
 
@@ -2915,8 +2687,6 @@ La autoridad vigilará que los gastos extraordinarios que se efectúen sean los 
 No se cobrarán los gastos de ejecución a que se refiere el artículo 190 de este Código, cuando los créditos fiscales respecto de los cuales se ejercitó el procedimiento administrativo de ejecución que dio lugar a dichos gastos, hayan quedado insubsistentes en su totalidad mediante resolución o sentencia definitiva dictada por autoridad competente.
 
 ###### Artículo 194.
-
-*REFORMADO PRIMER PÁRRAFO, B.O. 31 DE OCTUBRE DE 2016*
 
 Para los efectos del último párrafo del artículo 168 de este Código, los honorarios por las notificaciones de requerimientos para el cumplimiento de obligaciones no satisfechas dentro de los plazos legales, se cobrará el equivalente a 2 veces el valor diario de la Unidad de Medida y Actualización a quien incurra en el incumplimiento.
 
@@ -2974,11 +2744,11 @@ I. No señale bienes suficientes a juicio del ejecutor o no haya seguido dicho o
 
 II. Cuando teniendo el deudor otros bienes susceptibles de embargo, señale:
 
-a). - Bienes ubicados fuera de la circunscripción de la oficina ejecutora;
+a).- Bienes ubicados fuera de la circunscripción de la oficina ejecutora;
 
-b). - Bienes que ya reporten cualquier gravamen real o algún embargo anterior;
+b).- Bienes que ya reporten cualquier gravamen real o algún embargo anterior;
 
-c). - Bienes de fácil descomposición o deterioro o materiales inflamables.
+c).- Bienes de fácil descomposición o deterioro o materiales inflamables.
 
 Si al estarse practicando la diligencia de embargo, el deudor manifiesta la intención de realizar en ese momento el pago del crédito y de los accesorios causados, el ejecutor suspenderá dicha diligencia y lo acompañará a la oficina recaudadora correspondiente, haciendo constar el pago en el acta y entregándole copia para constancia.
 
@@ -3020,7 +2790,7 @@ Si al designarse bienes para el embargo, se opusiese un tercero fundándose en e
 
 Cuando los bienes señalados para la traba estuvieren ya embargados por otras autoridades no fiscales o sujetos a cédula hipotecaria, se practicará no obstante la diligencia. Dichos bienes se entregarán al depositario designado por la oficina ejecutora o por el ejecutor y se dará aviso a la autoridad correspondiente para que él o los interesados puedan demostrar su derecho de prelación en el cobro.
 
-Si los bienes señalados para la ejecución hubieran sido ya embargados por parte de autoridades fiscales municipales, se practicará la diligencia, entregándose los bienes al depositario que designe la autoridad estatal y se dará aviso a la autoridad municipal.
+Si los bienes señalados para la ejecución hubieran sido ya embargados por parte de autoridades fiscales municipales, se practicará la diligencia, entregándose los bienes al depositario que designe la autoridad estatal y se dará aviso a la autoridad municipal
 
 En caso de inconformidad, la controversia será resuelta por el Tribunal Unitario de lo Contencioso Administrativo del Estado de Baja California Sur. En tanto se resuelve el procedimiento respectivo no se hará aplicación del producto, salvo que se garantice el interés fiscal a satisfacción de la Secretaría de Finanzas o de las tesorerías municipales en su caso.
 
@@ -3046,7 +2816,9 @@ La autoridad que represente a la fuerza pública, apercibirá y en su caso pondr
 
 ###### Artículo 207.
 
-Si durante el embargo, la persona con quien se entienda la diligencia no abriere las puertas de las construcciones, edificios o casas señalados para la traba o en los que se presuma que existen bienes muebles embargables, el ejecutor previo acuerdo fundado del jefe de la oficina ejecutora, hará que ante dos testigos sean rotas las cerraduras que fueren necesario, para que el depositario tome posesión del inmueble o para que siga adelante la diligencia. En igual forma procederá el ejecutor cuando la persona con quien se entienda la diligencia no abriere los muebles en los que aquel suponga se guardan dinero, alhajas, objetos de arte u otros bienes embargables. Si no fuere factible romper o forzar las cerraduras el mismo ejecutor trabará embargo en los muebles cerrados y en su contenido, los señalará y enviará en depósito a la oficina ejecutora, donde serán abiertos en el término de tres días por el deudor o por su representante legal y, en caso contrario el jefe de la oficina ejecutora encomendará a un experto para que los abra en presencia del ejecutor y dos testigos designados.
+Si durante el embargo, la persona con quien se entienda la diligencia no abriere las puertas de las construcciones, edificios o casas señalados para la traba o en los que se presuma que existen bienes muebles embargables, el ejecutor previo acuerdo fundado del jefe de la oficina ejecutora, hará que ante dos testigos sean rotas las cerraduras que fueren necesario, para que el depositario tome posesión del inmueble o para que siga adelante la diligencia.
+
+En igual forma procederá el ejecutor cuando la persona con quien se entienda la diligencia no abriere los muebles en los que aquel suponga se guardan dinero, alhajas, objetos de arte u otros bienes embargables. Si no fuere factible romper o forzar las cerraduras el mismo ejecutor trabará embargo en los muebles cerrados y en su contenido, los señalará y enviará en depósito a la oficina ejecutora, donde serán abiertos en el término de tres días por el deudor o por su representante legal y, en caso contrario el jefe de la oficina ejecutora encomendará a un experto para que los abra en presencia del ejecutor y dos testigos designados.
 
 El ejecutor levantará un acta haciendo constar el inventario completo de los bienes, la cual deberá ser firmada por él, los testigos y el depositario designado. En la propia oficina quedará a disposición del deudor una copia del acta a que se refiere este párrafo.
 
@@ -3128,8 +2900,6 @@ La autoridad podrá designar un medio diferente para la venta u ordenar que los 
 
 ###### Artículo 219.
 
-*REFORMADO PRIMER PÁRRAFO, B.O. 30 DE JUNIO DE 2014*
-
 La base para enajenación de los bienes inmuebles embargados será la del avalúo y para negociaciones, el avalúo pericial, ambos conforme a las reglas establecidas en el artículo 220 de este Código y en los demás casos la que fijen de común acuerdo la autoridad y el embargado, en un plazo de 6 días contados a partir de la fecha en que se hubiera practicado el embargo. A falta de acuerdo, la autoridad designará a una institución de crédito, corredores públicos, empresa dedicada a la compraventa o subasta de bienes o personas que cuenten con cédula profesional de valuadores expedida por la Secretaría de Educación Pública, que obtengan su registro ante la Secretaría de Finanzas o ante las tesorerías municipales para el avalúo pericial. En todos los casos, la autoridad notificará personalmente al embargado el avalúo practicado.
 
 El embargado o terceros acreedores que no estén conformes con la valuación hecha, podrán hacer valer el recurso de revocación a que se refiere la fracción II inciso d) del artículo 147 de este Código dentro de los 10 días siguientes a aquel en que surta efectos la notificación a que se refiere el párrafo anterior, debiendo designar en el mismo como perito de su parte a cualquiera de los valuadores señalados en el artículo 220 de este Código, o alguna empresa o institución dedicada a la compraventa y subasta de bienes.
@@ -3142,8 +2912,6 @@ En todos los casos a que se refieren los párrafos que anteceden, los peritos de
 
 ###### Artículo 220.
 
-*REFORMADO PRIMER PÁRRAFO, B.O. 30 DE JUNIO DE 2014*
-
 Los avalúos que se practiquen para efectos fiscales tendrán vigencia durante 6 meses, contados a partir de la fecha en que se efectúen, podrán practicarse por las autoridades fiscales, instituciones de crédito y por el Instituto de Administración y Avalúos de Bienes Nacionales. Los avalúos también podrán practicarse por corredores públicos, empresas dedicadas a la compraventa o subasta de bienes o personas que cuenten con cédula profesional de valuadores expedida por la Secretaría de Educación Pública, que obtengan su registro ante la Secretaría de Finanzas o ante las tesorerías municipales, el cual se realizará en los términos que establezca la Secretaría de Finanzas en las reglas de carácter general que emita para tal efecto. Tratándose de poblaciones en donde no se cuente con los servicios de los valuadores antes mencionados, los avalúos se podrán realizar por personas o instituciones versadas en la materia que obtengan el referido registro.
 
 En aquellos casos en que después de realizado el avalúo se lleven a cabo construcciones, instalaciones o mejoras permanentes al bien de que se trate, los valores consignados en dicho avalúo quedarán sin efecto, aún cuando no haya transcurrido el plazo señalado en el párrafo que antecede, haciéndose necesario elaborar un nuevo avalúo.
@@ -3155,8 +2923,6 @@ El valuador podrá efectuar los ajustes necesarios cuando existan razones que as
 El remate deberá ser convocado para una fecha fija dentro de los 30 días siguientes a aquella en que se determinó el precio que servirá de base. La publicación de la convocatoria se hará cuando menos diez días antes del remate.
 
 La convocatoria se fijará en el sitio visible y usual de la oficina ejecutora y en los lugares públicos que se juzgue conveniente. Además, la convocatoria se dará a conocer en la página electrónica de las autoridades fiscales. En la convocatoria se darán a conocer los bienes objeto del remate, el valor que servirá de base para su enajenación, así como los requisitos que deberán cumplir los postores para concurrir al mismo.
-
-*REFORMADO, B.O. 31 DE OCTUBRE DE 2016*
 
 En el caso de que el valor de los bienes exceda de una cantidad equivalente de 5 veces el valor diario de la Unidad de Medida y Actualización elevado al año, la convocatoria se publicará en el Boletín Oficial del Gobierno del Estado de Baja California Sur y en uno de los periódicos de mayor circulación, dos veces con intervalo de diez días. La última publicación se hará cuando menos diez días antes de la fecha del remate.
 
@@ -3256,7 +3022,7 @@ En el caso en que los bienes rematados no puedan ser entregados al postor en cuy
 
 Transcurrido el plazo de seis meses a que se refiere el párrafo anterior, sin que el postor solicite a la autoridad fiscal la entrega del monto pagado por la adquisición de dichos bienes, el importe de la postura causará abandono a favor del fisco estatal o municipal, según sea el caso, dentro de los dos meses contados a partir de la fecha en que concluya el plazo antes citado y se estará a lo dispuesto en el artículo 244 de este Código.
 
-En el caso en que las autoridades fiscales entreguen las cantidades pagadas por la adquisición de los bienes rematados, se dejará sin efectos el remate efectuado. Si con posterioridad a la entrega de las cantidades señaladas anteriormente cesa la causa por la cual las autoridades fiscales se vieron imposibilitadas jurídicamente para efectuar la entrega de los bienes rematados, éstas deberá (sic) iniciar nuevamente el procedimiento establecido en esta Sección para enajenar los mismos, dentro de los quince días siguientes a aquél en que haya cesado el impedimento o se cuente con resolución firme que permita hacerlo.
+En el caso en que las autoridades fiscales entreguen las cantidades pagadas por la adquisición de los bienes rematados, se dejará sin efectos el remate efectuado. Si con posterioridad a la entrega de las cantidades señaladas anteriormente cesa la causa por la cual las autoridades fiscales se vieron imposibilitadas jurídicamente para efectuar la entrega de los bienes rematados, éstas deberá iniciar nuevamente el procedimiento establecido en esta Sección para enajenar los mismos, dentro de los quince días siguientes a aquél en que haya cesado el impedimento o se cuente con resolución firme que permita hacerlo.
 
 ###### Artículo 236.
 
@@ -3264,7 +3030,7 @@ Queda estrictamente prohibido adquirir los bienes objeto de un remate, por sí o
 
 ###### Artículo 237.
 
-El fisco estatal o municipal según sea el caso, tendrán (sic) preferencia para adjudicarse en cualquier almoneda los bienes ofrecidos en remate, en los siguientes casos:
+El fisco estatal o municipal según sea el caso, tendrán preferencia para adjudicarse en cualquier almoneda los bienes ofrecidos en remate, en los siguientes casos:
 
 I. A falta de postores;
 
@@ -3276,7 +3042,7 @@ La adjudicación se hará al valor que corresponda para la almoneda de que se tr
 
 ###### Artículo 238.
 
-Cuando no se hubiere fincado el remate en la primera almoneda, se fijará nueva fecha y hora para que dentro de los 15 días siguientes, se lleve a cabo una segunda almoneda, cuya convocatoria se hará en los términos del artículo 221 de este Código.
+Cuando no se hubiere fincado el remate en la primera almoneda, se fijará nueva fecha y hora para que dentro de los 15 días siguientes, se lleve a cabo una segunda almoneda, cuya convocatoria se hará en los términos del artículo 221 de este Código
 
 La base para el remate en segunda almoneda se determinará deduciendo un 20 % de la señalada para la primera.
 
@@ -3320,7 +3086,7 @@ Una vez realizado el pago por el embargo o cuando obtenga resolución o sentenci
 
 Cuando existan excedentes después de haberse cubierto el crédito, se entregarán al deudor, salvo que medie orden de autoridad competente o que el propio deudor acepte por escrito que se haga entrega total o parcial del saldo a un tercero.
 
-En caso de conflicto, el remanente se depositará en institución de crédito autorizada en tanto resuelven las autoridades competentes.
+En caso de conflicto, el remanente se depositara en institución de crédito autorizada en tanto resuelven las autoridades competentes.
 
 ###### Artículo 244.
 
@@ -3348,456 +3114,626 @@ Los plazos de abandono a que se refiere el artículo 244 de este Código se inte
 
 I. Por la interposición del recurso administrativo de revocación o la presentación de la demanda en el juicio que proceda.
 
-El recurso o la demanda sólo interrumpirán los plazos de que se trata, cuando la resolución definitiva que recaiga no confirme, en todo o en parte, la que se impugno;
+II. El recurso o la demanda sólo interrumpirán los plazos de que se trata, cuando la resolución definitiva que recaiga no confirme, en todo o en parte, la que se impugno;
 
-II. Por consulta entre autoridades, si de dicha consulta depende la entrega de los bienes a los interesados.
+III. Por consulta entre autoridades, si de dicha consulta depende la entrega de los bienes a los interesados.
 
-### Título VI · Del juicio de nulidad
+### Titulo VI · Del juicio de nulidad
 
-#### Capítulo primero · Disposiciones generales
+*Título derogado BOGE 14-05-2018*
+
+#### Capitulo primero · Disposiciones generales
+
+*Capítulo derogado BOGE 14-05-2018*
 
 ###### Artículo 246.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 247.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 248.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 249.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
 
-#### Capítulo segundo · Del procedimiento
+*Artículo derogado BOGE 14-05-2018*
+
+#### Capitulo segundo · Del procedimiento
+
+*Capítulo derogado BOGE 14-05-2018*
 
 ##### Sección I · Disposiciones generales
 
+*Sección derogada BOGE 14-05-2018*
+
 ###### Artículo 250.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 251.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ##### Sección II · De las notificaciones y términos
 
+*Sección derogada BOGE 14-05-2018*
+
 ###### Artículo 252.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 253.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 254.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 255.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 256.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 257.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 258.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 259.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 260.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ##### Sección III · De los impedimentos, excusas y recusaciones
 
+*Sección derogada BOGE 14-05-2018*
+
 ###### Artículo 261.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 262.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 263.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 264.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 265.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ##### Sección IV · De los casos de improcedencia y del sobreseimiento
 
+*Sección derogada BOGE 14-05-2018*
+
 ###### Artículo 266.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 267.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ##### Sección V · De la demanda
 
+*Sección derogada BOGE 14-05-2018*
+
 ###### Artículo 268.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 269.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 270.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 271.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 272.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 273.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 274.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 275.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ##### Sección VI · De la contestación
 
+*Sección derogada BOGE 14-05-2018*
+
 ###### Artículo 276.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 277.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 278.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 279.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 280.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 281.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 282.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 283.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 284.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 285.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 286.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 287.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 288.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 289.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 290.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ##### Sección VII · De las pruebas
 
+*Sección derogada BOGE 14-05-2018*
+
 ###### Artículo 291.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 292.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 293.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 294.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 295.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 296.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 297.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 298.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 299.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 300.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 301.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ##### Sección VIII · Del cierre de la instrucción
 
+*Sección derogada BOGE 14-05-2018*
+
 ###### Artículo 302.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ##### Sección IX · De la sentencia
 
+*Sección derogada BOGE 14-05-2018*
+
 ###### Artículo 303.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 304.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 305.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 306.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 307.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 308.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 309.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 #### Capítulo Tercero · Del recurso de reclamación
 
+*Capítulo derogado BOGE 14-05-2018*
+
 ###### Artículo 310.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 311.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ###### Artículo 312.
 
-(DEROGADO, B.O. 14 DE MAYO DE 2018)
+Se deroga.
+
+*Artículo derogado BOGE 14-05-2018*
 
 ## TRANSITORIOS
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente decreto entrará en vigor el día 01 de enero de 2006, previa publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur, a excepción de las disposiciones del Título I, Capitulo II, que se refieren a medios electrónicos de pagos, así como las disposiciones relacionadas, las que entrarán en vigor hasta que la Secretaría de Finanzas y las tesorerías municipales, en sus respectivos ámbitos de competencia, establezcan los sistemas técnicos necesarios.
 
-El presente decreto entrará en vigor el día 01 de enero de 2006, previa publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur, a excepción de las disposiciones del Titulo I, Capitulo II, que se refieren a medios electrónicos de pagos, así como las disposiciones relacionadas, las que entrarán en vigor hasta que la Secretaría de Finanzas y las tesorerías municipales, en sus respectivos ámbitos de competencia, establezcan los sistemas técnicos necesarios.
+ARTÍCULO SEGUNDO.- Se abroga el Código Fiscal del Estado y Municipios de Baja California Sur, aprobado por este Poder Legislativo con fecha diez de diciembre de dos mil cuatro publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur en fecha 31 de diciembre del 2004.
 
-**Artículo SEGUNDO.**
-
-Se abroga el Código Fiscal del Estado y Municipios de Baja California Sur, aprobado por este Poder Legislativo con fecha diez de diciembre de dos mil cuatro publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur en fecha 31 de diciembre del 2004.
-
-**Artículo TERCERO.**
-
-Se concede al Titular del Poder Ejecutivo del Estado, un término de ciento ochenta días, a efecto de emitir el Reglamento del presente Código Fiscal del Estado y Municipios de Baja California Sur, contados a partir de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+ARTÍCULO TERCERO.- Se concede al Titular del Poder Ejecutivo del Estado, un término de ciento ochenta días, a efecto de emitir el Reglamento del presente Código Fiscal del Estado y Municipios de Baja California Sur, contados a partir de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
 El reglamento de referencia establecerá la obligación a cargo de las autoridades fiscales a efecto de garantizar que las instancias o peticiones a que se refiere el artículo 60 de este Código sean efectivamente resueltas en un plazo no mayor de tres meses, previendo las sanciones que correspondan para los funcionarios públicos omisos o negligentes.
 
-**Artículo CUARTO.**
+ARTÍCULO CUARTO.- Las infracciones cometidas durante la vigencia del Código que se abroga, se sancionarán en los términos preceptuados por el mismo, a menos que el interesado manifieste su voluntad de acogerse al presente Código por estimarlo más favorable.
 
-Las infracciones cometidas durante la vigencia del Código que se abroga, se sancionarán en los términos preceptuados por el mismo, a menos que el interesado manifieste su voluntad de acogerse al presente Código por estimarlo más favorable.
+ARTÍCULO QUINTO.- Los recursos administrativos o del juicio de nulidad a que se refiere el presente Código, en contra de los actos que hubieren sido notificados con anterioridad a la iniciación de vigencia del mismo, podrán hacerse valer durante el plazo de treinta días hábiles contados a partir de la fecha en que surtió efectos la notificación, cuando no hubiese vencido el plazo para su interposición.
 
-**Artículo QUINTO.**
+ARTÍCULO SEXTO.- Los recursos administrativos y los juicios de nulidad que se hubieren interpuesto durante la vigencia del Código que se abroga, se tramitarán y se resolverán de conformidad con lo dispuesto por el mismo, a menos que el interesado manifieste su voluntad de acogerse al presente Código por estimarlo más favorable.
 
-Los recursos administrativos o del juicio de nulidad a que se refiere el presente Código, en contra de los actos que hubieren sido notificados con anterioridad a la iniciación de vigencia del mismo, podrán hacerse valer durante el plazo de treinta días hábiles contados a partir de la fecha en que surtió efectos la notificación, cuando no hubiese vencido el plazo para su interposición.
+ARTÍCULO SÉPTIMO.- En tanto no se formalice legalmente la creación de Tribunal Unitario de Contencioso Administrativo del Estado de Baja California Sur, a que se refiere la fracción XLIV del artículo 64 de la Constitución Política del Estado de Baja California Sur, las referencias que en este Código se hacen de tal órgano jurisdiccional, se entenderán hechas respecto de las instancias judiciales en materia administrativa que actualmente contempla la Ley Orgánica del Poder Judicial del Estado de Baja California Sur.
 
-**Artículo SEXTO.**
+ARTÍCULO OCTAVO.- En tanto no se apruebe la Ley que instituya el Tribunal Unitario de lo Contencioso Administrativo del Estado de Baja California Sur, en donde se señale la competencia del referido Tribunal, el Juicio de Nulidad a que se refiere el Titulo Sexto de este Código procederá en contra de los siguientes actos y resoluciones:
 
-Los recursos administrativos y los juicios de nulidad que se hubieren interpuesto durante la vigencia del Código que se abroga, se tramitarán y se resolverán de conformidad con lo dispuesto por el mismo, a menos que el interesado manifieste su voluntad de acogerse al presente Código por estimarlo más favorable.
+I.- Los actos o resoluciones señalados en el artículo 148 del presente Código;
 
-**Artículo SÉPTIMO.**
+II.- La que decida el recurso administrativo a que se refiere este Código;
 
-En tanto no se formalice legalmente la creación de Tribunal Unitario de Contencioso Administrativo del Estado de Baja California Sur, a que se refiere la fracción XLIV del articulo 64 de la Constitución Política del Estado de Baja California Sur, las referencias que en este Código se hacen de tal órgano jurisdiccional, se entenderán hechas respecto de las instancias judiciales en materia administrativa que actualmente contempla la Ley Orgánica del Poder Judicial del Estado de Baja California Sur.
+III.- Las que causen un agravio en materia fiscal distinto al que se refieren las fracciones anteriores;
 
-**Artículo OCTAVO.**
-
-En tanto no se apruebe la Ley que instituya el Tribunal Unitario de lo Contencioso Administrativo del Estado de Baja California Sur, en donde se señale la competencia del referido Tribunal, el Juicio de Nulidad a que se refiere el Titulo Sexto de este Código procederá en contra de los siguientes actos y resoluciones:
-
-I. Los actos o resoluciones señalados en el artículo 148 del presente Código;
-
-II. La que decida el recurso administrativo a que se refiere este Código;
-
-III. Las que causen un agravio en materia fiscal distinto al que se refieren las fracciones anteriores;
-
-IV. Las señaladas en las demás leyes como competencia del Tribunal.
+IV.- Las señaladas en las demás leyes como competencia del Tribunal.
 
 El Tribunal Unitario de lo Contencioso Administrativo del Estado de Baja California Sur conocerá de los juicios que promuevan las autoridades estatales y municipales para que sean anuladas las resoluciones favorables a un particular, siempre que dichas resoluciones sean de las materias señaladas en las fracciones anteriores como de su competencia.
 
 También conocerá de los juicios que se promuevan contra una resolución negativa ficta configurada en las materias señaladas en este artículo, por el transcurso del plazo que señalen las disposiciones aplicables.
 
-**Artículo NOVENO.**
+ARTÍCULO NOVENO.- En tanto no se emitan las reglas de carácter general que establezcan la forma de utilizar los medios electrónicos para la presentación de declaraciones y avisos, éstas deberán presentarse en los formatos que al efecto apruebe y publique la Secretaría de Finanzas y las tesorerías municipales en el Boletín Oficial del Gobierno del Estado.
 
-En tanto no se emitan las reglas de carácter general que establezcan la forma de utilizar los medios electrónicos para la presentación de declaraciones y avisos, éstas deberán presentarse en los formatos que al efecto apruebe y publique la Secretaría de Finanzas y las tesorerías municipales en el Boletín Oficial del Gobierno del Estado.
+Dado en el Salón de Sesiones del Poder Legislativo, en La Paz, Baja California Sur, a los dieciséis días del mes de diciembre de dos mil cinco. Presidenta.- Dip. Blanca Guadalupe Guluarte Guluarte.- Rúbrica. Secretario.- Dip. Joel Villegas Ibarra.- Rúbrica.
 
-DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS 16 DÍAS DEL MES DE DICIEMBRE DE 2005.
+TRANSITORIOS DECRETO No. 1742
 
-DIP. BLANCA GUADALUPE GULUARTE GULUARTE
+ÚNICO.- El presente Decreto entrará en vigor el día de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
-PRESIDENTA
+Dado en la Sala de Sesiones del Poder Legislativo, en La Paz, Baja California Sur, a los once días del mes de marzo de dos mil ocho. Presidente.- Dip. José Carlos López Cisneros.-Rúbrica. Secretaria.- Dip. Ana Luisa Yuen Santa Ana.- Rúbrica
 
-DIP. JOEL VILLEGAS IBARRA
+TRANSITORIOS DECRETO No. 1914
 
-SECRETARIO
+PRIMERO.- El presente decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
-EN CUMPLIMIENTO A LO DISPUESTO POR LA FRACCIÓN II DEL ARTICULO 79 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE BAJA CALIFORNIA SUR, EN LA RESIDENCIA DEL PODER EJECUTIVO, A LOS VEINTISEIS DÍAS DEL MES DE DICIEMBRE DEL AÑO DOS MIL CINCO.
+SEGUNDO.- La Secretaría de Finanzas y Oficialía Mayor de Gobierno, deberán hacer los ajustes necesarios para que los recursos humanos, materiales y financieros asignados a las Direcciones de Política Hacendaria y Administrativa y Dirección Jurídica de la Secretaría de Finanzas del Gobierno del Estado, pasen a ser de la Subsecretaría de Finanzas y de la Procuraduría Fiscal del Estado de la Secretaría de Finanzas.
 
-A T E N T A M E N T E
+TERCERO.- En un plazo que no excederá de quince días hábiles, el Titular del Poder Ejecutivo del Estado realizará las adecuaciones conducentes al Reglamento Interior de la Secretaría de Finanzas o para la emisión de un nuevo reglamento, en su caso.
 
-SUFRAGIO EFECTIVO. NO REELECCIÓN
+DADO EN LA SALA DE SESIONES DEL PODER LEGISLATIVO.- LA PAZ, BAJA CALIFORNIA SUR, A LOS VEINTISEIS DÍAS DEL MES DE MAYO DEL AÑO 2011. Presidente.- Dip. Luís Martín Pérez Murrieta.- Rúbrica. Secretaria.- Dip. Adela González Moreno.- Rúbrica.
 
-EL C. GOBERNADOR CONSTITUCIONAL DEL ESTADO DE BAJA CALIFORNIA SUR
+*FE DE ERRATAS AL DECRETO 1914*
 
-NARCISO AGUNDEZ MONTAÑO
+EN EL DECRETO 1914, MEDIANTE EL CUAL SE REFORMAN LOS ARTÍCULOS 11 FRACCIÓN I; 18 PRIMER PÁRRAFO; 75 PÁRRAFOS PRIMERO, TERCERO Y ÚLTIMO; 77 PRIMER PÁRRAFO; 78 FRACCIONES VI TERCER PÁRRAFO, VII Y ÚLTIMO PÁRRAFO; SE ADICIONAN UN ÚLTIMO PÁRRAFO AL ARTÍCULO 9 Y UN ÚLTIMO PÁRRAFO AL ARTÍCULO 11; Y SE DEROGA EL SEGUNDO PÁRRAFO DEL ARTÍCULO 75, TODOS DEL CÓDIGO FISCAL DEL ESTADO Y MUNICIPIOS DEL ESTADO DE BAJA CALIFORNIA SUR; PUBLICADO EN EL BOLETIN OFICIAL NUMERO 35 EXTRAORDINARIO DEL GOBIERNO DEL ESTADO DE BAJA CALIFORNIA SUR, DE FECHA SEIS DE JUNIO DE 2011, PARA LOS EFECTOS A QUE HAYA LUGAR SE REALIZA LA SIGUIENTE:
 
-RUBRICA
+F E D E E R R A T A S
 
-EL C. SECRETARIO GENERAL DE GOBIERNO
+SE PUBLICÓ:
 
-VICTOR MANUEL GULUARTE CASTRO
+Artículo 11.- Son autoridades Fiscales del Estado y Municipios.
 
-RUBRICA
+Fracción I.- Del Estado.
 
-N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS A LA PRESENTE LEY.
+a) …
 
-B.O. 11 DE MARZO DE 2008.
+b) …
 
-**Transitorio ÚNICO.**
+c) El Subsecretario de Finanzas;
 
-El presente Decreto entrará en vigor el día de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+d) El Procurador Fiscal;
 
-B.O. 6 DE JUNIO DE 2011.
+e) El Director de Fiscalización Aduanera;
 
-**Transitorio PRIMERO.**
+f) El Director de Control de Créditos y Cobranza Coactiva;
 
-El presente decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+g) El Director de Auditoria Fiscal;
 
-**Transitorio SEGUNDO.**
+h) El Director de Ingresos;
 
-La Secretaría de Finanzas y Oficialía Mayor de Gobierno, deberán hacer los ajustes necesarios para que los recursos humanos, materiales y financieros asignados a las Direcciones de Política Hacendaría y Administrativa y Dirección Jurídica de la Secretaría de Finanzas del Gobierno del Estado, pasen a ser de la Subsecretaría de Finanzas y de la Procuraduría Fiscal del Estado de la Secretaría de Finanzas.
+i) Los titulares de las oficinas recaudadoras de la Dirección de Ingresos; y
 
-**Transitorio TERCERO.**
+j) Quienes conforme a las disposiciones estatales, tengan facultades para recaudar y administrar ingresos fiscales.
 
-En un plazo que no excederá de quince días hábiles, el Titular del Poder Ejecutivo del Estado realizará las adecuaciones conducentes al Reglamento Interior de la Secretaría de Finanzas o para la emisión de un nuevo reglamento, en su caso.
+Fracción II.- …
 
-B.O. 30 DE JUNIO DE 2014.
+Incisos a) a e)…
 
-**Artículo ÚNICO.**
+…
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+Las autoridades a que se refiere éste artículo ejercerán sus facultades dentro de la circunscripción territorial del Estado de Baja California Sur.
 
-B.O. 31 DE OCTUBRE DE 2016.
+DEBE DECIR:
 
-*[N.DE E. TRANSITORIOS DEL “DECRETO NÚMERO 2379.- SE REFORMAN DIVERSAS DISPOSICIONES DEL MARCO JURÍDICO ESTATAL RELATIVAS A LA ARMONIZACIÓN EN MATERIA DE DESINDEXACIÓN DEL SALARIO MÍNIMO”.]*
+Artículo 11.- Son autoridades Fiscales del Estado y Municipios.
 
-**Transitorio PRIMERO.**
+Fracción I.- Del Estado.
 
-El presente Decreto entrará en vigor el día de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+a) …
 
-**Transitorio SEGUNDO.**
+b) …
 
-El Ejecutivo del Estado y los Municipios deberán efectuar, en el ámbito de sus respectivas competencias, los ajustes correspondientes en sus reglamentos, bandos y demás normas administrativa (sic), en un plazo que no exceda el día 28 de enero de 2017.
+c) El Subsecretario de Finanzas;
 
-B.O. 14 DE MAYO DE 2018.
+d) El Procurador Fiscal;
 
-*[N. DE E. TRANSITORIO DEL “DECRETO 2530 SE EXPIDE LA LEY DE PROCEDIMIENTO CONTENCIOSO ADMINISTRATIVO PARA EL ESTADO DE BAJA CALIFORNIA SUR; SE REFORMA EL ARTÍCULO 118 DE LA LEY DE RESPONSABILIDADES ADMINISTRATIVAS DEL ESTADO Y MUNICIPIOS DE BAJA CALIFORNIA SUR, Y SE DEROGA EL TÍTULO VI DEL CÓDIGO FISCAL PARA EL ESTADO Y MUNICIPIOS DEL ESTADO DE BAJA CALIFORNIA SUR”.]*
+e) El Director de Fiscalización Aduanera;
 
-**Transitorio ÚNICO.**
+f) El Director de Control de Créditos y Cobranza Coactiva;
 
-La presente derogación entrará en vigor una vez que cobre vigencia la Ley de Procedimiento Contencioso Administrativo para el Estado de Baja California Sur, salvo para los juicios que se encuentren en trámite ante la autoridad que corresponda.
+g) El Director de Auditoria Fiscal;
 
-B.O. 11 DE JULIO DE 2024.
+h) El Director de Ingresos;
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 3056 SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DEL CÓDIGO FISCAL DEL ESTADO Y MUNICIPIOS DEL ESTADO DE BAJA CALIFORNIA SUR”.]*
+i) Los titulares de las oficinas recaudadoras de la Dirección de Ingresos; y
 
-**Transitorio PRIMERO.**
+j) Quienes conforme a las disposiciones estatales, tengan facultades para recaudar y administrar ingresos fiscales.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+Fracción II.- …
 
-**Transitorio SEGUNDO.**
+Incisos a) a e)…
 
-Se derogan todas las disposiciones de igual o menor jerarquía que se opongan al presente Decreto.
+a) a c) . . .
 
-B.O. 20 DE DICIEMBRE DE 2024.
+Las autoridades a que se refiere éste artículo ejercerán sus facultades dentro de la circunscripción territorial del Estado de Baja California Sur.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 3120 SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY SOBRE EL USO DE MEDIOS ELECTRÓNICOS Y FIRMA ELECTRÓNICA PARA EL ESTADO Y MUNICIPIOS DE BAJA CALIFORNIA SUR, ASÍ COMO DEL CÓDIGO FISCAL DEL ESTADO Y MUNICIPIOS DEL ESTADO DE BAJA CALIFORNIA SUR”.]*
+LA PAZ, B.C.S. A LOS CATORCE DÍAS DEL MES DE JUNIO DE DOS MIL ONCE. PRESIDENTE.- DIP. LUIS MARTÍN PÉREZ MURRIETA.- Rúbrica. SECRETARIA.- DIP. ADELA GONZÁLEZ MORENO.- Rúbrica.
 
-**Transitorio PRIMERO.**
+TRANSITORIOS DECRETO No. 2170
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
-**Transitorio SEGUNDO.**
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO, DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS DIEZ DÍAS DEL MES DE JUNIO DEL AÑO DOS MIL CATORCE. Presidenta.- Dip. Guadalupe Olay Davis.- Rúbrica. Secretaria.- Dip. Sandra Luz Elizarrarás Cardoso.- Rúbrica.
 
-Para efectos de lo dispuesto en el tercer párrafo del artículo 32 A del Código Fiscal del Estado y Municipios del Estado de Baja California Sur, los contribuyentes contarán con un plazo de cuarenta días hábiles para presentar los medios de contacto ante la autoridad fiscal según las formas que se establezcan mediante reglas de carácter general.
+TRANSITORIOS DECRETO No. 2379
 
-**Transitorio TERCERO.**
+PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
-Se derogan todas las disposiciones normativas que se opongan a lo establecido en el presente decreto.
+SEGUNDO.- El Ejecutivo del Estado y los Municipios deberán efectuar, en el ámbito de sus respectivas competencias, los ajustes correspondientes en sus reglamentos, bandos y demás normas administrativa, en un plazo que no exceda el día 28 de enero de 2017.
+
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR A LOS VEINTICUATRO DÍAS DEL MES DE OCTUBRE DEL AÑO DOS MIL DIECISEIS. Presidente.- Dip. Alfredo Zamora García.- Rúbrica. Secretaria.- Dip. Norma Alicia Peña Rodríguez.- Rúbrica.
+
+TRANSITORIOS DECRETO No. 2530
+
+ÚNICO.- La presente derogación entrará en vigor una vez que cobre vigencia la Ley de Procedimiento Contencioso Administrativo para el Estado de Baja California Sur, salvo para los juicios que se encuentren en trámite ante la autoridad que corresponda.
+
+DADO EN EL TEATRO JUÁREZ, RECINTO OFICIAL TEMPORAL DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS VEINTICUATRO DÍAS DEL MES DE ABRIL DEL AÑO DOS MIL DIECIOCHO. Presidente.- Dip. Alejandro Blanco Hernández.- Rúbrica. Secretaria.- Dip. Maritza Muñoz Vargas.- Rúbrica.
+
+TRANSITORIOS DECRETO No. 3056
+
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+
+SEGUNDO. Se derogan todas las disposiciones de igual o menor jerarquía que se opongan al presente Decreto.
+
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS VEINTISIETE DEL MES DE JUNIO DEL AÑO 2024. Presidenta.- Dip. María Luisa Trejo Piñuelas.- Rúbrica. Secretaria.- Dip. Eufrocina López Velasco.- Rúbrica.
+
+TRANSITORIOS DECRETO No. 3120
+
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+
+SEGUNDO. Para efectos de lo dispuesto en el tercer párrafo del artículo 32 A del Código Fiscal del Estado y Municipios del Estado de Baja California Sur, los contribuyentes contarán con un plazo de cuarenta días habiles para presentar los medios de contacto ante la autoridad fiscal según las formas que se establezcan mediante reglas de carácter general.
+
+TERCERO. Se derogan todas las disposiciones normativas que se opongan a lo establecido en el presente decreto.
+
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS 03 DÍAS DEL MES DE DICIEMBRE DE 2024. Presidenta.- Dip. Karina Olivas Parra.- Rúbrica. Secretaria.- Dip. Guadalupe Vázquez Jacinto.- Rúbrica.

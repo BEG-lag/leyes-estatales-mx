@@ -7,11 +7,11 @@ jurisdiction: Zacatecas
 published: '2013-11-20'
 last_reform: '2026-09-30'
 articles: 147
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=96734&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-10'
+source: https://www.congresozac.gob.mx/65/ley&cual=141&tipo=doc
+publisher: H. Congreso del Estado de Zacatecas
+captured: '2026-12-23'
 audit: atrasado
-audit_date: '2026-12-22'
+audit_date: '2026-12-23'
 pending_reforms:
 - published: '2026-11-25'
   gazette: Periódico Oficial del Estado de Zacatecas
@@ -47,93 +47,175 @@ pending_reforms:
 
 # Ley de Transporte, Tránsito y Vialidad del Estado de Zacatecas
 
-### Título PRIMERO · DISPOSICIONES GENERALES
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 
-#### Capítulo I · Generalidades
+#### CAPÍTULO I · Generalidades
 
 ###### Artículo 1.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2025*
-
 La presente Ley es de orden público, interés social y de observancia general. Tiene por objeto regular, en las vías públicas de la competencia del Estado de Zacatecas, el tránsito de personas, vehículos y semovientes, el cumplimiento de las disposiciones previstas en la Ley General de Movilidad y Seguridad Vial, así como el servicio público de transporte, que ajustándose a las normas establecidas en la presente Ley, se podrá concesionar a los particulares.
 
-###### Artículo 2.
+*Artículo reformado POG 04-10-2025 (Decreto 529*
 
-*REFORMADO, P.O. 10 DE AGOSTO DE 2024*
+###### Artículo 2.
 
 Para los efectos de esta ley se entenderá por:
 
 I. Aire espirado: Aire proveniente de los pulmones de una persona, producto de la exhalación;
 
+*Fracción adicionada POG 10-08-2024 (Decreto 456*
+
 II. Alcoholímetro: Aparato para medir la cantidad de alcohol presente en el aire espirado de una persona;
+
+*Fracción adicionada POG 10-08-2024 (Decreto 456*
 
 III. Aliento alcohólico: Espiración de aire con contenido de 0.08 a 0.19 miligramos por litro;
 
+*Fracción adicionada POG 10-08-2024 (Decreto 456*
+
 IV. Audiencia pública: Momento del proceso en el que el oficial calificador determina o no la existencia de una infracción administrativa y, en su caso, determina la sanción a ser aplicada;
+
+*Fracción adicionada POG 10-08-2024 (Decreto 456*
 
 V. Auxiliar vial: Persona encargada de guiar el desplazamiento de los peatones en zonas donde pueda estar en riesgo su seguridad, así como indicar a peatones y vehículos, los momentos en que deben efectuar su desplazamiento;
 
+*Fracción adicionada POG 10-08-2024 (Decreto 456*
+
 VI. Boleta de infracción: Documento que consiste en el formato por medio del cual se comunican al presunto infractor los hechos que se le imputan y que pueden constituir faltas a esta Ley o alguno de sus reglamentos;
+
+*Fracción adicionada POG 10-08-2024 (Decreto 456*
 
 VII. Centro de Sanciones Administrativas: Área de la Dirección de Policía Vial Preventiva, donde se cumple el arresto administrativo;
 
+*Fracción adicionada POG 10-08-2024(Decreto 456*
+
 VIII. Ciclista: Persona que maneja o conduce una bicicleta, cualquiera que sea su clasificación;
+
+*Fracción reformada POG 10-08-2024 (Decreto 456*
 
 IX. Concesión: Acto administrativo emitido por el Gobernador de acuerdo al interés público, mediante el cual faculta a las personas físicas y morales para explotar el servicio público de transporte;
 
-X. Concesionario: Persona titular de los derechos de una concesión para explotar el servicio público de transporte;
+*Fracción reformada POG 10-08-2024 (Decreto 456*
 
-XI. Consejo Estatal: Consejo Estatal del Tránsito y Transporte;
+X. Concesionario: Al Titular de los derechos de una concesión para explotar el servicio público de transporte;
+
+*Fracción reformada POG 10-08-2024(Decreto 456*
+
+XI. Consejo Estatal: Consejo Estatal de Tránsito y Transporte;
+
+*Fracción reformada POG 10-08-2024 (Decreto 456*
 
 XII. Detenido: Persona que es asegurada por la probable comisión de una infracción administrativa y puesta a disposición del oficial calificador;
 
+*Fracción adicionada POG 10-08-2024 (Decreto 456*
+
 XIII. Gobernador o Gobernadora: Persona titular del Poder Ejecutivo del estado de Zacatecas;
+
+*Fracción reformada POG 31 de mayo de 2017 (Decreto 146*
+
+*Fracción reformada POG 10-08-2024 (Decreto 456*
 
 XIV. Ley: Ley de Transporte, Tránsito y Vialidad del Estado de Zacatecas;
 
+*Fracción reformada POG 31 de mayo de 2017 (Decreto 146*
+
+*Fracción reformada POG 10-08-2024 (Decreto 456*
+
 XV. Ley General: Ley General de Movilidad y Seguridad Vial;
 
+*Fracción derogada POG 31 de mayo de 2017 (Decreto 146*
+
+*Fracción reformada POG 10-08-2024 (Decreto 456*
+
 XVI. Licencia de conducir: Documento expedido por la Secretaría de Seguridad a fin de certificar que el conductor, tiene la capacidad física, los conocimientos y la habilidad necesaria para operar vehículos automotores;
+
+*Fracción reformada POG 10-08-2024 (Decreto 456*
 
 XVII. Medidas de alcohol en la sangre:
 
 a) mg/L: Miligramos por litro.
 
-b) g/Dl: Gramos por decilitro;
+b) g/Dl: Gramos por decilitro; …
+
+*Fracción derogada POG 31 de mayo de 2017 (Decreto 146*
+
+*Fracción reformada POG 10-08-2024 (Decreto 456*
 
 XVIII. Movilidad: Conjunto de desplazamientos de personas, bienes y mercancías, a través de diversos modos, orientados a satisfacer las necesidades de las personas;
 
+*Fracción reformada POG 10-08-2024 (Decreto 456*
+
 XIX. Oficial calificador: Persona que conoce, califica y sanciona a las personas cuando cometen infracción que amerite arresto administrativo;
+
+*Fracción derogada POG 31 de mayo de 2017 (Decreto 146*
+
+*Fracción adicionada POG 10-08-2024 (Decreto 456*
 
 XX. Operador: La persona que tenga una concesión de transporte público o que sea trabajador del mismo;
 
+*Fracción reformada POG 31 de mayo de 2017 (Decreto 146*
+
+*Fracción reformada POG 10-08-2024 (Decreto 456*
+
 XXI. Persona peatona: La persona que transita a pie;
+
+*Fracción reformada POG 10-08-2024 (Decreto 456*
 
 XXII. Planes: A los distintos Planes Integrales de Movilidad Urbana Sustentable de las zonas urbanas o conurbadas del Estado de Zacatecas;
 
+*Fracción reformada POG 10-08-2024 (Decreto 456*
+
 XXIII. Prueba de alcoholemia: Análisis para determinar la presencia o no de alcohol en la sangre de una persona, puede ser directamente de la sangre, o indirectamente por la cantidad de alcohol presente en aire espirado por conductores de vehículos motorizados, y que en caso de ser positivo, cuantifica el nivel para aplicar las sanciones correspondientes;
+
+*Fracción adicionada POG 10-08-2024 (Decreto 456*
 
 XXIV. Registro: Matriculación de los vehículos que circulen en el Estado de Zacatecas, operado e instituido por la Secretaría de Finanzas de Gobierno del Estado;
 
+*Fracción reformada POG 10-08-2024 (Decreto 456*
+
 XXV. Reincidencia: La violación de la Ley o de sus reglamentos por la misma causa, en más de una ocasión, en el lapso de un año;
+
+*Fracción adicionada POG 10-08-2024 (Decreto 456*
 
 XXVI. Reglamento General: Reglamento General de la Ley de Transporte, Tránsito y Vialidad del Estado de Zacatecas;
 
+*Fracción adicionada POG 10-08-2024 (Decreto 456*
+
 XXVII. Secretaría General: Secretaría General de Gobierno del Estado de Zacatecas;
+
+*Fracción reformada POG 10-08-2024 (Decreto 456*
 
 XXVIII. Secretaría de Seguridad: Secretaría de Seguridad Pública del Gobierno del Estado de Zacatecas;
 
+*Fracción reformada POG 10-08-2024 (Decreto 456*
+
 XXIX. Seguridad vial: Conjunto de políticas y sistemas orientados a controlar los factores de riesgo, con el fin de prevenir y reducir las muertes y lesiones graves ocasionadas por siniestros de tránsito;
+
+*Fracción reformada POG 10-08-2024 (Decreto 456*
 
 XXX. Suspensión de derechos: A la suspensión temporal de los derechos derivados de licencias para conducir vehículos, permisos experimentales o de las concesiones para prestar servicios públicos de transporte;
 
+*Fracción reformada POG 10-08-2024 (Decreto 456*
+
 XXXI. Tránsito: la acción o efecto de desplazarse por la vía pública;
+
+*Fracción reformada POG 10-08-2024 (Decreto 456*
 
 XXXII. Transporte público: Al servicio de carga o pasajeros que se presta al público mediante el cobro de una tarifa, que deberá estar previamente autorizada por el Gobernador;
 
+*Fracción adicionada POG 31 de mayo de 2017 (Decreto 146*
+
+*Fracción reformada POG 10-08-2024 (Decreto 456*
+
 XXXIII. UMA: Unidad de Medida y Actualización: es una referencia económica que sirve como base para calcular los pagos, obligaciones o multas, su valor actualizado se publica anualmente;
 
+*Fracción adicionada POG 23 de noviembre de 2019 (Decreto 167*
+
+*Fracción adicionada POG 10-08-2024 (Decreto 456*
+
 XXXIV. Vehículo: Todo medio terrestre motorizado o de propulsión ya sea para carga o pasajeros, y
+
+*Fracción reformada POG 10-08-2024 (Decreto 456*
 
 XXXV. Vías públicas:
 
@@ -145,43 +227,45 @@ c) Las carreteras, caminos o calles construidos por los particulares con sus rec
 
 d) Las avenidas, calles, calzadas, paseos, plazas, puentes peatonales y demás lugares de tránsito público.
 
+*Fracción reformada POG 10-08-2024 (Decreto 456*
+
 ###### Artículo 3.
 
 El Gobernador es la máxima autoridad facultada para decretar y ordenar la aplicación de las medidas que considere pertinentes para la ejecución de esta Ley.
 
 ###### Artículo 4.
 
-*REFORMADO, P.O. 31 DE MAYO DE 2017*
-
 Corresponde al Gobernador, a través de la Secretaría General, aprobar los planes, organizar y administrar el régimen de concesiones y la prestación del servicio público de transporte, en las modalidades que señale la Ley y sus reglamentos.
+
+*Artículo reformado POG 31 de mayo de 2017 (Decreto 146*
 
 ###### Artículo 5.
 
-(DEROGADO, P.O. 31 DE MAYO DE 2017)
+*Artículo derogado POG 31 de mayo de 2017 (Decreto 146*
 
 ###### Artículo 6.
 
-*REFORMADO, P.O. 31 DE MAYO DE 2017*
-
 La Secretaría General garantizará espacios en los vehículos del servicio público de transporte a los usuarios que sean personas con discapacidad, las mujeres gestantes y los adultos mayores.
+
+*Artículo reformado POG 31 de mayo de 2017 (Decreto 146*
 
 ###### Artículo 6 Bis.
 
-*ADICIONADO, P.O. 31 DE MAYO DE 2017*
-
 La Secretaría de Seguridad vigilará que se respeten los lugares destinados para el estacionamiento de vehículos que transporten personas con discapacidad, mujeres gestantes y adultos mayores, así como los destinados para el ascenso y descenso de las unidades del servicio público de transporte.
+
+*Artículo adicionado POG 31 de mayo de 2017 (Decreto 146*
 
 ###### Artículo 7.
 
-*REFORMADO, P.O. 31 DE MAYO DE 2017*
-
 En materia de operativos policiales, la Secretaría de Seguridad se coordinará con las corporaciones municipales, estatales y federales de acuerdo a los lineamientos y directrices que para el efecto se emitan.
+
+*Artículo reformado POG 31 de mayo de 2017 (Decreto 146*
 
 ###### Artículo 8.
 
 Todos los miembros de las distintas corporaciones policiales, estarán obligados a prestar auxilio en el ámbito de sus respectivas atribuciones a las autoridades de tránsito en el desempeño de sus funciones.
 
-#### Capítulo II · De las Autoridades y sus Atribuciones
+#### CAPÍTULO II · De las Autoridades y sus Atribuciones
 
 ###### Artículo 9.
 
@@ -189,31 +273,37 @@ Compete la aplicación de la presente Ley a las siguientes autoridades:
 
 I. Al Gobernador;
 
-*REFORMADA, P.O. 31 DE MAYO DE 2017*
-
 II. A la Secretaría General;
 
-*REFORMADA, P.O. 31 DE MAYO DE 2017*
+*Fracción reformada POG 31 de mayo de 2017 (Decreto 146*
 
 III. A la Secretaría de Finanzas;
 
-IV. A los Recaudadores de Rentas que dependan de la Secretaría de Finanzas;
+*Fracción reformada POG 31 de mayo de 2017 (Decreto 146*
 
-*REFORMADA, P.O. 10 DE AGOSTO DE 2024*
+IV. A los Recaudadores de Rentas que dependan de la Secretaría de Finanzas;
 
 V. A la Secretaría de Seguridad y sus áreas de Policía Vial Preventiva y Centro de Sanciones Administrativas;
 
-*REFORMADA, P.O. 31 DE MAYO DE 2017*
+*Fracción reformada POG 31 de mayo de 2017 (Decreto 146*
+
+*Fracción reformada POG 10-08-2024 (Decreto 456*
 
 VI. A la Secretaría de Economía;
 
-*REFORMADA, P.O. 31 DE MAYO DE 2017*
+*Fracción reformada POG 31 de mayo de 2017 (Decreto 146*
 
 VII. A la Secretaría del Agua y Medio Ambiente;
 
-VIII. (DEROGADA, P.O. 31 DE MAYO DE 2017)
+*Fracción reformada POG 31 de mayo de 2017 (Decreto 146*
 
-IX. (DEROGADA, P.O. 31 DE MAYO DE 2017)
+VIII. …
+
+*Fracción derogada POG 31 de mayo de 2017 (Decreto 146*
+
+IX. …
+
+*Fracción derogada POG 31 de mayo de 2017 (Decreto 146*
 
 X. A los Ayuntamientos.
 
@@ -227,15 +317,15 @@ II. La Policía Estatal;
 
 III. La Policía Preventiva de los Municipios;
 
-*REFORMADA, P.O. 31 DE MAYO DE 2017*
-
 IV. El Instituto Zacatecano de Ciencias Forenses de la Fiscalía General de Justicia del Estado y el personal dependiente del mismo;
+
+*Fracción reformada POG 31 de mayo de 2017 (Decreto 146*
 
 V. El Consejo Estatal, y
 
-*REFORMADA, P.O. 31 DE MAYO DE 2017*
-
 VI. La Secretaría de Desarrollo Urbano, Vivienda y Ordenamiento Territorial.
+
+*Fracción reformada POG 31 de mayo de 2017 (Decreto 146*
 
 ###### Artículo 11.
 
@@ -243,19 +333,21 @@ Son atribuciones del Gobernador:
 
 I. Reglamentar, instituir, organizar y controlar el financiamiento del Registro;
 
-*REFORMADA, P.O. 31 DE MAYO DE 2017*
-
 II. Coordinar y ejercer el mando supremo de las instituciones policiales, incluidas las encargadas del tránsito y la seguridad vial, con base en lo dispuesto por la Constitución Política del Estado, organizarlas y movilizarlas conforme a las necesidades y requerimientos que demande el interés público;
+
+*Fracción reformada POG 31 de mayo de 2017 (Decreto 146*
 
 III. Celebrar convenios de coordinación en materia de tránsito de vehículos y transporte público con las otras entidades federativas y municipios del Estado;
 
-IV. (DEROGADA, P.O. 31 DE MAYO DE 2017)
+IV. Se deroga.
+
+*Fracción derogada POG 31 de mayo de 2017 (Decreto 146*
 
 V. Convocar a concurso para el otorgamiento de concesiones sobre la prestación del servicio público de transporte en cualquiera de sus modalidades;
 
-*REFORMADA, P.O. 31 DE MAYO DE 2017*
-
 VI. Participar en las Sesiones del Consejo Estatal, cuando así lo estime necesario;
+
+*Fracción reformada POG 31 de mayo de 2017 (Decreto 146*
 
 VII. Con base en la Ley, otorgar, cancelar, modificar, autorizar la transmisión, suspender o revocar las concesiones de explotación del servicio público de transporte en cualquiera de sus modalidades;
 
@@ -269,67 +361,71 @@ XI. Aprobar las tarifas del servicio público de transporte;
 
 XII. Establecer las medidas necesarias para evitar que en la prestación del servicio público de transporte se efectúen prácticas monopólicas o de competencia desleal o que afecten la prestación general, regular, la seguridad y la eficiencia de tal servicio;
 
-*REFORMADA, P.O. 4 DE OCTUBRE DE 2025*
+XIII. Promover, impulsar e implementar programas tendientes a fomentar el uso del transporte no motorizado, el uso de la bicicleta como medio de transporte alternativo y no contaminante, en colaboración con las autoridades municipales, lo anterior debe ser prioridad en la planeación y ejecución de acciones en favor de peatones y ciclistas.
 
-XIII. Promover, impulsar e implementar programas tendientes a fomentar el uso del transporte no motorizado, el uso de la bicicleta como medio de transporte alternativo y no contaminante, en colaboración con las autoridades municipales, lo anterior debe ser prioridad en la planeación y ejecución de acciones en favor de peatones y ciclistas;
+*Fracción adicionada POG 23 de noviembre de 2019 (Decreto 167*
 
-*REUBICADA [N. DE E. ANTES FRACCIÓN XIII], P.O. 4 DE OCTUBRE DE 2025*
+*Fracción reformada POG 04-10-2025 (Decreto 529*
 
 XIV. Promover la más amplia participación ciudadana que sea posible en el análisis y propuestas de solución de los problemas de tránsito y transporte. También, instituir mecanismos de consulta popular para mejorar el servicio público de transporte;
 
-*REUBICADA [N. DE E. ANTES FRACCIÓN XIV], P.O. 4 DE OCTUBRE DE 2025*
+*Fracción reformada POG 04-10-2025 (Decreto 529*
 
 XV. Impulsar que en el servicio público de transporte de pasajeros se destinen espacios para personas con discapacidad, personas adultas mayores y mujeres gestantes;
 
-*REUBICADA [N. DE E. ANTES FRACCIÓN XV], P.O. 4 DE OCTUBRE DE 2025*
+*Fracción reformada POG 31 de mayo de 2017 (Decreto 146*
+
+*Fracción reformada POG 04-10-2025 (Decreto 529*
 
 XVI. Otorgar concesiones o permisos experimentales de arrastre, guarda y custodia de vehículos, así como autorizar las tarifas correspondientes;
 
-*REUBICADA [N. DE E. ANTES FRACCIÓN XVI], P.O. 4 DE OCTUBRE DE 2025*
+*Fracción reformada POG 04-10-2025 (Decreto 529*
 
 XVII. Aprobar las nuevas modalidades del servicio público de transporte, derivadas de los avances tecnológicos;
 
-*REUBICADA [N. DE E. ANTES FRACCIÓN XVII], P.O. 4 DE OCTUBRE DE 2025*
+*Fracción reformada POG 04-10-2025 (Decreto 529*
 
 XVIII. Ordenar la inspección y vigilancia necesarias a fin de que las concesiones y permisos experimentales cumplan con las óptimas condiciones de higiene, comodidad y seguridad en la prestación del servicio público de transporte;
 
-*REFORMADA Y REUBICADA, [N. DE E. ANTES FRACCIÓN XVIII] P.O. 4 DE OCTUBRE DE 2025*
+*Fracción reformada POG 04-10-2025 (Decreto 529*
 
 XIX. Promover e impulsar los programas tendientes a la profesionalización del personal de tránsito y seguridad vial y, en su caso, coadyuvar con las instituciones que pretendan dicho propósito;
 
-*REUBICADA [N. DE E. ANTES FRACCIÓN XIX], P.O. 4 DE OCTUBRE DE 2025*
+*Fracción reformada POG 31 de mayo de 2017 (Decreto 146*
+
+*Fracción reformada POG 04-10-2025 (Decreto 529*
 
 XX. Decretar, provisional o definitivamente, la intervención del Estado en la prestación de los servicios públicos de transporte, cuando así lo exija el interés social;
 
-*REFORMADA Y REUBICADA, [N. DE E. ANTES FRACCIÓN XX] P.O. 4 DE OCTUBRE DE 2025*
+*Fracción reformada POG 04-10-2025 (Decreto 529*
 
 XXI. Modificar, previa audiencia de los interesados, los itinerarios o rutas, los horarios y frecuencias de vehículos, tomando en cuenta el interés público, las áreas de riesgo para las mujeres y la demanda de transporte;
 
-*REFORMADA Y REUBICADA, [N. DE E. ANTES FRACCIÓN XXI] P.O. 4 DE OCTUBRE DE 2025*
+*Fracción reformada POG 04-10-2025 (Decreto 529*
 
 XXII. Aprobar los Planes y su instrumentación en las zonas urbanas o conurbadas de conformidad a lo que se establezca en los reglamentos de la presente Ley;
 
-*ADICIONADA, P.O. 4 DE OCTUBRE DE 2025*
+*Fracción reformada POG 04-10-2025 (Decreto 529*
 
 XXIII. Establecer las medidas necesarias para la prevención, atención y eliminación de la violencia contra las mujeres usuarias del trasporte público, y
 
-*REUBICADA [N. DE E. ANTES FRACCIÓN XXII], P.O. 4 DE OCTUBRE DE 2025*
+*Fracción adicionada POG 04-10-2025 (Decreto 529*
 
 XXIV. Las demás que expresa o tácitamente le otorga la presente Ley y otras disposiciones legales.
 
 ###### Artículo 12.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE MAYO DE 2017*
-
 Son atribuciones de la Secretaría General:
+
+*Párrafo reformado POG 31 de mayo de 2017 (Decreto 146*
 
 I. Auxiliar al Gobernador en el cumplimiento de las atribuciones que la Ley le señale en materia de transporte;
 
 II. Vigilar, supervisar y promover lo necesario, en la esfera de su competencia, para el cabal cumplimiento de lo ordenado por esta Ley;
 
-*REFORMADA, P.O. 4 DE OCTUBRE DE 2025*
-
 III. Proponer al Gobernador las políticas públicas y programas en materia de transporte que a éste corresponda establecer, en las que incorpore la perspectiva de género y se consideren las necesarias para la prevención, atención y eliminación de la violencia contra las mujeres;
+
+*Fracción reformada POG 04-10-2025 (Decreto 529*
 
 IV. Coordinar con los concesionarios y permisionarios la elaboración de programas que tiendan a mejorar el desarrollo del transporte público en Zacatecas;
 
@@ -339,25 +435,25 @@ VI. Proponer al Gobernador los dictámenes de procedencia, conforme a esta Ley, 
 
 VII. Tramitar los procedimientos que en la materia, le corresponda resolver al Gobernador y presentar a éste los proyectos de resolución correspondientes;
 
-*REFORMADA, P.O. 31 DE MAYO DE 2017*
-
 VIII. Recibir, tramitar e instruir el procedimiento para el otorgamiento, modificación, renovación, transmisión, suspensión, revocación y cancelación de concesiones y permisos experimentales del servicio público de transporte;
+
+*Fracción reformada POG 31 de mayo de 2017 (Decreto 146*
 
 IX. Proponer al Gobernador los acuerdos administrativos para la suspensión y revocación de las concesiones del servicio público de transporte, y
 
-*REFORMADA, P.O. 31 DE MAYO DE 2017*
-
 X. Organizar, controlar y vigilar el servicio público de transporte en el Estado, con las pautas generales que señale el Gobernador;
 
-*ADICIONADA, P.O. 31 DE MAYO DE 2017*
+*Fracción reformada POG 31 de mayo de 2017 (Decreto 146*
 
 XI. Participar, en coordinación con la Secretaría de Desarrollo Urbano, Vivienda y Ordenamiento Territorial, en la elaboración y actualización de los Planes;
 
-*REFORMADA, P.O. 4 DE OCTUBRE DE 2025*
+*Fracción adicionada POG 31 de mayo de 2017 (Decreto 146*
 
 XII. Realizar los estudios necesarios para adecuar el servicio público de transporte de acuerdo con las necesidades sociales considerando las áreas de riesgo para las mujeres;
 
-*ADICIONADA, P.O. 31 DE MAYO DE 2017*
+*Fracción adicionada POG 31 de mayo de 2017 (Decreto 146*
+
+*Fracción reformada POG 04-10-2025 (Decreto 529*
 
 XIII. Organizar programas de aplicación permanente de:
 
@@ -369,55 +465,59 @@ c) Preservación del medio ambiente en la prestación del servicio público del 
 
 d) Respeto a los derechos de los niños, adultos mayores, mujeres gestantes y personas con discapacidad para acceder al servicio público de transporte;
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2025*
+*Fracción adicionada POG 31 de mayo de 2017 (Decreto 146*
 
 e) Promover el uso de la bicicleta como medio de transporte alternativo a los medios de transporte motorizados, así como de su uso deportivo y recreativo para mejorar la salud pública, de sustitución de energéticos para el mejoramiento del ambiente y de desarrollo sustentable; dichos programas deben incluir la seguridad en la vía pública a las personas que se desplazan en bicicleta.
 
-*ADICIONADA, P.O. 31 DE MAYO DE 2017*
+*Fracción adicionada POG 23 de noviembre de 2019 (Decreto 167*
+
+*Inciso reformado POG 04-10-2025 (Decreto 529*
 
 XIV. Imponer las sanciones aplicables a los infractores de esta Ley y los reglamentos que deriven de las atribuciones que la misma otorga, dentro del ámbito de su competencia.
 
 Para efectos de lo dispuesto en esta fracción, los mencionados reglamentos precisarán los servidores públicos que puedan ejercer la facultad sancionadora;
 
-*ADICIONADA, P.O. 31 DE MAYO DE 2017*
+*Fracción adicionada POG 31 de mayo de 2017 (Decreto 146*
 
 XV. Actuar como árbitro o mediador en los conflictos que se susciten entre los concesionarios y permisionarios del transporte público, cuando unos u otros lo soliciten por escrito; pero en caso de no ser posible llegar a un acuerdo conciliatorio, proceder con apego estricto a lo ordenado por la Ley y sus reglamentos;
 
-*ADICIONADA, P.O. 31 DE MAYO DE 2017*
+*Fracción adicionada POG 31 de mayo de 2017 (Decreto 146*
 
 XVI. Con la aprobación del Gobernador, expedir el Manual de Organización y Procedimientos, los acuerdos y circulares de carácter interno en materia de servicio público de transporte.
 
-*ADICIONADA, P.O. 31 DE MAYO DE 2017*
+*Fracción adicionada POG 31 de mayo de 2017 (Decreto 146*
 
 XVII. Determinar los exámenes médicos y de conocimientos en la materia a que deban sujetarse el conductor de un vehículo del servicio público de transporte, así como el procedimiento para ser acreditado;
 
-*ADICIONADA, P.O. 31 DE MAYO DE 2017*
+*Fracción adicionada POG 31 de mayo de 2017 (Decreto 146*
 
 XVIII. Vigilar la estricta observancia de las tarifas del servicio público de transporte;
 
-*ADICIONADA, P.O. 31 DE MAYO DE 2017*
+*Fracción adicionada POG 31 de mayo de 2017 (Decreto 146*
 
 XIX. Vigilar y evitar prácticas monopólicas o de competencia desleal en el transporte público;
 
-*ADICIONADA, P.O. 31 DE MAYO DE 2017*
+*Fracción adicionada POG 31 de mayo de 2017 (Decreto 146*
 
 XX. Fungir como instancia conciliadora en los conflictos que se generen entre concesionarios y particulares, derivados de la prestación del servicio, y
 
-*ADICIONADA, P.O. 31 DE MAYO DE 2017*
+*Fracción adicionada POG 31 de mayo de 2017 (Decreto 146*
 
 XXI. Las demás que le atribuyan la presente Ley y sus reglamentos.
 
-###### Artículo 13.
+*Fracción adicionada POG 31 de mayo de 2017 (Decreto 146*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE MAYO DE 2017*
+###### Artículo 13.
 
 Son atribuciones de la Secretaría de Finanzas:
 
+*Párrafo reformado POG 31 de mayo de 2017 (Decreto 146*
+
 I. Expedir placas, tarjetas, calcomanías y demás signos de identificación que por la naturaleza de los vehículos y condiciones de prestación de los servicios, se consideren necesarios;
 
-*REFORMADA, P.O. 31 DE MAYO DE 2017*
-
 II. Controlar el Registro de vehículos dados de alta en el Estado y mantenerlo actualizado, en coordinación con la Secretaría de Seguridad;
+
+*Fracción reformada POG 31 de mayo de 2017 (Decreto 146*
 
 III. Diseñar y emitir los formatos para el control vehicular, conforme a los lineamientos y normas correspondientes;
 
@@ -427,17 +527,19 @@ V. Las demás que establezca la presente Ley.
 
 ###### Artículo 14.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE MAYO DE 2017*
-
 Son atribuciones de la Secretaría de Seguridad:
 
-*REFORMADA, P.O. 4 DE OCTUBRE DE 2025*
+*Párrafo reformado POG 31 de mayo de 2017 (Decreto 146*
 
 I. Planear, organizar, controlar y vigilar el tránsito y la seguridad vial dentro del Estado para garantizar el libre tránsito y la seguridad de las personas, debiendo favorecer en todo momento a la persona, los grupos en situación de vulnerabilidad y sus necesidades, garantizando la prioridad en el uso y disposición de las vías, de acuerdo con la jerarquía de la movilidad establecida en el artículo 6 de la Ley General de Movilidad y Seguridad Vial;
 
-*REFORMADA, P.O. 31 DE MAYO DE 2017*
+*Fracción reformada POG 31 de mayo de 2017 (Decreto 146*
+
+*Fracción reformada POG 04-10-2025 (Decreto 529*
 
 II. Coordinar y ejercer el mando de la institución policial encargada del tránsito y la seguridad vial en el Estado, para organizarla y movilizarla, conforme a las necesidades y requerimientos del interés público, sin menoscabo de las atribuciones de mando supremo de las instituciones policiales que ejerza el Gobernador del Estado;
+
+*Fracción reformada POG 31 de mayo de 2017 (Decreto 146*
 
 III. Fijar y conducir las políticas públicas en materia de tránsito y vialidad y vigilar el cumplimiento de la presente Ley en su respectiva competencia;
 
@@ -445,23 +547,21 @@ IV. Promover programas de educación vial y prevención de hechos de tránsito;
 
 V. Garantizar la seguridad de las personas que utilicen la vialidad a fin de manifestar sus ideas, demandas o peticiones ante la autoridad competente, y
 
-*REFORMADA, P.O. 31 DE MAYO DE 2017*
-
 VI. Establecer programas y lineamientos de acuerdo con las normas estatales y federales aplicables al ingreso, permanencia, promoción, profesionalización, cese o remoción de los integrantes de la corporación de policía encargada del tránsito y la seguridad vial del Estado;
 
-*ADICIONADA, P.O. 31 DE MAYO DE 2017*
+*Fracción reformada POG 31 de mayo de 2017 (Decreto 146*
 
 VII. Vigilar el estricto cumplimiento de esta Ley, sus reglamentos y demás disposiciones legales relacionadas;
 
-*ADICIONADA, P.O. 31 DE MAYO DE 2017*
+*Fracción adicionada POG 31 de mayo de 2017 (Decreto 146*
 
 VIII. Participar, en coordinación con la Secretaría de Desarrollo Urbano, Vivienda y Ordenamiento Territorial, en la elaboración y actualización de los Planes;
 
-*ADICIONADA, P.O. 31 DE MAYO DE 2017*
+*Fracción adicionada POG 31 de mayo de 2017 (Decreto 146*
 
 IX. Realizar los estudios necesarios para mejorar el tránsito y la seguridad vial de acuerdo con las necesidades sociales;
 
-*ADICIONADA, P.O. 31 DE MAYO DE 2017*
+*Fracción adicionada POG 31 de mayo de 2017 (Decreto 146*
 
 X. Instrumentar en coordinación con otras dependencias y con los Municipios, programas y campañas permanentes de:
 
@@ -473,129 +573,137 @@ c) Educación vial y cortesía urbana;
 
 d) Prevención de hechos de tránsito y medidas de seguridad vial;
 
-*REFORMADO, P.O. 10 DE AGOSTO DE 2024*
+e) Preservación del medio ambiente en materia de tránsito y vialidad;
 
-e) Preservación del medio ambiente en materia de tránsito y vialidad,
-
-*REFORMADO, P.O. 10 DE AGOSTO DE 2024*
+*Fracción reformada POG 10-08-2024 (Decreto 456*
 
 f) Respeto a los derechos de los niños, adultos mayores, mujeres gestantes y personas con discapacidad, incluyendo las medidas de infraestructura vial que permitan hacer efectivos tales derechos, y
 
-*ADICIONADO, P.O. 10 DE AGOSTO DE 2024*
+*Fracción adicionada POG 31 de mayo de 2017 (Decreto 146*
+
+*Fracción reformada POG 10-08-2024 (Decreto 456*
 
 g) Implementar programas integrales de información, educación e investigación en materia de sensibilización y formación sobre movilidad y seguridad vial con enfoque especial en prevención, conforme los criterios establecidos en la Ley General.
 
 Para prevenir muertes y lesiones graves por siniestros viales, se implementará un programa específico en coordinación con la Secretaría de Salud del Estado;
 
-*ADICIONADA, P.O. 31 DE MAYO DE 2017*
+*Fracción adicionada POG 10-08-2024 (Decreto 456*
 
 XI. Proponer a las instancias correspondientes, alternativas que permitan una mejor utilización de las vías públicas, agilizar el tránsito de las mismas y disminuir los índices de contaminación ambiental producidos por el tránsito de vehículos;
 
-*ADICIONADA, P.O. 31 DE MAYO DE 2017*
+*Fracción adicionada POG 31 de mayo de 2017 (Decreto 146*
 
 XII. Expedir licencias para el manejo de vehículos;
 
-*ADICIONADA, P.O. 31 DE MAYO DE 2017*
+*Fracción adicionada POG 31 de mayo de 2017 (Decreto 146*
 
 XIII. Imponer las sanciones aplicables a los infractores de esta Ley y los reglamentos que deriven de las atribuciones que la misma otorga, dentro del ámbito de su competencia.
 
 Para efectos de lo dispuesto en esta fracción, los mencionados reglamentos precisarán los servidores públicos que puedan ejercer la facultad sancionadora;
 
-*ADICIONADA, P.O. 31 DE MAYO DE 2017*
+*Fracción adicionada POG 31 de mayo de 2017 (Decreto 146*
 
 XIV. Con la aprobación del Gobernador, expedir el Manual de Organización y Procedimientos, los acuerdos y circulares de carácter interno respecto a las atribuciones que esta Ley y los reglamentos le otorgan;
 
-*ADICIONADA, P.O. 31 DE MAYO DE 2017*
+*Fracción adicionada POG 31 de mayo de 2017 (Decreto 146*
 
 XV. Imponer y aplicar las correcciones disciplinarias al personal operativo, que infrinja las disposiciones contenidas en la presente Ley, sus reglamentos y normas de aplicación general a todas las instituciones policiales del Estado;
 
-*ADICIONADA, P.O. 31 DE MAYO DE 2017*
+*Fracción adicionada POG 31 de mayo de 2017 (Decreto 146*
 
 XVI. Poner a disposición de las autoridades competentes, a los conductores, vehículos y objetos, cuando de los hechos se considere que se ha cometido un delito;
 
-*ADICIONADA, P.O. 31 DE MAYO DE 2017*
+*Fracción adicionada POG 31 de mayo de 2017 (Decreto 146*
 
 XVII. Establecer los operativos de prevención de hechos de tránsito, en puntos aleatorios en las vialidades;
 
-*ADICIONADA, P.O. 31 DE MAYO DE 2017*
+*Fracción adicionada POG 31 de mayo de 2017 (Decreto 146*
 
 XVIII. Operar y alimentar una base de datos en relación con los hechos de tránsito, infracciones a la Ley y a los reglamentos de conductores de vehículos;
 
-*ADICIONADA, P.O. 31 DE MAYO DE 2017*
+*Fracción adicionada POG 31 de mayo de 2017 (Decreto 146*
 
 XIX. Ejecutar medidas necesarias para el correcto y eficaz desarrollo de sus funciones;
 
-*ADICIONADA, P.O. 31 DE MAYO DE 2017*
+*Fracción adicionada POG 31 de mayo de 2017 (Decreto 146*
 
 XX. Ejecutar acciones tendientes al mejoramiento del tránsito y la seguridad vial;
 
-*ADICIONADA, P.O. 31 DE MAYO DE 2017*
+*Fracción adicionada POG 31 de mayo de 2017 (Decreto 146*
 
 XXI. Ejecutar las resoluciones que emita el Consejo de Honor y Justicia de las Instituciones Policiales del Estado;
 
-*ADICIONADA, P.O. 31 DE MAYO DE 2017*
+*Fracción adicionada POG 31 de mayo de 2017 (Decreto 146*
 
 XXII. Colocar, conservar y mejorar el sistema de señales preventivas, restrictivas, informativas y dispositivos de control, de acuerdo con la utilidad de cada vía, las necesidades de cada centro de población y la afluencia vehicular;
 
-*ADICIONADA, P.O. 31 DE MAYO DE 2017*
+*Fracción adicionada POG 31 de mayo de 2017 (Decreto 146*
 
 XXIII. Expedir permisos de carga y descarga, para conducir sin placas o sin tarjeta de circulación, de placas para demostración de vehículos nuevos y los demás que establezcan los reglamentos para garantizar el libre tránsito y la seguridad vial; y
 
-*ADICIONADA, P.O. 31 DE MAYO DE 2017*
+*Fracción adicionada POG 31 de mayo de 2017 (Decreto 146*
 
 XXIV. Las demás que le atribuyan la presente Ley y sus reglamentos.
 
+*Fracción adicionada POG 31 de mayo de 2017 (Decreto 146*
+
 ###### Artículo 15.
 
-(DEROGADO, P.O. 31 DE MAYO DE 2017)
+*Artículo derogado POG 31 de mayo de 2017 (Decreto 146*
 
 ###### Artículo 15 bis.
 
-*ADICIONADO, P.O. 31 DE MAYO DE 2017*
-
 El ejercicio de las facultades conferidas en esta Ley a la Secretaría de Seguridad, la Secretaría General y la Secretaría de Finanzas, podrán delegarse a las áreas administrativas que se establezcan en el o los reglamentos que para tal efecto expida el Poder Ejecutivo del Estado.
+
+*Artículo adicionado POG 31 de mayo de 2017 (Decreto 146*
 
 ###### Artículo 15 ter.
 
-*ADICIONADO, P.O. 31 DE MAYO DE 2017*
-
 Las autoridades señaladas en esta Ley podrán celebrar los convenios de colaboración necesarios para el adecuado y eficaz cumplimiento de sus respectivas atribuciones.
+
+*Artículo adicionado POG 31 de mayo de 2017 (Decreto 146*
 
 ###### Artículo 15 Quater.
 
-*ADICIONADO, P.O. 4 DE OCTUBRE DE 2025*
-
 Las autoridades deben establecer las bases para la coordinación entre el estado y los municipios a través de los planes de desarrollo, la política de movilidad y seguridad vial con un enfoque integral a la política de desarrollo urbano y ordenamiento territorial, que sea transversal con las políticas sectoriales aplicables en todo el territorio estatal, además de cumplir en todo momento, con los principios establecidos en la Ley General de Movilidad y Seguridad Vial.
+
+*Artículo adicionado POG 04-10-2025 (Decreto 529*
 
 ###### Artículo 16.
 
-*REFORMADO, P.O. 10 DE AGOSTO DE 2024*
-
 La Secretaría de Seguridad tendrá a su cargo la Dirección de Policía Vial Preventiva, responsable del tránsito y la seguridad vial, la que estará integrada por elementos de policía dedicados exclusivamente a las funciones de esa naturaleza, mismos que se regirán por los principios de legalidad, disciplina, objetividad, eficiencia, profesionalismo, honradez y respeto a los derechos humanos y se sujetarán a las normas, directrices y disposiciones en materia de seguridad pública, así como a los ordenamientos que regulan la selección, ingreso, formación, actualización, capacitación, evaluación, reconocimiento, certificación, promoción, permanencia, remoción, cese y registro de servidores públicos de las instituciones de seguridad pública.
+
+*Párrafo reformado POG 31 de mayo de 2017 (Decreto 146*
+
+*Párrafo reformado POG 10-08-2024 (Decreto 456*
 
 Los policías viales preventivos podrán tener a su cargo auxiliares viales, los cuales se sujetarán, en lo que corresponda, a las normas, directrices y disposiciones señaladas en el párrafo que antecede, en los términos del reglamento correspondiente.
 
-###### Artículo 17.
+*Párrafo adicionado POG 31 de mayo de 2017 (Decreto 146*
 
-*REFORMADO, P.O. 31 DE MAYO DE 2017*
+*Párrafo reformado POG 10-08-2024 (Decreto 456*
+
+###### Artículo 17.
 
 La unidad administrativa señalada en el artículo anterior tendrá atribuciones para otorgar seguridad vial y de tránsito. Para ello podrá realizar actividades de inspección y vigilancia para verificar el cumplimiento de las obligaciones, incluidas las fiscales, de los vehículos y conductores, y aplicar las providencias precautorias que esta Ley establece.
 
 Para los efectos del párrafo anterior, las autoridades viales podrán utilizar cualesquier dispositivos tecnológicos que permitan verificar el cumplimiento de las disposiciones de la presente Ley y su Reglamento, las conductas contrarias a los mismos y la identificación de las personas que los cometan.
 
-###### Artículo 18.
+*Artículo reformado POG 31 de mayo de 2017 (Decreto 146*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE MAYO DE 2017*
+###### Artículo 18.
 
 En cuanto a las funciones de la Secretaría de Seguridad, a través de los Reglamentos se establecerá:
 
-*REFORMADA, P.O. 31 DE MAYO DE 2017*
+*Párrafo reformado POG 31 de mayo de 2017 (Decreto 146*
 
 I. La estructura orgánica, jerárquica, línea de mando y los rangos;
 
-*REFORMADA, P.O. 31 DE MAYO DE 2017*
+*Fracción reformada POG 31 de mayo de 2017 (Decreto 146*
 
 II. El régimen disciplinario y las correcciones;
+
+*Fracción reformada POG 31 de mayo de 2017 (Decreto 146*
 
 III. Obligaciones;
 
@@ -603,9 +711,9 @@ IV. Responsabilidades;
 
 V. Atribuciones;
 
-*REFORMADA, P.O. 31 DE MAYO DE 2017*
-
 VI. Los servidores públicos que estén facultados para detener la marcha de un vehículo e imponer las sanciones y medios de apremio a que se refiere esta ley, así como su procedimiento;
+
+*Fracción reformada POG 31 de mayo de 2017 (Decreto 146*
 
 VII. Procedimiento para la atención a hechos de tránsito, y
 
@@ -615,27 +723,29 @@ VIII. Procedimiento para remover objetos de la vialidad.
 
 Son atribuciones de los Ayuntamientos:
 
-*REFORMADA, P.O. 31 DE MAYO DE 2017*
-
 I. El tránsito y la seguridad vial dentro de su ámbito competencial de acuerdo a lo dispuesto en la presente Ley, cuando se hayan cubierto los requisitos constitucionales para ejercer dichas funciones;
+
+*Fracción reformada POG 31 de mayo de 2017 (Decreto 146*
 
 II. Auxiliar al Ejecutivo del Estado en el cumplimiento de sus atribuciones y para integrar el Registro;
 
-*REFORMADA, P.O. 31 DE MAYO DE 2017*
-
 III. Someter a los procesos de selección, ingreso, formación, actualización, capacitación, permanencia, evaluación, reconocimiento, certificación y registro de los servidores públicos de las instituciones de seguridad pública, a los agentes o policías municipales que cumplan con las funciones de tránsito y seguridad vial, quienes se regirán por los principios de legalidad, objetividad, eficiencia, profesionalismo, honradez y respeto a los derechos humanos;
+
+*Fracción reformada POG 31 de mayo de 2017 (Decreto 146*
 
 IV. Las demás que señale la presente Ley, los reglamentos y otras disposiciones legales.
 
 ###### Artículo 20.
 
-*REFORMADO, P.O. 31 DE MAYO DE 2017*
-
 Las atribuciones de las autoridades auxiliares serán las que deriven del presente cuerpo normativo, los reglamentos de esta Ley y demás leyes aplicables en la materia. Así como las que deriven de sus respectivos ordenamientos.
 
-### Título SEGUNDO · DEL TRÁNSITO DE VEHÍCULOS, PEATONES, CICLISTAS, CONDUCTORES Y SEMOVIENTES
+*Artículo reformado POG 31 de mayo de 2017 (Decreto 146*
 
-#### Capítulo I · De los Vehículos
+### TÍTULO SEGUNDO · DEL TRÁNSITO DE VEHÍCULOS, PEATONES, CICLISTAS, CONDUCTORES Y SEMOVIENTES
+
+*Título reformado POG 23 de noviembre de 2019 (Decreto 167*
+
+#### CAPÍTULO I · De los Vehículos
 
 ###### Artículo 21.
 
@@ -675,89 +785,77 @@ Los vehículos con placas de otras Entidades Federativas que circulen por las v�
 
 Los vehículos con placas extranjeras que circulen en el Estado, podrán transitar solamente durante la vigencia del permiso otorgado a sus propietarios o poseedores por la autoridad federal competente, debiendo cumplir con las demás obligaciones establecidas en la presente Ley.
 
-#### Capítulo II · De los Peatones, Conductores y Semovientes
+#### CAPÍTULO II · De los Peatones, Conductores y Semovientes
 
 ###### Artículo 27.
 
-*REFORMADO, P.O. 23 DE NOVIEMBRE DE 2019*
-
 Los peatones y ciclistas que transiten por las vías públicas deberán cumplir, en lo que a ellos respecta, con las disposiciones de esta Ley y sus reglamentos, acatando las señales de la materia y las indicaciones que haga la corporación encargada de tránsito y la seguridad vial cuando ésta dirija la circulación.
+
+*Artículo reformado POG 31 de mayo de 2017 (Decreto 146) y 23 de noviembre de 2019 (Decreto 167*
 
 ###### Artículo 28.
 
-*REFORMADO, P.O. 23 DE NOVIEMBRE DE 2019*
-
 Los peatones y ciclistas en todos los cruceros que carezcan de señales o dispositivos para controlar el tránsito, tendrán preferencia de paso y en aquellos lugares en que el tránsito sea controlado por los elementos de la Secretaría de Seguridad, ésta deberá velar por su seguridad.
+
+*Artículo reformado POG 31 de mayo de 2017 (Decreto 146) y 23 de noviembre de 2019 (Decreto 167*
 
 ###### Artículo 29.
 
 Los peatones no deberán transitar por las superficies de rodamiento de las vías públicas destinadas a la circulación de vehículos, ni cruzar las vías rápidas por lugares no autorizados al efecto.
 
-###### Artículo 29 Bis.
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE OCTUBRE DE 2025*
+###### Artículo 29 BIS.
 
 Serán obligaciones y derechos de los ciclistas:
 
-*ADICIONADA, P.O. 23 DE NOVIEMBRE DE 2019*
+Proemio reformado POG 04-10-2025 (Decreto 529)
 
 I. Respetar las disposiciones legales y reglamentarias, las señales de tránsito y las indicaciones de los elementos de la Secretaría de Seguridad Pública responsables de vigilar el cumplimiento de las normas de tránsito;
 
-*ADICIONADA, P.O. 23 DE NOVIEMBRE DE 2019*
-
 II. Respetar los señalamientos y dispositivos que regulen la circulación vial compartida o la exclusiva, los espacios de circulación o accesibilidad peatonal y dar preferencia a las personas con discapacidad;
-
-*ADICIONADA, P.O. 23 DE NOVIEMBRE DE 2019*
 
 III. Circular en el sentido de la vía;
 
-*ADICIONADA, P.O. 23 DE NOVIEMBRE DE 2019*
-
 IV. No exceder la capacidad de transporte o carga de la bicicleta, evitando transportar a niños y niñas menores de cuatro años a menos que sea en un asiento especial para ese fin;
-
-*ADICIONADA, P.O. 23 DE NOVIEMBRE DE 2019*
 
 V. Mantener su bicicleta en buen estado de modo que no corra riesgo de accidentes por la falla de la misma;
 
-*ADICIONADA, P.O. 23 DE NOVIEMBRE DE 2019*
-
 VI. Usar aditamentos, bandas reflejantes y en su caso luces, para uso nocturno;
-
-*ADICIONADA, P.O. 23 DE NOVIEMBRE DE 2019*
 
 VII. Rebasar sólo por el carril izquierdo; y
 
-*REFORMADA, P.O. 4 DE OCTUBRE DE 2025*
-
 VIII. Indicar la dirección de su giro o cambio de carril, mediante señales con el brazo o la mano. El Ejecutivo dispondrá en los reglamentos y normas técnicas correspondientes, los implementos con los que deban contar los vehículos de movilidad no motorizada;
 
-*ADICIONADA, P.O. 4 DE OCTUBRE DE 2025*
+*Artículo adicionado POG 23 de noviembre de 2019 (Decreto 167*
+
+*Fracción reformada POG 04-10-2025 (Decreto 529*
 
 IX. Contar, preferentemente, con una zona de espera que salvaguarde su integridad física y que se garantice su respeto por parte de los conductores de vehículos motorizados;
 
-*ADICIONADA, P.O. 4 DE OCTUBRE DE 2025*
+*Fracción adicionada POG 04-10-2025 (Decreto 529*
 
 X. Se respete la distancia entre el vehículo automotor y el ciclista, mínimo de 1.5 metros;
 
-*ADICIONADA, P.O. 4 DE OCTUBRE DE 2025*
+*Fracción adicionada POG 04-10-2025 (Decreto 529*
 
 XI. Obtener preferencia sobre el tránsito vehicular;
 
-*ADICIONADA, P.O. 4 DE OCTUBRE DE 2025*
+*Fracción adicionada POG 04-10-2025 (Decreto 529*
 
 XII. Se implementen medidas para garantizar la protección al ciclista;
 
-*ADICIONADA, P.O. 4 DE OCTUBRE DE 2025*
+*Fracción adicionada POG 04-10-2025 (Decreto 529*
 
 XIII. Acceder a los programas de estímulo al uso de la bicicleta que promuevan e implementen las instituciones gubernamentales, en los términos de la presente Ley;
 
-*ADICIONADA, P.O. 4 DE OCTUBRE DE 2025*
+*Fracción adicionada POG 04-10-2025 (Decreto 529*
 
 XIV. Hacer uso de los estacionamientos para bicicleta que para tales efectos implementen las autoridades, y
 
-*ADICIONADA, P.O. 4 DE OCTUBRE DE 2025*
+*Fracción adicionada POG 04-10-2025 (Decreto 529*
 
 XV. Los demás derechos que establezcan otras disposiciones legales o reglamentarias.
+
+*Fracción adicionada POG 04-10-2025 (Decreto 529*
 
 ###### Artículo 30.
 
@@ -769,15 +867,15 @@ Los escolares tendrán derecho preferente de paso en todas las intersecciones y 
 
 ###### Artículo 32.
 
-*REFORMADO, P.O. 31 DE MAYO DE 2017*
-
 Además de los derechos que correspondan a los peatones, en general, específicamente tendrán preferencia de paso en todos los cruceros o zonas de espacio peatonal: los niños, los adultos mayores, las mujeres en estado de embarazo y las personas con discapacidad. De igual forma, se deberá dar prioridad en el abordaje y descenso de vehículos de transporte público.
+
+*Artículo reformado POG 31 de mayo de 2017 (Decreto 146*
 
 ###### Artículo 33.
 
-*REFORMADO, P.O. 31 DE MAYO DE 2017*
-
 La Secretaría de Seguridad ordenará e instalará en las vías públicas reguladas por esta Ley y sus reglamentos, las señales para facilitar la protección, el acceso y desplazamiento de las personas con discapacidad. Para tal efecto se establecerá la coordinación necesaria con otras autoridades que resulten competentes con el objetivo de que en las modificaciones urbanas o en las nuevas urbanizaciones se incluya la construcción de rampas y cajones especiales de estacionamiento que contribuyan a tal finalidad.
+
+*Artículo reformado POG 31 de mayo de 2017 (Decreto 146*
 
 ###### Artículo 34.
 
@@ -799,9 +897,9 @@ I. Portar la documentación necesaria para conducir vehículos;
 
 II. Usar dispositivos como cinturones de seguridad y sillas especiales para niños, prohibiéndose el transporte de niños, mascotas u objetos en brazos del conductor o acompañantes;
 
-*REFORMADA, P.O. 31 DE MAYO DE 2017*
-
 III. Acatar las indicaciones de la Secretaría de Seguridad y sus elementos, así como los dispositivos electrónicos, gráficos, sonoros y de tiempo que regulan el tránsito por las vialidades;
+
+*Fracción reformada POG 31 de mayo de 2017 (Decreto 146*
 
 IV. Conocer el significado de las señalizaciones así como su clasificación;
 
@@ -809,13 +907,9 @@ V. Respetar al peatón y a las vialidades de tránsito peatonal, prohibiendo arr
 
 VI. Respetar los carriles de conducción, condiciones para rebasar vehículos, cambios de dirección, preferencias de paso, y
 
-*REFORMADA, P.O. 10 DE AGOSTO DE 2024*
+VII. Someterse ante la autoridad a la prueba de alcoholemia. Cuando la persona conductora se niegue a la práctica de la prueba será sancionada con multa de 150 a 210 UMA, la cual se aplicará luego de que el personal responsable del operativo le comunique las consecuencias de su negativa..
 
-VII. Someterse ante la autoridad a la prueba de alcoholemia.
-
-*[N. DE E. PERTENECE A LA FRACCIÓN VII, P.O. 10 DE AGOSTO DE 2024]*
-
-Cuando la persona conductora se niegue a la práctica de la prueba será sancionada con multa de 150 a 210 UMA, la cual se aplicará luego de que el personal responsable del operativo le comunique las consecuencias de su negativa.
+*Fracción reformada POG 10-08-2024 (Decreto 456*
 
 ###### Artículo 37.
 
@@ -831,21 +925,23 @@ IV. Transitar con más pasajeros de los permitidos de acuerdo a las característ
 
 V. Instalar claxon, bocinas, escapes y en general dispositivos que emitan sonido que provoquen contaminación auditiva, y
 
-*REFORMADA, P.O. 30 DE SEPTIEMBRE DE 2026*
-
 VI. Ingerir bebidas alcohólicas, estupefacientes, psicotrópicos o cualquier otra sustancia tóxica en el interior de cualquier vehículo clasificado en la presente Ley y su reglamento;
 
-*ADICIONADA, P.O. 30 DE SEPTIEMBRE DE 2026*
+*Fracción adicionada POG 9 de agosto 2014 (Decreto 155*
+
+*Fracción reformada POG 30 de septiembre 2026 (Decreto 223*
 
 VII. Transportar a menores de edad en la parte trasera de camionetas de carga, sin la supervisión de una persona adulta responsable, y
+
+*Fracción adicionada POG 30 de septiembre 2026 (Decreto 223*
 
 VIII. Todas las demás que se consideren necesarias y se establezcan en los reglamentos.
 
 ###### Artículo 38.
 
-*REFORMADO, P.O. 31 DE MAYO DE 2017*
-
 Para conducir vehículos de motor se requiere tener y portar la licencia o permiso de conducir, que con tal propósito expida la Secretaría de Seguridad.
+
+*Artículo reformado POG 31 de mayo de 2017 (Decreto 146*
 
 ###### Artículo 39.
 
@@ -857,9 +953,9 @@ Las licencias de conducir, expedidas en otras Entidades o en el extranjero, tien
 
 ###### Artículo 41.
 
-*REFORMADO, P.O. 31 DE MAYO DE 2017*
-
 Para conducir vehículos destinados a la prestación de servicio público de transporte se requiere licencia de conducir en la modalidad correspondiente expedida por la Secretaría de Seguridad.
+
+*Artículo reformado POG 31 de mayo de 2017 (Decreto 146*
 
 ###### Artículo 42.
 
@@ -885,7 +981,9 @@ V. Por la probable comisión de algún hecho constitutivo de delito, y
 
 VI. Por el incumplimiento de las obligaciones derivadas de la presente Ley y sus reglamentos.
 
-*DEROGADO SEGUNDO PÁRRAFO, P.O. 31 DE MAYO DE 2017*
+…
+
+*Párrafo derogado POG 31 de mayo de 2017 (Decreto 146*
 
 ###### Artículo 45.
 
@@ -895,25 +993,29 @@ El tránsito de semovientes por carreteras, caminos, calles, avenidas, calzadas,
 
 Los semovientes podrán transitar cuando se trate de eventos culturales o deportivos, bajo las medidas de seguridad que se establezcan en los reglamentos de esta Ley.
 
-#### Capítulo III · Derechos de las personas con discapacidad, adultos mayores y mujeres embarazadas
+#### CAPÍTULO III · Derechos de las personas con discapacidad, adultos mayores y mujeres embarazadas
+
+*Denominación reformada POG 04-10-2025 (Decreto 529*
 
 ###### Artículo 46.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE OCTUBRE DE 2025*
-
 Independientemente de los derechos de preferencia establecidos en el Capítulo de peatones, las personas con discapacidad, adultos mayores y mujeres embarazadas tendrán los siguientes derechos:
 
-*REFORMADA, P.O. 31 DE MAYO DE 2017*
+*Párrafo reformado POG 31 de mayo de 2017 (Decreto 146*
+
+Proemio reformado POG 04-10-2025 (Decreto 529)
 
 I. Que las autoridades que coordinen el servicio público de transporte, el tránsito y la seguridad vial, instalen las señales que se requieran para facilitar la protección, acceso y desplazamiento de tales personas, según lo que corresponda a cada autoridad;
+
+*Fracción reformada POG 31 de mayo de 2017 (Decreto 146*
 
 II. Preferencia en el paso en las zonas con semáforos o sin éstos;
 
 III. Que los conductores detengan sus vehículos hasta que dichas personas alcancen a pasar cuando habiendo intentado, el tiempo del semáforo no les alcance;
 
-*REFORMADA, P.O. 31 DE MAYO DE 2017*
-
 IV. A ser auxiliados por la Secretaría de Seguridad y peatones para el cruce de calles e intersecciones;
+
+*Fracción reformada POG 31 de mayo de 2017 (Decreto 146*
 
 V. A obtener las seguridades, ayuda y tiempo necesarios al abordar y descender de los vehículos;
 
@@ -923,33 +1025,41 @@ VII. A circular por las banquetas aunque se desplacen en carros de mano, sillas 
 
 VIII. A que en los vehículos de transporte colectivo se les asigne por lo menos el 10% del total de asientos de la unidad, inmediatos o cercanos a la puerta de abordaje que, en el caso de ellos, podrá servir también de salida;
 
-*REFORMADA, P.O. 4 DE OCTUBRE DE 2025*
-
 IX. A que en todos los estacionamientos públicos, permitidos en las calles, se les asignen, con los debidos señalamientos, preferentemente, un mínimo de tres cajones de estacionamiento;
 
-*REFORMADA, P.O. 4 DE OCTUBRE DE 2025*
+*Fracción reformada POG 04-10-2025 (Decreto 529*
 
 X. A que en todos los estacionamientos públicos, privados o pensiones, preferentemente el 15% de la totalidad de cajones estarán reservados a personas con discapacidad, adultos mayores y mujeres embarazadas. Los cuales deberán ubicarse, en los lugares de más fácil acceso o salida, y
 
-*REFORMADA, P.O. 4 DE OCTUBRE DE 2025*
+*Fracción reformada POG 04-10-2025 (Decreto 529*
 
 XI. En general, a que las autoridades encargadas de aplicar esta Ley y sus reglamentos, pongan especial interés en la ejecución de los anteriores y similares medidas que tiendan a facilitar el acceso y circulación de vehículos o aparatos que utilicen en su desplazamiento las personas con discapacidad, adultos mayores y mujeres embarazadas, también, a concientizar a peatones, usuarios y conductores a fin de que les den el trato preferente que su dignidad exige.
 
-###### Artículo 47.
+*Fracción reformada POG 31 de mayo de 2017 (Decreto 146*
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2025*
+*Fracción reformada POG 04-10-2025 (Decreto 529*
+
+###### Artículo 47.
 
 Queda prohibido obstruir o utilizar espacios destinados al estacionamiento de los vehículos para personas con discapacidad, adultos mayores y mujeres embarazadas, así como los de sus rampas de acceso a las banquetas y vías peatonales.
 
+*Párrafo reformado POG 31 de mayo de 2017 (Decreto 146*
+
+*Párrafo reformado POG 04-10-2025 (Decreto 529*
+
 Los conductores que ocupen, nieguen, impidan u obstaculicen el acceso de los cajones de estacionamiento o espacios destinados para las personas con discapacidad, adultos mayores y mujeres embarazadas serán sancionados de conformidad con lo establecido en los reglamentos de la presente Ley.
+
+*Párrafo reformado POG 04-10-2025 (Decreto 529*
 
 ###### Artículo 48.
 
-*REFORMADO, P.O. 4 DE OCTUBRE DE 2025*
-
 La Secretaría de Seguridad podrá permitir el uso temporal de espacios no autorizados para estacionamiento, a vehículos para personas con discapacidad, adultos mayores y mujeres embarazadas cuando éstas así lo soliciten y sea necesario para su acceso a su casa habitación, escuela o trabajo.
 
-#### Capítulo IV · De las Manifestaciones en las Vías Públicas
+*Artículo reformado POG 31 de mayo de 2017 (Decreto 146*
+
+*Artículo reformado POG 04-10-2025 (Decreto 529*
+
+#### CAPÍTULO IV · De las Manifestaciones en las Vías Públicas
 
 ###### Artículo 49.
 
@@ -957,21 +1067,21 @@ Las personas y vehículos podrán transitar libremente por las vialidades en tod
 
 ###### Artículo 50.
 
-*REFORMADO, P.O. 31 DE MAYO DE 2017*
-
 La Secretaría de Seguridad tendrá la obligación de proteger y prestar apoyo para otorgar seguridad a las manifestaciones públicas, desfiles, caravanas, peregrinaciones o cualquier otro tipo de concentración humana.
+
+*Artículo reformado POG 31 de mayo de 2017 (Decreto 146*
 
 ###### Artículo 51.
 
-*REFORMADO, P.O. 31 DE MAYO DE 2017*
-
 Los organizadores de las manifestaciones públicas, desfiles, caravanas, peregrinaciones o cualquier otro tipo de concentración humana deberán dar aviso a la Secretaría de Seguridad con una anticipación de cuarenta y ocho horas, a la realización de la misma. Quien infrinja esta disposición será sancionado en términos de lo que se disponga en los reglamentos de esta Ley.
+
+*Artículo reformado POG 31 de mayo de 2017 (Decreto 146*
 
 ###### Artículo 52.
 
-*REFORMADO, P.O. 31 DE MAYO DE 2017*
-
 Las autoridades estatales o municipales en el ámbito de su competencia, deberán informar a la población, a través de los medios de comunicación sobre el desarrollo de manifestaciones, actos o circunstancias que alteren en forma momentánea, transitoria o permanente la vialidad. Así mismo, la Secretaría de Seguridad deberá proponer alternativas para el tránsito de personas o vehículos.
+
+*Artículo reformado POG 31 de mayo de 2017 (Decreto 146*
 
 ###### Artículo 53.
 
@@ -981,7 +1091,7 @@ Las manifestaciones, desfiles, caravanas, peregrinaciones o cualquier otro tipo 
 
 Las medidas necesarias para evitar el bloqueo en vías primarias de circulación, se establecerán en los reglamentos de la presente Ley.
 
-#### Capítulo V · Del Registro
+#### CAPÍTULO V · Del Registro
 
 ###### Artículo 55.
 
@@ -1001,9 +1111,9 @@ VI. Los demás actos y documentos que ordenen la Ley y sus reglamentos. La inscr
 
 ###### Artículo 56.
 
-*REFORMADO, P.O. 31 DE MAYO DE 2017*
-
 El control de la circulación de vehículos será llevado por la Secretaría de Seguridad, la cual estará en contacto permanente con el Registro, de tal forma que las matriculaciones e inscripciones se mantengan coordinadas y actualizadas.
+
+*Artículo reformado POG 31 de mayo de 2017 (Decreto 146*
 
 ###### Artículo 57.
 
@@ -1017,9 +1127,9 @@ Los vehículos con placas extranjeras que acrediten su legal estancia en el paí
 
 Los propietarios de los vehículos extranjeros que se encuentren en condiciones de regularizar los o que ya los hayan regularizado y no se inscriban en el Registro, serán sancionados con (sic) conforme a esta Ley y sus reglamentos.
 
-### Título TERCERO · DEL SERVICIO PÚBLICO DE TRANSPORTE
+### TÍTULO TERCERO · DEL SERVICIO PÚBLICO DE TRANSPORTE
 
-#### Capítulo I · De la prestación del servicio
+#### CAPÍTULO I · De la prestación del servicio
 
 ###### Artículo 60.
 
@@ -1085,9 +1195,9 @@ II. Datos de identificación y colores que señalen su número económico, sitio
 
 Las tarifas autorizadas deberán aplicarse de forma igual para todos los usuarios del servicio, teniendo como excepción los casos que esta misma Ley establezca.
 
-*REFORMADO, P.O. 31 DE MAYO DE 2017*
-
 En el transporte público colectivo de personas se podrán aplicar tarifas preferenciales hasta un cincuenta por ciento, cuando el usuario sea una persona con discapacidad, adulto mayor, integrante de un grupo indígena o estudiante con credencial vigente, de conformidad con las leyes en (sic) materia y a los convenios que se celebren con los transportistas al respecto.
+
+*Párrafo reformado POG 31 de mayo de 2017 (Decreto 146*
 
 ###### Artículo 65.
 
@@ -1139,7 +1249,7 @@ II. Los adultos mayores de 75 años, previa identificación.
 
 Para obtener su identificación e integrar su expediente personal en el padrón estatal de conductores, el conductor vehicular de transporte público deberá cumplir con los requisitos siguientes: exámenes médicos generales, toxicológico, psicométrico, de audiometría y de optometría y demás requisitos que establezca el Reglamento para acreditar la idoneidad para conducir vehículos del trasporte público.
 
-#### Capítulo II · De los Planes Integrales de Movilidad Urbana Sustentable
+#### CAPÍTULO II · De los Planes Integrales de Movilidad Urbana Sustentable
 
 ###### Artículo 70.
 
@@ -1147,9 +1257,9 @@ La Movilidad Urbana Sustentable es el servicio que presta el Gobierno del Estado
 
 ###### Artículo 71.
 
-*REFORMADO, P.O. 31 DE MAYO DE 2017*
-
 La Secretaría de Desarrollo Urbano, Vivienda y Ordenamiento Territorial y la Secretaría General, auxiliadas por la Secretaría de Seguridad, tendrán la responsabilidad conjunta y la atribución de elaborar, ejecutar y evaluar los Planes Integrales de Movilidad Urbana Sustentable de las diferentes zonas urbanas o conurbadas del Estado.
+
+*Artículo reformado POG 31 de mayo de 2017 (Decreto 146*
 
 ###### Artículo 72.
 
@@ -1157,9 +1267,9 @@ Los Planes Integrales de Movilidad Urbana Sustentable se deberán articular con 
 
 ###### Artículo 72 Bis.
 
-*ADICIONADO, P.O. 4 DE OCTUBRE DE 2025*
-
 En la planeación y diseño de los planes y programas de movilidad y seguridad vial, las autoridades competentes deberán fomentar y garantizar la participación de las mujeres, considerando su interseccionalidad, además, se implementarán acciones afirmativas y con perspectiva de género que mejoren y hagan más segura, incluyente y eficiente la experiencia de la movilidad de las mujeres y de la movilidad de cuidado, e incluir dichas estrategias en los municipios, con la finalidad de erradicar las violencias de género, lo anterior bajo el principio de transversalidad.
+
+*Artículo adicionado POG 04-10-2025 (Decreto 529*
 
 ###### Artículo 73.
 
@@ -1177,11 +1287,11 @@ V. Implicará el establecimiento de mecanismos de coordinación entre los difere
 
 VI. Los programas, proyectos y acciones que de ellos deriven estarán sujetos a un procedimiento de revisión y actualización que permita ajustarlos a los cambios del sector, de conformidad con los procesos establecidos en el propio instrumento de planeación.
 
-*ADICIONADA, P.O. 4 DE OCTUBRE DE 2025*
-
 VII. Incorporarán la perspectiva de género, así como la implementación de mecanismos para la eliminación de áreas de riesgo para las mujeres.
 
-#### Capítulo III · De las Concesiones
+*Fracción adicionada POG 04-10-2025 (Decreto 529*
+
+#### CAPÍTULO III · De las Concesiones
 
 ###### Artículo 74.
 
@@ -1193,9 +1303,9 @@ El otorgamiento de concesiones se hará mediante concurso y previos estudios té
 
 ###### Artículo 76.
 
-*REFORMADO, P.O. 31 DE MAYO DE 2017*
-
 La convocatoria será emitida por la Secretaría General.
+
+*Artículo reformado POG 31 de mayo de 2017 (Decreto 146*
 
 ###### Artículo 77.
 
@@ -1213,13 +1323,13 @@ b) Ser mayor de edad;
 
 c) Tener capacidad física y mental para la prestación del servicio;
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE AGOSTO DE 2016*
-
 d) Comprobar la propiedad, legal posesión o la promesa de adquirir la unidad con la que pretenda prestarse el servicio y declarar las características de la misma.
 
-*ADICIONADO, P.O. 6 DE AGOSTO DE 2016*
+*Párrafo reformado POG 6 de agosto de 2016 (Decreto 622*
 
 En el caso de la promesa, la concesión se otorgará con la leyenda de que se expide condicionada al cumplimiento de ésta en un plazo de cuarenta y cinco días hábiles, y si al final de éste término no se cumpliera, automáticamente quedará cancelada.
+
+*Párrafo adicionado POG 6 de agosto de 2016 (Decreto 622*
 
 e) Acreditar que el vehículo mantiene condiciones de baja emisión de contaminantes;
 
@@ -1275,17 +1385,15 @@ Las concesiones y permisos experimentales para taxis sólo se otorgarán, con la
 
 ###### Artículo 81.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE MAYO DE 2017*
-
 El otorgamiento de concesiones a que se refiere esta Ley se efectuará tomando en cuenta los estudios técnicos y socioeconómicos, operativos y urbanos que acrediten la necesidad colectiva. La Secretaría General con el acuerdo del Gobernador, convocará a un concurso bajo las siguientes bases:
 
-*REFORMADA, P.O. 31 DE MAYO DE 2017*
+*Párrafo reformado POG 31 de mayo de 2017 (Decreto 146*
 
 I. Se publicará una convocatoria en el Periódico Oficial, Órgano del Gobierno del Estado y en otro de mayor circulación en la Entidad. En ella se fijarán plazo y término dentro del cual se recibirán las solicitudes y documentos que los interesados presenten ante la Secretaría General convocante, a fin de demostrar que reúnen los requisitos legales para participar en el concurso.
 
-*REFORMADO, P.O. 6 DE AGOSTO DE 2016*
-
 La convocatoria se publicará, a más tardar, con cinco días hábiles de anticipación al inicio del plazo de recepción de solicitudes y documentos, cuyo período será de diez días hábiles.
+
+*Fracción reformada POG 6 de agosto de 2016 (Decreto 622) y 31 de mayo de 2017 (Decreto 146*
 
 II. La convocatoria contendrá:
 
@@ -1295,9 +1403,9 @@ b) Los requisitos para obtener ésta y la forma de cumplirlos;
 
 c) El plazo y término para la presentación de propuestas y entrega de documentos, entre las que deberá incluirse la revisión operativa.
 
-*REFORMADO, P.O. 31 DE MAYO DE 2017*
-
 Por tal revisión deberá entenderse el documento que expida la Secretaría General, en el cual consten las pautas conforme a las cuales deberá prestarse el servicio público de transporte, en el supuesto de que le fuera otorgada la correspondiente revisión. Dichas pautas deberán incluirse en el título de concesión como condiciones de prestación de servicio público de transporte;
+
+*Párrafo reformado POG 31 de mayo de 2017 (Decreto 146*
 
 d) En su caso, señalará los requisitos de instalación de terminales, bodegas, estaciones intermedias, talleres y similares, correspondientes a la modalidad en la prestación del servicio público de transporte y a la calidad de éste;
 
@@ -1307,15 +1415,17 @@ f) Las garantías que deben otorgar quienes participen en el concurso, las cuale
 
 g) Día, hora y lugar en que se abrirán las propuestas, las cuales deberán haberse presentado en sobre cerrado. Una vez abiertos, quien presida el concurso les dará lectura en voz alta y levantará el acta respectiva;
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE AGOSTO DE 2016*
-
 III. Dentro de los cinco días hábiles siguientes a la celebración del concurso, el Gobernador emitirá el fallo que determine, en su caso, cuál o cuáles de los solicitantes merecen el otorgamiento de la concesión o concesiones. En tal resolución tomará en cuenta las mejores propuestas técnicas y materiales, para prestar el servicio, ofrezcan mejores condiciones de seguridad, comodidad y salubridad para los usuarios.
 
-*REFORMADO, P.O. 31 DE MAYO DE 2017*
+*Párrafo reformado POG 6 de agosto de 2016 (Decreto 622*
 
 La resolución que otorgue la concesión o concesiones se notificará al interesado o interesados en la forma que dispone la legislación en materia contenciosa administrativa vigente en el Estado.
 
+*Párrafo reformado POG 31 de mayo de 2017 (Decreto 146*
+
 Entre otras, las consecuencias jurídicas de la notificación serán obligar a los concesionarios a efectuar el pago de los derechos correspondientes y al inicio de la prestación de los servicios concesionados.
+
+*Reformado POG 31-05-2017*
 
 ###### Artículo 82.
 
@@ -1333,25 +1443,21 @@ c) A los que, según el estudio socioeconómico que al efecto se realice, justif
 
 ###### Artículo 83.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE OCTUBRE DE 2025*
-
 Las concesiones para explotar el servicio público de transporte son personales, las cuales, podrán transmitirse por:
 
-*REFORMADA, P.O. 6 DE AGOSTO DE 2016*
+Proemio reformado POG 04-10-2025 (Decreto 529)
 
 I. Causa de muerte o incapacidad física o mental, a favor de la persona que aparezca como beneficiario en el título concesión designado por su titular; y
 
-*REFORMADA, P.O. 6 DE AGOSTO DE 2016*
-
 II. Cesión de derechos, autorizada por el titular del Ejecutivo del Estado o por el titular de la dependencia en que delegue esa facultad. El concesionario que ceda los derechos de la concesión, quedará imposibilitado para obtener otra en un plazo de cinco años, excepto el caso en que la cesión se haga en nombre del mismo concesionario, a favor de una sociedad como aportación al capital social.
-
-*REFORMADO, P.O. 31 DE MAYO DE 2017*
 
 La cesión de derechos deberá realizarse ante Notario Público, con la declaratoria bajo protesta de decir verdad del cesionario de que no es titular de los derechos de más de cinco concesiones, incluyendo la que se adquiere e inmediatamente presentarse ante la Secretaría General para el efecto de que, previo pago de los derechos correspondientes, se haga la sustitución de la concesión, cancelando la anterior. El Notario ante quien se otorgue la cesión de derechos, deberá dar aviso a la Secretaría General dentro del plazo de cinco días hábiles.
 
-*REFORMADA, P.O. 6 DE AGOSTO DE 2016*
+*Párrafo reformado POG 31 de mayo de 2017 (Decreto 146*
 
 Toda transmisión formará parte de la concesión originalmente otorgada, quedando sujeta al plazo de vigencia y a las demás condiciones en ella estipulada, por lo que el nuevo titular será responsable del cumplimiento de todas las obligaciones inherentes a la misma.
+
+*Artículo reformado POG 6 de agosto de 2016 (Decreto 622*
 
 ###### Artículo 84.
 
@@ -1369,9 +1475,9 @@ IV. Menores de edad o personas con incapacidad mental permanente, salvo en los c
 
 Regirán la naturaleza de las concesiones los siguientes principios:
 
-*REFORMADA, P.O. 31 DE MAYO DE 2017*
-
 I. Tendrán una vigencia indefinida, pero deberán ser refrendadas anualmente ante la Secretaría General y pagar los derechos respectivos;
+
+*Fracción reformada POG 31 de mayo de 2017 (Decreto 146*
 
 II. En el caso de las personas físicas sólo se les otorgará un máximo de cinco concesiones particulares;
 
@@ -1401,9 +1507,9 @@ II. Cobrar a los usuarios las tarifas autorizadas;
 
 III. Proponer a las autoridades de transporte público y vialidad medidas tendientes a mejorar el servicio y aprovechamiento de sus equipos e instalaciones, y
 
-*REFORMADA, P.O. 31 DE MAYO DE 2017*
-
 IV. Obtener de la Secretaría General la información que requieran para la mejor prestación del servicio.
+
+*Fracción reformada POG 31 de mayo de 2017 (Decreto 146*
 
 ###### Artículo 87.
 
@@ -1439,9 +1545,9 @@ XIV. Exigir de sus operadores un trato amable y respetuoso a los usuarios;
 
 XV. Verificar que sus operadores cuenten con la licencia de manejo vigente;
 
-*REFORMADA, P.O. 31 DE MAYO DE 2017*
-
 XVI. Presentar ante la Secretaría General dentro de los cinco primeros días hábiles del mes de diciembre de cada año, sus programas anuales de capacitación de operadores y mejora del parque vehicular y dar cumplimiento a los mismos;
+
+*Fracción reformada POG 31 de mayo de 2017 (Decreto 146*
 
 XVII. Facilitar a las autoridades de tránsito la inspección de las unidades de trasporte, instalaciones y la documentación relacionada con la concesión;
 
@@ -1475,9 +1581,9 @@ El concesionario de transporte de carga estará libre de responsabilidad cuando 
 
 ###### Artículo 92.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE MAYO DE 2017*
-
 La Secretaría General, respetando la garantía de audiencia del concesionario, podrá proponer al Gobernador la suspensión hasta por tres meses de los derechos derivados de una concesión cuando el titular de ella:
+
+*Párrafo reformado POG 31 de mayo de 2017 (Decreto 146*
 
 I. Deje de prestar el servicio público de transporte, durante diez días consecutivos sin justificación en la modalidad señalada en la concesión;
 
@@ -1511,9 +1617,9 @@ V. Viole en más de tres ocasiones, las condiciones establecidas en la concesió
 
 VI. Niegue, sin causa justificada, a cualquier persona el servicio que solicite;
 
-*REFORMADA, P.O. 31 DE MAYO DE 2017*
-
 VII. Cambie el vehículo autorizado para prestar el servicio sin haber obtenido la aprobación de la Secretaría General; y
+
+*Fracción reformada POG 31 de mayo de 2017 (Decreto 146*
 
 VIII. Incumpla con los pagos que le corresponden derivados de la concesión.
 
@@ -1535,15 +1641,15 @@ Lo no previsto en el presente artículo será establecido en el Reglamento corre
 
 ###### Artículo 95.
 
-*REFORMADO, P.O. 31 DE MAYO DE 2017*
-
 En resolución fundada y motivada y mediando la audiencia del interesado en que éste pueda contradecir, probar y alegar, la Secretaría General, propondrá la suspensión de las concesiones y será el Gobernador quien resuelva dicha suspensión.
+
+*Artículo reformado POG 31 de mayo de 2017 (Decreto 146*
 
 ###### Artículo 96.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE MAYO DE 2017*
-
 La Secretaría General, de oficio o a petición de parte con interés legítimo, iniciará el procedimiento para resolver sobre la suspensión o revocación de una concesión.
+
+*Párrafo reformado POG 31 de mayo de 2017 (Decreto 146*
 
 En ambos casos el procedimiento se compondrá de las siguientes etapas:
 
@@ -1555,7 +1661,7 @@ b) Quince días para que la autoridad correspondiente resuelva sobre la cuestió
 
 La resolución definitiva que se pronuncie, una vez agotados los medios de impugnación y en la que se revoque al titular la concesión cuestionada, impedirá que pueda volverse otorgar otra a éste.
 
-#### Capítulo IV · Del Consejo Estatal
+#### CAPÍTULO IV · Del Consejo Estatal
 
 ###### Artículo 98.
 
@@ -1571,13 +1677,13 @@ II. El Secretario de Economía;
 
 III. El Secretario de Finanzas;
 
-*REFORMADA, P.O. 31 DE MAYO DE 2017*
-
 IV. El Secretario de Desarrollo Urbano, Vivienda y Ordenamiento Territorial del Estado;
 
-*REFORMADA, P.O. 31 DE MAYO DE 2017*
+*Fracción reformada POG 31 de mayo de 2017 (Decreto 146*
 
 V. El Secretario de Seguridad Pública del Estado quien podrá ser suplido por el titular de la unidad administrativa de la Secretaría de Seguridad, que tenga bajo su cargo el área de Tránsito y Seguridad Vial;
+
+*Fracción reformada POG 31 de mayo de 2017 (Decreto 146*
 
 VI. El o los Presidentes Municipales del Estado cuando se traten asuntos de su competencia territorial;
 
@@ -1593,9 +1699,9 @@ XI. Un representante de la Facultad de Ingeniería de la Universidad Autónoma d
 
 XII. Un representante del Colegio de Ingenieros relacionado con el transporte y la vialidad.
 
-*REFORMADO, P.O. 31 DE MAYO DE 2017*
-
 Para los integrantes a que se refieren las fracciones VII, VIII y IX anteriores, los concesionarios nombrarán a sus representantes ante la Secretaría General por cada municipio, quienes se integrarán al Consejo Estatal cuando se traten asuntos de su competencia territorial. Cuando el asunto involucre a dos municipios o más, los representantes de los concesionarios deberán elegir, de entre ellos, a dos representantes por cada modalidad de concesión, quienes participarán en los trabajos del Consejo Estatal.
+
+*Párrafo reformado POG 31 de mayo de 2017 (Decreto 146*
 
 ###### Artículo 100.
 
@@ -1629,27 +1735,27 @@ V. Su Reglamento Interior, y
 
 VI. Las recomendaciones que estimen necesarias para el mejoramiento de los objetivos de esta Ley y su Reglamento.
 
-### Título CUARTO · DE LA EDUCACIÓN VIAL
+### TÍTULO CUARTO · DE LA EDUCACIÓN VIAL
 
-#### Capítulo I · Vialidad y señalamientos
+#### CAPÍTULO I · Vialidad y señalamientos
 
 ###### Artículo 104.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE MAYO DE 2017*
-
 La Secretaría de Seguridad promoverá las acciones necesarias en materia de educación vial para peatones, conductores, usuarios y población en general, haciendo uso de los diferentes medios de comunicación y de los avances tecnológicos, en coordinación con las dependencias de la administración pública, las agrupaciones de concesionarios, o en su caso, mediante la celebración de convenios.
+
+*Párrafo reformado POG 31 de mayo de 2017 (Decreto 146*
 
 Así mismo, coordinarán con la iniciativa privada, asociaciones civiles, instituciones de educación pública y privada, el diseño e instrumentación de programas permanentes de seguridad, educación vial y prevención de hechos de tránsito, que tengan como propósito fundamental crear en la población conciencia, hábitos y cultura de respeto a las autoridades, ordenamientos legales en materia de tránsito y vialidad.
 
 ###### Artículo 105.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE MAYO DE 2017*
-
 La Secretaría de Seguridad contará con un órgano encargado de la capacitación en materia de tránsito y seguridad vial, que tendrá los siguientes objetivos:
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE MAYO DE 2017*
+*Párrafo reformado POG 31 de mayo de 2017 (Decreto 146*
 
 I. Instrumentar programas permanentes de seguridad de tránsito y seguridad vial a fin de prevenir accidentes de tránsito y salvar vidas. Tales programas deberán estar dirigidos a:
+
+*Párrafo reformado POG 31 de mayo de 2017 (Decreto 146*
 
 a) Alumnos de educación preescolar, básica y media;
 
@@ -1661,13 +1767,13 @@ d) A quienes pretendan obtener licencia para conducir;
 
 e) A conductores de servicio particular;
 
-*REFORMADO, P.O. 31 DE MAYO DE 2017*
-
 f) A conductores de vehículos del servicio público de transporte, sin perjuicio de los cursos específicos de capacitación que las empresas contraten con el órgano de capacitación;
 
-*REFORMADO, P.O. 31 DE MAYO DE 2017*
+*Inciso reformado POG 31 de mayo de 2017 (Decreto 146*
 
 g) Al personal de la Secretaría de Seguridad que se encargue del tránsito y la seguridad vial, quienes recibirán permanentemente cursos de actualización sobre el conocimiento de esta Ley, sus reglamentos, la aplicación de ellos y el respeto a los derechos humanos;
+
+*Inciso reformado POG 31 de mayo de 2017 (Decreto 146*
 
 II. Impartir al personal perteneciente a las empresas de los concesionarios del servicio público de transporte y mediante el pago de los respectivos derechos, cursos especiales de capacitación y profesionalización para los conductores y demás personal que labore en ellas, a fin de mejorar la prestación del servicio aludido, y
 
@@ -1677,9 +1783,9 @@ III. Con iguales requisitos, establecer una escuela de manejo, sin perjuicio de 
 
 Los programas de educación vial que se impartan deben referirse cuando menos a los siguientes temas:
 
-*REFORMADA, P.O. 4 DE OCTUBRE DE 2025*
-
 I. Movilidad y Seguridad Vial;
+
+*Fracción reformada POG 04-10-2025 (Decreto 529*
 
 II. Normas básicas para el peatón;
 
@@ -1697,9 +1803,9 @@ VIII. Nociones de mecánica automotriz.
 
 ###### Artículo 107.
 
-*REFORMADO, P.O. 31 DE MAYO DE 2017*
-
 La Secretaría de Seguridad contará con una Unidad de Análisis del Conductor y de operadores, que se encargará de realizar los exámenes médicos, toxicológicos y educativos a los operadores de las unidades motrices particulares y del servicio público del Estado, independientemente que dicho servicio se encuentre concesionado a un particular.
+
+*Artículo reformado POG 31 de mayo de 2017 (Decreto 146*
 
 ###### Artículo 108.
 
@@ -1707,39 +1813,39 @@ Los exámenes referidos en el artículo anterior deberán realizarse de forma pe
 
 ###### Artículo 109.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE MAYO DE 2017*
-
 Sin perjuicio de las asignaciones presupuestales que se destinen al órgano encargado de la capacitación en materia de tránsito y seguridad vial, éste podrá obtener recursos auxiliares de:
 
-*REFORMADO, P.O. 31 DE MAYO DE 2017*
+*Párrafo reformado POG 31 de mayo de 2017 (Decreto 146*
 
 a) La escuela de manejo que de éste dependa, cuyas constancias serán tomadas en cuenta, por la Secretaría de Seguridad para expedir los distintos tipos de licencia que expida a los conductores de vehículos, y
+
+*Inciso reformado POG 31 de mayo de 2017 (Decreto 146*
 
 b) Los cursos permanentes de capacitación y actualización que imparta a operadores de vehículos de las empresas de transporte las que tendrán la obligación de hacer que sus trabajadores reciban un curso anual, medido por horas efectivas de enseñanza teórica y práctica, orientada a mejorar la calidad del servicio público de transporte y a disminuir los accidentes respectivos. Al concluir cada curso, previa evaluación, se expedirá la constancia correspondiente.
 
 ###### Artículo 110.
 
-*REFORMADO, P.O. 31 DE MAYO DE 2017*
-
 Sin perjuicio de las escuelas de manejo de la Secretaría de Seguridad, los particulares podrán establecer escuelas similares obteniendo previamente la autorización de la Secretaría mencionada, la que expedirá ésta una vez comprobados los requisitos correspondientes establecidos en los reglamentos.
+
+*Artículo reformado POG 31 de mayo de 2017 (Decreto 146*
 
 ###### Artículo 111.
 
-*REFORMADO, P.O. 31 DE MAYO DE 2017*
-
 La persona física o moral que pretenda dedicarse a impartir cursos y clases de manejo, deberá obtener ante la Secretaría de Seguridad, el permiso y la certificación correspondiente, previo al cumplimiento de los requisitos establecidos y el pago de los derechos correspondientes.
+
+*Artículo reformado POG 31 de mayo de 2017 (Decreto 146*
 
 ###### Artículo 112.
 
-*REFORMADO, P.O. 31 DE MAYO DE 2017*
-
 La escuela de manejo, independientemente de su condición o régimen jurídico, deberá contar con instalaciones y vehículos adecuados con dispositivos de seguridad que determine la Secretaría de Seguridad, para llevar a cabo la impartición de los cursos o clases teórico prácticas sobre manejo y mecánica.
+
+*Artículo reformado POG 31 de mayo de 2017 (Decreto 146*
 
 ###### Artículo 113.
 
-*REFORMADO, P.O. 31 DE MAYO DE 2017*
-
 Las personas físicas o morales dedicadas a impartir cursos o clases de manejo deben obtener y mantener vigente la póliza de seguros de cobertura amplia para sus vehículos. Deberán llevar el control de la cantidad de cursos, número de participantes o clases y reportarlo a la Secretaría de Seguridad cada tres meses.
+
+*Artículo reformado POG 31 de mayo de 2017 (Decreto 146*
 
 ###### Artículo 114.
 
@@ -1749,15 +1855,15 @@ I. En las zonas de intenso tránsito de las ciudades más pobladas del Estado, d
 
 II. En las demás zonas de las ocho a las veintidós horas.
 
-*REFORMADO, P.O. 31 DE MAYO DE 2017*
-
 Tales operaciones deberán hacerse con precaución y celeridad. Excepcionalmente, cuando exista causa justificada, a juicio de la Secretaria de Seguridad, se autorizarán dichas operaciones fuera del horario indicado.
+
+*Párrafo reformado POG 31 de mayo de 2017 (Decreto 146*
 
 ###### Artículo 115.
 
-*REFORMADO, P.O. 31 DE MAYO DE 2017*
-
 Cuando tenga que transportarse materiales de construcción, maquinaria u otros objetos, cuyo volumen pueda perturbar la circulación o dañar la vía pública, deberá tramitarse permiso ante la Secretaría de Seguridad. El permiso contendrá el itinerario y la hora en que pueda efectuarse la carga y la descarga.
+
+*Artículo reformado POG 31 de mayo de 2017 (Decreto 146*
 
 ###### Artículo 116.
 
@@ -1779,9 +1885,9 @@ Los reglamentos de esta Ley definirán y establecerán las demás clasificacione
 
 ###### Artículo 119.
 
-*REFORMADO, P.O. 31 DE MAYO DE 2017*
-
 La Secretaría de Seguridad en el ámbito de su competencia, procurará que en las vialidades exista señalización vial, con el objetivo de proporcionar una mayor orientación de forma segura a la población y agilizar la fluidez del tránsito vehicular y peatonal.
+
+*Artículo reformado POG 31 de mayo de 2017 (Decreto 146*
 
 ###### Artículo 120.
 
@@ -1797,7 +1903,7 @@ Las vías de comunicación no podrán utilizarse como central de pasajeros, salv
 
 Las autoridades municipales procurarán continuamente la recuperación y habilitación de espacios peatonales en todos sus centros de población.
 
-#### Capítulo II · De la Preservación del Medio Ambiente
+#### CAPÍTULO II · De la Preservación del Medio Ambiente
 
 ###### Artículo 123.
 
@@ -1819,85 +1925,85 @@ V. Se prohíbe también a los conductores de vehículos la utilización en volum
 
 La violación de tales normas será sancionada conforme a los reglamentos y a las disposiciones aplicables en materia de ecología y medio ambiente.
 
-### Título QUINTO · MEDIOS DE APREMIO
+### TÍTULO QUINTO · MEDIOS DE APREMIO
 
-#### Capítulo I · De las Sanciones
+#### CAPÍTULO I · De las Sanciones
 
 ###### Artículo 124.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE MAYO DE 2017*
-
 El Gobernador, la Secretaría General y la Secretaría de Seguridad, en el ámbito de su competencia, podrán sancionar por las violaciones a esta Ley y sus reglamentos a:
+
+*Párrafo reformado POG 31 de mayo de 2017 (Decreto 146*
 
 I. Los conductores de vehículos;
 
 II. A los propietarios de vehículos, y
 
-*REFORMADA, P.O. 31 DE MAYO DE 2017*
-
 III. A los concesionarios y permisionarios.
 
-*ADICIONADO, P.O. 31 DE MAYO DE 2017*
+*Fracción reformada POG 31 de mayo de 2017 (Decreto 146*
 
 Para efectos de lo dispuesto en esta fracción, los reglamentos precisarán los servidores públicos que puedan ejercer la facultad sancionadora.
 
-###### Artículo 125.
+*Párrafo adicionado POG 31 de mayo de 2017 (Decreto 146*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE MAYO DE 2017*
+###### Artículo 125.
 
 Las sanciones que la Secretaría de Seguridad podrá imponer, en los términos que dispongan los reglamentos de esta Ley, a las personas mencionadas en el artículo anterior serán:
 
-I. Amonestación;
+*Párrafo reformado POG 31 de mayo de 2017 (Decreto 146*
 
-*REFORMADA, P.O. 31 DE MAYO DE 2017*
+I. Amonestación;
 
 II. Multas de 1 hasta 1000 unidades de medida y actualización vigente en el Estado;
 
-III. (DEROGADA, P.O. 10 DE AGOSTO DE 2024)
+*Fracción reformada POG 31 de mayo de 2017 (Decreto 146*
+
+III. Derogado;
+
+*Fracción derogada POG 10-08-2024 (Decreto 456*
 
 IV. Retiro de vehículos de la circulación vial;
 
-*REFORMADA, P.O. 10 DE AGOSTO DE 2024*
-
 V. Aseguramiento y retención de licencias o permiso para conducir, hasta que el infractor cumpla lo ordenado por la ley o por sus reglamentos.
+
+*Párrafo reformado POG 10-08-2024 (Decreto 456*
 
 A las personas que sean sorprendidas conduciendo bajo el influjo del alcohol se les retirará la licencia o permiso para conducir por un periodo de uno a tres años. A quienes conduzcan vehículos destinados al transporte público, se les aplicará dicha sanción por un periodo de seis meses a tres años;
 
-VI. Arresto hasta por treinta y seis horas.
+*Párrafo adicionado POG 10-08-2024 (Decreto 456*
 
-*ADICIONADO, P.O. 10 DE AGOSTO DE 2024*
+VI. Arresto hasta por treinta y seis horas.
 
 El arresto administrativo por conducir bajo el influjo de alcohol se impondrá en el rango de ocho hasta treinta y seis horas, pudiendo ser conmutable por una multa de 120 hasta 240 UMA.
 
-*ADICIONADO, P.O. 10 DE AGOSTO DE 2024*
+*Párrafo adicionado POG 10-08-2024 (Decreto 456*
 
 En caso de reincidencia, se aplicará al infractor arresto inconmutable de ocho hasta treinta y seis horas.
 
-###### Artículo 125 BIS.
+*Párrafo adicionado POG 10-08-2024 (Decreto 456*
 
-*ADICIONADO, P.O. 10 DE AGOSTO DE 2024*
+###### Artículo 125 Bis.
 
 La prueba de alcoholemia se aplicará para evitar la conducción de vehículos bajo el efecto del alcohol y los siniestros que esto puede generar en perjuicio del bienestar colectivo.
 
 Se prohíbe conducir con una alcoholemia superior a 0.25 mg/L en aire espirado o de 0.05 g/Dl en sangre, salvo las siguientes consideraciones:
 
-a) A quienes conduzcan motocicletas, se les prohíbe hacerlo con una alcoholemia superior a 0.1 mg/L en aire espirado o 0.02 g/Dl en sangre.
-
-Quienes presenten consumo de alcohol mayor de 0.1 y hasta 0.25 mg/L en aire espirado o 0.02 a 0.5 g/Dl en sangre se les impondrá una multa de 20 a 60 UMA. Si presentan mayor concentración de alcohol serán sancionados de la misma forma que a los conductores que no sean de transporte público, e
+a) A quienes conduzcan motocicletas, se les prohíbe hacerlo con una alcoholemia superior a 0.1 mg/L en aire espirado o 0.02 g/Dl en sangre. Quienes presenten consumo de alcohol mayor de 0.1 y hasta 0.25 mg/L en aire espirado o 0.02 a 0.5 g/Dl en sangre se les impondrá una multa de 20 a 60 UMA. Si presentan mayor concentración de alcohol serán sancionados de la misma forma que a los conductores que no sean de transporte público, e
 
 b) A quienes conduzcan vehículos destinados al transporte público, se les prohíbe hacerlo con cualquier concentración de alcohol por espiración o litro de sangre. En estos casos, procederá el arresto conforme a lo previsto en esta ley.
 
-###### Artículo 125 TER.
+*Artículo adicionado POG 10-08-2024 (Decreto 456*
 
-*ADICIONADO, P.O. 10 DE AGOSTO DE 2024*
+###### Artículo 125 Ter.
 
 A la persona conductora que presente el grado de alcoholemia de 0.26 a 0.39 mg/L en aire espirado o de 0.052 a 0.079 g/Dl en sangre, se le impondrá una multa de 60 a 120 UMA, en su caso, el resguardo del vehículo y alguna otra medida que la autoridad considere procedente conforme a esta Ley y su Reglamento General.
 
 La Secretaría de Seguridad a través de la Dirección de Policía Vial Preventiva, en su caso, en coordinación con otras dependencias, realizará el control de alcoholimetría mediante los métodos aprobados por la Secretaría de Salud Federal.
 
-###### Artículo 125 QUÁTER.
+*Artículo adicionado POG 10-08-2024 (Decreto 456*
 
-*ADICIONADO, P.O. 10 DE AGOSTO DE 2024*
+###### Artículo 125 Quáter.
 
 Cuando el resultado de la prueba de alcoholemia aplicada a la persona conductora, muestre resultados de ingesta de alcohol superiores a 0.40 mg/L en aire espirado o de 0.08 g/Dl en sangre, o se compruebe bajo otras formas el influjo de alguna droga, procederá el arresto, mismo que podrá ser conmutable en términos de lo previsto por esta Ley, en su caso, el resguardo del vehículo y alguna otra medida que la autoridad considere procedente conforme a esta Ley y su Reglamento General.
 
@@ -1905,23 +2011,23 @@ A quienes conduzcan vehículos destinados al transporte público, la misma sanci
 
 El arresto se determinará para salvaguardar la integridad de las personas y la seguridad vial, sin perjuicio de la imposición de otras medidas conforme a esta Ley y su Reglamento General.
 
-###### Artículo 125 QUINQUIES.
+*Artículo adicionado POG 10-08-2024 (Decreto 456*
 
-*ADICIONADO, P.O. 10 DE AGOSTO DE 2024*
+###### Artículo 125 Quinquies.
 
 El Centro de Sanciones Administrativas será operado por la Dirección de Policía Vial Preventiva, contará con oficiales calificadores y con el personal complementario para la substanciación de procedimientos administrativos de los que pueda resultar una sanción proveniente de la conducción de vehículos por personas con ingesta de alcohol, en las cantidades establecidas en esta Ley o bajo el influjo de alguna otra droga.
 
 Los oficiales calificadores y su personal serán nombrados por el titular de la Secretaría de Seguridad y deberán reunir los requisitos previstos en el Reglamento General.
 
-###### Artículo 125 Sexies.
+*Artículo adicionado POG 10-08-2024 (Decreto 456*
 
-*ADICIONADO, P.O. 10 DE AGOSTO DE 2024*
+###### Artículo 125 Sexies.
 
 El Registro de Infractores, como área dependiente de la Secretaría de Seguridad, tendrá como objeto integrar una base de datos con antecedentes de cada persona que refleje las infracciones por conducir bajo el consumo de alcohol o cualquier otra droga, los casos de reincidencia y las sanciones cumplidas por el arresto correspondiente.
 
-###### Artículo 125 SEPTIES.
+*Artículo adicionado POG 10-08-2024 (Decreto 456*
 
-*ADICIONADO, P.O. 10 DE AGOSTO DE 2024*
+###### Artículo 125 Septies.
 
 Durante el operativo, la Policía Vial Preventiva deberá respetar las condiciones de seguridad y control adecuado en el desarrollo y aplicación de los dispositivos e instrumentos, garantizando el respeto de los derechos humanos de los conductores.
 
@@ -1929,9 +2035,9 @@ Para el desarrollo del operativo, la Secretaría de Seguridad deberá utilizar p
 
 En caso de utilizar el servicio de particulares, estos deberán cobrar sus servicios conforme a los tabuladores autorizados y publicados anualmente en el periódico oficial del Estado.
 
-###### Artículo 125 OCTIES.
+*Artículo adicionado POG 10-08-2024 (Decreto 456*
 
-*ADICIONADO, P.O. 10 DE AGOSTO DE 2024*
+###### Artículo 125 Octies.
 
 El personal de la Policía Vial Preventiva que participe en el operativo deberá portar cámaras corporales y grabar la ejecución del mismo.
 
@@ -1943,23 +2049,23 @@ Los datos personales estarán a salvo en todo momento, lo contrario será causa 
 
 Cuando el personal de la Policía Vial Preventiva intencionalmente apague o desactive su cámara corporal, omita o simule hacer la grabación, dañe la cámara, altere sus contenidos o se niegue a entregarlos, el oficial calificador deberá informar al Órgano Interno de Control de la Secretaría de Seguridad para que investigue la posible falta administrativa que haya cometido el agente y conforme al régimen disciplinario policial, deberá dar vista a la Unidad de Asuntos Internos de la Secretaría de Seguridad.
 
-###### Artículo 125 NONIES.
+*Artículo adicionado POG 10-08-2024 (Decreto 456*
 
-*ADICIONADO, P.O. 10 DE AGOSTO DE 2024*
+###### Artículo 125 Nonies.
 
 Cuando el presunto infractor no muestre un estado de conciencia adecuado para comparecer y ejercer su derecho de audiencia por su grado de ebriedad, permanecerá en el área de control provisional hasta en tanto el médico responsable determine que se encuentra o no en condiciones de salud para enfrentar el procedimiento administrativo. Derivado de la opinión médica, el Oficial Calificador podrá autorizar que se retire de las instalaciones del Centro de Sanciones Administrativas y lo citará con posterioridad para el inicio del procedimiento administrativo.
 
-###### Artículo 125 DECIES.
+*Artículo adicionado POG 10-08-2024 (Decreto 456*
 
-*ADICIONADO, P.O. 10 DE AGOSTO DE 2024*
+###### Artículo 125 Decies.
 
-El procedimiento administrativo estará regido por los principios de legalidad, debido proceso y presunción de inocencia.
-
-El procedimiento deberá desahogarse en audiencia pública, de forma oral, sin interrupciones, y en su tramitación deberán comparecer la persona presunta infractora y el agente de la Policía Vial Preventiva que hubiere participado en su detención.
+El procedimiento administrativo estará regido por los principios de legalidad, debido proceso y presunción de inocencia. El procedimiento deberá desahogarse en audiencia pública, de forma oral, sin interrupciones, y en su tramitación deberán comparecer la persona presunta infractora y el agente de la Policía Vial Preventiva que hubiere participado en su detención.
 
 El oficial calificador informará a la persona presunta infractora sus derechos y la forma en que habrá de desahogarse el procedimiento.
 
 En el Reglamento General se precisarán las formalidades del procedimiento administrativo, así como las normas relativas al ofrecimiento, admisión y desahogo de pruebas, formulación de alegatos y resolución.
+
+*Artículo adicionado POG 10-08-2024 (Decreto 456*
 
 ###### Artículo 126.
 
@@ -1967,9 +2073,9 @@ El Gobernador será la única autoridad que podrá declarar la terminación de c
 
 ###### Artículo 127.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE MAYO DE 2017*
-
 Todas las sanciones serán cumplidas o ejecutadas por la Secretaría de Seguridad y en lo que le compete, por los recaudadores de rentas de la Secretaría de Finanzas, en su caso, por los Ayuntamientos.
+
+*Párrafo reformado POG 31 de mayo de 2017 (Decreto 146*
 
 Las multas impuestas tendrán el carácter de créditos fiscales y para su cobro se hará uso de la facultad económico coactiva.
 
@@ -1977,19 +2083,19 @@ Las multas impuestas tendrán el carácter de créditos fiscales y para su cobro
 
 La atribución del Estado para ejecutar las sanciones impuestas prescribirá en el término de tres años, contados a partir del siguiente día en que se notificó al sancionado la resolución en que fueron impuestas.
 
-#### Capítulo II · De las Providencias Precautorias
+#### CAPÍTULO II · De las Providencias Precautorias
 
 ###### Artículo 129.
 
-*REFORMADO, P.O. 31 DE MAYO DE 2017*
-
 Cuando los concesionarios o permisionarios del servicio público de transporte, personas físicas que conduzcan un vehículo automotor, realicen acciones que pongan en riesgo la seguridad de las personas o del interés público, la Secretaría de Seguridad, a través de la unidad administrativa correspondiente, dictará medidas de seguridad de inmediata ejecución, mismas que se aplicarán sin perjuicio de las demás sanciones que en su caso correspondan.
+
+*Artículo reformado POG 31 de mayo de 2017 (Decreto 146*
 
 ###### Artículo 130.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE MAYO DE 2017*
-
 La Secretaría de Seguridad, a través de los servidores públicos que para el efecto establezcan los reglamentos, en las actividades de inspección y vigilancia establecidas en la presente Ley y sus reglamentos, estará facultada para determinar una o varias de las siguientes providencias precautorias:
+
+*Párrafo reformado POG 31 de mayo de 2017 (Decreto 146*
 
 I. Retirar de la circulación los vehículos que no cumplan con la normatividad, y
 
@@ -2001,41 +2107,29 @@ La medida precautoria tendrá vigencia durante la tramitación del procedimiento
 
 La aplicación de las medidas de seguridad está condicionada al levantamiento de la boleta que funde y motive la procedencia de la infracción correspondiente o el inicio del procedimiento administrativo de aplicación de sanciones.
 
-*REFORMADO, P.O. 31 DE MAYO DE 2017*
-
 Las placas o documentos retenidos por la autoridad, conforme a esta Ley, se remitirán inmediatamente a la Secretaría de Seguridad y serán restituidos a su dueño, siempre que haya sido cubierta la sanción respectiva. La Secretaría de Seguridad, podrá proveer las medidas administrativas necesarias para impedir la interrupción de los servicios durante días inhábiles, siempre que se haya cubierto la multa respectiva.
+
+*Párrafo reformado POG 31 de mayo de 2017 (Decreto 146*
 
 ###### Artículo 132.
 
-*REFORMADO, P.O. 31 DE MAYO DE 2017*
-
 Los actos y resoluciones derivados de la aplicación de esta Ley, incluyendo aquéllos que se deriven de la utilización de los dispositivos y herramientas tecnológicas, serán recurribles a través del medio de impugnación que contemple para tal efecto la legislación en materia contenciosa administrativa vigente.
+
+*Artículo reformado POG 31 de mayo de 2017 (Decreto 146*
 
 ## TRANSITORIOS
 
-**Transitorio PRIMERO.**
+PRIMERO.- La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
 
-La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
+SEGUNDO.- Se abroga la Ley de Transporte, Tránsito y Vialidad del Estado de Zacatecas, publicada en el Suplemento número 5 del Periódico Oficial, Órgano del Gobierno del Estado correspondiente al día 17 de enero del 2009 y se derogan todas aquellas disposiciones que contravengan esta Ley.
 
-**Transitorio SEGUNDO.**
+TERCERO.- Dentro del término de ciento veinte días naturales contados a partir del día siguiente de la publicación del Presente Decreto, el Gobernador deberá expedir los reglamentos de la presente Ley.
 
-Se abroga la Ley de Transporte, Tránsito y Vialidad del Estado de Zacatecas, publicada en el Suplemento número 5 del Periódico Oficial, Órgano del Gobierno del Estado correspondiente al día 17 de enero del 2009 y se derogan todas aquellas disposiciones que contravengan esta Ley.
+CUARTO.- Dentro de los ciento ochenta días naturales siguientes a la entrada en vigor de esta Ley, se integrará el Consejo Estatal de Tránsito y Transporte.
 
-**Transitorio TERCERO.**
+QUINTO.- Dentro de los ciento ochenta días naturales siguientes a la entrada en vigor de esta Ley, se integrará el Centro de Capacitación para el Transporte y Educación Vial.
 
-Dentro del término de ciento veinte días naturales contados a partir del día siguiente de la publicación del Presente Decreto, el Gobernador deberá expedir los reglamentos de la presente Ley.
-
-**Transitorio CUARTO.**
-
-Dentro de los ciento ochenta días naturales siguientes a la entrada en vigor de esta Ley, se integrará el Consejo Estatal de Tránsito y Transporte.
-
-**Transitorio QUINTO.**
-
-Dentro de los ciento ochenta días naturales siguientes a la entrada en vigor de esta Ley, se integrará el Centro de Capacitación para el Transporte y Educación Vial.
-
-**Transitorio SEXTO.**
-
-Dentro de los ciento ochenta días naturales siguientes a la entrada en vigor de esta Ley, se integrará el Registro Estatal de Vehículos y Concesiones.
+SEXTO.- Dentro de los ciento ochenta días naturales siguientes a la entrada en vigor de esta Ley, se integrará el Registro Estatal de Vehículos y Concesiones.
 
 COMUNÍQUESE AL EJECUTIVO DEL ESTADO PARA SU PROMULGACIÓN Y PUBLICACIÓN.
 
@@ -2069,134 +2163,90 @@ LA SECRETARIA DE AGUA Y MEDIO AMBIENTE
 
 M en I. ALMA FABIOLA RIVERA SALINAS.
 
-N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.
+**ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.**
 
-P.O. 9 DE AGOSTO DE 2014.
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE ZACATECAS (20 DE NOVIEMBRE DE 2013). PUBLICACIÓN ORIGINAL.
 
-**Artículo Primero.**
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE ZACATECAS (9 DE AGOSTO DE 2014).
 
-El Presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
+“DECRETO NO. 155.- SE REFORMA Y ADICIONA EL ARTÍCULO 37 DE LA LEY DE TRANSPORTE, TRANSITO Y VIALIDAD DEL ESTADO DE ZACATECAS”
 
-**Artículo Segundo.**
+Artículo Primero.- El Presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
 
-Se derogan todas aquellas disposiciones que contravengan el presente Decreto.
+Artículo Segundo.- Se derogan todas aquellas disposiciones que contravengan el presente Decreto.
 
-VII. .. (SIC)
+VII... (SIC)
 
-**Artículo Primero.**
+**TRANSITORIOS**
 
-El Presente Decreto en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado. (sic)
+Artículo Primero.- El Presente Decreto en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado. (sic)
 
-**Artículo Segundo.**
+Artículo Segundo.- Se derogan todas aquellas disposiciones que contravengan el presente Decreto. (sic)
 
-Se derogan todas aquellas disposiciones que contravengan el presente Decreto. (sic)
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE ZACATECAS (6 DE AGOSTO DE 2016).
 
-P.O. 6 DE AGOSTO DE 2016.
+“DECRETO NO. 622.- REFORMAS A LA LEY DE TRANSPORTE, TRÁNSITO Y VIALIDAD DEL ESTADO DE ZACATECAS”
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NO. 622.- REFORMAS A LA LEY DE TRANSPORTE, TRÁNSITO Y VIALIDAD DEL ESTADO DE ZACATECAS”.]*
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano de Gobierno del Estado.
 
-**Artículo PRIMERO.**
+ARTÍCULO SEGUNDO. Se derogan todas las disposiciones que se opongan a este Decreto.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano de Gobierno del Estado.
+ARTÍCULO TERCERO. A la entrada en vigor del presente Decreto, la Secretaría General del Gobierno del Estado, por conducto de la Dirección de Transporte, Tránsito y Vialidad, deberá dar inicio a un proceso de revisión de las concesiones asignadas, con el fin de verificar que se les esté dando el uso para el cual fueron otorgadas; en el supuesto de encontrar situaciones irregulares, deberán aplicar las medidas legales pertinentes para resolverlas y, en su caso, las sanciones que correspondan.
 
-**Artículo SEGUNDO.**
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE ZACATECAS (31 DE MAYO DE 2017).
 
-Se derogan todas las disposiciones que se opongan a este Decreto.
+“DECRETO NO. 146. SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY DE TRANSPORTE, TRÁNSITO Y VIALIDAD DEL ESTADO DE ZACATECAS”.
 
-**Artículo TERCERO.**
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Zacatecas.
 
-A la entrada en vigor del presente Decreto, la Secretaría General del Gobierno del Estado, por conducto de la Dirección de Transporte, Tránsito y Vialidad, deberá dar inicio a un proceso de revisión de las concesiones asignadas, con el fin de verificar que se les esté dando el uso para el cual fueron otorgadas; en el supuesto de encontrar situaciones irregulares, deberán aplicar las medidas legales pertinentes para resolverlas y, en su caso, las sanciones que correspondan.
-
-P.O. 31 DE MAYO DE 2017.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO NO. 146. SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY DE TRANSPORTE TRÁNSITO Y VIALIDAD DEL ESTADO DE ZACATECAS”.]*
-
-**Artículo PRIMERO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Zacatecas.
-
-**Artículo SEGUNDO.**
-
-El Poder Ejecutivo del Estado y, en su caso, las autoridades municipales, deberán realizar las adecuaciones necesarias a su reglamentación interna, en un plazo de 90 días a partir de la entrada en vigor del presente Decreto.
+ARTÍCULO SEGUNDO. El Poder Ejecutivo del Estado y, en su caso, las autoridades municipales, deberán realizar las adecuaciones necesarias a su reglamentación interna, en un plazo de 90 días a partir de la entrada en vigor del presente Decreto.
 
 El Ejecutivo del Estado, dentro del mismo plazo señalado, deberá emitir los reglamentos que se deriven del presente Decreto.
 
-**Artículo TERCERO.**
+ARTÍCULO TERCERO. Las Secretarías de la Función Pública, de Administración, y de Finanzas, deberán vigilar la transferencia de recursos humanos, financieros y materiales que, en su caso, derive de la entrada en vigor del presente Decreto.
 
-Las Secretarías de la Función Pública, de Administración, y de Finanzas, deberán vigilar la transferencia de recursos humanos, financieros y materiales que, en su caso, derive de la entrada en vigor del presente Decreto.
+ARTÍCULO CUARTO. Dentro de los noventa días siguientes a la entrada en vigor de este Decreto, la Legislatura del Estado aprobará las reformas correspondientes para armonizar los ordenamientos a la presente Ley.
 
-**Artículo CUARTO.**
+ARTÍCULO QUINTO. Se derogan todas aquellas disposiciones que se opongan al presente Decreto.
 
-Dentro de los noventa días siguientes a la entrada en vigor de este Decreto, la Legislatura del Estado aprobará las reformas correspondientes para armonizar los ordenamientos a la presente Ley.
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE ZACATECAS (23 DE NOVIEMBRE DE 2019).
 
-**Artículo QUINTO.**
+"DECRETO NO. 167.- SE REFORMAN DIVERSOS ARTÍCULOS DE LA LEY DE TRANSPORTE, TRÁNSITO Y VIALIDAD DEL ESTADO DE ZACATECAS".
 
-Se derogan todas aquellas disposiciones que se opongan al presente Decreto.
+Artículo primero. El presente Decreto entrará en vigor al siguiente día de su publicación en el Periódico Oficial, Órgano de (sic) Gobierno del Estado.
 
-P.O. 23 DE NOVIEMBRE DE 2019.
+Artículo segundo. Se derogan las disposiciones que contravengan el presente Decreto.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NO. 167.- SE REFORMAN DIVERSOS ARTÍCULOS DE LA LEY DE TRANSPORTE, TRÁNSITO Y VIALIDAD DEL ESTADO DE ZACATECAS".]*
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE ZACATECAS (10 DE AGOSTO DE 2024).
 
-**Artículo primero.**
+“DECRETO NO. 456.- SE REFORMA LA LEY DE TRANSPORTE, TRÁNSITO Y VIALIDAD DEL ESTADO DE ZACATECAS, LA LEY DE LAS INSTITUCIONES POLICIALES DE LA SECRETARÍA DE SEGURIDAD PÚBLICA DEL ESTADO DE ZACATECAS Y LA LEY DEL SISTEMA ESTATAL DE SEGURIDAD PÚBLICA DE ZACATECAS”.
 
-El presente Decreto entrará en vigor al siguiente día de su publicación en el Periódico Oficial, Órgano de (sic) Gobierno del Estado.
+Artículo primero. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano de Gobierno del Estado.
 
-**Artículo segundo.**
+Artículo segundo. Dentro de los noventa días siguientes a la entrada en vigor de este Decreto, la Secretaría de Seguridad Pública constituirá el Centro de Sanciones Administrativas y el Registro de Infractores. En dicho plazo, se nombrarán a los oficiales calificadores y, en general, a los servidores públicos del Centro de Sanciones Administrativas.
 
-Se derogan las disposiciones que contravengan el presente Decreto.
-
-P.O. 10 DE AGOSTO DE 2024.
-
-*[N. DE E. TRANSITORIOS DEL "DECRETO NO. 456.- SE REFORMA LA LEY DE TRANSPORTE, TRÁNSITO Y VIALIDAD DEL ESTADO DE ZACATECAS, LA LEY DE LAS INSTITUCIONES POLICIALES DE LA SECRETARÍA DE SEGURIDAD PÚBLICA DEL ESTADO DE ZACATECAS Y LA LEY DEL SISTEMA ESTATAL DE SEGURIDAD PÚBLICA DE ZACATECAS".]*
-
-**Artículo primero.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano de Gobierno del Estado.
-
-**Artículo segundo.**
-
-Dentro de los noventa días siguientes a la entrada en vigor de este Decreto, la Secretaría de Seguridad Pública constituirá el Centro de Sanciones Administrativas y el Registro de Infractores.
-
-En dicho plazo, se nombrarán a los oficiales calificadores y, en general, a los servidores públicos del Centro de Sanciones Administrativas.
-
-**Artículo tercero.**
-
-El titular del Poder Ejecutivo del Estado deberá instrumentar una campaña de comunicación social a través de las dependencias competentes, para dar a conocer a la sociedad el inicio de funciones, el objeto y el impacto del referido Centro de Sanciones.
+Artículo tercero. El titular del Poder Ejecutivo del Estado deberá instrumentar una campaña de comunicación social a través de las dependencias competentes, para dar a conocer a la sociedad el inicio de funciones, el objeto y el impacto del referido Centro de Sanciones.
 
 La campaña de difusión se llevará a cabo, por lo menos, dos meses antes del primer operativo que se ejecute bajo el marco del presente decreto.
 
-**Artículo cuarto.**
+Artículo cuarto. En un plazo que no exceda de 60 días, contados a partir de la publicación de este decreto, el Titular del Poder Ejecutivo del Estado deberá modificar el Reglamento General para armonizarlo con lo previsto por este instrumento legislativo.
 
-En un plazo que no exceda de 60 días, contados a partir de la publicación de este decreto, el Titular del Poder Ejecutivo del Estado deberá modificar el Reglamento General para armonizarlo con lo previsto por este instrumento legislativo.
+Artículo quinto. Las disposiciones legales que hagan mención a la Policía de Seguridad Vial del Estado, se entenderán dirigidas a la Policía Vial Preventiva.
 
-**Artículo quinto.**
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (04 DE OCTUBRE DE 2025).
 
-Las disposiciones legales que hagan mención a la Policía de Seguridad Vial del Estado, se entenderán dirigidas a la Policía Vial Preventiva.
+“DECRETO No. 529.- Se reforman diversas disposiciones de la Ley de Transporte, Tránsito y Vialidad del Estado de Zacatecas”.
 
-P.O. 4 DE OCTUBRE DE 2025.
+Artículo primero. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano de Gobierno del Estado.
 
-[N. DE E TRANSITORIOS DEL “DECRETO NO. 529.- SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE TRANSPORTE, TRÁNSITO Y VIALIDAD DEL ESTADO DE ZACATECAS”.]
+Artículo segundo. Se derogan las disposiciones que contravengan el presente Decreto.
 
-**Artículo primero.**
+PERIÓDICO OFICIAL DE GOBIERNO DEL ESTADO (30 DE SEPTIEMBRE DE 2026).
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano de Gobierno del Estado.
+DECRETO No. 223.- Se adiciona una fracción al artículo 37 de la Ley de Transporte, Tránsito y Vialidad del Estado de Zacatecas, en materia de seguridad vial y protección de niñas, niños y adolescentes.
 
-**Artículo segundo.**
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
 
-Se derogan las disposiciones que contravengan el presente Decreto.
+Segundo. Dentro de los noventa días siguientes a la entrada en vigor de este Decreto, se publicará la modificación al Reglamento General de la Ley de Transporte, Tránsito y Vialidad del Estado de Zacatecas, para armonizarlo a esta reforma.
 
-P.O. 30 DE SEPTIEMBRE DE 2026.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO NO. 223.- SE ADICIONA UNA FRACCIÓN AL ARTÍCULO 37 DE LA LEY DE TRANSPORTE, TRÁNSITO Y VIALIDAD DEL ESTADO DE ZACATECAS, EN MATERIA DE SEGURIDAD VIAL Y PROTECCIÓN DE NIÑAS, NIÑOS Y ADOLESCENTES”.]*
-
-**Transitorio Primero.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
-
-**Transitorio Segundo.**
-
-Dentro de los noventa días siguientes a la entrada en vigor de este Decreto, se publicará la modificación al Reglamento General de la Ley de Transporte, Tránsito y Vialidad del Estado de Zacatecas, para armonizarlo a esta reforma.
-
-**Transitorio Tercero.**
-
-Se derogan las disposiciones que se opongan al presente Decreto.
+Tercero. Se derogan las disposiciones que se opongan al presente Decreto.

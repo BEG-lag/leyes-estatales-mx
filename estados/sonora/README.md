@@ -9,7 +9,7 @@
 | [Constitución Política del Estado de Sonora](sonora_constitucion.md) | 2026-11-01 | 200 | Coincide |
 | [Código Civil para el Estado de Sonora](sonora_codigo_civil.md) | 2021-05-14 | 3,535 | Coincide |
 | [Código de Familia para el Estado de Sonora](sonora_codigo_de_familia.md) | 2026-01-26 | 567 | Coincide |
-| [Código de Procedimientos Civiles para el Estado de Sonora](sonora_codigo_de_procedimientos_civiles.md) | 2018-10-01 | 923 | Coincide |
+| [Código de Procedimientos Civiles para el Estado de Sonora](sonora_codigo_de_procedimientos_civiles.md) | 2018-10-01 | 924 | Coincide |
 | [Código Fiscal del Estado de Sonora](sonora_codigo_fiscal.md) | 2025-12-12 | 292 | **Atrasado** (2026-12-07) |
 | [Código Penal para el Estado de Sonora](sonora_codigo_penal.md) | 2026-08-31 | 478 | Coincide |
 | [Decreto mediante el cual se declara el Inicio del Nuevo Sistema de Justicia Laboral en Sonora](sonora_decreto_mediante_el_cual_se_declara_el_inicio_del_nuevo_sistema_de_justicia_labo_773aee3c.md) | 2022-09-29 | 1 | Coincide |

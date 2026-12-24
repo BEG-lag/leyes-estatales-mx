@@ -7,18 +7,18 @@ jurisdiction: Tabasco
 published: '2025-06-14'
 last_reform: '2025-11-19'
 articles: 192
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=180424&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
+source: https://congresotabasco.gob.mx/wp-content/uploads/2025/11/Ley-de-Transparencia-y-Acceso-a-la-Informacion-Publica-del-Estado-de-Tabasco.pdf
+publisher: H. Congreso del Estado de Tabasco
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Ley de Transparencia y Acceso a la Información Pública del Estado de Tabasco
 
-### Título PRIMERO · DISPOSICIONES GENERALES
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 
-#### Capítulo I · DISPOSICIONES PRELIMINARES
+#### CAPÍTULO I · DISPOSICIONES PRELIMINARES
 
 ###### Artículo 1.
 
@@ -56,13 +56,13 @@ I. Ajustes Razonables: modificaciones o adaptaciones necesarias y adecuadas que 
 
 II. Áreas: Instancias que disponen o pueden disponer de la información pública. En el sector público, serán aquellas que estén previstas en el reglamento interior, el estatuto orgánico respectivo o sus equivalentes;
 
-*REFORMADA, P.O. 19 DE NOVIEMBRE DE 2025*
+*REFORMADA P.O. 8682 SPTO. K 19-NOV-2025*
 
 III. Instituto de Transparencia para el Pueblo del Estado de Tabasco: órgano administrativo desconcentrado de la Secretaría Anticorrupción y Buen Gobierno, que conocerá y resolverá los medios de impugnación en materia de transparencia en contra de los entes del Poder Ejecutivo y de los municipios, en términos de la presente Ley;
 
 IV. Autoridad Garante Federal: Transparencia para el Pueblo, órgano administrativo desconcentrado de la Secretaría Anticorrupción y Buen Gobierno, del Poder Ejecutivo de la Federación;
 
-*REFORMADA, P.O. 19 DE NOVIEMBRE DE 2025*
+*REFORMADA P.O. 8682 SPTO. K 19-NOV-2025*
 
 V. Autoridades Garantes: el Instituto de Transparencia para el Pueblo del Estado de Tabasco; los órganos encargados de la contraloría interna u homólogos de los poderes Legislativo y Judicial en el Estado; la contraloría interna u homólogo del Órgano Superior de Fiscalización del Estado y de los órganos constitucionales autónomos; el Instituto Nacional Electoral, por cuanto hace al acceso a la información pública de los partidos políticos; el Centro Federal de Conciliación y Registro Laboral y el Tribunal Federal de Conciliación y Arbitraje, estos dos últimos por cuanto hace al acceso a la información pública de los sindicatos;
 
@@ -134,7 +134,7 @@ El derecho humano de acceso a la información comprende solicitar, investigar, d
 
 Toda la información generada, obtenida, adquirida, transformada o en posesión de los Sujetos Obligados es pública y accesible a cualquier persona, en los términos y condiciones que se establezcan en la presente Ley, en los tratados internacionales de los que el Estado mexicano sea parte, la Ley General y en las disposiciones jurídicas aplicables dentro de sus respectivas competencias.
 
-*REFORMADO, P.O. 19 DE NOVIEMBRE DE 2025*
+*REFORMADA P.O. 8682 SPTO. K 19-NOV-2025*
 
 La información podrá ser clasificada como reservada temporalmente por razones de interés público o, en su caso, por motivos de seguridad nacional, de conformidad con lo previsto en la Ley General.
 
@@ -172,9 +172,9 @@ Para el caso de la interpretación, se podrán considerar los criterios, determi
 
 En todo lo previsto en esta Ley, se aplicará lo dispuesto en la Ley General, Tratados Internacionales en los que el Estado mexicano sea parte, Ley General de Responsabilidades Administrativas y demás disposiciones jurídicas aplicables.
 
-#### Capítulo II · DE LOS PRINCIPIOS GENERALES
+#### CAPÍTULO II · DE LOS PRINCIPIOS GENERALES
 
-##### Sección PRIMERA · DE LOS PRINCIPIOS RECTORES DE LAS AUTORIDADES GARANTES
+##### SECCIÓN PRIMERA · DE LOS PRINCIPIOS RECTORES DE LAS AUTORIDADES GARANTES
 
 ###### Artículo 9.
 
@@ -198,7 +198,7 @@ VIII. Independencia: Deben actuar sin influencias que puedan afectar la imparcia
 
 IX. Legalidad: Ajustar su actuación a las disposiciones jurídicas aplicables, fundamentando y motivando sus resoluciones y actos;
 
-*REFORMADA, P.O. 19 DE NOVIEMBRE DE 2025*
+*REFORMADA P.O. 8682 SPTO. K 19-NOV-2025*
 
 X. Máxima publicidad: Promover que toda la información en posesión de los Sujetos Obligados documentada sea pública y accesible, salvo en los casos expresamente establecidos en esta Ley o en otras disposiciones jurídicas aplicables, en los que podrá ser clasificada como reservada o confidencial por razones de interés público o, en su caso, por motivos de seguridad nacional de conformidad con lo previsto en la Ley General;
 
@@ -208,7 +208,7 @@ XII. Profesionalismo: Deben sujetar su actuación a conocimientos técnicos, te�
 
 XIII. Transparencia: Dar publicidad a los actos relacionados con sus atribuciones, así como dar acceso a la información que tengan la obligación de documentar.
 
-##### Sección SEGUNDA · DE LOS PRINCIPIOS EN MATERIA DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA
+##### SECCIÓN SEGUNDA · DE LOS PRINCIPIOS EN MATERIA DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA
 
 ###### Artículo 10.
 
@@ -248,9 +248,7 @@ El uso de la información es responsabilidad de la persona que la obtuvo.
 
 ###### Artículo 16.
 
-El ejercicio del derecho de acceso a la información es gratuito y solo podrá requerirse el cobro correspondiente a la modalidad de reproducción y entrega solicitada conforme se establece en el artículo 136 de esta Ley.
-
-En ningún caso los Ajustes Razonables que se realicen para garantizar el acceso a la información a personas solicitantes con discapacidad, será con algún costo.
+El ejercicio del derecho de acceso a la información es gratuito y solo podrá requerirse el cobro correspondiente a la modalidad de reproducción y entrega solicitada conforme se establece en el artículo 136 de esta Ley. En ningún caso los Ajustes Razonables que se realicen para garantizar el acceso a la información a personas solicitantes con discapacidad, será con algún costo.
 
 ###### Artículo 17.
 
@@ -270,7 +268,7 @@ I. Sustanciarse de manera sencilla, clara y expedita, conforme a las disposicion
 
 II. Propiciar las condiciones necesarias para garantizar que este sea accesible a cualquier persona, de conformidad con el artículo 1o. de la Constitución Política de los Estados Unidos Mexicanos.
 
-#### Capítulo III · DE LOS SUJETOS OBLIGADOS
+#### CAPÍTULO III · DE LOS SUJETOS OBLIGADOS
 
 ###### Artículo 20.
 
@@ -324,9 +322,9 @@ Los Sujetos Obligados serán responsables del cumplimiento de las obligaciones, 
 
 Los fideicomisos y fondos públicos que no cuenten con estructura orgánica y, por lo tanto, no sean considerados una entidad paraestatal, así como de los mandatos públicos y demás contratos análogos, deberán cumplir con las obligaciones de esta Ley a través de la unidad administrativa responsable de coordinar su operación.
 
-### Título SEGUNDO · DE LOS RESPONSABLES EN MATERIA DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN
+### TÍTULO SEGUNDO · DE LOS RESPONSABLES EN MATERIA DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN
 
-#### Capítulo I · DEL SUBSISTEMA ESTATAL DE TRANSPARENCIA
+#### CAPÍTULO I · DEL SUBSISTEMA ESTATAL DE TRANSPARENCIA
 
 ###### Artículo 24.
 
@@ -366,15 +364,15 @@ VII. El Órgano Interno de Control u homólogo del Tribunal de Justicia Administ
 
 VIII. El Órgano Interno de Control u homólogo del Tribunal Electoral;
 
-*REFORMADA, P.O. 19 DE NOVIEMBRE DE 2025*
+*REFORMADA P.O. 8682 SPTO. K 19-NOV-2025*
 
 IX. El Órgano Interno de Control u homólogo de la Universidad Juárez Autónoma de Tabasco;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 19 DE NOVIEMBRE DE 2025*
+*REFORMADA P.O. 8682 SPTO. K 19-NOV-2025*
 
 X. La Contraloría Interna u homólogo del Órgano Superior de Fiscalización del Estado; y
 
-*ADICIONADA [N. DE E. REFORMADA], P.O. 19 DE NOVIEMBRE DE 2025*
+*ADICIONADA P.O. 8682 SPTO. K 19-NOV-2025*
 
 XI. Un titular de los Órganos Internos de Control u homólogo de los municipios, designado de acuerdo al orden alfabético establecido en el artículo 5 de la Ley Orgánica de los Municipios del Estado de Tabasco, el cual será rotado cada dos años en el orden secuencial previsto en dicha ley. Cuando el municipio que corresponda rechace la designación se notificará de inmediato al siguiente en el orden alfabético, dejando constancia del rechazo y de la reasignación correspondiente.
 
@@ -394,7 +392,7 @@ El Comité Estatal sesionará válidamente con la asistencia de la mitad más un
 
 El Comité Estatal podrá invitar, por la naturaleza de los asuntos a tratar, a las personas, instituciones, representantes de los Sujetos Obligados y de la sociedad para el desahogo de las reuniones del mismo. En todo caso, los Sujetos Obligados tendrán la potestad de solicitar ser invitados a estas reuniones.
 
-#### Capítulo II · DE LAS AUTORIDADES GARANTES
+#### CAPÍTULO II · DE LAS AUTORIDADES GARANTES
 
 ###### Artículo 28.
 
@@ -404,7 +402,7 @@ Las Autoridades Garantes serán responsables de garantizar, en el ámbito de su 
 
 Las Autoridades Garantes tendrán las atribuciones siguientes:
 
-I. Interpretar, en el ámbito de sus atribuciones, los ordenamientos que resulten aplicables, derivados de esta Ley, la Constitución Política del Estado Libre y Soberano de Tabasco, la Ley General, la a (sic) Constitución Política de los Estados Unidos Mexicanos y los demás ordenamientos que les resulten aplicables;
+I. Interpretar, en el ámbito de sus atribuciones, los ordenamientos que resulten aplicables, derivados de esta Ley, la Constitución Política del Estado Libre y Soberano de Tabasco, la Ley General, la a Constitución Política de los Estados Unidos Mexicanos y los demás ordenamientos que les resulten aplicables;
 
 II. Conocer y resolver los recursos de revisión interpuestos por las personas particulares en contra de las resoluciones de los Sujetos Obligados en sus respectivos ámbitos de competencia, en términos de lo dispuesto en el Capítulo I del Título Octavo de la presente Ley;
 
@@ -432,7 +430,7 @@ XIII. Garantizar condiciones de accesibilidad para que los grupos de atención p
 
 XIV. Informar a la instancia competente sobre la probable responsabilidad de los Sujetos Obligados que incumplan las obligaciones previstas en la presente Ley y en las demás disposiciones aplicables;
 
-*REFORMADA, P.O. 19 DE NOVIEMBRE DE 2025*
+*REFORMADA P.O. 8682 SPTO. K 19-NOV-2025*
 
 XV. Promover la participación y colaboración con organismos nacionales e internacionales, en el análisis y mejores prácticas en materia de acceso a la información pública;
 
@@ -450,11 +448,11 @@ Las Autoridades Garantes para el ejercicio y desempeño de las atribuciones que 
 
 Las Autoridades Garantes de orden local podrán prever que su estructura sea similar a la del Instituto de Transparencia para el Pueblo del Estado de Tabasco en sus respectivas leyes.
 
-#### Capítulo III · DEL INSTITUTO DE TRANSPARENCIA PARA EL PUEBLO DEL ESTADO DE TABASCO
+#### CAPÍTULO III · DEL INSTITUTO DE TRANSPARENCIA PARA EL PUEBLO DEL ESTADO DE TABASCO
+
+*REFORMADA P.O. 8682 SPTO. K 19-NOV-2025*
 
 ###### Artículo 31.
-
-*REFORMADO, P.O. 19 DE NOVIEMBRE DE 2025*
 
 El Instituto de Transparencia para el Pueblo del Estado de Tabasco es un órgano desconcentrado de la Secretaría Anticorrupción y Buen Gobierno, que gozará de autonomía técnica, presupuestaria y de gestión. Asimismo, conocerá y resolverá los medios de impugnación en materia de transparencia en contra de los entes del Poder Ejecutivo y de los municipios del Estado, en términos de la presente Ley.
 
@@ -480,7 +478,7 @@ VI. Celebrar, convenios, contratos, acuerdos y demás instrumentos jurídicos vi
 
 VII. Las demás que le confiera esta Ley, y demás disposiciones aplicables.
 
-#### Capítulo IV · DE LOS COMITÉS DE TRANSPARENCIA
+#### CAPÍTULO IV · DE LOS COMITÉS DE TRANSPARENCIA
 
 ###### Artículo 34.
 
@@ -490,7 +488,7 @@ El Comité de Transparencia sesionará legalmente previa existencia del quórum,
 
 Quienes integren el Comité de Transparencia no podrán depender jerárquicamente entre sí, tampoco podrán reunirse dos o más integrantes en una sola persona. Cuando se presente el caso, la persona titular del Sujeto Obligado tendrá que nombrar a la persona que supla al subordinado. Quienes integren los Comités de Transparencia contarán con suplentes cuya designación se realizará de conformidad con la normatividad interna de los respectivos sujetos obligados, y deberán corresponder a personas que ocupen cargos de la jerarquía inmediata inferior a la de las personas integrantes propietarias.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 19 DE NOVIEMBRE DE 2025*
+*REFORMADA P.O. 8682 SPTO. K 19-NOV-2025*
 
 Los Comités de Transparencia de las dependencias, órganos y entidades del Poder Ejecutivo Estatal, así como de los municipios estarán conformados por:
 
@@ -500,15 +498,13 @@ II. La persona responsable de la Unidad de Transparencia; y
 
 III. La persona titular del Órgano Interno de Control u homólogo.
 
-*ADICIONADO, P.O. 19 DE NOVIEMBRE DE 2025*
+*ADICIONADA P.O. 8682 SPTO. K 19-NOV-2025*
 
 En caso de no contar con alguna de las personas responsables o titulares señaladas en el párrafo anterior, el titular de la dependencia, órgano o entidad del Poder Ejecutivo Estatal, y en su caso el Presidente Municipal o Consejo Municipal, nombrará a la persona que formará parte del Comité de Transparencia.
 
-*ADICIONADO [N. DE E. CON SUS FRACCIONES], P.O. 19 DE NOVIEMBRE DE 2025*
-
 Para el caso de los demás Sujetos Obligados los Comités de Transparencia estarán conformados por:
 
-l. La persona titular del área jurídica o equivalente;
+I. La persona titular del área jurídica o equivalente;
 
 II. La persona responsable de la Unidad de Transparencia; y
 
@@ -548,7 +544,7 @@ XI. Solicitar y autorizar la ampliación del plazo de reserva de la información
 
 XII. Las demás que se desprendan de las disposiciones jurídicas aplicables.
 
-#### Capítulo V · DE LAS UNIDADES DE TRANSPARENCIA
+#### CAPÍTULO V · DE LAS UNIDADES DE TRANSPARENCIA
 
 ###### Artículo 36.
 
@@ -604,13 +600,13 @@ Las Unidades de Transparencia deben contar con las condiciones mínimas de opera
 
 Los Sujetos Obligados deberán capacitar al personal que integra las Unidades de Transparencia, de conformidad con los lineamientos que para dicho efecto emita el Sistema Nacional.
 
-### Título TERCERO · PLATAFORMA NACIONAL DE TRANSPARENCIA
+### TÍTULO TERCERO · PLATAFORMA NACIONAL DE TRANSPARENCIA
 
-#### Capítulo ÚNICO · DE LA PLATAFORMA NACIONAL DE TRANSPARENCIA
+#### CAPÍTULO ÚNICO · DE LA PLATAFORMA NACIONAL DE TRANSPARENCIA
+
+*REFORMADA P.O. 8682 SPTO. K 19-NOV-2025*
 
 ###### Artículo 40.
-
-*REFORMADO, P.O. 19 DE NOVIEMBRE DE 2025*
 
 Las Autoridades Garantes Estatales coadyuvarán con la Secretaría Anticorrupción y Buen Gobierno Federal en la administración, implementación y funcionamiento de la Plataforma Nacional, que permita cumplir con los procedimientos, obligaciones y disposiciones señaladas en la presente Ley para los Sujetos Obligados, atendiendo a las necesidades de accesibilidad de las personas, así como en otras disposiciones jurídicas.
 
@@ -618,9 +614,9 @@ Las Autoridades Garantes Estatales coadyuvarán con la Secretaría Anticorrupci�
 
 El Sistema Nacional establecerá las medidas necesarias para garantizar la estabilidad y seguridad de la Plataforma Nacional, promoviendo la homologación de procesos y la simplicidad del uso de los sistemas por parte de las personas usuarias.
 
-### Título CUARTO · CULTURA DE TRANSPARENCIA Y APERTURA INSTITUCIONAL
+### TÍTULO CUARTO · CULTURA DE TRANSPARENCIA Y APERTURA INSTITUCIONAL
 
-#### Capítulo I · DE LA PROMOCIÓN DE LA TRANSPARENCIA Y EL DERECHO DE ACCESO A LA INFORMACIÓN
+#### CAPÍTULO I · DE LA PROMOCIÓN DE LA TRANSPARENCIA Y EL DERECHO DE ACCESO A LA INFORMACIÓN
 
 ###### Artículo 42.
 
@@ -664,7 +660,7 @@ III. Facilitar el ejercicio del derecho de acceso a la información a las person
 
 IV. Procurar la accesibilidad de la información.
 
-#### Capítulo II · DE LA TRANSPARENCIA CON SENTIDO SOCIAL
+#### CAPÍTULO II · DE LA TRANSPARENCIA CON SENTIDO SOCIAL
 
 ###### Artículo 45.
 
@@ -680,7 +676,7 @@ El Sistema Nacional emitirá los criterios para evaluar la efectividad de la pol
 
 La información que se publique, como resultado de las políticas de transparencia, deberá permitir la generación de conocimiento público útil, para disminuir asimetrías de la información, mejorar los accesos a trámites y servicios, optimizar la toma de decisiones de autoridades o cualquier persona y deberá tener un objeto claro enfocado en las necesidades de sectores de la sociedad determinados o determinables.
 
-#### Capítulo III · DE LA APERTURA INSTITUCIONAL
+#### CAPÍTULO III · DE LA APERTURA INSTITUCIONAL
 
 ###### Artículo 48.
 
@@ -698,17 +694,15 @@ III. Procurar mecanismos que fortalezcan la participación y la colaboración de
 
 ###### Artículo 50.
 
-Las dependencias y entidades de la administración pública estatal deberán realizar acciones en materia de datos abiertos y gobierno abierto conforme a las disposiciones jurídicas y normativa (sic) aplicables.
+Las dependencias y entidades de la administración pública estatal deberán realizar acciones en materia de datos abiertos y gobierno abierto conforme a las disposiciones jurídicas y normativa aplicables.
 
-### Título QUINTO · OBLIGACIONES DE TRANSPARENCIA
+### TÍTULO QUINTO · OBLIGACIONES DE TRANSPARENCIA
 
-#### Capítulo I · DE LAS OBLIGACIONES GENERALES
+#### CAPÍTULO I · DE LAS OBLIGACIONES GENERALES
 
 ###### Artículo 51.
 
-Los Sujetos Obligados deberán cumplir con las obligaciones de transparencia y poner a disposición del público y mantener actualizada, en los respectivos medios electrónicos, de acuerdo con sus facultades, atribuciones, funciones u objeto social, según corresponda, la información, por lo menos, de los temas, documentos y políticas e información señalados en este Título.
-
-Aquella información particular de la referida en este Título que se ubique en alguno de los supuestos de clasificación señalados en los artículos 103 y 106 de la presente Ley, no será objeto de la publicación a que se refiere este mismo artículo, salvo que pueda ser elaborada una Versión Pública. En todo caso se aplicará la prueba de daño a que se refiere el artículo 100 de la presente Ley.
+Los Sujetos Obligados deberán cumplir con las obligaciones de transparencia y poner a disposición del público y mantener actualizada, en los respectivos medios electrónicos, de acuerdo con sus facultades, atribuciones, funciones u objeto social, según corresponda, la información, por lo menos, de los temas, documentos y políticas e información señalados en este Título. Aquella información particular de la referida en este Título que se ubique en alguno de los supuestos de clasificación señalados en los artículos 103 y 106 de la presente Ley, no será objeto de la publicación a que se refiere este mismo artículo, salvo que pueda ser elaborada una Versión Pública. En todo caso se aplicará la prueba de daño a que se refiere el artículo 100 de la presente Ley.
 
 En sus resoluciones las Autoridades Garantes podrán señalar a los Sujetos Obligados que la información que deben proporcionar sea considerada como obligación de transparencia de conformidad con este Título, atendiendo a la relevancia de la información, la incidencia de las solicitudes sobre la misma y el sentido reiterativo de las resoluciones.
 
@@ -742,11 +736,11 @@ Se promoverá la homogeneidad y la estandarización de la información, a travé
 
 La información publicada por los Sujetos Obligados, en términos del presente Título, no constituye propaganda gubernamental. Los Sujetos Obligados, incluso dentro de los procesos electorales, a partir del inicio de las precampañas y hasta la conclusión del proceso electoral, deberán mantener accesible la información en el portal de obligaciones de transparencia, salvo disposición expresa en contrario en las disposiciones jurídicas en materia electoral.
 
-*ADICIONADO, P.O. 19 DE NOVIEMBRE DE 2025*
+*ADICIONADA P.O. 8682 SPTO. K 19-NOV-2025*
 
 La página de inicio de los portales de Internet de los Sujetos Obligados tendrá un vínculo de acceso directo al sitio donde se encuentra la información pública a la que se refiere este Título, el cual deberá contar con un buscador.
 
-*ADICIONADO, P.O. 19 DE NOVIEMBRE DE 2025*
+*ADICIONADA P.O. 8682 SPTO. K 19-NOV-2025*
 
 La información de obligaciones de transparencia deberá publicarse con perspectiva de género y discapacidad, cuando así corresponda a su naturaleza.
 
@@ -756,7 +750,9 @@ Los Sujetos Obligados y las personas particulares serán responsables de los dat
 
 Los Sujetos Obligados no podrán difundir, distribuir o comercializar los datos personales contenidos en los sistemas de información, desarrollados en el ejercicio de sus funciones, salvo que haya mediado el consentimiento expreso, por escrito o por un medio de autenticación similar, de las personas a que haga referencia la información de acuerdo a las disposiciones jurídicas aplicables. Lo anterior, sin perjuicio a lo establecido por el artículo 112 de esta Ley.
 
-#### Capítulo II · DE LAS OBLIGACIONES DE TRANSPARENCIA COMUNES
+#### CAPÍTULO II · DE LAS OBLIGACIONES DE TRANSPARENCIA COMUNES
+
+*FE DE ERRATAS PUBLICADA EN EL SUP. “O” AL P.O. 8639 DE 21-JUN- 2025*
 
 ###### Artículo 58.
 
@@ -908,91 +904,57 @@ XXVIII. Las estadísticas que generen en cumplimiento de sus facultades, compete
 
 XXIX. Los informes de avances programáticos o presupuestales, balances generales y su estado financiero;
 
-(F. DE E., P.O. 21 DE JUNIO DE 2025)
-
 XXX. El padrón de proveedores y contratistas en los sistemas habilitados para ello, de conformidad con las disposiciones jurídicas aplicables;
-
-(F. DE E., P.O. 21 DE JUNIO DE 2025)
 
 XXXI. Los convenios de coordinación de concertación con los sectores social y privado;
 
-(F. DE E., P.O. 21 DE JUNIO DE 2025)
-
 XXXII. El inventario de bienes muebles e inmuebles en posesión y propiedad;
-
-(F. DE E., P.O. 21 DE JUNIO DE 2025)
 
 XXXIII. Las recomendaciones emitidas por los órganos públicos del Estado mexicano u organismos internacionales garantes de los derechos humanos, así como las acciones que han llevado a cabo para su atención;
 
-(F. DE E., P.O. 21 DE JUNIO DE 2025)
-
 XXXIV. Las resoluciones que se emitan en procesos o procedimientos seguidos en forma de juicio;
-
-(F. DE E., P.O. 21 DE JUNIO DE 2025)
 
 XXXV. Los mecanismos de participación ciudadana;
 
-(F. DE E., P.O. 21 DE JUNIO DE 2025)
-
 XXXVI. Los programas que ofrecen, incluyendo información sobre la población, objetivo y destino, así como los trámites, tiempos de respuesta, requisitos y formatos para acceder a los mismos;
-
-(F. DE E., P.O. 21 DE JUNIO DE 2025)
 
 XXXVII. Las actas y resoluciones del Comité de Transparencia de los Sujetos Obligados;
 
-(F. DE E., P.O. 21 DE JUNIO DE 2025)
-
 XXXVIII. Las evaluaciones y encuestas que hagan los Sujetos Obligados a programas financiados con recursos públicos;
-
-(F. DE E., P.O. 21 DE JUNIO DE 2025)
 
 XXXIX. Los estudios financiados con recursos públicos;
 
-(F. DE E., P.O. 21 DE JUNIO DE 2025)
-
 XL. El listado de personas jubiladas y pensionadas, así como el monto que reciben;
-
-(F. DE E., P.O. 21 DE JUNIO DE 2025)
 
 XLI. Los ingresos recibidos por cualquier concepto señalando el nombre de las personas responsables de recibirlos, administrarlos y ejercerlos, así como su destino;
 
-(F. DE E., P.O. 21 DE JUNIO DE 2025)
-
 XLII. Las donaciones hechas a terceros en dinero o en especie;
-
-(F. DE E., P.O. 21 DE JUNIO DE 2025)
 
 XLIII. El catálogo de disposición y guía de archivo documental;
 
-(F. DE E., P.O. 21 DE JUNIO DE 2025)
-
 XLIV. Las actas de sesiones ordinarias y extraordinarias, así como las opiniones y recomendaciones que, en su caso, emitan los consejos consultivos;
-
-(F. DE E., P.O. 21 DE JUNIO DE 2025)
 
 XLV. El listado de solicitudes a las empresas concesionarias de telecomunicaciones y proveedores de servicios o aplicaciones de Internet para la intervención de comunicaciones privadas, el acceso al registro de comunicaciones y la localización geográfica en tiempo real de equipos de comunicación, que contenga exclusivamente el objeto, el alcance temporal y los fundamentos legales del requerimiento, así como, en su caso, la mención de que cuenta con la autorización judicial correspondiente; y
 
-(F. DE E., P.O. 21 DE JUNIO DE 2025)
-
 XLVI. Cualquier otra información que sea de utilidad o se considere relevante, y la que se encuentre prevista en otras disposiciones jurídicas aplicables.
 
-*REFORMADO, P.O. 19 DE NOVIEMBRE DE 2025*
+*REFORMADA P.O. 8682 SPTO. K 19-NOV-2025*
 
 Los Sujetos Obligados deberán informar a las Autoridades Garantes de forma fundada y motivada cuáles son las fracciones de este artículo que les resultan aplicables, para efecto de que las Autoridades Garantes las validen.
 
-*ADICIONADO, P.O. 19 DE NOVIEMBRE DE 2025*
+*ADICIONADA P.O. 8682 SPTO. K 19-NOV-2025*
 
 Sin perjuicio de lo anterior, las Autoridades Garantes procurarán la homogeneidad y estandarización de la información, a través de los formatos establecidos en los lineamientos emitidos por parte del Sistema Nacional, de acuerdo a las facultades, atribuciones, funciones u objeto social establecidos en la normatividad aplicable de los Sujetos Obligados, quienes podrán justificar de manera motivada y fundada cuando no les resulten aplicables, mediante justificación que se llevará a cabo conforme a los formatos que señalen los referidos lineamientos.
 
-*ADICIONADO, P.O. 19 DE NOVIEMBRE DE 2025*
+*ADICIONADA P.O. 8682 SPTO. K 19-NOV-2025*
 
 Una vez que cuenten con dicha validación, los Sujetos Obligados procederán a publicarlas en la Plataforma Nacional.
 
-#### Capítulo III · DE LAS OBLIGACIONES ESPECÍFICAS
+#### CAPÍTULO III · DE LAS OBLIGACIONES ESPECÍFICAS
+
+*REFORMADA P.O. 8682 SPTO. K 19-NOV-2025*
 
 ###### Artículo 59.
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE NOVIEMBRE DE 2025*
 
 Los Sujetos Obligados del Poder Ejecutivo, además de lo señalado en el artículo anterior, deberán poner a disposición del público y actualizar, la información siguiente:
 
@@ -1008,21 +970,21 @@ V. Las expropiaciones decretadas y ejecutadas, que incluya, cuando menos, la fec
 
 VI. El nombre, denominación o razón social y clave del Registro Federal de Contribuyentes a quienes se les hubiera cancelado o condonado algún crédito fiscal, así como los montos respectivos;
 
-*REFORMADA, P.O. 19 DE NOVIEMBRE DE 2025*
+*REFORMADA P.O. 8682 SPTO. K 19-NOV-2025*
 
 VII. Los nombres de las personas a quienes se les habilitó para ejercer como notarios públicos, así como sus datos de contacto, la información relacionada con el proceso de otorgamiento de la patente y las sanciones que se les hubieran aplicado;
 
-*REFORMADA, P.O. 19 DE NOVIEMBRE DE 2025*
+*REFORMADA P.O. 8682 SPTO. K 19-NOV-2025*
 
 VIII. Los planes de desarrollo urbano, ordenamiento territorial y ecológico; y
 
-*REFORMADA, P.O. 19 DE NOVIEMBRE DE 2025*
+*REFORMADA P.O. 8682 SPTO. K 19-NOV-2025*
 
 IX. Los proyectos de disposiciones administrativas, salvo que su difusión pueda comprometer los efectos que se pretenden lograr con la disposición o se trate de situaciones de emergencia, conforme a lo previsto en la normativa aplicable en materia de simplificación administrativa y buenas prácticas regulatorias.
 
-###### Artículo 60.
+*REFORMADA EN SU TOTALIDAD P.O. 8682 SPTO. K 19-NOV-2025*
 
-*REFORMADO, P.O. 19 DE NOVIEMBRE DE 2025*
+###### Artículo 60.
 
 Los Sujetos Obligados del Poder Ejecutivo del Estado, además de lo señalado en el artículo anterior, deberán poner a disposición del público y actualizar la siguiente información:
 
@@ -1078,7 +1040,7 @@ k) El listado de plantaciones comerciales forestales del Estado, que contenga su
 
 l) Las manifestaciones y resoluciones en materia de impacto ambiental de proyectos estatales;
 
-m) Información estadística sobre los árboles históricos y notables del Estado;
+m)Información estadística sobre los árboles históricos y notables del Estado;
 
 n) Información estadística sobre infracciones ambientales de competencia estatal, identificando la causa que haya motivado la infracción, el precepto legal infringido y la descripción de la infracción; y
 
@@ -1152,15 +1114,15 @@ X. El presupuesto de egresos y las fórmulas de distribución de los recursos ot
 
 XI. El nombre, denominación o razón social y clave del Registro Federal de Contribuyentes a los que se les hubiera cancelado o condonado algún crédito fiscal, así como los montos respectivos. También, la información estadística sobre las exenciones previstas en las disposiciones fiscales;
 
-*REFORMADA, P.O. 19 DE NOVIEMBRE DE 2025*
+*REFORMADA P.O. 8682 SPTO. K 19-NOV-2025*
 
 XII. El contenido de las gacetas municipales o cualquier otro Documento por el cual se dé aviso a los ciudadanos; los cuales deberán comprender los resolutivos y acuerdos aprobados por los ayuntamientos;
 
-*REFORMADA, P.O. 19 DE NOVIEMBRE DE 2025*
+*REFORMADA P.O. 8682 SPTO. K 19-NOV-2025*
 
 XIII. Las actas de sesiones de cabildo, los controles de asistencia de las personas integrantes del ayuntamiento a las sesiones de cabildo y el sentido de votación de las y los miembros del cabildo sobre las iniciativas o acuerdos; y
 
-*ADICIONADA, P.O. 19 DE NOVIEMBRE DE 2025*
+*ADICIONADA P.O. 8682 SPTO. K 19-NOV-2025*
 
 XIV. Los proyectos de disposiciones administrativas, salvo que su difusión pueda comprometer los efectos que se pretenden lograr con la disposición o se trate de situaciones de emergencia, conforme a lo previsto en la normativa aplicable en materia de simplificación administrativa y buenas prácticas regulatorias.
 
@@ -1172,7 +1134,7 @@ I. El informe semestral del ejercicio presupuestal del uso y destino de los recu
 
 II. Agenda legislativa;
 
-*REFORMADA, P.O. 19 DE NOVIEMBRE DE 2025*
+*REFORMADA P.O. 8682 SPTO. K 19-NOV-2025*
 
 III. Gaceta Legislativa;
 
@@ -1526,7 +1488,7 @@ III. Determinar el catálogo de información que el sujeto obligado deberá publ
 
 La información mínima de oficio a que se refiere este Capítulo, no restringe ni limita otro tipo de Información Pública que deban proporcionar los Sujetos Obligados, previa solicitud de la persona interesada en los términos previstos en la presente Ley.
 
-#### Capítulo IV · DE LAS OBLIGACIONES ESPECÍFICAS DE LAS PERSONAS FÍSICAS O JURÍDICAS COLECTIVAS QUE RECIBEN Y EJERCEN RECURSOS PÚBLICOS O EJERCEN ACTOS DE AUTORIDAD
+#### CAPÍTULO IV · DE LAS OBLIGACIONES ESPECÍFICAS DE LAS PERSONAS FÍSICAS O JURÍDICAS COLECTIVAS QUE RECIBEN Y EJERCEN RECURSOS PÚBLICOS O EJERCEN ACTOS DE AUTORIDAD
 
 ###### Artículo 74.
 
@@ -1546,7 +1508,7 @@ II. Revisar el listado que remitió la persona física o moral en la medida en q
 
 III. Determinar las obligaciones de transparencia que deben cumplir y los plazos para ello
 
-#### Capítulo V · DE LA VERIFICACIÓN DE LAS OBLIGACIONES DE TRANSPARENCIA
+#### CAPÍTULO V · DE LA VERIFICACIÓN DE LAS OBLIGACIONES DE TRANSPARENCIA
 
 ###### Artículo 76.
 
@@ -1582,7 +1544,7 @@ En caso de que las Autoridades Garantes consideren que subsiste el incumplimient
 
 Adicionalmente, las Autoridades Garantes podrán emitir recomendaciones a los Sujetos Obligados, a fin de procurar que los formatos en que se publique la información, sea de mayor utilidad.
 
-#### Capítulo VI · DE LA DENUNCIA POR INCUMPLIMIENTO A LAS OBLIGACIONES DE TRANSPARENCIA
+#### CAPÍTULO VI · DE LA DENUNCIA POR INCUMPLIMIENTO A LAS OBLIGACIONES DE TRANSPARENCIA
 
 ###### Artículo 81.
 
@@ -1682,7 +1644,7 @@ Las resoluciones que emitan las Autoridades Garantes, a que se refiere este Cap�
 
 Los juicios de amparo serán sustanciados por jueces o juezas y tribunales especializados que para el efecto determine el Órgano de Administración Judicial en los términos del artículo 94 de la Constitución Política de los Estados Unidos Mexicanos.
 
-El sujeto obligado deberá cumplir con la resolución en un plazo de quince días, a partir del día siguiente al (sic) en que se le notifique la misma.
+El sujeto obligado deberá cumplir con la resolución en un plazo de quince días, a partir del día siguiente al en que se le notifique la misma.
 
 ###### Artículo 93.
 
@@ -1696,9 +1658,9 @@ Cuando las Autoridades Garantes consideren que existe un incumplimiento total o 
 
 En caso de que las Autoridades Garantes consideren que subsiste el incumplimiento total o parcial de la resolución, en un plazo no mayor a cinco días posteriores al aviso de incumplimiento al superior jerárquico de la persona servidora pública responsable del mismo, se emitirá un acuerdo de incumplimiento y, en su caso, se impondrán las medidas de apremio o determinaciones que resulten procedentes.
 
-### Título SEXTO · INFORMACIÓN CLASIFICADA
+### TÍTULO SEXTO · INFORMACIÓN CLASIFICADA
 
-#### Capítulo I · DE LAS DISPOSICIONES GENERALES DE LA CLASIFICACIÓN Y DESCLASIFICACIÓN DE LA INFORMACIÓN
+#### CAPÍTULO I · DE LAS DISPOSICIONES GENERALES DE LA CLASIFICACIÓN Y DESCLASIFICACIÓN DE LA INFORMACIÓN
 
 ###### Artículo 95.
 
@@ -1706,7 +1668,7 @@ La clasificación es el proceso mediante el cual el sujeto obligado determina qu
 
 Los supuestos de reserva o confidencialidad previstos en las leyes deberán ser acordes con las bases, principios y disposiciones establecidos en esta Ley y, en ningún caso, podrán contravenirla.
 
-*REFORMADO, P.O. 19 DE NOVIEMBRE DE 2025*
+*REFORMADA P.O. 8682 SPTO. K 19-NOV-2025*
 
 Las personas titulares de las Áreas de los Sujetos Obligados serán los responsables de clasificar la información, de conformidad con lo dispuesto en la Ley General y la presente Ley.
 
@@ -1766,9 +1728,9 @@ Tratándose de aquella información que actualice los supuestos de clasificació
 
 En la aplicación de la prueba de daño, el sujeto obligado deberá justificar que:
 
-*REFORMADA, P.O. 19 DE NOVIEMBRE DE 2025*
+*REFORMADA P.O. 8682 SPTO. K 19-NOV-2025*
 
-l. La divulgación de la información representa un riesgo real, demostrable e identificable de perjuicio significativo al interés público o, en su caso, a la seguridad nacional, en términos de la Ley General;
+I. La divulgación de la información representa un riesgo real, demostrable e identificable de perjuicio significativo al interés público o, en su caso, a la seguridad nacional, en términos de la Ley General;
 
 II. El riesgo de perjuicio que supondría la divulgación supera el interés público general de que se difunda; y
 
@@ -1792,23 +1754,23 @@ Los lineamientos generales que emita el Sistema Nacional en materia de clasifica
 
 Los Documentos clasificados serán debidamente custodiados y conservados, conforme a las disposiciones aplicables y, en su caso, a los lineamientos que expida el Sistema Nacional.
 
-#### Capítulo II · DE LA INFORMACIÓN RESERVADA
+#### CAPÍTULO II · DE LA INFORMACIÓN RESERVADA
 
 ###### Artículo 105.
 
 Como Información Reservada podrá clasificarse aquella cuya publicación:
 
-*REFORMADA, P.O. 19 DE NOVIEMBRE DE 2025*
+*REFORMADA P.O. 8682 SPTO. K 19-NOV-2025*
 
-l. Comprometa la seguridad pública o la paz social, o en su caso, la seguridad nacional y la defensa nacional en términos de lo previsto por la Ley General;
+I. Comprometa la seguridad pública o la paz social, o en su caso, la seguridad nacional y la defensa nacional en términos de lo previsto por la Ley General;
 
 II. Pueda menoscabar la conducción de las negociaciones y relaciones internacionales;
 
-*REFORMADA, P.O. 19 DE NOVIEMBRE DE 2025*
+*REFORMADA P.O. 8682 SPTO. K 19-NOV-2025*
 
 III. Se entregue al Estado expresamente con ese carácter o el de confidencial por otro u otros sujetos de derecho internacional, excepto cuando se trate de violaciones graves de derechos humanos o delitos de lesa humanidad de conformidad con el derecho internacional;
 
-*REFORMADA, P.O. 19 DE NOVIEMBRE DE 2025*
+*REFORMADA P.O. 8682 SPTO. K 19-NOV-2025*
 
 IV. Pueda afectar la efectividad de las medidas adoptadas por las autoridades federales o estatales en materia financiera o presupuestal, o que comprometa la estabilidad o el funcionamiento de instituciones financieras con las que el Estado o los municipios mantenga operaciones;
 
@@ -1816,7 +1778,7 @@ V. Pueda poner en riesgo la vida, seguridad o salud de una persona física;
 
 VI. Obstruya las actividades de verificación, inspección y auditoría relativas al cumplimiento de las leyes o afecte la recaudación de contribuciones;
 
-*REFORMADA, P.O. 19 DE NOVIEMBRE DE 2025*
+*REFORMADA P.O. 8682 SPTO. K 19-NOV-2025*
 
 VII. Pueda causar daño u obstruya la prevención o persecución de los delitos, altere el proceso de investigación de las carpetas de investigación, afecte o vulnere la conducción o los derechos del debido proceso, en tanto no hayan quedado firmes o afecte la administración de justicia o la seguridad de una persona denunciante, querellante, testigo, víctima u ofendido, así como sus familias, en los términos de las disposiciones jurídicas aplicables;
 
@@ -1834,13 +1796,15 @@ XIII. El daño que pueda producirse con la publicación de la información sea m
 
 XIV. Cuando se trate de información sobre estudios y proyectos cuya divulgación pueda causar daños al interés del Estado o suponga un riesgo para su realización, siempre que esté directamente relacionado con procesos o procedimientos administrativos o judiciales que no hayan quedado firmes;
 
-XV. (DEROGADA, P.O. 19 DE NOVIEMBRE DE 2025)
+*DEROGADA P.O. 8682 SPTO. K 19-NOV-2025*
 
-*REFORMADA, P.O. 19 DE NOVIEMBRE DE 2025*
+XV. Se deroga.
+
+*REFORMADA P.O. 8682 SPTO. K 19-NOV-2025*
 
 XVI. Ponga en riesgo el funcionamiento o integridad de los sistemas tecnológicos y energéticos, adquiridos u operados por el Estado de forma directa o indirecta, así como instalaciones, infraestructuras, proyectos, planes o servicios de protección estratégicos, prioritarios o de seguridad pública; y
 
-*REFORMADA, P.O. 19 DE NOVIEMBRE DE 2025*
+*REFORMADA P.O. 8682 SPTO. K 19-NOV-2025*
 
 XVII. Las que por disposición expresa de una ley tengan tal carácter, siempre que sean acordes con las bases, principios y disposiciones establecidas en la Ley General y en la presente Ley, y no las contravengan, así como las previstas en tratados internacionales, en las que el estado mexicano sea parte.
 
@@ -1856,7 +1820,7 @@ I. Se trate de violaciones graves de derechos humanos o delitos de lesa humanida
 
 II. Se trate de información relacionada con actos de corrupción acreditados de acuerdo con las leyes aplicables.
 
-#### Capítulo III · DE LA INFORMACIÓN CONFIDENCIAL
+#### CAPÍTULO III · DE LA INFORMACIÓN CONFIDENCIAL
 
 ###### Artículo 108.
 
@@ -1900,7 +1864,7 @@ V. Cuando se transmita entre Sujetos Obligados y entre estos y los sujetos de de
 
 Para efectos de la fracción IV del presente artículo, la Autoridad Garante deberá aplicar la prueba de interés público, debidamente fundada y motivada. Además, se deberá corroborar una conexión patente entre la Información Confidencial y un tema de interés público y la proporcionalidad entre la invasión a la intimidad ocasionada por la divulgación de la Información Confidencial y el interés público de la información.
 
-#### Capítulo IV · DE LAS VERSIONES PÚBLICAS
+#### CAPÍTULO IV · DE LAS VERSIONES PÚBLICAS
 
 ###### Artículo 113.
 
@@ -1914,9 +1878,9 @@ Los Sujetos Obligados deberán procurar que los sistemas o medios empleados para
 
 En las versiones públicas no podrá omitirse la información que constituya obligaciones de transparencia previstas en la presente Ley.
 
-### Título SÉPTIMO · PROCEDIMIENTOS DE ACCESO A LA INFORMACIÓN PÚBLICA
+### TÍTULO SÉPTIMO · PROCEDIMIENTOS DE ACCESO A LA INFORMACIÓN PÚBLICA
 
-#### Capítulo I · DEL PROCEDIMIENTO DE ACCESO A LA INFORMACIÓN
+#### CAPÍTULO I · DEL PROCEDIMIENTO DE ACCESO A LA INFORMACIÓN
 
 ###### Artículo 116.
 
@@ -2054,7 +2018,7 @@ Cuando se requiera un dato estadístico o numérico, y el resultado de la búsqu
 
 Las personas físicas y morales que reciban y ejerzan recursos públicos o realicen actos de autoridad, serán responsables del cumplimiento de los plazos y términos para otorgar acceso a la información.
 
-#### Capítulo II · DE LAS CUOTAS DE ACCESO
+#### CAPÍTULO II · DE LAS CUOTAS DE ACCESO
 
 ###### Artículo 136.
 
@@ -2066,17 +2030,17 @@ II. El costo de envío, en su caso; y
 
 III. El pago de la certificación de los documentos, cuando proceda.
 
-Las cuotas de los derechos aplicables deberán establecerse en (sic) Ley de Hacienda del Estado y en la Ley de Hacienda Municipal del Estado de Tabasco, los cuales se publicarán en los sitios de internet de los Sujetos Obligados. En su determinación se deberá considerar que los montos permitan o faciliten el ejercicio del derecho de acceso a la información, asimismo, se establecerá la obligación de fijar una cuenta bancaria única y exclusivamente para que la persona solicitante realice el pago íntegro del costo de la información que solicitó.
+Las cuotas de los derechos aplicables deberán establecerse en Ley de Hacienda del Estado y en la Ley de Hacienda Municipal del Estado de Tabasco, los cuales se publicarán en los sitios de internet de los Sujetos Obligados. En su determinación se deberá considerar que los montos permitan o faciliten el ejercicio del derecho de acceso a la información, asimismo, se establecerá la obligación de fijar una cuenta bancaria única y exclusivamente para que la persona solicitante realice el pago íntegro del costo de la información que solicitó.
 
-(F. DE E., P.O. 21 DE JUNIO DE 2025)
+*FE DE ERRATAS PUBLICADA EN EL SUP. “O” AL P.O. 8639 DE 21-JUN- 2025*
 
 Los Sujetos Obligados a los que no les sean aplicables las leyes mencionadas en el párrafo anterior deberán establecer cuotas que no deberán ser mayores a las dispuestas en las mismas.
 
 La información deberá ser entregada sin costo, cuando implique la entrega de no más de veinte hojas simples. Las Unidades de Transparencia podrán exceptuar el pago de reproducción y envío atendiendo a las circunstancias socioeconómicas de la persona solicitante.
 
-### Título OCTAVO · DE LOS PROCEDIMIENTOS DE IMPUGNACIÓN
+### TÍTULO OCTAVO · DE LOS PROCEDIMIENTOS DE IMPUGNACIÓN
 
-#### Capítulo I · DEL RECURSO DE REVISIÓN
+#### CAPÍTULO I · DEL RECURSO DE REVISIÓN
 
 ###### Artículo 137.
 
@@ -2192,7 +2156,7 @@ II. Admitido el recurso de revisión deberán integrar un Expediente y ponerlo a
 
 III. En caso de existir persona tercera interesada, se le hará la notificación para que en el plazo mencionado en la fracción anterior acredite su carácter, alegue lo que a su derecho convenga y aporte las pruebas que estime pertinentes;
 
-IV. Dentro del plazo mencionado en la fracción II del presente artículo, las partes podrán ofrecer todo tipo de pruebas o alegatos excepto la confesional por parte de los Sujetos Obligados y aquéllas que sean contrarias a derecho. Se recibirán aquellas pruebas que resulten supervinientes (sic) por las partes, mismas que serán tomadas en cuenta, siempre y cuando no se haya dictado la resolución;
+IV. Dentro del plazo mencionado en la fracción II del presente artículo, las partes podrán ofrecer todo tipo de pruebas o alegatos excepto la confesional por parte de los Sujetos Obligados y aquéllas que sean contrarias a derecho. Se recibirán aquellas pruebas que resulten supervinientes por las partes, mismas que serán tomadas en cuenta, siempre y cuando no se haya dictado la resolución;
 
 V. Podrán determinar la celebración de audiencias con las partes durante la sustanciación del recurso de revisión;
 
@@ -2216,7 +2180,7 @@ Las resoluciones establecerán, en su caso, los plazos y términos para su cumpl
 
 ###### Artículo 148.
 
-En las resoluciones las Autoridades Garantes podrán señalarles a los Sujetos Obligados que la información que deben proporcionar sea considerada como obligación de transparencia de conformidad con el Capítulo II del Título Quinto, denominado "De las Obligaciones de Transparencia Comunes" de la presente Ley, atendiendo a la relevancia de la información, la incidencia de las solicitudes sobre la misma y el sentido reiterativo de las resoluciones.
+En las resoluciones las Autoridades Garantes podrán señalarles a los Sujetos Obligados que la información que deben proporcionar sea considerada como obligación de transparencia de conformidad con el Capítulo II del Título Quinto, denominado “De las Obligaciones de Transparencia Comunes” de la presente Ley, atendiendo a la relevancia de la información, la incidencia de las solicitudes sobre la misma y el sentido reiterativo de las resoluciones.
 
 ###### Artículo 149.
 
@@ -2268,7 +2232,7 @@ Las personas particulares podrán impugnar las determinaciones o resoluciones de
 
 Los juicios de amparo serán sustanciados por jueces y tribunales especializados en los términos del artículo 94 de la Constitución Política de los Estados Unidos Mexicanos.
 
-#### Capítulo II · DEL RECURSO DE INCONFORMIDAD
+#### CAPÍTULO II · DEL RECURSO DE INCONFORMIDAD
 
 ###### Artículo 155.
 
@@ -2320,7 +2284,7 @@ Durante el procedimiento debe aplicarse la suplencia de la deficiencia de la que
 
 ###### Artículo 160.
 
-En los casos en que por conducto del recurso de inconformidad se modifique o revoque lo decidido en el recurso de revisión, la Autoridad Garante Estatal, procederá a emitir un nuevo fallo, atendiendo los lineamientos que se fijaron al resolver la inconformidad, dentro del plazo de quince días, contados a partir del día siguiente al (sic) en que se hubiere notificado o se tenga conocimiento de la resolución dictada en la inconformidad.
+En los casos en que por conducto del recurso de inconformidad se modifique o revoque lo decidido en el recurso de revisión, la Autoridad Garante Estatal, procederá a emitir un nuevo fallo, atendiendo los lineamientos que se fijaron al resolver la inconformidad, dentro del plazo de quince días, contados a partir del día siguiente al en que se hubiere notificado o se tenga conocimiento de la resolución dictada en la inconformidad.
 
 Excepcionalmente, considerando las circunstancias especiales de cada caso en concreto, las Autoridades Garantes locales, de manera fundada y motivada, podrán solicitar a la Autoridad Garante Federal una ampliación de plazo para la emisión de la nueva resolución, la cual debe realizarse a más tardar cinco días antes de que venza el plazo otorgado para el cumplimiento de la resolución, a efecto de que dicha Autoridad Garante Federal resuelva sobre la procedencia de la misma dentro de los tres días siguientes de realizada la petición.
 
@@ -2350,7 +2314,7 @@ La resolución de la Autoridad Garante Federal será definitiva e inatacable par
 
 Las personas particulares podrán impugnar las resoluciones de la Autoridad Garante Federal ante los jueces y tribunales especializados en materia de transparencia establecidos por el Poder Judicial de la Federación.
 
-#### Capítulo III · DEL CUMPLIMIENTO DE LAS RESOLUCIONES
+#### CAPÍTULO III · DEL CUMPLIMIENTO DE LAS RESOLUCIONES
 
 ###### Artículo 167.
 
@@ -2376,7 +2340,7 @@ II. Notificará al superior jerárquico del responsable de dar cumplimiento, par
 
 III. Determinarán las medidas de apremio o sanciones, según corresponda, que deberán imponerse o las acciones procedentes que deberán aplicarse, de conformidad con lo señalado en el siguiente Título.
 
-#### Capítulo IV · DE LOS CRITERIOS DE INTERPRETACIÓN
+#### CAPÍTULO IV · DE LOS CRITERIOS DE INTERPRETACIÓN
 
 ###### Artículo 170.
 
@@ -2390,9 +2354,9 @@ Los criterios se compondrán de un rubro, un texto y el precedente o precedentes
 
 Todo criterio que emita el Instituto de Transparencia para el Pueblo del Estado de Tabasco debe contener una clave de control para su debida identificación.
 
-### Título NOVENO · MEDIDAS DE APREMIO Y SANCIONES
+### TÍTULO NOVENO · MEDIDAS DE APREMIO Y SANCIONES
 
-#### Capítulo I · DE LAS MEDIDAS DE APREMIO
+#### CAPÍTULO I · DE LAS MEDIDAS DE APREMIO
 
 ###### Artículo 172.
 
@@ -2418,15 +2382,15 @@ El incumplimiento de los Sujetos Obligados será difundido en la Plataforma Naci
 
 En caso de reincidencia, las Autoridades Garantes podrán imponer una multa equivalente hasta el doble de la que se hubiera determinado por las mismas.
 
-*ADICIONADO, P.O. 19 DE NOVIEMBRE DE 2025*
+*ADICIONADA P.O. 8682 SPTO. K 19-NOV-2025*
 
 Se considerará reincidente al que, habiendo incurrido en una infracción que haya sido sancionada, cometa otra del mismo tipo o naturaleza.
 
-*ADICIONADO, P.O. 19 DE NOVIEMBRE DE 2025*
+*ADICIONADA P.O. 8682 SPTO. K 19-NOV-2025*
 
 En caso de que el incumplimiento de las determinaciones de las Autoridades Garantes implique la presunta comisión de un delito o una de las conductas señaladas en el artículo 180 de esta Ley, la respectiva Autoridad Garante deberá denunciar los hechos ante la autoridad competente.
 
-*ADICIONADO, P.O. 19 DE NOVIEMBRE DE 2025*
+*ADICIONADA P.O. 8682 SPTO. K 19-NOV-2025*
 
 Las medidas de apremio de carácter económico no podrán ser cubiertas con recursos públicos.
 
@@ -2454,7 +2418,7 @@ Las multas que fijen las Autoridades Garantes se harán efectivas ante la Secret
 
 Será supletorio a los mecanismos de notificación y ejecución de medidas de apremio, lo dispuesto en la Ley de Justicia Administrativa del Estado de Tabasco.
 
-#### Capítulo II · DE LAS SANCIONES
+#### CAPÍTULO II · DE LAS SANCIONES
 
 ###### Artículo 180.
 
@@ -2574,21 +2538,13 @@ Las personas físicas o jurídicas colectivas que reciban y ejerzan recursos pú
 
 ## TRANSITORIOS
 
-**Transitorio PRIMERO.**
+PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+SEGUNDO.- Se abroga la Ley de Transparencia y Acceso a la Información Pública del Estado de Tabasco, publicada en el Extraordinario al Periódico Oficial del Estado, número 118 de fecha 15 de diciembre de 2015; y la Ley de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Tabasco, publicada en el Suplemento B al Periódico Oficial del Estado, número 7827 de fecha 9 de septiembre de 2017.
 
-**Transitorio SEGUNDO.**
+TERCERO.- Las menciones, atribuciones o funciones contenidas en otras leyes, reglamentos y, en general, en cualquier disposición normativa, respecto al Instituto Tabasqueño de Transparencia y Acceso a la Información Pública se entenderán hechas o conferidas a los entes públicos que adquieren tales atribuciones o funciones, según corresponda.
 
-Se abroga la Ley de Transparencia y Acceso a la Información Pública del Estado de Tabasco, publicada en el Extraordinario al Periódico Oficial del Estado, número 118 de fecha 15 de diciembre de 2015; y la Ley de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Tabasco, publicada en el Suplemento B al Periódico Oficial del Estado, número 7827 de fecha 9 de septiembre de 2017.
-
-**Transitorio TERCERO.**
-
-Las menciones, atribuciones o funciones contenidas en otras leyes, reglamentos y, en general, en cualquier disposición normativa, respecto al Instituto Tabasqueño de Transparencia y Acceso a la Información Pública se entenderán hechas o conferidas a los entes públicos que adquieren tales atribuciones o funciones, según corresponda.
-
-**Transitorio CUARTO.**
-
-Al día siguiente de la entrada en vigor del presente Decreto, el Poder Ejecutivo del Estado, a través de la Secretaría de Administración y Finanzas deberá designar a la persona liquidadora quien contará con las más amplias facultades para actos de administración, dominio, pleitos y cobranzas, y para suscribir u otorgar títulos de crédito, incluyendo aquellas que en cualquier materia, requieran poder o cláusula especial en términos de las disposiciones legales aplicables, así como realizar cualquier acción que coadyuve a un expedito y eficiente proceso de liquidación.
+CUARTO.- Al día siguiente de la entrada en vigor del presente Decreto, el Poder Ejecutivo del Estado, a través de la Secretaría de Administración y Finanzas deberá designar a la persona liquidadora quien contará con las más amplias facultades para actos de administración, dominio, pleitos y cobranzas, y para suscribir u otorgar títulos de crédito, incluyendo aquellas que en cualquier materia, requieran poder o cláusula especial en términos de las disposiciones legales aplicables, así como realizar cualquier acción que coadyuve a un expedito y eficiente proceso de liquidación.
 
 El proceso de liquidación y transferencia del Instituto Tabasqueño de Transparencia y Acceso a la Información Pública deberá llevarse a cabo conforme a las disposiciones jurídicas y normativa aplicable.
 
@@ -2600,106 +2556,58 @@ La persona liquidadora de la Secretaría de Administración y Finanzas que al ef
 
 3\. Realizar el conteo de los saldos bancarios a efecto de que, en su oportunidad, los remanentes sean transferidos a la cuenta bancaria que se instruya por la Secretaría de Administración y Finanzas;
 
-4\. Gestionar la cancelación o baja del órgano autónomo Instituto Tabasqueño de Transparencia y Acceso a la Información Pública ante (sic) Servicio de Administración Tributaria (SAT) y demás instancias o autoridades administrativas que corresponda; y
+4\. Gestionar la cancelación o baja del órgano autónomo Instituto Tabasqueño de Transparencia y Acceso a la Información Pública ante Servicio de Administración Tributaria (SAT) y demás instancias o autoridades administrativas que corresponda; y
 
 5\. Las demás inherentes a sus atribuciones, que le otorgue la legislación aplicable, y que resulten necesarias para llevar a cabo la liquidación y extinción del Instituto Tabasqueño de Transparencia y Acceso a la Información Pública.
 
-**Transitorio QUINTO.**
-
-Las personas servidoras públicas del Instituto Tabasqueño de Transparencia y Acceso a la Información Pública que dejen de prestar sus servicios en el mencionado Instituto y que estén obligadas a presentar declaración patrimonial y de intereses lo realizarán conforme a la normatividad aplicable.
+QUINTO.- Las personas servidoras públicas del Instituto Tabasqueño de Transparencia y Acceso a la Información Pública que dejen de prestar sus servicios en el mencionado Instituto y que estén obligadas a presentar declaración patrimonial y de intereses lo realizarán conforme a la normatividad aplicable.
 
 De igual manera, deberán presentar acta administrativa de entrega-recepción, de conformidad con la normatividad aplicable a la persona liquidadora que designe la Secretaría de Administración y Finanzas en el entendido que la entrega que se realice no implica liberación alguna de responsabilidades que pudieran llegarse a determinar por la autoridad competente con posterioridad.
 
-**Transitorio SEXTO.**
+SEXTO.- Los recursos materiales con los que cuente el Instituto Tabasqueño de Transparencia y Acceso a la Información Pública, serán entregados dentro del término de diez días hábiles siguientes a la entrada en vigor del presente Decreto a la persona liquidadora designada por la Secretaría de Administración y Finanzas, quien posterior a su recepción los resguardará y deberá transferir al Instituto de Transparencia para el Pueblo del Estado de Tabasco al momento que este se encuentre en funcionamiento.
 
-Los recursos materiales con los que cuente el Instituto Tabasqueño de Transparencia y Acceso a la Información Pública, serán entregados dentro del término de diez días hábiles siguientes a la entrada en vigor del presente Decreto a la persona liquidadora designada por la Secretaría de Administración y Finanzas, quien posterior a su recepción los resguardará y deberá transferir al Instituto de Transparencia para el Pueblo del Estado de Tabasco al momento que este se encuentre en funcionamiento.
-
-**Transitorio SÉPTIMO.**
-
-El Instituto Tabasqueño de Transparencia y Acceso a la Información Pública entregará a la persona liquidadora designada por la Secretaría de Administración y Finanzas dentro de los diez días hábiles siguientes a la entrada en vigor del presente Decreto, los recursos financieros, y esta de conformidad con las disposiciones jurídicas aplicables hará entrega de los mismos a la Secretaría de Administración y Finanzas.
+SÉPTIMO.- El Instituto Tabasqueño de Transparencia y Acceso a la Información Pública entregará a la persona liquidadora designada por la Secretaría de Administración y Finanzas dentro de los diez días hábiles siguientes a la entrada en vigor del presente Decreto, los recursos financieros, y esta de conformidad con las disposiciones jurídicas aplicables hará entrega de los mismos a la Secretaría de Administración y Finanzas.
 
 Asimismo, el Instituto Tabasqueño de Transparencia y Acceso a la Información Pública deberá entregar a la persona liquidadora la información y formatos necesarios para integrar la Cuenta Pública y demás informes trimestrales correspondientes de conformidad con las disposiciones jurídicas aplicables.
 
-**Transitorio OCTAVO.**
+OCTAVO.- Los elementos de seguridad para el acceso a la Plataforma Nacional de Transparencia, así como lo servidores con los que cuenta el Instituto Tabasqueño de Transparencia y Acceso a la Información Pública, serán entregados a la persona liquidadora designada por la Secretaría de Administración y Finanzas a más tardar dentro de los cinco días hábiles siguientes a la entrada en vigor del presente Decreto, para que posterior a su recepción sean entregados en un plazo no mayor a cinco días hábiles a quien designe la persona titular de la Secretaría de Administración y Finanzas, para su operación y funcionamiento en tanto entra en funcionamiento el Instituto de Transparencia para el Pueblo del Estado de Tabasco.
 
-Los elementos de seguridad para el acceso a la Plataforma Nacional de Transparencia, así como lo (sic) servidores con los que cuenta el Instituto Tabasqueño de Transparencia y Acceso a la Información Pública, serán entregados a la persona liquidadora designada por la Secretaría de Administración y Finanzas a más tardar dentro de los cinco días hábiles siguientes a la entrada en vigor del presente Decreto, para que posterior a su recepción sean entregados en un plazo no mayor a cinco días hábiles a quien designe la persona titular de la Secretaría de Administración y Finanzas, para su operación y funcionamiento en tanto entra en funcionamiento el Instituto de Transparencia para el Pueblo del Estado de Tabasco.
-
-**Transitorio NOVENO.**
-
-Los procedimientos iniciados con anterioridad a la entrada en vigor de este Decreto ante el Instituto Tabasqueño de Transparencia y Acceso a la Información Pública, en materia de acceso a la información pública y datos personales se sustanciarán ante el Instituto de Transparencia para el Pueblo del Estado de Tabasco conforme a las disposiciones aplicables vigentes al momento de su inicio.
+NOVENO.- Los procedimientos iniciados con anterioridad a la entrada en vigor de este Decreto ante el Instituto Tabasqueño de Transparencia y Acceso a la Información Pública, en materia de acceso a la información pública y datos personales se sustanciarán ante el Instituto de Transparencia para el Pueblo del Estado de Tabasco conforme a las disposiciones aplicables vigentes al momento de su inicio.
 
 La defensa legal ante autoridades administrativas o judiciales de los actos administrativos y jurídicos emitidos por el Instituto Tabasqueño de Transparencia y Acceso a la Información Pública, en materia de acceso a la información pública y datos personales, así como el seguimiento de los que se encuentren en trámite, se llevará a cabo por el Instituto de Transparencia para el Pueblo del Estado de Tabasco.
 
 El Instituto de Transparencia para el Pueblo del Estado de Tabasco podrá remitir a la Autoridad Garante competente aquellos asuntos que se mencionan en los párrafos anteriores que le corresponda conforme al ámbito de sus atribuciones para su atención.
 
-**Transitorio DÉCIMO.**
+DÉCIMO.- La persona titular del Poder Ejecutivo deberá expedir las adecuaciones normativas y presupuestales para la estructura orgánica y emisión del Reglamento Interior del órgano desconcentrado denominado Instituto de Transparencia para el Pueblo del Estado de Tabasco, dentro de los sesenta días naturales siguientes a la entrada en vigor del presente Decreto, a fin de dar cumplimiento al mismo.
 
-El Poder Ejecutivo deberá expedir las adecuaciones normativas y presupuestales para la estructura orgánica y emisión del Reglamento Interior del órgano desconcentrado denominado Instituto de Transparencia para el Pueblo del Estado de Tabasco, dentro de los sesenta días naturales siguientes a la entrada en vigor del presente Decreto, a fin de dar cumplimiento al mismo.
-
-**Transitorio DÉCIMO PRIMERO.**
-
-Los expedientes y archivos que a la entrada en vigor del presente Decreto estén a cargo del Instituto Tabasqueño de Transparencia y Acceso a la Información Pública para el ejercicio de sus facultades sustantivas, competencias o funciones, de conformidad con la Ley General de Archivos y demás disposiciones jurídicas aplicables, serán entregados a la persona liquidadora designada por la Secretaría de Administración y Finanzas dentro de los diez días hábiles siguientes a la entrada en vigor del presente Decreto, y los entregará al Instituto de Transparencia para el Pueblo del Estado de Tabasco al momento que este se encuentre en funcionamiento.
+DÉCIMO PRIMERO.- Los expedientes y archivos que a la entrada en vigor del presente Decreto estén a cargo del Instituto Tabasqueño de Transparencia y Acceso a la Información Pública para el ejercicio de sus facultades sustantivas, competencias o funciones, de conformidad con la Ley General de Archivos y demás disposiciones jurídicas aplicables, serán entregados a la persona liquidadora designada por la Secretaría de Administración y Finanzas dentro de los diez días hábiles siguientes a la entrada en vigor del presente Decreto, y los entregará al Instituto de Transparencia para el Pueblo del Estado de Tabasco al momento que este se encuentre en funcionamiento.
 
 El Instituto de Transparencia para el Pueblo del Estado de Tabasco dentro de los veinte días naturales siguientes contados a partir de que se reciban los expedientes y archivos que se mencionan en el párrafo anterior, podrá transferirlos a la autoridad correspondiente.
 
-**Transitorio DÉCIMO SEGUNDO.**
+DÉCIMO SEGUNDO.- El Instituto Tabasqueño de Transparencia y Acceso a la Información Pública queda extinto y sus asuntos y procedimientos que a la entrada en vigor del presente Decreto estén a su cargo, así como los expedientes y archivos serán entregados a la persona liquidadora designada por la Secretaría de Administración y Finanzas dentro del término de diez días hábiles siguientes a la entrada en vigor del presente Decreto, para posteriormente ser entregados al Órgano Interno de Control de la Secretaría Anticorrupción y Buen Gobierno dentro de los diez días hábiles siguientes a su recepción, y serán tramitados y resueltos por dicho órgano conforme a las disposiciones jurídicas vigentes al momento de su inicio.
 
-El Órgano Interno de Control del Instituto Tabasqueño de Transparencia y Acceso a la Información Pública, queda extinto y sus asuntos y procedimientos que a la entrada en vigor del presente Decreto estén a su cargo, así como los expedientes y archivos, serán entregados a la persona liquidadora designada por la Secretaría de Administración y Finanzas dentro del término de diez días hábiles siguientes a la entrada en vigor del presente Decreto, para posteriormente ser entregados al Órgano Interno de Control de la Secretaría Anticorrupción y Buen Gobierno dentro de los diez días hábiles siguientes a su recepción, y serán tramitados y resueltos por dicho órgano conforme a las disposiciones jurídicas vigentes al momento de su inicio.
+DÉCIMO TERCERO.- Los Comisionados y titulares de las unidades administrativas del Instituto Tabasqueño de Transparencia y Acceso a la Información Pública serán los encargados de realizar la entrega y recepción de los asuntos que se señalan en los transitorios Sexto, Séptimo, Octavo y Décimo Primero, así como realizar las demás acciones que considere necesarias para dichos efectos la persona liquidadora designada por la Secretaría de Administración y Finanzas.
 
-**Transitorio DÉCIMO TERCERO.**
+DÉCIMO CUARTO.- El Comité del Subsistema Estatal de Transparencia deberá instalarse dentro de los sesenta días naturales, a partir de la entrada en vigor del presente Decreto, previa convocatoria que al efecto emita la Secretaría Anticorrupción y Buen Gobierno.
 
-Los Comisionados y titulares de las unidades administrativas del Instituto Tabasqueño de Transparencia y Acceso a la Información Pública serán los encargados de realizar la entrega y recepción de los asuntos que se señalan en los transitorios Sexto, Séptimo, Octavo y Décimo Primero, así como realizar las demás acciones que considere necesarias para dichos efectos la persona liquidadora designada por la Secretaría de Administración y Finanzas.
-
-**Transitorio DÉCIMO CUARTO.**
-
-El Comité del Subsistema Estatal de Transparencia deberá instalarse dentro de los sesenta días naturales, a partir de la entrada en vigor del presente Decreto, previa convocatoria que al efecto emita la Secretaría Anticorrupción y Buen Gobierno.
-
-**Transitorio DÉCIMO QUINTO.**
-
-Los poderes Legislativo y Judicial, así como los órganos constitucionales autónomos deberán realizar las adecuaciones necesarias a su normativa interna para dar cumplimiento a lo dispuesto en este Decreto en un plazo máximo de treinta días naturales, contados a partir de la entrada en vigor del mismo.
+DÉCIMO QUINTO.- Los poderes Legislativo y Judicial, así como los órganos constitucionales autónomos deberán realizar las adecuaciones necesarias a su normativa interna para dar cumplimiento a lo dispuesto en este Decreto en un plazo máximo de treinta días naturales, contados a partir de la entrada en vigor del mismo.
 
 Para los efectos de lo previsto en este transitorio, se suspenden por un plazo de noventa días naturales contados a partir de la entrada en vigor de este Decreto todos y cada uno de los trámites, procedimientos y demás medios de impugnación, establecidos en este instrumento y demás normativa aplicable, con excepción de la recepción y atención de las solicitudes de información que se tramitan a través de la Plataforma Nacional de Transparencia por las autoridades que se mencionan en el párrafo anterior.
 
 En tanto entra en funciones el Instituto de Transparencia para el Pueblo del Estado de Tabasco la Secretaría Anticorrupción y Buen Gobierno atenderá las consultas sobre la gestión de solicitudes en la Plataforma Nacional de Transparencia.
 
-**Transitorio DÉCIMO SEXTO.**
+DÉCIMO SEXTO.- La Secretaría de Administración y Finanzas y la Secretaría Anticorrupción y Buen Gobierno, dictarán los lineamientos y disposiciones de carácter general en el ámbito de sus respectivas competencias que se estimen necesarios, en todo aquello que no se haya considerado expresamente en el presente Decreto y su régimen transitorio.
 
-La Secretaría de Administración y Finanzas y la Secretaría Anticorrupción y Buen Gobierno, dictarán los lineamientos y disposiciones de carácter general en el ámbito de sus respectivas competencias que se estimen necesarios, en todo aquello que no se haya considerado expresamente en el presente Decreto y su régimen transitorio.
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA CIUDAD DE VILLAHERMOSA, CAPITAL DEL ESTADO DE TABASCO, A LOS SEIS DÍAS DEL MES DE JUNIO DEL AÑO DOS MIL VEINTICINCO.
 
-DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA CIUDAD DE VILLAHERMOSA, CAPITAL DEL ESTADO DE TABASCO, A LOS SEIS DÍAS DEL MES DE JUNIO DEL AÑO DOS MIL VEINTICINCO. DIP. MARCOS ROSENDO MEDINA FILIGRANA, PRESIDENTE; DIP. ABBY CRISTHEL TEJEDA VÉRTIZ, PRIMERA SECRETARIA. RÚBRICAS.
+Decreto 183 P.O. 8682 “K” 19-NOV.2025
 
-Por lo tanto, mando se imprima, publique, circule y se le dé el debido cumplimiento.
+**TRANSITORIOS**
 
-EXPEDIDO EN EL PALACIO DE GOBIERNO, RECINTO OFICIAL DEL PODER EJECUTIVO, EN LA CIUDAD DE VILLAHERMOSA, CAPITAL DEL ESTADO DE TABASCO; A LOS SEIS DÍAS DEL MES DE JUNIO DEL AÑO DOS MIL VEINTICINCO.
+PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado de Tabasco.
 
-"SUFRAGIO EFECTIVO. NO REELECCIÓN."
+SEGUNDO. Se derogan todas aquellas disposiciones de igual o menor jerarquía que se opongan a lo dispuesto en el presente Decreto.
 
-JAVIER MAY RODRÍGUEZ
+TERCERO. En un plazo no mayor a sesenta días naturales contados a partir de la entrada en vigor del presente Decreto, los sujetos obligados deberán realizar las adecuaciones necesarias para la reintegración o, en su caso actualización de sus Comités de Transparencia en los términos previstos en el artículo 34 de la Ley de Transparencia y Acceso a la Información Pública del Estado de Tabasco.
 
-GOBERNADOR CONSTITUCIONAL DEL ESTADO LIBRE Y SOBERANO DE TABASCO
-
-JOSÉ RAMIRO LÓPEZ OBRADOR
-
-SECRETARIO DE GOBIERNO
-
-JESÚS MANUEL ARGÁEZ DE LOS SANTOS
-
-CONSEJERO JURÍDICO DEL PODER EJECUTIVO DEL ESTADO
-
-*[N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.]*
-
-P.O. 19 DE NOVIEMBRE DE 2025.
-
-*[N. DE E. TRANSITORIOS DEL DECRETO 183 POR EL QUE “SE REFORMAN LOS ARTÍCULOS 3, FRACCIONES III Y V; 4, PÁRRAFO TERCERO; 9, FRACCIÓN X; 25, FRACCIONES IX Y X; 29, FRACCIÓN XV; 31; 34, PÁRRAFO CUARTO; 40; 58, PÁRRAFO SEGUNDO; 59, PÁRRAFO PRIMERO Y FRACCIONES VII, VIII Y IX; 60; 61, FRACCIONES XII Y XIII; 62, FRACCIÓN III; 95, PÁRRAFO TERCERO; 100, FRACCIÓN I; 105, FRACCIONES I, III, IV, VII, XVI Y XVII. SE ADICIONAN LA FRACCIÓN XI AL ARTÍCULO 25; LOS PÁRRAFOS QUINTO Y SEXTO AL ARTÍCULO 34, RECORRIÉNDOSE EN SU ORDEN LOS SUBSECUENTES; LOS PÁRRAFOS SEGUNDO Y TERCERO AL ARTÍCULO 56; LOS PÁRRAFOS TERCERO Y CUARTO AL ARTÍCULO 58; LA FRACCIÓN XIV AL ARTÍCULO 61; Y LOS PÁRRAFOS SEGUNDO, TERCERO Y CUARTO AL ARTÍCULO 174. SE DEROGA LA FRACCIÓN XV, AL ARTÍCULO 105. TODOS DE LA LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA DEL ESTADO DE TABASCO”.]*
-
-**Transitorio PRIMERO.**
-
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado de Tabasco.
-
-**Transitorio SEGUNDO.**
-
-Se derogan todas aquellas disposiciones de igual o menor jerarquía que se opongan a lo dispuesto en el presente Decreto.
-
-**Transitorio TERCERO.**
-
-En un plazo no mayor a sesenta días naturales contados a partir de la entrada en vigor del presente Decreto, los sujetos obligados deberán realizar las adecuaciones necesarias para la reintegración o, en su caso actualización de sus Comités de Transparencia en los términos previstos en el artículo 34 de la Ley de Transparencia y Acceso a la Información Pública del Estado de Tabasco.
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA CIUDAD DE VILLAHERMOSA, CAPITAL DEL ESTADO DE TABASCO, A LOS TRECE DÍAS DEL MES DE NOVIEMBRE DEL AÑO DOS MIL VEINTICINCO.

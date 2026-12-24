@@ -6,7 +6,7 @@
 
 | Ordenamiento | Última reforma | Artículos | Vigencia |
 |:--|:--|--:|:--|
-| [Constitución Política del Estado Libre y Soberano de Durango](durango_constitucion.md) | 2026-05-31 | 192 | **Atrasado** (2026-11-26) |
+| [Constitución Política del Estado Libre y Soberano de Durango](durango_constitucion.md) | 2026-11-26 | 192 | Coincide · con aviso |
 | [Código Civil del Estado de Durango](durango_codigo_civil.md) | 2026-11-15 | 2,967 | Coincide |
 | [Código de Procedimientos Civiles para el Estado de Durango](durango_codigo_de_procedimientos_civiles.md) | 2018-05-31 | 1,022 | Coincide |
 | [Código Fiscal del Estado de Durango](durango_codigo_fiscal.md) | 2025-12-14 | 266 | **Atrasado** (2026-12-17) |
@@ -122,7 +122,7 @@
 | [Ley Orgánica de la Universidad Juárez del Estado de Durango](durango_ley_organica_de_la_universidad_juarez_del_estado_de_durango.md) | 2017-11-16 | 89 | Coincide |
 | [Ley Orgánica del Centro de Conciliación Laboral del Estado de Durango](durango_ley_organica_del_centro_de_conciliacion_laboral_del_estado_de_durango.md) | 2020-11-15 | 30 | Coincide |
 | [Ley Orgánica del Congreso del Estado de Durango](durango_ley_organica_del_congreso_del_estado_de_durango.md) | 2024-12-22 | 309 | Publicada por el congreso |
-| [Ley Orgánica del Municipio Libre del Estado de Durango](durango_ley_organica_municipal.md) | 2026-06-02 | 247 | **Atrasado** (2026-10-29) |
+| [Ley Orgánica del Municipio Libre del Estado de Durango](durango_ley_organica_municipal.md) | 2026-10-29 | 248 | Coincide |
 | [Ley Orgánica del Poder Judicial del Estado de Durango](durango_ley_organica_del_poder_judicial_del_estado_de_durango.md) | 2026-11-05 | 290 | Publicada por el congreso |
 | [Ley Orgánica del Tribunal de Justicia Administrativa del Estado de Durango](durango_ley_organica_del_tribunal_de_justicia_administrativa_del_estado_de_durango.md) | 2023-11-02 | 70 | Coincide |
 | [Ley para el Control de Bebidas con Contenido Alcohólico del Estado de Durango](durango_ley_para_el_control_de_bebidas_con_contenido_alcoholico_del_estado_de_durango.md) | 2026-10-29 | 94 | Publicada por el congreso |

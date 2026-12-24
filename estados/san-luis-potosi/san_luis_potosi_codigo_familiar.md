@@ -11,7 +11,7 @@ source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=65689&tP
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-09'
 audit: atrasado
-audit_date: '2026-12-22'
+audit_date: '2026-12-23'
 pending_reforms:
 - published: '2026-12-17'
   gazette: Periódico Oficial del Estado de San Luis Potosí
@@ -39,6 +39,19 @@ pending_reforms:
   - '300'
   - '313'
   - '360'
+- published: '2026-12-22'
+  gazette: Periódico Oficial del Estado de San Luis Potosí
+  decree: '0707'
+  in_force: '2026-12-23'
+  articles:
+  - '17'
+  - '152'
+  - '165'
+  - 167 Bis
+  - 167 Ter
+  - 167 Quáter
+  - 167 Quinque
+  - 167 Sexties
 ---
 
 # Código Familiar para el Estado de San Luis Potosí

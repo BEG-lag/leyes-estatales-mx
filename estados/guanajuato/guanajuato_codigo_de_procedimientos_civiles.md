@@ -7,21 +7,15 @@ jurisdiction: Guanajuato
 published: '1934-03-08'
 last_reform: '2026-07-03'
 articles: 942
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=39958&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-10-15'
+source: https://congreso-gto.s3.amazonaws.com/uploads/reforma/word/3725/4531a0bb-fd51-402e-9ed0-c594e486eb1f.doc
+publisher: H. Congreso del Estado de Guanajuato
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 superseded_by: CNPCF
 ---
 
 # Código de Procedimientos Civiles del Estado de Guanajuato
-
-## Libro PRIMERO · Disposiciones generales.
-
-### Título PRIMERO · Partes.
-
-#### Capítulo I · Personas que pueden intervenir en un procedimiento judicial.
 
 ###### Artículo 1°.
 
@@ -35,13 +29,13 @@ Puede intervenir en un procedimiento judicial toda persona que tenga interés di
 
 Las personas de que habla el artículo anterior intervendrán por sí o por medio de las personas que las representen de acuerdo con la Ley Civil.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE TRANSITORIO ARTÍCULO PRIMERO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE TRANSITORIO ARTÍCULO PRIMERO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 11 DE SEPTIEMBRE DE 2015*
 
 En todos los asuntos donde se ventilen cuestiones relacionadas con menores de edad, se dará de oficio intervención a la Procuraduría de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato para que se constituya como representante coadyuvante, con el fin de garantizar su interés superior.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE TRANSITORIO ARTÍCULO PRIMERO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE TRANSITORIO ARTÍCULO PRIMERO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 11 DE SEPTIEMBRE DE 2015*
 
@@ -87,7 +81,7 @@ Los cambios de representante procesal de una parte no causan perjuicio alguno a 
 
 Cuando se verifiquen estos cambios con infracción de lo dispuesto en el párrafo anterior, la actividad procesal se desarrollará y producirá sus efectos con toda validez, como si no se hubiese operado el cambio, en tanto no se haga saber judicialmente.
 
-#### Capítulo II · Obligaciones y responsabilidades de las partes.
+#### CAPITULO II · Obligaciones y responsabilidades de las partes
 
 ###### Artículo 11.
 
@@ -119,9 +113,9 @@ Cuando sean varias las personas o partes que pierdan, el juez distribuirá, entr
 
 En todo caso en que este Código exija el otorgamiento de una garantía, el fiador deberá tener bienes bastantes dentro de la circunscripción territorial del tribunal ante el cual deba otorgarse, o poseer la parte, bienes raíces dentro de la misma circunscripción sobre los que se establezca hipoteca en primer lugar, o bien, podrá constituirse la garantía en depósito en efectivo, por la cantidad que fije el tribunal, en el Fondo Auxiliar para la Impartición de Justicia.
 
-### Título SEGUNDO · Autoridad judicial.
+### TITULO SEGUNDO · Autoridad judicial
 
-#### Capítulo I · Competencia.
+#### CAPITULO I · Competencia
 
 ###### Artículo 16.
 
@@ -157,7 +151,7 @@ Es nulo lo actuado por el tribunal que fuere declarado incompetente, salva dispo
 
 El tribunal que resuelva la incompetencia declarará de oficio la nulidad.
 
-##### Sección PRIMERA · Competencia por materia.
+##### SECCION PRIMERA · Competencia por materia.
 
 ###### Artículo 23.
 
@@ -201,7 +195,7 @@ Para los actos o medidas preparatorias, precautorias o de aseguramiento, es comp
 
 En casos de urgencias, puede dictar la providencia el juez de partido o menor.
 
-##### Sección SEGUNDA · Competencia territorial.
+##### SECCION SEGUNDA · Competencia territorial.
 
 ###### Artículo 29.
 
@@ -271,7 +265,7 @@ Para suplir la licencia marital y para conocer de los juicios de nulidad del mat
 
 El propio juez es competente para conocer de los negocios de divorcio, y, tratándose de abandono de hogar, lo será el del domicilio del cónyuge abandonado.
 
-##### Sección TERCERA · Substanciación de las competencias.
+##### SECCION TERCERA · Substanciación de las competencias
 
 ###### Artículo 34.
 
@@ -313,7 +307,7 @@ Todo tribunal está obligado a suspender sus procedimientos luego que expida la 
 
 La infracción del artículo anterior producirá la nulidad de lo actuado. En este caso, el juez será responsable de los daños y perjuicios que se originen a las partes.
 
-#### Capítulo II · Impedimentos.
+#### CAPITULO II · Impedimentos.
 
 ###### Artículo 41.
 
@@ -377,7 +371,7 @@ IV. En las diligencias precautorias, y
 
 V. En los demás casos que no radiquen jurisdicción ni impliquen conocimiento de causa.
 
-##### Sección PRIMERA · Excusas.
+##### SECCION PRIMERA · Excusas
 
 ###### Artículo 45.
 
@@ -403,7 +397,7 @@ Resuelta la excusa se devolverán los autos al funcionario que deba seguir conoc
 
 En este caso, si la excusa fuere del secretario, el magistrado o juez que conozca del negocio recabará informe de aquél y la resolverá por el procedimiento incidental, indicando en su resolución quién deba substituirlo. En todo caso, la resolución que decida la excusa es irrecurrible.
 
-##### Sección SEGUNDA · Recusaciones.
+##### SECCION SEGUNDA · Recusaciones
 
 ###### Artículo 48.
 
@@ -447,9 +441,9 @@ Recibido el negocio en el tribunal que debe decidir la recusación, se resolver�
 
 En todo caso la resolución que decida una recusación es irrecurrible.
 
-#### Capítulo III · Facultades y Obligaciones de los Funcionarios Judiciales.
+#### CAPITULO III · Facultades y Obligaciones de los Funcionarios Judiciales
 
-##### Sección PRIMERA · Juez.
+##### SECCION PRIMERA · Juez
 
 ###### Artículo 55.
 
@@ -503,19 +497,19 @@ Si fuere insuficiente el apremio, se procederá contra el rebelde por el delito 
 
 Todo juez y magistrado, actuará con secretario en funciones o con el que sea habilitado en autos.
 
-###### Artículo 61-A.
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ARTÍCULO PRIMERO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ARTÍCULO PRIMERO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+###### Artículo 61-A.
 
 *ADICIONADO, P.O. 11 DE SEPTIEMBRE DE 2015*
 
 En la sustanciación de procedimientos que estén relacionados niñas, niños o adolescentes, de conformidad con su edad, desarrollo evolutivo, cognoscitivo y grado de madurez, todo juzgador estará obligado a proporcionarles información clara, sencilla y comprensible sobre el procedimiento de que se trate y la importancia de su participación en el mismo, incluyendo, en su caso, formatos accesibles de fácil comprensión para niñas, niños y adolescentes con discapacidad; a mantenerlos apartados de los adultos que puedan influir en su comportamiento o estabilidad emocional, antes y durante la realización de audiencias o comparecencias; a ajustarse al tiempo de participación máximo para la intervención de éstos durante la sustanciación de los procedimientos de conformidad con los principios de autonomía progresiva y celeridad procesal; implementar medidas para protegerlos de sufrimientos durante su participación y garantizar el resguardo de su intimidad y datos personales; y a escucharlos y tomarlos en cuenta cuando se diriman controversias que les afecten.
 
-##### Sección SEGUNDA · Secretario.
+##### SECCION SEGUNDA · Secretario
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO SEGUNDO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 ###### Artículo 62.
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO SEGUNDO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -537,9 +531,9 @@ Los secretarios cuidarán de que los expedientes sean exactamente foliados al ag
 
 El secretario guardará, con la seguridad debida, bajo su responsabilidad, los documentos originales que presenten los interesados. Al expediente se agregarán copias cuidadosamente cotejadas y autorizadas por el mismo secretario, sin perjuicio de que, a petición verbal de cualesquiera de los interesados, se le muestren los originales.
 
-###### Artículo 66.
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO SEGUNDO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO SEGUNDO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+###### Artículo 66.
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -563,7 +557,9 @@ Nunca, ni por orden judicial, entregará el secretario los expedientes a las par
 
 La frase "dar vista" o "correr traslado" sólo significa que los autos quedan en la secretaría para que se impongan de ellos los interesados, o que se entreguen las copias.
 
-##### Sección TERCERA · Actuario.
+##### SECCION TERCERA · Actuario
+
+*REFORMADA SU DENOMINACIÓN, P.O. 19 DE NOVIEMBRE DE 1996*
 
 ###### Artículo 68.
 
@@ -583,9 +579,9 @@ La cumplimentación de que trata el artículo anterior, será revisada, de ofici
 
 Si hubiere oposición de parte de tercero contra la cumplimentación, se substanciará y resolverá aquélla por el procedimiento incidental.
 
-### Título TERCERO · Título TERCERO
+### TITULO TERCERO
 
-#### Capítulo UNICO · Litigio.
+#### CAPITULO UNICO · Litigio
 
 ###### Artículo 71.
 
@@ -639,9 +635,9 @@ Hecha excepción del caso del artículo 70 y de disposición contraria de la ley
 
 Si el tercerista coadyuva con una de las partes deben ambos litigar unidos y nombrar un representante común.
 
-### Título CUARTO · Prueba.
+### TITULO CUARTO · Prueba
 
-#### Capítulo I · Reglas Generales.
+#### CAPITULO I · Reglas Generales
 
 ###### Artículo 82.
 
@@ -737,7 +733,7 @@ VIII. (DEROGADA, P.O. 13 DE AGOSTO DE 2004)
 
 Salva disposición contraria de la ley, lo dispuesto en este Título es aplicable a toda clase de negocios.
 
-#### Capítulo II · Confesión.
+#### CAPITULO II · Confesión
 
 ###### Artículo 98.
 
@@ -787,7 +783,7 @@ Si el pliego que contenga las posiciones se presentare cerrado, deberá guardars
 
 El que haya de absolver posiciones será citado personalmente, mediando un término cuando menos de tres días antes del señalado para la celebración de la audiencia de desahogo de la probanza, sin contar el de la citación ni el señalado para la propia audiencia, bajo apercibimiento de que, si dejare de comparecer sin justa causa, será tenido por confeso.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO SEGUNDO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO SEGUNDO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -855,9 +851,9 @@ En caso de enfermedad debidamente comprobada del que deba declarar, el tribunal 
 
 Cuando el emplazamiento se haya hecho por edictos y el juicio se siga en rebeldía, la citación para absolver posiciones, se hará publicando la determinación por dos veces consecutivas en el Periódico Oficial del Estado y por dos veces seguidas en uno de los diarios de mayor circulación en el Partido Judicial o en uno del más próximo si no existieran diarios en aquél. En igual forma se notificará la sentencia definitiva, en cuyo caso sólo se publicarán los puntos resolutivos.
 
-###### Artículo 122.
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO SEGUNDO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO SEGUNDO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+###### Artículo 122.
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -915,7 +911,7 @@ Quien haya sido citado legalmente a absolver posiciones y no hubiere comparecido
 
 Una vez transcurrido el término señalado, sin haberse probado la justa causa, podrá solicitarse la declaración de confeso. La declaración de confeso se hará a instancia de parte, hasta antes de la audiencia final del juicio.
 
-#### Capítulo III · Documentos públicos y privados.
+#### CAPITULO III · Documentos públicos y privados
 
 ###### Artículo 132.
 
@@ -989,15 +985,15 @@ Cuando concluya el procedimiento penal sin decidir si el documento es o no falso
 
 Las partes sólo podrán objetar los documentos aportados y presentados por su contraria, con la demanda, con la contestación a ella, con la reconvención o la contestación a ésta, desde que se les notifica la admisión de tales medios probatorios y hasta dentro de los tres primeros días del término de prueba inclusive, tratándose de los presentados hasta entonces; los presentados con posterioridad, podrán serlo dentro de los tres días subsecuentes contados a partir del siguiente al en que surta efectos la notificación del auto que los haya tenido como pruebas.
 
-#### Capítulo IV · Prueba Pericial.
+#### CAPITULO IV · Prueba Pericial
 
 ###### Artículo 146.
 
 La prueba pericial tendrá lugar en las cuestiones de un negocio relativas a alguna ciencia o arte, y en los casos en que expresamente lo previene la ley.
 
-###### Artículo 146-A.
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+###### Artículo 146-A.
 
 *ADICIONADO, P.O. 11 DE SEPTIEMBRE DE 2012*
 
@@ -1107,7 +1103,7 @@ Transcurrido dicho término, contesten o no las partes, hará el juez la regulac
 
 En caso de que el importe de honorarios se hubiere fijado por convenio, se estará a lo que en él se establezca.
 
-#### Capítulo V · Reconocimiento o Inspección Judicial.
+#### CAPITULO V · Reconocimiento o Inspección Judicial
 
 ###### Artículo 164.
 
@@ -1129,7 +1125,7 @@ De la diligencia se levantará acta circunstanciada que firmarán los que a ella
 
 A juicio del juez o a petición de parte, se levantarán planos o se sacarán fotografías del lugar u objetos inspeccionados.
 
-#### Capítulo VI · Prueba Testimonial.
+#### CAPITULO VI · Prueba Testimonial
 
 ###### Artículo 168.
 
@@ -1241,7 +1237,9 @@ En el acto del examen de un testigo o dentro de los tres días siguientes, puede
 
 Al valorar la prueba testimonial, el tribunal apreciará las justificaciones relativas a las circunstancias a que se refiere el artículo anterior, ya sea que éstas hayan sido alegadas, o que aparezcan de autos.
 
-#### Capítulo VII · Fotografías, notas taquigráficas, y en general, todos aquellos elementos aportados por los descubrimientos de la ciencia
+#### CAPITULO VII · Fotografías, notas taquigráficas, y en general, todos aquellos elementos aportados por los descubrimientos de la ciencia
+
+*REFORMADA SU DENOMINACIÓN, P.O. 13 DE AGOSTO DE 2004*
 
 ###### Artículo 192.
 
@@ -1263,7 +1261,7 @@ Para que las fotografías de documentos surtan efectos probatorios, es necesario
 
 En todo caso en que se necesiten conocimientos especiales para la apreciación de los medios de prueba a que se refiere este capítulo, deberá el juez oír el parecer de un perito nombrado por él y el cual deberá asistir al desahogo de la probanza.
 
-#### Capítulo VIII · Presunciones.
+#### CAPITULO VIII · Presunciones.
 
 ###### Artículo 195.
 
@@ -1293,7 +1291,7 @@ En todo caso en que se necesiten conocimientos especiales para la apreciación d
 
 (DEROGADO, P.O. 13 DE AGOSTO DE 2004)
 
-#### Capítulo IX · Valuación de la Prueba.
+#### CAPITULO IX · Valuación de la Prueba
 
 ###### Artículo 202.
 
@@ -1477,15 +1475,15 @@ Cuando dos partes contrarias alegan, cada una en su favor, presunciones que mutu
 
 A una presunción general puede oponérsele una presunción especial, pero la prueba que destruye los efectos de la presunción especial, no destruye los efectos de la general.
 
-### Título QUINTO · Título QUINTO
+### TITULO QUINTO
 
-#### Capítulo UNICO · Resoluciones Judiciales.
+#### CAPITULO UNICO · Resoluciones Judiciales.
 
 ###### Artículo 224.
 
 En los casos en que no haya prevención especial de la ley, las resoluciones judiciales sólo expresarán el tribunal que las dicte, el lugar, la fecha y sus fundamentos legales, con la mayor brevedad y la determinación judicial, y se firmarán por el juez o magistrado que corresponda, siendo autorizadas, en todo caso, por el secretario.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO SEGUNDO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO SEGUNDO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -1521,9 +1519,9 @@ El auto que resuelva sobre la aclaración o adición de una resolución, se repu
 
 La aclaración o adición, interrumpe el término para apelar.
 
-### Título SEXTO · Recursos.
+### TITULO SEXTO · Recursos
 
-#### Capítulo I · Revocación.
+#### CAPITULO I · Revocación
 
 ###### Artículo 232.
 
@@ -1545,7 +1543,9 @@ Pedida la revocación se dará vista a las demás partes, por término de tres d
 
 Del auto que decida sobre la revocación no habrá ningún recurso.
 
-#### Capítulo II · Apelación.
+#### CAPITULO II · Apelación.
+
+*REFORMADA SU DENOMINACIÓN, P.O. 1 ENERO DE 1985*
 
 ###### Artículo 236.
 
@@ -1637,7 +1637,7 @@ En el escrito en que el apelante interponga el recurso, expresará los agravios 
 
 Interpuesta la apelación en tiempo hábil, el Tribunal la admitirá en el efecto que corresponda sin substanciación alguna si procede legalmente y, notificará a las partes para que ocurra al Tribunal de Apelación a defender sus derechos, requiriéndolas a efecto de que señalen domicilio para oír notificaciones en el lugar de residencia del Tribunal de Apelación y ordenando correr traslado a la contraparte del escrito de agravios.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO SEGUNDO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO SEGUNDO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -1727,7 +1727,7 @@ Notificada la sentencia se remitirá testimonio de ella y de sus notificaciones 
 
 (DEROGADO, P.O. 1 DE ENERO DE 1985)
 
-#### Capítulo III · Denegada apelación.
+#### CAPITULO III · Denegada apelación
 
 ###### Artículo 264.
 
@@ -1761,7 +1761,7 @@ El testimonio se remitirá dentro del término de cinco días.
 
 En el auto a que se refiere el Artículo 266, mandará notificar a las partes para que ocurran ante el Supremo Tribunal de Justicia a defender sus derechos, requiriéndolos a efecto de que señalen domicilio para oír notificaciones en el lugar de residencia de éste, y correrá traslado a la contraparte del escrito de agravios.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO SEGUNDO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO SEGUNDO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -1789,7 +1789,7 @@ La segunda instancia se tramitará en la forma prevenida en el capítulo precede
 
 Contra la resolución del inferior que no dé entrada a la denegada apelación, procede la queja ante el tribunal de apelación, quien la substanciará con sólo un informe que rendirá el inferior y se resolverá sin ulterior recurso.
 
-#### Capítulo IV · Disposiciones Comunes.
+#### CAPITULO IV · Disposiciones Comunes
 
 ###### Artículo 273.
 
@@ -1801,15 +1801,15 @@ Los recursos no son renunciables.
 
 Cuando se encuentre pendiente de resolver algún recurso de apelación o denegada apelación o tratándose de la queja, no podrá desahogarse la audiencia final del juicio ni pronunciarse sentencia definitiva, entendiéndose que en tal supuesto prevalece la suspensión a que se refieren los artículos 90 y 376, la cual se considerará levantada una vez que se reciba en primera instancia el testimonio de la resolución respectiva. En los casos en que sólo esté por celebrarse la audiencia final del juicio de primera instancia y esté pendiente de resolverse alguno de los recursos mencionados o la queja, se hará saber esta circunstancia al tribunal de alzada para que proceda a pronunciar la resolución pendiente.
 
-### Título SEPTIMO · Actos procesales en general.
+### TITULO SEPTIMO · Actos procesales en general
 
-#### Capítulo I · Formalidades Judiciales.
+#### CAPITULO I · Formalidades Judiciales
 
 ###### Artículo 275.
 
 Las actuaciones judiciales y promociones pueden efectuarse en una forma cualquiera, siempre que la ley no haya previsto una especial.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO SEGUNDO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO SEGUNDO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -1877,7 +1877,9 @@ Cuando no quepa en el documento la relación que previene el párrafo anterior, 
 
 De la entrega se asentará razón en autos.
 
-#### Capítulo II · Tiempo y lugar en que han de verificarse los actos procesales
+#### CAPITULO II · Tiempo y lugar en que han de verificarse los actos procesale
+
+*REFORMADA SU DENOMINACIÓN, P.O. 13 DE AGOSTO DE 2004*
 
 ###### Artículo 287.
 
@@ -2007,7 +2009,7 @@ Las Salas del Supremo Tribunal pueden, en todo caso, encomendar la práctica de 
 
 Los exhortos y despachos que manden dirigir las autoridades judiciales del Estado se expedirán el siguiente día al en que cause estado el acuerdo que los prevenga, a menos de determinación judicial en contrario, sin que en ningún caso el término fijado pueda exceder de diez días.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO SEGUNDO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO SEGUNDO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -2033,7 +2035,7 @@ Pueden los tribunales acordar que los exhortos y despachos que manden expedir se
 
 Esta disposición no será aplicable cuando el exhorto exija el envío de documentos originales exhibidos por la contraparte.
 
-#### Capítulo III · Notificaciones.
+#### CAPITULO III · Notificaciones
 
 ###### Artículo 312.
 
@@ -2043,9 +2045,9 @@ Las notificaciones, citaciones y emplazamientos, se efectuarán, lo más tarde, 
 
 La resolución en que se mande hacer una notificación, citación o emplazamiento, expresará el objeto de la diligencia y los nombres de las personas con quienes ésta deba practicarse.
 
-###### Artículo 314.
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO SEGUNDO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO SEGUNDO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+###### Artículo 314.
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -2053,9 +2055,9 @@ Todos los litigantes, en el primer escrito o en la primera diligencia judicial e
 
 Igualmente deben señalar el domicilio en que ha de hacerse la primera notificación a la persona o personas contra quienes promuevan o las que les interese que se notifique, por la intervención que deban tener en el asunto.
 
-###### Artículo 315.
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO SEGUNDO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO SEGUNDO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+###### Artículo 315.
 
 *REFORMADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -2097,9 +2099,9 @@ IV. En los casos de requerimiento, a la persona que deba cumplirlo; y
 
 V. En los demás casos en que la ley expresamente lo disponga.
 
-###### Artículo 318-A.
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO SEGUNDO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO SEGUNDO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+###### Artículo 318-A.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -2199,11 +2201,11 @@ No obstante lo dispuesto en el artículo anterior, si la persona mal notificada 
 
 Toda notificación surtirá sus efectos el día siguiente al en que se practique.
 
-## Libro SEGUNDO · Contención.
+## LIBRO SEGUNDO · Contención
 
-### Título PRIMERO · Juicio.
+### TITULO PRIMERO · Juicio
 
-#### Capítulo I · Demanda.
+#### CAPITULO I · Demanda
 
 ###### Artículo 331.
 
@@ -2253,7 +2255,7 @@ El auto que admita la demanda no es recurrible, el que la deseche es apelable.
 
 Cuando se demande a una persona moral, cuya representación corresponda, por disposición de la ley o de sus reglamentos o estatutos, a un consejo, junta o grupo director, la demanda se dirigirá, en todo caso, contra la persona moral, y el emplazamiento se tendrá por bien hecho si se hace a cualesquiera de los miembros del consejo, junta o grupo director.
 
-#### Capítulo II · Emplazamiento.
+#### CAPITULO II · Emplazamiento
 
 ###### Artículo 336.
 
@@ -2277,7 +2279,7 @@ III. Obligar al demandado a contestar ante el juez que lo emplazó, salvo siempr
 
 IV. Producir todas las consecuencias de la interpelación judicial.
 
-#### Capítulo III · Contestación de la demanda.
+#### CAPITULO III · Contestación de la demanda
 
 ###### Artículo 338.
 
@@ -2313,7 +2315,7 @@ Cuando una excepción se funde en la falta de personalidad o en cualquier defect
 
 Las excepciones supervenientes o de que no haya tenido conocimiento el interesado, se probarán dentro del término probatorio, si lo que de él quedare no fuere menor de diez días. En caso contrario se completará o concederá este plazo.
 
-#### Capítulo IV · Término probatorio.
+#### CAPITULO IV · Término probatorio
 
 ###### Artículo 346.
 
@@ -2335,7 +2337,7 @@ Lo dispuesto en los artículos anteriores es aplicable en todas las instancias, 
 
 En toda dilación probatoria respecto de la cual no se disponga en este Código la forma y tiempo de proponer o recibir las pruebas, el juez lo determinará en el auto que la conceda, teniendo en consideración la naturaleza de los hechos que han de probarse y de las pruebas que han de rendirse.
 
-#### Capítulo V · Audiencia final del juicio.
+#### CAPITULO V · Audiencia final del juicio
 
 ###### Artículo 350.
 
@@ -2369,7 +2371,7 @@ VI. No se podrá usar de la palabra por más de media hora cada vez. Los tribuna
 
 VII. Las partes, aun cuando no concurran o renuncien al uso de la palabra, podrán presentar apuntes de alegatos, antes de que concluya la audiencia. Los de la parte que no concurra o renuncie al uso de la palabra serán leídos por el Secretario.
 
-#### Capítulo VI · Sentencia.
+#### CAPITULO VI · Sentencia
 
 ###### Artículo 354.
 
@@ -2411,7 +2413,7 @@ Cuando hayan sido varios los puntos litigiosos, se hará, con la debida separaci
 
 Cuando hubiere condena de frutos, intereses, daños o perjuicios, se fijará su importe en cantidad líquida, o, por lo menos, se establecerán las bases con arreglo a las cuales deba hacerse la liquidación, cuando no sean el objeto principal del juicio.
 
-#### Capítulo VII · Sentencia ejecutoria.
+#### CAPITULO VII · Sentencia ejecutoria
 
 ###### Artículo 363.
 
@@ -2441,9 +2443,9 @@ En las sentencias que resuelvan cuestiones en materia familiar, si no fueren rec
 
 La declaración de que una sentencia ha causado ejecutoria no admite ningún recurso.
 
-### Título SEGUNDO · Título SEGUNDO
+### TITULO SEGUNDO
 
-#### Capítulo UNICO · Incidentes.
+#### CAPITULO UNICO · Incidentes
 
 ###### Artículo 367.
 
@@ -2483,9 +2485,11 @@ Los autos que en segunda instancia resuelvan un incidente no admiten recurso alg
 
 Las resoluciones incidentales no surten efecto alguno más que en el juicio en que hayan sido dictadas, a no ser que la resolución se refiera a varios juicios, caso en el cual surtirá efectos en todos ellos.
 
-### Título TERCERO · Suspensión, interrupción y extinción de la instancia y del proceso
+### TITULO TERCERO · Suspensión, interrupción y extinción de la instancia y del proceso
 
-#### Capítulo I · Suspensión.
+*REFORMADA SU DENOMINACIÓN, P.O. 13 DE AGOSTO DE 2004*
+
+#### CAPITULO I · Suspensión
 
 ###### Artículo 375.
 
@@ -2511,7 +2515,7 @@ Los actos ejecutados ante un tribunal distinto del que conozca del negocio, dura
 
 El tiempo de la suspensión no se computa en ningún término.
 
-#### Capítulo II · Interrupción.
+#### CAPITULO II · Interrupción.
 
 ###### Artículo 379.
 
@@ -2533,7 +2537,9 @@ En caso de muerte de la parte, la interrupción cesará tan pronto como se acred
 
 Es aplicable al caso de interrupción, lo dispuesto por el artículo 378.
 
-#### Capítulo III · Extinción de la instancia y del proceso
+#### CAPITULO III · Extinción de la instancia y del proceso
+
+*REFORMADA SU DENOMINACIÓN, P.O. 13 DE AGOSTO DE 2004*
 
 ###### Artículo 383.
 
@@ -2611,9 +2617,9 @@ II. Porque el actor se desista de la acción, mediando el consentimiento del dem
 
 En estos casos, el proceso y la acción ejercitada se extinguirán totalmente y no podrá iniciarse nuevo proceso sobre el mismo litigio, salvo que habiéndose ejercitado varias acciones, el desistimiento no las comprenda todas, caso en el cual, continuará el proceso por las acciones no extinguidas.
 
-### Título CUARTO · Título CUARTO
+### TITULO CUARTO
 
-#### Capítulo UNICO · Medidas preparatorias, de aseguramiento y precautorias.
+#### CAPITULO UNICO · Medidas preparatorias, de aseguramiento y precautorias
 
 ###### Artículo 391.
 
@@ -2675,7 +2681,7 @@ III. Custodia de menores; y
 
 IV. Separación de cónyuges.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DE LA PRESENTE FRACCIÓN, VÉASE TRANSITORIO ARTÍCULO PRIMERO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DE LA PRESENTE FRACCIÓN, VÉASE TRANSITORIO ARTÍCULO PRIMERO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *ADICIONADA, P.O. 11 DE SEPTIEMBRE DE 2015*
 
@@ -2731,7 +2737,7 @@ Para decretar la custodia de un menor que se encuentre en poder de sus progenito
 
 Cuando la medida sea solicitada por un ascendiente que no sea un progenitor o por el Ministerio Público, se citará para la diligencia a los demás ascendientes y en su caso, a quien tenga la custodia material o jurídica del menor y se procederá en la misma forma señalada para el caso del párrafo anterior.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE TRANSITORIO ARTÍCULO PRIMERO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE TRANSITORIO ARTÍCULO PRIMERO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
 *REFORMADO, P.O. 11 DE SEPTIEMBRE DE 2015*
 
@@ -2769,17 +2775,17 @@ La resolución de separación es irrecurrible, pero el cónyuge que no la haya p
 
 Si al vencimiento del término concedido no se acredita ante el juzgador que se hubiere presentado la demanda, denuncia o querella, cesarán los efectos de la separación decretada, sin necesidad de declaración judicial.
 
-###### Artículo 410-D.
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ARTÍCULO PRIMERO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ARTÍCULO PRIMERO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+###### Artículo 410-D.
 
 *ADICIONADO, P.O. 11 DE SEPTIEMBRE DE 2015*
 
 En el caso de la medida autorizada en la fracción V del artículo 401, el órgano jurisdiccional, con base en las disposiciones aplicables, requerirá a las empresas de prestación de servicios en materia de medios electrónicos que realicen las acciones necesarias para su cumplimiento.
 
-###### Artículo 411.
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ARTÍCULO PRIMERO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO ARTÍCULO PRIMERO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+###### Artículo 411.
 
 *REFORMADO, P.O. 11 DE SEPTIEMBRE DE 2015*
 
@@ -2805,9 +2811,9 @@ En el caso del artículo anterior y en el del último párrafo del artículo 398
 
 No podrá decretarse diligencia alguna preparatoria, de aseguramiento o precautoria que no esté autorizada por este título o por disposición especial de la ley.
 
-### Título QUINTO · Título QUINTO
+### TITULO QUINTO
 
-#### Capítulo UNICO · Juicio de paz.
+#### CAPITULO UNICO · Juicio de paz
 
 ###### Artículo 416.
 
@@ -2923,9 +2929,9 @@ Con las modalidades establecidas en este capítulo, los procedimientos de ejecuc
 
 En los casos a que se refiere este Título no habrá lugar a la condenación en costas.
 
-### Título SEXTO · Ejecución.
+### TITULO SEXTO · Ejecución
 
-#### Capítulo I · Reglas generales.
+#### CAPITULO I · Reglas generales
 
 ###### Artículo 441.
 
@@ -2967,7 +2973,7 @@ III. Los convenios celebrados por los interesados con asistencia de los mediador
 
 El auto que niegue la ejecución es apelable en ambos efectos.
 
-#### Capítulo II · Documentos ejecutivos.
+#### CAPITULO II · Documentos ejecutivos
 
 ###### Artículo 448.
 
@@ -3003,7 +3009,7 @@ Se tendrá por reconocido un documento:
 
 I. Cuando no comparezca el signatario del mismo, o la persona que debe reconocerlo, cuando otra haya firmado a su nombre y
 
-II. Cuando las personas señaladas en la fracción anterior no contesten categóricamente si reconocen o no el documento.
+II. II.- Cuando las personas señaladas en la fracción anterior no contesten categóricamente si reconocen o no el documento.
 
 El reconocimiento ficto se rige por las reglas de le confesión ficta.
 
@@ -3045,7 +3051,7 @@ Puede prepararse la ejecución por alguna de las medidas señaladas por el artí
 
 Si se tratase de ejecución de una obligación alternativa, cuya elección corresponda al deudor, se requerirá a éste previamente para que la haga, apercibido de que será hecha por el juez, en su rebeldía, o por quien corresponda, de conformidad con lo establecido en el contrato o en la ley.
 
-#### Capítulo III · Formas de ejecución.
+#### CAPITULO III · Formas de ejecución
 
 ###### Artículo 461.
 
@@ -3105,7 +3111,7 @@ II. Cuando judicialmente se haya declarado nula la enajenación por la que adqui
 
 La ejecución de sentencias extranjeras se sujetará a lo dispuesto por el Código Federal de Procedimientos Civiles y a los tratados o convenios sobre la materia.
 
-#### Capítulo IV · Oposición de terceros a la ejecución.
+#### CAPITULO IV · Oposición de terceros a la ejecución
 
 ###### Artículo 470.
 
@@ -3119,13 +3125,13 @@ La demanda deberá entablarla el opositor hasta antes de que se haya consumado d
 
 La demanda deja en suspenso los procedimientos de ejecución; pero, si no es interpuesta en el término indicado, se llevará adelante hasta su fin, dejando a salvo los derechos del opositor.
 
-#### Capítulo V · Responsabilidades de las partes en la ejecución.
+#### CAPITULO V · Responsabilidades de las partes en la ejecución
 
 ###### Artículo 472.
 
 Las partes, en la ejecución, son responsables en los términos establecidos en el Capítulo II del Título Primero del Libro Primero.
 
-#### Capítulo VI · Embargos.
+#### CAPITULO VI · Embargos
 
 ###### Artículo 473.
 
@@ -3427,7 +3433,7 @@ Los depositarios de dinero, alhajas, muebles, semovientes, títulos de crédito 
 
 En los honorarios que este artículo señala al depositario o interventor, queda comprendido cualquier pago de emolumentos de abogados, patronos o procuradores que aquél emplee.
 
-#### Capítulo VII · Remates.
+#### CAPITULO VII · Remates
 
 ###### Artículo 511.
 
@@ -3589,7 +3595,9 @@ En la liquidación deberán comprenderse todos los gastos y costas posteriores a
 
 ###### Artículo 542.
 
-Cuando los bienes estuvieren sujetos a diversos embargos, cualquier embargante puede llevarlos a remate; pero sólo se le pagará el importe de su crédito después de haber sido pagados los acreedores preferentes, cuando ya hubiere sentencia firme que defina sus créditos, o reservada la cantidad necesaria para cubrir principal, intereses y costas de dichos créditos preferentes, en caso de que aun no haya sentencia. El sobrante líquido se entregará al ejecutado o se pondrá a disposición del juez que corresponda, si hubiere embargos posteriores.
+Cuando los bienes estuvieren sujetos a diversos embargos, cualquier embargante puede llevarlos a remate; pero sólo se le pagará el importe de su crédito después de haber sido pagados los acreedores preferentes, cuando ya hubiere sentencia firme que defina sus créditos, o reservada la cantidad necesaria para cubrir principal, intereses y costas de dichos créditos preferentes, en caso de que aun no haya sentencia.
+
+El sobrante líquido se entregará al ejecutado o se pondrá a disposición del juez que corresponda, si hubiere embargos posteriores.
 
 ###### Artículo 543.
 
@@ -3613,11 +3621,11 @@ III. Quedando firme el Remate, el ejecutado deberá entregar la factura, y demá
 
 IV. En todo lo demás se estará a las disposiciones de este Capítulo.
 
-## Libro TERCERO · Procedimientos especiales.
+## LIBRO TERCERO · Procedimientos especiales
 
-### Título PRIMERO · Concursos.
+### TITULO PRIMERO · Concursos
 
-#### Capítulo I · Reglas generales.
+#### CAPITULO I · Reglas generales
 
 ###### Artículo 546.
 
@@ -3679,7 +3687,7 @@ En la resolución que ponga a la vista de los acreedores los juicios, se señala
 
 Celebrada la audiencia de alegatos, la sentencia de graduación de los créditos se pronunciará en la forma y términos establecidos en el Libro Segundo.
 
-#### Capítulo II · Funciones del Síndico.
+#### CAPITULO II · Funciones del Síndico
 
 ###### Artículo 556.
 
@@ -3727,9 +3735,9 @@ Será removido, por los trámites establecidos para los incidentes, por mal dese
 
 Los honorarios de los síndicos se determinarán en la forma prevista por el artículo 510, aumentados hasta en un ciento por ciento, a juicio del juez y dada la importancia y dificultad de la administración de los bienes del concurso. La administración se sujetará a las reglas prevenidas para los depositarios judiciales, en lo que fueren aplicables.
 
-### Título SEGUNDO · Sucesiones.
+### TITULO SEGUNDO · Sucesiones
 
-#### Capítulo I · Disposiciones generales.
+#### CAPITULO I · Disposiciones generales
 
 ###### Artículo 564.
 
@@ -3923,7 +3931,7 @@ VI. Lo relativo a la aplicación de los bienes.
 
 Si durante la tramitación de un intestado apareciere el testamento, se dará por terminado aquél para abrir el juicio de testamentaría a no ser que las disposiciones testamentarias se refieran solo a una parte de los bienes hereditarios. En este caso se acumularán los juicios bajo la representación del ejecutor testamentario, y la liquidación y partición serán siempre comunes; los inventarios lo serán también cuando los juicios se acumularen antes de su facción.
 
-#### Capítulo II · Testamentarías.
+#### CAPITULO II · Testamentarías
 
 ###### Artículo 591.
 
@@ -3975,7 +3983,7 @@ En la junta prevenida por el artículo 591 podrán los herederos nombrar interve
 
 Después de que haya causado estado la resolución en que se reconozcan como herederos y legatarios a los que estén nombrados en el testamento en las porciones que les correspondan, podrá decretarse la adjudicación del acervo hereditario en los términos señalados en el testamento, si en lo conducente se reúnen los requisitos establecidos por el artículo 616-A.
 
-#### Capítulo III · Intestados.
+#### CAPITULO III · Intestados
 
 ###### Artículo 600.
 
@@ -4081,11 +4089,11 @@ II. Que se acredite legalmente la propiedad de los bienes hereditarios en favor 
 
 III. Que se presente inventario, avalúo y proyecto de partición firmado por el albacea y por todos los herederos, o en su caso, con la huella digital y una firma a ruego de quien no sepa firmar. No será necesario el avalúo ni el proyecto de partición cuando se solicite la adjudicación en mancomún pro-indiviso y por partes iguales; y
 
-IV. Que la petición se haga por escrito firmado por el albacea y por todos los herederos reconocidos, solicitando la tramitación del juicio sucesorio sumario. Esta promoción deberá ratificarse ante el juez del conocimiento por todos los suscriptores.
+IV. IV.- Que la petición se haga por escrito firmado por el albacea y por todos los herederos reconocidos, solicitando la tramitación del juicio sucesorio sumario. Esta promoción deberá ratificarse ante el juez del conocimiento por todos los suscriptores.
 
 Dentro de los diez días siguientes al en que se haya hecho la ratificación del escrito a que se refiere la fracción anterior, el juez decretará la adjudicación de los bienes hereditarios en la forma y términos en que ésta haya sido solicitada. Se mandará protocolizar ante el notario público que de común acuerdo señalen los interesados, en el caso de que haya bienes inmuebles en el caudal hereditario adjudicado.
 
-#### Capítulo IV · Inventario y avalúo.
+#### CAPITULO IV · Inventario y avalúo.
 
 ###### Artículo 617.
 
@@ -4169,9 +4177,9 @@ La remoción a que se refiere este precepto será de plano.
 
 Los gastos de inventario y avalúo son a cargo de la herencia, salvo que el testador hubiere dispuesto otra cosa.
 
-#### Capítulo V · Administración y rendición de cuentas.
+#### CAPITULO V · Administración y rendición de cuentas
 
-##### Sección PRIMERA · Administración.
+##### SECCION PRIMERA · Administración
 
 ###### Artículo 633.
 
@@ -4231,7 +4239,7 @@ Los libros de cuentas y papeles del difunto se entregarán al albacea, y, hecha 
 
 Aprobados el inventario y el avalúo de los bienes y terminados todos los incidentes a que uno y otro hayan dado lugar, se procederá a la liquidación del caudal.
 
-##### Sección SEGUNDA · Rendición de cuentas.
+##### SECCION SEGUNDA · Rendición de cuentas
 
 ###### Artículo 645.
 
@@ -4267,7 +4275,7 @@ Si todos los interesados aprobaren la cuenta o no la impugnaren, el juez la apro
 
 El auto que apruebe o repruebe la cuenta es apelable en el efecto devolutivo.
 
-#### Capítulo VI · Liquidación y partición de la herencia.
+#### CAPITULO VI · Liquidación y partición de la herencia.
 
 ###### Artículo 653.
 
@@ -4387,7 +4395,7 @@ VI. Las firmas de todos los interesados.
 
 La sentencia que resuelva sobre la partición y decrete la adjudicación es apelable en ambos efectos.
 
-#### Capítulo VII · Transmisión hereditaria del patrimonio familiar.
+#### CAPITULO VII · Transmisión hereditaria del patrimonio familiar.
 
 ###### Artículo 670.
 
@@ -4407,7 +4415,7 @@ IV. Todas las resoluciones se harán constar en actas y no se requieren peticion
 
 V. El acta o actas en que consten las adjudicaciones pueden servir de título a los interesados.
 
-#### Capítulo VIII · Tramitación por notarios.
+#### CAPITULO VIII · Tramitación por notarios
 
 ###### Artículo 671.
 
@@ -4437,7 +4445,9 @@ Siempre que haya oposición de algún aspirante a la herencia o de cualquier acr
 
 Cuando todos los herederos fueren mayores de edad y hubieren sido reconocidos judicialmente con tal carácter en un intestado, éste podrá seguirse tramitando con intervención de un notario, de acuerdo con lo que se establece en este capítulo.
 
-#### Capítulo IX · Disposiciones sobre testamentarias e intestados cuyo caudal aparente no exceda de la cuantía fijada en el Artículo 23 de este Código.
+#### CAPITULO IX · Disposiciones sobre testamentarias e intestados cuyo caudal aparente no exceda de la cuantía fijada en el Artículo 23 de este Código.
+
+*REFORMADA SU DENOMINACIÓN, P.O. 5 DE FEBRERO DE 1981*
 
 ###### Artículo 676.
 
@@ -4477,7 +4487,7 @@ No será necesario protocolizar la partición ni reducirla a escritura pública;
 
 En todo lo que no estuviere especialmente determinado por este capítulo, se observarán las demás reglas establecidas en este título.
 
-#### Capítulo X · Testamento público cerrado.
+#### CAPITULO X · Testamento público cerrado
 
 ###### Artículo 685.
 
@@ -4493,13 +4503,13 @@ En seguida firmarán al margen del testamento las personas que hayan intervenido
 
 Será preferida, para la protocolización de todo testamento cerrado, la notaría del lugar en que haya sido abierto, y, si hubiere varias, se preferirá la que designe el promovente.
 
-###### Artículo 688.
-
 (F. DE E., P.O. 8 DE MARZO DE 1934)
+
+###### Artículo 688.
 
 Si se presentaren dos o más testamentos cerrados de una misma persona, sean de la misma fecha o de diversa, el juez procederá respecto a cada uno de ellos como se previene en este capítulo, y los hará protocolizar en un mismo oficio, para los efectos a que haya lugar, en los casos previstos por el Código Civil.
 
-#### Capítulo XI · Declaración de ser formal el testamento privado.
+#### CAPITULO XI · Declaración de ser formal el testamento privado
 
 ###### Artículo 689.
 
@@ -4527,7 +4537,7 @@ Recibidas las declaraciones, el tribunal hará la declaración que corresponda.
 
 De la resolución que niegue la declaración solicitada pueden apelar el promovente y cualesquiera de las personas interesadas en la disposición testamentaria; de la que acuerde la declaración puede apelar el representante del Ministerio Público.
 
-#### Capítulo XII · Testamento militar.
+#### CAPITULO XII · Testamento militar
 
 ###### Artículo 693.
 
@@ -4541,15 +4551,15 @@ Luego que el Tribunal reciba, por conducto del Secretario de la Defensa Nacional
 
 De la declaración judicial se remitirá copia autorizada al Secretario de la Defensa Nacional. De lo demás se observará lo dispuesto en el Capítulo que antecede.
 
-#### Capítulo XIII · Testamento marítimo.
+#### CAPITULO XIII · Testamento marítimo
 
 ###### Artículo 695.
 
 Hechas las publicaciones que ordena el Código Civil, podrán los interesados ocurrir al tribunal competente para que pida a la Secretaría de Relaciones Exteriores la remisión del testamento, o directamente a ésta para que lo envíe.
 
-### Título TERCERO · Título TERCERO
+### TITULO TERCERO
 
-#### Capítulo UNICO · Divorcio por mutuo consentimiento.
+#### CAPITULO UNICO · Divorcio por mutuo consentimiento
 
 ###### Artículo 696.
 
@@ -4575,9 +4585,15 @@ Hechas las publicaciones que ordena el Código Civil, podrán los interesados oc
 
 (DEROGADO, P.O. 27 DE DICIEMBRE DE 2011)
 
-### Título CUARTO · Título CUARTO
+(ADICIONADO CON EL CAPÍTULO Y ARTÍCULOS QUE LO INTEGRAN,
 
-#### Capítulo ÚNICO · Guarda y custodia de menores y ejercicio de la patria potestad
+P.O. 13 DE AGOSTO DE 2004)
+
+### TÍTULO CUARTO
+
+#### CAPÍTULO ÚNICO · Guarda y custodia de menores y ejercicio de la patria potestad
+
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 13 DE AGOSTO DE 2004*
 
 ###### Artículo 701-A.
 
@@ -4611,9 +4627,11 @@ Hechas las publicaciones que ordena el Código Civil, podrán los interesados oc
 
 (DEROGADO, P.O. 27 DE DICIEMBRE DE 2011)
 
-### Título QUINTO · Título QUINTO
+### TITULO QUINTO
 
-#### Capítulo UNICO · Declaración de estado de interdicción.
+*REFORMADA SU NUMERACIÓN, P.O. 13 DE AGOSTO DE 2004*
+
+#### CAPITULO UNICO · Declaración de estado de interdicción.
 
 ###### Artículo 702.
 
@@ -4657,9 +4675,13 @@ III. Si la sentencia de primer instancia fuere declaratoria de estado, proveerá
 
 IV. Luego que cause ejecutoria la sentencia de interdicción se proveerá a discernir el cargo al tutor propietario, en los términos de ley.
 
-### Título SEXTO · Título SEXTO
+*REFORMADA SU NUMERACIÓN, P.O. 13 DE AGOSTO DE 2004*
 
-#### Capítulo UNICO · Juicio Hipotecario.
+### TITULO SEXTO · (ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN,
+
+P.O. 19 DE NOVIEMBRE DE 2002)
+
+#### CAPITULO UNICO · Juicio Hipotecario
 
 ###### Artículo 704-A.
 
@@ -4827,7 +4849,7 @@ V. Si las partes exhiben los avalúos en los términos establecidos y sus valore
 
 VI. Una vez obtenido el tercer peritaje, el juez tomando en consideración lo dispuesto en todos ellos, determinará el valor que ha de servir como base para el remate;
 
-VII- El valor contenido en los avalúos tendrá una vigencia de seis meses, transcurridos los cuales deberán practicarse nuevos avalúos;
+VII. El valor contenido en los avalúos tendrá una vigencia de seis meses, transcurridos los cuales deberán practicarse nuevos avalúos;
 
 VIII. Obtenido el valor del avalúo se procederá al remate del inmueble hipotecado en los términos del capítulo VII, título sexto, del libro segundo de este ordenamiento.
 
@@ -4853,11 +4875,11 @@ Admitido el recurso de apelación, el juez remitirá las constancias que corresp
 
 Si el superior revoca el fallo de primera instancia que declaró procedente la acción especial hipotecaria, se mandará cancelar la anotación de la demanda en el Registro Público de la Propiedad y en su caso, se devolverá el inmueble al demandado, ordenando al depositario que rinda cuentas.
 
-## Libro CUARTO · Jurisdicción voluntaria.
+## LIBRO CUARTO · Jurisdicción voluntaria
 
-### Título UNICO · Título UNICO
+### TITULO UNICO
 
-#### Capítulo I · Disposiciones generales.
+#### CAPITULO I · Disposiciones generales
 
 ###### Artículo 705.
 
@@ -4897,7 +4919,7 @@ Las providencias de jurisdicción voluntaria serán apelables en ambos efectos, 
 
 La substanciación de las apelaciones en jurisdicción voluntaria se ajustará a los trámites establecidos para los incidentes, no siendo necesaria la expresión de agravios.
 
-#### Capítulo II · Nombramiento de tutores y curadores y discernimiento de estos cargos.
+#### CAPITULO II · Nombramiento de tutores y curadores y discernimiento de estos cargos
 
 ###### Artículo 711.
 
@@ -4931,9 +4953,9 @@ La aceptación o el transcurso de los términos en su caso, importan renuncia de
 
 El menor podrá oponerse al nombramiento de tutor hecho por la persona que, no siendo ascendiente, le haya instituído heredero o legatario, cuando tuviere diez y seis años o más.
 
-###### Artículo 715.
-
 (F. DE E., P.O. 8 DE MARZO DE 1934)
+
+###### Artículo 715.
 
 Siempre que el tutor o curador nombrados, no reúnan los requisitos que la ley exige para ser tutor o curador, el juez denegará el discernimiento del cargo y proveerá al nombramiento en la forma y términos prevenidos por el Código Civil.
 
@@ -4963,7 +4985,9 @@ En todos los casos de impedimento, separación o excusa del tutor o curador prop
 
 Cuando, del examen de la cuenta, resulten motivos graves para sospechar dolo, fraude o culpa en el tutor, se iniciará desde luego, a petición de parte o del Ministerio Público, el juicio de separación que se seguirá conforme a las disposiciones del Libro Segundo, y sí, de los primeros actos del juicio, resultaren confirmadas las sospechas, se nombrará desde luego un tutor interino, quedando en suspenso, entre tanto, el tutor propietario, sin perjuicio de que se remita testimonio de lo conducente a las autoridades penales, en su caso.
 
-#### Capítulo III · Enajenación de bienes de menores o incapacitados y transacción acerca de sus derechos.
+#### CAPITULO III · Enajenación de bienes de menores o incapacitados
+
+y transacción acerca de sus derechos
 
 ###### Artículo 720.
 
@@ -4997,7 +5021,7 @@ Cuando, del examen de la cuenta, resulten motivos graves para sospechar dolo, fr
 
 (DEROGADO, P.O. 27 DE DICIEMBRE DE 2011)
 
-#### Capítulo IV · Adopción.
+#### CAPITULO IV · Adopción
 
 ###### Artículo 728.
 
@@ -5015,7 +5039,7 @@ Cuando, del examen de la cuenta, resulten motivos graves para sospechar dolo, fr
 
 (DEROGADO, P.O. 27 DE DICIEMBRE DE 2011)
 
-#### Capítulo V · Informaciones ad perpétuam.
+#### CAPITULO V · Informaciones ad perpétuam
 
 ###### Artículo 731.
 
@@ -5061,7 +5085,7 @@ Las informaciones en que haya recaído resolución favorable al promovente, se m
 
 En ningún caso se admitirán, en jurisdicción voluntaria, informaciones de testigos sobre hechos que fueren materia de un juicio comenzado.
 
-#### Capítulo VI · Apeo y deslinde.
+#### CAPITULO VI · Apeo y deslinde
 
 ###### Artículo 736.
 
@@ -5135,7 +5159,7 @@ Los puntos respecto a los cuales hubiere oposición, no quedarán deslindados ni
 
 Los gastos generales del apeo se harán por el que lo promueva. Los que importen la intervención de los peritos que designen y de los testigos que presenten los colindantes, serán pagados por el que nombre a los unos o presente a los otros.
 
-#### Capítulo VII · Disposiciones relativas a otros actos de jurisdicción voluntaria.
+#### CAPITULO VII · Disposiciones relativas a otros actos de jurisdicción voluntaria
 
 ###### Artículo 742.
 
@@ -5163,11 +5187,21 @@ Para su trámite, no son necesarias formalidades de ninguna clase, asentándose 
 
 Los actos de jurisdicción voluntaria que no estén especialmente reglamentados, se sujetarán a las disposiciones del Capítulo I de este Título.
 
-## Libro QUINTO · Del Procedimiento Sumario.
+(ADICIONADO CON EL TÍTULO, CAPÍTULOS Y ARTÍCULOS QUE LO INTEGRAN,
 
-### Título UNICO · Título UNICO
+P.O. 14 DE FEBRERO DE 1971)
 
-#### Capítulo I · Disposiciones Generales.
+## LIBRO QUINTO · Del Procedimiento Sumario.
+
+(ADICIONADO CON LOS CAPÍTULOS Y ARTÍCULOS QUE LO INTEGRAN,
+
+P.O. 14 DE FEBRERO DE 1971)
+
+### TITULO UNICO
+
+#### CAPITULO I · Disposiciones Generales.
+
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 14 DE FEBRERO DE 1971*
 
 ###### Artículo 745.
 
@@ -5191,7 +5225,9 @@ IV. Los juicios que versen sobre el pago o aseguramiento de alimentos.
 
 En los juicios sumarios regirán las normas aplicables al procedimiento ordinario, con las modificaciones que se contienen en este Título.
 
-#### Capítulo II · De la rectificación de las actas del estado civil.
+#### CAPITULO II · De la rectificación de las actas del estado civil.
+
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 14 DE FEBRERO DE 1971*
 
 ###### Artículo 747.
 
@@ -5225,7 +5261,9 @@ La sentencia que cause ejecutoria hará plena fe contra toda persona ajena al pr
 
 Es Juez competente para decidir sobre la rectificación, el del partido judicial a que corresponda el lugar en que se extendió el acta respectiva.
 
-#### Capítulo III · Del Ofrecimiento del Pago y la Consignación.
+#### CAPITULO III · Del Ofrecimiento del Pago y la Consignación.
+
+*REFORMADA SU DENOMINACIÓN, P.O. 22 DE NOVIEMBRE DE 1983*
 
 ###### Artículo 752.
 
@@ -5287,13 +5325,17 @@ Mientras el acreedor no acepte la consignación, o no se pronuncie resolución s
 
 Para que el deudor pueda retirar la cosa del depósito después de haberse dictado resolución aprobando la consignación, se necesitará el consentimiento del acreedor, pero entonces perderá éste cualquier derecho de preferencia que tenga sobre ella, y quedarán los codeudores y fiadores libres de la obligación si la cosa no ha sido retirada con su consentimiento.
 
-#### Capítulo IV · De la cancelación de las inscripciones hipotecarias.
+*ADICIONADO CON EL ARTICULO QUE LO INTEGRA, P.O. 14 DE FEBRERO DE 1971*
+
+#### CAPITULO IV · De la cancelación de las inscripciones hipotecarias
 
 ###### Artículo 762.
 
 (DEROGADO, P.O. 13 DE AGOSTO DE 2004)
 
-#### Capítulo V · Del juicio en materia de arrendamiento inmobiliario
+#### CAPÍTULO V · Del juicio en materia de arrendamiento inmobiliario
+
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 13 DE AGOSTO DE 2004*
 
 ###### Artículo 763.
 
@@ -5359,11 +5401,15 @@ La audiencia se desahogará concurran o no las partes.
 
 Desahogada la audiencia a que se refiere el artículo anterior, el Juez señalará día y hora para la recepción de las probanzas aportadas por las partes, dando curso al procedimiento.
 
-#### Capítulo SEXTO · (SIC)
+#### CAPÍTULO SEXTO · (SIC)
+
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 20 DE MARZO DE 2009*
+
+Del pago o aseguramiento de alimentos
+
+*N. DE E. EL DECRETO DE REFORMAS PUBLICADO EN EL P.O. DE 27 DE DICIEMBRE DE 20011 DEROGO EL ARTÍCULO 770, POR LO QUE SE COLOCA LA LITERALIDAD DEL DECRETO DE REFORMAS PUBLICADO EN EL P.O. DE 17 DE MAYO DE 2013.*
 
 ###### Artículo 770.
-
-N. DE E. EL DECRETO DE REFORMAS PUBLICADO EN EL P.O. DE 27 DE DICIEMBRE DE 20011 DEROGO EL ARTÍCULO 770, POR LO QUE SE COLOCA LA LITERALIDAD DEL DECRETO DE REFORMAS PUBLICADO EN EL P.O. DE 17 DE MAYO DE 2013.
 
 *ADICIONADO, P.O. 17 DE MAYO DE 2013*
 
@@ -5389,17 +5435,29 @@ La persona contra la que se hubiere presentado la demanda de alimentos o, en su 
 
 (DEROGADO, P.O. 27 DE DICIEMBRE DE 2011)
 
-###### Artículo 775.
+## LIBRO SEXTO · DE LOS JUICIOS ORALES
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+*ADICIONADO CON TÍTULOS, CAPÍTULOS, SECCIONES Y ARTÍCULOS QUE LO INTEGRAN, (P.O. 27 DE DICIEMBRE DE 2011*
+
+(ADICIONADO CON LOS CAPÍTULOS, SECCIONES Y ARTÍCULOS QUE LO INTEGRAN,
+
+P.O. 27 DE DICIEMBRE DE 2011)
+
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
+
+(ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN,
+
+P.O. 27 DE DICIEMBRE DE 2011)
+
+#### CAPÍTULO I · De los Principios
+
+###### Artículo 775.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 En el procedimiento oral se observarán los principios de inmediación, continuidad, concentración, colaboración y abreviación.
 
 ###### Artículo 776.
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -5409,23 +5467,17 @@ Con ese objetivo podrá prohibir la difusión de datos, imágenes o cualquier co
 
 ###### Artículo 777.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 Las peticiones de las partes serán formuladas oralmente durante las audiencias, salvo lo dispuesto en este Libro.
 
 ###### Artículo 778.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 Durante el desarrollo de las audiencias, el juez proveerá de inmediato y oralmente, toda cuestión que le sea planteada, salvo lo dispuesto en este Libro.
 
 ###### Artículo 779.
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -5437,15 +5489,11 @@ Inmediatamente después de haber aceptado desempeñar su función, los intérpre
 
 ###### Artículo 780.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 El juzgador tendrá las más amplias facultades de dirección procesal para decidir en forma pronta y expedita lo que en derecho proceda.
 
 ###### Artículo 781.
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -5454,8 +5502,6 @@ En cualquier etapa del proceso, inclusive en segunda instancia hasta antes de di
 Durante el procedimiento y en la resolución del conflicto, se buscarán alternativas orientadas a mitigar la confrontación entre las partes, privilegiando las soluciones acordadas por ellas.
 
 ###### Artículo 782.
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -5467,17 +5513,19 @@ Si la recusación se declara fundada, será nulo lo actuado a partir del momento
 
 No serán causa de recusación las manifestaciones, opinión o propuesta que el juez haya externado para lograr la conciliación de las partes.
 
-###### Artículo 783.
+(ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN,
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+P.O. 27 DE DICIEMBRE DE 2011)
+
+#### CAPÍTULO II · De las Audiencias
+
+###### Artículo 783.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 Las partes asistirán a las audiencias del procedimiento por sí, o a través de sus representantes. En los juicios orales ordinarios el representante deberá contar con facultades expresas para conciliar, transigir y suscribir el convenio correspondiente.
 
 ###### Artículo 784.
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -5495,33 +5543,23 @@ En las audiencias el juez tendrá fe pública y las presidirá, sin que en el de
 
 Toda intervención de quienes participen en las audiencias se efectuará oralmente. El juez dirigirá el debate, conducirá el desahogo de las pruebas, exigirá el cumplimiento de las formalidades que correspondan y moderará la discusión; podrá impedir que las alegaciones se desvíen hacia aspectos inconducentes o inadmisibles, también fijará el número de intervenciones a cada una de las partes, las que no podrán exceder preferentemente de quince minutos cada una, con la ponderación que en cada caso realice el juez.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 El juez contará con las más amplias facultades para mantener el orden durante el debate. Asimismo, podrá limitar el acceso a un número determinado de personas, impedir la entrada y ordenar la salida de aquéllas que se presenten en condiciones inapropiadas con la formalidad de la audiencia.
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 Quienes asistan deberán permanecer en silencio mientras no estén autorizados para intervenir, debiendo responder de forma respetuosa a las preguntas que se les formulen.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 En las salas de audiencias, queda prohibido a las partes y a los asistentes utilizar equipos de telefonía y captura de audio, video o imágenes en cualquier formato.
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 Para hacer cumplir sus determinaciones el juez podrá hacer uso de las correcciones disciplinarias y medios de apremio previstos en este Código.
 
 ###### Artículo 786.
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -5531,8 +5569,6 @@ La parte que asista tardíamente a una audiencia se incorporará al procedimient
 
 ###### Artículo 787.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 Las audiencias del procedimiento se llevarán a cabo en etapas sucesivas hasta su conclusión. El juez podrá suspender el desarrollo de la audiencia por razones de absoluta necesidad por un plazo de hasta diez días, de acuerdo con el motivo de la suspensión, en cuyo caso, comunicará oralmente la fecha y hora de su continuación, lo que se tendrá como notificación y citación debidamente practicadas.
@@ -5541,15 +5577,11 @@ El juez procurará que todas las cuestiones que hayan dado origen a la suspensi�
 
 ###### Artículo 788.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 Durante el desarrollo de las audiencias, de estimarlo necesario, el juez podrá decretar recesos.
 
 ###### Artículo 789.
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -5563,17 +5595,15 @@ Al inicio de las audiencias el personal judicial de apoyo del juez, hará consta
 
 Al término de las audiencias, en la actuación correspondiente, el juez asentará su firma electrónica certificada en el medio de almacenamiento electrónico, óptico o de cualquier otra tecnología.
 
-###### Artículo 790.
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+###### Artículo 790.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 En caso de que los medios de almacenamiento en los que consten las audiencias se dañen, el juez ordenará su reposición a través de los registros con que cuente el Poder Judicial o, en su defecto, se procederá en los términos del artículo 66 BIS de este Código.
 
 ###### Artículo 791.
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -5595,8 +5625,6 @@ De igual forma, si por cualquier circunstancia se suspendiera la audiencia, se l
 
 ###### Artículo 792.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 Cuando las partes soliciten copia simple de la grabación de audio y video, se acompañarán los medios de almacenamiento apropiados para que les sea proporcionada, de acuerdo a las herramientas tecnológicas de que disponga el tribunal.
@@ -5607,15 +5635,11 @@ Se considera copia certificada de la actuación, el medio de almacenamiento elec
 
 ###### Artículo 793.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 En el tribunal estarán disponibles las herramientas tecnológicas y personal de auxilio necesarios para que las partes tengan acceso al contenido de las audiencias.
 
 ###### Artículo 794.
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -5623,15 +5647,11 @@ En caso de que una audiencia en distinto proceso, se prolongue y llegue la hora 
 
 ###### Artículo 795.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 Cuando se involucren derechos relacionados con niños, niñas, adolescentes o incapaces, desde el auto admisorio de la demanda, se dará intervención al Ministerio Público, para que, de ser necesario, formule pedimentos tendientes a garantizar los derechos de aquéllos. Para ese efecto, le será personalmente notificado dicho auto.
 
 ###### Artículo 796.
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -5641,17 +5661,19 @@ En todos los asuntos en que se vean involucrados derechos de niños, niñas, ado
 
 En cualquier etapa del proceso, para conocer y decidir algún punto de la controversia, el juez se podrá auxiliar de personal profesional técnico.
 
-###### Artículo 797.
+(ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN,
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+P.O. 27 DE DICIEMBRE DE 2011)
+
+#### CAPÍTULO III · De los Actos Procesales en General
+
+###### Artículo 797.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 Los tribunales de acuerdo a las herramientas tecnológicas de que dispongan, podrán formar una carpeta electrónica con la copia digitalizada de todas las promociones y actuaciones que conformen el juicio.
 
 ###### Artículo 798.
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -5661,15 +5683,11 @@ Las que se realicen fuera del partido judicial se harán constar a través de lo
 
 ###### Artículo 799.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 La nulidad de una actuación deberá reclamarse en la audiencia subsecuente, bajo pena de quedar validada de pleno derecho. La producida en la audiencia de juicio deberá reclamarse durante ésta hasta antes de que el juez pronuncie la sentencia. La del emplazamiento, podrá reclamarse en cualquier momento.
 
 ###### Artículo 800.
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -5679,23 +5697,23 @@ Las demás resoluciones se notificarán a las partes conforme a las reglas de la
 
 ###### Artículo 801.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 En todo lo no previsto en este Libro, regirán las disposiciones contenidas en los Libros Primero y Segundo de este Código, en cuanto no se opongan a las disposiciones de los juicios civiles orales.
 
-###### Artículo 802.
+(ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN,
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+P.O. 27 DE DICIEMBRE DE 2011)
+
+#### CAPÍTULO IV · De los Medios Probatorios
+
+###### Artículo 802.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 En los juicios orales las partes podrán ofrecer los medios de prueba que se encuentran reconocidos en este Código, con las modalidades que para su ofrecimiento, preparación y desahogo se prevén en este Libro.
 
 ###### Artículo 803.
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -5704,8 +5722,6 @@ En la prueba confesional por absolución de posiciones, las mismas se formulará
 Cuando el emplazamiento se haya hecho por edictos y el juicio se siga en rebeldía, la citación para absolver posiciones se hará por lista.
 
 ###### Artículo 804.
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -5718,8 +5734,6 @@ En caso de que la absolvente no asistiere, también sin justa causa, previa soli
 En ambos supuestos la causa justificada de inasistencia deberá demostrarse al día siguiente de la audiencia, la que se suspenderá para tal efecto. En la reanudación de la misma, el juez valorará las circunstancias particulares y tendrá o no por justificada la inasistencia. Esta resolución será irrecurrible.
 
 ###### Artículo 805.
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -5735,8 +5749,6 @@ Si no se lograre la comparecencia del testigo se declarará desierto el desahogo
 
 ###### Artículo 806.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 Sólo en el acto del examen de un testigo pueden las partes atacar el dicho de aquél, por cualquier circunstancia que en su concepto afecte su credibilidad, cuando no haya sido ya expresada en su declaración.
@@ -5745,15 +5757,11 @@ Para ello las partes podrán formular al testigo preguntas tendientes a demostra
 
 ###### Artículo 807.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 Al proponerse la prueba pericial deberá el oferente dar a conocer el nombre de su perito y la clase de pericial de que se trate con el cuestionario a dictaminar.
 
 ###### Artículo 808.
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -5763,17 +5771,15 @@ De no cumplir con lo anterior precluirá su derecho y la prueba se desahogará c
 
 ###### Artículo 809.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
-Una vez admitida la prueba pericial los peritos designados deberán comparecer a aceptar y protestar el cargo, en la misma etapa de la audiencia preliminar. Los peritos deberán exhibir su título o cédula profesional, si la ciencia, arte, técnica u oficio requieren título para su ejercicio.
+Una vez admitida la prueba pericial los peritos designados deberán comparecer a aceptar y protestar el cargo, en la misma etapa de la audiencia preliminar.
+
+Los peritos deberán exhibir su título o cédula profesional, si la ciencia, arte, técnica u oficio requieren título para su ejercicio.
 
 En caso de no comparecer, no aceptar el cargo o no exhibir el título o cédula profesional, se aplicará lo dispuesto en el segundo párrafo del artículo anterior.
 
 ###### Artículo 810.
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -5787,15 +5793,11 @@ En caso de no asistir los peritos designados por las partes se les tendrá por n
 
 ###### Artículo 811.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 Cuando los dictámenes exhibidos resulten substancialmente contradictorios, de tal modo que el juez considere que no es posible encontrar conclusiones que le aporten elementos de convicción, podrá designar un perito tercero en discordia, de entre la lista de peritos autorizada por el Consejo del Poder Judicial del Estado o, en su defecto, por peritos de asociaciones o instituciones púbicas (sic) o privadas; y una vez desahogados los demás medios probatorios, suspenderá la audiencia de juicio para que se rinda el citado peritaje.
 
 ###### Artículo 812.
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -5813,9 +5815,13 @@ En la audiencia de juicio se presentará y resolverá la recusación del perito 
 
 De resultar procedente la recusación, el juez hará nueva designación.
 
-###### Artículo 814.
+(ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN,
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+P.O. 27 DE DICIEMBRE DE 2011)
+
+#### CAPÍTULO V · De las Medidas
+
+###### Artículo 814.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -5825,8 +5831,6 @@ La audiencia prevista en el artículo 408 de este Código, en aquella medida que
 
 ###### Artículo 815.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 Contra la resolución en que se otorgue alguna medida, no cabrá recurso alguno, pero se aplicará lo dispuesto en el artículo 839 de este Código.
@@ -5835,9 +5839,13 @@ La resolución que niegue la medida será apelable.
 
 En la medida de separación de cónyuges, tratándose de la acción de divorcio, no procederá la inconformidad a que se refiere el artículo 410-B de este Código, pero su otorgamiento podrá ser revisado en la audiencia preliminar a petición de la parte que no la hubiere promovido.
 
-###### Artículo 816.
+(ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN,
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+P.O. 27 DE DICIEMBRE DE 2011)
+
+#### CAPÍTULO VI · De los Incidentes
+
+###### Artículo 816.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -5849,8 +5857,6 @@ Los incidentes que surjan después de celebradas las audiencias o en ejecución 
 
 ###### Artículo 817.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 Al plantearse el incidente se ofrecerán las pruebas, las cuales se desahogarán en la propia audiencia cuando ello sea posible. En caso contrario, se suspenderá la misma por lo que se refiere a la incidencia planteada, señalándose día y hora para su continuación en la que se recibirán las pruebas admitidas, acto seguido se resolverá por el juez el fondo de la cuestión incidental.
@@ -5859,29 +5865,37 @@ Cuando el incidente se refiera a actos sucedidos en la propia audiencia, no se a
 
 ###### Artículo 818.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 Los incidentes que no guarden relación inmediata con el negocio principal, serán desechados de plano.
 
 ###### Artículo 819.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 Los incidentes no suspenderán el trámite del juicio en lo principal.
 
-###### Artículo 820.
+(ADICIONADO CON LAS SECCIONES Y ARTÍCULOS QUE LO INTEGRAN,
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+P.O. 27 DE DICIEMBRE DE 2011)
+
+#### CAPÍTULO VII · Disposiciones Complementarias
+
+##### SECCIÓN PRIMERA · De los Tribunales de Juicios Orales
+
+*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 27 DE DICIEMBRE DE 2011*
+
+###### Artículo 820.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 El tribunal que conozca de juicios orales, podrá integrarse por uno o varios jueces, y contará con la estructura administrativa que se determine en la Ley Orgánica del Poder Judicial del Estado.
 
 En el tribunal que se conforme por varios jueces, éstos ejercerán unipersonalmente la potestad jurisdiccional en las etapas del procedimiento en que tengan intervención. El que conozca de la audiencia de juicio, deberá ser quien emita la sentencia, salvo causa justificada. En las demás etapas podrán intervenir indistintamente cualquiera de sus integrantes.
+
+*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 27 DE DICIEMBRE DE 2011*
+
+##### SECCIÓN SEGUNDA · De los Centros de Convivencia
 
 ###### Artículo 821.
 
@@ -5891,9 +5905,19 @@ El juez podrá decretar que la convivencia entre los menores y las personas que 
 
 Los encargados de los centros de convivencia se coordinarán con el juez, a fin de que la determinación judicial se cumpla en sus términos, y podrán realizar propuestas de modificación a la misma, velando siempre por el beneficio del menor.
 
-###### Artículo 822.
+(ADICIONADO CON LOS CAPÍTULOS, SECCIONES Y ARTÍCULOS QUE LO INTEGRAN,
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+P.O. 27 DE DICIEMBRE DE 2011)
+
+### TÍTULO SEGUNDO · DEL PROCEDIMIENTO ORAL ORDINARIO
+
+(ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN,
+
+P.O. 27 DE DICIEMBRE DE 2011)
+
+#### CAPÍTULO I · De la materia del Procedimiento Oral Ordinario
+
+###### Artículo 822.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -5911,17 +5935,19 @@ V. Reconocimiento, desconocimiento y contradicción de paternidad, así como la 
 
 VI. Pérdida y suspensión de la patria potestad.
 
-###### Artículo 823.
+(ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN,
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+P.O. 27 DE DICIEMBRE DE 2011)
+
+#### CAPÍTULO II · Demanda, Contestación y Reconvención
+
+###### Artículo 823.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 La demanda, la reconvención y contestación a éstas, se regularán por lo previsto en los Capítulos I, II y III del Título Primero, Libro Segundo de este Código, en lo que no se oponga al presente Libro.
 
 ###### Artículo 824.
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -5935,15 +5961,11 @@ Las excepciones supervenientes se podrán hacer valer hasta en la audiencia de j
 
 ###### Artículo 825.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 Admitida la demanda, el juez ordenará emplazar al demandado y le correrá traslado, a fin de que dentro del plazo de nueve días ocurra a producir su contestación por escrito.
 
 ###### Artículo 826.
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -5951,15 +5973,15 @@ Transcurrido el plazo fijado, contestada o no la demanda, se citará a la audien
 
 ###### Artículo 827.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 En caso de allanamiento del demandado, el juez citará a las partes a la audiencia de juicio, que tendrá verificativo en un plazo no mayor de cinco días, siempre que con ello no se lesionen derechos de niños, niñas, adolescentes, incapaces o terceros, pues en caso contrario deberá dar cauce a la audiencia preliminar.
 
-###### Artículo 828.
+#### CAPÍTULO III · De la Audiencia Preliminar
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 27 DE DICIEMBRE DE 2011*
+
+###### Artículo 828.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -5979,23 +6001,17 @@ VI. Citación para la audiencia de juicio.
 
 ###### Artículo 829.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 La audiencia preliminar se llevará a cabo con o sin la asistencia de las partes, sin perjuicio de las consecuencias procesales que ello conlleve.
 
 ###### Artículo 830.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 Declarada abierta la audiencia preliminar, las partes precisarán sucintamente sus pretensiones, excepciones y defensas, respectivamente. El juez enunciará la litis.
 
 ###### Artículo 831.
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -6011,23 +6027,17 @@ Las partes no podrán invocar, en ninguna etapa procesal, manifestación, dato y
 
 ###### Artículo 832.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 Si no se lograra la conciliación o subsisten puntos litigiosos, el juez resolverá en su caso, sobre las excepciones procesales y la cosa juzgada con el fin de depurar el proceso.
 
 ###### Artículo 833.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 Cuando se declare fundada la falta de personalidad y ésta fuere subsanable, las partes podrán acreditarla al inicio de la audiencia de juicio, de no hacerse así, si se trata de la del actor, se dará por terminado el juicio oral; si se tratare del demandado, se le tendrá por no contestada la demanda y seguirá el juicio en su rebeldía.
 
 ###### Artículo 834.
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -6043,15 +6053,11 @@ Recibidos los autos por dicho tribunal, citará a las partes a la audiencia de a
 
 ###### Artículo 835.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 No obstante que se reunieren los supuestos a que alude el artículo 75 de este Código, no procederá la acumulación de juicios sujetos a procedimientos distintos; dándose por concluido el segundo procedimiento.
 
 ###### Artículo 836.
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -6059,15 +6065,11 @@ Las pruebas deberán recibirse cuando estén permitidas por la ley y se refieran
 
 ###### Artículo 837.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 El juez procederá a pronunciarse respecto de la admisión de las pruebas, y podrá excluir aquéllas que fueren impertinentes o sobreabundantes. Asimismo, tendrá por desahogadas las que por su naturaleza lo permitan.
 
 ###### Artículo 838.
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -6079,8 +6081,6 @@ En esta etapa deberá realizarse la objeción de documentos. Si se ofrecieren pr
 
 ###### Artículo 839.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 Las medidas provisionales, de aseguramiento y precautorias decretadas con anterioridad, serán revisadas de oficio o a petición de parte y, en su caso, modificadas en la audiencia a que se refiere el presente Capítulo.
@@ -6091,23 +6091,23 @@ Las resoluciones que recaigan en la revisión y la concesión de medidas en la a
 
 ###### Artículo 840.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 El juez fijará fecha y hora para la celebración de la audiencia de juicio, misma que deberá celebrarse dentro de los quince días siguientes a la audiencia preliminar.
 
 ###### Artículo 841.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 En la audiencia preliminar cuando no se hubieren ofrecido pruebas o las ofrecidas se tengan por desahogadas por su propia naturaleza, el juez continuará en su caso, con la etapa a que se refiere la fracción V del artículo 828 de este Código, y dará por concluida la audiencia e iniciará la de juicio, la que se desarrollará a partir de la etapa de alegatos.
 
-###### Artículo 842.
+(ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN,
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+P.O. 27 DE DICIEMBRE DE 2011)
+
+#### CAPÍTULO IV · De la Audiencia de Juicio
+
+###### Artículo 842.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -6129,17 +6129,27 @@ IV. Enseguida el juez en la propia audiencia emitirá la sentencia por escrito y
 
 ###### Artículo 843.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 En los asuntos en los que hubiere conciliación de las partes se aplicará en lo conducente lo dispuesto por el artículo 831 de este Código.
 
 Si subsistieran puntos litigiosos se desahogarán únicamente las pruebas pertinentes a la cuestión que no hubiere sido objeto de acuerdo.
 
-###### Artículo 844.
+(ADICIONADO CON LAS SECCIONES Y ARTÍCULOS QUE LO INTEGRAN,
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+P.O. 27 DE DICIEMBRE DE 2011)
+
+#### CAPÍTULO V · Disposiciones Especiales
+
+(ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN,
+
+P.O. 27 DE DICIEMBRE DE 2011)
+
+##### SECCIÓN PRIMERA · Guarda, Custodia y Convivencia de Niños, Niñas y Adolescentes
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
+
+###### Artículo 844.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -6151,15 +6161,17 @@ II. Las partes deberán acudir personalmente a la fase previa de conciliación y
 
 ###### Artículo 845.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 Las controversias que se susciten con motivo de una sentencia emitida previamente en un procedimiento oral o escrito, relativa al cambio de guarda, custodia y convivencia de niños, niñas y adolescentes, deberán tramitarse por el procedimiento oral ordinario.
 
-###### Artículo 846.
+(ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN,
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+P.O. 27 DE DICIEMBRE DE 2011)
+
+##### SECCIÓN SEGUNDA · Cambio de Vía en Divorcio Necesario
+
+###### Artículo 846.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -6177,8 +6189,6 @@ La solicitud de cambio de vía no constituye perdón tácito en relación a los 
 
 ###### Artículo 847.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 No procederá el cambio de vía en aquellos asuntos en que además del divorcio se controvierta la pérdida de la patria potestad.
@@ -6193,9 +6203,13 @@ En el caso del concebido fuera del matrimonio o de concubinato, la mujer embaraz
 
 La persona contra la que se hubiere presentado la demanda de alimentos o, en su caso, contra la que se haya decretado la medida de embargo de bienes para garantizar alimentos para el concebido, sin que la madre interesada o su representante acreditara tener derecho, podrá reclamar el pago de lo indebido y a obtener la reparación del daño moral de quien la haya señalado falsamente, sin perjuicio de la responsabilidad penal en que incurra.
 
-###### Artículo 848.
+(ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN,
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+P.O. 27 DE DICIEMBRE DE 2011)
+
+##### SECCIÓN TERCERA · De los Alimentos
+
+###### Artículo 848.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -6204,8 +6218,6 @@ En el auto que admita la demanda y cuando no se haya decretado en una medida pre
 Si no se cumpliere con la ministración de la pensión provisional fijada se manifestará así al juez del conocimiento, abriéndose el incidente respectivo conforme al Capítulo Sexto del Título Primero del presente Libro. El pago sólo se acreditará con prueba documental, de lo contrario se entregarán de inmediato los frutos, productos, ganancias o ingresos que generen los bienes embargados o intervenidos y, en caso de que no se produzcan, se procederá al remate de dichos bienes, aplicándose en lo conducente las disposiciones del Capítulo Séptimo del Título Sexto del Libro Segundo, de este Código.
 
 ###### Artículo 849.
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -6217,23 +6229,29 @@ La pensión provisional se seguirá otorgando hasta en tanto no se haga efectiva
 
 ###### Artículo 850.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 La sentencia que niegue los alimentos será apelable en ambos efectos y la que los conceda sólo en el efecto devolutivo.
 
 ###### Artículo 851.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 Las controversias que se susciten con motivo de una sentencia emitida previamente en un procedimiento oral o escrito, relativas al aumento, disminución, cancelación y suspensión de pensión alimenticia, deberán tramitarse por el procedimiento oral ordinario.
 
-###### Artículo 852.
+(ADICIONADO CON LOS CAPÍTULOS Y ARTÍCULOS QUE LO INTEGRAN,
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+P.O. 27 DE DICIEMBRE DE 2011)
+
+### TÍTULO TERCERO · DEL PROCEDIMIENTO ORAL ESPECIAL
+
+(ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA,
+
+P.O. 27 DE DICIEMBRE DE 2011)
+
+#### CAPÍTULO I · Del Procedimiento Oral Especial
+
+###### Artículo 852.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -6247,17 +6265,19 @@ III. Adopción; y
 
 IV. Restitución internacional de menores.
 
-###### Artículo 853.
+(ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN,
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+P.O. 27 DE DICIEMBRE DE 2011)
+
+#### CAPÍTULO II · Disposiciones Comunes
+
+###### Artículo 853.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 Las solicitudes contendrán, en lo conducente, los requisitos que para la demanda establece el artículo 331 de este Código.
 
 ###### Artículo 854.
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -6266,8 +6286,6 @@ Los interesados deberán ofrecer desde la solicitud inicial las pruebas que sirv
 Radicada la solicitud el juez se pronunciará sobre la admisión de las pruebas ofrecidas y citará personalmente a la audiencia de juicio, la cual deberá celebrarse dentro de los diez días siguientes. La oportuna preparación de las pruebas correrá a cargo del solicitante.
 
 ###### Artículo 855.
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -6283,15 +6301,17 @@ En esta audiencia se aplicarán, en lo conducente, las disposiciones relativas a
 
 ###### Artículo 856.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 Concluida la etapa de alegatos, el juez emitirá la sentencia por escrito y expondrá brevemente su contenido. Excepcionalmente podrá emitirse dentro del plazo de cinco días.
 
-###### Artículo 857.
+(ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN,
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+P.O. 27 DE DICIEMBRE DE 2011)
+
+#### CAPÍTULO III · Divorcio por Mutuo Consentimiento
+
+###### Artículo 857.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -6300,8 +6320,6 @@ En la solicitud de divorcio por mutuo consentimiento los cónyuges deberán pres
 Si no se anexa el convenio y éste fuere necesario porque existan hijos menores o incapaces, no podrá citarse a la audiencia de juicio. El juez los requerirá para que lo exhiban en un término no mayor de tres días, de no hacerlo la solicitud se tendrá por no interpuesta.
 
 ###### Artículo 858.
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -6313,9 +6331,9 @@ El juez analizará el convenio y señalará a los cónyuges los puntos que no se
 
 (DEROGADO, P.O. 5 DE JULIO DE 2018)
 
-###### Artículo 860.
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+###### Artículo 860.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -6323,15 +6341,19 @@ La sentencia que decrete el divorcio por mutuo consentimiento será irrecurrible
 
 ###### Artículo 861.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 Ejecutoriada la sentencia de divorcio el tribunal mandará remitir copia de ella a la oficina del Registro Civil de su jurisdicción, a la del lugar en que el matrimonio se haya efectuado y a las de los lugares de nacimiento de los divorciados.
 
-###### Artículo 862.
+(ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN,
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+P.O. 27 DE DICIEMBRE DE 2011)
+
+#### CAPÍTULO IV · Enajenación y Transacción de Derechos Patrimoniales de Niños, Niñas, Adolescentes, Incapaces y Ausentes
+
+*N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.*
+
+###### Artículo 862.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -6347,15 +6369,11 @@ IV. Títulos valor de sociedades mercantiles y cualquier instrumento de inversi�
 
 ###### Artículo 863.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 Para decretar la venta de bienes se necesita que, al pedirse, se expresen el motivo de la enajenación y el objeto a que debe aplicarse la suma que se obtenga y, que se justifique la absoluta necesidad o la evidente utilidad de la enajenación.
 
 ###### Artículo 864.
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -6364,8 +6382,6 @@ Cuando la solicitud la realicen quienes ejercen la patria potestad, la autorizac
 Si fuere el tutor quien solicitare la venta, el procedimiento se sustanciará con la asistencia del curador, además del Ministerio Público.
 
 ###### Artículo 865.
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -6377,15 +6393,11 @@ La base de la primera almoneda, si es bien raíz, será el precio fijado por el 
 
 ###### Artículo 866.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 Respecto de las alhajas y muebles preciosos, el juez determinará si conviniere o no la subasta, atendiendo en todo a la utilidad que resulte al niño, niña, adolescente o incapaz; si se decreta, se hará por conducto del Monte de Piedad o institución análoga; de lo contrario, se procederá conforme al artículo 545 de este Código.
 
 ###### Artículo 867.
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -6395,15 +6407,11 @@ Si en la primera almoneda no hubiere postor, el juez convocará, a solicitud del
 
 ###### Artículo 868.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 Para la venta de títulos valor de sociedades mercantiles e instrumentos de inversión, se concederá la autorización sobre la base de que no se haga por menor valor del que se cotice en el mercado el día de la venta, y por conducto de corredor público, si no lo hay, de comerciante establecido y acreditado.
 
 ###### Artículo 869.
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -6411,15 +6419,11 @@ En tratándose de la solicitud promovida por el tutor, el precio de la venta se 
 
 ###### Artículo 870.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 El juez señalará un término prudente al tutor o a quien ejerza la patria potestad para que justifique la inversión del precio de la enajenación.
 
 ###### Artículo 871.
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -6427,23 +6431,23 @@ Para gravar los bienes inmuebles de los niños, niñas, adolescentes o incapaces
 
 ###### Artículo 872.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 Para recibir dinero prestado en nombre de los niños, niñas, adolescentes o incapaces, necesita el tutor la conformidad del curador y la autorización judicial.
 
 ###### Artículo 873.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 Lo dispuesto en los artículos que preceden se aplicará al gravamen y enajenación de los bienes de ausentes, así como a la transacción y arrendamiento por más de cinco años de bienes de ausentes, niños, niñas, adolescentes o incapaces.
 
-###### Artículo 874.
+(ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN,
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+P.O. 27 DE DICIEMBRE DE 2011)
+
+#### CAPÍTULO V · Adopción
+
+###### Artículo 874.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -6463,15 +6467,11 @@ En el auto de radicación el juez ordenará citar a la audiencia de juicio a qui
 
 A la audiencia podrá citarse a un representante de la Procuraduría Estatal de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato establecido para atender el tema de adopción.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE TRANSITORIO ARTÍCULO PRIMERO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *REFORMADO, P.O. 11 DE SEPTIEMBRE DE 2015*
 
 El juez citará a la audiencia al adolescente a adoptar si tuviere más de catorce años, para recabar su consentimiento. Los menores que aún no hayan cumplido catorce años serán escuchados conforme a los medios adecuados con su edad, desarrollo evolutivo, cognoscitivo y grado de madurez, a juicio del juez.
 
 ###### Artículo 875.
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -6481,19 +6481,15 @@ El juez hará saber a quienes ejercen la patria potestad o tutela sobre el niño
 
 ###### Artículo 876.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 Cumplidos los requisitos que se exigen en este Capítulo, el juez pronunciará la sentencia que corresponda. Ejecutoriada la resolución judicial que autorice la adopción se remitirá al Oficial del Registro Civil las (sic) constancia en los términos de los artículos 88, 458 y 464 del Código Civil para el Estado de Guanajuato según corresponda.
 
 ###### Artículo 877.
 
-(DEROGADO, P.O. 3 DE JULIO DE 2026)
+(DEROGADO, P.O. 03 DE JULIO DEL 2026)
 
 ###### Artículo 878.
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -6501,9 +6497,13 @@ Cuando el adoptante y el adoptado pidan que la adopción sea revocada, el juez l
 
 Si el adoptado fuere menor de edad, no se decretará la revocación sin recabar el consentimiento de quienes lo prestaron para la adopción y sin oír al Ministerio Público. Para acreditar cualquier hecho relativo a la conveniencia de la revocación, pueden rendirse toda clase de pruebas.
 
-###### Artículo 879.
+(ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN,
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+P.O. 27 DE DICIEMBRE DE 2011)
+
+#### CAPÍTULO VI · De la Restitución Internacional de Menores
+
+###### Artículo 879.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -6516,8 +6516,6 @@ Para los efectos de este procedimiento, se considera menor a toda persona que no
 Se considera que el traslado o retención de un menor es ilícito en los supuestos que señalen el Convenio o la Convención Internacional.
 
 ###### Artículo 880.
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -6543,15 +6541,11 @@ b) Certificación o declaración jurada expedida por una autoridad central o por
 
 ###### Artículo 881.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 Tratándose del procedimiento para hacer efectivos los derechos de visita y convivencia que se hubieren decretado en otro país signante del Convenio o la Convención Internacional de la materia, se aplicarán en lo conducente los requisitos señalados en el artículo anterior.
 
 ###### Artículo 882.
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -6559,15 +6553,13 @@ Si no se satisfacen los requisitos necesarios para dar trámite a la solicitud d
 
 ###### Artículo 883.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 En el procedimiento a que se refiere el presente Capítulo el juez podrá adoptar las medidas siguientes:
 
-I. Localizar al menor trasladado o retenido de manera ilícita; y
+I. I.- Localizar al menor trasladado o retenido de manera ilícita; y
 
-II. En caso de que exista riesgo de ocultación o traslado del menor por alguno de los padres, tutores o por terceras personas, podrá:
+II. II.- En caso de que exista riesgo de ocultación o traslado del menor por alguno de los padres, tutores o por terceras personas, podrá:
 
 a) Prohibir la salida del menor del territorio nacional, sin autorización judicial previa;
 
@@ -6579,8 +6571,6 @@ d) Cualquier otra tendiente a evitar el ocultamiento o cambio furtivo de domicil
 
 ###### Artículo 884.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 Admitida la solicitud se ordenará correr traslado en forma personal al sustractor, retenedor o la persona que ejerza materialmente la custodia del menor, para que en el término de tres días dé contestación por escrito, en la que ofrecerá en su caso las pruebas que estime pertinentes.
@@ -6591,8 +6581,6 @@ Asimismo, no se admitirán incidentes ni reconvenciones.
 
 ###### Artículo 885.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 Si en la contestación se ofrecieren pruebas, el juez se pronunciará sobre su admisión o desechamiento y citará a la audiencia única de conciliación y juicio, la que deberá celebrarse dentro de los diez días siguientes.
@@ -6602,8 +6590,6 @@ La preparación y desahogo de pruebas corre a cargo del oferente.
 Transcurrido el término concedido sin que haya sido contestada la solicitud, o contestada no ofreciere pruebas, el juez de igual forma citará a la audiencia referida en el primer párrafo de este artículo.
 
 ###### Artículo 886.
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -6619,8 +6605,6 @@ IV. Alegatos; y
 
 V. Sentencia.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE TRANSITORIO ARTÍCULO PRIMERO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *REFORMADO, P.O. 11 DE SEPTIEMBRE DE 2015*
 
 Los menores serán escuchados conforme a los medios adecuados con su edad, desarrollo evolutivo, cognoscitivo y grado de madurez. En la audiencia el juez deberá escuchar al menor con edad y grado de madurez suficiente para tener en cuenta su opinión.
@@ -6628,8 +6612,6 @@ Los menores serán escuchados conforme a los medios adecuados con su edad, desar
 La audiencia se celebrará con o sin la asistencia de los interesados. La ausencia del Ministerio Público, no implicará el diferimiento o suspensión de la misma.
 
 ###### Artículo 887.
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -6641,15 +6623,11 @@ Concluida la recepción de las pruebas, se pasará a la etapa de alegatos y sent
 
 ###### Artículo 888.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 En esta clase de procedimientos no habrá lugar a la condenación en costas procesales.
 
 ###### Artículo 889.
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -6659,15 +6637,23 @@ El trámite y la substanciación del recurso de apelación se sujetará a las di
 
 ###### Artículo 890.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 En caso de que se apele la sentencia, se notificará a la autoridad central para que a su vez lo haga del conocimiento del solicitante y de la autoridad central del país solicitante.
 
-###### Artículo 891.
+(ADICIONADO CON EL CAPÍTULO Y ARTÍCULOS QUE LO INTEGRAN,
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+P.O. 27 DE DICIEMBRE DE 2011)
+
+### TÍTULO CUARTO · DE LOS RECURSOS
+
+(ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN,
+
+P.O. 27 DE DICIEMBRE DE 2011)
+
+#### CAPÍTULO ÚNICO · Recursos
+
+###### Artículo 891.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -6675,15 +6661,11 @@ Las resoluciones que se emitan dentro de los juicios orales serán impugnables a
 
 ###### Artículo 892.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 Los decretos y autos pronunciados en las audiencias que no se contemplen como revocables o apelables en el presente Capítulo, serán irrecurribles.
 
 ###### Artículo 893.
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -6696,8 +6678,6 @@ II. La que declare o niegue tener por confesa a alguna de las partes.
 La revocación deberá plantearse oralmente expresando los agravios, dentro de la etapa de la audiencia en que se hubiere pronunciado la resolución recurrida. El juez dará vista a la contraria para que en el acto la desahogue y resolverá sin más trámite.
 
 ###### Artículo 894.
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
@@ -6713,8 +6693,6 @@ IV. La determinación que niegue alguna medida.
 
 ###### Artículo 895.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 La apelación debe interponerse ante el tribunal que haya pronunciado la resolución, dentro de los siguientes plazos:
@@ -6729,8 +6707,6 @@ Los agravios se formularán por escrito. En los supuestos de las fracciones I y 
 
 ###### Artículo 896.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 La denegada apelación debe interponerse dentro de los siguientes plazos:
@@ -6743,29 +6719,19 @@ Los agravios se formularán por escrito. En el supuesto de la fracción I se exp
 
 ###### Artículo 897.
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ARTÍCULO TERCERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2011*
 
 Sólo podrá decretarse la reposición del procedimiento con reenvío al juzgado de origen, por ausencia de algún presupuesto procesal esencial, o por una violación procesal, siempre que se haya expresado como agravio y que haya trascendido al resultado del fallo; o bien, cuando en suplencia de la queja de menores, se estime necesario el desahogo de medios probatorios.
 
 ## TRANSITORIOS
 
-**Artículo 1°.**
+Artículo 1°.- Este Código comenzará a regir el día primero de abril de 1934.
 
-Este Código comenzará a regir el día primero de abril de 1934.
+Artículo 2°.- Desde esa misma fecha quedan abrogadas todas las leyes anteriores sobre la materia, con las salvedades de los artículos siguientes.
 
-**Artículo 2°.**
+Artículo 3°.- Todos los negocios en tramitación ante los tribunales, al entrar en vigor este Código, continuarán rigiéndose por las leyes anteriores, con excepción de la caducidad, la que operará en todos ellos, debiendo comenzar a contarse los plazos respectivos al entrar en vigor este Ordenamiento.
 
-Desde esa misma fecha quedan abrogadas todas las leyes anteriores sobre la materia, con las salvedades de los artículos siguientes.
-
-**Artículo 3°.**
-
-Todos los negocios en tramitación ante los tribunales, al entrar en vigor este Código, continuarán rigiéndose por las leyes anteriores, con excepción de la caducidad, la que operará en todos ellos, debiendo comenzar a contarse los plazos respectivos al entrar en vigor este Ordenamiento.
-
-**Artículo 4°.**
-
-Las modificaciones de competencia que este Código establece no surtirán efectos en los negocios en trámite al entrar en vigor, sino que éstos se continuarán ante los tribunales que sean competentes conforme a las leyes anteriores.
+Artículo 4°.- Las modificaciones de competencia que este Código establece no surtirán efectos en los negocios en trámite al entrar en vigor, sino que éstos se continuarán ante los tribunales que sean competentes conforme a las leyes anteriores.
 
 Lo tendrá entendido el Ciudadano Gobernador Constitucional del Estado y dispondrá que se imprima, publique y circule para su debido cumplimiento. Dado en el Palacio del Poder Legislativo, en la ciudad de Guanajuato, a los 9 días del mes de enero de 1934. Ing. Manuel G. Aranda, D.P.- Jorge Lámbarri, D.S. Pascual Urtaza, D.S."
 
@@ -6779,27 +6745,19 @@ El Secretario Gral. del Gobierno,
 
 Lic. Ramón Santoyo.
 
-N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.
+EN. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.
 
 P.O. 19 DE JUNIO DE 1952.
 
-**Artículo PRIMERO.**
+ARTICULO PRIMERO.- Este decreto entrará en vigor treinta días después de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-Este decreto entrará en vigor treinta días después de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-**Artículo SEGUNDO.**
-
-Los juicios civiles en tramitación antes de la fecha a que se refiere el artículo que antecede, no quedarán afectos a la presente reforma.
+ARTICULO SEGUNDO.- Los juicios civiles en tramitación antes de la fecha a que se refiere el artículo que antecede, no quedarán afectos a la presente reforma.
 
 P.O. 4 DE DICIEMBRE DE 1958
 
-**Transitorio Primero.**
+Primero.- Los jueces de partido seguirán conociendo de los negocios que al entrar en vigor este decreto hayan sido de su competencia, si ya se hubiere admitido la demanda o promoción inicial o se hubiere hecho la consignación correspondiente y las sentencias que recaigan en los mismos serán apelables de conformidad con el artículo 243 del Código de Procedimientos Civiles y el 368, fracción I, del Código de Procedimientos Penales, antes de entrar en vigor la reforma.
 
-Los jueces de partido seguirán conociendo de los negocios que al entrar en vigor este decreto hayan sido de su competencia, si ya se hubiere admitido la demanda o promoción inicial o se hubiere hecho la consignación correspondiente y las sentencias que recaigan en los mismos serán apelables de conformidad con el artículo 243 del Código de Procedimientos Civiles y el 368, fracción I, del Código de Procedimientos Penales, antes de entrar en vigor la reforma.
-
-**Transitorio Segundo.**
-
-Este decreto entrará en vigor a partir de la fecha de su publicación en el Periódico Oficial del Estado.
+Segundo.- Este decreto entrará en vigor a partir de la fecha de su publicación en el Periódico Oficial del Estado.
 
 P.O. 23 DE AGOSTO DE 1959.
 
@@ -6807,321 +6765,205 @@ EL DECRETO DE REFORMAS CON ANTELACIÓN CITADO, NO SEÑALA DISPOSICIONES TRANSITO
 
 P.O. 16 DE JUNIO DE 1968.
 
-**Artículo 1o.**
+ARTICULO 1o.- La presente reforma entrará en vigor el día 1o. de junio del año en curso.
 
-La presente reforma entrará en vigor el día 1o. de junio del año en curso.
-
-**Artículo 2o.**
-
-La modificación de competencia que esta reformas (sic) establece al artículo 23, no surtirá efectos en los negocios ya iniciados al entrar en vigor, los que continuarán tramitándose conforme a la disposición anterior.
+ARTICULO 2o.- La modificación de competencia que esta reformas (sic) establece al artículo 23, no surtirá efectos en los negocios ya iniciados al entrar en vigor, los que continuarán tramitándose conforme a la disposición anterior.
 
 P.O. 8 DE JUNIO DE 1969.
 
-**Transitorio UNICO.**
-
-Este decreto surtirá efectos a los tres días siguientes al de su publicación en el Periódico Oficial del Gobierno del Estado.
+UNICO.- Este decreto surtirá efectos a los tres días siguientes al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 14 DE FEBRERO DE 1971.
 
-**Artículo UNICO.**
-
-Este decreto surtirá efectos tres días después del siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTICULO UNICO.- Este decreto surtirá efectos tres días después del siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 5 DE FEBRERO DE 1981.
 
-**Artículo PRIMERO.**
+ARTICULO PRIMERO.- De los asuntos en trámite seguirán conociendo los jueces ante los cuales se inició el juicio.
 
-De los asuntos en trámite seguirán conociendo los jueces ante los cuales se inició el juicio.
+ARTICULO SEGUNDO.- Cuando se modifique la competencia en razón de la cuantía seguirán conociendo de los asuntos en trámite los jueces ante los que se plantearon.
 
-**Artículo SEGUNDO.**
+ARTICULO TERCERO.- Este decreto entrará en vigor el día 15 de abril de 1981.
 
-Cuando se modifique la competencia en razón de la cuantía seguirán conociendo de los asuntos en trámite los jueces ante los que se plantearon.
+P.O. 7 DE ABRIL DE 1981
 
-**Artículo TERCERO.**
+ARTICULO PRIMERO.- Se deroga el Artículo Transitorio Segundo del Decreto número 158, de fecha 14 de enero 1981.
 
-Este decreto entrará en vigor el día 15 de abril de 1981.
+ARTICULO SEGUNDO.- Estas reformas entrarán en vigor el día 15 de abril de 1981.
 
-P.O. 7 DE ABRIL DE 1981.
+P.O. 4 DE NOVIEMBRE DE 1983
 
-**Artículo PRIMERO.**
+ARTICULO UNICO.- Este decreto entrará en vigor a los treinta días siguientes al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-Se deroga el Artículo Transitorio Segundo del Decreto número 158, de fecha 14 de enero 1981.
+P.O. 22 DE NOVIEMBRE DE 1983
 
-**Artículo SEGUNDO.**
+DECRETO NO. 79, QUE REFORMA EL ART. 233
 
-Estas reformas entrarán en vigor el día 15 de abril de 1981.
+ARTICULO UNICO.- Este Decreto entrará en vigor a los diez días siguientes al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-P.O. 4 DE NOVIEMBRE DE 1983.
+P.O. 22 DE NOVIEMBRE DE 1983
 
-**Artículo UNICO.**
+DECRETO NO. 82, QUE REFORMA Y ADICIONA DIVERSOS ARTS
 
-Este decreto entrará en vigor a los treinta días siguientes al de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTICULO UNICO.- Este decreto entrará en vigor el día primero de diciembre del año de 1983.
 
-P.O. 22 DE NOVIEMBRE DE 1983.
+P.O. 13 DE DICIEMBRE DE 1983
 
-DECRETO NO. 79, QUE REFORMA EL ART. 233.
+ARTICULO UNICO.- Este decreto entrará en vigor el día primero de enero del año de 1984.
 
-**Artículo UNICO.**
+P.O. 1 DE ENERO DE 1985
 
-Este Decreto entrará en vigor a los diez días siguientes al de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTICULO PRIMERO.- El presente decreto entrará en vigor treinta días, después al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-P.O. 22 DE NOVIEMBRE DE 1983.
+ARTICULO SEGUNDO.- Los recursos de apelación y los términos para su interposición que se encuentren pendientes de resolución y que estén corriendo al entrar en vigor este decreto, se regirán conforme a los plazos y las disposiciones de la Ley anterior.
 
-DECRETO NO. 82, QUE REFORMA Y ADICIONA DIVERSOS ARTS.
+P.O. 7 DE AGOSTO DE 1987
 
-**Artículo UNICO.**
+ARTICULO UNICO.- El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-Este decreto entrará en vigor el día primero de diciembre del año de 1983.
+P.O. 5 DE ENERO DE 1988
 
-P.O. 13 DE DICIEMBRE DE 1983.
+ARTICULO UNICO.- El presente decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-**Artículo UNICO.**
+P.O. 20 DE SEPTIEMBRE DE 1988
 
-Este decreto entrará en vigor el día primero de enero del año de 1984.
+ARTICULO UNICO.- El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-P.O. 1 DE ENERO DE 1985.
+P.O. 22 DE NOVIEMBRE DE 1988
 
-**Artículo PRIMERO.**
+ARTICULO UNICO.- El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente decreto entrará en vigor treinta días, después al de su publicación en el Periódico Oficial del Gobierno del Estado.
+P.O. 31 DE ENERO DE 1989
 
-**Artículo SEGUNDO.**
+ARTICULO UNICO.- El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-Los recursos de apelación y los términos para su interposición que se encuentren pendientes de resolución y que estén corriendo al entrar en vigor este decreto, se regirán conforme a los plazos y las disposiciones de la Ley anterior.
+P.O. 28 DE JULIO DE 1989
 
-P.O. 7 DE AGOSTO DE 1987.
+ARTICULO PRIMERO.- El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-**Artículo UNICO.**
+ARTICULO SEGUNDO.- Los Juicios Civiles que hayan sido abiertos a prueba antes de entrar en vigor el presente Decreto, en cuanto al ofrecimiento y desahogo de la prueba pericial se tramitarán conforme a las disposiciones vigentes al haber sido abiertos a prueba.
 
-El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+P.O. 19 DE DICIEMBRE DE 1989
 
-P.O. 5 DE ENERO DE 1988.
+ARTICULO UNICO.- El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-**Artículo UNICO.**
+P.O. 29 DE MARZO DE 1991
 
-El presente decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTICULO UNICO.- El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-P.O. 20 DE SEPTIEMBRE DE 1988.
+P.O. 23 DE AGOSTO DE 1991
 
-**Artículo UNICO.**
+ARTICULO UNICO.- El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+P.O. 7 DE AGOSTO DE 1992
 
-P.O. 22 DE NOVIEMBRE DE 1988.
+ARTICULO UNICO.- El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-**Artículo UNICO.**
+P.O. 28 DE JUNIO DE 1996
 
-El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTICULO UNICO.- El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-P.O. 31 DE ENERO DE 1989.
+P.O. 30 DE JULIO DE 1996
 
-**Artículo UNICO.**
+ARTICULO PRIMERO.- El presente Decreto entrará en vigor a los sesenta días siguientes al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-P.O. 28 DE JULIO DE 1989.
-
-**Artículo PRIMERO.**
-
-El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-**Artículo SEGUNDO.**
-
-Los Juicios Civiles que hayan sido abiertos a prueba antes de entrar en vigor el presente Decreto, en cuanto al ofrecimiento y desahogo de la prueba pericial se tramitarán conforme a las disposiciones vigentes al haber sido abiertos a prueba.
-
-P.O. 19 DE DICIEMBRE DE 1989.
-
-**Artículo UNICO.**
-
-El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-P.O. 29 DE MARZO DE 1991.
-
-**Artículo UNICO.**
-
-El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-P.O. 23 DE AGOSTO DE 1991.
-
-**Artículo UNICO.**
-
-El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-P.O. 7 DE AGOSTO DE 1992.
-
-**Artículo UNICO.**
-
-El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-P.O. 28 DE JUNIO DE 1996.
-
-**Artículo UNICO.**
-
-El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-P.O. 30 DE JULIO DE 1996.
-
-**Artículo PRIMERO.**
-
-El presente Decreto entrará en vigor a los sesenta días siguientes al de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-**Artículo SEGUNDO.**
-
-Las personas que hayan realizado el procedimiento de adopción, podrán optar por la adopción plena en los términos del presente Decreto, siempre y cuando le soliciten al Juez competente el cambio de situación jurídica para que éste, sin más trámite, haga la declaratoria correspondiente.
+ARTICULO SEGUNDO.- Las personas que hayan realizado el procedimiento de adopción, podrán optar por la adopción plena en los términos del presente Decreto, siempre y cuando le soliciten al Juez competente el cambio de situación jurídica para que éste, sin más trámite, haga la declaratoria correspondiente.
 
 Para los efectos del artículo 458, en la declaratoria el Juez ordenará al Oficial del Registro Civil, la cancelación de las actas de nacimiento y adopción, así como para que levante el acta de nacimiento correspondiente.
 
-**Artículo TERCERO.**
+ARTICULO TERCERO.- En los procedimientos de adopción en trámite, a la entrada en vigor del presente Decreto, los adoptantes podrán optar por la adopción plena, bastando para ello, la promoción correspondiente ante el Juez de la causa.
 
-En los procedimientos de adopción en trámite, a la entrada en vigor del presente Decreto, los adoptantes podrán optar por la adopción plena, bastando para ello, la promoción correspondiente ante el Juez de la causa.
+ARTICULO CUARTO.- El Sistema Estatal para el Desarrollo Integral de la Familia, se coordinará con los ayuntamientos de la entidad, a efecto de que la Procuraduría en Materia de Asistencia Social, tenga la intervención que le señala este Decreto en los procedimientos de adopción.
 
-**Artículo CUARTO.**
+P.O. 19 DE NOVIEMBRE DE 1996
 
-El Sistema Estatal para el Desarrollo Integral de la Familia, se coordinará con los ayuntamientos de la entidad, a efecto de que la Procuraduría en Materia de Asistencia Social, tenga la intervención que le señala este Decreto en los procedimientos de adopción.
+ARTICULO PRIMERO.- El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado, excepto en lo que se refiere a la modificación y adición al artículo 25 de la Ley Orgánica del Poder Judicial del Estado, que entrará en vigor cuando se instale el Juzgado de primera instancia de Comonfort.
 
-P.O. 19 DE NOVIEMBRE DE 1996.
-
-**Artículo PRIMERO.**
-
-El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado, excepto en lo que se refiere a la modificación y adición al artículo 25 de la Ley Orgánica del Poder Judicial del Estado, que entrará en vigor cuando se instale el Juzgado de primera instancia de Comonfort.
-
-**Artículo SEGUNDO.**
-
-La función de actuario se seguirá desempeñando por el secretario o empleado del tribunal que el Juez decida aún cuando no reúna los requisitos del artículo 38-B que se adiciona a la Ley Orgánica del Poder Judicial, en tanto el pleno del Supremo Tribunal de Justicia acuerde los nombramientos de actuarios de conformidad con dicho dispositivo.
+ARTICULO SEGUNDO.- La función de actuario se seguirá desempeñando por el secretario o empleado del tribunal que el Juez decida aún cuando no reúna los requisitos del artículo 38-B que se adiciona a la Ley Orgánica del Poder Judicial, en tanto el pleno del Supremo Tribunal de Justicia acuerde los nombramientos de actuarios de conformidad con dicho dispositivo.
 
 *REFORMADO, P.O. 11 DE FEBRERO DE 1997*
 
-**Artículo TERCERO.**
+ARTICULO TERCERO.- Conforme a las previsiones presupuestales para el ejercicio fiscal de 1997, contenidas en el presupuesto general de egresos del gobierno del Estado, el organo competente del poder judicial implementara las acciones necesarias para que al 31 de diciembre de 1997, se de pleno cumplimiento a las disposiciones contenidas en el presente decreto.
 
-Conforme a las previsiones presupuestales para el ejercicio fiscal de 1997, contenidas en el presupuesto general de egresos del gobierno del Estado, el organo competente del poder judicial implementara las acciones necesarias para que al 31 de diciembre de 1997, se de pleno cumplimiento a las disposiciones contenidas en el presente decreto.
+ARTICULO CUARTO.- Una vez que se instale el Juzgado mixto de primera instancia de nueva creación, los juzgados civil y penal de primera instancia de San Miguel de Allende le remitirán los expedientes de su competencia por territorio.
 
-**Artículo CUARTO.**
+P.O. 11 DE FEBRERO DE 1997
 
-Una vez que se instale el Juzgado mixto de primera instancia de nueva creación, los juzgados civil y penal de primera instancia de San Miguel de Allende le remitirán los expedientes de su competencia por territorio.
+ARTICULO ÚNICO.- EL PRESENTE DECRETO ENTRARA EN VIGOR AL CUARTO DÍA SIGUIENTE AL DE SU PUBLICACIÓN EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO.
 
-P.O. 11 DE FEBRERO DE 1997.
+P.O. 1 DE ABRIL DE 1997
 
-**Artículo ÚNICO.**
-
-EL PRESENTE DECRETO ENTRARA EN VIGOR AL CUARTO DÍA SIGUIENTE AL DE SU PUBLICACIÓN EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO.
-
-P.O. 1 DE ABRIL DE 1997.
-
-**Artículo PRIMERO.**
-
-El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTICULO PRIMERO.- El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 *REFORMADO, P.O. 17 DE JUNIO DE 1997*
 
-**Artículo SEGUNDO.**
+ARTICULO SEGUNDO.- Para los efectos de los artículos 23 del Código de Procedimientos Civiles y 295 y 351 del Código de Procedimientos Penales reformados, los asuntos que se encuentren en trámite al momento de entrada en vigor del presente Decreto, continuarán substanciándose ante el Juzgado que esté conociendo de los mismos.
 
-Para los efectos de los artículos 23 del Código de Procedimientos Civiles y 295 y 351 del Código de Procedimientos Penales reformados, los asuntos que se encuentren en trámite al momento de entrada en vigor del presente Decreto, continuarán substanciándose ante el Juzgado que esté conociendo de los mismos.
+P.O. 17 DE JUNIO DE 1997
 
-P.O. 17 DE JUNIO DE 1997.
+ARTICULO UNICO.- El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-**Artículo UNICO.**
+P.O. 4 DE JULIO DE 1997
 
-El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTICULO UNICO.- El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-P.O. 4 DE JULIO DE 1997.
+P.O. 1 DE JUNIO DE 1999
 
-**Artículo UNICO.**
+ARTICULO PRIMERO.- El presente decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTICULO SEGUNDO.- Para los efectos de los artículos reformados, los asuntos que se encuentren en trámite al momento de entrada en vigor del presente decreto, continuarán substanciándose ante el tribunal que esté conociendo de los mismos.
 
-P.O. 1 DE JUNIO DE 1999.
+P.O. 24 DE DICIEMBRE DE 1999
 
-**Artículo PRIMERO.**
+Artículo Unico.- El presente Decreto entrará en vigor el Primero de Marzo del año 2000, previa su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+P.O. 19 DE NOVIEMBRE DE 2002
 
-**Artículo SEGUNDO.**
+Artículo Primero.- El presente decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-Para los efectos de los artículos reformados, los asuntos que se encuentren en trámite al momento de entrada en vigor del presente decreto, continuarán substanciándose ante el tribunal que esté conociendo de los mismos.
+Artículo Segundo.- Las reformas y adiciones del presente decreto solo serán aplicables respecto de las hipotecas que se contraten posteriormente a la entrada en vigor del mismo.
 
-P.O. 24 DE DICIEMBRE DE 1999.
+Artículo Tercero.- Los juicios actualmente en trámite que tengan por objeto el pago o prelación de créditos garantizados con hipoteca continuarán tramitándose en la vía en que hayan sido admitidos.
 
-**Artículo Unico.**
+P.O. 13 DE AGOSTO DE 2004
 
-El presente Decreto entrará en vigor el Primero de Marzo del año 2000, previa su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Primero.- Este decreto entrará en vigor el 1º de noviembre del año 2004, una vez publicado en el Periódico Oficial del Gobierno del Estado.
 
-P.O. 19 DE NOVIEMBRE DE 2002.
+Artículo Segundo.- Los asuntos, negocios y juicios que se hayan iniciado antes de la fecha de la entrada en vigor del presente decreto, continuarán substanciándose conforme a las disposiciones anteriores hasta su total conclusión.
 
-**Artículo Primero.**
+P.O. 3 DE DICIEMBRE DE 2004
 
-El presente decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Único.- El presente Decreto entrará en vigor al cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-**Artículo Segundo.**
+P.O. 13 DE JUNIO DE 2008
 
-Las reformas y adiciones del presente decreto solo serán aplicables respecto de las hipotecas que se contraten posteriormente a la entrada en vigor del mismo.
+Artículo Primero. El presente decreto entrará en vigor al cuarto día siguiente a la fecha de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
-**Artículo Tercero.**
+Artículo Segundo. Los juicios de adopción que estén en trámite, se continuarán substanciando conforme a las reglas vigentes al momento de su promoción.
 
-Los juicios actualmente en trámite que tengan por objeto el pago o prelación de créditos garantizados con hipoteca continuarán tramitándose en la vía en que hayan sido admitidos.
+P.O. 20 DE MARZO DE 2009
 
-P.O. 13 DE AGOSTO DE 2004.
+Artículo Primero. El presente decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-**Artículo Primero.**
+Artículo Segundo. Las reformas y adiciones relativas al Código de Procedimientos Civiles para el Estado de Guanajuato, sobre el juicio sumario de pago o aseguramiento de alimentos, sólo serán aplicables a los nuevos procedimientos que se inicien a partir de la entrada en vigor del presente decreto.
 
-Este decreto entrará en vigor el 1º de noviembre del año 2004, una vez publicado en el Periódico Oficial del Gobierno del Estado.
+Artículo Tercero. Los juicios actualmente en trámite que tengan por objeto el pago o aseguramiento de alimentos continuarán tramitándose en la vía en que hayan sido admitidos.
 
-**Artículo Segundo.**
+P.O. 4 DE SEPTIEMBRE DE 2009
 
-Los asuntos, negocios y juicios que se hayan iniciado antes de la fecha de la entrada en vigor del presente decreto, continuarán substanciándose conforme a las disposiciones anteriores hasta su total conclusión.
+Artículo Único. El presente Decreto entrará en vigor al cuarto día de su publicación en el Periódico Oficial para el Estado de Guanajuato.
 
-P.O. 3 DE DICIEMBRE DE 2004.
+P.O. 27 DE DICIEMBRE DE 2011
 
-**Artículo Único.**
+Artículo Primero. El presente Decreto iniciará su vigencia previa su publicación en el Periódico Oficial del Gobierno del Estado, en la forma y fecha dispuestas en los artículos transitorios siguientes.
 
-El presente Decreto entrará en vigor al cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-P.O. 13 DE JUNIO DE 2008.
-
-**Artículo Primero.**
-
-El presente decreto entrará en vigor al cuarto día siguiente a la fecha de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
-
-**Artículo Segundo.**
-
-Los juicios de adopción que estén en trámite, se continuarán substanciando conforme a las reglas vigentes al momento de su promoción.
-
-P.O. 20 DE MARZO DE 2009.
-
-**Artículo Primero.**
-
-El presente decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-**Artículo Segundo.**
-
-Las reformas y adiciones relativas al Código de Procedimientos Civiles para el Estado de Guanajuato, sobre el juicio sumario de pago o aseguramiento de alimentos, sólo serán aplicables a los nuevos procedimientos que se inicien a partir de la entrada en vigor del presente decreto.
-
-**Artículo Tercero.**
-
-Los juicios actualmente en trámite que tengan por objeto el pago o aseguramiento de alimentos continuarán tramitándose en la vía en que hayan sido admitidos.
-
-P.O. 4 DE SEPTIEMBRE DE 2009.
-
-**Artículo Único.**
-
-El presente Decreto entrará en vigor al cuarto día de su publicación en el Periódico Oficial para el Estado de Guanajuato.
-
-P.O. 27 DE DICIEMBRE DE 2011.
-
-**Artículo Primero.**
-
-El presente Decreto iniciará su vigencia previa su publicación en el Periódico Oficial del Gobierno del Estado, en la forma y fecha dispuestas en los artículos transitorios siguientes.
-
-**Artículo Segundo.**
-
-La reforma a los artículos 62, 66, 107. 122, 224, 248, 268, 275, 307, 314, 315 y 318-A del Código de Procedimientos Civiles para el Estado de Guanajuato, y la del segundo párrafo del artículo 5 de la Ley sobre Uso de Medios Electrónicos y Firma Electrónica para el Estado de Guanajuato y sus Municipios, entrarán en vigor de manera progresiva por partidos judiciales:
+Articulo Segundo. La reforma a los artículos 62, 66, 107. 122, 224, 248, 268, 275, 307, 314, 315 y 318-A del Código de Procedimientos Civiles para el Estado de Guanajuato, y la del segundo párrafo del artículo 5 de la Ley sobre Uso de Medios Electrónicos y Firma Electrónica para el Estado de Guanajuato y sus Municipios, entrarán en vigor de manera progresiva por partidos judiciales:
 
 I. El 1 de agosto de 2012 en Celaya, Cortazar, Dolores Hidalgo Cuna de la Independencia Nacional, Guanajuato, Irapuato, León, Salamanca, San Francisco del Rincón, San Miguel de Allende y Silao.
 
 II. El 1 de enero de 2013 en el resto de los partidos judiciales establecidos por el Consejo del Poder Judicial.
 
-**Artículo Tercero.**
-
-La incorporación en el sistema procesal civil de los juicios orales en materia familiar a que se refiere el Libro Sexto que se adiciona al Código de Procedimientos Civiles, será progresiva, por partidos judiciales:
+Artículo Tercero. La incorporación en el sistema procesal civil de los juicios orales en materia familiar a que se refiere el Libro Sexto que se adiciona al Código de Procedimientos Civiles, será progresiva, por partidos judiciales:
 
 I. El 1 de agosto de 2012 en Guanajuato.
 
@@ -7133,89 +6975,61 @@ IV. El 1 de marzo de 2014 en el resto del Estado de acuerdo a la distribución q
 
 En las fechas y partidos judiciales referidos, quedarán derogados los preceptos que se determinan en el Artículo Primero del presente Decreto.
 
-**Artículo Cuarto.**
+Artículo Cuarto. Los juicios de divorcio por mutuo consentimiento; guarda y custodia de menores y ejercicio de la patria potestad; enajenación de bienes de menores e incapacitados y transacción acerca de sus derechos; adopción; y del pago o aseguramiento de alimentos; que se encuentren actualmente en trámite, continuarán substanciándose conforme a las reglas con las que hayan sido admitidos.
 
-Los juicios de divorcio por mutuo consentimiento; guarda y custodia de menores y ejercicio de la patria potestad; enajenación de bienes de menores e incapacitados y transacción acerca de sus derechos; adopción; y del pago o aseguramiento de alimentos; que se encuentren actualmente en trámite, continuarán substanciándose conforme a las reglas con las que hayan sido admitidos.
+Artículo Quinto. Las reformas y adiciones sobre los juicios orales sólo serán aplicables a los nuevos procedimientos que se inicien a partir de su entrada en vigor.
 
-**Artículo Quinto.**
+Artículo Sexto. Los centros de convivencia a que se refiere la Sección Segunda del Capítulo VII del Título Primero del Libro Sexto del presente Código, estarán en funcionamiento a la entrada en vigor las presentes reformas y adiciones, conforme a su disponibilidad presupuestaria.
 
-Las reformas y adiciones sobre los juicios orales sólo serán aplicables a los nuevos procedimientos que se inicien a partir de su entrada en vigor.
+P.O. 11 DE SEPTIEMBRE DE 2012
 
-**Artículo Sexto.**
+Artículo Primero. El presente Decreto entrará en vigencia el uno de enero de 2013, previa su publicación en el Periódico Oficial del Gobierno del Estado.
 
-Los centros de convivencia a que se refiere la Sección Segunda del Capítulo VII del Título Primero del Libro Sexto del presente Código, estarán en funcionamiento a la entrada en vigor las presentes reformas y adiciones, conforme a su disponibilidad presupuestaria.
+Artículo Segundo. El titular del Poder Ejecutivo del Estado preverá en la iniciativa de la Ley del Presupuesto General de Egresos del Estado de Guanajuato para los ejercicios fiscales del 2013 y los subsecuentes, la disponibilidad presupuestaria para dar cumplimiento a las disposiciones del presente Decreto.
 
-P.O. 11 DE SEPTIEMBRE DE 2012.
-
-**Artículo Primero.**
-
-El presente Decreto entrará en vigencia el uno de enero de 2013, previa su publicación en el Periódico Oficial del Gobierno del Estado.
-
-**Artículo Segundo.**
-
-El titular del Poder Ejecutivo del Estado preverá en la iniciativa de la Ley del Presupuesto General de Egresos del Estado de Guanajuato para los ejercicios fiscales del 2013 y los subsecuentes, la disponibilidad presupuestaria para dar cumplimiento a las disposiciones del presente Decreto.
-
-P.O. 17 DE MAYO DE 2013.
+P.O. 17 DE MAYO DE 2013
 
 DECRETO NÚMERO 70, POR EL QUE SE REFORMAN LOS ARTÍCULOS 785, 789, 791, 792, 812, 813 Y 842 DEL CÓDIGO DE PROCEDIMIENTOS CIVILES PARA EL ESTADO DE GUANAJUATO.
 
-**Artículo Único.**
+Artículo Único. El presente Decreto entrará en vigor al cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente Decreto entrará en vigor al cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-P.O. 17 DE MAYO DE 2013.
+P.O. 17 DE MAYO DE 2013
 
 DECRETO NÚMERO 72, POR EL SE ADICIONAN LOS PÁRRAFOS SEGUNDO Y TERCERO AL ARTÍCULO 770, EL ARTÍCULO 847-A DEL CÓDIGO DE PROCEDIMIENTOS CIVILES PARA EL ESTADO DE GUANAJUATO.
 
-**Artículo Único.**
+Artículo Único. El presente Decreto entrará en vigencia al cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente Decreto entrará en vigencia al cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-P.O. 11 DE SEPTIEMBRE DE 2015.
+P.O. 11 DE SEPTIEMBRE DE 2015
 
 Inicio de vigencia
 
-**Artículo Primero.**
-
-El presente Decreto entrará en vigencia el 1 de enero de 2016.
+Artículo Primero. El presente Decreto entrará en vigencia el 1 de enero de 2016.
 
 (F. DE E., P.O. 2 DE OCTUBRE DE 2015)
 
 Abrogación
 
-**Artículo Segundo.**
-
-Se abroga la Ley para la Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato, contenida en el Decreto Legislativo número 91, publicado en el Periódico Oficial del Gobierno del Estado número 185, segunda parte, de fecha 19 de noviembre de 2010.
+Artículo Segundo. Se abroga la Ley para la Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato, contenida en el Decreto Legislativo número 91, publicado en el Periódico Oficial del Gobierno del Estado número 185, segunda parte, de fecha 19 de noviembre de 2010.
 
 Plazos para ajustar reglamentos y decretos
 
-**Artículo Tercero.**
-
-El Ejecutivo del Estado deberá realizar los ajustes a los reglamentos y decretos que se opongan a la presente Ley y armonizará las disposiciones normativas para el cumplimiento de su objeto y finalidades en un plazo de ciento ochenta días contados a partir de que ésta inicie su vigencia.
+Artículo Tercero. El Ejecutivo del Estado deberá realizar los ajustes a los reglamentos y decretos que se opongan a la presente Ley y armonizará las disposiciones normativas para el cumplimiento de su objeto y finalidades en un plazo de ciento ochenta días contados a partir de que ésta inicie su vigencia.
 
 Plazo para establecer un área especializada
 
-**Artículo Cuarto.**
-
-La Procuraduría de los Derechos Humanos del Estado de Guanajuato deberá realizar los ajustes presupuestales, a fin de establecer un área especializada para la protección efectiva, observancia, promoción, estudio y divulgación de los derechos de niñas, niños y adolescentes, en los términos del presente Decreto en un plazo de ciento ochenta días contados a partir de que ésta inicie su vigencia.
+Artículo Cuarto. La Procuraduría de los Derechos Humanos del Estado de Guanajuato deberá realizar los ajustes presupuestales, a fin de establecer un área especializada para la protección efectiva, observancia, promoción, estudio y divulgación de los derechos de niñas, niños y adolescentes, en los términos del presente Decreto en un plazo de ciento ochenta días contados a partir de que ésta inicie su vigencia.
 
 Término para adecuar la normatividad estatal
 
-**Artículo Quinto.**
-
-El Ejecutivo del Estado expedirá el reglamento de la presente Ley en un término de ciento ochenta días, contados a partir del inicio de la vigencia del presente decreto.
+Artículo Quinto. El Ejecutivo del Estado expedirá el reglamento de la presente Ley en un término de ciento ochenta días, contados a partir del inicio de la vigencia del presente decreto.
 
 Término para adecuar la normatividad municipal
 
-**Artículo Sexto.**
-
-Los ayuntamientos deberán adecuar sus reglamentos a las disposiciones de la presente Ley, a más tardar ciento ochenta días después de su entrada en vigencia.
+Artículo Sexto. Los ayuntamientos deberán adecuar sus reglamentos a las disposiciones de la presente Ley, a más tardar ciento ochenta días después de su entrada en vigencia.
 
 Constitución de la Procuraduría Estatal de Protección
 
-**Artículo Séptimo.**
-
-El Ejecutivo del Estado en un plazo no mayor a sesenta días a partir de la entrada en vigencia de ésta Ley, deberá adecuar la estructura orgánica para el funcionamiento de la Procuraduría Estatal de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato, a partir de la estructura de la Procuraduría en Materia de Asistencia Social.
+Artículo Séptimo. El Ejecutivo del Estado en un plazo no mayor a sesenta días a partir de la entrada en vigencia de ésta Ley, deberá adecuar la estructura orgánica para el funcionamiento de la Procuraduría Estatal de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato, a partir de la estructura de la Procuraduría en Materia de Asistencia Social.
 
 Cualquier referencia a la Procuraduría en Materia de Asistencia Social, contenida en otra disposición jurídica, se entenderá realizada a la Procuraduría Estatal de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato.
 
@@ -7225,128 +7039,90 @@ Los derechos y obligaciones derivados de las relaciones laborales del personal a
 
 Adecuaciones de los Centros de Asistencia Social
 
-**Artículo Octavo.**
-
-Las organizaciones de asistencia social que realicen cualquiera (sic) actividades propias de los Centros de Asistencia Social a los que hace referencia ésta Ley, y que se encuentren operando con antelación a la entrada en vigor del presente Decreto contarán con un plazo de ciento ochenta días contados a partir del inicio de la vigencia del presente Decreto para realizar las adecuaciones conducentes en términos de la normatividad aplicable.
+Artículo Octavo. Las organizaciones de asistencia social que realicen cualquiera (sic) actividades propias de los Centros de Asistencia Social a los que hace referencia ésta Ley, y que se encuentren operando con antelación a la entrada en vigor del presente Decreto contarán con un plazo de ciento ochenta días contados a partir del inicio de la vigencia del presente Decreto para realizar las adecuaciones conducentes en términos de la normatividad aplicable.
 
 (F. DE E., P.O. 25 DE SEPTIEMBRE DE 2015)
 
 Designación de representantes de la sociedad civil ante el Sistema
 
-**Artículo Noveno.**
+Artículo Noveno. Por única ocasión el Gobernador del Estado designará en forma directa a los representantes de la sociedad civil ante el Sistema Estatal de Protección de los Derechos de Niñas, Niños y Adolescentes previstos en la fracción XIII del artículo 91.
 
-Por única ocasión el Gobernador del Estado designará en forma directa a los representantes de la sociedad civil ante el Sistema Estatal de Protección de los Derechos de Niñas, Niños y Adolescentes previstos en la fracción XIII del artículo 91.
-
-P.O. 1 DE JULIO DE 2016.
+P.O. 1 DE JULIO DE 2016
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 97, EXPEDIDO POR LA SEXAGÉSIMA TERCERA LEGISLATURA CONSTITUCIONAL DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE ADICIONA UN SEGUNDO PÁRRAFO AL ARTÍCULO 366, RECORRIÉNDOSE EL ACTUAL PÁRRAFO SEGUNDO COMO TERCERO, DEL CÓDIGO DE PROCEDIMIENTOS CIVILES PARA EL ESTADO DE GUANAJUATO”.]*
 
-**Artículo Único.**
+Artículo Único. El presente Decreto entrará en vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
-El presente Decreto entrará en vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
-
-P.O. 1 DE JULIO DE 2016.
+P.O. 1 DE JULIO DE 2016
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 104, EXPEDIDO POR LA SEXAGÉSIMA TERCERA LEGISLATURA CONSTITUCIONAL DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE REFORMAN DIVERSOS ORDENAMIENTOS, PARA ARMONIZAR LAS REFERENCIAS QUE SE CONTIENEN EN LOS MISMOS AL SALARIO MÍNIMO, Y QUEDAR COMO UNIDAD DE MEDIDA Y ACTUALIZACIÓN”.]*
 
-**Artículo Único.**
+Artículo Único. El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-P.O. 14 DE JULIO DE 2017.
+P.O. 14 DE JULIO DE 2017
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 203, DE LA SEXAGÉSIMA TERCERA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL, SE DEROGA EL SEGUNDO PÁRRAFO DEL ARTÍCULO 704-C DEL CÓDIGO DE PROCEDIMIENTOS CIVILES PARA EL ESTADO DE GUANAJUATO."]*
 
-**Artículo Único.**
+Artículo Único. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial de (sic) Gobierno del Estado de Guanajuato.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial de (sic) Gobierno del Estado de Guanajuato.
-
-P.O. 5 DE JULIO DE 2018.
+P.O. 5 DE JULIO DE 2018
 
 *[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 317, EXPEDIDO POR LA SEXAGÉSIMA TERCERA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE REFORMAN Y DEROGAN DIVERSOS ARTÍCULOS DEL CÓDIGO CIVIL ESTADO PARA EL ESTADO DE GUANAJUATO; Y EL CÓDIGO DE PROCEDIMIENTOS CIVILES PARA EL ESTADO DE GUANAJUATO."]*
 
-**Artículo Primero.**
+Artículo Primero. El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
-El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Segundo. Los cónyuges menores de edad, que posterior a la entrada en vigor del presente Decreto, pretendan el divorcio por mutuo consentimiento se les aplicará el artículo 859 vigente en la época en la que contrajeron matrimonio.
 
-**Artículo Segundo.**
+Artículo Tercero. A los menores de edad actualmente emancipados por razón del matrimonio, les seguirán aplicando las normas vigentes antes de la entrada en vigor del presente Decreto.
 
-Los cónyuges menores de edad, que posterior a la entrada en vigor del presente Decreto, pretendan el divorcio por mutuo consentimiento se les aplicará el artículo 859 vigente en la época en la que contrajeron matrimonio.
-
-**Artículo Tercero.**
-
-A los menores de edad actualmente emancipados por razón del matrimonio, les seguirán aplicando las normas vigentes antes de la entrada en vigor del presente Decreto.
-
-P.O. 1 DE AGOSTO DE 2019.
+P.O. 1 DE AGOSTO DE 2019
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 90, EXPEDIDO POR LA SEXAGÉSIMA CUARTA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE REFORMAN, ADICIONAN Y DEROGAN DISPOSICIONES DE DIVERSAS LEYES, PARA EL FORTALECIMIENTO DE LAS INSTITUCIONES ESPECIALIZADAS EN LA PROTECCIÓN Y RESTITUCIÓN DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES EN EL ESTADO DE GUANAJUATO”.]*
 
 Inicio de vigencia
 
-**Artículo Primero.**
-
-El presente Decreto entrará en vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Primero. El presente Decreto entrará en vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 Adecuación orgánica de estructuras para la conformación de la Procuraduría
 
-**Artículo Segundo.**
-
-El Ejecutivo del Estado en un plazo no mayor a ciento ochenta días a partir de la entrada en vigencia del presente Decreto, deberá adecuar la estructura orgánica para el funcionamiento de la Procuraduría de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato, como organismo público descentralizado, conforme a la estructura de la Procuraduría de Protección adscrita a la estructura orgánica del Sistema para el Desarrollo Integral de la Familia del Estado de Guanajuato.
+Artículo Segundo. El Ejecutivo del Estado en un plazo no mayor a ciento ochenta días a partir de la entrada en vigencia del presente Decreto, deberá adecuar la estructura orgánica para el funcionamiento de la Procuraduría de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato, como organismo público descentralizado, conforme a la estructura de la Procuraduría de Protección adscrita a la estructura orgánica del Sistema para el Desarrollo Integral de la Familia del Estado de Guanajuato.
 
 Los derechos y obligaciones derivadas de las relaciones laborales del personal actualmente adscrito a la unidad administrativa del Sistema para el Desarrollo Integral de la Familia del Estado de Guanajuato, identificada como Procuraduría Estatal de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato, estarán a cargo del organismo público descentralizado de la administración pública estatal denominado como Procuraduría Estatal de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato.
 
 Adecuaciones a reglamentos y decretos
 
-**Artículo Tercero.**
-
-El Ejecutivo del Estado en un plazo no mayor a ciento ochenta días contados a partir de la entrada en vigencia de este decreto deberá realizar las modificaciones a los reglamentos y decretos que se opongan a la presente Ley y armonizará las disposiciones normativas para el cumplimiento de su objeto y finalidades en un plazo de ciento ochenta días contados a partir de su vigencia.
+Artículo Tercero. El Ejecutivo del Estado en un plazo no mayor a ciento ochenta días contados a partir de la entrada en vigencia de este decreto deberá realizar las modificaciones a los reglamentos y decretos que se opongan a la presente Ley y armonizará las disposiciones normativas para el cumplimiento de su objeto y finalidades en un plazo de ciento ochenta días contados a partir de su vigencia.
 
 Instalación del Consejo Directivo de la Procuraduría Estatal de Protección
 
-**Artículo Cuarto.**
-
-El Consejo Directivo del organismo público descentralizado de la Administración Pública Estatal denominado Procuraduría Estatal de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato que se constituye mediante el presente Decreto, deberá instalarse dentro de los noventa días siguientes a que esté constituida ésta.
+Artículo Cuarto. El Consejo Directivo del organismo público descentralizado de la Administración Pública Estatal denominado Procuraduría Estatal de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato que se constituye mediante el presente Decreto, deberá instalarse dentro de los noventa días siguientes a que esté constituida ésta.
 
 Designación del titular de la Procuraduría Estatal de Protección
 
-**Artículo Quinto.**
-
-El Gobernador del Estado designará al titular de la Procuraduría Estatal de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato, dentro de los treinta días siguientes a la conformación de ésta, en los términos del Artículo Segundo Transitorio.
+Artículo Quinto. El Gobernador del Estado designará al titular de la Procuraduría Estatal de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato, dentro de los treinta días siguientes a la conformación de ésta, en los términos del Artículo Segundo Transitorio.
 
 Instalación del Consejo Consultivo del Sistema para la Atención de las Familias Guanajuatenses
 
-**Artículo Sexto.**
-
-La integración e instalación del Consejo Consultivo del organismo público descentralizado denominado Sistema para el Desarrollo Integral de la Familia del Estado de Guanajuato, deberá efectuarse dentro de los noventa días siguientes a la entrada en vigor del presente Decreto, en los términos de lo dispuesto en el artículo 23 de la Ley sobre el Sistema Estatal de Asistencia Social que se reforma mediante el presente Decreto.
+Artículo Sexto. La integración e instalación del Consejo Consultivo del organismo público descentralizado denominado Sistema para el Desarrollo Integral de la Familia del Estado de Guanajuato, deberá efectuarse dentro de los noventa días siguientes a la entrada en vigor del presente Decreto, en los términos de lo dispuesto en el artículo 23 de la Ley sobre el Sistema Estatal de Asistencia Social que se reforma mediante el presente Decreto.
 
 Asignación de recursos a la Procuraduría Estatal de Protección
 
-**Artículo Séptimo.**
-
-La Secretaría de Finanzas y Administración definirá y aplicará los procedimientos y mecanismos necesarios para la adecuada asignación de recursos a (sic) Procuraduría Estatal de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato.
+Artículo Séptimo. La Secretaría de Finanzas y Administración definirá y aplicará los procedimientos y mecanismos necesarios para la adecuada asignación de recursos a (sic) Procuraduría Estatal de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato.
 
 Los recursos presupuestales de la unidad administrativa del Sistema para el Desarrollo Integral de la Familia del Estado de Guanajuato, denominada Procuraduría Estatal de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato se reasignarán al organismo público descentralizado de la administración pública estatal denominada como Procuraduría Estatal de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato.
 
 Asuntos en trámite
 
-**Artículo Octavo.**
-
-Los asuntos y la documentación vigente o en trámite ante los Centros Multidisciplinarios para la Atención Integral de la Violencia previstos en la Ley para Prevenir, Atender y Erradicar la Violencia en el Estado de Guanajuato, se turnarán según corresponda a su competencia, a los institutos municipales para las mujeres, a la Procuraduría Estatal de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato, por conducto de las procuradurías auxiliares, o al Sistema para el Desarrollo Integral de la Familia del Estado de Guanajuato, según corresponda a la naturaleza y estado en que se encuentren los asuntos relativos, para su seguimiento y conclusión.
+Artículo Octavo. Los asuntos y la documentación vigente o en trámite ante los Centros Multidisciplinarios para la Atención Integral de la Violencia previstos en la Ley para Prevenir, Atender y Erradicar la Violencia en el Estado de Guanajuato, se turnarán según corresponda a su competencia, a los institutos municipales para las mujeres, a la Procuraduría Estatal de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato, por conducto de las procuradurías auxiliares, o al Sistema para el Desarrollo Integral de la Familia del Estado de Guanajuato, según corresponda a la naturaleza y estado en que se encuentren los asuntos relativos, para su seguimiento y conclusión.
 
 Procesos de entrega recepción
 
-**Artículo Noveno.**
-
-El Sistema para el Desarrollo Integral de la Familia del Estado de Guanajuato transferirá al organismo público descentralizado de la administración pública estatal denominado Procuraduría Estatal de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato y a la Secretaría de Gobierno, respectivamente y desde el ámbito de las competencias que les correspondan conforme al presente Decreto, los asuntos jurídicos, administrativos, mobiliario, vehículos, instrumentos, aparatos, maquinaria, archivos y en general, el equipo de las unidades administrativas que el Sistema para el Desarrollo Integral de la Familia del Estado de Guanajuato haya venido destinando para la atención de las funciones que desempeñaba la unidad administrativa de dicho organismo denominada Procuraduría Estatal de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato y de la unidad administrativa de dicho organismo denominada Secretaría Ejecutiva del Sistema de Protección de los Derechos de Niñas, Niños y Adolescentes del Estado de Guanajuato hasta antes de la entrada en vigencia del presente Decreto, a través de la entrega-recepción respectiva.
+Artículo Noveno. El Sistema para el Desarrollo Integral de la Familia del Estado de Guanajuato transferirá al organismo público descentralizado de la administración pública estatal denominado Procuraduría Estatal de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato y a la Secretaría de Gobierno, respectivamente y desde el ámbito de las competencias que les correspondan conforme al presente Decreto, los asuntos jurídicos, administrativos, mobiliario, vehículos, instrumentos, aparatos, maquinaria, archivos y en general, el equipo de las unidades administrativas que el Sistema para el Desarrollo Integral de la Familia del Estado de Guanajuato haya venido destinando para la atención de las funciones que desempeñaba la unidad administrativa de dicho organismo denominada Procuraduría Estatal de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato y de la unidad administrativa de dicho organismo denominada Secretaría Ejecutiva del Sistema de Protección de los Derechos de Niñas, Niños y Adolescentes del Estado de Guanajuato hasta antes de la entrada en vigencia del presente Decreto, a través de la entrega-recepción respectiva.
 
 El Comité Interno de entrega-recepción, para cada unidad administrativa, deberá quedar conformado dentro de los cuarenta y cinco días siguientes a la entrada en vigencia del presente Decreto, en el que participarán las unidades administrativas competentes del Sistema para el Desarrollo Integral de la Familia del Estado de Guanajuato, el órgano interno de control de éste, la unidad administrativa Procuraduría Estatal de Protección de Niñas, Niños y Adolescentes del Estado de Guanajuato, la Secretaría de Gobierno y su órgano interno de control, la Secretaría de Finanzas, Inversión y Administración y de la Secretaría de la Transparencia y Rendición de Cuentas.
 
-P.O. 3 DE JULIO DE 2026.
+P.O. 03 DE JULIO DE 2026
 
-*[N. DE E. TRANSITORIO DEL "DECRETO LEGISLATIVO NÚMERO 198 QUE EMITE LA SEXAGÉSIMA SEXTA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, POR EL QUE SE DEROGA EL ARTÍCULO 877 DEL CÓDIGO DE PROCEDIMIENTOS CIVILES PARA EL ESTADO DE GUANAJUATO".]*
+Inicio de Vigencia
 
-Inicio de vigencia
-
-**Artículo Único.**
-
-El presente Decreto entrará en vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Único.- El presente Decreto entrará en vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.

@@ -7,18 +7,20 @@ jurisdiction: Guanajuato
 published: '1917-10-18'
 last_reform: '2026-11-06'
 articles: 148
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=5327&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
+source: https://congreso-gto.s3.amazonaws.com/uploads/reforma/word/3744/CPELYSG_REF_06Nov2026.doc
+publisher: H. Congreso del Estado de Guanajuato
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Constitución Política del Estado Libre y Soberano de Guanajuato
 
-### Título PRIMERO · DE LOS DERECHOS HUMANOS Y SUS GARANTÍAS
+### TÍTULO PRIMERO · DE LOS DERECHOS HUMANOS Y SUS GARANTÍAS
 
-#### Capítulo PRIMERO · DERECHOS CIVILES, POLÍTICOS, ECONÓMICOS, SOCIALES Y CULTURALES
+#### CAPÍTULO PRIMERO · DERECHOS CIVILES, POLÍTICOS, ECONÓMICOS, SOCIALES Y CULTURALES
+
+*REFORMADA SU DENOMINACIÓN, P.O. 17 DE MAYO DE 2013*
 
 ###### Artículo 1.
 
@@ -50,91 +52,91 @@ Esta Constitución reconoce y protege la participación de las mujeres en el des
 
 Toda persona tiene derecho a vivir una vida libre de violencias, el Estado tiene deberes reforzados de protección con las mujeres, adolescentes, niñas y niños.
 
-*ADICIONADO, P.O. 19 DE MAYO DE 2025*
+*RECORRIDO EN SU ORDEN, ANTES PÁRRAFO SÉPTIMO, P.O. 24 DE NOVIEMBRE DE 2025*
 
 Esta Constitución reconoce a los pueblos y comunidades indígenas y afromexicanas como parte de la composición pluricultural y multiétnica del estado.
 
-*ADICIONADO, P.O. 19 DE MAYO DE 2025*
+*RECORRIDO EN SU ORDEN, ANTES PÁRRAFO OCTAVO, P.O. 24 DE NOVIEMBRE DE 2025*
 
 Esta Constitución reconoce el derecho de las mujeres indígenas y afromexicanas a participar de manera efectiva y en condiciones de igualdad sustantiva en los procesos de desarrollo integral de sus pueblos y comunidades; en la toma de decisiones de carácter público; en la promoción y respeto de sus derechos de acceso a la educación, a la salud, a la propiedad y a la posesión de la tierra y demás derechos humanos.
 
-*REFORMADO, P.O. 19 DE MAYO DE 2025*
+*RECORRIDO EN SU ORDEN, ANTES PÁRRAFO NOVENO, P.O. 24 DE NOVIEMBRE DE 2025*
 
 Son pueblos indígenas, aquellas colectividades con una continuidad histórica de las sociedades precoloniales establecidas en el territorio nacional; conservan, desarrollan y transmiten sus instituciones sociales, normativas, económicas, culturales y políticas, o parte de ellas.
 
-*REFORMADO, P.O. 19 DE MAYO DE 2025*
+*RECORRIDO EN SU ORDEN, ANTES PÁRRAFO DÉCIMO, P.O. 24 DE NOVIEMBRE DE 2025*
 
-Son comunidades integrantes de un pueblo indígena, aquellas que forman una unidad social, económica y cultural, asentadas en el estado y que reconocen autoridades propias de acuerdo con sus sistemas normativos.
+Son comunidades integrantes de un pueblo indígena, las que formen una unidad social, económica y cultural, asentadas en el estado y que reconocen autoridades propias de acuerdo con sus sistemas normativos.
 
-*ADICIONADO, P.O. 19 DE MAYO DE 2025*
+*RECORRIDO EN SU ORDEN, ANTES PÁRRAFO DÉCIMO PRIMERO, P.O. 24 DE NOVIEMBRE DE 2025*
 
-Los pueblos y comunidades afromexicanas se integran por descendientes de personas originarias de poblaciones del continente africano trasladadas, asentados en el estado desde la época colonial, con formas propias de organización social, económica, política y cultural, y que afirman su existencia como colectividades culturalmente diferenciadas.
+Los pueblos y comunidades afromexicanas se integran por descendientes de personas originarias de poblaciones del continente africano trasladados, asentados en el estado desde la época colonial, con formas propias de organización social, económica, política y cultural, y que afirma su existencia como colectividades culturalmente diferenciadas.
 
-*REFORMADO, P.O. 19 DE MAYO DE 2025*
+*RECORRIDO EN SU ORDEN, ANTES PÁRRAFO DÉCIMO SEGUNDO, P.O. 24 DE NOVIEMBRE DE 2025*
 
-Esta Constitución reconoce y garantiza el derecho de los pueblos y las comunidades indígenas a la libre determinación y autonomía, en los términos y condiciones que determine la Ley de la materia; así como de los pueblos y comunidades afromexicanas cualquiera que sea su autodeterminación, tomando en cuenta los principios generales del artículo 2o, Apartado A, fracciones I, III, IV, VI, VII, VIII, IX, XI, XII y XIII de la Constitución Federal y criterios etnolingüísticos físicos, de asentamientos físicos y de autoadscripción.
+Esta Constitución reconoce y garantiza el derecho de los pueblos y las comunidades indígenas a la libre determinación y autonomía, en los términos y condiciones que determine la Ley de la materia; así como de los pueblos y comunidades afromexicanas cualquiera que sea su autodeterminación, tomando en cuenta los principios generales del artículo 2o, Apartado A, fracciones I, III, IV, VI, VII, VIII, IX, XI, XII y XIII de la Constitución Federal y criterios etnolingüísticos físicos, de asentamientos físicos y autoadscripción.
 
-*ADICIONADO, P.O. 19 DE MAYO DE 2025*
+*RECORRIDO EN SU ORDEN, ANTES PÁRRAFO DÉCIMO TERCERO, P.O. 24 DE NOVIEMBRE DE 2025*
 
-Se reconoce a los pueblos y comunidades indígenas y afromexicanas como sujetos de derecho público con personalidad jurídica y patrimonio propio.
+Se reconoce a Los pueblos y comunidades indígenas y afromexicanas como sujetos de derecho público con personalidad jurídica y patrimonio propio.
 
-*REFORMADO, P.O. 4 DE AGOSTO DE 2026*
+*PÁRRAFO REFORMADO, P.O. 04 DE AGOSTO DE 2026*
 
 La ley protegerá la organización y desarrollo de la familia, dentro de la cual tendrá preferencia la atención de niñas, niños y adolescentes, personas adultas mayores, personas con discapacidad y mujeres gestantes. Tratándose de personas en contexto de movilidad humana, el Estado garantizará la preservación de la unidad familiar en los términos que señalen las leyes de la materia.
 
-*ADICIONADO, P.O. 13 DE JULIO DE 2020*
+*RECORRIDO EN SU ORDEN, ANTES PÁRRAFO DÉCIMO QUINTO, P.O. 24 DE NOVIEMBRE DE 2025*
 
 Las niñas, los niños y adolescentes tienen derecho a la satisfacción de sus necesidades de alimentación, salud, educación y sano esparcimiento para su desarrollo integral. En todas las decisiones y actuaciones el Estado velará y cumplirá con el principio del interés superior de la niñez, garantizando de manera plena sus derechos. Este principio deberá guiar el diseño, ejecución, seguimiento y evaluación de las políticas públicas dirigidas a la niñez. Los poderes del Estado y organismos autónomos generarán espacios para consultar las ideas y opiniones de niñas, niños y adolescentes cuando emprendan acciones que les involucren.
 
-*ADICIONADO, P.O. 24 DE AGOSTO DE 2020*
+*RECORRIDO EN SU ORDEN, ANTES PÁRRAFO DÉCIMO SEXTO, P.O. 24 DE NOVIEMBRE DE 2025*
 
 Toda persona tiene derecho al honor, a la intimidad y a la propia imagen en los términos dispuestos por la ley.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 20 DE DICIEMBRE DE 2013*
+*RECORRIDO EN SU ORDEN, ANTES PÁRRAFO DÉCIMO SÉPTIMO, P.O. 24 DE NOVIEMBRE DE 2025*
 
 Toda persona tiene derecho a un medio ambiente sano para su desarrollo y bienestar. El Estado garantizará el respeto a este derecho. El daño y deterioro ambiental generará responsabilidad para quien lo provoque en términos de lo dispuesto por la ley.
 
-*ADICIONADO, P.O. 16 DE FEBRERO DE 2026*
+*ADICIONADO, P.O. 16 DE FEBRERO DEL 2026*
 
 Queda prohibido el maltrato a los animales. El Estado y los municipios deben garantizar la protección, el trato adecuado, la conservación y el cuidado de los animales, en los términos que señalen las leyes correspondientes.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 20 DE DICIEMBRE DE 2013*
+*RECORRIDO EN SU ORDEN, ANTES PÁRRAFO DÉCIMO NOVENO, P.O. 16 DE FEBRERO DEL 2026*
 
 Toda persona tiene derecho al acceso, disposición y saneamiento de agua para consumo personal y doméstico en forma suficiente, salubre, aceptable y asequible. El Estado garantizará este derecho y la ley definirá las bases, apoyos y modalidades para el acceso y uso equitativo y sustentable de los recursos hídricos, estableciendo la participación del Gobierno del Estado y de los municipios, así como la de la ciudadanía para la consecución de dichos fines, priorizando la cultura del agua.
 
-*ADICIONADO, P.O. 20 DE NOVIEMBRE DE 2015*
+*RECORRIDO EN SU ORDEN, ANTES PÁRRAFO VIGÉSIMO, P.O. 16 DE FEBRERO DEL 2026*
 
 Toda persona tiene derecho a disfrutar de vivienda digna y decorosa. La Ley establecerá los instrumentos y apoyos necesarios a fin de alcanzar tal objetivo.
 
-*ADICIONADO, P.O. 20 DE ABRIL DE 2023*
+*RECORRIDO EN SU ORDEN, ANTES PÁRRAFO VIGÉSIMO PRIMERO, P.O. 16 DE FEBRERO DE 2026*
 
 Toda persona tiene derecho a la movilidad en condiciones de seguridad vial, accesibilidad, eficiencia, sostenibilidad, calidad, inclusión e igualdad.
 
-*ADICIONADO, P.O. 2 DE JUNIO DE 2023*
+*RECORRIDO EN SU ORDEN, ANTES PÁRRAFO VIGÉSIMO SEGUNDO, P.O. 16 DE FEBRERO DE 2026*
 
 Toda persona tiene derecho a disfrutar del acceso al internet.
 
-*REFORMADO, P.O. 19 DE MAYO DE 2025*
+*RECORRIDO EN SU ORDEN, ANTES PÁRRAFO VIGÉSIMO TERCERO, P.O. 16 DE FEBRERO DE 2026*
 
 Toda persona tiene derecho a una alimentación nutritiva, suficiente y de calidad con pertinencia cultural. El Estado lo garantizará.
 
-*ADICIONADO, P.O. 15 DE AGOSTO DE 2025*
+*RECORRIDO EN SU ORDEN, ANTES PÁRRAFO VIGÉSIMO CUARTO, P.O. 16 DE FERERO DE 2026*
 
 El Estado garantizará la entrega de apoyos sociales a las mujeres y una pensión no contributiva a las personas con discapacidad permanente menores de sesenta y cinco años, en los términos que fijen las leyes.
 
-*ADICIONADO, P.O. 24 DE NOVIEMBRE DE 2025*
+*RECORRIDO EN SU ORDEN, ANTES PÁRRAFO VIGÉSIMO QUINTO, P.O. 16 DE FERERO DE 2026*
 
 El Estado y los municipios garantizarán la protección y ejercicio de la actividad periodística.
 
-*ADICIONADO, P.O. 24 DE NOVIEMBRE DE 2025*
+*RECORRIDO EN SU ORDEN, ANTES PÁRRAFO VIGÉSIMO SEXTO, P.O. 16 DE FERERO DE 2026*
 
 Toda persona que realice labores de búsqueda de personas desaparecidas tendrá la calidad de persona defensora de derechos humanos.
 
-*ADICIONADO, P.O. 24 DE NOVIEMBRE DE 2025*
+*RECORRIDO EN SU ORDEN, ANTES PÁRRAFO VIGÉSIMO SÉPTIMO, P.O. 16 DE FEBRERO DE 2026*
 
 Toda persona tiene derecho a ser buscada, el Estado garantizará las acciones de búsqueda, localización e identificación en los términos establecidos por las leyes y protocolos en la materia.
 
-*ADICIONADO, P.O. 11 DE DICIEMBRE DE 2025*
+*RECORRIDO EN SU ORDEN, ANTES PÁRRAFO VIGÉSIMO OCTAVO, P.O. 16 DE FEBRERO DE 2026*
 
 El Estado garantizará el derecho a la ciudad.
 
@@ -142,7 +144,7 @@ El Estado garantizará el derecho a la ciudad.
 
 *REFORMADO, P.O. 17 DE FEBRERO DE 1984*
 
-El Poder Público únicamente puede lo que la Ley le concede y el gobernado todo lo que ésta no le prohibe.
+El Poder Público únicamente puede lo que la Ley le concede y el gobernado todo lo que ésta no le prohíbe.
 
 *ADICIONADO, P.O. 1 DE AGOSTO DE 2014*
 
@@ -290,7 +292,9 @@ Ningún inculpado podrá ser retenido por el Ministerio Público por más de cua
 
 En toda orden de cateo, que sólo la autoridad judicial podrá expedir, a solicitud del Ministerio Público, se expresará el lugar que ha de inspeccionarse, la persona o personas que hayan de aprehenderse y los objetos que se buscan, a lo que únicamente debe limitarse la diligencia, levantándose al concluirla, un acta circunstanciada, en presencia de dos testigos propuestos por el ocupante del lugar cateado o en su ausencia o negativa, por la autoridad que practique la diligencia.
 
-Las comunicaciones privadas son inviolables. La ley sancionará penalmente cualquier acto que atente contra la libertad y privacidad de las mismas, excepto cuando sean aportadas de forma voluntaria por alguno de los particulares que participen en ellas. El juez valorará el alcance de éstas, siempre y cuando contengan información relacionada con la comisión de un delito. En ningún caso se admitirán comunicaciones que violen el deber de confidencialidad que establezca la ley.
+Las comunicaciones privadas son inviolables. La ley sancionará penalmente cualquier acto que atente contra la libertad y privacidad de las mismas, excepto cuando sean aportadas de forma voluntaria por alguno de los particulares que participen en ellas.
+
+El juez valorará el alcance de éstas, siempre y cuando contengan información relacionada con la comisión de un delito. En ningún caso se admitirán comunicaciones que violen el deber de confidencialidad que establezca la ley.
 
 *REFORMADO, P.O. 14 DE JULIO DE 2017*
 
@@ -442,9 +446,9 @@ V. Será juzgado en audiencia pública por un juez o tribunal. La publicidad só
 
 VI. Le serán facilitados todos los datos que solicite para su defensa y que consten en el proceso.
 
-El inculpado y su defensor tendrán acceso a los registros de la investigación cuando el primero se encuentre detenido y cuando pretenda recibírsele declaración o entrevistarlo. Asimismo, antes de su primera comparecencia ante juez podrán consultar dichos registros, con la oportunidad debida para preparar la defensa. A partir de este momento no podrán mantenerse en reserva las actuaciones de la investigación, salvo los casos excepcionales expresamente señalados en la ley cuando ello sea imprescindible para salvaguardar el éxito de la investigación y siempre que sean oportunamente revelados para no afectar el derecho de defensa;
+El inculpado y su defensor tendrán acceso a los registros de la investigación cuando el primero se encuentre detenido y cuando pretenda recibírsele declaración o entrevistarlo. Asimismo, antes de su primera comparecencia ante juez podrán consultar dichos registros, con la oportunidad debida para preparar la defensa. A partir de este momento no podrán mantenerse en reserva las actuaciones de la investigación; salvo los casos excepcionales expresamente señalados en la ley cuando ello sea imprescindible para salvaguardar el éxito de la investigación y siempre que sean oportunamente revelados para no afectar el derecho de defensa;
 
-*REFORMADA, P.O. 15 DE AGOSTO DE 2025*
+*REFORMADO, P.O. 15 DE AGOSTO DE 2025*
 
 VII. Será juzgado antes de cuatro meses si se tratare de delitos cuya pena máxima no exceda de dos años de prisión, y antes de un año si la pena excediere de ese tiempo salvo que solicite mayor plazo para su defensa. En caso de no cumplirse el plazo señalado y no se haya dictado sentencia, dentro de la etapa de juicio, el órgano jurisdiccional que conozca del asunto deberá dar aviso inmediato al Tribunal de Disciplina Judicial del Estado y justificar las razones de su demora;
 
@@ -470,13 +474,13 @@ El ejercicio de la acción penal ante los tribunales corresponde al Ministerio P
 
 El Ministerio Público podrá considerar criterios de oportunidad para el ejercicio de la acción penal, en los supuestos y condiciones que fije la ley.
 
-*REFORMADO, P.O. 24 DE NOVIEMBRE DE 2025*
+*REFORMADO, P.O. 24 DE NOVIEMBRE DEL 2025*
 
 La seguridad pública es una función a cargo del Estado y los municipios, cuyos fines son salvaguardar la vida, las libertades, la integridad y el patrimonio de las personas; garantizar los deberes reforzados de protección del Estado con las mujeres, adolescentes, niñas y niños de conformidad con la Constitución Federal; así como contribuir a la generación y preservación del orden público y la paz social. Comprende la prevención, investigación y persecución de los delitos, así como la sanción de las infracciones administrativas, en los términos de la ley, en las respectivas competencias que esta Constitución señala. La actuación de las instituciones de seguridad pública se regirá por los principios de legalidad, objetividad, eficiencia, profesionalismo, honradez, perspectiva de género y respeto a los derechos humanos reconocidos en la Constitución Política de los Estados Unidos Mexicanos, los Tratados Internacionales ratificados por los Estados Unidos Mexicanos y esta Constitución.
 
 Las instituciones de seguridad pública serán de carácter civil, disciplinado y profesional. El Ministerio Público y las instituciones policiales del Estado y de los municipios deberán coordinarse entre sí y con las instituciones policiales federales para cumplir los objetivos de la seguridad pública y conformarán el Sistema Estatal de Seguridad Pública, que estará sujeto a las bases mínimas establecidas en el artículo 21 de la Constitución Política de los Estados Unidos Mexicanos.
 
-*ADICIONADO, P.O. 2 DE JUNIO DE 2023*
+*PÁRRAFO ADICIONADO, P.O. 02 DE JUNIO DEL 2023*
 
 La formación y el desempeño de los integrantes de las instituciones policiales se regirán por una doctrina policial fundada en el servicio a la sociedad, la disciplina, el respeto a los derechos humanos, al imperio de la ley, al mando superior y en lo conducente a la perspectiva de género.
 
@@ -492,7 +496,7 @@ Quedan prohibidas las penas de muerte, de mutilación, de infamia, la marca, los
 
 No se considerará confiscación la aplicación de bienes de una persona cuando sea decretada para el pago de multas o impuestos, ni cuando la decrete una autoridad judicial para el pago de responsabilidad civil derivada de la comisión de un delito. Tampoco se considerará confiscación el decomiso que ordene la autoridad judicial de los bienes en caso de enriquecimiento ilícito en los términos del artículo 124 fracción I de esta Constitución, la aplicación a favor del Estado de bienes asegurados que causen abandono en los términos de las disposiciones aplicables, ni la de aquellos bienes cuyo dominio se declare extinto en sentencia.
 
-*DEROGADO CUARTO PÁRRAFO, P.O. 20 DE ABRIL DE 2023*
+*PÁRRAFO CUARTO, DEROGADO, P.O. 20 DE ABRIL DEL 2023.*
 
 ###### Artículo 13.
 
@@ -512,9 +516,11 @@ El internamiento se utilizará sólo como medida extrema y por el tiempo más br
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 6 DE DICIEMBRE DE 2013*
 
+(SIC)…
+
 *REFORMADO, P.O. 6 DE DICIEMBRE DE 2013*
 
-A. El Estado organizará un Sistema de Planeación Democrática del Desarrollo de la Entidad, mediante la participación de los Sectores Público, Privado y Social.
+A. El Estado, organizará un Sistema de Planeación Democrática del Desarrollo de la Entidad, mediante la participación de los Sectores Público, Privado y Social.
 
 *REFORMADO, P.O. 6 DE DICIEMBRE DE 2013*
 
@@ -530,7 +536,7 @@ El Estado velará por la estabilidad de las finanzas públicas para coadyuvar a 
 
 B. La manifestación de las ideas no será objeto de ninguna inquisición judicial o administrativa, sino en el caso de que ataque a la moral, la vida privada, los derechos de tercero, provoque algún delito, o perturbe el orden público; el derecho de réplica será ejercido en los términos dispuestos por la ley. Los derechos a la información pública y protección de datos personales serán garantizados por el Estado.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 15 DE AGOSTO DE 2025*
+*REFORMADO, P.O. 15 DE AGOSTO DEL 2025*
 
 Para el ejercicio del derecho de acceso a la información, los Poderes, organismos autónomos y ayuntamientos, en el ámbito de sus respectivas competencias, se regirán por lo dispuesto en las siguientes fracciones:
 
@@ -540,7 +546,7 @@ I. Toda la información pública en posesión de los poderes ejecutivo, legislat
 
 *REFORMADA, P.O. 15 DE AGOSTO DE 2025*
 
-II. La información que se refiere a la vida privada y los datos personales será protegida en los términos y con las excepciones que fije la ley. Para tal efecto, los sujetos obligados contarán con las facultades suficientes para su atención.
+II. La información que se refiere a la vida privada y los datos personales será protegida en los términos y con las excepciones que fije la ley. Para tal efecto, los sujetos obligados contarán con las facultades suficientes para su atención;
 
 III. Toda persona, sin necesidad de acreditar interés alguno o justificar su utilización, tendrá acceso gratuito a la información pública, a sus datos personales o a la rectificación, cancelación y oposición de éstos;
 
@@ -570,17 +576,19 @@ La ley establecerá el procedimiento para la reserva o confidencialidad de la in
 
 IX. Los órganos encargados del control interno de los poderes Ejecutivo, Legislativo y Judicial, fideicomisos y fondos públicos y órganos con autonomía constitucional, tendrán el carácter de autoridades garantes u órganos internos de control y vigilancia los que serán responsables de garantizar el derecho de acceso a la información pública y de protección de datos personales en posesión de los sujetos obligados, conforme a los principios, bases generales y procedimientos establecidos por el artículo 6o. de la Constitución Política de los Estados Unidos Mexicanos, esta Constitución, y las leyes general y locales de la materia.
 
-BASE PRIMERA. (DEROGADA, P.O. 15 DE AGOSTO DE 2025)
+BASE PRIMERA. DEROGADA, P.O. 15 DE AGOSTO DE 2025
 
-BASE SEGUNDA. (DEROGADA, P.O. 15 DE AGOSTO DE 2025)
+BASE SEGUNDA. DEROGADA, P.O. 15 DE AGOSTO DE 2025
 
-BASE TERCERA. (DEROGADA, P.O. 15 DE AGOSTO DE 2025)
+BASE TERCERA. DEROGADA, P.O. 15 DE AGOSTO DE 2025.
 
-BASE CUARTA. (DEROGADA, P.O. 15 DE AGOSTO DE 2025)
+BASE CUARTA. DEROGADA, P.O. 15 DE AGOSTO DE 2025.
 
-BASE QUINTA. (DEROGADA, P.O. 15 DE AGOSTO DE 2025)
+BASE QUINTA. DEROGADA, P.O. 15 DE AGOSTO DE 2025.
 
-#### Capítulo SEGUNDO · DE LAS GARANTIAS POLITICAS
+#### CAPITULO SEGUNDO · DE LAS GARANTIAS POLITICAS
+
+*REFORMADO, P.O. 17 DE FEBRERO DE 1984*
 
 ###### Artículo 15.
 
@@ -634,9 +642,13 @@ Las autoridades electorales solamente podrán intervenir en los asuntos internos
 
 La violación a estas disposiciones por los partidos o cualquier otra persona física o moral será sancionada conforme a la Ley.
 
-### Título SEGUNDO · DE LA POBLACION DEL ESTADO
+### TITULO SEGUNDO · DE LA POBLACION DEL ESTADO
 
-#### Capítulo PRIMERO · DE LOS HABITANTES
+*REFORMADO, P.O. 17 DE FEBRERO DE 1984*
+
+#### CAPITULO PRIMERO · DE LOS HABITANTES
+
+*REFORMADO, P.O. 17 DE FEBRERO DE 1984*
 
 ###### Artículo 18.
 
@@ -660,7 +672,9 @@ III. Hacer que sus hijos o pupilos menores concurran a las escuelas públicas o 
 
 IV. Las demás que dispongan las Leyes.
 
-#### Capítulo SEGUNDO · DE LOS GUANAJUATENSES
+#### CAPITULO SEGUNDO · DE LOS GUANAJUATENSES
+
+*REFORMADO, P.O. 17 DE FEBRERO DE 1984*
 
 ###### Artículo 20.
 
@@ -676,7 +690,9 @@ Son guanajuatenses por nacimiento los nacidos dentro del territorio del Estado, 
 
 La vecindad no se pierde por ausencia en el desempeño de un cargo público de elección popular, o de comisión pública encomendada por el Estado de Guanajuato.
 
-#### Capítulo TERCERO · DE LOS CIUDADANOS GUANAJUATENSES
+#### CAPITULO TERCERO · DE LOS CIUDADANOS GUANAJUATENSES
+
+*REFORMADO, P.O. 17 DE FEBRERO DE 1984*
 
 ###### Artículo 22.
 
@@ -780,7 +796,7 @@ VII. Por tener sentencia firme por la comisión intencional de delitos contra la
 
 VIII. Por estar declarada como persona deudora alimentaria morosa.
 
-*ADICIONADO, P.O. 21 DE AGOSTO DE 2023*
+*PÁRRAFO ADICIONADO, P.O. 21 DE AGOSTO DE 2023*
 
 En los supuestos de las fracciones VII y VIII, la persona no podrá ser registrada como candidata para cualquier cargo de elección popular, ni ser nombrada para empleo, cargo o comisión en el servicio público.
 
@@ -802,9 +818,13 @@ III. Por la extinción de la pena de suspensión.
 
 La ciudadanía guanajuatense se pierde al perderse también la nacionalidad mexicana, o por sentencia ejecutoria que imponga esa pena.
 
-### Título TERCERO · DE LA SOBERANIA Y FORMA DE GOBIERNO
+### TITULO TERCERO · DE LA SOBERANIA Y FORMA DE GOBIERNO
 
-#### Capítulo PRIMERO · DE LA SOBERANIA DEL ESTADO
+*REFORMADO, P.O. 17 DE FEBRERO DE 1984*
+
+#### CAPITULO PRIMERO · DE LA SOBERANIA DEL ESTADO
+
+*REFORMADO, P.O. 17 DE FEBRERO DE 1984*
 
 ###### Artículo 28.
 
@@ -824,7 +844,7 @@ El Estado de Guanajuato está constituído por la reunión de sus habitantes y p
 
 Todo Poder Público dimana del pueblo y se instituye para su beneficio.
 
-*REFORMADO, P.O. 30 DE SEPTIEMBRE DE 2022*
+*PARRAFO REFORMADO, P.O. 3O DE SEPTIEMBRE DE 2022*
 
 Esta Constitución reconoce al menos al referéndum, el plebiscito, la iniciativa popular y la revocación de mandato como formas de participación ciudadana.
 
@@ -836,19 +856,23 @@ El organismo público electoral local a que se refiere el artículo 31 de esta C
 
 Los actos y resoluciones que emita el organismo público electoral local en materia de participación ciudadana podrán ser impugnados en los términos que disponga la Ley de la materia.
 
-*ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2022*
+*PARRAFO ADICIONADO, P.O. 3O DE SEPTIEMBRE DE 2022*
 
 Tratándose de la revocación de mandato, se establecerá un sistema de medios de impugnación en los términos que señale la ley.
 
-*ADICIONADO CON SUS APARTADOS, P.O. 30 DE SEPTIEMBRE DE 2022*
+*PARRAFO ADICIONADO, P.O. 3O DE SEPTIEMBRE DE 2022*
 
 El procedimiento de revocación de mandato del Gobernador del Estado, se llevará a cabo conforme a lo siguiente:
+
+*APARTADO ADICIONADO, P.O. 3O DE SEPTIEMBRE DE 2022*
 
 A. De la Solicitud.
 
 I. Se podrá solicitar en una sola ocasión y durante los tres meses posteriores a la conclusión del tercer año del ejercicio constitucional, y
 
 II. Será convocado por el organismo público electoral local a petición de los ciudadanos, en un número equivalente, al menos, al diez por ciento de la lista nominal de electores del Estado, en la mitad más uno de los municipios.
+
+*APARTADO ADICIONADO, P.O. 3O DE SEPTIEMBRE DE 2022*
 
 B. De la organización del proceso.
 
@@ -946,7 +970,9 @@ Dichas violaciones deberán acreditarse de manera objetiva y material. Se presum
 
 En caso de nulidad de la elección, se convocará a una elección extraordinaria, en la que no podrá participar la persona sancionada.
 
-#### Capítulo SEGUNDO · DE LA FORMA DE GOBIERNO
+#### CAPITULO SEGUNDO · DE LA FORMA DE GOBIERNO
+
+*REFORMADO, P.O. 17 DE FEBRERO DE 1984*
 
 ###### Artículo 32.
 
@@ -954,9 +980,13 @@ En caso de nulidad de la elección, se convocará a una elección extraordinaria
 
 El Gobierno del Estado es republicano, representativo, democrático, laico y popular, teniendo como base de su división territorial y de su organización política y administrativa, el Municipio libre.
 
-### Título CUARTO · Título CUARTO
+### TITULO CUARTO
 
-#### Capítulo UNICO · DEL TERRITORIO DEL ESTADO
+*REFORMADO, P.O. 17 DE FEBRERO DE 1984*
+
+#### CAPITULO UNICO · DEL TERRITORIO DEL ESTADO
+
+*REFORMADO, P.O. 17 DE FEBRERO DE 1984*
 
 ###### Artículo 33.
 
@@ -990,9 +1020,13 @@ VI. Que de los estudios económicos y fiscales que se practiquen, se demuestre q
 
 La Ciudad de Guanajuato es la Capital del Estado y la Residencia de sus Poderes; éstos no podrán trasladarse a otro lugar sino por causa grave y cuando lo acuerden así las dos terceras partes de los Miembros del Congreso.
 
-### Título QUINTO · DE LA DIVISION DE PODERES
+### TITULO QUINTO · DE LA DIVISION DE PODERES
 
-#### Capítulo PRIMERO · GENERALIDADES
+*REFORMADO, P.O. 17 DE FEBRERO DE 1984*
+
+#### CAPITULO PRIMERO · GENERALIDADES
+
+*REFORMADO, P.O. 17 DE FEBRERO DE 1984*
 
 ###### Artículo 36.
 
@@ -1000,7 +1034,7 @@ La Ciudad de Guanajuato es la Capital del Estado y la Residencia de sus Poderes;
 
 El Poder Público del Estado se divide para su ejercicio, en Legislativo, Ejecutivo y Judicial.
 
-*REFORMADO, P.O. 2 DE JUNIO DE 2023*
+*PÁRRAFO REFORMADO, P.O. 02 DE JUNIO DE 2023*
 
 Los poderes del Estado deberán regirse bajo los principios de Parlamento abierto, Gobierno abierto, Gobierno digital y Justicia abierta, respectivamente, mismos que estarán orientados a la transparencia, la participación ciudadana, la rendición de cuentas y el uso de tecnologías de la información y comunicaciones en los términos de sus respectivas leyes orgánicas.
 
@@ -1028,9 +1062,13 @@ El ejercicio del Poder Judicial corresponde al Supremo Tribunal de Justicia del 
 
 Jamás podrán reunirse dos o más de estos Poderes en un solo individuo o corporación, ni el Legislativo depositar la suma de su poder en una sola persona.
 
-#### Capítulo SEGUNDO · DEL PODER LEGISLATIVO
+#### CAPITULO SEGUNDO · DEL PODER LEGISLATIVO
 
-##### Sección PRIMERA · DEL CONGRESO DEL ESTADO
+*REFORMADO, P.O. 17 DE FEBRERO DE 1984*
+
+##### SECCION PRIMERA · DEL CONGRESO DEL ESTADO
+
+*REFORMADA, P.O. 17 DE FEBRERO DE 1984*
 
 ###### Artículo 41.
 
@@ -1068,9 +1106,9 @@ I. Para obtener el registro de sus listas de candidatos el partido político que
 
 La lista de candidatos de cada partido político se integrará con:
 
-a). - Las propuestas que los partidos políticos presenten; y
+a) Las propuestas que los partidos políticos presenten; y
 
-b). - Los candidatos de las fórmulas por el principio de mayoría relativa que no hayan obtenido constancia de mayoría pero sean los que hayan obtenido el mayor porcentaje de votación del partido político que los postuló.
+b) Los candidatos de las fórmulas por el principio de mayoría relativa que no hayan obtenido constancia de mayoría pero sean los que hayan obtenido el mayor porcentaje de votación del partido político que los postuló.
 
 *REFORMADO, P.O. 27 DE JUNIO DE 2014*
 
@@ -1178,7 +1216,9 @@ El Presidente del Congreso y, en su caso, el de la Diputación Permanente, velar
 
 Los Diputados en ejercicio no podrán desempeñar ningún empleo, cargo o comisión públicos por el que se disfrute de sueldo, hecha excepción de los docentes, sin previa licencia del Congreso o de la Diputación Permanente; pero entonces cesarán en su función representativa mientras dure su nuevo cargo. La infracción de esta disposición será castigada con la pérdida del carácter de Diputado.
 
-##### Sección SEGUNDA · DE LOS PERIODOS DE SESIONES
+*REFORMADA, P.O. 17 DE FEBRERO DE 1984*
+
+##### SECCION SEGUNDA · DE LOS PERIODOS DE SESIONES
 
 ###### Artículo 51.
 
@@ -1220,7 +1260,9 @@ Se entiende que los Diputados que dentro de un mismo período falten a tres sesi
 
 El Gobernador del Estado y el Presidente del Supremo Tribunal de Justicia, asistirán a la Sesión de Apertura del Período Ordinario de Sesiones que se inicia el 25 de septiembre de cada año.
 
-##### Sección TERCERA · DE LA INICIATIVA Y FORMACION DE LAS LEYES Y DECRETOS
+##### SECCION TERCERA · DE LA INICIATIVA Y FORMACION DE LAS LEYES Y DECRETOS
+
+*REFORMADA, P.O. 17 DE FEBRERO DE 1984*
 
 ###### Artículo 56.
 
@@ -1322,7 +1364,9 @@ Las Leyes, Reglamentos, Circulares y cualesquiera otras disposiciones de observa
 
 Las normas contenidas en la Ley dejarán de estar en vigor cuando otra posterior lo declare así expresamente o esta última contenga disposiciones total o parcialmente incompatibles con la Ley anterior.
 
-##### Sección CUARTA · DE LAS FACULTADES DEL CONGRESO DEL ESTADO
+##### SECCION CUARTA · DE LAS FACULTADES DEL CONGRESO DEL ESTADO
+
+*REFORMADA, P.O. 17 DE FEBRERO DE 1984*
 
 ###### Artículo 63.
 
@@ -1510,7 +1554,9 @@ XXXIII. Declarar, cuando sea procedente y previa solicitud de un Ayuntamiento, q
 
 XXXIV. Las demás que de un modo expreso o implícito se le otorguen en cualesquiera de los preceptos de esta Constitución o de la Federal.
 
-##### Sección QUINTA · DE LA DIPUTACION PERMANENTE
+*REFORMADA, P.O. 17 DE FEBRERO DE 1984*
+
+##### SECCION QUINTA · DE LA DIPUTACION PERMANENTE
 
 ###### Artículo 64.
 
@@ -1556,7 +1602,9 @@ X. Conceder licencia para separarse del cargo al Fiscal General del Estado en lo
 
 XI. Las demás consignadas de modo expreso en esta Constitución.
 
-##### Sección SEXTA · DE LA FISCALIZACION SUPERIOR DEL ESTADO
+##### SECCION SEXTA · DE LA FISCALIZACION SUPERIOR DEL ESTADO
+
+*REFORMADA SU DENOMINACIÓN, P.O. 15 DE ABRIL DE 2003*
 
 ###### Artículo 66.
 
@@ -1652,9 +1700,13 @@ El titular de la Auditoría Superior del Estado de Guanajuato, será designado p
 
 El titular de la Auditoría Superior del Estado de Guanajuato deberá cumplir con los requisitos señalados en las fracciones I, II, V y VI del artículo 85 de esta Constitución, además de los que disponga la Ley. Durará en su encargo siete años y podrá ser designado nuevamente por una sola vez; durante el ejercicio de su cargo únicamente podrá ser removido por las causas graves que la Ley señale y con el voto de las dos terceras partes de los miembros de la Legislatura.
 
-#### Capítulo TERCERO · DEL PODER EJECUTIVO
+#### CAPITULO TERCERO · DEL PODER EJECUTIVO
 
-##### Sección PRIMERA · DEL GOBERNADOR DEL ESTADO
+*REFORMADO, P.O. 17 DE FEBRERO DE 1984*
+
+##### SECCION PRIMERA · DEL GOBERNADOR DEL ESTADO
+
+*REFORMADA, P.O. 17 DE FEBRERO DE 1984*
 
 ###### Artículo 67.
 
@@ -1686,7 +1738,7 @@ No son elegibles al cargo de Gobernador del Estado:
 
 *REFORMADA, P.O. 27 DE MAYO DE 2026*
 
-I. Las personas secretarias de Estado de la Federación, las personas Ministras de la Suprema Corte de Justicia de la Nación, la persona titular de la Fiscal General de la República, la personas (sic) titular de la Jefatura de Gobierno de la Ciudad de México, las personas Magistradas del Supremo Tribunal de Justicia del Estado, las personas titulares o Encargadas de las Dependencias de los Ramos en que se divida la Administración Pública Estatal, la personas (sic) titular de la Fiscalía General del Estado, las personas militares en servicio activo y las personas ciudadanas con mando de fuerza en el Estado, a no ser que se separen definitivamente de su cargo, por lo menos seis meses antes de la fecha de la elección;
+I. Las personas secretarias de Estado de la Federación, las personas Ministras de la Suprema Corte de Justicia de la Nación, la persona titular de la Fiscal General de la República, la personas titular de la Jefatura de Gobierno de la Ciudad de México, las personas Magistradas del Supremo Tribunal de Justicia del Estado, las personas titulares o Encargadas de las Dependencias de los Ramos en que se divida la Administración Pública Estatal, la personas titular de la Fiscalía General del Estado, las personas militares en servicio activo y las personas ciudadanas con mando de fuerza en el Estado, a no ser que se separen definitivamente de su cargo, por lo menos seis meses antes de la fecha de la elección;
 
 *REFORMADA, P.O. 21 DE AGOSTO DE 2023*
 
@@ -1754,7 +1806,7 @@ III. Cuando el Gobernador electo no se presentare a tomar posesión de su cargo;
 
 IV. En caso de falta absoluta ocurrida en los tres primeros años de ejercicio constitucional.
 
-El Gobernador Interino durará en funciones hasta que tome posesión el que resulte electo en los comicios a que debe convocar el Congreso, de conformidad con lo dispuesto en la Fracción X del Artículo 63 de este Ordenamiento. De no estar en Período de Sesiones el Congreso, la Diputación Permanente lo convocará de inmediato y desde luego designará un Gobernador Provisional.
+El Gobernador Interino durará en funciones hasta que tome posesión el que resulte electo en los comicios a que debe convocar el Congreso, de conformidad con lo dispuesto en la Fracción X del Artículo 63 de este Ordenamiento. De no estar en Periodo de Sesiones el Congreso, la Diputación Permanente lo convocará de inmediato y desde luego designará un Gobernador Provisional.
 
 ###### Artículo 74.
 
@@ -1802,17 +1854,17 @@ IV. Procurar la conservación del orden, y vigilar la tranquilidad y la segurida
 
 V. Rendir, ante el Congreso del Estado, el Informe a que se refiere el Artículo 78 de este Ordenamiento;
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE DICIEMBRE DE 2015*
+*PRIMER PÁRRAFO REFORMADO, P.O. 22 DE DICIEMBRE DE 2015*
 
 VI. Presentar al Congreso del Estado las iniciativas de Ley del Presupuesto General de Egresos del Estado y de Ley de Ingresos del Estado, así como la información financiera y cuenta pública con la periodicidad, forma y términos que establezca la Ley.
 
 *ADICIONADO, P.O. 8 DE AGOSTO DE 2008*
 
-La iniciativa de Ley del Presupuesto General de Egresos del Estado deberá contener las erogaciones plurianuales para aquellos proyectos de inversión pública que se determinen conforme a lo dispuesto en la Ley;
+La iniciativa de Ley del Presupuesto General de Egresos del Estado deberá contener las erogaciones plurianuales para aquellos proyectos de inversión pública que se determinen conforme a lo dispuesto en la Ley.
 
 *ADICIONADO, P.O. 5 DE MARZO DE 2010*
 
-La iniciativa de Ley del Presupuesto General de Egresos del Estado deberá incluir los tabuladores desglosados de las remuneraciones que se propone perciban sus servidores públicos.
+La iniciativa de Ley del Presupuesto General de Egresos del Estado deberá incluir los tabuladores desglosados de las remuneraciones que se propone perciban sus servidores públicos;
 
 VII. Vigilar que la recaudación y distribución de los Fondos Públicos se sujeten en todo a la Ley;
 
@@ -1824,7 +1876,7 @@ IX. Concurrir a la apertura del período ordinario de sesiones del Congreso que 
 
 X. Acordar discrecionalmente que los Funcionarios del Poder Ejecutivo comparezcan ante el Congreso en los casos en que éste así lo solicite, cuando se discuta o estudie un negocio relativo a sus funciones;
 
-XI. Nombrar y remover libremente a todos los Funcionarios y empleados del Poder Ejecutivo, cuyo nombramiento o remoción no esté determinado de otro modo en esta Constitución o en las Leyes;
+XI. Nombrar y remover libremente a todos los Funcionarios y empleados del Poder Ejecutivo, cuyo nombramiento o remoción no esté determinado de otro modo en esta Constitución o en las Leyes.
 
 *REFORMADO, P.O. 14 DE JULIO DE 2017*
 
@@ -1844,7 +1896,7 @@ Realizar la propuesta de la persona integrante del Órgano de Administración Ju
 
 XIII. Emitir órdenes a la policía preventiva municipal, en los términos que prevé la fracción XVI del artículo 117 de esta Constitución;
 
-XIV. (DEROGADA, P.O. 10 DE AGOSTO DE 2023)
+XIV. DEROGADA, P.O. 10 DE AGOSTO DE 2023;
 
 XV. Auxiliar al Poder Judicial en la ejecución de sus resoluciones;
 
@@ -1866,9 +1918,9 @@ XXI. Crear, por Decreto Gubernativo, Organismos Descentralizados y constituir Em
 
 XXII. Convenir en los términos de Ley:
 
-a). - Con la Federación, para que el Estado asuma el ejercicio de sus funciones, la ejecución y operación de obras y la prestación de servicios públicos cuando el desarrollo económico y social lo hagan necesario. Para tal efecto, podrá convenir con los Municipios, para que éstos realicen la prestación de servicios o la atención de las funciones a las que se refiere este párrafo; y,
+a) Con la Federación, para que el Estado asuma el ejercicio de sus funciones, la ejecución y operación de obras y la prestación de servicios públicos cuando el desarrollo económico y social lo hagan necesario. Para tal efecto, podrá convenir con los Municipios, para que éstos realicen la prestación de servicios o la atención de las funciones a las que se refiere este párrafo; y,
 
-b). - Con los Municipios, a fin de que éstos lleven a cabo la prestación de servicios o el ejercicio de funciones que le corresponden al Estado, o bien, para que éste efectúe el ejercicio de una función o la prestación de un servicio público, competencia del Municipio.
+b) Con los Municipios, a fin de que éstos lleven a cabo la prestación de servicios o el ejercicio de funciones que le corresponden al Estado, o bien, para que éste efectúe el ejercicio de una función o la prestación de un servicio público, competencia del Municipio.
 
 Asimismo, asumirá el ejercicio de una función o la prestación de un servicio público municipal, de acuerdo al procedimiento y condiciones que señale la Ley, cuando a falta de convenio, el Congreso del Estado declare la imposibilidad del Municipio para ejercerla o prestarlo; y
 
@@ -1880,9 +1932,9 @@ XXIII. Dar cumplimiento a las resoluciones derivadas de un proceso de plebiscito
 
 XXIV. Instrumentar, en los términos de ley, sistemas complementarios de seguridad social del personal del Ministerio Público, de las corporaciones policiales y de los servicios periciales, de sus familias y dependientes; y
 
-XXV. (DEROGADA, P.O. 15 DE AGOSTO DE 2025)
+XXV. DEROGADA, P.O. 15 DE AGOSTO DE 2025; y
 
-(REFORMADA [N. DE E. ADICIONADA], P.O. 6 DE DICIEMBRE DE 2013) N. DE E. EL CONTENIDO DE ESTA FRACCIÓN EXISTÍA DESDE EL TEXTO ANTERIOR EN LA FRACCIÓN XXV, PERO DEL ANÁLISIS DEL DECRETO NÚMERO 100 PUBLICADO EL 6 DE DICIEMBRE DE 2013, SE ADVIERTE QUE SE RECORRIÓ EN SU NUMERACIÓN PARA SER XXVI.
+*REFORMADA [N. DE E. ADICIONADA], P.O. 6 DE DICIEMBRE DE 2013) N. DE E. EL CONTENIDO DE ESTA FRACCIÓN EXISTÍA DESDE EL TEXTO ANTERIOR EN LA FRACCIÓN XXV, PERO DEL ANÁLISIS DEL DECRETO NÚMERO 100 PUBLICADO EL 6 DE DICIEMBRE DE 2013, SE ADVIERTE QUE SE RECORRIÓ EN SU NUMERACIÓN PARA SER XXVI.*
 
 XXVI. Las demás que le concedan esta Constitución y las leyes.
 
@@ -1900,11 +1952,9 @@ Salvo en el caso de que el plebiscito sea solicitado por el titular del Poder Ej
 
 ###### Artículo 78.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE MAYO DE 2023*
+*REFORMADO, P.O. 30 DE MAYO DE 2023*
 
-El Gobernador del Estado enviará al Congreso del Estado un informe por escrito en el cual exponga la situación que guarda la Administración Pública del Estado, el primer jueves de marzo, con excepción de los años en los que se realice la renovación de las personas titulares del Poder Ejecutivo federal y del Poder Ejecutivo del Estado, cuando se efectúe un proceso de revocación de mandato o de consulta popular u otro mecanismo de participación ciudadana análogo, de conformidad con los artículos 35 y 41 de la Constitución Política de los Estados Unidos Mexicanos, Base III, Apartado C y esta Constitución, casos en los cuales, lo enviará el 16 de febrero.
-
-*REFORMADO, P.O. 23 DE JUNIO DE 2009*
+El Gobernador del Estado enviará al Congreso del Estado un informe por escrito en el cual exponga la situación que guarda la Administración Pública del Estado, el primer jueves de marzo, con excepción de los años en los que se realice la renovación de las personas titulares del Poder Ejecutivo federal y del Poder Ejecutivo del Estado, cuando se efectúe un proceso de revocación de mandato o de consulta popular u otro mecanismo de participación ciudadana análogo, de conformidad con los artículos 35 y 41 en la Constitución Política de los Estados Unidos Mexicanos, Base III, Apartado C y esta Constitución, casos en los cuales, lo enviará el 16 de febrero.
 
 Los grupos y representaciones parlamentarias que integren el Congreso del Estado, durante el análisis del informe, fijarán su postura en los términos de la legislación correspondiente.
 
@@ -1918,7 +1968,9 @@ El Congreso del Estado, a efecto de ampliar la información, podrá solicitar la
 
 Todas las Leyes, Decretos y Reglamentos, para su cumplimiento, serán promulgados por el Gobernador del Estado y refrendados por el Secretario de Gobierno o por quien haga sus veces, en los términos de la Ley Orgánica del Poder Ejecutivo.
 
-##### Sección SEGUNDA · DE LAS DEPENDENCIAS Y PARAESTATALES DEL EJECUTIVO
+##### SECCION SEGUNDA · DE LAS DEPENDENCIAS Y PARAESTATALES DEL EJECUTIVO
+
+*REFORMADA SU DENOMINACIÓN, P.O. 26 DE ABRIL DE 2018*
 
 ###### Artículo 80.
 
@@ -1936,9 +1988,13 @@ En la integración de los organismos autónomos se observará el mismo principio
 
 La función conciliatoria entre trabajadores y patrones estará a cargo del Centro de Conciliación especializado e imparcial, mismo que contará con personalidad jurídica, plena autonomía técnica, operativa, presupuestaria, de decisión y de gestión, así como patrimonio propio; y se regirá por los principios de certeza, independencia, legalidad, imparcialidad, confiabilidad, eficacia, objetividad, profesionalismo, transparencia y publicidad. Su integración y funcionamiento se determinará en la Ley correspondiente.
 
-##### Sección TERCERA · DEL TRIBUNAL DE JUSTICIA ADMINISTRATIVA
+##### SECCIÓN TERCERA · DEL TRIBUNAL DE JUSTICIA ADMINISTRATIVA
 
-#### Capítulo CUARTO · DEL TRIBUNAL DE JUSTICIA ADMINISTRATIVA
+*REFORMADA SU DENOMINACIÓN, P.O. 6 DE SEPTIEMBRE DE 2016*
+
+#### CAPÍTULO CUARTO · DEL TRIBUNAL DE JUSTICIA ADMINISTRATIVA
+
+*ADICIONADO, P.O. 14 DE JULIO DE 2017*
 
 ###### Artículo 81.
 
@@ -1950,7 +2006,9 @@ El Tribunal de Justicia Administrativa es un órgano de control de legalidad, pa
 
 En su integración se observará el principio de paridad de género.
 
-#### Capítulo QUINTO · DEL PODER JUDICIAL
+#### CAPITULO QUINTO · DEL PODER JUDICIAL
+
+*REFORMADO, P.O. 17 DE FEBRERO DE 1984*
 
 ###### Artículo 82.
 
@@ -2060,11 +2118,13 @@ El Tribunal de Disciplina Judicial del Estado podrá solicitar al Órgano de Adm
 
 La evaluación permanente de las personas Juzgadoras, personas Magistradas del Supremo Tribunal y del Tribunal de Disciplina Judicial del Estado, estará a cargo del Órgano de Administración Judicial en los términos que establezca la Ley Orgánica del Poder Judicial del Estado.
 
-##### Sección PRIMERA · DEL SUPREMO TRIBUNAL DE JUSTICIA
+##### SECCION PRIMERA · DEL SUPREMO TRIBUNAL DE JUSTICIA
+
+*REFORMADA, P.O. 17 DE FEBRERO DE 1984*
 
 ###### Artículo 83.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE AGOSTO DE 2025*
+*REFORMADO, P.O. 15 DE AGOSTO DE 2025*
 
 El Supremo Tribunal de Justicia se compondrá del número de personas Magistradas propietarias o supernumerarias que determine el Órgano de Administración del Poder Judicial.
 
@@ -2144,7 +2204,7 @@ Las personas magistradas perderán el cargo en los siguientes supuestos:
 
 I. Por incurrir en responsabilidad en los términos del artículo 126 de esta Constitución y de la Ley Orgánica del Poder Judicial del Estado;
 
-II. (DEROGADA, P.O. 6 DE NOVIEMBRE DE 2026)
+II. DEROGADA, P.O. 6 DE NOVIEMBRE DE 2026.
 
 *REFORMADA, P.O. 14 DE JULIO DE 2017*
 
@@ -2168,11 +2228,11 @@ Las personas Juzgadoras y Magistradas electas recibirán una prestación de reti
 
 Los Magistrados Supernumerarios podrán ser considerados en las ternas para nombrar Magistrados Propietarios cuando reúnan los requisitos de Ley.
 
+###### Artículo 86 BIS.
+
 *DEROGADO OCTAVO PÁRRAFO, P.O. 15 DE AGOSTO DE 2025*
 
 *DEROGADO NOVENO PÁRRAFO, P.O. 15 DE AGOSTO DE 2025*
-
-###### Artículo 86 BIS.
 
 *ADICIONADO, P.O. 15 DE AGOSTO DE 2025*
 
@@ -2284,11 +2344,11 @@ XV. Garantizar la observancia de esta Constitución y además conocer de:
 
 A. Las controversias legales entre:
 
-a). - Dos o más Municipios;
+a) Dos o más Municipios;
 
-b). - Uno o más Municipios y el Poder Ejecutivo o Legislativo; y
+b) Uno o más Municipios y el Poder Ejecutivo o Legislativo; y
 
-c). - El Poder Ejecutivo y el Legislativo.
+c) El Poder Ejecutivo y el Legislativo.
 
 B. Las acciones de inconstitucionalidad que promueva al menos una tercera parte de los integrantes del Congreso del Estado y que tengan por objeto plantear la posible contradicción entre una norma de carácter general y esta Constitución.
 
@@ -2298,7 +2358,7 @@ Las acciones de inconstitucionalidad sólo podrán ejercitarse, dentro de los tr
 
 Quedan excluidos los conflictos o acciones de carácter electoral.
 
-N. DE E. EL CONTENIDO DE ESTE PÁRRAFO YA EXISTÍA, SIN EMBARGO, DEL ANÁLISIS DEL DECRETO NÚMERO 100 DE FECHA 6 DE DICIEMBRE DE 2013, PASÓ A SER UN NUEVO QUINTO PÁRRAFO.
+*N. DE E. EL CONTENIDO DE ESTE PÁRRAFO YA EXISTÍA, SIN EMBARGO, DEL ANÁLISIS DEL DECRETO NÚMERO 100 DE FECHA 6 DE DICIEMBRE DE 2013, PASÓ A SER UN NUEVO QUINTO PÁRRAFO.*
 
 El procedimiento se substanciará conforme lo disponga la Ley;
 
@@ -2364,7 +2424,7 @@ XI. (DEROGADA, P.O. 15 DE AGOSTO DE 2025)
 
 XII. Otorgar estímulos y recompensas a los servidores públicos judiciales que se hayan destacado en el desempeño de su cargo;
 
-*NOTA: EL 1 DE JUNIO DE 2026, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO QUINTO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 96/2025 Y SUS ACUMULADAS 101/2025 Y 103/2025, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DE LA PORCIÓN NORMATIVA DE LA FRACCIÓN XIII, DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 5 DE JUNIO DE 2026, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
+(NOTA: EL 1 DE JUNIO DE 2026, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO QUINTO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 96/2025 Y SUS ACUMULADAS 101/2025 Y 103/2025, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DE LA PORCIÓN NORMATIVA DE LA FRACCIÓN XIII, DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 5 DE JUNIO DE 2026, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).
 
 *REFORMADA [N. DE E. REUBICADA], P.O. 14 DE JULIO DE 2017*
 
@@ -2436,9 +2496,11 @@ XXXI. Presentar al Congreso del Estado, la información financiera y la cuenta p
 
 XXXII. Las demás que le señalen las leyes.
 
-###### Artículo 90.
-
 *REFORMADO, P.O. 15 DE AGOSTO DE 2025*
+
+*NOTA: EL 1 DE JUNIO DE 2026, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO QUINTO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 96/2025 Y SUS ACUMULADAS 101/2025 Y 103/2025, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DE LA PORCIÓN NORMATIVA DE LA FRACCIÓN XIII, DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 5 DE JUNIO DE 2026, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
+
+###### Artículo 90.
 
 El Poder Judicial administrará con autonomía su presupuesto. El Órgano de Administración Judicial elaborará el anteproyecto de presupuesto del Poder Judicial y lo someterá a la aprobación del Pleno. Una vez aprobado, lo remitirá para su inclusión en el proyecto de Presupuesto de Egresos del Estado. El anteproyecto de Presupuesto comprenderá los ingresos propios del Poder Judicial para la constitución del Fondo Auxiliar para la impartición de Justicia.
 
@@ -2450,9 +2512,7 @@ Las personas servidoras públicas adscritas al Poder Judicial del Estado de Guan
 
 ###### Artículo 92.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE AGOSTO DE 2025*
-
-La Ley Orgánica del Poder Judicial del Estado, establecerá:
+(SIC) La Ley Orgánica del Poder Judicial del Estado, establecerá:
 
 *REFORMADA, P.O. 15 DE AGOSTO DE 2025*
 
@@ -2490,11 +2550,11 @@ VIII. La carrera judicial que fijará el catálogo de puestos, las bases para el
 
 IX. La observancia de los principios de excelencia, objetividad, imparcialidad, rectitud, profesionalismo, paridad de género, probidad e independencia que regirán la carrera judicial;
 
-*REFORMADA, P.O. 15 DE AGOSTO DE 2025*
+*REFORMADA, P.O. 24 DE DICIEMBRE DE 1996*
 
-X. La forma de constituir el fondo auxiliar para la impartición de justicia, sus objetivos y la forma en que se manejará;
+X. La forma de constituir el fondo auxiliar para la impartición de justicia, sus objetivos y la forma en que se manejará; y
 
-*REFORMADA, P.O. 15 DE AGOSTO DE 2025*
+*REFORMADA P.O. 15 DE AGOSTO DE 2025*
 
 XI. La organización y funcionamiento de la Comisión Sustanciadora que tramite el procedimiento y formule el dictamen a partir del cual el Pleno del Tribunal de Disciplina Judicial del Estado resolverá los conflictos laborales suscitados entre el Poder Judicial y sus personas servidoras públicas;
 
@@ -2504,7 +2564,7 @@ XII. Las normas, métodos, criterios e indicadores para la evaluación de las pe
 
 *REFORMADA, P.O. 15 DE AGOSTO DE 2025*
 
-XIII. Los requisitos que deberán cumplir los aspirantes a personas Magistradas, y personas juzgadoras; el proceso de selección mediante concursos de oposición para la integración de los órganos jurisdiccionales, observando el principio de paridad de género, garantizando que cuenten con los conocimientos técnicos necesarios para el desempeño del cargo;
+XIII. Los requisitos que deberán cumplir los aspirantes a personas Magistradas, y personas juzgadoras; el proceso de selección mediante concursos de oposición para la integración de los órganos jurisdiccionales, observando el principio de paridad de género, garantizando que cuenten con los conocimientos técnicos necesarios para el desempeño del cargo.
 
 *ADICIONADA, P.O. 15 DE AGOSTO DE 2025*
 
@@ -2512,9 +2572,11 @@ XIV. La conformación y atribuciones del Comité de Evaluación del Poder Judici
 
 *ADICIONADA, P.O. 15 DE AGOSTO DE 2025*
 
-XV. El tratamiento de las faltas y ausencias de las personas Magistradas, personas juzgadoras, así como integrantes del Órgano de Administración Judicial, además de los mecanismos para la designación de quienes habrán de suplirlos.
+XV. El tratamiento de las faltas y ausencias de las personas Magistradas, personas juzgadoras, así como integrantes del Órgano de Administración Judicial, además de los mecanismos para la designación de quienes habrán de suplirlos
 
-##### Sección SEGUNDA · DE LOS JUECES QUE INTEGRAN EL PODER JUDICIAL
+*REFORMADA SU DENOMINACIÓN, P.O. 26 DE FEBRERO DE 2010*
+
+##### SECCION SEGUNDA · DE LOS JUECES QUE INTEGRAN EL PODER JUDICIAL
 
 ###### Artículo 93.
 
@@ -2586,9 +2648,15 @@ Las personas Juzgadoras interinas serán designadas en los términos de la Ley O
 
 Ninguna licencia podrá exceder del término de un año.
 
-#### Capítulo SEXTO · DE LA FISCALIA GENERAL DEL ESTADO
+(ADICIONADO CON LA SECCIÓN Y ARTÍCULO QUE LO INTEGRAN,
 
-##### Sección UNICA · FISCALIA GENERAL DEL ESTADO
+P.O. 14 DE JULIO DE 2017)
+
+#### CAPITULO SEXTO · DE LA FISCALIA GENERAL DEL ESTADO
+
+##### SECCION UNICA · FISCALIA GENERAL DEL ESTADO
+
+*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 14 DE JULIO DE 2017*
 
 ###### Artículo 95.
 
@@ -2596,27 +2664,25 @@ Ninguna licencia podrá exceder del término de un año.
 
 El Ministerio Público se organizará en una Fiscalía General del Estado como órgano público autónomo, dotado de personalidad jurídica y de patrimonio propios.
 
-*REFORMADO, P.O. 27 DE DICIEMBRE DE 2024*
+*PÁRRAFO REFORMADO, P.O. 27 DE DICIEMBRE DE 2024*
 
 Para ser titular de la Fiscalía General del Estado se requiere: tener ciudadanía mexicana en pleno ejercicio de sus derechos civiles y políticos; tener cuando menos treinta y cinco años cumplidos el día de la designación; contar con título profesional de licenciatura en derecho con antigüedad mínima de diez años; gozar de buena reputación y no tener o haber tenido condena por delito doloso.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 27 DE DICIEMBRE DE 2024*
+*PÁRRAFO REFORMADO, P.O. 27 DE DICIEMBRE DE 2024*
 
 La persona titular de la Fiscalía General del Estado durará en su encargo siete años, y será designada, removida o destituida conforme a lo siguiente:
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 27 DE DICIEMBRE DE 2024*
+*FRACCIÓN REFORMADA, P.O. 27 DE DICIEMBRE DE 2024*
 
 I. A partir de la ausencia definitiva de la persona titular de la Fiscalía General del Estado, el Congreso del Estado contará con veinte días para integrar una lista de al menos cinco personas candidatas al cargo, aprobada por las dos terceras partes de quienes se encuentren presentes, la cual enviará al Gobernador del Estado; en tanto, éste designará a la persona titular de la Fiscalía General del Estado en forma provisional, quien ejercerá sus funciones hasta que se realice la designación definitiva conforme a lo establecido en este artículo.
 
 Si el Gobernador no recibe la lista en el plazo antes señalado, enviará libremente al Congreso del Estado una terna.
 
-*REFORMADO, P.O. 27 DE DICIEMBRE DE 2024*
-
 La persona titular de la Fiscalía General del Estado designada provisionalmente podrá formar parte de la terna.
 
 II. Recibida oportunamente la lista a que se refiere la fracción anterior, dentro de los diez días siguientes el Ejecutivo formulará una terna y la enviará a la consideración del Congreso del Estado.
 
-*REFORMADA, P.O. 27 DE DICIEMBRE DE 2024*
+*FRACCIÓN REFORMADA, P.O. 27 DE DICIEMBRE DE 2024*
 
 III. El Congreso del Estado, con base en la terna y previa comparecencia de las personas propuestas, designará a la persona titular de la Fiscalía General del Estado con el voto de las dos terceras partes de quienes se encuentren presentes dentro del plazo de diez días.
 
@@ -2624,17 +2690,17 @@ En caso de que el Gobernador del Estado no envíe la terna a que se refiere la f
 
 Si el Congreso no hace la designación en los plazos que establece este artículo, el Gobernador del Estado designará a la persona titular de la Fiscalía General del Estado entre las personas candidatas que integren la terna.
 
-*REFORMADA, P.O. 27 DE DICIEMBRE DE 2024*
+*FRACCIÓN REFORMADA, P.O. 27 DE DICIEMBRE DE 2024*
 
 IV. La persona titular de la Fiscalía General del Estado podrá ser removida libremente por el Gobernador del Estado.
 
 La remoción podrá ser objetada por el voto de la mayoría de las personas presentes del Congreso del Estado, dentro de un plazo de diez días hábiles, en cuyo caso la persona titular de la Fiscalía General del Estado será restituida en el ejercicio de sus funciones. Si el Congreso no se pronuncia al respecto, se entenderá que no existe objeción.
 
-*REFORMADA, P.O. 27 DE DICIEMBRE DE 2024*
+*FRACCIÓN REFORMADA, P.O. 27 DE DICIEMBRE DE 2024*
 
 V. En los recesos, la Diputación Permanente convocará de inmediato a periodo extraordinario para realizar el trámite de la designación o formulación de objeción a la remoción de la persona titular de la Fiscalía General del Estado.
 
-*REFORMADA, P.O. 27 DE DICIEMBRE DE 2024*
+*FRACCIÓN REFORMADA, P.O. 27 DE DICIEMBRE DE 2024*
 
 VI. Las ausencias de la persona titular de la Fiscalía General del Estado serán suplidas en los términos que determine la ley.
 
@@ -2656,13 +2722,17 @@ La persona titular de la Fiscalía General del Estado presentará anualmente a l
 
 La persona titular de la Fiscalía General del Estado y sus agentes, serán responsables de toda falta, omisión o violación a la ley en que incurran con motivo de sus funciones.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 27 DE DICIEMBRE DE 2024*
+*REFORMADO, P.O. 27 DE DICIEMBRE DE 2024*
 
 El Gobernador del Estado podrá destituir a la persona titular de la Fiscalía por las causas graves que establezca la ley.
 
-### Título SEXTO · DEL PATRIMONIO Y DE LA HACIENDA PUBLICA DEL ESTADO
+### TITULO SEXTO · DEL PATRIMONIO Y DE LA HACIENDA PUBLICA DEL ESTADO
 
-#### Capítulo PRIMERO · DEL PATRIMONIO
+*REFORMADO, P.O. 17 DE FEBRERO DE 1984*
+
+#### CAPITULO PRIMERO · DEL PATRIMONIO
+
+*REFORMADA, P.O. 17 DE FEBRERO DE 1984*
 
 ###### Artículo 96.
 
@@ -2694,13 +2764,15 @@ IV. Los demás que señalen las Leyes respectivas.
 
 Son bienes de dominio privado del Estado los que ingresen a su patrimonio, no comprendidos en el artículo anterior.
 
-#### Capítulo SEGUNDO · DE LA HACIENDA PUBLICA
+#### CAPITULO SEGUNDO · DE LA HACIENDA PUBLICA
+
+*REFORMADO, P.O. 17 DE FEBRERO DE 1984*
 
 ###### Artículo 99.
 
 *REFORMADO, P.O. 17 DE FEBRERO DE 1984*
 
-La Hacienda Pública del Estado está constituída por:
+La Hacienda Pública del Estado está constituida por:
 
 I. Los ingresos que determinen las Leyes de la materia; y,
 
@@ -2736,9 +2808,13 @@ La ley de ingresos será anual y en ella deberán consignarse las tasas y tarifa
 
 La vigencia anual, tanto de la Ley de Ingresos como de la Ley del Presupuesto General de Egresos tendrá como excepción lo previsto en la fracción XIII del Artículo 63 de esta Constitución.
 
-### Título SEPTIMO · DE LA SEGURIDAD PUBLICA DEL ESTADO
+### TITULO SEPTIMO · DE LA SEGURIDAD PUBLICA DEL ESTADO
 
-#### Capítulo UNICO · Capítulo UNICO
+*REFORMADO, P.O. 17 DE FEBRERO DE 1984*
+
+#### CAPITULO UNICO
+
+*REFORMADO, P.O. 17 DE FEBRERO DE 1984*
 
 ###### Artículo 103.
 
@@ -2756,7 +2832,7 @@ En el Estado, se integrarán los Cuerpos de Seguridad Pública necesarios para l
 
 Para los mismos fines, el Ejecutivo del Estado con la corresponsabilidad de los Ayuntamientos, podrá autorizar el funcionamiento de servicios privados de seguridad, los que operarán en la forma y términos que determine la ley secundaria.
 
-*DEROGADO TERCER PÁRRAFO, P.O. 10 DE AGOSTO DE 2023*
+*PÁRRAFO TERCERO DEROGADO, P.O. 10 DE AGOSTO DE 2023*
 
 ###### Artículo 105.
 
@@ -2764,15 +2840,19 @@ Para los mismos fines, el Ejecutivo del Estado con la corresponsabilidad de los 
 
 El Gobernador del Estado ejercerá el mando supremo de las Instituciones Policiales Estatales.
 
-### Título OCTAVO · DEL MUNICIPIO LIBRE
+### TITULO OCTAVO · DEL MUNICIPIO LIBRE
 
-#### Capítulo PRIMERO · DE LOS MUNICIPIOS DEL ESTADO
+*REFORMADO, P.O. 17 DE FEBRERO DE 1984*
+
+#### CAPITULO PRIMERO · DE LOS MUNICIPIOS DEL ESTADO
+
+*REFORMADO, P.O. 17 DE FEBRERO DE 1984*
 
 ###### Artículo 106.
 
 *REFORMADO, P.O. 17 DE FEBRERO DE 1984*
 
-El Municipio Libre, base de la división territorial del Estado y de su organización política y administrativa, es una Institución de carácter público, constituída por una comunidad de personas, establecida en un territorio delimitado, con personalidad jurídica y patrimonio propio, autónomo en su Gobierno Interior y libre en la administración de su Hacienda.
+El Municipio Libre, base de la división territorial del Estado y de su organización política y administrativa, es una Institución de carácter público, constituida por una comunidad de personas, establecida en un territorio delimitado, con personalidad jurídica y patrimonio propio, autónomo en su Gobierno Interior y libre en la administración de su Hacienda.
 
 ###### Artículo 107.
 
@@ -2780,9 +2860,13 @@ El Municipio Libre, base de la división territorial del Estado y de su organiza
 
 Los Municipios serán gobernados por un Ayuntamiento. La competencia de los Ayuntamientos se ejercerá en forma exclusiva y no habrá ninguna autoridad intermedia entre los Ayuntamientos y el Gobierno del Estado.
 
-#### Capítulo SEGUNDO · DEL GOBIERNO MUNICIPAL
+#### CAPITULO SEGUNDO · DEL GOBIERNO MUNICIPAL
 
-##### Sección PRIMERA · DE LOS AYUNTAMIENTOS
+*REFORMADO, P.O. 17 DE FEBRERO DE 1984*
+
+##### SECCION PRIMERA · DE LOS AYUNTAMIENTOS
+
+*REFORMADA, P.O. 17 DE FEBRERO DE 1984*
 
 ###### Artículo 108.
 
@@ -2812,7 +2896,9 @@ b) Se dividirán los votos válidos obtenidos por todos los partidos políticos 
 
 c) Si después de la aplicación del cociente mencionado en el inciso anterior, quedan regidurías por asignar, estas se distribuirán por el sistema de resto mayor, siguiendo el orden decreciente de los restos de votos no utilizados por cada uno de los partidos políticos y planilla de candidatos independientes.
 
-##### Sección SEGUNDA · DE LOS TITULARES DEL GOBIERNO MUNICIPAL
+##### SECCION SEGUNDA · DE LOS TITULARES DEL GOBIERNO MUNICIPAL
+
+*REFORMADA, P.O. 17 DE FEBRERO DE 1984*
 
 ###### Artículo 110.
 
@@ -2824,7 +2910,7 @@ Para ser Presidente Municipal, Síndico o Regidor, se requiere:
 
 I. Ser ciudadano guanajuatense en ejercicio de sus derechos;
 
-II. (DEROGADA, P.O. 2 DE JUNIO DE 2023)
+II. DEROGADA, P.O. 02 DE JUNIO DE 2023.
 
 *REFORMADA, P.O. 25 DE DICIEMBRE DE 1990*
 
@@ -2836,31 +2922,19 @@ Los guanajuatenses que migren al extranjero tendrán derecho a que se les recono
 
 ###### Artículo 111.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE MAYO DE 2026*
+*REFORMADO, P.O. 27 DE MAYO DE 2026*
 
 No podrán ser personas titulares de la Presidencia Municipal, sindicatura y regidurías:
 
-*REFORMADA, P.O. 27 DE MAYO DE 2026*
-
 I. Las personas militares en servicio activo o la persona titular de la Secretaría y Tesorería del Ayuntamiento a no ser que se separen de sus cargos cuando menos con sesenta días de anticipación al de la elección;
-
-*REFORMADA, P.O. 27 DE MAYO DE 2026*
 
 II. Las personas que sean Ministras de cualquier culto religioso en los términos que establezcan las leyes respectivas;
 
-*REFORMADA, P.O. 27 DE MAYO DE 2026*
-
 III. La persona Consejera presidente o consejera electoral en los consejos General, locales o distritales del Instituto Nacional Electoral, las personas titulares de la Secretaría Ejecutiva, Dirección Ejecutiva o personal profesional directivo del propio Instituto, salvo que se hubiere separado de su encargo, de manera definitiva, tres años antes del día de la elección;
-
-*REFORMADA, P.O. 27 DE MAYO DE 2026*
 
 IV. La persona Consejera presidente o consejera Electoral y la persona titular de la Secretaría Ejecutiva del organismo público electoral local, la persona Magistrada Presidente o Magistrada Electoral del órgano jurisdiccional electoral local, salvo que se hubieren separado de su encargo, de manera definitiva, tres años antes del día de la elección;
 
-*REFORMADA, P.O. 27 DE MAYO DE 2026*
-
 V. Las personas que hayan tenido resolución firme por infracción que constituya violencia política contra las mujeres en razón de género, emitidas por los órganos jurisdiccionales en materia electoral, en tanto se extingue la sanción impuesta; y
-
-*ADICIONADA, P.O. 27 DE MAYO DE 2026*
 
 VI. La persona que tenga o haya tenido en los últimos tres años anteriores al día de la elección un vínculo de matrimonio o concubinato o unión de hecho, o de parentesco por consanguinidad o civil en línea recta sin limitación de grado y en línea colateral hasta el cuarto grado o de afinidad hasta el segundo grado, con la persona que esté ejerciendo la titularidad del cargo para el que se postula.
 
@@ -2882,7 +2956,7 @@ Las personas titulares de las presidencias municipales, regidurías y sindicatur
 
 ###### Artículo 114.
 
-*REFORMADO, P.O. 27 DE MAYO DE 2026*
+*REFORMADO, P.O. 27 MAYO DE 2026*
 
 Ninguna de las personas servidoras públicas municipales mencionadas en el artículo anterior, cuando hayan tenido el carácter de propietarias, podrán ser electas para el periodo inmediato como suplentes, pero estas sí podrán ser electas para el periodo inmediato como propietarias a menos que hayan estado en ejercicio.
 
@@ -2898,7 +2972,9 @@ Ningún ciudadano puede renunciar ni excusarse de servir al cargo de Presidente,
 
 Los ciudadanos que hayan sido electos en los comicios o, en su caso, los miembros del Concejo Municipal que designe el Congreso, se reunirán para iniciar actividades el día 10 de octubre siguiente a la fecha de la elección.
 
-##### Sección TERCERA · DE LAS FACULTADES Y OBLIGACIONES DEL AYUNTAMIENTO
+##### SECCION TERCERA · DE LAS FACULTADES Y OBLIGACIONES DEL AYUNTAMIENTO
+
+*REFORMADA, P.O. 17 DE FEBRERO DE 1984*
 
 ###### Artículo 117.
 
@@ -2916,27 +2992,27 @@ II. Ejercer, en los términos de las Leyes federales y estatales, las siguientes
 
 *REFORMADO, P.O. 20 DE ABRIL DE 2023*
 
-a). - Formular, aprobar y administrar la zonificación y planes de desarrollo urbano municipal, así como los planes en materia de movilidad y seguridad vial; asimismo planear y regular de manera conjunta y coordinada con la Federación, el Gobierno del Estado y los Ayuntamientos respectivos, el desarrollo de los centros urbanos, cuando dichos centros se encuentren situados en territorios de los Municipios del Estado o en los de éste con otro vecino, de manera que formen o tiendan a formar una continuidad demográfica, incluyendo criterios para la movilidad y la seguridad vial, debiendo apegarse a las leyes federales de la materia. Los Planes de Desarrollo Urbano Municipal deberán establecer la prohibición de usos de suelo y uso de edificación para casinos, centros de apuestas, salas de sorteos, casas de juego y similares, así como para el establecimiento de centros que presenten espectáculos con personas desnudas o semidesnudas;
+a) Formular, aprobar y administrar la zonificación y planes de desarrollo urbano municipal, así como los planes en materia de movilidad y seguridad vial; asimismo planear y regular de manera conjunta y coordinada con la Federación, el Gobierno del Estado y los Ayuntamientos respectivos, el desarrollo de los centros urbanos, cuando dichos centros se encuentren situados en territorios de los Municipios del Estado o en los de éste con otro vecino, de manera que formen o tiendan a formar una continuidad demográfica, incluyendo criterios para la movilidad y la seguridad vial, debiendo apegarse a las leyes federales de la materia. Los Planes de Desarrollo Urbano Municipal deberán establecer la prohibición de usos de suelo y uso de edificación para casinos, centros de apuestas, salas de sorteos, casas de juego y similares, así como para el establecimiento de centros que presenten espectáculos con personas desnudas o semidesnudas;
 
-b). - Participar en la creación y administración de sus reservas territoriales;
+b) Participar en la creación y administración de sus reservas territoriales;
 
-c). - Formular los Planes Municipales de Desarrollo, de conformidad con lo dispuesto por esta Constitución, así como participar en la formulación de Planes de Desarrollo Regional, los cuales deberán estar en concordancia con los planes generales de la materia;
-
-*REFORMADO, P.O. 31 DE JULIO DE 2015*
-
-d). - Autorizar, controlar y vigilar la utilización del suelo, en el ámbito de su competencia, en sus jurisdicciones territoriales. No estarán permitidos en el Estado los usos de suelo para casinos, centros de apuestas, salas de sorteos, casas de juego y similares, así como para el establecimiento de centros que presenten espectáculos con personas desnudas o semidesnudas;
-
-e). - Intervenir en la regularización de la tenencia de la tierra urbana;
+c) Formular los Planes Municipales de Desarrollo, de conformidad con lo dispuesto por esta Constitución, así como participar en la formulación de Planes de Desarrollo Regional, los cuales deberán estar en concordancia con los planes generales de la materia;
 
 *REFORMADO, P.O. 31 DE JULIO DE 2015*
 
-f). - Autorizar divisiones, fusiones, lotificaciones y fraccionamientos de bienes inmuebles, así como otorgar licencias y permisos para construcciones. No estarán permitidos en el Estado los permisos de construcción para casinos, centros de apuestas, salas de sorteos, casas de juego y similares, así como para el establecimiento de centros que presenten espectáculos con personas desnudas o semidesnudas;
+d) Autorizar, controlar y vigilar la utilización del suelo, en el ámbito de su competencia, en sus jurisdicciones territoriales. No estarán permitidos en el Estado los usos de suelo para casinos, centros de apuestas, salas de sorteos, casas de juego y similares, así como para el establecimiento de centros que presenten espectáculos con personas desnudas o semidesnudas;
 
-g). - Participar en la creación y administración de zonas de reservas ecológicas y en la elaboración y aplicación de programas de ordenamiento y fomento en esta materia;
+e) Intervenir en la regularización de la tenencia de la tierra urbana;
 
-h). - Intervenir, cuando no sea de su competencia exclusiva, en la formulación y aplicación de programas de transporte público de pasajeros, cuando aquellos afecten su ámbito territorial; y
+*REFORMADO, P.O. 31 DE JULIO DE 2015*
 
-i). - Celebrar convenios para la administración y custodia de las zonas federales.
+f) Autorizar divisiones, fusiones, lotificaciones y fraccionamientos de bienes inmuebles, así como otorgar licencias y permisos para construcciones. No estarán permitidos en el Estado los permisos de construcción para casinos, centros de apuestas, salas de sorteos, casas de juego y similares, así como para el establecimiento de centros que presenten espectáculos con personas desnudas o semidesnudas;
+
+g) Participar en la creación y administración de zonas de reservas ecológicas y en la elaboración y aplicación de programas de ordenamiento y fomento en esta materia;
+
+h) Intervenir, cuando no sea de su competencia exclusiva, en la formulación y aplicación de programas de transporte público de pasajeros, cuando aquellos afecten su ámbito territorial; y
+
+i) Celebrar convenios para la administración y custodia de las zonas federales.
 
 Asimismo, expedir en lo conducente, los reglamentos y disposiciones administrativas necesarios, de conformidad a los fines señalados en el párrafo tercero del artículo 27 de la Constitución Política de los Estados Unidos Mexicanos.
 
@@ -2944,33 +3020,33 @@ III. Prestar los siguientes Servicios Públicos:
 
 *REFORMADO, P.O. 20 DE MARZO DE 2001*
 
-a). - Agua potable, drenaje, alcantarillado, tratamiento y disposición de aguas residuales;
+a) Agua potable, drenaje, alcantarillado, tratamiento y disposición de aguas residuales;
 
-b). - Alumbrado Público;
-
-*REFORMADO, P.O. 20 DE MARZO DE 2001*
-
-c). - Limpia, recolección, traslado, tratamiento y disposición final de residuos;
-
-d). - Mercados y Centrales de Abastos;
-
-e). - Panteones;
-
-f). - Rastros;
+b) Alumbrado Público;
 
 *REFORMADO, P.O. 20 DE MARZO DE 2001*
 
-g). - Calles, parques y jardines y su equipamiento;
+c) Limpia, recolección, traslado, tratamiento y disposición final de residuos;
+
+d) Mercados y Centrales de Abastos;
+
+e) Panteones;
+
+f) Rastros;
 
 *REFORMADO, P.O. 20 DE MARZO DE 2001*
 
-h). - Seguridad Pública, en los términos del artículo 21 de la Constitución Política de los Estados Unidos Mexicanos, policía preventiva municipal y tránsito;
+g) Calles, parques y jardines y su equipamiento;
+
+*REFORMADO, P.O. 20 DE MARZO DE 2001*
+
+h) Seguridad Pública, en los términos del artículo 21 de la Constitución Política de los Estados Unidos Mexicanos, policía preventiva municipal y tránsito;
 
 *ADICIONADO, P.O. 20 DE MARZO DE 2001*
 
-i). - Transporte público urbano y suburbano en ruta fija; y
+i) Transporte público urbano y suburbano en ruta fija; y
 
-j). - Las demás que determine la Ley.
+j) Las demás que determine la Ley.
 
 *REFORMADO, P.O. 20 DE MARZO DE 2001*
 
@@ -3068,11 +3144,13 @@ Salvo en el caso de que el plebiscito sea solicitado por el ayuntamiento, el pro
 
 Si el resultado del plebiscito o referéndum es en el sentido de desaprobar el acto o decisión del Ayuntamiento, éste emitirá el decreto o acuerdo revocatorio que proceda en un plazo no mayor de treinta días.
 
-*REFORMADO, P.O. 2 DE JUNIO DE 2023*
+*REFORMADO, P.O. 02 DE JUNIO DE 2023*
 
 Los Ayuntamientos se regirán por los principios de Gobierno abierto y Gobierno digital, en términos de su Ley Orgánica.
 
-#### Capítulo TERCERO · DEL PATRIMONIO Y HACIENDA MUNICIPAL
+#### CAPITULO TERCERO · DEL PATRIMONIO Y HACIENDA MUNICIPAL
+
+*REFORMADO, P.O. 17 DE FEBRERO DE 1984*
 
 ###### Artículo 118.
 
@@ -3110,13 +3188,13 @@ Son bienes del dominio privado los que ingresen a su patrimonio, no comprendidos
 
 Los Municipios administrarán libremente su Hacienda, la cual se formará de los rendimientos de los bienes que les pertenezcan, así como de las contribuciones y otros ingresos que el Congreso establezca a su favor, y en todo caso:
 
-a). - Percibirán las contribuciones, incluyendo tasas adicionales, que se establezcan sobre la propiedad inmobiliaria, de su fraccionamiento, división, consolidación, traslación y mejora, así como las que tengan por base el cambio de valor de los inmuebles.
+a) Percibirán las contribuciones, incluyendo tasas adicionales, que se establezcan sobre la propiedad inmobiliaria, de su fraccionamiento, división, consolidación, traslación y mejora, así como las que tengan por base el cambio de valor de los inmuebles.
 
-Los Municipios podrán celebrar Convenios con el Estado para que éste se haga cargo de algunas de las funciones relacionadas con la administración de esas contribuciones.
+Los Municipios podrán celebrar Convenios con el Estado para que éste se haga cargo de algunas de las funciones relacionadas con la administración de esas contribuciones;
 
-b). - Las participaciones y apoyos federales, que serán cubiertas por la Federación a los Municipios, con arreglo a las bases, montos y plazos que determine el Congreso del Estado.
+b) Las participaciones y apoyos federales, que serán cubiertas por la Federación a los Municipios, con arreglo a las bases, montos y plazos que determine el Congreso del Estado;
 
-c). - Los ingresos derivados de la prestación de servicios públicos a su cargo.
+c) Los ingresos derivados de la prestación de servicios públicos a su cargo.
 
 *REFORMADO, P.O. 20 DE MARZO DE 2001*
 
@@ -3126,9 +3204,15 @@ Las Leyes no establecerán exenciones o subsidios respecto de las mencionadas co
 
 Los recursos que integran la hacienda municipal serán ejercidos en forma directa por los Ayuntamientos, o bien, por quien ellos autoricen conforme a la Ley.
 
-### Título NOVENO · DE LAS RESPONSABILIDADES DE LOS SERVIDORES PÚBLICOS Y LOS PARTICULARES, PATRIMONIAL DEL ESTADO Y DE LOS MUNICIPIOS Y DEL SISTEMA ESTATAL ANTICORRUPCIÓN
+### TÍTULO NOVENO · DE LAS RESPONSABILIDADES DE LOS SERVIDORES PÚBLICOS Y LOS PARTICULARES, PATRIMONIAL DEL ESTADO Y DE LOS MUNICIPIOS Y DEL SISTEMA ESTATAL ANTICORRUPCIÓN
 
-#### Capítulo PRIMERO · DE LA RESPONSABILIDAD DE LOS SERVIDORES PÚBLICOS Y LOS PARTICULARES
+*REFORMADA SU DENOMINACIÓN, P.O. 6 DE SEPTIEMBRE DE 2016*
+
+#### CAPÍTULO PRIMERO · DE LA RESPONSABILIDAD DE LOS SERVIDORES PÚBLICOS
+
+*REFORMADO, P.O. 6 DE SEPTIEMBRE DE 2016*
+
+Y LOS PARTICULARES
 
 ###### Artículo 122.
 
@@ -3190,39 +3274,29 @@ La Auditoria Superior del Estado de Guanajuato, la Secretaría del Ejecutivo res
 
 ###### Artículo 125.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE AGOSTO DE 2025*
+*PÁRRAFO REFORMADO, P.O. 15 DE AGOSTO DE 2025*
 
 El Gobernador del Estado, los Diputados Locales, las personas Magistradas del Supremo Tribunal de Justicia y del Tribunal de Disciplina Judicial del Estado, así como los integrantes del Órgano de Administración Judicial, podrán ser sujetos a juicio político en los términos de los artículos 109, 110 y 114 de la Constitución Política de los Estados Unidos Mexicanos.
 
-*REFORMADO, P.O. 6 DE SEPTIEMBRE DE 2016*
-
 Si se recibiere resolución de la Cámara de Senadores, el Congreso del Estado, en ejercicio de sus atribuciones, procederá como corresponda.
-
-*REFORMADO, P.O. 6 DE SEPTIEMBRE DE 2016*
 
 Las sanciones correspondientes se aplicarán en un período no mayor de un año, a partir de iniciado el procedimiento.
 
 ###### Artículo 126.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE AGOSTO DE 2025*
+*PÁRRAFO REFORMADO, P.O. 15 DE AGOSTO DE 2025*
 
 Cuando se procediere penalmente contra el Gobernador del Estado, Diputados Locales, personas Magistradas del Supremo Tribunal de Justicia y del Tribunal de Disciplina Judicial del Estado e integrantes del Órgano de Administración Judicial, por delitos de carácter federal cometidos durante el tiempo de su encargo, en los términos de los artículos 111 y 114 de la Constitución Política de los Estados Unidos Mexicanos, una vez recibida la declaración de procedencia por el Congreso del Estado, éste procederá a declarar la separación del cargo, atendiendo lo establecido en el artículo 127 de esta Constitución, siempre que se trate de delito que amerite prisión preventiva oficiosa en términos del artículo 19 de la Constitución Política de los Estados Unidos Mexicanos.
-
-*REFORMADO, P.O. 3 DE FEBRERO DE 2017*
 
 Las declaraciones y resoluciones del Congreso del Estado son inatacables.
 
 ###### Artículo 127.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE AGOSTO DE 2025*
+*PÁRRAFO REFORMADO, P.O. 15 DE AGOSTO DE 2025*
 
-El Gobernador del Estado, los Diputados Locales, las personas Magistradas del Supremo Tribunal de Justicia, del Tribunal de Disciplina Judicial del Estado y las personas integrantes (sic) Órgano de Administración Judicial, los titulares de las dependencias que señale la Ley Orgánica del Poder Ejecutivo, los miembros de los Ayuntamiento (sic) y los Magistrados del Tribunal de Justicia Administrativa, podrán ser sometidos a proceso judicial durante el tiempo de su encargo, pero sólo serán separados de su cargo cuando se trate de delitos comprendidos en el segundo párrafo del artículo 19 de la Constitución Política de los Estados Unidos Mexicanos o sus equivalentes en la ley penal.
-
-*REFORMADO, P.O. 3 DE FEBRERO DE 2017*
+El Gobernador del Estado, los Diputados Locales, las personas Magistradas del Supremo Tribunal de Justicia, del Tribunal de Disciplina Judicial del Estado y las personas integrantes Órgano de Administración Judicial, los titulares de las dependencias que señale la Ley Orgánica del Poder Ejecutivo, los miembros de los Ayuntamiento y los Magistrados del Tribunal de Justicia Administrativa, podrán ser sometidos a proceso judicial durante el tiempo de su encargo, pero sólo serán separados de su cargo cuando se trate de delitos comprendidos en el segundo párrafo del artículo 19 de la Constitución Política de los Estados Unidos Mexicanos o sus equivalentes en la ley penal.
 
 Recibida copia certificada del auto de vinculación a proceso, la Legislatura del Estado declarará la separación del cargo.
-
-*REFORMADO, P.O. 3 DE FEBRERO DE 2017*
 
 Una vez separado el servidor público, conocerá del proceso el juez de control que resulte competente.
 
@@ -3252,7 +3326,9 @@ Para ello será necesaria la declaratoria que, sin mayor trámite, emita el Cong
 
 En los procesos judiciales del orden civil y penal, no hay inmunidad para ningún servidor público.
 
-#### Capítulo SEGUNDO · DEL SISTEMA ESTATAL ANTICORRUPCIÓN
+#### CAPÍTULO SEGUNDO · DEL SISTEMA ESTATAL ANTICORRUPCIÓN
+
+*ADICIONADO, P.O. 6 DE SEPTIEMBRE DE 2016*
 
 ###### Artículo 132.
 
@@ -3280,9 +3356,13 @@ e) La elaboración de un informe anual que contenga los avances y resultados del
 
 Derivado de este informe, podrá emitir recomendaciones no vinculantes a las autoridades, con el objeto de que adopten medidas dirigidas al fortalecimiento institucional para la prevención de faltas administrativas y hechos de corrupción, así como al mejoramiento de su desempeño y del control interno. Las autoridades destinatarias de las recomendaciones informarán al Comité sobre la atención que brinden a las mismas.
 
-### Título DECIMO · PREVENCIONES GENERALES
+### TITULO DECIMO · PREVENCIONES GENERALES
 
-#### Capítulo UNICO · Capítulo UNICO
+*REFORMADO, P.O. 17 DE FEBRERO DE 1984*
+
+#### CAPITULO UNICO
+
+*REFORMADO, P.O. 17 DE FEBRERO DE 1984*
 
 ###### Artículo 133.
 
@@ -3376,9 +3456,13 @@ La voluntad de los particulares no puede eximir de la observancia de la Ley ni a
 
 Los actos ejecutados contra el tenor de las leyes prohibitivas o de interés público serán nulos si las mismas Leyes no disponen otra cosa.
 
-### Título DECIMO PRIMERO · DE LAS REFORMAS E INVIOLABILIDAD DE LA CONSTITUCION
+*REFORMADO, P.O. 17 DE FEBRERO DE 1984*
 
-#### Capítulo UNICO · Capítulo UNICO
+### TITULO DECIMO PRIMERO · DE LAS REFORMAS E INVIOLABILIDAD DE LA CONSTITUCION
+
+#### CAPITULO UNICO
+
+*REFORMADO, P.O. 17 DE FEBRERO DE 1984*
 
 ###### Artículo 144.
 
@@ -3422,27 +3506,17 @@ Esta Constitución no perderá su fuerza y vigor, aún cuando por cualquier caus
 
 ## TRANSITORIOS
 
-**Artículo 1º.**
+Artículo 1º Esta Constitución se publicará por bando solemne, en todo el Estado, el día 16 de septiembre del año en curso; surtirá desde luego sus efectos y será protestada con la mayor solemnidad.
 
-Esta Constitución se publicará por bando solemne, en todo el Estado, el día 16 de septiembre del año en curso; surtirá desde luego sus efectos y será protestada con la mayor solemnidad.
+Artículo 2º La XXVI Legislatura concluirá su período el 14 de septiembre de 1918.
 
-**Artículo 2º.**
+Artículo 3º El período Constitucional de los Magistrados que deben componer el Supremo Tribunal de Justicia, para funcionar conforme al artículo 61 de esta Constitución, concluirá el día 31 de diciembre de 1917.
 
-La XXVI Legislatura concluirá su período el 14 de septiembre de 1918.
-
-**Artículo 3º.**
-
-El período Constitucional de los Magistrados que deben componer el Supremo Tribunal de Justicia, para funcionar conforme al artículo 61 de esta Constitución, concluirá el día 31 de diciembre de 1917.
-
-**Artículo 4º.**
-
-En virtud de haber sido derogado por el artículo 63, fracción I de esta Carta Fundamental, el recurso de casación, el Supremo Tribunal de Justicia solamente tramitará y resolverá los recursos de esta categoría que se hubieren interpuesto antes de la vigencia de esta Constitución.
+Artículo 4º En virtud de haber sido derogado por el artículo 63, fracción I de esta Carta Fundamental, el recurso de casación, el Supremo Tribunal de Justicia solamente tramitará y resolverá los recursos de esta categoría que se hubieren interpuesto antes de la vigencia de esta Constitución.
 
 *ADICIONADO, P.O. 5 DE NOVIEMBRE DE 1970*
 
-**Artículo 5º.**
-
-Por una sola vez, circunscrita a los casos que en seguida se enumeran, la periodicidad establecida por los artículos 35 y 76 de la Constitución Política del Estado, para la elección de Diputados a la Legislatura Local y para Presidentes Municipales, Regidores y Síndicos de los Ayuntamientos, se regirá por los términos siguientes:
+Artículo 5º Por una sola vez, circunscrita a los casos que en seguida se enumeran, la periodicidad establecida por los artículos 35 y 76 de la Constitución Política del Estado, para la elección de Diputados a la Legislatura Local y para Presidentes Municipales, Regidores y Síndicos de los Ayuntamientos, se regirá por los términos siguientes:
 
 I. Los Diputados que se elijan el primer domingo de julio de 1971 para integrar la XLVIII Legislatura local, durarán 2 años en su cargo;
 
@@ -3450,15 +3524,15 @@ II. Los Presidentes Municipales, los Síndicos y los Regidores que se elijan el 
 
 *ADICIONADO, P.O. 5 DE NOVIEMBRE DE 1970*
 
-**Artículo 6º.**
-
-La Ley Electoral del Estado proveerá lo necesario en cada caso, a fin de que estas disposiciones tengan un exacto cumplimiento, y para que la modificación a la periodicidad establecida por los artículos constitucionales mencionados, se concrete precisamente a los casos enunciados en las dos fracciones del artículo anterior.
+Artículo 6º La Ley Electoral del Estado proveerá lo necesario en cada caso, a fin de que estas disposiciones tengan un exacto cumplimiento, y para que la modificación a la periodicidad establecida por los artículos constitucionales mencionados, se concrete precisamente a los casos enunciados en las dos fracciones del artículo anterior.
 
 Dada en Guanajuato, a los tres días del mes de septiembre del año de mil novecientos diecisiete.- Presidente, Lic. José M. Ortega, Diputado por el 2º Distrito.- Vice-Presidente, Lic. Catarino Juárez, Diputado por el 9º Distrito.- Primer Secretario, Zabulón Puente, Diputado pon (sic) el 3er Distrito.- Segundo Secretario, J. Cruz Torres jr., Diputado Suplente por el 8º Distrito.- Dr. Luis P. Bustamante, Diputado por el 1er. Distrito.- Dr. Anastasio López Escobedo, Diputado por el 4º Distrito.- J. Trinidad Covarrubias, Diputado por el 5º Distrito.- José J. López. Diputado por el 6º Distrito.- Bartolomé Gutiérrez L., Diputado suplente por el 7º Distrito.- Alfonso Ayala, Diputado por el 10º Distrito.- Juan Barrón, Diputado por el 11º Distrito.- Jesús Delgado, Diputado por el 12º Distrito.- Arnulfo M. Miranda, Diputado por el 13º Distrito.- Ricardo A. Alamán, Diputado por el 14º Distrito.- Manuel Delgado, Diputado por el 15º Distrito."
 
 Por tanto, mando se imprima, publique por bando solemne y circule para su debido cumplimiento.
 
 Dada en Guanajuato, a los tres días del mes de septiembre de mil novecientos diez y siete.
+
+El Gobernador
 
 Agustín Alcocer.
 
@@ -3470,9 +3544,7 @@ Lic. Francisco Espinosa.
 
 P.O. 23 DE MARZO DE 1919.
 
-**Artículo Segundo.**
-
-Las anteriores reformas surtirán sus efectos desde el día de la promulgación del presente Decreto, que se hará por bando solemne el 10 del mes actual.
+Artículo Segundo.- Las anteriores reformas surtirán sus efectos desde el día de la promulgación del presente Decreto, que se hará por bando solemne el 10 del mes actual.
 
 P.O. 30 DE NOVIEMBRE DE 1919.
 
@@ -3482,9 +3554,7 @@ II. Se faculta al Ejecutivo para que reforme, por lo que hace a plazos y fechas,
 
 P.O. 24 DE NOVIEMBRE DE 1921.
 
-**Artículo segundo.**
-
-:- Las reformas a que se refiere la presente Ley, comenzarán a surtir sus efectos desde el día de su publicación.
+Artículo segundo:- Las reformas a que se refiere la presente Ley, comenzarán a surtir sus efectos desde el día de su publicación.
 
 P.O. 28 DE MAYO DE 1922.
 
@@ -3496,9 +3566,7 @@ EL DECRETO DE REFORMAS CON ANTELACIÓN CITADO, NO SEÑALA DISPOSICIONES TRANSITO
 
 P.O. 22 DE MAYO DE 1924.
 
-**Artículo SEGUNDO.**
-
-: La presente reforma surtirá sus efectos desde la fecha de su promulgación.
+ARTICULO SEGUNDO: La presente reforma surtirá sus efectos desde la fecha de su promulgación.
 
 P.O. 8 DE JUNIO DE 1924.
 
@@ -3510,7 +3578,7 @@ EL DECRETO DE REFORMAS CON ANTELACIÓN CITADO, NO SEÑALA DISPOSICIONES TRANSITO
 
 P.O. 8 DE SEPTIEMBRE DE 1929.
 
-REPUBLICADO, P.O. 29 DE DICIEMBRE DE 1929.
+*REPUBLICADO, P.O. 29 DE DICIEMBRE DE 1929.*
 
 EL DECRETO DE REFORMAS CON ANTELACIÓN CITADO, NO SEÑALA DISPOSICIONES TRANSITORIAS EN RELACIÓN CON LA PUESTA EN VIGENCIA DE LOS TEXTOS MODIFICADOS, EN CONSECUENCIA, SERÁ APLICABLE SUPLETORIAMENTE EL ARTÍCULO 2° DEL CÓDIGO CIVIL VIGENTE.
 
@@ -3536,9 +3604,7 @@ EL DECRETO DE REFORMAS CON ANTELACIÓN CITADO, NO SEÑALA DISPOSICIONES TRANSITO
 
 P.O. 30 DE MARZO DE 1941.
 
-**Artículo Segundo.**
-
-: Este Decreto se publicará por bando solemne en todo el Estado.
+Artículo Segundo: Este Decreto se publicará por bando solemne en todo el Estado.
 
 P.O. 28 DE MARZO DE 1943.
 
@@ -3566,417 +3632,259 @@ EL DECRETO DE REFORMAS CON ANTELACIÓN CITADO, NO SEÑALA DISPOSICIONES TRANSITO
 
 P.O. 23 DE JULIO DE 1959.
 
-**Transitorio Unico.**
-
-Este Decreto entrará en vigor, a partir del día de su publicación en el Periódico Oficial del Estado.
+Unico.- Este Decreto entrará en vigor, a partir del día de su publicación en el Periódico Oficial del Estado.
 
 P.O. 28 DE DICIEMBRE DE 1961.
 
-**Artículo 1o.**
+Artículo 1o.- Este Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-Este Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo 2o.- Quedarán sin efecto los nombramientos de Magistrado Propietarios y Supernumerarios, hechos por la Legislatura del Estado funcionando en Colegio Electoral, salvo que sean reelectos al ser nombrados los Magistrados Propietarios en los términos del artículo 32, que se reforma, de la Constitución Política del Estado.
 
-**Artículo 2o.**
+Artículo 3o.- Los Jueces de Partido y Municipales actualmente en ejercicio cesarán en sus cargos, salvo que sean reelectos al hacerse los nombramientos en los términos del artículo 32, que se reforma, de esta Constitución.
 
-Quedarán sin efecto los nombramientos de Magistrado Propietarios y Supernumerarios, hechos por la Legislatura del Estado funcionando en Colegio Electoral, salvo que sean reelectos al ser nombrados los Magistrados Propietarios en los términos del artículo 32, que se reforma, de la Constitución Política del Estado.
+Artículo 4o.- Cuando las designaciones recaigan en Jueces de Partido que tengan más de dos años en el desempeño de su cargo, sólo podrán ser privados de él en los términos del artículo 66, que se reforman, de la Constitución Local.
 
-**Artículo 3o.**
+Artículo 5o.- Los asuntos que actualmente se tramitan en las Salas Unitarias del Supremo Tribunal de Justicia del Estado, se distribuirán entre los Magistrados de las Colegiadas, de cada Ramo, en igual número, para la sustanciación de los mismos o su resolución por las Salas, según proceda, de conformidad con la Ley Orgánica del Poder Judicial del Estado.
 
-Los Jueces de Partido y Municipales actualmente en ejercicio cesarán en sus cargos, salvo que sean reelectos al hacerse los nombramientos en los términos del artículo 32, que se reforma, de esta Constitución.
-
-**Artículo 4o.**
-
-Cuando las designaciones recaigan en Jueces de Partido que tengan más de dos años en el desempeño de su cargo, sólo podrán ser privados de él en los términos del artículo 66, que se reforman, de la Constitución Local.
-
-**Artículo 5o.**
-
-Los asuntos que actualmente se tramitan en las Salas Unitarias del Supremo Tribunal de Justicia del Estado, se distribuirán entre los Magistrados de las Colegiadas, de cada Ramo, en igual número, para la sustanciación de los mismos o su resolución por las Salas, según proceda, de conformidad con la Ley Orgánica del Poder Judicial del Estado.
-
-**Artículo 6o.**
-
-Los procesos penales que actualmente se tramitan en primera instancia, en las Salas Unitarias del Supremo Tribunal, pasarán a los Juzgados de Partido a quienes corresponda el conocimiento, y los que estén pendientes de sentencia por el Tribunal Pleno, en segunda instancia, pasarán a la Sala Penal.
+Artículo 6o.- Los procesos penales que actualmente se tramitan en primera instancia, en las Salas Unitarias del Supremo Tribunal, pasarán a los Juzgados de Partido a quienes corresponda el conocimiento, y los que estén pendientes de sentencia por el Tribunal Pleno, en segunda instancia, pasarán a la Sala Penal.
 
 P.O. 7 DE JULIO DE 1963.
 
-**Artículo Primero.**
+Artículo Primero.- Este decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
-Este decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
+Artículo Segundo.- Los tres Magistrados Propietarios que se nombren, para dar cumplimiento al precepto que se reforma, integrarán la Segunda Sala Penal Colegiada del Supremo Tribunal de Justicia del Estado.
 
-**Artículo Segundo.**
-
-Los tres Magistrados Propietarios que se nombren, para dar cumplimiento al precepto que se reforma, integrarán la Segunda Sala Penal Colegiada del Supremo Tribunal de Justicia del Estado.
-
-**Artículo Tercero.**
-
-Los asuntos que actualmente se tramitan en la Sala Penal Colegiada del Supremo Tribunal de Justicia del Estado, se distribuirán entre los Magistrados de las Salas Primera y Segunda del propio Ramo, en igual número, para la substanciación de los mismos o su resolución por dichas Salas, según proceda, de conformidad con la Ley Orgánica del Poder Judicial del Estado.
+Artículo Tercero.- Los asuntos que actualmente se tramitan en la Sala Penal Colegiada del Supremo Tribunal de Justicia del Estado, se distribuirán entre los Magistrados de las Salas Primera y Segunda del propio Ramo, en igual número, para la substanciación de los mismos o su resolución por dichas Salas, según proceda, de conformidad con la Ley Orgánica del Poder Judicial del Estado.
 
 P.O. 16 DE ENERO DE 1966.
 
-**Transitorio UNICO.**
-
-La presente reforma entrará en vigor el día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
+UNICO.- La presente reforma entrará en vigor el día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 8 DE OCTUBRE DE 1967.
 
-**Artículo 1o.**
+ARTICULO 1o. Estas reformas a la Constitución entrarán en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-Estas reformas a la Constitución entrarán en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
+ARTICULO 2o. Los Magistrados del Supremo Tribunal, los Jueces de Partido y los Municipales actualmente en funciones, concluirán su encargo el 31 de diciembre de 1967.
 
-**Artículo 2o.**
-
-Los Magistrados del Supremo Tribunal, los Jueces de Partido y los Municipales actualmente en funciones, concluirán su encargo el 31 de diciembre de 1967.
-
-**Artículo 3o.**
-
-Se derogan todas las disposiciones que se opongan a la presente reforma.
+ARTICULO 3o. Se derogan todas las disposiciones que se opongan a la presente reforma.
 
 P.O. 12 DE MAYO DE 1968.
 
-**Transitorio UNICO.**
-
-Estas reformas entrarán en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+UNICO.- Estas reformas entrarán en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 2 DE JULIO DE 1970.
 
-**Transitorio UNICO.**
-
-Este decreto entrará en vigor el día de su publicación en el Periódico Oficial del Gobierno del Estado.
+UNICO.- Este decreto entrará en vigor el día de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 5 DE NOVIEMBRE DE 1970.
 
-**Artículo SEGUNDO.**
-
-Estas adiciones entrarán en vigor el día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTICULO SEGUNDO.- Estas adiciones entrarán en vigor el día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 9 DE DICIEMBRE DE 1973.
 
-**Artículo UNICO.**
-
-Las reformas a la Constitución Política del Estado Libre y Soberano de Guanajuato, contenidas en este decreto, entrarán en vigor el día de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTICULO UNICO. Las reformas a la Constitución Política del Estado Libre y Soberano de Guanajuato, contenidas en este decreto, entrarán en vigor el día de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 23 DE DICIEMBRE DE 1973.
 
-**Artículo UNICO.**
-
-Este decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTICULO UNICO.- Este decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 29 DE DICIEMBRE DE 1974.
 
-**Artículo PRIMERO.**
+ARTICULO PRIMERO.- Este decreto entrará en vigor el día de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-Este decreto entrará en vigor el día de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-**Artículo SEGUNDO.**
-
-Se derogan todas las disposiciones de las leyes secundarias que se opongan a las contenidas en este decreto.
+ARTICULO SEGUNDO.- Se derogan todas las disposiciones de las leyes secundarias que se opongan a las contenidas en este decreto.
 
 P.O. 31 DE DICIEMBRE DE 1975.
 
-**Artículo UNICO.**
-
-Este decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTICULO UNICO.- Este decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 28 DE MARZO DE 1976.
 
-**Artículo UNICO.**
-
-Las reformas y adiciones a la Constitución Política del Estado de Guanajuato que se contienen en este Decreto, surtirán efecto el día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTICULO UNICO.- Las reformas y adiciones a la Constitución Política del Estado de Guanajuato que se contienen en este Decreto, surtirán efecto el día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 28 DE JULIO DE 1977.
 
-**Artículo UNICO.**
-
-Este Decreto surtirá efectos efectos (sic) a partir del día de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTICULO UNICO.- Este Decreto surtirá efectos efectos (sic) a partir del día de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 8 DE JUNIO DE 1978.
 
-**Artículo UNICO.**
-
-Este decreto entrará en vigor a los 3 días de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTICULO UNICO.- Este decreto entrará en vigor a los 3 días de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 30 DE NOVIEMBRE DE 1978.
 
-**Artículo UNICO.**
-
-Este decreto surtirá efectos el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTICULO UNICO.- Este decreto surtirá efectos el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 22 DE NOVIEMBRE DE 1979.
 
-**Artículo UNICO.**
-
-Este decreto surtirá efectos el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTICULO UNICO.- Este decreto surtirá efectos el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 21 DE AGOSTO DE 1980.
 
-**Artículo PRIMERO.**
+ARTICULO PRIMERO.- Las reformas a la Constitución Política del Estado de Guanajuato que se contiene en este Decreto, surtirán efectos el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-Las reformas a la Constitución Política del Estado de Guanajuato que se contiene en este Decreto, surtirán efectos el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTICULO SEGUNDO.- Las atribuciones, facultades y disposiciones que en la Legislación vigente en el Estado se confieren a las diversas dependencias del Poder Ejecutivo o a sus titulares, conforme a las anteriores denominaciones se asignan expresamente a las nuevas dependencias y titulares a que se refiere la Ley Orgánica del Poder Ejecutivo.
 
-**Artículo SEGUNDO.**
-
-Las atribuciones, facultades y disposiciones que en la Legislación vigente en el Estado se confieren a las diversas dependencias del Poder Ejecutivo o a sus titulares, conforme a las anteriores denominaciones se asignan expresamente a las nuevas dependencias y titulares a que se refiere la Ley Orgánica del Poder Ejecutivo.
-
-**Artículo TERCERO.**
-
-En consecuencia, la Secretaría de Finanzas, la Secretaría de Desarrollo Urbano y Obras Públicas y la Secretaría de Educación y Servicios Sociales, tendrán todas las facultades, atribuciones y responsabilidades que correspondían a la Tesorería General del Estado, a la Dirección General de Obras Públicas y a la Dirección General de Educación Pública, respectivamente, salvo las que expresamente se confieren en la vigente Ley Orgánica del Poder Ejecutivo a cualquier otra dependencia.
+ARTICULO TERCERO.- En consecuencia, la Secretaría de Finanzas, la Secretaría de Desarrollo Urbano y Obras Públicas y la Secretaría de Educación y Servicios Sociales, tendrán todas las facultades, atribuciones y responsabilidades que correspondían a la Tesorería General del Estado, a la Dirección General de Obras Públicas y a la Dirección General de Educación Pública, respectivamente, salvo las que expresamente se confieren en la vigente Ley Orgánica del Poder Ejecutivo a cualquier otra dependencia.
 
 P.O. 22 DE OCTUBRE DE 1982.
 
-**Artículo UNICO.**
-
-Este decreto entrará en vigor al tercer día de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTICULO UNICO.- Este decreto entrará en vigor al tercer día de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 17 DE FEBRERO DE 1984.
 
-**Artículo PRIMERO.**
+ARTICULO PRIMERO.- Las reformas y adiciones a la Constitución Política del Estado de Guanajuato, que se contienen en este Decreto, entrarán en vigor al tercer día de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
-Las reformas y adiciones a la Constitución Política del Estado de Guanajuato, que se contienen en este Decreto, entrarán en vigor al tercer día de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+ARTICULO SEGUNDO.- (DEROGADO, P.O. 15 DE NOVIEMBRE DE 1994)
 
-**Artículo SEGUNDO.**
-
-(DEROGADO, P.O. 15 DE NOVIEMBRE DE 1994)
-
-**Artículo TERCERO.**
-
-En los casos en que la Ley Secundaria se refiera a los Jueces Municipales, se entenderá que alude a los Jueces Menores que menciona este Decreto.
+ARTICULO TERCERO.- En los casos en que la Ley Secundaria se refiera a los Jueces Municipales, se entenderá que alude a los Jueces Menores que menciona este Decreto.
 
 *ADICIONADO, P.O. 23 DE OCTUBRE DE 1987*
 
-**Artículo CUARTO.**
-
-Los diputados que se elijan a la Quincuagésima Cuarta Legislatura del H. Congreso del Estado, durarán en funciones del 15 de septiembre de 1988 al 24 de septiembre de 1991.
+ARTICULO CUARTO.- Los diputados que se elijan a la Quincuagésima Cuarta Legislatura del H. Congreso del Estado, durarán en funciones del 15 de septiembre de 1988 al 24 de septiembre de 1991.
 
 P.O. 27 DE DICIEMBRE DE 1985.
 
 DECRETO No. 5
 
-**Artículo UNICO.**
-
-El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTICULO UNICO.- El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 27 DE DICIEMBRE DE 1985.
 
 DECRETO No. 6
 
-**Artículo PRIMERO.**
+ARTICULO PRIMERO.- El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-**Artículo SEGUNDO.**
-
-En todos los casos en que las leyes secundarias reglamentarias o cualesquiera otras disposiciones de carácter general se refieran a la Secretaría General del Gobierno o a la Secretaría de Finanzas, se entenderá que aluden a la Secretaría de Gobierno y a la Secretaría de Administración Financiara que se mencionan en el presente Decreto.
+ARTICULO SEGUNDO.- En todos los casos en que las leyes secundarias reglamentarias o cualesquiera otras disposiciones de carácter general se refieran a la Secretaría General del Gobierno o a la Secretaría de Finanzas, se entenderá que aluden a la Secretaría de Gobierno y a la Secretaría de Administración Financiara que se mencionan en el presente Decreto.
 
 P.O. 23 DE OCTUBRE DE 1987.
 
 DECRETO No. 136.
 
-**Artículo PRIMERO.**
+ARTICULO PRIMERO.- Este Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-Este Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTICULO SEGUNDO.- Las reformas a los artículos 55 de la Constitución y Segundo Transitorio de la misma, surtirán sus efectos a partir del 15 de septiembre de 1989.
 
-**Artículo SEGUNDO.**
-
-Las reformas a los artículos 55 de la Constitución y Segundo Transitorio de la misma, surtirán sus efectos a partir del 15 de septiembre de 1989.
-
-**Artículo TERCERO.**
-
-El Artículo Cuarto Transitorio, surtirá sus efectos a partir del 15 de septiembre de 1988.
+ARTICULO TERCERO.- El Artículo Cuarto Transitorio, surtirá sus efectos a partir del 15 de septiembre de 1988.
 
 P.O. 23 DE OCTUBRE DE 1987.
 
 DECRETO No. 137.
 
-**Artículo UNICO.**
-
-El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTICULO UNICO.- El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 24 DE JUNIO DE 1988.
 
 DECRETO No. 181.
 
-**Artículo UNICO.**
-
-El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTICULO UNICO.- El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 24 DE JUNIO DE 1988.
 
 DECRETO No. 182.
 
-**Artículo PRIMERO.**
+ARTICULO PRIMERO.- No se aplicará retroactivamente a los Magistrados que se encuentren en funciones, lo establecido por el artículo 86 reformado, de la Constitución Política del Estado.
 
-No se aplicará retroactivamente a los Magistrados que se encuentren en funciones, lo establecido por el artículo 86 reformado, de la Constitución Política del Estado.
-
-**Artículo SEGUNDO.**
-
-El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTICULO SEGUNDO.- El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 25 DE DICIEMBRE DE 1990.
 
-**Artículo UNICO.**
-
-El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTICULO UNICO.- El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 11 DE SEPTIEMBRE DE 1992.
 
-**Artículo UNICO.**
-
-El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTICULO UNICO.- El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 30 DE AGOSTO DE 1994.
 
-**Artículo PRIMERO.**
+ARTICULO PRIMERO.- EL PRESENTE DECRETO ENTRARA EN VIGOR EL CUARTO DIA SIGUIENTE AL DE SU PUBLICACION EN EL PERIODICO OFICIAL DEL GOBIERNO DEL ESTADO.
 
-EL PRESENTE DECRETO ENTRARA EN VIGOR EL CUARTO DIA SIGUIENTE AL DE SU PUBLICACION EN EL PERIODICO OFICIAL DEL GOBIERNO DEL ESTADO.
-
-**Artículo SEGUNDO.**
-
-LO PREVISTO EN LA FRACCION I DEL ARTICULO QUE REFORMA ESTE DECRETO, ENTRARA EN VIGOR EL DIA 3 DE SEPTIEMBRE DE 1994.
+ARTICULO SEGUNDO.- LO PREVISTO EN LA FRACCION I DEL ARTICULO QUE REFORMA ESTE DECRETO, ENTRARA EN VIGOR EL DIA 3 DE SEPTIEMBRE DE 1994.
 
 P.O. 15 DE NOVIEMBRE DE 1994.
 
-**Artículo PRIMERO.**
+ARTICULO PRIMERO.- EL PRESENTE DECRETO ENTRARA EN VIGOR EL CUARTO DIA SIGUIENTE AL DE SU PUBLICACION EN EL PERIODICO OFICIAL DEL GOBIERNO DEL ESTADO.
 
-EL PRESENTE DECRETO ENTRARA EN VIGOR EL CUARTO DIA SIGUIENTE AL DE SU PUBLICACION EN EL PERIODICO OFICIAL DEL GOBIERNO DEL ESTADO.
+ARTICULO SEGUNDO.- EL GOBERNADOR DEL ESTADO QUE SE ELIJA POPULARMENTE CON POSTERIORIDAD A LA ENTRADA EN VIGOR DEL PRESENTE DECRETO, DURARA EN FUNCIONES HASTA EL 25 DE SEPTIEMBRE DEL AÑO 2000.
 
-**Artículo SEGUNDO.**
+ARTICULO TERCERO.- LOS AYUNTAMIENTOS QUE SE ELIJAN EN JULIO DE 1997 O, EN SU CASO, LOS MIEMBROS DEL CONCEJO MUNICIPAL QUE DESIGNE EL CONGRESO, DURARAN EN FUNCIONES DEL 1o. DE ENERO DE 1998 AL 9 DE OCTUBRE DEL AÑO 2000.
 
-EL GOBERNADOR DEL ESTADO QUE SE ELIJA POPULARMENTE CON POSTERIORIDAD A LA ENTRADA EN VIGOR DEL PRESENTE DECRETO, DURARA EN FUNCIONES HASTA EL 25 DE SEPTIEMBRE DEL AÑO 2000.
+ARTICULO CUARTO.- EN TANTO SE CREA EL REGISTRO ESTATAL DE ELECTORES, QUEDARAN VIGENTES LOS CONVENIOS QUE SE TENGAN CELEBRADOS CON LA FEDERACION PARA EL USO DEL PADRON ELECTORAL, LAS LISTAS NOMINALES DE ELECTORES Y LA CREDENCIAL PARA VOTAR CON FOTOGRAFIA, EXPEDIDAS Y ELABORADAS POR LA AUTORIDAD ELECTORAL FEDERAL COMPETENTE.
 
-**Artículo TERCERO.**
+ARTICULO QUINTO.- LAS REFORMAS CONTENIDAS EN ESTE DECRETO NO SERAN APLICABLES EN NINGUNA DE SUS ETAPAS AL PROCESO ELECTORAL DE RENOVACION DE AYUNTAMIENTOS A CELEBRARSE EL 4 DE DICIEMBRE DE 1994. LA CITADA ELECCION SE REGIRA POR LAS NORMAS CONSTITUCIONALES Y ORDINARIAS VIGENTES CON ANTERIORIDAD A ESTA REFORMA.
 
-LOS AYUNTAMIENTOS QUE SE ELIJAN EN JULIO DE 1997 O, EN SU CASO, LOS MIEMBROS DEL CONCEJO MUNICIPAL QUE DESIGNE EL CONGRESO, DURARAN EN FUNCIONES DEL 1o. DE ENERO DE 1998 AL 9 DE OCTUBRE DEL AÑO 2000.
-
-**Artículo CUARTO.**
-
-EN TANTO SE CREA EL REGISTRO ESTATAL DE ELECTORES, QUEDARAN VIGENTES LOS CONVENIOS QUE SE TENGAN CELEBRADOS CON LA FEDERACION PARA EL USO DEL PADRON ELECTORAL, LAS LISTAS NOMINALES DE ELECTORES Y LA CREDENCIAL PARA VOTAR CON FOTOGRAFIA, EXPEDIDAS Y ELABORADAS POR LA AUTORIDAD ELECTORAL FEDERAL COMPETENTE.
-
-**Artículo QUINTO.**
-
-LAS REFORMAS CONTENIDAS EN ESTE DECRETO NO SERAN APLICABLES EN NINGUNA DE SUS ETAPAS AL PROCESO ELECTORAL DE RENOVACION DE AYUNTAMIENTOS A CELEBRARSE EL 4 DE DICIEMBRE DE 1994. LA CITADA ELECCION SE REGIRA POR LAS NORMAS CONSTITUCIONALES Y ORDINARIAS VIGENTES CON ANTERIORIDAD A ESTA REFORMA.
-
-**Artículo SEXTO.**
-
-SE DEJA SIN EFECTO, LA MINUTA PROYECTO DE DECRETO, NO PROMULGADA NI PUBLICADA, QUE REFORMA LOS ARTICULOS 17, EN SU PRIMER Y SEGUNDO PARRAFO; 42; 44 EN SUS FRACCIONES I Y IV; 46 EN SU FRACCION II; 48; 51; 63 EN SUS FRACCIONES VIII, IX Y X; 65 EN SU FRACCION III; 69 EN SUS FRACCIONES I Y II; 108 EN SU PRIMER PARRAFO; 111 EN SU FRACCION II; 116 Y 126; QUE ADICIONA LOS ARTICULOS 31 CON SUS PARRAFOS SEGUNDO A DECIMO CUARTO Y 63 EN SU FRACCION VIII CON SUS PARRAFOS SEGUNDO Y TERCERO Y EN SU FRACCION XXI, CON UN PARRAFO TERCERO; Y DEROGA EL PARRAFO TERCERO DEL ARTICULO 17 Y EL ARTICULO SEGUNDO TRANSITORIO DE LA CONSTITUCION POLITICA DEL ESTADO DE GUANAJUATO, APROBADA POR EL CONSTITUYENTE PERMANENTE Y DECLARADA POR LA H. QUINCUAGESIMA QUINTA LEGISLATURA, EN LA SESION DE FECHA 8 DE JULIO DE 1994.
+ARTICULO SEXTO.- SE DEJA SIN EFECTO, LA MINUTA PROYECTO DE DECRETO, NO PROMULGADA NI PUBLICADA, QUE REFORMA LOS ARTICULOS 17, EN SU PRIMER Y SEGUNDO PARRAFO; 42; 44 EN SUS FRACCIONES I Y IV; 46 EN SU FRACCION II; 48; 51; 63 EN SUS FRACCIONES VIII, IX Y X; 65 EN SU FRACCION III; 69 EN SUS FRACCIONES I Y II; 108 EN SU PRIMER PARRAFO; 111 EN SU FRACCION II; 116 Y 126; QUE ADICIONA LOS ARTICULOS 31 CON SUS PARRAFOS SEGUNDO A DECIMO CUARTO Y 63 EN SU FRACCION VIII CON SUS PARRAFOS SEGUNDO Y TERCERO Y EN SU FRACCION XXI, CON UN PARRAFO TERCERO; Y DEROGA EL PARRAFO TERCERO DEL ARTICULO 17 Y EL ARTICULO SEGUNDO TRANSITORIO DE LA CONSTITUCION POLITICA DEL ESTADO DE GUANAJUATO, APROBADA POR EL CONSTITUYENTE PERMANENTE Y DECLARADA POR LA H. QUINCUAGESIMA QUINTA LEGISLATURA, EN LA SESION DE FECHA 8 DE JULIO DE 1994.
 
 P.O. 24 DE MARZO DE 1995.
 
-**Artículo UNICO.**
-
-EL PRESENTE DECRETO ENTRARA EN VIGOR EL CUARTO DIA SIGUIENTE AL DE SU PUBLICACION EN EL PERIODICO OFICIAL DEL GOBIERNO DEL ESTADO.
+ARTICULO UNICO.- EL PRESENTE DECRETO ENTRARA EN VIGOR EL CUARTO DIA SIGUIENTE AL DE SU PUBLICACION EN EL PERIODICO OFICIAL DEL GOBIERNO DEL ESTADO.
 
 P.O. 24 DE DICIEMBRE DE 1996.
 
-**Artículo Primero.**
+Artículo Primero.- El presente decreto entrará en vigor al cuarto día siguiente a su publicación el Periódico Oficial del Gobierno del Estado.
 
-El presente decreto entrará en vigor al cuarto día siguiente a su publicación el Periódico Oficial del Gobierno del Estado.
+Artículo Segundo.- Las disposiciones relativas a la integración y funcionamiento del Consejo del Poder Judicial, entrarán en vigor el 1o. de abril de 1997.
 
-**Artículo Segundo.**
+Artículo Tercero.- Para los efectos del artículo 87 de esta Constitución que se reforma, corresponderá al Consejo del Poder Judicial iniciar los turnos alternativos para proponer al Congreso del Estado, el nombramiento de Magistrados.
 
-Las disposiciones relativas a la integración y funcionamiento del Consejo del Poder Judicial, entrarán en vigor el 1o. de abril de 1997.
+Artículo Cuarto.- Los Consejeros que integrarán el primer Consejo del Poder Judicial tendrán la siguiente duración en su cargo: el Juez de Partido un año; el Consejero Magistrado propuesto por el Ejecutivo dos años; el Consejero Magistrado propuesto por el Poder Judicial tres años y el Consejero Magistrado designado por el Poder Legislativo cuatro años.
 
-**Artículo Tercero.**
-
-Para los efectos del artículo 87 de esta Constitución que se reforma, corresponderá al Consejo del Poder Judicial iniciar los turnos alternativos para proponer al Congreso del Estado, el nombramiento de Magistrados.
-
-**Artículo Cuarto.**
-
-Los Consejeros que integrarán el primer Consejo del Poder Judicial tendrán la siguiente duración en su cargo: el Juez de Partido un año; el Consejero Magistrado propuesto por el Ejecutivo dos años; el Consejero Magistrado propuesto por el Poder Judicial tres años y el Consejero Magistrado designado por el Poder Legislativo cuatro años.
-
-**Artículo Quinto.**
-
-El actual Presidente del Supremo Tribunal de Justicia durará en su cargo hasta la primera sesión del Pleno del Supremo Tribunal de Justicia, que se celebrará en el mes de enero de 1998.
+Artículo Quinto.- El actual Presidente del Supremo Tribunal de Justicia durará en su cargo hasta la primera sesión del Pleno del Supremo Tribunal de Justicia, que se celebrará en el mes de enero de 1998.
 
 En la elección de Presidente del Supremo Tribunal de Justicia que tendrá lugar en el mes de enero de 1998, en los términos del artículo 84 de esta Constitución que se reforma, serán elegibles todos los Magistrados Propietarios.
 
-**Artículo Sexto.**
-
-Los Magistrados que actualmente integran el Supremo Tribunal de Justicia durarán en su cargo seis años a partir de la fecha de su nombramiento.
+Artículo Sexto.- Los Magistrados que actualmente integran el Supremo Tribunal de Justicia durarán en su cargo seis años a partir de la fecha de su nombramiento.
 
 P.O. 18 DE JUNIO DE 1999.
 
-**Artículo UNICO.**
-
-El presente decreto entrará en vigor el cuarto día siguiente al de su publicación el Periódico Oficial del Gobierno del Estado.
+ARTÍCULO UNICO.- El presente decreto entrará en vigor el cuarto día siguiente al de su publicación el Periódico Oficial del Gobierno del Estado.
 
 P.O. 20 DE MARZO DE 2001.
 
-**Artículo Primero.**
+Artículo Primero.- El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Segundo.- El Congreso del Estado, deberá establecer el procedimiento y condiciones en que el Ejecutivo del Estado transfiera a los Municipios el servicio público de transporte de pasajeros, urbano y suburbano en ruta fija y realizar las adecuaciones necesarias a las Leyes en materia de transporte, conforme a lo dispuesto en este decreto, a más tardar en un año a partir de su entrada en vigor.
 
-**Artículo Segundo.**
-
-El Congreso del Estado, deberá establecer el procedimiento y condiciones en que el Ejecutivo del Estado transfiera a los Municipios el servicio público de transporte de pasajeros, urbano y suburbano en ruta fija y realizar las adecuaciones necesarias a las Leyes en materia de transporte, conforme a lo dispuesto en este decreto, a más tardar en un año a partir de su entrada en vigor.
-
-**Artículo Tercero.**
-
-La derogación a la fracción V del artículo 63 entrará en vigor 180 días posteriores a la fecha de publicación del presente decreto.
+Artículo Tercero.- La derogación a la fracción V del artículo 63 entrará en vigor 180 días posteriores a la fecha de publicación del presente decreto.
 
 Los procedimientos fundados en la fracción V del artículo 63 que se encuentren en trámite ante el Congreso del Estado, continuarán desahogándose en los términos acordados por él mismo.
 
-**Artículo Cuarto.**
-
-La fracción XV del artículo 89 entrará en vigor 180 días posteriores a la fecha de publicación del presente decreto. En ese término se adecuarán las Leyes respectivas para establecer la substanciación del procedimiento.
+Artículo Cuarto.- La fracción XV del artículo 89 entrará en vigor 180 días posteriores a la fecha de publicación del presente decreto. En ese término se adecuarán las Leyes respectivas para establecer la substanciación del procedimiento.
 
 P.O. 19 DE ABRIL DE 2002.
 
-**Artículo Primero.**
+Artículo Primero.- El presente decreto entrará en vigor al cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente decreto entrará en vigor al cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-**Artículo Segundo.**
-
-El Congreso del Estado emitirá la Ley que regule los mecanismos de participación ciudadana establecidos en el presente decreto a más tardar en seis meses contados a partir de su entrada en vigor.
+Artículo Segundo.- El Congreso del Estado emitirá la Ley que regule los mecanismos de participación ciudadana establecidos en el presente decreto a más tardar en seis meses contados a partir de su entrada en vigor.
 
 P.O. 15 DE ABRIL DE 2003.
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado, salvo lo dispuesto en los siguientes transitorios.
 
-El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado, salvo lo dispuesto en los siguientes transitorios.
-
-**Artículo SEGUNDO.**
-
-El Órgano de Fiscalización Superior, iniciará su funcionamiento el 1º primero de enero del año 2004 dos mil cuatro, previa publicación de su Ley Reglamentaria.
+ARTÍCULO SEGUNDO.- El Órgano de Fiscalización Superior, iniciará su funcionamiento el 1º primero de enero del año 2004 dos mil cuatro, previa publicación de su Ley Reglamentaria.
 
 Las referencias a la Contaduría Mayor de Hacienda, se entenderán hechas al Órgano de Fiscalización Superior.
 
-**Artículo TERCERO.**
+ARTÍCULO TERCERO.- En tanto el Órgano de Fiscalización Superior no empiece a ejercer las atribuciones a que se refiere este Decreto, la Contaduría Mayor de Hacienda continuará ejerciendo las atribuciones que actualmente tiene conforme al Artículo 66 de la Constitución Política del Estado, antes de su reforma, y de la Ley Orgánica del Poder Legislativo del Estado de Guanajuato, así como de la Ley Reglamentaria de la Contaduría Mayor de Hacienda del Congreso del Estado de Guanajuato y demás disposiciones jurídicas aplicables vigentes hasta antes de la entrada en funciones del Órgano de Fiscalización Superior.
 
-En tanto el Órgano de Fiscalización Superior no empiece a ejercer las atribuciones a que se refiere este Decreto, la Contaduría Mayor de Hacienda continuará ejerciendo las atribuciones que actualmente tiene conforme al Artículo 66 de la Constitución Política del Estado, antes de su reforma, y de la Ley Orgánica del Poder Legislativo del Estado de Guanajuato, así como de la Ley Reglamentaria de la Contaduría Mayor de Hacienda del Congreso del Estado de Guanajuato y demás disposiciones jurídicas aplicables vigentes hasta antes de la entrada en funciones del Órgano de Fiscalización Superior.
-
-**Artículo CUARTO.**
-
-Los servidores públicos de la Contaduría Mayor de Hacienda no serán afectados en sus derechos laborales con motivo de la entrada en vigor de este Decreto y de las leyes que en consecuencia se emitan.
+ARTÍCULO CUARTO.- Los servidores públicos de la Contaduría Mayor de Hacienda no serán afectados en sus derechos laborales con motivo de la entrada en vigor de este Decreto y de las leyes que en consecuencia se emitan.
 
 Una vez creado el Órgano de Fiscalización Superior, todos los recursos materiales y patrimoniales de la Contaduría Mayor de Hacienda, pasarán a formar parte de dicho Órgano.
 
 P.O. 23 DE DICIEMBRE DE 2003.
 
-**Artículo Primero.**
+Artículo Primero.- El presente decreto entrará en vigor el día 1º primero de enero del 2004 dos mil cuatro.
 
-El presente decreto entrará en vigor el día 1º primero de enero del 2004 dos mil cuatro.
+Artículo Segundo.- El Estado y los Municipios deberán contemplar en sus respectivos presupuestos de egresos, a partir de los correspondientes al ejercicio fiscal del 2004 dos mil cuatro, una partida especial para hacer frente a su responsabilidad patrimonial.
 
-**Artículo Segundo.**
-
-El Estado y los Municipios deberán contemplar en sus respectivos presupuestos de egresos, a partir de los correspondientes al ejercicio fiscal del 2004 dos mil cuatro, una partida especial para hacer frente a su responsabilidad patrimonial.
-
-**Artículo Tercero.**
-
-La reforma al artículo 51 entrará en vigor a partir del 25 veinticinco de septiembre del año 2004 dos mil cuatro.
+Artículo Tercero.- La reforma al artículo 51 entrará en vigor a partir del 25 veinticinco de septiembre del año 2004 dos mil cuatro.
 
 P.O. 18 DE MARZO DE 2005.
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTÍCULO SEGUNDO.- El Ayuntamiento de San Miguel de Allende se sustituirá en todos los derechos, obligaciones, personalidad jurídica y patrimonio propio del Ayuntamiento de Allende, a la entrada en vigor del presente Decreto.
 
-**Artículo SEGUNDO.**
-
-El Ayuntamiento de San Miguel de Allende se sustituirá en todos los derechos, obligaciones, personalidad jurídica y patrimonio propio del Ayuntamiento de Allende, a la entrada en vigor del presente Decreto.
-
-**Artículo TERCERO.**
-
-Una vez que sancione y promulgue el presente Decreto el Gobernador del Estado, remítase copia de la publicación en el Periódico Oficial del Gobierno del Estado y de su dictamen, a las siguientes autoridades:
+ARTÍCULO TERCERO.- Una vez que sancione y promulgue el presente Decreto el Gobernador del Estado, remítase copia de la publicación en el Periódico Oficial del Gobierno del Estado y de su dictamen, a las siguientes autoridades:
 
 Municipales:
 
@@ -4006,27 +3914,17 @@ Federales:
 
 6.- Organismos Autónomos.
 
-**Artículo CUARTO.**
+ARTÍCULO CUARTO.- Cualquier referencia que en las Leyes, Decretos u otros ordenamientos exista al Municipio de Allende, se entenderán hechas al Municipio de San Miguel de Allende.
 
-Cualquier referencia que en las Leyes, Decretos u otros ordenamientos exista al Municipio de Allende, se entenderán hechas al Municipio de San Miguel de Allende.
-
-**Artículo QUINTO.**
-
-El Ayuntamiento de San Miguel de Allende realizará en el ámbito de su competencia, dentro de los ciento ochenta días siguientes a la entrada en vigor del presente Decreto, todas las modificaciones a sus Reglamentos Municipales, Bandos de Policía y Buen Gobierno, circulares y demás disposiciones administrativas de observancia general que sean conducentes para adecuarse a las disposiciones del presente Decreto.
+ARTÍCULO QUINTO.- El Ayuntamiento de San Miguel de Allende realizará en el ámbito de su competencia, dentro de los ciento ochenta días siguientes a la entrada en vigor del presente Decreto, todas las modificaciones a sus Reglamentos Municipales, Bandos de Policía y Buen Gobierno, circulares y demás disposiciones administrativas de observancia general que sean conducentes para adecuarse a las disposiciones del presente Decreto.
 
 P.O. 20 DE DICIEMBRE DE 2005.
 
-**Transitorio Primero.**
+Primero.- El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+Segundo.- El Ayuntamiento de Dolores Hidalgo Cuna de la Independencia Nacional, se sustituirá en todos los derechos, obligaciones, personalidad jurídica y patrimonio propio del Ayuntamiento de Dolores Hidalgo, a la entrada en vigor del presente Decreto.
 
-**Transitorio Segundo.**
-
-El Ayuntamiento de Dolores Hidalgo Cuna de la Independencia Nacional, se sustituirá en todos los derechos, obligaciones, personalidad jurídica y patrimonio propio del Ayuntamiento de Dolores Hidalgo, a la entrada en vigor del presente Decreto.
-
-**Transitorio Tercero.**
-
-Una vez que sancione y promulgue el presente Decreto el Gobernador del Estado, remítase copia de la publicación en el Periódico Oficial del Gobierno del Estado y de su dictamen, a las siguientes autoridades:
+Tercero.- Una vez que sancione y promulgue el presente Decreto el Gobernador del Estado, remítase copia de la publicación en el Periódico Oficial del Gobierno del Estado y de su dictamen, a las siguientes autoridades:
 
 Municipales:
 
@@ -4056,169 +3954,103 @@ Federales:
 
 6.- Organismos Autónomos.
 
-**Transitorio Cuarto.**
+Cuarto.- Cualquier referencia que en las Leyes, Decretos u otros ordenamientos exista al Municipio de Dolores Hidalgo, se entenderá hecha al Municipio de Dolores Hidalgo Cuna de la Independencia Nacional.
 
-Cualquier referencia que en las Leyes, Decretos u otros ordenamientos exista al Municipio de Dolores Hidalgo, se entenderá hecha al Municipio de Dolores Hidalgo Cuna de la Independencia Nacional.
-
-**Transitorio Quinto.**
-
-El ayuntamiento de Dolores Hidalgo Cuna de la Independencia Nacional, realizará en el ámbito de su competencia, dentro de los ciento ochenta días siguientes a la entrada en vigor del presente Decreto, todas las modificaciones a sus reglamentos municipales, bandos de policía y buen gobierno, circulares y demás disposiciones administrativas de observancia general que sean conducentes para adecuarse a las disposiciones del presente Decreto.
+Quinto.- El ayuntamiento de Dolores Hidalgo Cuna de la Independencia Nacional, realizará en el ámbito de su competencia, dentro de los ciento ochenta días siguientes a la entrada en vigor del presente Decreto, todas las modificaciones a sus reglamentos municipales, bandos de policía y buen gobierno, circulares y demás disposiciones administrativas de observancia general que sean conducentes para adecuarse a las disposiciones del presente Decreto.
 
 P.O. 16 DE JUNIO DE 2006.
 
-**Artículo Primero.**
+Artículo Primero. El presente Decreto entrará en vigor al cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado, para el efecto de que el Congreso del Estado emita las leyes que lo reglamente. El Congreso habrá de aprobar las leyes respectivas antes del 31 de agosto del presente año.
 
-El presente Decreto entrará en vigor al cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado, para el efecto de que el Congreso del Estado emita las leyes que lo reglamente. El Congreso habrá de aprobar las leyes respectivas antes del 31 de agosto del presente año.
+Artículo Segundo. El sistema a que se refiere el artículo 13 que se reforma mediante el presente operará a partir del 12 doce de septiembre del año 2006 dos mil seis.
 
-**Artículo Segundo.**
-
-El sistema a que se refiere el artículo 13 que se reforma mediante el presente operará a partir del 12 doce de septiembre del año 2006 dos mil seis.
-
-**Artículo Tercero.**
-
-En la Ley se precisará la situación jurídica que deberá corresponder a las personas que encontrándose bajo los supuestos a que se contrae el presente decreto, estén siendo objeto de tratamiento previsto por la Ley de Justicia para Menores; de averiguación previa; de proceso judicial o de ejecución de sentencia, en el momento en que entre en vigor dicha Ley.
+Artículo Tercero. En la Ley se precisará la situación jurídica que deberá corresponder a las personas que encontrándose bajo los supuestos a que se contrae el presente decreto, estén siendo objeto de tratamiento previsto por la Ley de Justicia para Menores; de averiguación previa; de proceso judicial o de ejecución de sentencia, en el momento en que entre en vigor dicha Ley.
 
 P.O. 7 DE NOVIEMBRE DE 2006.
 
-**Artículo Primero.**
+Artículo Primero.- El presente Decreto entrará en vigor al cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente Decreto entrará en vigor al cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Segundo.- Los procedimientos para la evaluación de Magistrados a cargo de la Comisión prevista en el párrafo último del artículo 83, no podrán iniciar hasta en tanto no se reforme la Ley Orgánica del Poder Judicial del Estado de Guanajuato.
 
-**Artículo Segundo.**
+Artículo Tercero.- El Congreso del Estado habrá de aprobar las adecuaciones a la Ley Orgánica del Poder Judicial del Estado de Guanajuato, a más tardar antes del 31 de diciembre de 2006.
 
-Los procedimientos para la evaluación de Magistrados a cargo de la Comisión prevista en el párrafo último del artículo 83, no podrán iniciar hasta en tanto no se reforme la Ley Orgánica del Poder Judicial del Estado de Guanajuato.
-
-**Artículo Tercero.**
-
-El Congreso del Estado habrá de aprobar las adecuaciones a la Ley Orgánica del Poder Judicial del Estado de Guanajuato, a más tardar antes del 31 de diciembre de 2006.
-
-**Artículo Cuarto.**
-
-Los Consejeros Magistrados que actualmente integran el Consejo del Poder Judicial asumirán las facultades y las obligaciones que en este Decreto se otorgan a los integrantes del Consejo del Poder Judicial.
+Artículo Cuarto.- Los Consejeros Magistrados que actualmente integran el Consejo del Poder Judicial asumirán las facultades y las obligaciones que en este Decreto se otorgan a los integrantes del Consejo del Poder Judicial.
 
 P.O. 14 DE NOVIEMBRE DE 2006.
 
-**Artículo Primero.**
+Artículo Primero.- El presente Decreto entrará en vigor al cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente Decreto entrará en vigor al cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Segundo.- La educación preescolar será obligatoria para todos en los términos que señala el artículo quinto transitorio del decreto de reforma a la Constitución Política de los Estados Unidos Mexicanos, publicado en el Diario Oficial de la Federación el 12 de noviembre de 2002.
 
-**Artículo Segundo.**
+Artículo Tercero.- Los presupuestos estatales y municipales incluirán los recursos necesarios para: la construcción, ampliación y equipamiento de la infraestructura suficiente para la cobertura progresiva de los servicios de educación preescolar; con sus correspondientes programas de formación profesional del personal docente así como de dotación de materiales de estudio gratuito para maestros y alumnos. Para las comunidades rurales alejadas de los centros urbanos y las zonas donde no haya sido posible establecer infraestructura para la prestación del servicio de educación preescolar, las autoridades educativas estatales en coordinación con las municipales, establecerán los programas especiales que se requieran y tomarán las decisiones pertinentes para asegurar el acceso de los educandos a los servicios de educación primaria.
 
-La educación preescolar será obligatoria para todos en los términos que señala el artículo quinto transitorio del decreto de reforma a la Constitución Política de los Estados Unidos Mexicanos, publicado en el Diario Oficial de la Federación el 12 de noviembre de 2002.
+Artículo Cuarto.- El Gobierno del Estado celebrará con el Gobierno Federal convenios de colaboración que les permitan cumplir con la obligatoriedad de la educación preescolar en los términos establecidos en los artículos anteriores.
 
-**Artículo Tercero.**
-
-Los presupuestos estatales y municipales incluirán los recursos necesarios para: la construcción, ampliación y equipamiento de la infraestructura suficiente para la cobertura progresiva de los servicios de educación preescolar; con sus correspondientes programas de formación profesional del personal docente así como de dotación de materiales de estudio gratuito para maestros y alumnos. Para las comunidades rurales alejadas de los centros urbanos y las zonas donde no haya sido posible establecer infraestructura para la prestación del servicio de educación preescolar, las autoridades educativas estatales en coordinación con las municipales, establecerán los programas especiales que se requieran y tomarán las decisiones pertinentes para asegurar el acceso de los educandos a los servicios de educación primaria.
-
-**Artículo Cuarto.**
-
-El Gobierno del Estado celebrará con el Gobierno Federal convenios de colaboración que les permitan cumplir con la obligatoriedad de la educación preescolar en los términos establecidos en los artículos anteriores.
-
-**Artículo Quinto.**
-
-Una vez que entre en vigor el presente decreto, deberán impulsarse las reformas y adiciones a la Ley de Educación para el Estado de Guanajuato y demás disposiciones legales aplicables en la materia.
+Artículo Quinto.- Una vez que entre en vigor el presente decreto, deberán impulsarse las reformas y adiciones a la Ley de Educación para el Estado de Guanajuato y demás disposiciones legales aplicables en la materia.
 
 P.O. 8 DE AGOSTO DE 2008.
 
 DECRETO NÚMERO 162, QUE REFORMAN Y ADICIONAN LOS ARTICULOS 82, 117 Y LA SECCIÓN TERCERA AL CAPÍTULO TERCERO DEL TÍTULO QUINTO DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO.
 
-**Transitorio ÚNICO.**
-
-El presente decreto entrará en vigor al cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+ÚNICO. El presente decreto entrará en vigor al cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 8 DE AGOSTO DE 2008.
 
 DECRETO NÚMERO 163, QUE REFORMAN Y ADICIONAN LOS ARTÍCULOS 17, 31, 46, 53, 111 Y 122 DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO.
 
-**Artículo Primero.**
+Artículo Primero.- El presente decreto entrará en vigor al cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente decreto entrará en vigor al cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-**Artículo Segundo.**
-
-La modificación a la competencia del Tribunal Electoral del Estado de Guanajuato, a que se refiere el artículo 31 de este decreto, surtirá efectos a partir del 1 de noviembre de 2009.
+Artículo Segundo.- La modificación a la competencia del Tribunal Electoral del Estado de Guanajuato, a que se refiere el artículo 31 de este decreto, surtirá efectos a partir del 1 de noviembre de 2009.
 
 P.O. 8 DE AGOSTO DE 2008.
 
 DECRETO NÚMERO 164, QUE REFORMAN Y ADICIONAN LOS ARTÍCULOS 63, 77 Y 117 DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO.
 
-**Artículo Único.**
-
-El presente decreto entrará en vigor al cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Único. El presente decreto entrará en vigor al cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 26 DE MAYO DE 2009.
 
-**Artículo Único.**
-
-El presente decreto entrará en vigor al cuarto día posterior al de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Único.- El presente decreto entrará en vigor al cuarto día posterior al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 23 DE JUNIO DE 2009.
 
-**Artículo Primero.**
+Artículo Primero. El presente Decreto iniciará su vigencia al cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente Decreto iniciará su vigencia al cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-**Artículo Segundo.**
-
-Por única ocasión el informe de gobierno sobre el estado que guarda la Administración Pública, que habrá de enviar el Gobernador, el primer jueves de marzo de 2010, abarcará, además, el periodo comprendido del 1 de agosto al 31 de diciembre de 2008.
+Artículo Segundo. Por única ocasión el informe de gobierno sobre el estado que guarda la Administración Pública, que habrá de enviar el Gobernador, el primer jueves de marzo de 2010, abarcará, además, el periodo comprendido del 1 de agosto al 31 de diciembre de 2008.
 
 P.O. 21 DE JULIO DE 2009.
 
-**Artículo Primero.**
+Artículo Primero.- El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente Decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Segundo.- La prohibición para el desempeño de un cargo de elección popular, con otro cargo o empleo público, comenzará a regir para los presidentes municipales, síndicos y regidores propietarios que se elijan a partir de las elecciones de Ayuntamientos para el periodo 2009-2012.
 
-**Artículo Segundo.**
-
-La prohibición para el desempeño de un cargo de elección popular, con otro cargo o empleo público, comenzará a regir para los presidentes municipales, síndicos y regidores propietarios que se elijan a partir de las elecciones de Ayuntamientos para el periodo 2009-2012.
-
-**Artículo Tercero.**
-
-El Congreso del Estado efectuará las adecuaciones respecto a la incompatibilidad de cargos correspondientes en la legislación estatal, dentro de los ciento ochenta días naturales siguientes a la entrada en vigor del presente decreto.
+Artículo Tercero.- El Congreso del Estado efectuará las adecuaciones respecto a la incompatibilidad de cargos correspondientes en la legislación estatal, dentro de los ciento ochenta días naturales siguientes a la entrada en vigor del presente decreto.
 
 P.O. 21 DE AGOSTO DE 2009.
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigor el 1° primero de noviembre del 2009, dos mil nueve, previa su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Único. El presente Decreto entrará en vigor el 1° primero de noviembre del 2009, dos mil nueve, previa su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 26 DE FEBRERO DE 2010.
 
-**Artículo Primero.**
+Artículo Primero. El presente Decreto entrará en vigor al cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado, con las excepciones dispuestas en los artículos transitorios siguientes.
 
-El presente Decreto entrará en vigor al cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado, con las excepciones dispuestas en los artículos transitorios siguientes.
-
-**Artículo Segundo.**
-
-El sistema procesal penal acusatorio previsto en los artículos 2 párrafos sexto y último; 6 párrafos primero, segundo y undécimo; 7 párrafo tercero; 9; 10 y 11 párrafo tercero, de esta Constitución, entrará en vigor cuando lo establezcan las legislaciones secundarias correspondientes, sin que dicho término exceda al 19 de junio de 2016.
+Artículo Segundo. El sistema procesal penal acusatorio previsto en los artículos 2 párrafos sexto y último; 6 párrafos primero, segundo y undécimo; 7 párrafo tercero; 9; 10 y 11 párrafo tercero, de esta Constitución, entrará en vigor cuando lo establezcan las legislaciones secundarias correspondientes, sin que dicho término exceda al 19 de junio de 2016.
 
 El Poder Legislativo deberá emitir una declaratoria que se publicará en el Periódico Oficial del Gobierno del Estado, en la que señale expresamente que el sistema procesal penal acusatorio ha sido incorporado plenamente en el Estado Libre y Soberano de Guanajuato y en consecuencia, las garantías que consagran la Constitución Política de los Estados Unidos Mexicanos y esta Constitución, regularán la forma y términos en que se substanciarán los procedimientos penales.
 
-**Artículo Tercero.**
+Artículo Tercero. (DEROGADO, P.O. 1 DE DICIEMBRE DE 2015)
 
-(DEROGADO, P.O. 1 DE DICIEMBRE DE 2015)
+Artículo Cuarto. El nuevo sistema de reinserción previsto en el párrafo segundo del artículo 8 de esta Constitución, así como el régimen, de modificación y duración de penas, establecido en el párrafo cuarto del artículo 8 de esta Constitución, entrará en vigor cuando lo establezca la legislación secundaria correspondiente, sin que pueda exceder del diecinueve de junio de dos mil once.
 
-**Artículo Cuarto.**
-
-El nuevo sistema de reinserción previsto en el párrafo segundo del artículo 8 de esta Constitución, así como el régimen, de modificación y duración de penas, establecido en el párrafo cuarto del artículo 8 de esta Constitución, entrará en vigor cuando lo establezca la legislación secundaria correspondiente, sin que pueda exceder del diecinueve de junio de dos mil once.
-
-**Artículo Quinto.**
-
-El Congreso del Estado deberá aprobar y destinar los recursos necesarios para la reforma del sistema de justicia penal y de seguridad pública del Estado, a través de las erogaciones plurianuales que deberán señalarse en forma expresa en el presupuesto general de egresos del estado del ejercicio presupuestal inmediato siguiente a la entrada en vigor del presente decreto y en los subsecuentes presupuestos de egresos. Estas erogaciones plurianuales deberán aplicarse al diseño de las reformas legales, los cambios organizacionales, la construcción y operación de la infraestructura y la capacitación necesarias.
+Artículo Quinto. El Congreso del Estado deberá aprobar y destinar los recursos necesarios para la reforma del sistema de justicia penal y de seguridad pública del Estado, a través de las erogaciones plurianuales que deberán señalarse en forma expresa en el presupuesto general de egresos del estado del ejercicio presupuestal inmediato siguiente a la entrada en vigor del presente decreto y en los subsecuentes presupuestos de egresos. Estas erogaciones plurianuales deberán aplicarse al diseño de las reformas legales, los cambios organizacionales, la construcción y operación de la infraestructura y la capacitación necesarias.
 
 P.O. 5 DE MARZO DE 2010.
 
-**Artículo Primero.**
+Artículo Primero. El presente Decreto entrará en vigor al cuarto día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
-El presente Decreto entrará en vigor al cuarto día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Segundo. Las remuneraciones que en el actual ejercicio sean superiores a la máxima establecida en el presente Decreto, deberán ser ajustadas o disminuidas en los presupuestos de egresos correspondientes al ejercicio fiscal del año siguiente a aquél en que haya entrado en vigor el presente Decreto.
 
-**Artículo Segundo.**
-
-Las remuneraciones que en el actual ejercicio sean superiores a la máxima establecida en el presente Decreto, deberán ser ajustadas o disminuidas en los presupuestos de egresos correspondientes al ejercicio fiscal del año siguiente a aquél en que haya entrado en vigor el presente Decreto.
-
-**Artículo Tercero.**
-
-A partir del ejercicio fiscal del año siguiente a aquél en que haya entrado en vigor el presente Decreto, las percepciones de los magistrados, consejeros y los jueces del Poder Judicial del Estado, los magistrados del Tribunal Electoral del Estado de Guanajuato, los integrantes del Consejo General del Instituto Electoral del Estado de Guanajuato, los magistrados del Tribunal Contencioso Administrativo del Estado de Guanajuato y los titulares de los organismos autónomos que esta Constitución y las leyes reconocen como tales, así como los Ayuntamientos y los titulares de las dependencias de la administración centralizada y de las entidades paramunicipales, que actualmente estén en funciones, se sujetarán a lo siguiente:
+Artículo Tercero. A partir del ejercicio fiscal del año siguiente a aquél en que haya entrado en vigor el presente Decreto, las percepciones de los magistrados, consejeros y los jueces del Poder Judicial del Estado, los magistrados del Tribunal Electoral del Estado de Guanajuato, los integrantes del Consejo General del Instituto Electoral del Estado de Guanajuato, los magistrados del Tribunal Contencioso Administrativo del Estado de Guanajuato y los titulares de los organismos autónomos que esta Constitución y las leyes reconocen como tales, así como los Ayuntamientos y los titulares de las dependencias de la administración centralizada y de las entidades paramunicipales, que actualmente estén en funciones, se sujetarán a lo siguiente:
 
 a) Las retribuciones nominales señaladas en los presupuestos vigentes superiores al monto máximo previsto en el artículo 134 fracción II de esta Constitución se mantendrán durante el tiempo que dure su encargo.
 
@@ -4226,43 +4058,29 @@ b) Las remuneraciones adicionales a las nominales, tales como gratificaciones, p
 
 c) Los incrementos a las retribuciones nominales o adicionales sólo podrán realizarse si la remuneración total no excede el monto máximo antes referido.
 
-**Artículo Cuarto.**
-
-Los Poderes del Estado y los Ayuntamientos en el ámbito de su competencia, deberán expedir o adecuar la legislación o disposiciones administrativas, según corresponda, de conformidad con los términos del presente Decreto, dentro de un plazo de 180 días naturales siguientes a su entrada en vigor.
+Artículo Cuarto. Los Poderes del Estado y los Ayuntamientos en el ámbito de su competencia, deberán expedir o adecuar la legislación o disposiciones administrativas, según corresponda, de conformidad con los términos del presente Decreto, dentro de un plazo de 180 días naturales siguientes a su entrada en vigor.
 
 P.O. 7 DE OCTUBRE DE 2011.
 
-**Artículo Único.**
-
-El presente Decreto iniciará su vigencia al cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Único. El presente Decreto iniciará su vigencia al cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 15 DE MAYO DE 2012.
 
-**Artículo primero.**
-
-El presente Decreto entrará en vigor al cuarto día siguiente a su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo primero. El presente Decreto entrará en vigor al cuarto día siguiente a su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
 Las disposiciones contenidas en la reforma al artículo 51, comenzarán su vigencia al veinticinco de septiembre de dos mil doce.
 
-**Artículo segundo.**
-
-El término de siete años en el encargo del titular del Órgano de Fiscalización Superior del Congreso del Estado que señala el último párrafo del artículo 66 será aplicable a partir de la designación de un nuevo titular del Órgano de Fiscalización Superior del Congreso del Estado, a la conclusión de la designación del actual titular, o en su caso, si es el supuesto de designar un nuevo titular, por cualquiera de las cusas (sic) señaladas en esta Constitución y en la Ley de Fiscalización Superior del Estado de Guanajuato.
+Artículo segundo. El término de siete años en el encargo del titular del Órgano de Fiscalización Superior del Congreso del Estado que señala el último párrafo del artículo 66 será aplicable a partir de la designación de un nuevo titular del Órgano de Fiscalización Superior del Congreso del Estado, a la conclusión de la designación del actual titular, o en su caso, si es el supuesto de designar un nuevo titular, por cualquiera de las cusas (sic) señaladas en esta Constitución y en la Ley de Fiscalización Superior del Estado de Guanajuato.
 
 P.O. 17 DE MAYO DE 2013.
 
 DECRETO NÚMERO 64, POR EL QUE SE REFORMA EL ARTÍCULO 33 DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO.
 
-**Transitorio Primero.**
+Primero. El presente Decreto entrará en vigor al cuarto día siguiente a la fecha de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente Decreto entrará en vigor al cuarto día siguiente a la fecha de su publicación en el Periódico Oficial del Gobierno del Estado.
+Segundo. El Ayuntamiento de Silao de la Victoria, se sustituirá en todos los derechos, obligaciones, personalidad jurídica y patrimonio propio del Ayuntamiento de Silao, a la entrada en vigor del presente Decreto.
 
-**Transitorio Segundo.**
-
-El Ayuntamiento de Silao de la Victoria, se sustituirá en todos los derechos, obligaciones, personalidad jurídica y patrimonio propio del Ayuntamiento de Silao, a la entrada en vigor del presente Decreto.
-
-**Transitorio Tercero.**
-
-Una vez que sancione y promulgue el presente Decreto el Gobernador del Estado, remítase copia de la publicación en el Periódico Oficial del Gobierno del Estado y del presente dictamen, a las siguientes autoridades:
+Tercero. Una vez que sancione y promulgue el presente Decreto el Gobernador del Estado, remítase copia de la publicación en el Periódico Oficial del Gobierno del Estado y del presente dictamen, a las siguientes autoridades:
 
 Municipales:
 
@@ -4292,125 +4110,81 @@ Federales:
 
 6\. Organismos Autónomos.
 
-**Transitorio Cuarto.**
+Cuarto. Cualquier referencia que en las Leyes, Decretos u otros ordenamientos exista al Municipio de Silao, se entenderán hechas al Municipio de Silao de la Victoria.
 
-Cualquier referencia que en las Leyes, Decretos u otros ordenamientos exista al Municipio de Silao, se entenderán hechas al Municipio de Silao de la Victoria.
-
-**Transitorio Quinto.**
-
-El Ayuntamiento de Silao de la Victoria, realizará en el ámbito de su competencia, dentro de los ciento ochenta días siguientes a la entrada en vigor del presente Decreto, todas las modificaciones a sus Reglamentos Municipales, Bandos de Policía y Buen Gobierno, circulares y demás disposiciones administrativas de observancia general que sean conducentes para adecuarse a las disposiciones del presente Decreto.
+Quinto. El Ayuntamiento de Silao de la Victoria, realizará en el ámbito de su competencia, dentro de los ciento ochenta días siguientes a la entrada en vigor del presente Decreto, todas las modificaciones a sus Reglamentos Municipales, Bandos de Policía y Buen Gobierno, circulares y demás disposiciones administrativas de observancia general que sean conducentes para adecuarse a las disposiciones del presente Decreto.
 
 P.O. 17 DE MAYO DE 2013.
 
 DECRETO NÚMERO 65, POR EL QUE SE REFORMAN LOS ARTÍCULOS 3, PÁRRAFO SEGUNDO; Y 19, FRACCIÓN III, DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO.
 
-**Artículo Primero.**
+Artículo Primero. El presente decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Segundo. La obligatoriedad del Estado de garantizar la educación media superior, como deber del mismo de ofrecer un lugar para cursarla a quien tenga la edad típica, se realizará de manera gradual y creciente a partir del ciclo escolar 2012-2013 y hasta lograr la cobertura total en sus diversas modalidades, a más tardar en el ciclo escolar 2021-2022, con la concurrencia presupuestal de la Federación y del Estado, y en los términos establecidos en los instrumentos del Sistema Nacional y el Sistema Estatal de Planeación Democrática del Desarrollo.
 
-**Artículo Segundo.**
-
-La obligatoriedad del Estado de garantizar la educación media superior, como deber del mismo de ofrecer un lugar para cursarla a quien tenga la edad típica, se realizará de manera gradual y creciente a partir del ciclo escolar 2012-2013 y hasta lograr la cobertura total en sus diversas modalidades, a más tardar en el ciclo escolar 2021-2022, con la concurrencia presupuestal de la Federación y del Estado, y en los términos establecidos en los instrumentos del Sistema Nacional y el Sistema Estatal de Planeación Democrática del Desarrollo.
-
-**Artículo Tercero.**
-
-Para dar cumplimiento al principio de obligatoriedad, en los presupuestos de egresos del Estado y de los municipios, se incluirán los recursos necesarios; asimismo, se establecerán los mecanismos para impulsar la implementación de presupuestos plurianuales que aseguren a largo plazo los recursos económicos crecientes para infraestructura de la educación media superior.
+Artículo Tercero. Para dar cumplimiento al principio de obligatoriedad, en los presupuestos de egresos del Estado y de los municipios, se incluirán los recursos necesarios; asimismo, se establecerán los mecanismos para impulsar la implementación de presupuestos plurianuales que aseguren a largo plazo los recursos económicos crecientes para infraestructura de la educación media superior.
 
 P.O. 17 DE MAYO DE 2013.
 
 DECRETO NÚMERO 66, POR EL QUE SE REFORMA LA DENOMINACIÓN DEL TÍTULO PRIMERO PARA QUEDAR COMO «DE LOS DERECHOS HUMANOS Y SUS GARANTÍAS» Y LA DENOMINACIÓN DEL CAPÍTULO PRIMERO DEL TÍTULO PRIMERO, PARA QUEDAR COMO «DERECHOS CIVILES, POLÍTICOS, ECONÓMICOS, SOCIALES Y CULTURALES»; SE REFORMAN LOS ARTÍCULOS 1 PÁRRAFO PRIMERO; 8 PÁRRAFO SEGUNDO; Y 63 FRACCIÓN XXI, EN SU PÁRRAFO SÉPTIMO; SE ADICIONAN LOS ARTÍCULOS 1 CON UN PÁRRAFO SEGUNDO Y UN PÁRRAFO TERCERO, RECORRIÉNDOSE EN SU ORDEN LOS ACTUALES PÁRRAFOS SEGUNDO A CUARTO, PARA QUEDAR COMO PÁRRAFOS CUARTO A SEXTO; 3 CON UN PÁRRAFO TERCERO, RECORRIÉNDOSE EN SU ORDEN LOS ACTUALES PÁRRAFOS TERCERO Y CUARTO, PARA QUEDAR COMO CUARTO Y QUINTO; 4 CON LOS PÁRRAFOS CUARTO A NOVENO Y 77 FRACCIÓN XII CON UN PÁRRAFO TERCERO Y UN ULTIMO PÁRRAFO; TODOS ELLOS DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO.
 
-**Artículo Primero.**
+Artículo Primero.- El presente Decreto entrará en vigor al cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
-El presente Decreto entrará en vigor al cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
-
-**Artículo Segundo.**
-
-Se derogan todas las disposiciones que contravengan el presente Decreto.
+Artículo Segundo.- Se derogan todas las disposiciones que contravengan el presente Decreto.
 
 P.O. 17 DE MAYO DE 2013.
 
 DECRETO NÚMERO 67, POR EL QUE SE REFORMAN LOS ARTÍCULOS 79 Y 100 DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO.
 
-**Artículo Único.**
-
-El presente decreto entrará en vigencia el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Único. El presente decreto entrará en vigencia el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 8 DE NOVIEMBRE DE 2013.
 
-**Artículo Único.**
-
-El presente decreto entrará en vigencia el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Único. El presente decreto entrará en vigencia el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 6 DE DICIEMBRE DE 2013.
 
-**Artículo Primero.**
+Artículo Primero. El presente Decreto entrará en vigencia sesenta días posteriores a su publicación en el Periódico Oficial de (sic) Gobierno del Estado.
 
-El presente Decreto entrará en vigencia sesenta días posteriores a su publicación en el Periódico Oficial de (sic) Gobierno del Estado.
+Artículo Segundo. Los consejeros que actualmente conforman el Instituto de Acceso a la Información Pública para el Estado de Guanajuato seguirán en su cargo hasta concluir el periodo para el cual fueron nombrados y pasarán a formar parte del organismo constitucional autónomo en que se transforma con el presente Decreto. Dichos consejeros no podrán ser reelectos.
 
-**Artículo Segundo.**
+Artículo Tercero. El Poder Ejecutivo, por conducto de la Secretaría de Finanzas, Inversión y Administración, contará con un término de noventa días para realizar los ajustes presupuestales respecto del Instituto de Acceso a la Información Publica en su carácter de organismo constitucional autónomo, en cumplimiento de lo establecido en el presente Decreto.
 
-Los consejeros que actualmente conforman el Instituto de Acceso a la Información Pública para el Estado de Guanajuato seguirán en su cargo hasta concluir el periodo para el cual fueron nombrados y pasarán a formar parte del organismo constitucional autónomo en que se transforma con el presente Decreto. Dichos consejeros no podrán ser reelectos.
+Artículo Cuarto. El personal de base que a la entrada en vigor de la presente Ley presten un servicio personal subordinado al Instituto de Acceso a la Información Pública para el Estado de Guanajuato, formarán parte del personal al servicio del Instituto en su carácter de organismo constitucional autónomo, y conservarán las remuneraciones y prestaciones de las cuales gozan a la entrada en vigor del presente Decreto.
 
-**Artículo Tercero.**
+Artículo Quinto. El Instituto de Acceso a la Información Pública para el Estado de Guanajuato en su carácter de organismo constitucional autónomo, con el concurso de la Secretaría de Finanzas, Inversión y Administración, realizarán los ajustes de recursos humanos, financieros y materiales, los que deberán efectuarse en los términos de las disposiciones legales aplicables, garantizando la continuidad de la operación y de las actividades del Instituto.
 
-El Poder Ejecutivo, por conducto de la Secretaría de Finanzas, Inversión y Administración, contará con un término de noventa días para realizar los ajustes presupuestales respecto del Instituto de Acceso a la Información Publica en su carácter de organismo constitucional autónomo, en cumplimiento de lo establecido en el presente Decreto.
-
-**Artículo Cuarto.**
-
-El personal de base que a la entrada en vigor de la presente Ley presten un servicio personal subordinado al Instituto de Acceso a la Información Pública para el Estado de Guanajuato, formarán parte del personal al servicio del Instituto en su carácter de organismo constitucional autónomo, y conservarán las remuneraciones y prestaciones de las cuales gozan a la entrada en vigor del presente Decreto.
-
-**Artículo Quinto.**
-
-El Instituto de Acceso a la Información Pública para el Estado de Guanajuato en su carácter de organismo constitucional autónomo, con el concurso de la Secretaría de Finanzas, Inversión y Administración, realizarán los ajustes de recursos humanos, financieros y materiales, los que deberán efectuarse en los términos de las disposiciones legales aplicables, garantizando la continuidad de la operación y de las actividades del Instituto.
-
-**Artículo Sexto.**
-
-El Congreso del Estado deberá adecuar la Ley de Transparencia y Acceso a la Información Pública para el Estado y los Municipios de Guanajuato, en un término de ciento ochenta días, contado a partir del inicio de vigencia del presente Decreto.
+Artículo Sexto. El Congreso del Estado deberá adecuar la Ley de Transparencia y Acceso a la Información Pública para el Estado y los Municipios de Guanajuato, en un término de ciento ochenta días, contado a partir del inicio de vigencia del presente Decreto.
 
 En tanto el Instituto de Acceso a la Información Pública para el Estado de Guanajuato expide las demás disposiciones administrativas necesarias para su operación, seguirán aplicándose las emitidas con anterioridad a su vigencia, en las materias correspondientes, en lo que no se opongan al presente Decreto. Las medidas administrativas dictadas con fundamento en disposiciones anteriores en la materia, continuarán en vigor hasta que no sean revocadas o modificadas expresamente por las autoridades competentes.
 
-**Artículo Séptimo.**
-
-Los poderes, mandatos y en general las representaciones otorgadas y facultades concedidas por el Instituto de Acceso a la Información Pública del Estado de Guanajuato, con anterioridad a la entrada en vigor del presente Decreto, subsistirán en sus términos en tanto no sean modificados o revocados expresamente.
+Artículo Séptimo. Los poderes, mandatos y en general las representaciones otorgadas y facultades concedidas por el Instituto de Acceso a la Información Pública del Estado de Guanajuato, con anterioridad a la entrada en vigor del presente Decreto, subsistirán en sus términos en tanto no sean modificados o revocados expresamente.
 
 En el supuesto de que existan asuntos en la Secretaría de la Transparencia y Rendición de Cuentas, que se encuentren en trámite o pendientes de resolución a la fecha de entrada en vigor del presente Decreto, deberán ser concluidos por la propia Secretaría de la Transparencia y Rendición de Cuentas, aplicando lo dispuesto en la Ley de Responsabilidades Administrativas de los Servidores Públicos del Estado de Guanajuato y sus Municipios, y demás ordenamientos legales en la materia.
 
 P.O. 20 DE DICIEMBRE DE 2013.
 
-**Artículo Único.**
-
-El presente decreto entrará en vigencia el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Único. El presente decreto entrará en vigencia el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
 P.O. 28 DE FEBRERO DE 2014.
 
 DECRETO NÚMERO 157 POR EL QUE SE REFORMA EL ARTÍCULO 61 DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO.
 
-**Artículo Único.**
-
-El presente decreto entrará en vigencia el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Único. El presente decreto entrará en vigencia el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
 P.O. 28 DE FEBRERO DE 2014.
 
 DECRETO NÚMERO 159 POR EL QUE SE REFORMA EL ARTÍCULO 3 DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO.
 
-**Artículo Único.**
-
-El presente decreto entrará en vigencia el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Único. El presente decreto entrará en vigencia el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 27 DE JUNIO DE 2014.
 
-**Artículo Primero.**
+Artículo Primero. El presente Decreto entrará en vigencia al día siguiente a su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente Decreto entrará en vigencia al día siguiente a su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Segundo. A partir de 2015, se celebrarán las elecciones a Diputados y Ayuntamientos, el primer domingo de junio del año que corresponda, salvo la elección de Gobernador, la cual se realizará el primer domingo de julio de 2018.
 
-**Artículo Segundo.**
-
-A partir de 2015, se celebrarán las elecciones a Diputados y Ayuntamientos, el primer domingo de junio del año que corresponda, salvo la elección de Gobernador, la cual se realizará el primer domingo de julio de 2018.
-
-**Artículo Tercero.**
-
-Al extinguirse el Instituto Electoral del Estado de Guanajuato y el Tribunal Electoral del Estado de Guanajuato, los recursos humanos y materiales pasarán a formar parte del patrimonio de las autoridades electorales administrativa y jurisdiccional locales, sin menoscabo de los derechos adquiridos de los trabajadores.
+Artículo Tercero. Al extinguirse el Instituto Electoral del Estado de Guanajuato y el Tribunal Electoral del Estado de Guanajuato, los recursos humanos y materiales pasarán a formar parte del patrimonio de las autoridades electorales administrativa y jurisdiccional locales, sin menoscabo de los derechos adquiridos de los trabajadores.
 
 El Poder Ejecutivo, por conducto de la Secretaría de Finanzas, Inversión y Administración, contará con un término de cuarenta y cinco días para realizar los ajustes presupuestales respecto de las autoridades electorales administrativas y jurisdiccional locales, en cumplimiento de lo establecido en el presente Decreto, garantizando la continuidad de la operación y de las actividades de las mismas.
 
@@ -4418,97 +4192,65 @@ Asimismo en los términos de las leyes de la materia harán entrega de sus patri
 
 La situación presupuestal y laboral de las actuales autoridades electorales administrativa y jurisdiccional locales, serán reguladas en la ley secundaria respectiva.
 
-**Artículo Cuarto.**
-
-Los actuales Consejeros Ciudadanos del Instituto Electoral del Estado de Guanajuato y Magistrados del Tribunal Electoral del Estado de Guanajuato continuarán en su encargo hasta en tanto el Instituto Nacional Electoral realice las designaciones de los Consejeros Electorales del organismo público electoral local y el Senado de la República lleve a cabo los procedimientos para el nombramiento de los magistrados electorales.
+Artículo Cuarto. Los actuales Consejeros Ciudadanos del Instituto Electoral del Estado de Guanajuato y Magistrados del Tribunal Electoral del Estado de Guanajuato continuarán en su encargo hasta en tanto el Instituto Nacional Electoral realice las designaciones de los Consejeros Electorales del organismo público electoral local y el Senado de la República lleve a cabo los procedimientos para el nombramiento de los magistrados electorales.
 
 Los magistrados a que se refiere el párrafo anterior serán elegibles para un nuevo nombramiento.
 
-**Artículo Quinto.**
+Artículo Quinto. Las reformas a los artículos 47 y 113 de esta Constitución, no serán aplicables a los Diputados Locales, Presidentes Municipales, Regidores y Síndicos que hayan protestado el cargo en la Legislatura o Ayuntamiento que se encuentre en funciones a la entrada en vigor del presente Decreto.
 
-Las reformas a los artículos 47 y 113 de esta Constitución, no serán aplicables a los Diputados Locales, Presidentes Municipales, Regidores y Síndicos que hayan protestado el cargo en la Legislatura o Ayuntamiento que se encuentre en funciones a la entrada en vigor del presente Decreto.
-
-**Artículo Sexto.**
-
-La referencia que esta Constitución hace al Fiscal General de la República, se entenderá realizada al Procurador General de la República, hasta en tanto entre en vigor la autonomía constitucional de la Fiscalía General de la República.
+Artículo Sexto. La referencia que esta Constitución hace al Fiscal General de la República, se entenderá realizada al Procurador General de la República, hasta en tanto entre en vigor la autonomía constitucional de la Fiscalía General de la República.
 
 P.O. 1 DE AGOSTO DE 2014.
 
-**Artículo Único.**
-
-El presente decreto entrará en vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Único. El presente decreto entrará en vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
 P.O. 31 DE JULIO DE 2015.
 
-**Artículo Primero.**
+Artículo Primero. El presente Decreto entrará en vigencia al cuarto día siguiente al de su publicación en el Periódico Oficial de Gobierno del Estado de Guanajuato.
 
-El presente Decreto entrará en vigencia al cuarto día siguiente al de su publicación en el Periódico Oficial de Gobierno del Estado de Guanajuato.
-
-**Artículo Segundo.**
-
-El Congreso del Estado deberá adecuar la Ley Orgánica Municipal para el Estado de Guanajuato, y el Código Territorial para el Estado y los Municipios de Guanajuato, y demás leyes al contenido del presente Decreto, en un término de ciento ochenta días, contado a partir del inicio de su vigencia.
+Artículo Segundo. El Congreso del Estado deberá adecuar la Ley Orgánica Municipal para el Estado de Guanajuato, y el Código Territorial para el Estado y los Municipios de Guanajuato, y demás leyes al contenido del presente Decreto, en un término de ciento ochenta días, contado a partir del inicio de su vigencia.
 
 P.O. 13 DE NOVIEMBRE DE 2015.
 
-**Artículo Único.**
-
-El presente decreto entrará en vigencia el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Único. El presente decreto entrará en vigencia el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
 P.O. 20 DE NOVIEMBRE DE 2015.
 
 DECRETO NÚMERO 7 POR EL QUE SE DEROGA LA FRACCIÓN II DEL ARTÍCULO 45 DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO.
 
-**Artículo Único.**
-
-El presente decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Único. El presente decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
 P.O. 20 DE NOVIEMBRE DE 2015.
 
 DECRETO NÚMERO 8 POR EL QUE SE ADICIONA UN PÁRRAFO NOVENO AL ARTÍCULO 1 DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO.
 
-**Artículo Único.**
-
-El presente decreto entrará en vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Único. El presente decreto entrará en vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
 P.O. 1 DE DICIEMBRE DE 2015.
 
 Inicio de vigencia respecto de la supresión del arraigo
 
-**Artículo Primero.**
-
-El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado, con la excepción que se señala en el artículo siguiente.
+Artículo Primero. El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado, con la excepción que se señala en el artículo siguiente.
 
 Inicio de la vigencia para la armonización con el C.N.P.P.
 
-**Artículo Segundo.**
-
-La reforma del párrafo segundo y la adición del párrafo tercero al artículo 6, entrarán en vigencia el 1 de junio de 2016.
+Artículo Segundo. La reforma del párrafo segundo y la adición del párrafo tercero al artículo 6, entrarán en vigencia el 1 de junio de 2016.
 
 Derogación del artículo tercero transitorio de la reforma constitucional de 2010
 
-**Artículo Tercero.**
-
-Se deroga el Artículo Tercero Transitorio del Decreto número 53 publicado en el Periódico Oficial del Gobierno del Estado número 33, segunda parte de fecha 26 de febrero de 2010.
+Artículo Tercero. Se deroga el Artículo Tercero Transitorio del Decreto número 53 publicado en el Periódico Oficial del Gobierno del Estado número 33, segunda parte de fecha 26 de febrero de 2010.
 
 P.O. 11 DE DICIEMBRE DE 2015.
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Único. El presente Decreto entrará en vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 22 DE DICIEMBRE DE 2015.
 
-**Artículo Primero.**
+Artículo Primero. El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Segundo. La reforma que por virtud del presente Decreto se hace al artículo 66, primer párrafo, en cuanto a los principios que se establecen en el mismo, estará supeditada en su vigencia a lo dispuesto en el Artículo Segundo Transitorio del Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de combate a la corrupción, publicado en el Diario Oficial de la Federación con fecha 27 de mayo de 2015, por lo que en tanto se seguirán vigentes los principios establecidos en dicho numeral para la función de fiscalización.
 
-**Artículo Segundo.**
-
-La reforma que por virtud del presente Decreto se hace al artículo 66, primer párrafo, en cuanto a los principios que se establecen en el mismo, estará supeditada en su vigencia a lo dispuesto en el Artículo Segundo Transitorio del Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de combate a la corrupción, publicado en el Diario Oficial de la Federación con fecha 27 de mayo de 2015, por lo que en tanto se seguirán vigentes los principios establecidos en dicho numeral para la función de fiscalización.
-
-**Artículo Tercero.**
-
-Todas las referencias al Órgano de Fiscalización Superior, se entenderán hechas a la Auditoría Superior del Estado de Guanajuato.
+Artículo Tercero. Todas las referencias al Órgano de Fiscalización Superior, se entenderán hechas a la Auditoría Superior del Estado de Guanajuato.
 
 P.O. 20 DE MAYO DE 2016.
 
@@ -4516,75 +4258,45 @@ P.O. 20 DE MAYO DE 2016.
 
 Inicio de vigencia
 
-**Artículo Primero.**
-
-El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Primero. El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 Inicio de vigencia para la armonización con el C.N.P.P.
 
-**Artículo Segundo.**
-
-La adición del párrafo tercero contenido en el decreto número 10 publicado en el Periódico Oficial de Gobierno del Estado de Guanajuato del 1 de diciembre de 2015, ahora párrafo segundo del artículo 6, del presente dictamen entrará en vigencia el 1 de junio de 2016.
+Artículo Segundo. La adición del párrafo tercero contenido en el decreto número 10 publicado en el Periódico Oficial de Gobierno del Estado de Guanajuato del 1 de diciembre de 2015, ahora párrafo segundo del artículo 6, del presente dictamen entrará en vigencia el 1 de junio de 2016.
 
 P.O. 27 DE MAYO DE 2016.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 93, EXPEDIDO POR LA SEXAGÉSIMA TERCERA LEGISLATURA CONSTITUCIONAL DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE REFORMA EL ARTÍCULO 13 DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO”.]*
 
-**Artículo Primero.**
+Artículo Primero. El presente Decreto entrará en vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente Decreto entrará en vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Segundo. La Ley de Justicia para Adolescentes del Estado de Guanajuato, continuará en vigor hasta que inicie la vigencia de la legislación nacional en materia de justicia para adolescentes que expida el Congreso de la Unión, acorde al artículo segundo transitorio, del Decreto por el que se reforman los párrafos cuarto y sexto del artículo 18 y el inciso c) de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos, publicada en el Diario Oficial de la Federación el 2 de julio de 2015.
 
-**Artículo Segundo.**
-
-La Ley de Justicia para Adolescentes del Estado de Guanajuato, continuará en vigor hasta que inicie la vigencia de la legislación nacional en materia de justicia para adolescentes que expida el Congreso de la Unión, acorde al artículo segundo transitorio, del Decreto por el que se reforman los párrafos cuarto y sexto del artículo 18 y el inciso c) de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos, publicada en el Diario Oficial de la Federación el 2 de julio de 2015.
-
-**Artículo Tercero.**
-
-Los procedimientos de justicia para adolescentes y la ejecución de las medidas sancionadoras, iniciados con anterioridad a la entrada en vigor de la legislación nacional en materia de justicia para adolescentes serán concluidos conforme a las disposiciones vigentes al momento de iniciarse dichos procedimientos y ejecución de medidas sancionadoras.
+Artículo Tercero. Los procedimientos de justicia para adolescentes y la ejecución de las medidas sancionadoras, iniciados con anterioridad a la entrada en vigor de la legislación nacional en materia de justicia para adolescentes serán concluidos conforme a las disposiciones vigentes al momento de iniciarse dichos procedimientos y ejecución de medidas sancionadoras.
 
 P.O. 6 DE SEPTIEMBRE DE 2016.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 109, EXPEDIDO POR LA SEXAGÉSIMA TERCERA LEGISLATURA CONSTITUCIONAL DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO. El presente decreto entrará en vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente decreto entrará en vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTÍCULO SEGUNDO. El Congreso del Estado deberá expedir la Ley Orgánica del Tribunal de Justicia Administrativa del Estado de Guanajuato, adecuar la Ley Orgánica del Ministerio Público del Estado de Guanajuato, la Ley de Instituciones y Procedimientos Electorales para el Estado de Guanajuato, y demás leyes al contenido del presente Decreto, en el término establecido en el artículo Quinto Transitorio del decreto de reformas, adiciones y derogaciones de la Constitución Política de los Estados Unidos Mexicanos en materia de combate a la corrupción.
 
-**Artículo SEGUNDO.**
+ARTÍCULO TERCERO. En el plazo de treinta días a partir de la entrada en vigor de las adecuaciones de la Ley Orgánica del Ministerio Público del Estado, a que se refiere el artículo segundo transitorio, del presente decreto el Procurador General del Estado expedirá el acuerdo de creación de la Fiscalía Especializada en Combate a la Corrupción.
 
-El Congreso del Estado deberá expedir la Ley Orgánica del Tribunal de Justicia Administrativa del Estado de Guanajuato, adecuar la Ley Orgánica del Ministerio Público del Estado de Guanajuato, la Ley de Instituciones y Procedimientos Electorales para el Estado de Guanajuato, y demás leyes al contenido del presente Decreto, en el término establecido en el artículo Quinto Transitorio del decreto de reformas, adiciones y derogaciones de la Constitución Política de los Estados Unidos Mexicanos en materia de combate a la corrupción.
+ARTÍCULO CUARTO. Los magistrados del Tribunal de lo Contencioso Administrativo, continuarán en su cargo como magistrados del Tribunal de Justicia Administrativa, exclusivamente por el tiempo que hayan sido nombrados, en los términos del párrafo tercero del artículo octavo transitorio, de la reforma constitucional federal en materia de combate a la corrupción publicada en el Diario Oficial de la Federación el 27 mayo (sic) de 2015. Al término de dicho nombramiento entregarán la Magistratura, sin perjuicio de que puedan ser propuestos, previa evaluación del Tribunal de su desempeño y de ser elegibles, para ser nombrados como Magistrados en términos de lo dispuesto por la legislación correspondiente.
 
-**Artículo TERCERO.**
+ARTÍCULO QUINTO. La modificación de la naturaleza jurídica del Tribunal de lo Contencioso Administrativo a Tribunal de Justicia Administrativa se realizará de conformidad con lo que establezca la Ley Orgánica del Tribunal de Justicia Administrativa, que expida el Congreso del Estado.
 
-En el plazo de treinta días a partir de la entrada en vigor de las adecuaciones de la Ley Orgánica del Ministerio Público del Estado, a que se refiere el artículo segundo transitorio, del presente decreto el Procurador General del Estado expedirá el acuerdo de creación de la Fiscalía Especializada en Combate a la Corrupción.
+ARTÍCULO SEXTO. La ratificación por parte del Congreso del Estado del Titular de la Secretaría del Poder Ejecutivo con atribuciones de Control Interno, entrará en vigor el 26 de septiembre de 2018.
 
-**Artículo CUARTO.**
+ARTÍCULO SÉPTIMO. La designación de los titulares de los órganos internos de control de los organismos con autonomía reconocida en esta Constitución se realizará de conformidad con lo que establezcan las leyes secundarias, y que expida el Congreso del Estado en materia de implementación del Sistema Estatal Anticorrupción.
 
-Los magistrados del Tribunal de lo Contencioso Administrativo, continuarán en su cargo como magistrados del Tribunal de Justicia Administrativa, exclusivamente por el tiempo que hayan sido nombrados, en los términos del párrafo tercero del artículo octavo transitorio, de la reforma constitucional federal en materia de combate a la corrupción publicada en el Diario Oficial de la Federación el 27 mayo (sic) de 2015. Al término de dicho nombramiento entregarán la Magistratura, sin perjuicio de que puedan ser propuestos, previa evaluación del Tribunal de su desempeño y de ser elegibles, para ser nombrados como Magistrados en términos de lo dispuesto por la legislación correspondiente.
+ARTÍCULO OCTAVO. El Congreso del Estado deberá realizar las adecuaciones a la Ley Orgánica del Poder Ejecutivo del Estado de Guanajuato, con el objeto de que la Secretaría responsable del control interno del Ejecutivo Estatal asuma las facultades para el cumplimiento de lo previsto en el presente Decreto y en las leyes que derivan del mismo.
 
-**Artículo QUINTO.**
+ARTÍCULO NOVENO. Los recursos humanos, materiales, financieros y presupuestales con que cuenta el Tribunal de lo Contencioso Administrativo, pasarán a formar parte del Tribunal de Justicia Administrativa en los términos que determine la Ley Orgánica del Tribunal de Justicia Administrativa del Estado de Guanajuato a que se refiere el artículo segundo transitorio del presente decreto.
 
-La modificación de la naturaleza jurídica del Tribunal de lo Contencioso Administrativo a Tribunal de Justicia Administrativa se realizará de conformidad con lo que establezca la Ley Orgánica del Tribunal de Justicia Administrativa, que expida el Congreso del Estado.
-
-**Artículo SEXTO.**
-
-La ratificación por parte del Congreso del Estado del Titular de la Secretaría del Poder Ejecutivo con atribuciones de Control Interno, entrará en vigor el 26 de septiembre de 2018.
-
-**Artículo SÉPTIMO.**
-
-La designación de los titulares de los órganos internos de control de los organismos con autonomía reconocida en esta Constitución se realizará de conformidad con lo que establezcan las leyes secundarias, y que expida el Congreso del Estado en materia de implementación del Sistema Estatal Anticorrupción.
-
-**Artículo OCTAVO.**
-
-El Congreso del Estado deberá realizar las adecuaciones a la Ley Orgánica del Poder Ejecutivo del Estado de Guanajuato, con el objeto de que la Secretaría responsable del control interno del Ejecutivo Estatal asuma las facultades para el cumplimiento de lo previsto en el presente Decreto y en las leyes que derivan del mismo.
-
-**Artículo NOVENO.**
-
-Los recursos humanos, materiales, financieros y presupuestales con que cuenta el Tribunal de lo Contencioso Administrativo, pasarán a formar parte del Tribunal de Justicia Administrativa en los términos que determine la Ley Orgánica del Tribunal de Justicia Administrativa del Estado de Guanajuato a que se refiere el artículo segundo transitorio del presente decreto.
-
-**Artículo DÉCIMO.**
-
-Los trabajadores de base que se encuentren prestando sus servicios en el Tribunal de lo Contencioso Administrativo, a la entrada en vigor de la Ley Orgánica del Tribunal de Justicia Administrativa del Estado de Guanajuato a que se refiere el artículo segundo transitorio, del presente decreto, seguirán conservando su misma calidad y derechos laborales que les corresponden ante el Tribunal de Justicia Administrativa, en los términos que dicha ley determine.
+ARTÍCULO DÉCIMO. Los trabajadores de base que se encuentren prestando sus servicios en el Tribunal de lo Contencioso Administrativo, a la entrada en vigor de la Ley Orgánica del Tribunal de Justicia Administrativa del Estado de Guanajuato a que se refiere el artículo segundo transitorio, del presente decreto, seguirán conservando su misma calidad y derechos laborales que les corresponden ante el Tribunal de Justicia Administrativa, en los términos que dicha ley determine.
 
 P.O. 3 DE FEBRERO DE 2017.
 
@@ -4592,65 +4304,45 @@ P.O. 3 DE FEBRERO DE 2017.
 
 Inicio de vigencia
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Único. El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 3 DE FEBRERO DE 2017.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 173, EXPEDIDO POR LA SEXAGÉSIMA TERCERA LEGISLATURA CONSTITUCIONAL DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO MEDIANTE EL CUAL SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO".]*
 
-**Artículo Primero.**
+Artículo Primero. El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-**Artículo Segundo.**
-
-Se derogan todas las disposiciones que contravengan el presente Decreto.
+Artículo Segundo. Se derogan todas las disposiciones que contravengan el presente Decreto.
 
 P.O. 4 DE ABRIL DE 2017.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 179, EXPEDIDO POR LA SEXAGÉSIMA TERCERA LEGISLATURA CONSTITUCIONAL DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL, SE REFORMA EL ARTÍCULO 17, APARTADO A, PÁRRAFO PRIMERO DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO”.]*
 
-**Artículo Primero.**
+Artículo Primero. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Segundo. El Congreso del Estado deberá adecuar la Ley de Instituciones yProcedimientos (sic) Electorales para el Estado de Guanajuato, a más tardar el 25 de mayo del presente año.
 
-**Artículo Segundo.**
-
-El Congreso del Estado deberá adecuar la Ley de Instituciones yProcedimientos (sic) Electorales para el Estado de Guanajuato, a más tardar el 25 de mayo del presente año.
-
-**Artículo Tercero.**
-
-El Titular del Ejecutivo del Estado deberá publicar las adecuaciones referidas en el artículo anterior, por lo menos noventa días antes de que inicie el proceso electoral próximo inmediato.
+Artículo Tercero. El Titular del Ejecutivo del Estado deberá publicar las adecuaciones referidas en el artículo anterior, por lo menos noventa días antes de que inicie el proceso electoral próximo inmediato.
 
 P.O. 14 DE JULIO DE 2017.
 
 *[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 201, DE LA SEXAGÉSIMA TERCERA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL, SE REFORMA EL ARTÍCULO 136, FRACCIÓN III Y SE DEROGA EL PÁRRAFO TERCERO DEL ARTÍCULO 133 DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO".]*
 
-**Artículo Primero.**
+Artículo Primero. El presente decreto entrará en vigencia al siguiente día de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente decreto entrará en vigencia al siguiente día de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-**Artículo Segundo.**
-
-El Congreso del Estado deberá efectuar los ajustes normativos que correspondan en un plazo de ciento ochenta días posteriores a la entrada en vigencia y de conformidad con los alcances de este decreto.
+Artículo Segundo. El Congreso del Estado deberá efectuar los ajustes normativos que correspondan en un plazo de ciento ochenta días posteriores a la entrada en vigencia y de conformidad con los alcances de este decreto.
 
 P.O. 14 DE JULIO DE 2017.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 202, DE LA SEXAGÉSIMA TERCERA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL, SE REFORMAN LOS ARTÍCULOS 6, PÁRRAFO OCTAVO; 8, PÁRRAFOS TERCERO Y NOVENO; 46, FRACCIÓN I; 63, FRACCIÓN XXI, PÁRRAFO SÉPTIMO; 69, FRACCIÓN I; 77, FRACCIÓN XI PÁRRAFO SEGUNDO; 78, PÁRRAFO TERCERO; 94, PÁRRAFO PRIMERO; 132, FRACCIÓN I; Y SE ADICIONAN AL TÍTULO QUINTO EL CAPÍTULO CUARTO CON EL ARTÍCULO 81 ANTES 82 RECORRIÉNDOSE EL ACTUAL CAPÍTULO CUARTO PARA QUEDAR COMO CAPÍTULO QUINTO Y LOS ARTÍCULOS ACTUALES 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94 Y 95, PASAN A SER 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93 Y 94, RESPECTIVAMENTE; Y UN CAPÍTULO SEXTO, COMPUESTO POR UNA SECCIÓN ÚNICA CON EL ARTÍCULO 95; DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO".]*
+[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 202, DE LA SEXAGÉSIMA TERCERA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL, SE REFORMAN LOS ARTÍCULOS 6, PÁRRAFO OCTAVO; 8, PÁRRAFOS TERCERO Y NOVENO; 46, FRACCIÓN I; 63, FRACCIÓN XXI, PÁRRAFO SÉPTIMO; 69, FRACCIÓN I; 77, FRACCIÓN XI PÁRRAFO SEGUNDO; 78, PÁRRAFO TERCERO; 94, PÁRRAFO PRIMERO; 132, FRACCIÓN I; Y SE ADICIONAN AL TÍTULO QUINTO EL CAPÍTULO CUARTO CON EL ARTÍCULO 81 ANTES 82 RECORRIÉNDOSE EL ACTUAL CAPÍTULO CUARTO PARA QUEDAR COMO CAPÍTULO QUINTO Y LOS ARTÍCULOS ACTUALES 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94 Y 95, PASAN A SER 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93 Y 94, RESPECTIVAMENTE; Y UN CAPÍTULO SEXTO, COMPUESTO POR UNA SECCIÓN ÚNICA CON EL ARTÍCULO 95; DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO".]
 
-**Artículo Primero.**
-
-El presente Decreto entrará en vigencia treinta días posteriores a que se dé cumplimiento al artículo décimo sexto transitorio del Decreto de reforma a la Constitución Política de los Estados Unidos Mexicanos, publicada en el Diario Oficial de la Federación de 10 de febrero de 2014.
+Artículo Primero. El presente Decreto entrará en vigencia treinta días posteriores a que se dé cumplimiento al artículo décimo sexto transitorio del Decreto de reforma a la Constitución Política de los Estados Unidos Mexicanos, publicada en el Diario Oficial de la Federación de 10 de febrero de 2014.
 
 Para efecto de dar cumplimiento a lo establecido en el párrafo primero, el Congreso del Estado expedirá las normas secundarias necesarias por virtud de las reformas del presente decreto, que deberán entrar en vigor en la misma fecha en que entre en vigencia el presente decreto, siempre que haga la declaratoria expresa de entrada en vigor de la autonomía constitucional de la Fiscalía General del Estado.
 
 El Procurador General de Justicia que se encuentre en funciones al momento de expedirse la declaratoria a que se refiere el párrafo anterior, asumirá las funciones (sic) Fiscal General del Estado, sin perjuicio del procedimiento de remoción previsto en la fracción IV del artículo 95.
 
-**Artículo Segundo.**
-
-Una vez que entren en vigor las disposiciones de este Decreto, se procederá de la siguiente forma:
+Artículo Segundo. Una vez que entren en vigor las disposiciones de este Decreto, se procederá de la siguiente forma:
 
 I. Los asuntos en los que la Procuraduría General de Justicia del Estado ejerza la representación del Estado, que se encuentren en trámite a la entrada en vigor de las disposiciones a que se refiere el Transitorio anterior, deberán remitirse a la Coordinación General Jurídica de la Consejería y Enlace de Gubernatura.
 
@@ -4660,9 +4352,7 @@ III. Los recursos humanos, financieros y materiales que la Procuraduría General
 
 Los titulares de ambos órganos, en coordinación con la Secretaría de Finanzas, Inversión y Administración, realizarán las previsiones necesarias para que dichos recursos queden trasladados oportunamente para la debida atención de los asuntos transferidos.
 
-**Artículo Tercero.**
-
-A partir de la entrada en vigor de las reformas contenidas en el presente Decreto, desahogado el procedimiento señalado en el artículo primero transitorio, los recursos humanos, presupuestales, financieros y materiales de la Procuraduría General de Justicia pasarán al órgano autónomo que el propio Decreto establece, salvo lo dispuesto en (sic) Artículo Segundo transitorio.
+Artículo Tercero. A partir de la entrada en vigor de las reformas contenidas en el presente Decreto, desahogado el procedimiento señalado en el artículo primero transitorio, los recursos humanos, presupuestales, financieros y materiales de la Procuraduría General de Justicia pasarán al órgano autónomo que el propio Decreto establece, salvo lo dispuesto en (sic) Artículo Segundo transitorio.
 
 P.O. 8 DE DICIEMBRE DE 2017.
 
@@ -4670,305 +4360,215 @@ P.O. 8 DE DICIEMBRE DE 2017.
 
 Inicio de vigencia
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Único. El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 11 DE DICIEMBRE DE 2017.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 235, EXPEDIDO POR LA SEXAGÉSIMA TERCERA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE ADICIONAN AL ARTÍCULO 1, LOS PÁRRAFOS SEXTO, SÉPTIMO Y OCTAVO; Y LOS ACTUALES PÁRRAFOS SEXTO, SÉPTIMO, OCTAVO Y NOVENO PASAN A SER PÁRRAFOS NOVENO, DÉCIMO, UNDÉCIMO Y DUODÉCIMO, DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO”.]*
+[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 235, EXPEDIDO POR LA SEXAGÉSIMA TERCERA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE ADICIONAN AL ARTÍCULO 1, LOS PÁRRAFOS SEXTO, SÉPTIMO Y OCTAVO; Y LOS ACTUALES PÁRRAFOS SEXTO, SÉPTIMO, OCTAVO Y NOVENO PASAN A SER PÁRRAFOS NOVENO, DÉCIMO, UNDÉCIMO Y DUODÉCIMO, DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO”.]
 
-**Artículo Primero.**
+Artículo Primero. El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-**Artículo Segundo.**
-
-El Congreso del Estado deberá efectuar los ajustes normativos que correspondan en un plazo de ciento ochenta días posteriores a la entrada en vigencia y de conformidad con los alcances de este Decreto.
+Artículo Segundo. El Congreso del Estado deberá efectuar los ajustes normativos que correspondan en un plazo de ciento ochenta días posteriores a la entrada en vigencia y de conformidad con los alcances de este Decreto.
 
 P.O. 13 DE DICIEMBRE DE 2017.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 237, EXPEDIDO POR LA SEXAGÉSIMA TERCERA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE REFORMAN LOS ARTÍCULOS 23, FRACCIÓN VII; 30, SEGUNDO PÁRRAFO Y 56, FRACCIÓN V DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO”.]*
 
-**Artículo Primero.**
+Artículo Primero. El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-**Artículo Segundo.**
-
-El Congreso del Estado deberá efectuar los ajustes normativos que correspondan en un plazo de ciento ochenta días posteriores a la entrada en vigencia y de conformidad con los alcances de este decreto.
+Artículo Segundo. El Congreso del Estado deberá efectuar los ajustes normativos que correspondan en un plazo de ciento ochenta días posteriores a la entrada en vigencia y de conformidad con los alcances de este decreto.
 
 P.O. 20 DE DICIEMBRE DE 2017.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 272, EXPEDIDO POR LA SEXAGÉSIMA TERCERA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO”.]*
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Único. El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 26 DE ABRIL DE 2018.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 301. QUE EXPIDE LA SEXAGÉSIMA TERCERA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES A LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO”.]*
 
-**Artículo Primero.**
+Artículo Primero. El presente Decreto entrará en vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente Decreto entrará en vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-**Artículo Segundo.**
-
-El Congreso del Estado deberá efectuar los ajustes normativos que correspondan de conformidad con los alcances de este Decreto, una vez que se expidan las leyes generales a que se refiere el artículo segundo transitorio del Decreto por el que se reforma y adicionan diversas disposiciones de los artículos 107 y 123 de la Constitución Política de los Estados Unidos Mexicanos en materia de justicia laboral, publicado en el Diario Oficial de la Federación el 24 de febrero de 2017.
+Artículo Segundo. El Congreso del Estado deberá efectuar los ajustes normativos que correspondan de conformidad con los alcances de este Decreto, una vez que se expidan las leyes generales a que se refiere el artículo segundo transitorio del Decreto por el que se reforma y adicionan diversas disposiciones de los artículos 107 y 123 de la Constitución Política de los Estados Unidos Mexicanos en materia de justicia laboral, publicado en el Diario Oficial de la Federación el 24 de febrero de 2017.
 
 P.O. 5 DE JULIO DE 2018.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 315, QUE EXPIDE LA SEXAGÉSIMA TERCERA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE REFORMAN Y ADICIONAN DIVERSOS ARTÍCULOS DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO”.]*
 
-**Artículo Primero.**
+Artículo Primero. Las reformas a los artículos 12, 66, 82, 117 y 144 contenidas en el presente Decreto entrarán en vigor al día siguiente de su publicación en el Periódico Oficial de Gobierno del Estado de Guanajuato.
 
-Las reformas a los artículos 12, 66, 82, 117 y 144 contenidas en el presente Decreto entrarán en vigor al día siguiente de su publicación en el Periódico Oficial de Gobierno del Estado de Guanajuato.
-
-**Artículo Segundo.**
-
-La reforma al artículo 7, del presente Decreto entrará en vigor el mismo día que lo haga la reforma del primer párrafo del artículo 16 y la adición de un nuevo tercer párrafo al artículo 17 de la Constitución Política de los Estados Unidos Mexicanos, contenidos en el decreto publicado el 15 de septiembre de 2017 en el Diario Oficial de la Federación.
+Artículo Segundo. La reforma al artículo 7, del presente Decreto entrará en vigor el mismo día que lo haga la reforma del primer párrafo del artículo 16 y la adición de un nuevo tercer párrafo al artículo 17 de la Constitución Política de los Estados Unidos Mexicanos, contenidos en el decreto publicado el 15 de septiembre de 2017 en el Diario Oficial de la Federación.
 
 P.O. 14 DE NOVIEMBRE DE 2018.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 1, EMITIDO POR LA SEXAGÉSIMA CUARTA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO”.]*
 
-**Artículo primero.**
+Artículo primero. El presente Decreto entra en vigor al día siguiente al de su publicación en el Periódico Oficial de Gobierno del Estado.
 
-El presente Decreto entra en vigor al día siguiente al de su publicación en el Periódico Oficial de Gobierno del Estado.
-
-**Artículo segundo.**
-
-El Congreso del Estado deberá realizar los ajustes normativos que correspondan en un plazo de ciento ochenta días posteriores a la entrada en vigor y de conformidad con los alcances de este Decreto.
+Artículo segundo. El Congreso del Estado deberá realizar los ajustes normativos que correspondan en un plazo de ciento ochenta días posteriores a la entrada en vigor y de conformidad con los alcances de este Decreto.
 
 P.O. 11 DE SEPTIEMBRE DE 2019.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 95, EXPEDIDO POR LA SEXAGÉSIMA CUARTA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO".]*
 
-**Artículo único.**
-
-El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial de (sic) Gobierno del Estado de Guanajuato.
+Artículo único. El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial de (sic) Gobierno del Estado de Guanajuato.
 
 P.O. 13 DE JULIO DE 2020.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO LEGISLATIVO NÚMERO 194 DE LA SEXAGÉSIMA CUARTA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE REFORMA EL ARTÍCULO 63, FRACCIÓN XVI DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO".]*
 
-**Artículo único.**
-
-El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial de (sic) Gobierno del Estado de Guanajuato.
+Artículo único. El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial de (sic) Gobierno del Estado de Guanajuato.
 
 P.O. 13 DE JULIO DE 2020.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO LEGISLATIVO NÚMERO 195 DE LA SEXAGÉSIMA CUARTA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE ADICIONA UN PÁRRAFO DÉCIMO PRIMERO Y SE RECORREN EN SU ORDEN LOS PÁRRAFOS SUBSECUENTES DEL ARTÍCULO 1 DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO".]*
 
-**Artículo único.**
-
-El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial de (sic) Gobierno del Estado de Guanajuato.
+Artículo único. El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial de (sic) Gobierno del Estado de Guanajuato.
 
 P.O. 13 DE JULIO DE 2020.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO LEGISLATIVO NÚMERO 196 DE LA SEXAGÉSIMA CUARTA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE REFORMA EL ARTÍCULO 3 DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO”.]*
 
-**Artículo único.**
-
-El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial de (sic) Gobierno del Estado de Guanajuato.
+Artículo único. El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial de (sic) Gobierno del Estado de Guanajuato.
 
 P.O. 24 DE JULIO DE 2020.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO LEGISLATIVO NÚMERO 201 QUE EMITE LA SEXAGÉSIMA CUARTA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, POR EL QUE SE ADICIONA EL ARTÍCULO 63, FRACCIÓN XXI, CON UN PÁRRAFO NOVENO Y LOS ACTUALES PÁRRAFOS NOVENO Y DÉCIMO PASAN A SER PÁRRAFOS DÉCIMO Y DÉCIMO PRIMERO, RESPECTIVAMENTE DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO".]*
 
-**Artículo único.**
-
-El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial de (sic) Gobierno del Estado de Guanajuato.
+Artículo único. El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial de (sic) Gobierno del Estado de Guanajuato.
 
 P.O. 24 DE AGOSTO DE 2020.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO LEGISLATIVO NÚMERO 212, MEDIANTE EL CUAL SE ADICIONA UN PÁRRAFO DÉCIMO SEGUNDO AL ARTÍCULO 1 Y LOS ACTUALES PÁRRAFOS DÉCIMO SEGUNDO, DÉCIMO TERCERO Y DÉCIMO CUARTO PASAN A SER PÁRRAFOS DÉCIMO TERCERO, DÉCIMO CUARTO Y DÉCIMO QUINTO DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO”.]*
 
-**Artículo único.**
-
-El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial de (sic) Gobierno del Estado de Guanajuato.
+Artículo único. El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial de (sic) Gobierno del Estado de Guanajuato.
 
 P.O. 24 DE AGOSTO DE 2020.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO LEGISLATIVO NÚMERO 213, MEDIANTE EL CUAL SE REFORMAN LOS ARTÍCULOS 4, PÁRRAFO SÉPTIMO; 17, APARTADO A EN SU PRIMER PÁRRAFO; 92, FRACCIONES VIII, XI Y XII Y SE ADICIONAN UN PÁRRAFO SEGUNDO AL APARTADO A Y LOS PÁRRAFOS SUBSECUENTES SE RECORREN EN SU ORDEN DEL ARTÍCULO 17; UN PÁRRAFO SEGUNDO Y UN PÁRRAFO TERCERO Y EL ACTUAL PÁRRAFO SEGUNDO PASA A SER PÁRRAFO CUARTO DEL ARTÍCULO 80; UN PÁRRAFO SEGUNDO AL ARTÍCULO 81 Y UNA FRACCIÓN XIII AL ARTÍCULO 92 DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO”.]*
+[N. DE E. TRANSITORIOS DEL “DECRETO LEGISLATIVO NÚMERO 213, MEDIANTE EL CUAL SE REFORMAN LOS ARTÍCULOS 4, PÁRRAFO SÉPTIMO; 17, APARTADO A EN SU PRIMER PÁRRAFO; 92, FRACCIONES VIII, XI Y XII Y SE ADICIONAN UN PÁRRAFO SEGUNDO AL APARTADO A Y LOS PÁRRAFOS SUBSECUENTES SE RECORREN EN SU ORDEN DEL ARTÍCULO 17; UN PÁRRAFO SEGUNDO Y UN PÁRRAFO TERCERO Y EL ACTUAL PÁRRAFO SEGUNDO PASA A SER PÁRRAFO CUARTO DEL ARTÍCULO 80; UN PÁRRAFO SEGUNDO AL ARTÍCULO 81 Y UNA FRACCIÓN XIII AL ARTÍCULO 92 DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO”.]
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial de (sic) Gobierno del Estado de Guanajuato.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial de (sic) Gobierno del Estado de Guanajuato.
+ARTÍCULO SEGUNDO. El Congreso del Estado deberá, en un plazo de un año a partir de la entrada en vigor del presente Decreto, realizar las adecuaciones normativas correspondientes a efecto de observar el principio de paridad de género establecido en esta Constitución, en los términos del segundo y tercer párrafos del artículo 80.
 
-**Artículo SEGUNDO.**
+ARTÍCULO TERCERO. La observancia del principio de paridad de género a que se refiere el artículo 80, será aplicable a quiénes tomen posesión de su encargo, a partir del proceso electoral local siguiente a la entrada en vigor del presente Decreto.
 
-El Congreso del Estado deberá, en un plazo de un año a partir de la entrada en vigor del presente Decreto, realizar las adecuaciones normativas correspondientes a efecto de observar el principio de paridad de género establecido en esta Constitución, en los términos del segundo y tercer párrafos del artículo 80.
-
-**Artículo TERCERO.**
-
-La observancia del principio de paridad de género a que se refiere el artículo 80, será aplicable a quiénes tomen posesión de su encargo, a partir del proceso electoral local siguiente a la entrada en vigor del presente Decreto.
-
-**Artículo CUARTO.**
-
-Por lo que hace a las autoridades que no se renuevan mediante procesos electorales, su integración y designación habrá de realizarse de manera progresiva a partir de las nuevas designaciones y nombramientos que correspondan, de conformidad con la ley.
+ARTÍCULO CUARTO. Por lo que hace a las autoridades que no se renuevan mediante procesos electorales, su integración y designación habrá de realizarse de manera progresiva a partir de las nuevas designaciones y nombramientos que correspondan, de conformidad con la ley.
 
 P.O. 7 DE SEPTIEMBRE DE 2020.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 214, EXPEDIDO POR LA SEXAGÉSIMA CUARTA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO”.]*
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial de (sic) Gobierno del Estado de Guanajuato.
+Artículo Único. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial de (sic) Gobierno del Estado de Guanajuato.
 
 P.O. 7 DE SEPTIEMBRE DE 2020.
 
 *[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 215, EXPEDIDO POR LA SEXAGÉSIMA CUARTA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO".]*
 
-**Artículo primero.**
+Artículo primero. El presente Decreto entrará en vigor a los treinta días hábiles siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
-El presente Decreto entrará en vigor a los treinta días hábiles siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
-
-**Artículo segundo.**
-
-El Congreso del Estado deberá realizar los ajustes normativos que correspondan en un plazo de treinta días hábiles posteriores a la entrada en vigor y de conformidad con los alcances de este Decreto.
+Artículo segundo. El Congreso del Estado deberá realizar los ajustes normativos que correspondan en un plazo de treinta días hábiles posteriores a la entrada en vigor y de conformidad con los alcances de este Decreto.
 
 P.O. 30 DE SEPTIEMBRE DE 2022.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO LEGISLATIVO NÚMERO 96 MEDIANTE EL CUAL SE REFORMAN LAS FRACCIONES IV Y V DEL ARTÍCULO 24; EL SEGUNDO PÁRRAFO DEL ARTÍCULO 30; Y ADICIONAN LOS PÁRRAFOS QUINTO Y SEXTO, ESTE ÚLTIMO CON LOS APARTADOS A Y B AL ARTÍCULO 30 DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO”.]*
 
-**Artículo Primero.**
+Artículo Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
-
-**Artículo Segundo.**
-
-El Congreso del Estado deberá expedir dentro de los 180 días siguientes a la publicación del presente Decreto, las correspondientes reformas legales en la materia.
+Artículo Segundo. El Congreso del Estado deberá expedir dentro de los 180 días siguientes a la publicación del presente Decreto, las correspondientes reformas legales en la materia.
 
 P.O. 20 DE ABRIL DE 2023.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO LEGISLATIVO NÚMERO 191 MEDIANTE EL QUE SE DEROGA EL CUARTO PÁRRAFO DEL ARTÍCULO 12 DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO; Y SE ABROGA LA LEY DE EXTINCIÓN DE DOMINIO DEL ESTADO DE GUANAJUATO EXPEDIDA POR LA SEXAGÉSIMA PRIMERA LEGISLATURA, MEDIANTE EL DECRETO LEGISLATIVO NÚMERO 170 PUBLICADO EN EL PERIÓDICO OFICIAL DE (SIC) GOBIERNO DEL ESTADO DE GUANAJUATO, NÚMERO 98, QUINTA PARTE DE FECHA 21 DE JUNIO DE 2011 Y SE DEROGAN TODAS LAS DISPOSICIONES LEGALES, REGLAMENTARIAS Y ADMINISTRATIVAS, QUE SE OPONGAN A LO DISPUESTO EN LA LEY NACIONAL DE EXTINCIÓN DE DOMINIO”.]*
+[N. DE E. TRANSITORIOS DEL “DECRETO LEGISLATIVO NÚMERO 191 MEDIANTE EL QUE SE DEROGA EL CUARTO PÁRRAFO DEL ARTÍCULO 12 DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO; Y SE ABROGA LA LEY DE EXTINCIÓN DE DOMINIO DEL ESTADO DE GUANAJUATO EXPEDIDA POR LA SEXAGÉSIMA PRIMERA LEGISLATURA, MEDIANTE EL DECRETO LEGISLATIVO NÚMERO 170 PUBLICADO EN EL PERIÓDICO OFICIAL DE (SIC) GOBIERNO DEL ESTADO DE GUANAJUATO, NÚMERO 98, QUINTA PARTE DE FECHA 21 DE JUNIO DE 2011 Y SE DEROGAN TODAS LAS DISPOSICIONES LEGALES, REGLAMENTARIAS Y ADMINISTRATIVAS, QUE SE OPONGAN A LO DISPUESTO EN LA LEY NACIONAL DE EXTINCIÓN DE DOMINIO”.]
 
-**Artículo Primero.**
+Artículo Primero. El presente Decreto entrará en vigor al siguiente día de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
-El presente Decreto entrará en vigor al siguiente día de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Segundo. Se abroga la Ley de Extinción de Dominio del Estado de Guanajuato expedida por la Sexagésima Primera Legislatura, mediante el decreto legislativo número 170 publicado en el Periódico Oficial de (sic) Gobierno del Estado de Guanajuato, número 98, quinta parte de fecha 21 de junio de 2011 y se derogan todas las disposiciones legales, reglamentarias y administrativas, que se opongan a lo dispuesto en la Ley Nacional de Extinción de Dominio.
 
-**Artículo Segundo.**
-
-Se abroga la Ley de Extinción de Dominio del Estado de Guanajuato expedida por la Sexagésima Primera Legislatura, mediante el decreto legislativo número 170 publicado en el Periódico Oficial de (sic) Gobierno del Estado de Guanajuato, número 98, quinta parte de fecha 21 de junio de 2011 y se derogan todas las disposiciones legales, reglamentarias y administrativas, que se opongan a lo dispuesto en la Ley Nacional de Extinción de Dominio.
-
-**Artículo Tercero.**
-
-Los procesos en materia de extinción de dominio iniciados con fundamento en la Ley de Extinción de Dominio del Estado de Guanajuato deberán concluirse y ejecutarse conforme a la legislación vigente al momento de su inicio; las sentencias dictadas con base al ordenamiento que dejará de tener vigencia surtirán todos sus efectos jurídicos. Las investigaciones en preparación de la acción de extinción de dominio deberán continuarse con la Ley Nacional de Extinción de Dominio.
+Artículo Tercero. Los procesos en materia de extinción de dominio iniciados con fundamento en la Ley de Extinción de Dominio del Estado de Guanajuato deberán concluirse y ejecutarse conforme a la legislación vigente al momento de su inicio; las sentencias dictadas con base al ordenamiento que dejará de tener vigencia surtirán todos sus efectos jurídicos. Las investigaciones en preparación de la acción de extinción de dominio deberán continuarse con la Ley Nacional de Extinción de Dominio.
 
 P.O. 20 DE ABRIL DE 2023.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO LEGISLATIVO NÚMERO 192 MEDIANTE EL QUE SE REFORMA EL INCISO A) DE LA FRACCIÓN II DEL ARTÍCULO 117 Y SE ADICIONA UN ÚLTIMO PÁRRAFO AL ARTÍCULO 1 DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO".]*
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Único. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
 P.O. 30 DE MAYO DE 2023.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO LEGISLATIVO NÚMERO 201, POR EL CUAL SE REFORMA EL PRIMER PÁRRAFO DEL ARTÍCULO 78 DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO".]*
 
-**Artículo Único.**
-
-El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Único. El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
 P.O. 2 DE JUNIO DE 2023.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO LEGISLATIVO NÚMERO 195, POR EL QUE SE REFORMA EL PÁRRAFO NOVENO DEL ARTÍCULO 1 DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO”.]*
 
-**Artículo único.**
-
-El presente decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo único. El presente decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
 P.O. 2 DE JUNIO DE 2023.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO LEGISLATIVO NÚMERO 196, POR EL QUE SE REFORMA EL PÁRRAFO DÉCIMO DEL ARTÍCULO 1 DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO”.]*
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Único. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
 P.O. 2 DE JUNIO DE 2023.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO LEGISLATIVO NÚMERO 197, POR EL QUE SE REFORMAN LOS ARTÍCULO 9, SEGUNDO PÁRRAFO; 36 SEGUNDO PÁRRAFO Y 117, OCTAVO PÁRRAFO; SE ADICIONA UN PÁRRAFO DÉCIMO SEXTO AL ARTÍCULO 1 Y SE DEROGA EL ARTÍCULO 110, FRACCIÓN II DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO”.]*
 
-**Artículo Primero.**
+Artículo Primero. El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
-El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
-
-**Artículo Segundo.**
-
-Los poderes públicos del estado y los municipios deberán destinar, de manera progresiva y de conformidad con la disponibilidad presupuestaria, los recursos que permitan cumplir con las disposiciones del presente decreto referidas a los artículos 1, 36 y 117.
+Artículo Segundo. Los poderes públicos del estado y los municipios deberán destinar, de manera progresiva y de conformidad con la disponibilidad presupuestaria, los recursos que permitan cumplir con las disposiciones del presente decreto referidas a los artículos 1, 36 y 117.
 
 P.O. 2 DE JUNIO DE 2023.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO LEGISLATIVO NÚMERO 199, POR EL CUAL SE REFORMA EL PÁRRAFO CUARTO Y SE ADICIONA UN PÁRRAFO SEXTO AL ARTÍCULO 11 DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO".]*
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Único. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
 P.O. 10 DE AGOSTO DE 2023.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO LEGISLATIVO 216, MEDIANTE EL CUAL SE REFORMA LOS ARTÍCULOS 6 PÁRRAFO TERCERO, 23 FRACCIÓN I, 24 FRACCIÓN II, 103 Y 105; Y SE DEROGAN LA FRACCIÓN XIV DEL ARTÍCULO 77 Y EL PÁRRAFO TERCERO DEL ARTÍCULO 104 DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO”.]*
 
-**Artículo Único.**
-
-El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Único. El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
 P.O. 21 DE AGOSTO DE 2023.
 
-*[N. DE E. TRANSITORIO DEL "DECRETO LEGISLATIVO NÚMERO 217 MEDIANTE EL CUAL SE REFORMAN LOS ARTÍCULOS 25, FRACCIONES V Y VI; 46, FRACCIONES II, III Y IV; 69, FRACCIONES II, IV Y V; Y 111, FRACCIONES II, III Y IV; Y SE ADICIONAN LOS ARTÍCULOS 25, CON LAS FRACCIONES VII Y VIII Y UN PÁRRAFO SEGUNDO; 46, CON UNA FRACCIÓN V; 69, CON UNA FRACCIÓN VI; Y 111, CON UNA FRACCIÓN V DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO".]*
+[N. DE E. TRANSITORIO DEL "DECRETO LEGISLATIVO NÚMERO 217 MEDIANTE EL CUAL SE REFORMAN LOS ARTÍCULOS 25, FRACCIONES V Y VI; 46, FRACCIONES II, III Y IV; 69, FRACCIONES II, IV Y V; Y 111, FRACCIONES II, III Y IV; Y SE ADICIONAN LOS ARTÍCULOS 25, CON LAS FRACCIONES VII Y VIII Y UN PÁRRAFO SEGUNDO; 46, CON UNA FRACCIÓN V; 69, CON UNA FRACCIÓN VI; Y 111, CON UNA FRACCIÓN V DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO".]
 
-**Artículo ÚNICO.**
-
-El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+ARTÍCULO ÚNICO. El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
 P.O. 11 DE JULIO DE 2024.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO LEGISLATIVO 327, MEDIANTE EL CUAL SE ADICIONA UN PÁRRAFO DÉCIMO OCTAVO AL ARTÍCULO 1 DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO".]*
 
-**Artículo Único.**
-
-El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Único. El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
 P.O. 29 DE JULIO DE 2024.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO LEGISLATIVO 340, MEDIANTE EL CUAL SE REFORMA EL ARTÍCULO 33 DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO".]*
 
-**Artículo Único.**
-
-El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Único. El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
 P.O. 3 DE DICIEMBRE DE 2024.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO LEGISLATIVO NÚMERO 1 MEDIANTE EL CUAL SE REFORMA EL PÁRRAFO SEGUNDO DEL ARTÍCULO 95 DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO".]*
 
-**Artículo Único.**
-
-El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Único. El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
 P.O. 27 DE DICIEMBRE DE 2024.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO LEGISLATIVO 57, POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO; Y SE REFORMA EL ARTÍCULO 18 DE LA LEY ORGÁNICA DE LA FISCALÍA GENERAL DEL ESTADO DE GUANAJUATO”.]*
 
-**Artículo Único.**
-
-El presente decreto entrará en vigor el día de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Único. El presente decreto entrará en vigor el día de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
 P.O. 19 DE MAYO DE 2025.
 
 *[N. DE E. TRANSITORIOS DEL "DECRETO LEGISLATIVO NÚMERO 65, QUE EXPIDE LA SEXAGÉSIMA SEXTA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE REFORMA (SIC) Y ADICIONAN DIVERSAS DISPOSICIONES DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO".]*
 
-**Artículo Primero.**
+Artículo Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
-
-**Artículo Segundo.**
-
-El Congreso del Estado deberá llevar a cabo dentro del término de 180 días naturales contados a partir del día siguiente de la entrada en vigor del presente Decreto y en los términos de la Ley General que al efecto expida el Congreso de la Unión en la materia, las adecuaciones a fin (sic) establecer en la legislación estatal las disposiciones que satisfagan los extremos de la presente reforma para garantizar los derechos de los pueblos y comunidades indígenas y afromexicanas en los siguientes rubros:
+Artículo Segundo. El Congreso del Estado deberá llevar a cabo dentro del término de 180 días naturales contados a partir del día siguiente de la entrada en vigor del presente Decreto y en los términos de la Ley General que al efecto expida el Congreso de la Unión en la materia, las adecuaciones a fin (sic) establecer en la legislación estatal las disposiciones que satisfagan los extremos de la presente reforma para garantizar los derechos de los pueblos y comunidades indígenas y afromexicanas en los siguientes rubros:
 
 1\. A la protección de su identidad cultural, modos de vida, expresiones espirituales, patrimonio cultural material e inmaterial, propiedad intelectual colectiva; así como a su inclusión en la producción y registros de información, estadísticas y encuestas oficiales, para lo cual las instituciones competentes establecerán los procedimientos, métodos y criterios para inscribir su identidad y autoadscripción.
 
@@ -4988,27 +4588,19 @@ P.O. 15 DE AGOSTO DE 2025.
 
 Inicio de vigencia
 
-**Artículo Primero.**
-
-El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Primero. El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 Término para adecuación normativa
 
-**Artículo Segundo.**
-
-El Congreso del Estado tendrá un plazo de ciento ochenta días naturales a partir de la entrada en vigor para armonizar las leyes en la materia derivadas del presente Decreto.
+Artículo Segundo. El Congreso del Estado tendrá un plazo de ciento ochenta días naturales a partir de la entrada en vigor para armonizar las leyes en la materia derivadas del presente Decreto.
 
 Eliminación del organismo autónomo
 
-**Artículo Tercero.**
-
-En cumplimiento al artículo 134 de la Constitución Política de los Estados Unidos Mexicanos, así como en lo establecido en la BASE PRIMERA del artículo 14 de la Constitución Política para el Estado de Guanajuato, las adecuaciones legislativas que se realicen deberán considerar la eliminación del organismo autónomo, que represente duplicidad de funciones y ella sea integrado (sic) a la unidad administrativa o estructura de la administración pública estatal que pueda asumir su competencia.
+Artículo Tercero. En cumplimiento al artículo 134 de la Constitución Política de los Estados Unidos Mexicanos, así como en lo establecido en la BASE PRIMERA del artículo 14 de la Constitución Política para el Estado de Guanajuato, las adecuaciones legislativas que se realicen deberán considerar la eliminación del organismo autónomo, que represente duplicidad de funciones y ella sea integrado (sic) a la unidad administrativa o estructura de la administración pública estatal que pueda asumir su competencia.
 
 Extinción del IACIP
 
-**Artículo Cuarto.**
-
-Una vez que entre en vigor la legislación a la que hace referencia el artículo Segundo transitorio del presente Decreto, se entenderá extinto el Instituto de Acceso a la Información Pública para el Estado de Guanajuato.
+Artículo Cuarto. Una vez que entre en vigor la legislación a la que hace referencia el artículo Segundo transitorio del presente Decreto, se entenderá extinto el Instituto de Acceso a la Información Pública para el Estado de Guanajuato.
 
 Los actos jurídicos emitidos por el Instituto de Acceso a la Información Pública para el Estado de Guanajuato, con anterioridad a que entre en vigor la legislación secundaria, continuaran surtiendo todos sus efectos legales.
 
@@ -5018,21 +4610,15 @@ Los recursos materiales, así como los registros, padrones, plataformas y sistem
 
 Personas comisionadas
 
-**Artículo Quinto.**
-
-Las personas comisionadas del Instituto de Acceso a la Información Pública para el Estado de Guanajuato, que a la entrada en vigor del presente Decreto continúen en su encargo, concluirán sus funciones a la entrada en vigor de la legislación a que alude el artículo segundo transitorio.
+Artículo Quinto. Las personas comisionadas del Instituto de Acceso a la Información Pública para el Estado de Guanajuato, que a la entrada en vigor del presente Decreto continúen en su encargo, concluirán sus funciones a la entrada en vigor de la legislación a que alude el artículo segundo transitorio.
 
 Derechos laborales
 
-**Artículo Sexto.**
-
-Los derechos laborales de las personas servidoras públicas serán respetados en su totalidad, en términos de la legislación aplicable. El personal del Instituto de Acceso a la Información Pública para el Estado de Guanajuato podrá ser reubicado en el ente que asuma las funciones en materia de transparencia y protección de datos personales, sin menoscabo de los derechos adquiridos de las personas trabajadoras.
+Artículo Sexto. Los derechos laborales de las personas servidoras públicas serán respetados en su totalidad, en términos de la legislación aplicable. El personal del Instituto de Acceso a la Información Pública para el Estado de Guanajuato podrá ser reubicado en el ente que asuma las funciones en materia de transparencia y protección de datos personales, sin menoscabo de los derechos adquiridos de las personas trabajadoras.
 
 Derogación tácita
 
-**Artículo Séptimo.**
-
-Quedan derogadas todas las disposiciones que se opongan al contenido de este Decreto.
+Artículo Séptimo. Quedan derogadas todas las disposiciones que se opongan al contenido de este Decreto.
 
 P.O. 15 DE AGOSTO DE 2025.
 
@@ -5040,27 +4626,17 @@ P.O. 15 DE AGOSTO DE 2025.
 
 *REFORMADO, P.O. 6 DE NOVIEMBRE DE 2026*
 
-**Artículo Primero.**
+Artículo Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
-
-**Artículo Segundo.**
-
-El Congreso del Estado, contará con un plazo de ciento ochenta días naturales a partir de la publicación del presente Decreto para realizar las adecuaciones a la legislación secundaria.
+Artículo Segundo. El Congreso del Estado, contará con un plazo de ciento ochenta días naturales a partir de la publicación del presente Decreto para realizar las adecuaciones a la legislación secundaria.
 
 *REFORMADO, P.O. 6 DE NOVIEMBRE DE 2026*
 
-**Artículo Tercero.**
+Artículo Tercero. Las personas Juzgadoras, personas Magistradas y personas Consejeras que estén en funciones a la publicación del presente Decreto permanecerán en su encargo hasta el año 2028, concluyendo en la fecha en que tomen protesta las personas servidoras públicas que emanen de la elección judicial local que se celebre para tal efecto.
 
-Las personas Juzgadoras, personas Magistradas y personas Consejeras que estén en funciones a la publicación del presente Decreto permanecerán en su encargo hasta el año 2028, concluyendo en la fecha en que tomen protesta las personas servidoras públicas que emanen de la elección judicial local que se celebre para tal efecto.
+Artículo Cuarto. El Consejo del Poder Judicial continuará ejerciendo las facultades y demás atribuciones que establece esta Constitución y la Ley Orgánica del Poder Judicial del Estado, hasta en tanto sean creados y asuman las funciones las personas servidoras públicas electas del Tribunal de Disciplina Judicial del Estado y el Órgano de Administración Judicial.
 
-**Artículo Cuarto.**
-
-El Consejo del Poder Judicial continuará ejerciendo las facultades y demás atribuciones que establece esta Constitución y la Ley Orgánica del Poder Judicial del Estado, hasta en tanto sean creados y asuman las funciones las personas servidoras públicas electas del Tribunal de Disciplina Judicial del Estado y el Órgano de Administración Judicial.
-
-**Artículo Quinto.**
-
-Durante el periodo de transición correspondiente al inicio de operaciones del Tribunal de Disciplina Judicial del Estado y el Órgano de Administración Judicial, el Consejo del Poder Judicial implementará un plan de trabajo para la transferencia de los recursos materiales, humanos, financieros y presupuestales al Tribunal de Disciplina Judicial del Estado en lo que respecta a las funciones de disciplina y control interno de los integrantes del Poder Judicial del Estado; y al Órgano de Administración Judicial en lo que corresponde a sus funciones administrativas y de carrera judicial.
+Artículo Quinto. Durante el periodo de transición correspondiente al inicio de operaciones del Tribunal de Disciplina Judicial del Estado y el Órgano de Administración Judicial, el Consejo del Poder Judicial implementará un plan de trabajo para la transferencia de los recursos materiales, humanos, financieros y presupuestales al Tribunal de Disciplina Judicial del Estado en lo que respecta a las funciones de disciplina y control interno de los integrantes del Poder Judicial del Estado; y al Órgano de Administración Judicial en lo que corresponde a sus funciones administrativas y de carrera judicial.
 
 El Consejo del Poder Judicial aprobará los acuerdos generales y específicos que se requieran para implementar dicho plan de trabajo, conforme a los plazos que se establezcan en el mismo y en los términos que determinen las disposiciones legales y administrativas aplicables.
 
@@ -5074,95 +4650,65 @@ Para el proceso electoral judicial local del año 2028, el Consejo del Poder Jud
 
 *REFORMADO, P.O. 6 DE NOVIEMBRE DE 2026*
 
-**Artículo Sexto.**
+Artículo Sexto. Las personas Magistradas propietarias que concluyan su encargo por no postularse o no haber sido electas en la elección judicial local del año 2028 serán beneficiarias de un haber de retiro.
 
-Las personas Magistradas propietarias que concluyan su encargo por no postularse o no haber sido electas en la elección judicial local del año 2028 serán beneficiarias de un haber de retiro.
-
-**Artículo Séptimo.**
-
-Los derechos laborales y adquiridos de las personas servidoras públicas del Poder Judicial del Estado serán respetados en su totalidad. Los presupuestos de egresos del ejercicio fiscal que corresponda considerarán los recursos necesarios para el pago de obligaciones de carácter laboral, en los términos que establezcan las leyes o las condiciones generales de trabajo aplicables.
+Artículo Séptimo. Los derechos laborales y adquiridos de las personas servidoras públicas del Poder Judicial del Estado serán respetados en su totalidad. Los presupuestos de egresos del ejercicio fiscal que corresponda considerarán los recursos necesarios para el pago de obligaciones de carácter laboral, en los términos que establezcan las leyes o las condiciones generales de trabajo aplicables.
 
 Las personas Magistradas y personas Juzgadoras con adscripción definitiva, que concluyan su encargo por haber declinado su candidatura o no resulten electas o reelectas por la ciudadanía para un nuevo periodo en los términos del presente Decreto, serán acreedoras al pago de un importe equivalente a tres meses de salario integrado y de veinte días de salario por cada año de servicio prestado, así como a las demás prestaciones a que tengan derecho. Sus derechos laborales y adquiridos serán respetados en su totalidad.
 
 Las personas Consejeras que concluyan su encargo en los términos del presente Decreto, serán acreedoras al pago de un importe equivalente a tres meses de salario integrado y de veinte días de salario por cada año de servicio prestado, así como a las demás prestaciones a que tengan derecho.
 
-**Artículo Octavo.**
-
-Las atribuciones que se establezcan para el Comité de Evaluación del Poder Judicial aplicarán supletoriamente para los comités de evaluación de los poderes Legislativo y Ejecutivo hasta en tanto se emitan las disposiciones legales específicas.
+Artículo Octavo. Las atribuciones que se establezcan para el Comité de Evaluación del Poder Judicial aplicarán supletoriamente para los comités de evaluación de los poderes Legislativo y Ejecutivo hasta en tanto se emitan las disposiciones legales específicas.
 
 *REFORMADO, P.O. 6 DE NOVIEMBRE DE 2026*
 
-**Artículo Noveno.**
+Artículo Noveno. Las personas Magistradas, personas Consejeras del Consejo del Poder Judicial, y personas Juzgadoras que se encuentren en funciones al inicio del proceso electoral ordinario del año 2028 podrán postularse y participar en la elección ordinaria del mismo año para algún cargo de elección popular del Poder Judicial por el periodo que corresponda cuando cumplan con los requisitos constitucionales y legales aplicables.
 
-Las personas Magistradas, personas Consejeras del Consejo del Poder Judicial, y personas Juzgadoras que se encuentren en funciones al inicio del proceso electoral ordinario del año 2028 podrán postularse y participar en la elección ordinaria del mismo año para algún cargo de elección popular del Poder Judicial por el periodo que corresponda cuando cumplan con los requisitos constitucionales y legales aplicables.
+Artículo Décimo. Para el escalonamiento en la integración del Tribunal de Disciplina Judicial, el organismo público electoral local deberá asignar tres magistraturas con duración de sus encargos de seis años atendiendo a quienes alcancen mayor votación y las dos magistraturas restantes con duración de sus encargos por tres años, con base en el orden de prelación de la votación obtenida.
 
-**Artículo Décimo.**
-
-Para el escalonamiento en la integración del Tribunal de Disciplina Judicial, el organismo público electoral local deberá asignar tres magistraturas con duración de sus encargos de seis años atendiendo a quienes alcancen mayor votación y las dos magistraturas restantes con duración de sus encargos por tres años, con base en el orden de prelación de la votación obtenida.
-
-**Artículo Décimo Primero.**
-
-Por única ocasión durarán tres años las personas designadas para integrar el Órgano de Administración Judicial propuestas por el Poder Ejecutivo y una por el Poder Judicial.
+Artículo Décimo Primero. Por única ocasión durarán tres años las personas designadas para integrar el Órgano de Administración Judicial propuestas por el Poder Ejecutivo y una por el Poder Judicial.
 
 *REFORMADO, P.O. 6 DE NOVIEMBRE DE 2026*
 
-**Artículo Décimo Segundo.**
-
-Una vez que entre en vigor la presente reforma, mediante un diagnóstico previo que se realice de forma integral de los cargos sujetos a su conclusión; el Poder Judicial del Estado deberá prever en su integración del presupuesto que requiere para el ejercicio 2028, los recursos presupuestales suficientes para dar cumplimiento con los pagos de los haberes del retiro, compensaciones extraordinarias y pago de prestaciones correspondientes de las personas Magistradas, así como de las personas Juzgadoras.
+Artículo Décimo Segundo. Una vez que entre en vigor la presente reforma, mediante un diagnóstico previo que se realice de forma integral de los cargos sujetos a su conclusión; el Poder Judicial del Estado deberá prever en su integración del presupuesto que requiere para el ejercicio 2028, los recursos presupuestales suficientes para dar cumplimiento con los pagos de los haberes del retiro, compensaciones extraordinarias y pago de prestaciones correspondientes de las personas Magistradas, así como de las personas Juzgadoras.
 
 *REFORMADO, P.O. 6 DE NOVIEMBRE DE 2026*
 
-**Artículo Décimo Tercero.**
+Artículo Décimo Tercero. Una vez que entre en vigor la presente reforma, mediante un diagnóstico previo que se realice de forma integral de los procesos y requerimiento necesarios para atender el proceso de elección que plantea el presente Decreto; el Instituto Estatal Electoral del Estado de Guanajuato deberá prever en su integración del presupuesto sus requerimientos para los ejercicios 2027 y 2028, los recursos presupuestales suficientes para dar cumplimiento con el proceso electoral para la elección de las personas Magistradas, así como de las personas Juzgadoras.
 
-Una vez que entre en vigor la presente reforma, mediante un diagnóstico previo que se realice de forma integral de los procesos y requerimiento necesarios para atender el proceso de elección que plantea el presente Decreto; el Instituto Estatal Electoral del Estado de Guanajuato deberá prever en su integración del presupuesto sus requerimientos para los ejercicios 2027 y 2028, los recursos presupuestales suficientes para dar cumplimiento con el proceso electoral para la elección de las personas Magistradas, así como de las personas Juzgadoras.
-
-**Artículo Décimo Cuarto.**
-
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Artículo Décimo Cuarto. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
 P.O. 15 DE AGOSTO DE 2025.
 
 *[N. DE E. TRANSITORIOS DE “DECRETO LEGISLATIVO 81 POR EL CUAL SE ADICIONA UN PÁRRAFO VIGÉSIMO TERCERO AL ARTÍCULO 1 DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO”.]*
 
-**Artículo Primero.**
+Artículo Primero. El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
-El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
-
-**Artículo Segundo.**
-
-Las autoridades correspondientes destinarán anualmente y conforme al principio de progresividad los recursos presupuestarios suficientes y oportunos, para dar cumplimiento al presente Decreto.
+Artículo Segundo. Las autoridades correspondientes destinarán anualmente y conforme al principio de progresividad los recursos presupuestarios suficientes y oportunos, para dar cumplimiento al presente Decreto.
 
 P.O. 24 DE NOVIEMBRE DE 2025.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO LEGISLATIVO NÚMERO 104 DE LA SEXAGÉSIMA SEXTA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, POR EL QUE SE ADICIONAN LOS PÁRRAFOS VIGÉSIMO CUARTO, VIGÉSIMO QUINTO Y VIGÉSIMO SEXTO AL ARTÍCULO 1 DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO".]*
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Único. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
 P.O. 24 DE NOVIEMBRE DE 2025.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO LEGISLATIVO NÚMERO 105 DE LA SEXAGÉSIMA SEXTA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, POR EL QUE SE REFORMAN LOS ARTÍCULOS 1, PÁRRAFO SEXTO, 2, PÁRRAFO NOVENO, 11, PÁRRAFO CUARTO, 95, PÁRRAFO SEXTO Y 134; Y SE ADICIONAN UN PÁRRAFO SÉPTIMO, RECORRIENDO EN SU ORDEN LOS SUBSIGUIENTES AL ARTÍCULO 1, Y UN PÁRRAFO DUODÉCIMO AL ARTÍCULO 2 DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO”.]*
+[N. DE E. TRANSITORIO DEL “DECRETO LEGISLATIVO NÚMERO 105 DE LA SEXAGÉSIMA SEXTA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, POR EL QUE SE REFORMAN LOS ARTÍCULOS 1, PÁRRAFO SEXTO, 2, PÁRRAFO NOVENO, 11, PÁRRAFO CUARTO, 95, PÁRRAFO SEXTO Y 134; Y SE ADICIONAN UN PÁRRAFO SÉPTIMO, RECORRIENDO EN SU ORDEN LOS SUBSIGUIENTES AL ARTÍCULO 1, Y UN PÁRRAFO DUODÉCIMO AL ARTÍCULO 2 DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO”.]
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Único. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
 P.O. 11 DE DICIEMBRE DE 2025.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO LEGISLATIVO NÚMERO 107 DE LA SEXAGÉSIMA SEXTA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE ADICIONA UN ÚLTIMO PÁRRAFO AL ARTÍCULO 1 DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO”.]*
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Único. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
 P.O. 16 DE FEBRERO DE 2026.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO LEGISLATIVO NÚMERO 171, QUE EMITE LA SEXAGÉSIMA SEXTA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, POR EL QUE SE ADICIONA UN PÁRRAFO A LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE GUANAJUATO”.]*
 
-**Artículo Único.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Único. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 27 DE MAYO DE 2026.
 
@@ -5186,34 +4732,20 @@ P.O. 4 DE AGOSTO DE 2026.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO LEGISLATIVO NÚMERO 204 QUE EMITE LA SEXAGÉSIMA SEXTA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE REFORMA AL PÁRRAFO DÉCIMO QUINTO DEL ARTÍCULO 1 DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO”.]*
 
-**Artículo Primero.**
+Artículo Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Segundo. Las autoridades correspondientes destinarán anualmente y conforme al principio de progresividad los recursos presupuestarios suficientes y oportunos, para dar cumplimiento al presente Decreto.
 
-**Artículo Segundo.**
-
-Las autoridades correspondientes destinarán anualmente y conforme al principio de progresividad los recursos presupuestarios suficientes y oportunos, para dar cumplimiento al presente Decreto.
-
-**Artículo Tercero.**
-
-Los ayuntamientos deberán realizar las adecuaciones correspondientes a sus reglamentos y programas sociales, a fin de brindar una atención integral a las familias en contexto de movilidad humana que se encuentren en situación de tránsito, retorno o residencia temporal, en un plazo de 180 días hábiles a partir de la vigencia del presente Decreto.
+Artículo Tercero. Los ayuntamientos deberán realizar las adecuaciones correspondientes a sus reglamentos y programas sociales, a fin de brindar una atención integral a las familias en contexto de movilidad humana que se encuentren en situación de tránsito, retorno o residencia temporal, en un plazo de 180 días hábiles a partir de la vigencia del presente Decreto.
 
 P.O. 6 DE NOVIEMBRE DE 2026.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO LEGISLATIVO NÚMERO 215 QUE EMITE LA SEXAGÉSIMA SEXTA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO; Y SE REFORMAN DIVERSAS DISPOSICIONES DEL DECRETO LEGISLATIVO NÚMERO 80, PUBLICADO EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE GUANAJUATO NÚMERO 163, SEGUNDA PARTE, DE FECHA 15 DE AGOSTO DE 2025".]*
+[N. DE E. TRANSITORIOS DEL "DECRETO LEGISLATIVO NÚMERO 215 QUE EMITE LA SEXAGÉSIMA SEXTA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA CONSTITUCIÓN POLÍTICA PARA EL ESTADO DE GUANAJUATO; Y SE REFORMAN DIVERSAS DISPOSICIONES DEL DECRETO LEGISLATIVO NÚMERO 80, PUBLICADO EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE GUANAJUATO NÚMERO 163, SEGUNDA PARTE, DE FECHA 15 DE AGOSTO DE 2025".]
 
-**Artículo Primero.**
+Artículo Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Segundo. El Congreso del Estado realizará las adecuaciones a la legislación secundaria dentro de un plazo de noventa días naturales siguientes a la entrada en vigor del presente Decreto.
 
-**Artículo Segundo.**
+Artículo Tercero. La jornada electoral de las elecciones judiciales se celebrarán el primer domingo de junio de 2028.
 
-El Congreso del Estado realizará las adecuaciones a la legislación secundaria dentro de un plazo de noventa días naturales siguientes a la entrada en vigor del presente Decreto.
-
-**Artículo Tercero.**
-
-La jornada electoral de las elecciones judiciales se celebrarán el primer domingo de junio de 2028.
-
-**Artículo Cuarto.**
-
-La Comisión Coordinadora se instalará dentro de los cinco días naturales posteriores a la integración de los Comités de Evaluación con las personas coordinadoras que determine cada Comité.
+Artículo Cuarto. La Comisión Coordinadora se instalará dentro de los cinco días naturales posteriores a la integración de los Comités de Evaluación con las personas coordinadoras que determine cada Comité.

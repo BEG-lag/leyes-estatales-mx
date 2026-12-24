@@ -7,18 +7,18 @@ jurisdiction: Puebla
 published: '2023-12-05'
 last_reform: '2025-06-18'
 articles: 175
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=168725&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
+source: https://ojp.puebla.gob.mx/media/k2/attachments/Ley_de_Movilidad_y_Seguridad_Vial_del_Estado_de_Puebla_EV_18062025.pdf
+publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Ley de Movilidad y Seguridad Vial del Estado de Puebla
 
-### Título PRIMERO · DISPOSICIONES GENERALES
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 
-#### Capítulo I · DEL OBJETO Y PRINCIPIOS
+#### CAPÍTULO I · DEL OBJETO Y PRINCIPIOS
 
 ###### Artículo 1.
 
@@ -188,15 +188,17 @@ XVI. Crucero o intersección: Lugar donde se unen dos o más vías;
 
 XVII. Desplazamientos: Recorrido de una persona asociado a un origen y un destino preestablecidos con un propósito determinado en cualquier modo de movilidad;
 
-*REFORMADA, P.O. 28 DE FEBRERO DE 2025*
-
 XVIII. Dirección: Dirección de Proximidad Vial de la Secretaría de Movilidad y Transporte;
 
 XIX. Dispositivos de control del tránsito: Conjunto de señales, marcas y demás elementos que se colocan en las vías con el objeto de regular la circulación de personas peatonas y vehículos que cumplan con el criterio de diseño universal, garantizando su adecuada visibilidad en todo momento;
 
 XX. Dispositivos de seguridad: Aditamento, sistema o mecanismo dispuesto para las personas en favor de la seguridad, la salud y la integridad;
 
-XXI. Dispositivos o medios tecnológicos: Equipo electromecánico, eléctrico, análogo, digital u óptico, incluyendo radares, cinemómetros u otros instrumentos de innovación tecnológica que permitan la detección e identificación de infracciones y conductas en el tránsito de vehículos automotores;
+XXI. Dispositivos o medios tecnológicos: Equipo electromecánico, eléctrico, análogo, digital u óptico, incluyendo radares, cinemómetros
+
+*Fracción reformada el 28/feb/2025.*
+
+u otros instrumentos de innovación tecnológica que permitan la detección e identificación de infracciones y conductas en el tránsito de vehículos automotores;
 
 XXII. Especificaciones técnicas: Parámetros a los que se encuentra sujeto el diseño, funcionalidad y uso tanto de las vías públicas como de los modos de transporte, con el objeto de garantizar la seguridad e integridad de las personas usuarias y la disminución de los riesgos;
 
@@ -260,7 +262,7 @@ LI. Reglamento de Vialidad: Reglamento de la Ley de Movilidad y Seguridad Vial d
 
 LII. Secretaría: Secretaría de Movilidad y Transporte del Gobierno del Estado;
 
-LIII. (DEROGADA, P.O. 28 DE FEBRERO DE 2025)
+LIII. Se deroga;
 
 LIV. Seguridad vehicular: Medidas enfocadas en el desempeño de protección que brinda un vehículo de motor a las personas en calidad de pasajeras y usuarias de la vía pública contra el riesgo de muerte o lesiones en caso de un siniestro de tránsito;
 
@@ -282,7 +284,11 @@ LXII. Sistema Estatal: Sistema Estatal de Movilidad y Seguridad Vial;
 
 LXIII. Sistema Nacional: Sistema Nacional de Movilidad y Seguridad Vial;
 
-LXIV. Soluciones basadas en la naturaleza: Acciones para proteger, gestionar de forma sostenible, restaurar los ecosistemas naturales o modificados, que abordan los desafíos sociales de manera efectiva y adaptativa, proporcionando simultáneamente beneficios para el bienestar humano y la biodiversidad;
+LXIV. Soluciones basadas en la naturaleza: Acciones para proteger, gestionar de forma sostenible, restaurar los ecosistemas naturales o
+
+*Fracción derogada el 28/feb/2025.*
+
+modificados, que abordan los desafíos sociales de manera efectiva y adaptativa, proporcionando simultáneamente beneficios para el bienestar humano y la biodiversidad;
 
 LXV. Tránsito: Circulación de personas peatonas, con discapacidad o personas con movilidad limitada y en vehículos por cualquier vía pública;
 
@@ -290,7 +296,7 @@ LXVI. UMA: Unidad de Medida y Actualización;
 
 LXVII. Vehículo: Todo medio autopropulsado que se usa para transportar personas o bienes;
 
-LXVIII. Vehículo motorizado: Vehículo de transporte terrestre de pasajeros o de carga, que para su tracción dependen (sic) de un motor de combustión interna, eléctrica o de cualquier otra tecnología que le proporciona velocidad superior a los 25 kilómetros por hora;
+LXVIII. Vehículo motorizado: Vehículo de transporte terrestre de pasajeros o de carga, que para su tracción dependen de un motor de combustión interna, eléctrica o de cualquier otra tecnología que le proporciona velocidad superior a los 25 kilómetros por hora;
 
 LXIX. Vehículo no motorizado: Aquellos que utilizan tracción humana para su desplazamiento, incluyen bicicletas y monopatines eléctricos cuyo motor genere impulso a una velocidad máxima de 25 kilómetros por hora;
 
@@ -324,7 +330,7 @@ LXXVIII. Zona Metropolitana: Centros de Población o conurbaciones que, por su c
 
 En lo no previsto en la presente Ley se aplicará supletoriamente la Ley del Procedimiento Contencioso Administrativo del Estado de Puebla.
 
-#### Capítulo II · DE LAS BASES DE LAS POLÍTICAS PÚBLICAS DE MOVILIDAD Y SEGURIDAD VIAL
+#### CAPÍTULO II · DE LAS BASES DE LAS POLÍTICAS PÚBLICAS DE MOVILIDAD Y SEGURIDAD VIAL
 
 ###### Artículo 10.
 
@@ -340,8 +346,6 @@ III. Personas usuarias y prestadoras del servicio de transporte de pasajeros, co
 
 IV. Personas prestadoras de servicios de transporte, de distribución de bienes y mercancías, y
 
-*REFORMADA, P.O. 18 DE JUNIO DE 2025*
-
 V. Personas usuarias de vehículos motorizados particulares, con un enfoque diferenciado atendiendo las características del vehículo y la protección que brinda a sus ocupantes.
 
 Las autoridades estatales y municipales, en el ámbito de sus competencias considerarán esta jerarquía en sus estrategias, planes, programas, proyectos, políticas fiscales, presupuestos relativos al diseño, construcción, operación, uso de la infraestructura vial, servicios de transporte, así como las normas de circulación y controles vehiculares.
@@ -352,7 +356,11 @@ Las autoridades estatales y municipales aplicarán medidas para controlar la red
 
 ###### Artículo 12.
 
-Las medidas que deriven de la presente Ley tendrán como objetivo prioritario la protección de la vida y la integridad física de las personas en sus desplazamientos, uso o disfrute en las vías públicas, por medio de un enfoque de prevención que disminuyan los factores de riesgo y eliminen la incidencia de lesiones, a través de la generación de sistemas de movilidad seguros, los cuales deben seguir los siguientes criterios:
+Las medidas que deriven de la presente Ley tendrán como objetivo prioritario la protección de la vida y la integridad física de las personas en sus desplazamientos, uso o disfrute en las vías públicas, por medio de un enfoque de prevención que disminuyan los factores de riesgo y eliminen la incidencia de lesiones, a través de la
+
+*Fracción reformada el 18/jun/2025.*
+
+generación de sistemas de movilidad seguros, los cuales deben seguir los siguientes criterios:
 
 I. Las lesiones o la muerte de las personas usuarias de los sistemas de movilidad ocasionadas por siniestros de tránsito son prevenibles;
 
@@ -442,9 +450,9 @@ I. Facilitar la información disponible y los diagnósticos que promuevan la imp
 
 II. Incluir en la planeación de la movilidad y seguridad vial, acciones afirmativas, con perspectiva de género para prevenir y erradicar las violencias de género; incluyendo la capacitación en la materia, sensibilización de género de las personas responsables de diseñar, operar y evaluar los sistemas de movilidad.
 
-#### Capítulo III · DE LAS PERSONAS USUARIAS DE LA VÍA PÚBLICA
+#### CAPÍTULO III · DE LAS PERSONAS USUARIAS DE LA VÍA PÚBLICA
 
-##### Sección PRIMERA · DISPOSICIONES GENERALES
+##### SECCIÓN PRIMERA · DISPOSICIONES GENERALES
 
 ###### Artículo 23.
 
@@ -454,8 +462,6 @@ I. Hacer uso de las vías en los términos de la presente Ley, sus reglamentos y
 
 II. Derecho a convenir en caso de siniestro de tránsito, en los casos permitidos por la Ley;
 
-*REFORMADA, P.O. 28 DE FEBRERO DE 2025*
-
 III. Atender las indicaciones de las y los Agentes de Proximidad Vial encargadas de la seguridad vial en el Estado de Puebla, promotores voluntarios de seguridad vial y la señalización vial;
 
 IV. Abstenerse de colocar obstáculos que impidan el tránsito peatonal, el desplazamiento o acceso de personas con discapacidad o que imposibilite el estacionamiento o circulación de vehículos en la vía pública;
@@ -464,7 +470,7 @@ V. Denunciar ante la autoridad competente alguna irregularidad alusiva al uso de
 
 VI. Abstenerse de entorpecer la marcha de columnas militares, escolares, cívicas y otro tipo de eventos similares.
 
-##### Sección SEGUNDA · DE LAS PERSONAS PEATONAS
+##### SECCIÓN SEGUNDA · DE LAS PERSONAS PEATONAS
 
 ###### Artículo 24.
 
@@ -482,9 +488,13 @@ V. Atender los semáforos, dispositivos tecnológicos y las señales utilizadas 
 
 VI. Gozar de infraestructura vial segura, de calidad y accesible.
 
-Adicionalmente a los derechos que corresponden a las personas peatonas en general, las personas con discapacidad tendrán preferencia de paso en todos los cruceros o zonas de paso peatonal; asimismo se les deberá brindar las facilidades necesarias para que puedan abordar las unidades de transporte público.
+Adicionalmente a los derechos que corresponden a las personas peatonas en general, las personas con discapacidad tendrán preferencia de paso en todos los cruceros o zonas de paso peatonal;
 
-##### Sección TERCERA · DE LAS PERSONAS CICLISTAS
+*Fracción reformada el 28/feb/2025.*
+
+asimismo se les deberá brindar las facilidades necesarias para que puedan abordar las unidades de transporte público.
+
+##### SECCIÓN TERCERA · DE LAS PERSONAS CICLISTAS
 
 ###### Artículo 25.
 
@@ -522,7 +532,7 @@ XI. Gozar de las distancias adecuadas entre vehículos procurando no sujetarse a
 
 XII. Cruzar en cuya intersección la luz del semáforo se encuentre en rojo o en la que exista un señalamiento restrictivo de “alto” o “ceda el paso” independientemente del sentido de la vía, pero siempre y cuando disminuyan su velocidad, volteen a ambos lados y se aseguren que no existen peatones o vehículos aproximándose a la intersección. En caso de que existan peatones o vehículos aproximándose, o no existan las condiciones de visibilidad que les permita cerciorarse de que es seguro continuar su camino, los ciclistas deberán hacer alto total, dar el paso o verificar que no se aproxima ningún otro usuario de la vía y continuar con la debida precaución.
 
-##### Sección CUARTA · DE LAS PERSONAS CONDUCTORAS
+##### SECCIÓN CUARTA · DE LAS PERSONAS CONDUCTORAS
 
 ###### Artículo 26.
 
@@ -596,8 +606,6 @@ XXVIII. Igualar o seguir en velocidad a un vehículo destinado a la prestación 
 
 XXIX. Circular sobre los corredores de transporte público de pasajeros o de uso exclusivo del sistema de transporte público;
 
-*REFORMADA, P.O. 18 DE JUNIO DE 2025*
-
 XXX. Circular sin licencia de conducir, o sin placas, o sin seguro de responsabilidad civil por daños a terceros, o sin tarjeta de circulación, o sin calcomanías, hologramas o distintivos, según corresponda, autorizados por la autoridad competente, o con placas, tarjeta de circulación, calcomanías y hologramas que correspondan a otros vehículos, o con placas alteradas u ocultas total o parcialmente;
 
 XXXI. Hacer uso del perifoneo y propaganda sin la autorización correspondiente;
@@ -608,9 +616,9 @@ XXXIII. Exceder los límites de velocidad, y
 
 XXXIV. Las demás que determine la presente Ley, el o los Reglamentos de la presente Ley y los demás ordenamientos aplicables.
 
-### Título SEGUNDO · AUTORIDADES COMPETENTES
+### TÍTULO SEGUNDO · AUTORIDADES COMPETENTES
 
-#### Capítulo I · DE LAS AUTORIDADES COMPETENTES Y SUS ATRIBUCIONES EN MATERIA DE MOVILIDAD Y SEGURIDAD VIAL
+#### CAPÍTULO I · DE LAS AUTORIDADES COMPETENTES Y SUS ATRIBUCIONES EN MATERIA DE MOVILIDAD Y SEGURIDAD VIAL
 
 ###### Artículo 27.
 
@@ -628,9 +636,13 @@ III. La Secretaría de Infraestructura;
 
 IV. La Secretaría de Movilidad y Transporte;
 
-VI. (DEROGADA, P.O. 28 DE FEBRERO DE 2025)
+V. La Secretaría de Salud;
 
-VI. La Secretaría de Seguridad y su Dirección de Operaciones Policiales;
+VI. Se deroga;
+
+*Fracción reformada el 18/jun/2025.*
+
+*Fracción derogada el 28/feb/2025.*
 
 VII. La Secretaría de Medio Ambiente, Desarrollo Sustentable y Ordenamiento Territorial;
 
@@ -670,9 +682,7 @@ IV. Formular y conducir la política estatal en materia de movilidad y seguridad
 
 V. Instrumentar la utilización de elementos aportados por la ciencia y la tecnología, para la implementación y uso de nuevos sistemas que permitan:
 
-a) La determinación de infracciones y aplicación de sanciones, y
-
-b) Mejorar las condiciones de accesibilidad para las personas con discapacidad y con movilidad limitada.
+a) La determinación de infracciones y aplicación de sanciones, y b) Mejorar las condiciones de accesibilidad para las personas con discapacidad y con movilidad limitada.
 
 VI. Proponer a la persona Titular del Poder Ejecutivo del Estado, iniciativas en materia de movilidad y seguridad vial;
 
@@ -716,7 +726,7 @@ XXV. Emitir el Estudio de Impacto de Movilidad, en el ámbito de su competencia,
 
 XXVI. Brindar asesoría técnica a las autoridades municipales que lo soliciten, en la elaboración e implementación de programas de movilidad y seguridad vial, así como en el diseño e instrumentación de programas para habilitar espacios para el desplazamiento peatonal, la construcción y mantenimiento de infraestructura ciclista, y
 
-XXVII. Las demás que les otorguen la presente Ley y sus Reglamentos, así como las y (sic) demás disposiciones administrativas aplicables.
+XXVII. Las demás que les otorguen la presente Ley y sus Reglamentos, así como las y demás disposiciones administrativas aplicables.
 
 ###### Artículo 31.
 
@@ -764,8 +774,6 @@ IV. Las demás previstas para el cumplimiento de la presente Ley.
 
 ###### Artículo 34.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE FEBRERO DE 2025*
-
 Además de las atribuciones previstas en el artículo 30 del presente ordenamiento, le corresponde a la Secretaría, dentro de las vías de jurisdicción estatal, las siguientes:
 
 I. Supervisar en el ámbito de su competencia que la vialidad estatal, su infraestructura, servicios y elementos inherentes o incorporados a ellos, se utilicen en forma adecuada conforme a su naturaleza, con base en las políticas de movilidad que emita la Secretaría, coordinándose, en su caso, con las áreas correspondientes para lograr este objetivo;
@@ -780,6 +788,8 @@ V. Retirar de la vialidad a los vehículos y objetos que ilícitamente obstaculi
 
 VI. Planear, aprobar, coordinar y evaluar las políticas y programas en materia de vialidad estatal, dentro de las disposiciones legales y previo acuerdo con la persona Titular del Poder Ejecutivo;
 
+Acápite reformado el 28/feb/2025.
+
 VII. Cuidar de la seguridad e integridad de las personas usuarias vulnerables en la vía pública, garantizando siempre su preferencia, sobre los vehículos motorizados estableciendo límites y restricciones, en el ámbito de su competencia;
 
 VIII. Autorizar el uso de vehículos de paso preferencial o de emergencia cuando éstos cumplan funciones de seguridad o de asistencia social, de conformidad con las legislaciones aplicables;
@@ -792,21 +802,17 @@ XI. Realizar operativos de alcoholimetría;
 
 XII. Aplicar en el ámbito de sus competencias las sanciones previstas en el presente ordenamiento, así como las demás disposiciones aplicables en materia de tránsito y vialidad;
 
-*REFORMADA, P.O. 28 DE FEBRERO DE 2025*
-
 XIII. Proponer a la persona Titular del Ejecutivo del Estado a la persona que habrá de fungir como Titular de la Dirección de Proximidad Vial;
 
 XIV. Aplicar las sanciones procedentes a los conductores de vehículos en todas sus modalidades, por violaciones a las normas de tránsito, y
 
-XV. Las demás previstas para el cumplimiento de la presente Ley.
+XV. Las demás previstas para el cumplimiento de la presente Ley. Tratándose de las y los Agentes de Proximidad Vial, sus atribuciones se establecerán en los Reglamentos correspondientes.
 
-*REFORMADO, P.O. 28 DE FEBRERO DE 2025*
+*Fracción reformada el 28/feb/2025.*
 
-Tratándose de las y los Agentes de Proximidad Vial, sus atribuciones se establecerán en los Reglamentos correspondientes.
+*Párrafo reformado el 28/feb/2025.*
 
 ###### Artículo 35.
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE FEBRERO DE 2025*
 
 Las facultades de las y los Agentes de Proximidad Vial que atienden la seguridad vial en el Estado de Puebla, adscritos a la Dirección, serán las siguientes:
 
@@ -828,7 +834,11 @@ III. Vigilar el cumplimiento de las Normas Oficiales Mexicanas expedidas por la 
 
 IV. Participar con las autoridades federales, de las entidades federativas y de otros municipios en la planeación, regulación, instrumentación e implementación de los Convenios de Coordinación Metropolitanos;
 
-V. Constituir las instancias locales y de coordinación metropolitana para la implementación de acciones integrales, acciones afirmativas transversales en materia de movilidad, en apego a esta Ley y demás disposiciones legales;
+V. Constituir las instancias locales y de coordinación metropolitana para la implementación de acciones integrales, acciones afirmativas
+
+Acápite reformado el 28/feb/2025.
+
+transversales en materia de movilidad, en apego a esta Ley y demás disposiciones legales;
 
 VI. Celebrar convenios de coordinación con la Federación, otras entidades federativas, municipios y demarcaciones territoriales de la Ciudad de México para la implementación de acciones específicas, obras e inversiones en la materia, así como aquellas que prioricen la movilidad de los grupos en situación de vulnerabilidad;
 
@@ -870,7 +880,7 @@ XXIII. Las demás previstas para el cumplimiento de la presente Ley.
 
 Los Sistemas Municipales de Planeación, serán competentes como órgano consultivo de la administración pública municipal, para brindar asistencia técnica a sus Municipios, para diseñar e instrumentar programas de habilitación de espacios para el desplazamiento peatonal, la construcción y el mantenimiento de infraestructura ciclista.
 
-#### Capítulo II · DE LOS CONVENIOS DE COLABORACIÓN Y COORDINACIÓN
+#### CAPÍTULO II · DE LOS CONVENIOS DE COLABORACIÓN Y COORDINACIÓN
 
 ###### Artículo 38.
 
@@ -894,9 +904,9 @@ En el caso de que la zona metropolitana, delimitada formalmente, sea de carácte
 
 Los convenios de coordinación metropolitanos celebrados por los tres órdenes de gobierno, podrán establecer las autoridades que serán las encargadas de la planeación, diseño, ejecución, operación, monitoreo y evaluación de la política de movilidad y seguridad vial a nivel metropolitano prevista en esta Ley y demás disposiciones jurídicas aplicables.
 
-### Título TERCERO · SISTEMA ESTATAL DE MOVILIDAD Y SEGURIDAD VIAL
+### TÍTULO TERCERO · SISTEMA ESTATAL DE MOVILIDAD Y SEGURIDAD VIAL
 
-#### Capítulo ÚNICO · Capítulo ÚNICO
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 43.
 
@@ -916,7 +926,7 @@ IV. La Secretaría de Movilidad y Transporte;
 
 V. La Secretaría de Salud;
 
-VI. (DEROGADA, P.O. 28 DE FEBRERO DE 2025)
+VI. Se deroga;
 
 VII. La Secretaría de Medio Ambiente, Desarrollo Sustentable y Ordenamiento Territorial;
 
@@ -926,11 +936,11 @@ IX. La persona Titular de la Presidencia del Observatorio Estatal de Movilidad y
 
 Las presidencias de las Comisiones de Transportes y Movilidad, Seguridad Pública y de Desarrollo Urbano del Honorable Congreso del Estado, participarán con derecho a voz, pero sin voto.
 
+*Fracción derogada el 28/feb/2025.*
+
 La representación de cada Dependencia recaerá directamente sobre la persona Titular, quien podrá designar a una persona suplente, que deberá tener nivel inmediato inferior con voz y voto.
 
-El Sistema Estatal podrá invitar a participar a otras autoridades de movilidad; así como a otras personas del sector social, privado, académico y empresarial cuya participación sea relevante en virtud de su competencia y/o experiencia para el debido cumplimiento de la presente Ley, las cuales podrán participar sólo con voz, pero sin voto.
-
-Las y los integrantes del Sistema ejercerán sus funciones de manera honorífica, por lo tanto, no recibirán retribución, emolumento o compensación alguna.
+El Sistema Estatal podrá invitar a participar a otras autoridades de movilidad; así como a otras personas del sector social, privado, académico y empresarial cuya participación sea relevante en virtud de su competencia y/o experiencia para el debido cumplimiento de la presente Ley, las cuales podrán participar sólo con voz, pero sin voto. Las y los integrantes del Sistema ejercerán sus funciones de manera honorífica, por lo tanto, no recibirán retribución, emolumento o compensación alguna.
 
 ###### Artículo 45.
 
@@ -964,9 +974,9 @@ La Presidencia del Sistema Estatal convocará, por lo menos, a una reunión ordi
 
 Asimismo, podrá convocar a una reunión extraordinaria cuando la naturaleza de algún asunto de su competencia lo exija o a petición fundada de alguna persona integrante del Sistema, misma que deberá ser dirigida a la Secretaría Ejecutiva del Sistema.
 
-### Título CUARTO · INSTRUMENTOS
+### TÍTULO CUARTO · INSTRUMENTOS
 
-#### Capítulo I · DE LA PLANEACIÓN DE LA MOVILIDAD Y LA SEGURIDAD VIAL
+#### CAPÍTULO I · DE LA PLANEACIÓN DE LA MOVILIDAD Y LA SEGURIDAD VIAL
 
 ###### Artículo 48.
 
@@ -1060,15 +1070,9 @@ VI. Mejorar la eficiencia de la distribución de bienes y mercancías, incentiva
 
 VII. Cumplir con las metas, estándares y criterios internacionales de emisiones de ruido, de contaminantes a la atmósfera y de gases de efecto invernadero;
 
-*REFORMADA, P.O. 18 DE JUNIO DE 2025*
-
 VIII. Promover la participación ciudadana en la toma de decisiones en materia de movilidad dentro de los procesos de planeación;
 
-*REFORMADA, P.O. 18 DE JUNIO DE 2025*
-
 IX. Priorizar las necesidades de seguridad en materia de movilidad de las mujeres, así como de quienes realizan trabajo de cuidado, en la planeación de servicios de transporte y de infraestructura vial, a fin de garantizar el diseño de soluciones con el objetivo de reducir las desigualdades sociales y erradicar las violencias de género. Lo anterior, debe tomar en consideración la interseccionalidad de las mujeres y los principios de equidad y transversalidad, y
-
-*ADICIONADA, P.O. 18 DE JUNIO DE 2025*
 
 X. Contribuir al fortalecimiento de la seguridad vial en el ámbito de su competencia, estableciendo criterios de movilidad que ordenen el tránsito y faciliten la identificación de las personas conductoras de vehículos, incluyendo estrategias y mecanismos de detección y seguimiento tecnológico.
 
@@ -1076,7 +1080,15 @@ X. Contribuir al fortalecimiento de la seguridad vial en el ámbito de su compet
 
 El seguimiento, evaluación, control de la política, los programas y proyectos en materia de movilidad y seguridad vial, se realizarán a través de indicadores, instrumentos, mecanismos de participación, registros, información, datos e infraestructura vial previstos en la presente Ley.
 
-Los programas deberán evaluar el impacto en accesibilidad, seguridad, equidad, así como sustentabilidad de los proyectos y acciones que proponga, garantizar el cumplimiento de los fines de la presente Ley. Las Secretarías de Movilidad y Transporte, y de Seguridad, en el ámbito de su competencia, emitirán los lineamientos de planeación de la movilidad, seguridad vial y la metodología para evaluar estos proyectos.
+Los programas deberán evaluar el impacto en accesibilidad, seguridad, equidad, así como sustentabilidad de los proyectos y acciones que proponga, garantizar el cumplimiento de los fines de la presente Ley. Las Secretarías de Movilidad y Transporte, y de
+
+*Fracción reformada el 18/jun/2025.*
+
+*Fracción reformada el 18/jun/2025.*
+
+*Fracción adicionada el 18/jun/2025.*
+
+Seguridad, en el ámbito de su competencia, emitirán los lineamientos de planeación de la movilidad, seguridad vial y la metodología para evaluar estos proyectos.
 
 ###### Artículo 57.
 
@@ -1092,7 +1104,7 @@ Las políticas y programas de ordenamiento territorial deberán promover políti
 
 Cuando dos o más centros urbanos, situados en territorios municipales de dos o más Entidades Federativas, formen o tiendan a formar una continuidad demográfica, en la formulación de los programas de ordenamiento territorial y desarrollo urbano, se deberán incluir criterios de movilidad y seguridad vial, que fomenten la garantía efectiva del derecho a la movilidad de las personas que habitan esas zonas metropolitanas.
 
-#### Capítulo II · DEL FINANCIAMIENTO DE LA MOVILIDAD Y LA SEGURIDAD VIAL
+#### CAPÍTULO II · DEL FINANCIAMIENTO DE LA MOVILIDAD Y LA SEGURIDAD VIAL
 
 ###### Artículo 59.
 
@@ -1100,9 +1112,7 @@ El Gobierno del Estado y los Ayuntamientos, podrán diseñar instrumentos econó
 
 ###### Artículo 60.
 
-En los procedimientos, metodologías de evaluación, programación de los recursos destinados a programas y proyectos de inversión relacionados con la movilidad y seguridad vial, deberán incluirse los efectos económicos, financieros, sociales y ambientales del proyecto.
-
-En la evaluación del retorno social de la inversión, se considerarán los impactos, ahorros futuros en tiempos de recorrido por demanda inducida por el propio proyecto, en emisiones contaminantes, de efecto invernadero, en muertes, lesiones por siniestros de tránsito, por enfermedades relativas a falta de actividad física y por inequidad en el acceso a los sistemas de movilidad.
+En los procedimientos, metodologías de evaluación, programación de los recursos destinados a programas y proyectos de inversión relacionados con la movilidad y seguridad vial, deberán incluirse los efectos económicos, financieros, sociales y ambientales del proyecto. En la evaluación del retorno social de la inversión, se considerarán los impactos, ahorros futuros en tiempos de recorrido por demanda inducida por el propio proyecto, en emisiones contaminantes, de efecto invernadero, en muertes, lesiones por siniestros de tránsito, por enfermedades relativas a falta de actividad física y por inequidad en el acceso a los sistemas de movilidad.
 
 ###### Artículo 61.
 
@@ -1126,9 +1136,9 @@ VII. Los demás que permitan el cumplimiento de esta Ley, sus principios y objet
 
 El Estado y los Ayuntamientos deberán destinar recursos en sus presupuestos para cumplir los objetivos de esta Ley, deberán garantizar el derecho a la movilidad y seguridad vial de todas las personas habitantes mediante sistemas de movilidad que incentiven la accesibilidad urbana y rural, que respondan adecuadamente a las necesidades de movilidad, reduzcan sus externalidades negativas y compensen las que no se puedan eliminar. Se priorizarán aquellos proyectos que contribuyan a lograr las metas de Desarrollo Sostenible.
 
-#### Capítulo III · DE LA PARTICIPACIÓN CIUDADANA Y DEL OBSERVATORIO ESTATAL DE MOVILIDAD Y SEGURIDAD VIAL
+#### CAPÍTULO III · DE LA PARTICIPACIÓN CIUDADANA Y DEL OBSERVATORIO ESTATAL DE MOVILIDAD Y SEGURIDAD VIAL
 
-##### Sección PRIMERA · DE LA PARTICIPACIÓN
+##### SECCIÓN PRIMERA · DE LA PARTICIPACIÓN
 
 ###### Artículo 63.
 
@@ -1146,7 +1156,7 @@ III. Celebrar convenios con organizaciones sociales y privadas, especialistas en
 
 IV. Difundir, publicar y mantener actualizada toda la información generada por el Programa Estatal de Movilidad, Transporte y Seguridad Vial.
 
-##### Sección SEGUNDA · DEL OBSERVATORIO ESTATAL DE MOVILIDAD Y SEGURIDAD VIAL
+##### SECCIÓN SEGUNDA · DEL OBSERVATORIO ESTATAL DE MOVILIDAD Y SEGURIDAD VIAL
 
 ###### Artículo 65.
 
@@ -1162,7 +1172,7 @@ Las autoridades correspondientes deberán proporcionar al Observatorio Estatal d
 
 El Observatorio Estatal de Movilidad y Seguridad Vial podrá llevar a cabo, de manera conjunta con los institutos de planeación municipales, procesos de consulta y deliberación sobre temas de movilidad y seguridad vial.
 
-#### Capítulo IV · DE LA INFORMACIÓN Y DATOS
+#### CAPÍTULO IV · DE LA INFORMACIÓN Y DATOS
 
 ###### Artículo 68.
 
@@ -1174,11 +1184,9 @@ La información del sistema permitirá dar seguimiento y difusión a la informac
 
 ###### Artículo 69.
 
-*REFORMADO PRIMER PÁRRFO, P.O. 28 DE FEBRERO DE 2025*
-
 El Sistema Estatal de Información y Seguimiento de Seguridad Vial, es la base de datos que la Secretaría deberá integrar y operar, con el objeto de registrar, procesar y actualizar la información en la materia.
 
-La información que se suministre al sistema será generada, analizada y remitida, por los entes públicos organismos y entidades que correspondan del Estado de Puebla y sus Municipios, incluyendo sectores privados que manejen información clave en la materia, de manera trimestral. Estará compuesto por información homologada, georreferenciada, estadística e indicadores homologados sobre movilidad y seguridad vial, de gestión administrativa, infracciones, siniestro de tránsito, así como información sobre instrumentos de planeación y avance de proyectos y programas.
+La información que se suministre al sistema será generada, analizada y remitida, por los entes públicos organismos y entidades que correspondan del Estado de Puebla y sus Municipios, incluyendo sectores privados que manejen información clave en la materia, de manera trimestral. Estará compuesto por información homologada, georreferenciada, estadística e indicadores homologados sobre movilidad y seguridad vial, de gestión administrativa. infracciones, siniestro de tránsito, así como información sobre instrumentos de planeación y avance de proyectos y programas.
 
 La información del sistema permitirá dar seguimiento y difusión a la información en la materia, podrá incluir componentes de datos abiertos y se regirá por lo establecido en la Ley de Protección de Datos Personales en posesión de Sujetos Obligados; así como por la Ley de Transparencia y Acceso a la Información Pública, ambas del Estado de Puebla.
 
@@ -1188,19 +1196,19 @@ Con la información, datos e indicadores de gestión obtenidos de los Sistemas d
 
 ###### Artículo 71.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE FEBRERO DE 2025*
-
 A fin de dar cumplimiento a la presente Ley, reglamentos e instrumentos que de esta emanen, la Secretaría podrá celebrar convenios para el intercambio de información, con organizaciones sociales, privadas y gubernamentales, nacionales e internacionales, que sean especialistas en materia de movilidad y seguridad vial y, que por su práctica en la materia resulten estratégicos para el desarrollo de planes, programas y proyectos en el Estado.
+
+Acápite reformado el 28/feb/2025.
+
+*Artículo reformado el 28/feb/2025.*
 
 ###### Artículo 72.
 
 Los datos generados en materia de movilidad y seguridad vial deberán ser públicos, en cumplimiento a lo establecido por la Ley de Transparencia y Acceso a la Información Pública del Estado de Puebla, como mecanismo para el seguimiento de planes, programas y proyectos desarrollados en materia de movilidad por el Estado, para ello, se implementarán las medidas necesarias para publicar y difundir los datos en materia de movilidad a través de plataformas en línea que permitan a la ciudadanía consultar y descargar esta información.
 
-#### Capítulo V · DE LA BASE DE DATOS DE MOVILIDAD Y SEGURIDAD VIAL
+#### CAPÍTULO V · DE LA BASE DE DATOS DE MOVILIDAD Y SEGURIDAD VIAL
 
 ###### Artículo 73.
-
-*REFORMADO PRIMER PÁRRAAFO, P.O. 28 DE FEBRERO DE 2025*
 
 La Secretaría conformará la Base de Datos, que tendrá por objeto integrar, registrar, administrar, controlar y actualizar la información sobre las materias reguladas a través de esta Ley y demás disposiciones relativas a la movilidad y seguridad vial.
 
@@ -1214,7 +1222,9 @@ III. Información sobre encuestas de movilidad, incluyendo estudios de oferta y 
 
 IV. Información sobre proyectos y adecuaciones de diseño y rediseño de la infraestructura vial y auditorías e inspecciones de seguridad vial;
 
-V. La información contenida en el Registro Público Vehicular en términos de la Ley del Registro Público Vehicular es (sic) estricto apego a las Leyes de Transparencia y Acceso a la Información Pública y Protección de Datos Personales en Posesión de Sujetos Obligados, y demás legislación aplicable;
+Acápite reformado el 28/feb/2025.
+
+V. La información contenida en el Registro Público Vehicular en términos de la Ley del Registro Público Vehicular es estricto apego a las Leyes de Transparencia y Acceso a la Información Pública y Protección de Datos Personales en Posesión de Sujetos Obligados, y demás legislación aplicable:
 
 VI. Licencias de conducir, incluyendo el tipo de licencia y seguros registrados por vehículo;
 
@@ -1228,9 +1238,7 @@ X. Número de unidades, capacidad y rutas de transporte público o privado;
 
 XI. Alta y baja de placas de vehículos nuevos o usados, y
 
-XII. Las demás que determine la Secretaría y el Sistema Estatal.
-
-Para el caso de vehículos no motorizados, específicamente bicicletas, monopatines y otros vehículos de combustión interna, cuya velocidad máxima no supere veinticinco kilómetros por hora y peso menor a treinta y cinco kilogramos, no aplica el registro de vehículos salvo que la persona usuaria del vehículo necesite registrarlo por motivo de robo o extravío.
+XII. Las demás que determine la Secretaría y el Sistema Estatal. Para el caso de vehículos no motorizados, específicamente bicicletas, monopatines y otros vehículos de combustión interna, cuya velocidad máxima no supere veinticinco kilómetros por hora y peso menor a treinta y cinco kilogramos, no aplica el registro de vehículos salvo que la persona usuaria del vehículo necesite registrarlo por motivo de robo o extravío.
 
 ###### Artículo 74.
 
@@ -1256,13 +1264,13 @@ La Secretaría deberá considerar en la integración del registro, que la inform
 
 ###### Artículo 76.
 
-La Secretaría, previo convenio de coordinación con la autoridad federal correspondiente, podrán (sic) realizar la solicitud de la transmisión de la información que exista en los archivos de las diversas dependencias, entidades federales, organismos constitucionalmente autónomos, entidades federativas y municipios que posean datos e información necesaria para que las autoridades competentes elaboren las políticas de movilidad y seguridad vial.
+La Secretaría, previo convenio de coordinación con la autoridad federal correspondiente, podrán realizar la solicitud de la transmisión de la información que exista en los archivos de las diversas dependencias, entidades federales, organismos constitucionalmente autónomos, entidades federativas y municipios que posean datos e información necesaria para que las autoridades competentes elaboren las políticas de movilidad y seguridad vial.
 
-### Título QUINTO · SISTEMA DE MOVILIDAD
+### TÍTULO QUINTO · SISTEMA DE MOVILIDAD
 
-#### Capítulo I · DE LA INFRAESTRUCTURA VIAL
+#### CAPÍTULO I · DE LA INFRAESTRUCTURA VIAL
 
-##### Sección PRIMERA · CLASIFICACIÓN DE CALLES
+##### SECCIÓN PRIMERA · CLASIFICACIÓN DE CALLES
 
 ###### Artículo 77.
 
@@ -1270,9 +1278,7 @@ El sistema de movilidad debe contar con las condiciones necesarias que protejan 
 
 ###### Artículo 78.
 
-La presente Ley regula la operación de las vías estatales y municipales, así como los servicios de movilidad y el tránsito en esas vías. Cuando las vías de jurisdicción federal atraviesen áreas urbanas, éstas deberán cumplir con lo establecido en la presente Ley.
-
-Para efectos de lo establecido en el párrafo anterior, previa consulta en el marco del Sistema Estatal, la autoridad competente definirá la clasificación y jurisdicción de las vías estatales y municipales.
+La presente Ley regula la operación de las vías estatales y municipales, así como los servicios de movilidad y el tránsito en esas vías. Cuando las vías de jurisdicción federal atraviesen áreas urbanas, éstas deberán cumplir con lo establecido en la presente Ley. Para efectos de lo establecido en el párrafo anterior, previa consulta en el marco del Sistema Estatal, la autoridad competente definirá la clasificación y jurisdicción de las vías estatales y municipales.
 
 ###### Artículo 79.
 
@@ -1308,7 +1314,7 @@ b) Secundarias o avenidas colectoras. Su función es conectar las vías pública
 
 c) Terciarias o calles locales. Con un carácter estrictamente local, su función primordial es brindar acceso a los predios dentro de los barrios y las colonias. Facilitan el tránsito entre la red primaria y colectora. Los volúmenes, velocidades y capacidad vial son los más reducidos dentro de la red vial y generalmente las intersecciones no están semaforizadas.
 
-##### Sección SEGUNDA · EJES RECTORES Y PRINCIPIOS DEL DISEÑO VIAL
+##### SECCIÓN SEGUNDA · EJES RECTORES Y PRINCIPIOS DEL DISEÑO VIAL
 
 ###### Artículo 82.
 
@@ -1356,9 +1362,9 @@ d) Velocidades seguras: Las vías desde su diseño deben contar con las caracter
 
 III. Sustentabilidad:
 
-a) Conectividad: La calle debe formar parte de una red que conecte de manera eficiente orígenes y destinos mediante la transferencia directa entre modos de transporte; en ese sentido las rutas peatonales deben ser cortas, directas y variadas;
+Conectividad: La calle debe formar parte de una red que conecte de manera eficiente orígenes y destinos mediante la transferencia directa entre modos de transporte; en ese sentido las rutas peatonales deben ser cortas, directas y variadas;
 
-b) Flexibilidad: Es la capacidad del diseño para adaptarse a cambios en los requerimientos de su funcionamiento. Se deben evaluar los proyectos en su ciclo completo para establecer su costo y beneficio. Además, tener un diseño flexible que facilite adecuaciones futuras a un bajo costo, y
+Flexibilidad: Es la capacidad del diseño para adaptarse a cambios en los requerimientos de su funcionamiento. Se deben evaluar los proyectos en su ciclo completo para establecer su costo y beneficio. Además, tener un diseño flexible que facilite adecuaciones futuras a un bajo costo, y
 
 c) Prioridad a la Movilidad Urbana Sustentable: Las geometrías, operación, materiales, elementos complementarios deben reforzar la jerarquía basada en los principios de diseño de calles, la vulnerabilidad, los beneficios sociales y ambientales. Incluso en proyectos enfocados en un tipo de persona usuaria, se deben abrir a opciones para las demás.
 
@@ -1370,7 +1376,7 @@ b) Permeabilidad: La calle debe permitir el desplazamiento libre de personas pea
 
 c) Tratamiento de condiciones climáticas: El proyecto debe incorporar un diseño que permita la recolección e infiltración de agua pluvial, su reutilización en la medida que el suelo y el contexto hídrico de la ciudad lo requiera.
 
-##### Sección TERCERA · CRITERIOS DE DISEÑO VIAL
+##### SECCIÓN TERCERA · CRITERIOS DE DISEÑO VIAL
 
 ###### Artículo 87.
 
@@ -1418,7 +1424,7 @@ a) Facilidad y seguridad para entrar y salir de la ruta;
 
 b) Alta densidad de infraestructura ciclista, y
 
-c) Orientación, señalamientos adecuados y suficientes.
+c) Orientación: señalamientos adecuados y suficientes.
 
 IV. Confort:
 
@@ -1436,9 +1442,7 @@ V. Atractivo:
 
 a) Los ciclistas no reducen el nivel de confort de las personas peatonas;
 
-b) Infraestructura verde, materiales sustentables y suelo permeable;
-
-a) (SIC) Árboles y sombras;
+b) Infraestructura verde, materiales sustentables y suelo permeable; Árboles y sombras;
 
 d) Bajos niveles de ruido y concentración de contaminantes atmosféricos, y
 
@@ -1448,15 +1452,15 @@ VI. Adaptabilidad:
 
 a) Integración con los servicios de transporte público;
 
-c) (SIC) Flexibilidad en el diseño y factibilidad de ampliación, y
+Flexibilidad en el diseño y factibilidad de ampliación, y
 
 c) Dimensionamiento adecuado para cubrir demanda futura.
 
-##### Sección CUARTA · INSTRUMENTOS DE DISEÑO VIAL
+##### SECCIÓN CUARTA · INSTRUMENTOS DE DISEÑO VIAL
 
 ###### Artículo 89.
 
-La Secretaría y las Secretarías de Seguridad, Infraestructura y en su caso los Ayuntamientos, deberán emitir los manuales y normas técnicas para establecer los estándares de diseño vial, así como dispositivos de control del tránsito, en apego a los principios establecidos en esta Ley y con la garantía efectiva del derecho a la movilidad, los cuales serán obligatorios y deberán incorporarse en sus políticas de movilidad y seguridad vial considerando los tratados internacionales en la materia, de los que México sea parte.
+La Secretaría y las Secretarías de Seguridad , Infraestructura y en su caso los Ayuntamientos, deberán emitir los manuales y normas técnicas para establecer los estándares de diseño vial, así como dispositivos de control del tránsito, en apego a los principios establecidos en esta Ley y con la garantía efectiva del derecho a la movilidad, los cuales serán obligatorios y deberán incorporarse en sus políticas de movilidad y seguridad vial considerando los tratados internacionales en la materia, de los que México sea parte.
 
 ###### Artículo 90.
 
@@ -1488,13 +1492,13 @@ Las autoridades estatales y municipales en el ámbito de su competencia, supervi
 
 ###### Artículo 95.
 
-Toda construcción de una calle nueva, rehabilitación, ampliación u otra modificación de una existente, de jurisdicción estatal, deberá contar con un (sic) Evaluación de Factibilidad en Materia de Movilidad, expedido por la Secretaría, que determine el cumplimiento de los objetivos y principios de esta Ley. Para tal efecto, deberá presentar a la Secretaría el proyecto ejecutivo que lo sustente.
+Toda construcción de una calle nueva, rehabilitación, ampliación u otra modificación de una existente, de jurisdicción estatal, deberá contar con un Evaluación de Factibilidad en Materia de Movilidad, expedido por la Secretaría, que determine el cumplimiento de los objetivos y principios de esta Ley. Para tal efecto, deberá presentar a la Secretaría el proyecto ejecutivo que lo sustente.
 
 En el caso de calles de jurisdicción municipal, deberá contar con una Evaluación de Factibilidad en Materia de Movilidad, cuando se pretenda realizar obras con recursos de origen estatal.
 
 La Secretaría podrá emitir la Evaluación de Factibilidad en Materia de Movilidad correspondiente, cuando así lo solicite cualquier Ayuntamiento, de conformidad con el Reglamento de la presente Ley en materia de movilidad.
 
-Todo proyecto vial que modifique el diseño geométrico o la distribución de carriles de una calle de jurisdicción estatal, requerirá Evaluación de Factibilidad de (sic) Materia de Movilidad. Si el proyecto vial no considera modificaciones, pero el mismo no cumple con los criterios de diseño vial establecidos en esta Ley, una auditoría de movilidad y seguridad vial para el proyecto, generando la recomendación correspondiente.
+Todo proyecto vial que modifique el diseño geométrico o la distribución de carriles de una calle de jurisdicción estatal, requerirá Evaluación de Factibilidad de Materia de Movilidad. Si el proyecto vial no considera modificaciones, pero el mismo no cumple con los criterios de diseño vial establecidos en esta Ley, una auditoría de movilidad y seguridad vial para el proyecto, generando la recomendación correspondiente.
 
 La presente Evaluación de Factibilidad en Materia de Movilidad, será obligatoria para los proyectos que se pretendan realizar en las localidades de diez mil o más habitantes.
 
@@ -1510,7 +1514,7 @@ III. Implementar los mecanismos de contención y los dispositivos de seguridad m
 
 IV. Los resultados de las auditorías de movilidad y seguridad vial deberán ser atendidas por las instancias correspondientes.
 
-##### Sección QUINTA · GESTIÓN DE LA DEMANDA
+##### SECCIÓN QUINTA · GESTIÓN DE LA DEMANDA
 
 ###### Artículo 97.
 
@@ -1554,13 +1558,11 @@ II. Control y registro vehicular y revisión físico-mecánica y de emisiones, y
 
 III. Control y registro de conductores.
 
-##### Sección SEXTA · ESTACIONAMIENTOS
+##### SECCIÓN SEXTA · ESTACIONAMIENTOS
 
 ###### Artículo 103.
 
 Se podrá utilizar el espacio de la vía pública, cuando no entorpezca rutas de acceso a inmuebles y observando las disposiciones señaladas en el Reglamento.
-
-*REFORMADO, P.O. 28 DE FEBRERO DE 2025*
 
 La Secretaría determinará los lineamientos para permitir el estacionamiento de vehículos en las vías de jurisdicción estatal, tomando en consideración el uso de suelo autorizado, medidas de auxilio, protección civil y emergencia que se adopten en relación con el tránsito de vehículos o personas peatonas, en situaciones de fuerza mayor, caso fortuito, accidentes o alteración del orden público.
 
@@ -1568,13 +1570,15 @@ La Secretaría determinará los lineamientos para permitir el estacionamiento de
 
 Los Ayuntamientos determinarán las zonas en que se permita o restrinja el estacionamiento de vehículos en vía pública, además de determinar las zonas propensas a la instalación de sistemas de cobro por estacionamiento en vía pública de acuerdo con su jurisdicción, a fin de ser publicadas en los instrumentos regulatorios correspondientes.
 
-Asimismo, determinarán y autorizarán los espacios exclusivos de estacionamiento de vehículos en la vía pública para personas con discapacidad, motocicletas, bicicletas, bahías de transporte público de pasajeros, de carga, servicio de acomodadores y de todo aquel servicio público que requiera sitios para la permanencia transitoria de vehículos.
+Asimismo, determinarán y autorizarán los espacios exclusivos de estacionamiento de vehículos en la vía pública para personas con discapacidad, motocicletas, bicicletas, bahías de transporte público
+
+*Párrafo reformado el 28/feb/2025.*
+
+de pasajeros, de carga, servicio de acomodadores y de todo aquel servicio público que requiera sitios para la permanencia transitoria de vehículos.
 
 Los Municipios deberán establecer topes máximos de estacionamiento para obras nuevas y establecimientos, en la regulación y utilización del uso de suelo en sus jurisdicciones territoriales, evitando en todo momento requerir un mínimo determinado.
 
 ###### Artículo 105.
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE FEBRERO DE 2025*
 
 Los lineamientos técnicos de diseño vial y señalamientos para delimitar estos espacios se establecerán de manera congruente, en los manuales de la Secretaría y reglamentos municipales correspondientes, debiéndose sujetar de manera enunciativa más no limitativa, a la siguiente clasificación:
 
@@ -1587,6 +1591,8 @@ III. Estacionamientos en vía pública: Corresponde al espacio físico estableci
 IV. Estacionamientos para bicicletas: Corresponde al espacio físico y/o mobiliario urbano utilizado para sujetar, resguardar y/o custodiar bicicletas por tiempo determinado, y
 
 V. Estacionamientos masivos para bicicletas: Corresponde al equipamiento urbano de acceso restringido, acondicionado con la capacidad para sujetar, resguardar y/o custodiar al menos cincuenta bicicletas por periodos de hasta veinticuatro horas o más.
+
+Acápite reformado el 28/feb/2025.
 
 ###### Artículo 106.
 
@@ -1614,15 +1620,15 @@ En caso contrario, las autoridades de vialidad podrán ordenar que sean retirado
 
 Los vehículos indebidamente estacionados, los que se encuentren presuntamente abandonados, los que no estén en condiciones de circular y aquéllos que sean reparados en las vías públicas sin tener el carácter de urgente, serán retirados y trasladados a los depósitos vehiculares registrados y autorizados por la Secretaría, atenta a lo dispuesto en la reglamentación aplicable. Los gastos que se generen por el traslado y resguardo del vehículo correrán por cuenta del propietario o poseedor del vehículo.
 
-##### Sección SÉPTIMA · MOVILIDAD SOSTENIBLE EMPRESARIAL E INSTITUCIONAL
+##### SECCIÓN SÉPTIMA · MOVILIDAD SOSTENIBLE EMPRESARIAL E INSTITUCIONAL
 
 ###### Artículo 110.
 
-Las autoridades estatales y municipales, en el ámbito de su competencia, fomentarán programas de movilidad en oficinas públicas y privadas, centros educativos, comercios, industria o agroindustria, para promover entre empleados y personas usuarias, el uso responsable y seguro de las (sic) bicicleta así como el uso racional del automóvil en sus desplazamientos desde y hacia esos puntos, que contribuyan a disminuir la congestión, emisiones, así como a mejorar el entorno, la salud y la calidad de vida. Asimismo, deberán elaborar un plan que incluya la identificación de empresas o centros generadores de viajes, así como los instrumentos que se requieran para generar incentivos para las empresas y entidades públicas que implementen programas de movilidad institucional.
+Las autoridades estatales y municipales, en el ámbito de su competencia, fomentarán programas de movilidad en oficinas públicas y privadas, centros educativos, comercios, industria o agroindustria, para promover entre empleados y personas usuarias, el uso responsable y seguro de las bicicleta así como el uso racional del automóvil en sus desplazamientos desde y hacia esos puntos, que contribuyan a disminuir la congestión, emisiones, así como a mejorar el entorno, la salud y la calidad de vida. Asimismo, deberán elaborar un plan que incluya la identificación de empresas o centros generadores de viajes, así como los instrumentos que se requieran para generar incentivos para las empresas y entidades públicas que implementen programas de movilidad institucional.
 
 Para gozar del incentivo descrito en el párrafo anterior, los programas de movilidad institucional deberán contemplar la eliminación del estacionamiento gratuito o subsidiado, el fomento del trabajo remoto, el escalonamiento de horarios, el uso del transporte público, la movilidad activa, el fomento al uso de servicios y programas corporativos de movilidad compartida a empresas e instituciones que, por su tamaño o impacto de movilidad en la zona, les sean requeridos. Además, deberán fomentar el uso de flotillas seguras que contemplen los estándares de eficiencia y seguridad vehicular mejor evaluados.
 
-##### Sección OCTAVA · INSTRUMENTOS FISCALES
+##### SECCIÓN OCTAVA · INSTRUMENTOS FISCALES
 
 ###### Artículo 111.
 
@@ -1630,7 +1636,7 @@ Las autoridades estatales y municipales, en el ámbito de sus facultades, deber�
 
 Las disposiciones fiscales deberán fijar tarifas y contraprestaciones por el uso de la infraestructura vial, así como los servicios de transporte que reflejen de manera íntegra el costo-beneficio social. Para esto se deben considerar el pago de mitigación y compensación de los costos sociales y ambientales generados, así como subsidios y exenciones en los casos donde se generen impactos sociales positivos.
 
-##### Sección NOVENA · ZONAS DE GESTIÓN DE LA DEMANDA
+##### SECCIÓN NOVENA · ZONAS DE GESTIÓN DE LA DEMANDA
 
 ###### Artículo 112.
 
@@ -1644,7 +1650,7 @@ El Estado y los Ayuntamientos, en el ámbito de sus competencias, podrán implem
 
 Se podrán implementar sistemas de control vial y regulación del tránsito, usando cámaras, lectores digitales de placas o lectura visual por parte de agentes públicos y operadores privados sujetos a un contrato de prestación de servicios, convenio, permiso, concesión o el instrumento que se establezca en la Ley.
 
-##### Sección DÉCIMA · IMPACTO DE MOVILIDAD
+##### SECCIÓN DÉCIMA · IMPACTO DE MOVILIDAD
 
 ###### Artículo 114.
 
@@ -1662,11 +1668,11 @@ II. Zonas y parques industriales estatales y municipales;
 
 III. Fraccionamientos, unidades habitacionales y nuevos centros de población;
 
-IV. Lugares destinados a la concurrencia masiva de personas, tales como centros comerciales, estadios, cines, escuelas, centros deportivos, hospitales, clínicas, centros de salud y laboratorios clínicos, públicos o privados de superficie mayor a 5,000 m2;
+IV. Lugares destinados a la concurrencia masiva de personas, tales como centros comerciales, estadios, cines, escuelas, centros deportivos, hospitales, clínicas, centros de salud y laboratorios clínicos, públicos o privados de superficie mayor a 5,000 m²;
 
-V. Centrales de abasto, mercados, industria refresquera, alimentaria, maquiladora, textil, ensambladora, autopartes, metalmecánica, hoteles y moteles de superficie mayor a 5,000 m2, y
+V. Centrales de abasto, mercados, industria refresquera, alimentaria, maquiladora, textil, ensambladora, autopartes, metalmecánica, hoteles y moteles de superficie mayor a 5,000 m², y
 
-VI. Edificaciones para vivienda mayores a 10,000 m2.
+VI. Edificaciones para vivienda mayores a 10,000 m².
 
 ###### Artículo 116.
 
@@ -1688,17 +1694,17 @@ c) Coadyuvar a la mejora de la movilidad en bicicleta, a través de infraestruct
 
 Las autoridades estatales podrán establecer un fondo que reúna los recursos aportados como medidas de mitigación y compensación del impacto de movilidad, por parte de los promoventes, para financiar proyectos y programas impuestos por los Estudios de Impacto de Movilidad.
 
-### Título SEXTO · SEGURIDAD VIAL
+### TÍTULO SEXTO · SEGURIDAD VIAL
 
-#### Capítulo I · DE LA PREVENCIÓN, CONTROL Y MEDIDAS PREVENTIVAS
+#### CAPÍTULO I · DE LA PREVENCIÓN, CONTROL Y MEDIDAS PREVENTIVAS
 
-##### Sección PRIMERA · DE LA PREVENCIÓN DE SINIESTROS DE TRÁNSITO
+##### SECCIÓN PRIMERA · DE LA PREVENCIÓN DE SINIESTROS DE TRÁNSITO
 
 ###### Artículo 118.
 
 Es de interés público el control de la circulación de vehículos en la vía pública para asegurar la protección y seguridad de todas las personas usuarias, como son, peatonas, ocupantes y conductoras de vehículos; el uso eficiente, adecuado de la red vial, así como la reducción de externalidades sociales y ambientales.
 
-Las autoridades estatales y los Municipios deberán aplicar los principios establecidos en esta Ley y en los instrumentos normativos que se expidan. Las disposiciones establecidas en esta Ley serán obligatorias y conforman un conjunto de normas base para la protección del derecho a una movilidad segura consagrada en la Constitución Política de (sic) Estado Libre y Soberano de Puebla.
+Las autoridades estatales y los Municipios deberán aplicar los principios establecidos en esta Ley y en los instrumentos normativos que se expidan. Las disposiciones establecidas en esta Ley serán obligatorias y conforman un conjunto de normas base para la protección del derecho a una movilidad segura consagrada en la Constitución Política de Estado Libre y Soberano de Puebla.
 
 ###### Artículo 119.
 
@@ -1728,7 +1734,7 @@ Quienes elaboren las evaluaciones, peritajes y auditorías respecto de siniestro
 
 Si con motivo de la circulación de un vehículo motorizado se ocasiona la muerte o lesiones a una persona peatona o ciclista, se presume la responsabilidad de quien lo conduce, salvo prueba en contrario.
 
-##### Sección SEGUNDA · CONTROL DE RIESGO VIAL
+##### SECCIÓN SEGUNDA · CONTROL DE RIESGO VIAL
 
 ###### Artículo 123.
 
@@ -1738,35 +1744,31 @@ I. Uso de cinturón de seguridad de acuerdo con los requisitos establecidos en l
 
 II. Cualquier persona menor de doce años o que por su constitución física lo requiera, viaje en los asientos traseros con un sistema de retención infantil o en un asiento de seguridad que cumpla con los requisitos establecidos en la Norma Oficial Mexicana aplicable;
 
-*REFORMADA, P.O. 18 DE JUNIO DE 2025*
-
-III. En vehículos motorizados el número de pasajeros no debe rebasar la capacidad máxima especificada en la tarjeta de circulación, para lo cual se tornará en cuenta el diseño del fabricante y lo dispuesto por las Normas Oficiales Mexicanas respectivas;
-
-*REFORMADA, P.O. 18 DE JUNIO DE 2025*
+III. En vehículos motorizados el número de pasajeros no debe rebasar la capacidad máxima especificada en la tarjeta de circulación, para lo cual se tomará en cuenta el diseño del fabricante y lo dispuesto por las Normas Oficiales Mexicanas respectivas;
 
 IV. El uso adecuado y de su talla del casco de seguridad estandarizado, el cual deberá cumplir con lo establecido en la Norma Oficial Mexicana aplicable en la materia y ser obligatorio para las personas conductoras y pasajeras de motocicletas, de monopatín o bicicleta eléctrica cuyo motor genere impulso a una velocidad mayor a 25 kilómetros por hora.
 
-El casco de seguridad de las personas conductoras de motocicletas deberá tener adherido un distintivo que contenga el código y/o secuencia alfanumérica, o cualquier otra que determine la autoridad competente, que permita la identificación de aquellas a través del sistema implementado por la Secretaría de Movilidad y Transporte. Para efectos de lo anterior, el distintivo de referencia se diseñará con materiales que permitan la conservación de la calidad y la certificación de los cascos, y se colocará atendiendo la normatividad aplicable.
-
-*REFORMADA, P.O. 18 DE JUNIO DE 2025*
+El casco de seguridad de las personas conductoras de motocicletas deberá tener adherido un distintivo que contenga el código y/o secuencia alfanumérica, o cualquier otra que determine la autoridad competente, que permita la identificación de aquellas a través del sistema implementado por la Secretaría de Movilidad y Transporte. Para efectos de lo anterior, el distintivo de referencia se diseñará con materiales que permitan la conservación de la calidad y la certificación de los cascos, y se colocará atendiendo la normatividad aplicable;
 
 V. La prohibición de manipular teléfonos celulares o cualquier otro dispositivo electrónico o de comunicación, así como hablar, leer y/o enviar mensajes de texto por medio de cualquier tipo de dispositivo electrónico, salvo que se realice con tecnología de manos libres, mediante un sujetador que facilite su uso y que no obstaculice la visibilidad al conducir;
 
-*REFORMADA [N. DE E. REPUBLICADA CON SUS INCISOS], P.O. 18 DE JUNIO DE 2025*
+VI. La prohibición de conducir vehículos habiendo consumido sustancias psicotrópicas, estupefacientes, incluyendo medicamentos
 
-VI. La prohibición de conducir vehículos habiendo consumido sustancias psicotrópicas, estupefacientes, incluyendo medicamentos con este efecto y de todos aquellos fármacos cuyo uso afecte su capacidad para conducir, así como rebasando los niveles de alcohol en la sangre. Para tal efecto queda prohibido conducir con una alcoholemia superior a 0.25 mg/L en aire espirado o 0.05g/dL en sangre, salvo las siguientes consideraciones:
+*Fracción reformada el 18/jun/2025.*
+
+*Fracción reformada el 18/jun/2025.*
+
+*Fracción reformada el 18/jun/2025.*
+
+con este efecto y de todos aquellos fármacos cuyo uso afecte su capacidad para conducir, así como rebasando los niveles de alcohol en la sangre. Para tal efecto queda prohibido conducir con una alcoholemia superior a 0.25 mg/L en aire espirado o 0.05g/dL en sangre, salvo las siguientes consideraciones:
 
 a) Para las personas que conduzcan motocicletas queda prohibido hacerlo con una alcoholemia superior a 0.1 mg/L en aire espirado o 0.02 g/dL en sangre, y
 
 b) Para vehículos destinados al transporte de pasajeros y de carga, queda prohibido conducir con cualquier concentración de alcohol por espiración o litro de sangre.
 
-*ADICIONADA, P.O. 18 DE JUNIO DE 2025*
-
 VII. Las bicicletas eléctricas, monopatines eléctricos y otros dispositivos de tracción asistida que sean capaces de superar los 25 kilómetros por hora, no podrán circular por vías primarias, de acceso controlado o de alta velocidad, salvo en los casos en que exista infraestructura segregada y segura destinada para su tránsito.
 
 ###### Artículo 123 Bis.
-
-*ADICIONADO, P.O. 18 DE JUNIO DE 2025*
 
 Además de las disposiciones contenidas dentro de la presente Ley y otros ordenamientos aplicables, corresponde a las personas usuarias de las motocicletas lo siguiente:
 
@@ -1777,6 +1779,12 @@ Las autoridades competentes deberán realizar campañas de concientización para
 II. Todas las motocicletas, sin excepción, deberán circular en todo momento con las luces encendidas;
 
 III. No podrán tripular las motocicletas menores de doce años de edad. Adicionalmente y sin perjuicio de lo anterior, queda prohibido transportar en motocicleta personas que no puedan sostenerse por sí mismas;
+
+*Fracción reformada con sus incisos el 18/jun/2025.*
+
+*Fracción adicionada el 18/jun/2025.*
+
+*Artículo adicionado el 18/jun/2025.*
 
 IV. En relación con el contenido de la fracción III del artículo anterior, solo podrá tripular la motocicleta el conductor y, en su caso, el número de acompañantes determinados en la tarjeta de circulación. Para efectos del presente párrafo, queda prohibida la alteración de motocicletas para la ampliación de asientos.
 
@@ -1804,9 +1812,7 @@ a) En calles con un carril de circulación;
 
 b) En puntos de alta demanda y cruce sistemático de personas peatonas;
 
-c) En puntos en los que no haya ninguna alternativa mejor de cruce, y
-
-d) En entornos escolares, hospitalarios y calles locales.
+c) En puntos en los que no haya ninguna alternativa mejor de cruce, y d) En entornos escolares, hospitalarios y calles locales.
 
 III. Las normas de preferencia de paso de vehículos en intersecciones deben ser claras y legibles para todas las personas. A falta de dispositivos y señales de preferencia explicita en el lugar, deben estar en función de la jerarquía de la movilidad, las características de las vías, o el orden de llegada en calles con características semejantes;
 
@@ -1825,8 +1831,6 @@ Son vehículos de emergencia aquéllos que proporcionen a la comunidad asistenci
 Los vehículos destinados a la prestación de servicios de emergencia, cuando se encuentren en servicio, podrán circular por carriles exclusivos o de contra flujo, en cuyo caso deben circular con torretas encendidas y la sirena abierta.
 
 Los conductores estarán obligados a permitir el paso de los vehículos de emergencia cuando adviertan las señales de sonido y luminosas funcionando.
-
-*REFORMADO, P.O. 28 DE FEBRERO DE 2025*
 
 Las personas peatonas, ciclistas y usuarias de vehículos no motorizados, que no observen de manera adecuada las normas de circulación, podrán ser apercibidas por las Autoridades Competentes y orientándolas a conducirse de conformidad con lo establecido por las disposiciones aplicables.
 
@@ -1852,11 +1856,13 @@ Son exceptuados los vehículos de emergencia, siempre y cuando cumplan con las s
 
 ###### Artículo 126.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE JUNIO DE 2025*
+Las autoridades estatales y municipales, en el ámbito de sus competencias, establecerán sistemas, aplicaciones y equipos automatizados de identificación de la unidad y la persona conductora,
 
-Las autoridades estatales y municipales, en el ámbito de sus competencias, establecerán sistemas, aplicaciones y equipos automatizados de identificación de la unidad y la persona conductora, así como de registro de infracciones de tránsito, que incluyan necesariamente el de los límites de velocidad.
+*Párrafo reformado el 28/feb/2025.*
 
-Los dispositivos o medios tecnológicos de detección automática pueden ser utilizadas (sic) para cualquier infracción de tránsito que pueda ser identificada a través de una imagen o video, tales como:
+así como de registro de infracciones de tránsito, que incluyan necesariamente el de los límites de velocidad.
+
+Los dispositivos o medios tecnológicos de detección automática pueden ser utilizadas para cualquier infracción de tránsito que pueda ser identificada a través de una imagen o video, tales como:
 
 a) Exceso de velocidad;
 
@@ -1882,11 +1888,11 @@ En el caso de que alguna persona conductora dé positivo a una prueba de alcohol
 
 Cuando una persona conductora en estado de ebriedad o bajo el influjo de drogas o enervantes provoque un siniestro de tránsito, en un vehículo de carga, transporte escolar, vehículos de emergencia o transporte de personas pasajeras será acreedora a las responsabilidades que ameriten conforma a la legislación aplicable.
 
+*Párrafo reformado el 18/jun/2025.*
+
 ###### Artículo 128.
 
-Para la obtención o renovación de la licencia o permiso de conducir, las personas interesadas deberán acreditar el examen de valoración integral que demuestre su aptitud para ello, así como el examen teórico y práctico de conocimientos y habilidades necesarias, antes de la fecha de expedición o renovación de la licencia o permiso.
-
-Para personas con discapacidad, el examen de valoración deberá realizarse en formatos accesibles, para lo cual las autoridades competentes deberán emitir los lineamientos respectivos.
+Para la obtención o renovación de la licencia o permiso de conducir, las personas interesadas deberán acreditar el examen de valoración integral que demuestre su aptitud para ello, así como el examen teórico y práctico de conocimientos y habilidades necesarias, antes de la fecha de expedición o renovación de la licencia o permiso. Para personas con discapacidad, el examen de valoración deberá realizarse en formatos accesibles, para lo cual las autoridades competentes deberán emitir los lineamientos respectivos.
 
 A las personas que sean sorprendidas manejando bajo el influjo del alcohol o cualquier droga, psicotrópico o estupefaciente, se les retirará la licencia o permiso para conducir de conformidad con el artículo 127 del presente ordenamiento.
 
@@ -1902,13 +1908,11 @@ III. Un apartado específico con los requisitos que garantizan que las personas 
 
 IV. Las licencias que expidan las autoridades competentes podrán ser impresas en material plástico o de forma digital, mediante aplicaciones tecnológicas, mismas que permitirán la acreditación de las habilidades y requisitos correspondientes para la conducción del tipo de vehículo de que se trate y tendrán plena validez de conformidad con lo establecido en la Ley General de la materia.
 
-##### Sección TERCERA · VERIFICACIÓN E INSPECCIÓN VEHICULAR
+##### SECCIÓN TERCERA · VERIFICACIÓN E INSPECCIÓN VEHICULAR
 
 ###### Artículo 130.
 
-Todo vehículo registrado o que circule en la infraestructura vial del Estado deberá contar con las características, equipos, sistemas, dispositivos y accesorios de seguridad con base en la normatividad aplicable en la materia, por lo cual deberán ser sometidos a verificación conforme a esta Ley, a la Ley para la Protección del Ambiente Natural y el Desarrollo Sustentable del Estado de Puebla, su Reglamento y los programas que al efecto formule la Secretaría de Medio Ambiente, Desarrollo Sustentable y Ordenamiento Territorial.
-
-Las y los propietarios o poseedores de vehículos automotores serán solidariamente responsables del cumplimiento de lo establecido en el presente Capítulo.
+Todo vehículo registrado o que circule en la infraestructura vial del Estado deberá contar con las características, equipos, sistemas, dispositivos y accesorios de seguridad con base en la normatividad aplicable en la materia, por lo cual deberán ser sometidos a verificación conforme a esta Ley, a la Ley para la Protección del Ambiente Natural y el Desarrollo Sustentable del Estado de Puebla, su Reglamento y los programas que al efecto formule la Secretaría de Medio Ambiente, Desarrollo Sustentable y Ordenamiento Territorial. Las y los propietarios o poseedores de vehículos automotores serán solidariamente responsables del cumplimiento de lo establecido en el presente Capítulo.
 
 ###### Artículo 131.
 
@@ -1918,17 +1922,19 @@ A fin de preservar el medio ambiente, evitar el desequilibrio ecológico que pue
 
 Todo vehículo motorizado que transite en las vías del territorio del Estado deberá contar con las placas, tarjeta de circulación, calcomanías y hologramas autorizados por la autoridad correspondiente.
 
-*REFORMADO, P.O. 18 DE JUNIO DE 2025*
-
 Las placas, la tarjeta de circulación y las calcomanías, hologramas y distintivos de los cascos de seguridad de motocicletas son intransferibles.
 
-##### Sección CUARTA · SENSIBILIZACIÓN, EDUCACIÓN Y FORMACIÓN EN MATERIA DE MOVILIDAD Y SEGURIDAD VIAL
+##### SECCIÓN CUARTA · SENSIBILIZACIÓN, EDUCACIÓN Y FORMACIÓN EN MATERIA DE MOVILIDAD Y SEGURIDAD VIAL
 
 ###### Artículo 133.
 
-*REFORMADO, P.O. 18 DE JUNIO DE 2025*
+La Secretaría, en coordinación con las autoridades competentes deberá diseñar, implementar, ejecutar, evaluar y dar seguimiento a los planes, programas, campañas y acciones para sensibilizar, educar y formar a la población en materia de movilidad y seguridad vial, con el objetivo de generar la adopción de hábitos de prevención de siniestros de tránsito, el uso racional del automóvil particular, la
 
-La Secretaría, en coordinación con las autoridades competentes deberá diseñar, implementar, ejecutar, evaluar y dar seguimiento a los planes, programas, campañas y acciones para sensibilizar, educar y formar a la población en materia de movilidad y seguridad vial, con el objetivo de generar la adopción de hábitos de prevención de siniestros de tránsito, el uso racional del automóvil particular, la regularidad vehicular; la promoción de los desplazamientos inteligentes y todas aquellas acciones que permitan lograr una sana convivencia en las vías. Para esto, se deberá promover la participación de personas especialistas y la academia en el diseño e implementación de programas, campañas y acciones en materia de educación vial, movilidad, y perspectiva de género que generen el desarrollo de políticas sostenibles e incluyentes con especial atención a los grupos en situación de vulnerabilidad, orientadas a las personas peatonas, ciclistas, al transporte público y al uso racional del automóvil particular.
+*Párrafo reformado el 18/jun/2025.*
+
+*Artículo reformado el 18/jun/2025.*
+
+regularidad vehicular; la promoción de los desplazamientos inteligentes y todas aquellas acciones que permitan lograr una sana convivencia en las vías. Para esto, se deberá promover la participación de personas especialistas y la academia en el diseño e implementación de programas, campañas y acciones en materia de educación vial, movilidad, y perspectiva de género que generen el desarrollo de políticas sostenibles e incluyentes con especial atención a los grupos en situación de vulnerabilidad, orientadas a las personas peatonas, ciclistas, al transporte público y al uso racional del automóvil particular.
 
 ###### Artículo 134.
 
@@ -1942,15 +1948,13 @@ II. Explicación de las causas y consecuencias en materia de movilidad y segurid
 
 III. Adopción de prácticas que propicien un ambiente seguro para la movilidad activa y no motorizada;
 
-*REFORMADA, P.O. 18 DE JUNIO DE 2025*
-
 IV. Respeto entre las personas usuarias de la vía y hacia las Autoridades Competentes que atienden la seguridad vial en el Estado y en los municipios y prestadores de servicio de transporte público de pasajeros;
-
-*REFORMADA, P.O. 18 DE JUNIO DE 2025*
 
 V. La importancia de contar con vehículos regulares y ejercer una movilidad ordenada que se ajuste a lo dispuesto dentro de la presente ley y demás disposiciones aplicables, así como de denunciar en caso de robo de unidades o aditamentos viales para evitar el suplanto de identidad y la comisión de delitos, y
 
-*ADICIONADA, P.O. 18 DE JUNIO DE 2025*
+*Fracción reformada el 28/feb/2025 y el 18/jun/2025.*
+
+*Fracción reformada el 18/jun/2025.*
 
 VI. Importancia de la incorporación de la perspectiva de género, así como del trato digno y no discriminación hacia grupos en situación de vulnerabilidad.
 
@@ -1976,7 +1980,9 @@ VII. Fomentar el cumplimiento de los programas de verificación y protección al
 
 VIII. Promover la participación ciudadana de manera igualitaria e incluyente, involucrando activamente a la población en el mejoramiento de su entorno social.
 
-##### Sección QUINTA · DEL USO EXTRAORDINARIO DE LA VIALIDAD
+*Fracción adicionada el 18/jun/2025.*
+
+##### SECCIÓN QUINTA · DEL USO EXTRAORDINARIO DE LA VIALIDAD
 
 ###### Artículo 136.
 
@@ -1992,13 +1998,13 @@ Los desfiles, caravanas, peregrinaciones o cualquier otro tipo de concentración
 
 La Dirección tomará las medidas necesarias para evitar el bloqueo en vías primarias de circulación continua, apegándose a lo dispuesto por la normatividad aplicable.
 
-##### Sección SEXTA · MEDIDAS PREVENTIVAS EN LA VIALIDAD
+##### SECCIÓN SEXTA · MEDIDAS PREVENTIVAS EN LA VIALIDAD
 
 ###### Artículo 139.
 
-*REFORMADO, P.O. 18 DE JUNIO DE 2025*
-
 Se retirarán de circulación con grúa o cualquier otro medio idóneo las motocicletas que no porten placa de circulación, con o sin la presencia de la persona conductora, siendo retenidas en el depósito vehicular, debiendo cumplir con los requisitos previstos en Ley para su devolución.
+
+*Artículo reformado el 18/jun/2025.*
 
 De manera excepcional y en términos de la normatividad aplicable, las motocicletas nuevas podrán circular sin placa, únicamente para el traslado del punto de venta al domicilio de resguardo, para cuyo efecto el punto de venta proporcionará un permiso provisional para traslado único que autorice la Secretaría de Planeación, Finanzas y Administración.
 
@@ -2028,9 +2034,9 @@ Las personas conductoras no deberán seguir a los vehículos de emergencia, ni d
 
 ###### Artículo 146.
 
-Las autoridades en materia de vialidad correspondientes podrán impedir el tránsito de los vehículos que no reúnan los requisitos legales para su circulación, o que representen un peligro para la seguridad de sus ocupantes, de los demás vehículos, de las personas peatonas o de la población en general, así como el de aquéllos que por sus condiciones particulares puedan ocasionar algún daño a la propiedad privada o pública.
+Las autoridades en materia de vialidad correspondientes podrán impedir el tránsito de los vehículos que no reúnan los requisitos legales para su circulación, o que representen un peligro para la seguridad de sus ocupantes, de los demás vehículos, de las personas peatonas o de la población en general, así como el de aquéllos que por sus condiciones particulares puedan ocasionar algún daño a la propiedad privada o pública. En caso de circulación de vehículos que representen un peligro, se deberán observar las disposiciones legales correspondientes.
 
-En caso de circulación de vehículos que representen un peligro, se deberán observar las disposiciones legales correspondientes. En caso de presentarse algún daño a las personas o a sus bienes, se atenderá a lo estipulado en la legislación aplicable.
+En caso de presentarse algún daño a las personas o a sus bienes, se atenderá a lo estipulado en la legislación aplicable.
 
 ###### Artículo 147.
 
@@ -2040,15 +2046,17 @@ I. Dar aviso oportuno a los usuarios, sobre el bloqueo o uso extraordinario de l
 
 II. Tomar las medidas necesarias para dar a conocer de manera oportuna las rutas alternativas de las vías de comunicación cuando existan obras públicas que no permitan el acceso a estas, o se esté dando uso extraordinario a la vialidad.
 
-#### Capítulo II · ATENCIÓN DE LOS SINIESTROS DE TRÁNSITO
+#### CAPÍTULO II · ATENCIÓN DE LOS SINIESTROS DE TRÁNSITO
 
-##### Sección PRIMERA · SINIESTROS DE TRÁNSITO
+##### SECCIÓN PRIMERA · SINIESTROS DE TRÁNSITO
 
 ###### Artículo 148.
 
-*REFORMADO, P.O. 28 DE FEBRERO DE 2025*
+Cuando se suscite un siniestro de tránsito, tomarán conocimiento del mismo las y los Agentes de Proximidad Vial que atienden la seguridad vial en el Estado de Puebla, en caso de competencia del Estado; en
 
-Cuando se suscite un siniestro de tránsito, tomarán conocimiento del mismo las y los Agentes de Proximidad Vial que atienden la seguridad vial en el Estado de Puebla, en caso de competencia del Estado; en caso de competencia municipal, las autoridades de tránsito correspondientes.
+*Artículo reformado el 28/feb/2025.*
+
+caso de competencia municipal, las autoridades de tránsito correspondientes.
 
 ###### Artículo 149.
 
@@ -2056,23 +2064,23 @@ Las autoridades de vialidad operativas, en un siniestro de tránsito, deberán c
 
 ###### Artículo 150.
 
-*REFORMADO, P.O. 28 DE FEBRERO DE 2025*
-
 Ante un siniestro de tránsito y en caso de no presentarse delitos perseguibles de oficio, las Autoridades Competentes exhortarán a las partes a convenir, sin influir de ningún modo y por ningún medio en la probable responsabilidad de las partes.
 
 ###### Artículo 151.
 
 En caso de que las partes no convengan, las autoridades operativas de vialidad, deberán poner a disposición del Ministerio Público a los intervinientes y las unidades vehiculares participantes, y si los hubiera a los terceros involucrados.
 
-##### Sección SEGUNDA · PROBABILIDAD DE HECHOS DELICTIVOS
+##### SECCIÓN SEGUNDA · PROBABILIDAD DE HECHOS DELICTIVOS
 
 ###### Artículo 152.
 
-*REFORMADO, P.O. 28 DE FEBRERO DE 2025*
-
 Cuando las Autoridades Competentes, en ejercicio de sus funciones tengan conocimiento de un siniestro de tránsito, en el cual pueda existir probables hechos delictivos, aplicarán los protocolos que correspondan, bajo su responsabilidad deberá informar sin demora a la autoridad competente y ésta pondrá inmediatamente a disposición del Ministerio Público a los conductores, los vehículos involucrados y el parte respectivo. Será obligación de la autoridad ministerial la recepción de las actuaciones de la autoridad administrativa de vialidad.
 
-##### Sección TERCERA · SEGURO OBLIGATORIO
+*Artículo reformado el 28/feb/2025.*
+
+*Artículo reformado el 28/feb/2025.*
+
+##### SECCIÓN TERCERA · SEGURO OBLIGATORIO
 
 ###### Artículo 153.
 
@@ -2080,7 +2088,7 @@ Todo vehículo motorizado que circule en el Estado deberá estar cubierto por un
 
 El seguro al que hace mención este artículo podrá ser contratado con cualquier institución de seguros debidamente autorizada según las leyes aplicables en la materia.
 
-##### Sección CUARTA · ATENCIÓN MÉDICA PREHOSPITALARIA
+##### SECCIÓN CUARTA · ATENCIÓN MÉDICA PREHOSPITALARIA
 
 ###### Artículo 154.
 
@@ -2090,11 +2098,9 @@ Asimismo, en el marco de sus atribuciones, deberá homologar las característica
 
 ###### Artículo 155.
 
-El personal responsable de la atención médica prehospitalaria debe registrar e informar la fecha y hora de recepción de cada llamada de emergencia en la materia; la fecha y hora de arribo al sitio del siniestro de tránsito; la cinemática del trauma; el número de víctimas involucradas y las características de las lesiones, de acuerdo con los lineamientos que al respecto emitan las autoridades competentes
+El personal responsable de la atención médica prehospitalaria debe registrar e informar la fecha y hora de recepción de cada llamada de emergencia en la materia; la fecha y hora de arribo al sitio del siniestro de tránsito; la cinemática del trauma; el número de víctimas involucradas y las características de las lesiones, de acuerdo con los lineamientos que al respecto emitan las autoridades competentes La información y registros generados en relación con la atención médica prehospitalaria estarán disponibles en el Sistema de Información Territorial y Urbano garantizando la protección de la información que corresponda, en términos de lo establecido en las Leyes Federal y General de Transparencia y Acceso a la Información Pública y General de Protección de Datos Personales en Posesión de Sujetos Obligados y demás normatividad aplicable.
 
-La información y registros generados en relación con la atención médica prehospitalaria estarán disponibles en el Sistema de Información Territorial y Urbano garantizando la protección de la información que corresponda, en términos de lo establecido en las Leyes Federal y General de Transparencia y Acceso a la Información Pública y General de Protección de Datos Personales en Posesión de Sujetos Obligados y demás normatividad aplicable.
-
-##### Sección QUINTA · DE LOS DERECHOS DE LAS VÍCTIMAS DE SINIESTROS DE TRÁNSITO
+##### SECCIÓN QUINTA · DE LOS DERECHOS DE LAS VÍCTIMAS DE SINIESTROS DE TRÁNSITO
 
 ###### Artículo 156.
 
@@ -2116,9 +2122,9 @@ VII. A la exención total del pago de las cuotas por los conceptos de arrastre, 
 
 Para tal efecto, las autoridades emitirán protocolos de actuación obligatoria dirigida a sus servidores públicos encaminados a garantizar estos derechos.
 
-### Título SÉPTIMO · PROCEDIMIENTOS Y SANCIONES
+### TÍTULO SÉPTIMO · PROCEDIMIENTOS Y SANCIONES
 
-#### Capítulo I · DEL PROCEDIMIENTO DE LA EVALUACIÓN DE FACTIBILIDAD EN MATERIA DE MOVILIDAD
+#### CAPÍTULO I · DEL PROCEDIMIENTO DE LA EVALUACIÓN DE FACTIBILIDAD EN MATERIA DE MOVILIDAD
 
 ###### Artículo 157.
 
@@ -2130,7 +2136,7 @@ La autoridad responsable del proyecto en vías de jurisdicción estatal presenta
 
 El promovente de la Evaluación de Factibilidad en Materia de Movilidad al que hace referencia el artículo 95 de la presente Ley se sujetará al procedimiento previsto en el Reglamento del presente ordenamiento.
 
-#### Capítulo II · DEL PROCEDIMIENTO DE ESTUDIO DE IMPACTO DE MOVILIDAD
+#### CAPÍTULO II · DEL PROCEDIMIENTO DE ESTUDIO DE IMPACTO DE MOVILIDAD
 
 ###### Artículo 159.
 
@@ -2140,7 +2146,7 @@ El promovente deberá entregar a la Secretaría la solicitud del estudio acompa�
 
 El promovente del Estudio de Impacto de Movilidad al que se refiere el artículo 114 de la presente Ley, se sujetará al procedimiento previsto en el Reglamento de la presente Ley.
 
-#### Capítulo III · DE LAS SANCIONES
+#### CAPÍTULO III · DE LAS SANCIONES
 
 ###### Artículo 161.
 
@@ -2152,13 +2158,13 @@ Las disposiciones que establece la presente Ley deberán ser consideradas para e
 
 ###### Artículo 163.
 
-*REFORMADO, P.O. 28 DE FEBRERO DE 2025*
-
 Para la aplicación de sanciones a las normas de circulación contenidas en esta Ley, se podrán utilizar equipos y sistemas tecnológicos para acreditar las infracciones cometidas. Las infracciones registradas por estos medios deberán ser calificadas por las Autoridades Competentes, quienes deberán proceder a la notificación a la persona infractora y/o propietaria del vehículo.
 
 ###### Artículo 164.
 
 Las autoridades estatales competentes sancionarán con multa de veinte a cuarenta veces la Unidad de Medida y Actualización, a las personas conductoras de vehículos motorizados que no cuenten con seguro de responsabilidad vigente que garantice el pago de daños a terceros.
+
+*Artículo reformado el 28/feb/2025.*
 
 ###### Artículo 165.
 
@@ -2166,29 +2172,25 @@ Las personas que obstruyan, limiten, dañen, deterioren o destruyan la infraestr
 
 ###### Artículo 166.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE FEBRERO DE 2025*
-
 La Secretaría y las autoridades municipales, en el ámbito de su competencia considerarán como sanciones por las infracciones a los preceptos de esta Ley de manera enunciativa, más no limitativa, las siguientes:
-
-*REFORMADA, P.O. 28 DE FEBRERO DE 2025*
 
 I. Apercibimientos: Medida preventiva, mediante el cual se señala a la persona infractora la omisión o falta en el cumplimiento de sus obligaciones, conminándola a corregirlas, con la advertencia de que en caso contrario se hará acreedora a una sanción;
 
-*REFORMADA, P.O. 28 DE FEBRERO DE 2025*
-
 II. Multa: Imposición de una sanción económica a la persona infractora o a la persona propietaria de la unidad vehicular con la cual se comete la infracción. Tratándose de unidades destinadas al transporte público en sus distintas modalidades, la sanción podrá aplicarse a la persona concesionaria o a la persona permisionaria, la cual podrá ser de hasta mil Unidades de Medida y Actualización;
-
-*REFORMADA, P.O. 28 DE FEBRERO DE 2025*
 
 III. Jornadas de trabajo en favor de la comunidad: Imposición de una sanción que consiste en la prestación de servicios no remunerados, en instituciones públicas, educativas, de asistencia y/o de servicio social; o en actividades provechosas de diversa índole que beneficien a la población, Las jornadas de trabajo a favor de la comunidad se realizarán en periodos distintos al horario de las labores que represente la fuente de ingresos para la subsistencia de la persona sancionada y la de su familia, y
 
 IV. Cancelación de la licencia en los supuestos previstos por las leyes. La cancelación de la licencia podrá ser definitiva o por tiempo determinado.
 
-*REFORMADO, P.O. 28 DE FEBRERO DE 2025*
+Acápite reformado el 28/feb/2025.
+
+*Fracción reformada el 28/feb/2025.*
+
+*Fracción reformada el 28/feb/2025.*
+
+*Fracción reformada el 28/feb/2025.*
 
 En caso de la imposición de una multa, la Secretaría y las autoridades municipales, deberán determinar la misma en términos del tabulador que se establezca en el Reglamento respectivo.
-
-*REFORMADO, P.O. 28 DE FEBRERO DE 2025*
 
 Además, podrán establecer campañas de fomento a la conciencia vial, encaminadas al cumplimiento de la normatividad mediante la aplicación de infracciones de cortesía, que se elaborarán en el mismo formato que el de una infracción, anotando en ésta los datos generales de la persona infractora, así como la descripción de la falta.
 
@@ -2204,7 +2206,13 @@ En los casos a que se refiere el artículo 26 de esta Ley, se impondrán a los c
 
 ###### Artículo 169.
 
-Toda conducta infractora deberá constar por escrito, en los formatos oficiales que para tal efecto establezcan las autoridades de vialidad, debiendo contener la descripción de la conducta cometida, así como la o las disposiciones legales vulneradas. El documento oficial donde se haga constar las circunstancias señaladas con anterioridad se hará del conocimiento al presunto infractor, por cualquier medio de comunicación, a efecto de brindar certeza jurídica al particular y se proceda al pago correspondiente de la sanción o a la presentación del recurso de inconformidad, en términos de esta Ley, su reglamento y demás normatividad aplicable.
+Toda conducta infractora deberá constar por escrito, en los formatos oficiales que para tal efecto establezcan las autoridades de vialidad, debiendo contener la descripción de la conducta cometida, así como la o las disposiciones legales vulneradas. El documento oficial donde se haga constar las circunstancias señaladas con anterioridad se hará del conocimiento al presunto infractor, por cualquier medio de comunicación, a efecto de brindar certeza jurídica al particular y se proceda al pago correspondiente de la sanción o a la presentación del
+
+*Párrafo reformado el 28/feb/2025.*
+
+*Párrafo reformado el 28/feb/2025.*
+
+recurso de inconformidad, en términos de esta Ley, su reglamento y demás normatividad aplicable.
 
 ###### Artículo 170.
 
@@ -2214,19 +2222,19 @@ Para los efectos del cobro de las sanciones derivadas por conductas que violen d
 
 El procedimiento a través del cual se impondrán las sanciones por conductas que violen disposiciones de la presente Ley y sus Reglamentos, captadas por cualquier dispositivo o medio tecnológico, será el siguiente:
 
-*REFORMADA, P.O. 28 DE FEBRERO DE 2025*
-
 I. Las boletas de infracción contendrán el nombre y domicilio del propietario del vehículo de conformidad con el Registro Vehicular correspondiente; placa, marca y modelo del vehículo; lugar, fecha y hora en que fue cometida la infracción; descripción y calificación de la misma, y la especificación de las disposiciones violadas, así como nombre y firma de las Autoridades Competentes que intervengan;
 
 II. La prueba física que arroje el dispositivo tecnológico en la cual conste la conducta infractora se contendrá en la boleta de infracción, y
 
 III. Se notificará dicha boleta de infracción en el domicilio de la persona que aparezca como propietario del vehículo.
 
-*REFORMADO, P.O. 28 DE FEBRERO DE 2025*
+Para efectos de este artículo y tratándose de vehículos registrados en otra Entidad Federativa, la Autoridades Competentes podrán implementar acciones para la identificación y detención del vehículo con el que se cometió la conducta infractora, con el fin de notificar la boleta de infracción respectiva, conforme al procedimiento que se determine en el Reglamento respectivo.
 
-Para efectos de este artículo y tratándose de vehículos registrados en otra Entidad Federativa, la (sic) Autoridades Competentes podrán implementar acciones para la identificación y detención del vehículo con el que se cometió la conducta infractora, con el fin de notificar la boleta de infracción respectiva, conforme al procedimiento que se determine en el Reglamento respectivo.
+*Fracción reformada el 28/feb/2025.*
 
-#### Capítulo IV · DEL RECURSO DE INCONFORMIDAD
+*Párrafo reformado el 28/feb/2025.*
+
+#### CAPÍTULO IV · DEL RECURSO DE INCONFORMIDAD
 
 ###### Artículo 172.
 
@@ -2236,9 +2244,7 @@ Los particulares afectados por el acto administrativo de infracciones de las aut
 
 El recurso de inconformidad, deberá presentarse por escrito ante el Director o ante la autoridad municipal competente, en un término no mayor a quince días hábiles siguientes al de la notificación del acto impugnado o de aquel en que se tuvo conocimiento.
 
-*REFORMADO, P.O. 28 DE FEBRERO DE 2025*
-
-La presentación del recurso de inconformidad suspenderá el plazo para el pago (sic) exigibilidad del acto impugnado. La Dirección o autoridad municipal competente al admitir el recurso de inconformidad mantendrá la suspensión del pago y exigibilidad del acto impugnado. Siempre y cuando se garantice el importe del acto impugnado ante la autoridad exactora en un término no mayor a 3 días hábiles.
+La presentación del recurso de inconformidad suspenderá el plazo para el pago exigibilidad del acto impugnado. La Dirección o autoridad municipal competente al admitir el recurso de inconformidad mantendrá la suspensión del pago y exigibilidad del acto impugnado. Siempre y cuando se garantice el importe del acto impugnado ante la autoridad exactora en un término no mayor a 3 días hábiles.
 
 ###### Artículo 174.
 
@@ -2252,134 +2258,104 @@ III. Se sobresea, o
 
 IV. Se confirme la validez del acto impugnado.
 
+*Párrafo reformado el 28/feb/2025.*
+
 ## TRANSITORIOS
 
-**Transitorio PRIMERO.**
+**(Del DECRETO del Honorable Congreso del Estado, por el que aprueba la LEY DE MOVILIDAD Y SEGURIDAD VIAL DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el martes 5 de diciembre de 2023, Número 3, Segunda Edición Vespertina, Tomo DLXXXIV).**
 
-La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+PRIMERO. La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-**Transitorio SEGUNDO.**
+SEGUNDO. Se abroga la Ley de Vialidad para el Estado Libre y Soberano de Puebla, publicada en el Periódico Oficial del Estado el treinta y uno de diciembre de dos mil doce, así como las disposiciones contenidas en otros ordenamientos legales que contravengan el presente ordenamiento.
 
-Se abroga la Ley de Vialidad para el Estado Libre y Soberano de Puebla, publicada en el Periódico Oficial del Estado el treinta y uno de diciembre de dos mil doce, así como las disposiciones contenidas en otros ordenamientos legales que contravengan el presente ordenamiento.
+TERCERO. Los Ayuntamientos, en un plazo no mayor a ciento ochenta días, contados a partir de la entrada en vigor de la presente Ley, deberán realizar las adecuaciones necesarias a la normatividad y demás ordenamientos en el ámbito de su competencia, a fin de garantizar el cumplimiento de la presente Ley.
 
-**Transitorio TERCERO.**
-
-Los Ayuntamientos, en un plazo no mayor a ciento ochenta días, contados a partir de la entrada en vigor de la presente Ley, deberán realizar las adecuaciones necesarias a la normatividad y demás ordenamientos en el ámbito de su competencia, a fin de garantizar el cumplimiento de la presente Ley.
-
-**Transitorio CUARTO.**
-
-La persona Titular del Poder Ejecutivo del Estado expedirá los Reglamentos de la presente Ley en materia de movilidad y de seguridad vial.
+CUARTO. La persona Titular del Poder Ejecutivo del Estado expedirá los Reglamentos de la presente Ley en materia de movilidad y de seguridad vial.
 
 Tratándose del Reglamento en materia de seguridad vial, hasta en tanto no se expida el Reglamento de Ley correspondiente, se seguirá aplicando el Reglamento de la Ley de Vialidad para el Estado Libre y Soberano de Puebla publicado el diecisiete de julio de dos mil trece, en lo que no se oponga a la presente Ley.
 
-**Transitorio QUINTO.**
+QUINTO. La Secretaría de Movilidad y Transporte, y de Seguridad Pública propondrán a la persona Titular del Poder Ejecutivo del Estado el proyecto de las disposiciones normativas necesarias para la integración, funcionamiento y operación del Sistema Estatal de Movilidad y Seguridad Vial en un plazo no mayor a trescientos sesenta y cinco días contados a partir de la entrada en vigor de la presente Ley.
 
-La Secretaría de Movilidad y Transporte, y de Seguridad Pública propondrán a la persona Titular del Poder Ejecutivo del Estado el proyecto de las disposiciones normativas necesarias para la integración, funcionamiento y operación del Sistema Estatal de Movilidad y Seguridad Vial en un plazo no mayor a trescientos sesenta y cinco días contados a partir de la entrada en vigor de la presente Ley.
+SEXTO. El Sistema Estatal de Movilidad y Seguridad Vial, deberá instalarse dentro de los trescientos sesenta y cinco días siguientes a la publicación de la presente Ley. En la sesión siguiente a la de su instalación, sus integrantes deberán aprobar su Reglamento Interno, el cual será elaborado por la Secretaría Ejecutiva.
 
-**Transitorio SEXTO.**
+SÉPTIMO. La Secretaría de Movilidad y Transporte creará el Observatorio Estatal de Movilidad y Seguridad Vial a que alude el artículo 65 de la presente Ley, en un plazo no mayor a trescientos sesenta y cinco días contados a partir de la entrada en vigor de la misma.
 
-El Sistema Estatal de Movilidad y Seguridad Vial, deberá instalarse dentro de los trescientos sesenta y cinco días siguientes a la publicación de la presente Ley. En la sesión siguiente a la de su instalación, sus integrantes deberán aprobar su Reglamento Interno, el cual será elaborado por la Secretaría Ejecutiva.
+OCTAVO. Las Secretarías de Movilidad y Transporte, y de Seguridad Pública elaborarán el Proyecto del Programa Estatal de Movilidad, Transporte y Seguridad Vial, dispuesto en la fracción V del artículo 45 de la presente Ley, en un plazo no mayor a trescientos sesenta y cinco días a partir de su entrada en vigor.
 
-**Transitorio SÉPTIMO.**
+NOVENO. La Secretaría de Movilidad y Transporte y la Secretaría de Seguridad Pública publicarán los lineamientos, manuales y normas técnicas a que se refiere esta Ley en un plazo que no excederá los trescientos sesenta y cinco días a partir de la entrada en vigor de la presente Ley.
 
-La Secretaría de Movilidad y Transporte creará el Observatorio Estatal de Movilidad y Seguridad Vial a que alude el artículo 65 de la presente Ley, en un plazo no mayor a trescientos sesenta y cinco días contados a partir de la entrada en vigor de la misma.
+DÉCIMO. El Sistema Estatal de Movilidad y Seguridad Vial deberá, en el ámbito de su competencia, emitir los Lineamientos de Calles del Estado, en un término que no excederá los trecientos sesenta y cinco días a partir de su integración formal. En tanto no sea publicado, será vigente “el Acuerdo conjunto del secretario de Infraestructura, la Secretaría de Movilidad y Transporte y el Encargado de Despacho de la Secretaría de Seguridad Pública, todos del Gobierno del Estado, por el que dan a conocer las vías de Jurisdicción Estatal”.
 
-**Transitorio OCTAVO.**
+DÉCIMO PRIMERO. La Secretaría de Movilidad y Trasporte, deberá crear e integrar el Fondo de mitigación y compensación que refiere el artículo 117 de esta Ley, en un término no mayor a ciento ochenta días a partir de la entrada en vigor de la presente Ley.
 
-Las Secretarías de Movilidad y Transporte, y de Seguridad Pública elaborarán el Proyecto del Programa Estatal de Movilidad, Transporte y Seguridad Vial, dispuesto en la fracción V del artículo 45 de la presente Ley, en un plazo no mayor a trescientos sesenta y cinco días a partir de su entrada en vigor.
-
-**Transitorio NOVENO.**
-
-La Secretaría de Movilidad y Transporte y la Secretaría de Seguridad Pública publicarán los lineamientos, manuales y normas técnicas a que se refiere esta Ley en un plazo que no excederá los trescientos sesenta y cinco días a partir de la entrada en vigor de la presente Ley.
-
-**Transitorio DÉCIMO.**
-
-El Sistema Estatal de Movilidad y Seguridad Vial deberá, en el ámbito de su competencia, emitir los Lineamientos de Calles del Estado, en un término que no excederá los trecientos sesenta y cinco días a partir de su integración formal. En tanto no sea publicado, será vigente “el Acuerdo conjunto del secretario de Infraestructura, la Secretaría de Movilidad y Transporte y el Encargado de Despacho de la Secretaría de Seguridad Pública, todos del Gobierno del Estado, por el que dan a conocer las vías de Jurisdicción Estatal”.
-
-**Transitorio DÉCIMO PRIMERO.**
-
-La Secretaría de Movilidad y Trasporte, deberá crear e integrar el Fondo de mitigación y compensación que refiere el artículo 117 de esta Ley, en un término no mayor a ciento ochenta días a partir de la entrada en vigor de la presente Ley.
-
-**Transitorio DÉCIMO SEGUNDO.**
-
-La Secretaría de Movilidad y Transporte, en cumplimiento a las medidas de racionalidad y eficiencia para el ejercicio del gasto, realizará las adecuaciones legales y administrativas para la aplicación del presente Decreto y estará sujeto a la suficiencia presupuestaria del ejercicio fiscal que corresponda.
-
-**Transitorio DÉCIMO TERCERO.**
-
-El Gobierno del Estado y los Ayuntamientos, deberán considerar de manera paulatina y progresiva en sus programas presupuestarios a partir del Ejercicio Fiscal 2025 y subsecuentes, las acciones y actividades que en el ámbito de sus respectivas competencias resulten necesarias para dar cumplimiento a lo dispuesto en la presente Ley.
-
-(F. DE E., P.O. 12 DE ENERO DE 2024)
+DÉCIMO SEGUNDO. La Secretaría de Movilidad y Transporte, en cumplimiento a las medidas de racionalidad y eficiencia para el ejercicio del gasto, realizará las adecuaciones legales y administrativas para la aplicación del presente Decreto y estará sujeto a la suficiencia presupuestaria del ejercicio fiscal que corresponda. DÉCIMO TERCERO. El Gobierno del Estado y los Ayuntamientos, deberán considerar de manera paulatina y progresiva en sus programas presupuestarios a partir del Ejercicio Fiscal 2025 y subsecuentes, las acciones y actividades que en el ámbito de sus respectivas competencias resulten necesarias para dar cumplimiento a lo dispuesto en la presente Ley.
 
 EL GOBERNADOR SUBSTITUTO hará publicar y cumplir la presente disposición. Dada en el Palacio del Poder Legislativo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los dieciséis días del mes de noviembre de dos mil veintitrés. Diputado Presidente. JUAN ENRIQUE RIVERA REYES. Rúbrica. Diputada Vicepresidenta. MARÍA GUADALUPE LEAL RODRÍGUEZ. Rúbrica. Diputado Vicepresidente. EDGAR VALENTÍN GARMENDIA DE LOS SANTOS. Rúbrica. Diputado Secretario. GERARDO HERNÁNDEZ ROJAS. Rúbrica. Diputada Secretaria. MARÍA RUTH ZÁRATE DOMÍNGUEZ. Rúbrica.
 
-(F. DE E., P.O. 12 DE ENERO DE 2024)
+Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veintiún días del mes de noviembre de dos mil veintitrés. El Gobernador Substituto del Estado Libre y Soberano de Puebla. LICENCIADO SERGIO SALOMÓN CÉSPEDES PEREGRINA. Rúbrica. El Secretario de Gobernación. CIUDADANO JAVIER AQUINO LIMÓN. Rúbrica. El Secretario de Movilidad y Transporte. CIUDADANO OMAR ÁLVAREZ ARRONTE. Rúbrica. El Secretario de Seguridad Pública. CIUDADANO DANIEL IVÁN CRUZ LUNA. Rúbrica. El Secretario de Cultura. CIUDADANO NGUYEN ENRIQUE GLOCKNER CORTE. Rúbrica. La Secretaria de Igualdad Sustantiva. CIUDADANA MELVA GUADALUPE NAVARRO SEQUEIRA. Rúbrica. La Secretaria de Educación. CIUDADANA MARÍA ISABEL MERLO TALAVERA. Rúbrica. La Secretaria de Medio Ambiente, Desarrollo Sustentable y Ordenamiento Territorial. CIUDADANA BEATRIZ MANRIQUE GUEVARA. Rúbrica. La Secretaria de Salud. CIUDADANA ARACELI SORIA CÓRDOBA. Rúbrica. La Secretaria de Planeación y Finanzas. CIUDADANA JOSEFINA MORALES GUERRERO. Rúbrica. El Secretario de Infraestructura. CIUDADANO LUIS ROBERTO TENORIO GARCÍA. Rúbrica.
 
-Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veintiún días del mes de noviembre de dos mil veintitrés. El Gobernador Substituto del Estado Libre y Soberano de Puebla. LICENCIADO SERGIO SALOMÓN CÉSPEDES PEREGRINA. Rúbrica. El Secretario de Gobernación. CIUDADANO JAVIER AQUINO LIMÓN. Rúbrica. El Secretario de Movilidad y Transporte. CIUDADANO OMAR ÁLVAREZ ARRONTE. Rúbrica. El Secretario de Seguridad Pública. CIUDADANO DANIEL IVÁN CRUZ LUNA. Rúbrica. El Secretario de Cultura. CIUDADANO NGUYEN ENRIQUE GLOCKNER CORTE. Rúbrica. Rúbrica. La Secretaria de Igualdad Sustantiva. CIUDADANA MELVA GUADALUPE NAVARRO SEQUEIRA. Rúbrica. La Secretaria de Salud. CIUDADANA ARACELI SORCIA CÓRDOBA. Rúbrica. La Secretaria de Medio Ambiente, Desarrollo Sustentable y Ordenamiento Territorial. CIUDADANA BEATRIZ MANRIQUE GUEVARA. Rúbrica. La Secretaria de Salud. CIUDADANA ARACELI SORIA CÓRDOBA. Rúbrica. La Secretaria de Planeación y Finanzas. CIUDADANA JOSEFINA MORALES GUERRERO. Rúbrica. El Secretario de Infraestructura. CIUDADANO LUIS ROBERTO TENORIO GARCÍA. Rúbrica.
+*Fe de erratas 12/ene/2024.*
 
-*[N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.]*
+*Fe de erratas 12/ene/2024.*
 
-P.O. 28 DE FEBRERO DE 2025.
+*Fe de erratas 15/ene/2024.*
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO DEL HONORABLE CONGRESO DEL ESTADO, POR EL QUE REFORMAN Y DEROGAN DIVERSAS DISPOSICIONES A LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL ESTADO DE PUEBLA; LA LEY DE MOVILIDAD Y SEGURIDAD VIAL DEL ESTADO DE PUEBLA; Y LA LEY DE TRANSPORTE DEL ESTADO DE PUEBLA”.]*
+*Fe de erratas 15/ene/2024.*
 
-**Transitorio PRIMERO.**
+RAZÓN DE FIRMAS
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+(Del FE de erratas al DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE MOVILIDAD Y SEGURIDAD VIAL DEL ESTADO DE PUEBLA, publicado en el Periódico Oficial del Estado, el martes 5 de diciembre de 2023, Número 3, Segunda Edición Vespertina, Tomo DLXXXIV, por contener errores materiales en su edición, sin que se alteren los textos originalmente publicados, ni se subsanen deficiencias u omisiones en los mismos; publicado en el Periódico Oficial del Estado, el viernes 12 de enero de 2024, Número 9, Tercera Sección, Tomo DLXXXV).
 
-**Transitorio SEGUNDO.**
+Dado en la Cuatro Veces Heroica Puebla de Zaragoza, a los doce días del mes de enero de dos mil veinticuatro. El Director del Periódico Oficial del Estado. C. MARCELINO GODÍNEZ MARÍNES. Rúbrica. RAZÓN DE FIRMAS
 
-Todo instrumento legal, jurídico o administrativo y norma en sentido formal o material que, a la entrada en vigor del presente Decreto, se refiera a la unidad administrativa que deja de tener a su cargo el despacho de los asuntos respectivos, se entenderá atribuido a la unidad administrativa a que se refiere el presente Decreto y a la que se asignen las facultades específicas que en cada caso se relacionen.
+(De la FE de erratas al Decreto del Honorable Congreso del Estado, por el que aprueba la LEY DE MOVILIDAD Y SEGURIDAD VIAL DEL ESTADO DE PUEBLA, publicada en el Periódico Oficial del Estado, el 5 de diciembre de 2023, Número 3, Segunda Edición Vespertina, Tomo DLXXXIV; debiéndose agregar como parte integrante de dicho Decreto, por contener errores materiales en su edición, sin que se alteren los textos originalmente publicados, ni se subsanen deficiencias u omisiones en los mismos; publicada en el Periódico Oficial del Estado, el lunes 15 de enero de 2024, Número 10, Quinta Sección, Tomo DLXXXV).
 
-**Transitorio TERCERO.**
+Al pie un sello con el Escudo Nacional y una leyenda que dice: Estados Unidos Mexicanos. Gobierno del Estado de Puebla. Dirección del Periódico Oficial.
 
-En un plazo de 90 días hábiles, se deberán realizar las adecuaciones normativas a los ordenamientos jurídicos respectivos para armonizarlos con las disposiciones previstas en el presente Decreto.
+Dado en la Cuatro Veces Heroica Puebla de Zaragoza, a los quince días del mes de enero de dos mil veinticuatro. El Director del Periódico Oficial del Estado. C. MARCELINO GODÍNEZ MARÍNES. Rúbrica.
 
-**Transitorio CUARTO.**
+**TRANSITORIOS**
 
-Los procedimientos y demás asuntos que con motivo de la entrada en vigor de este Decreto deban pasar de una dependencia a otra, continuarán tramitándose por las unidades administrativas de origen hasta que se establezcan las unidades administrativas que deban conocer aquéllos, en términos de este Decreto.
+(Del DECRETO del Honorable Congreso del Estado, por el que
 
-**Transitorio QUINTO.**
+*reforman y derogan diversas disposiciones a la Ley Orgánica de la Administración Pública del Estado de Puebla; la Ley de Movilidad y Seguridad Vial del Estado de Puebla; y la Ley de Transporte del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 28 de febrero de 2025, Número 19, Edición Vespertina, Tomo DXCVIII).*
 
-Se derogan las disposiciones que se opongan al presente Decreto.
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-P.O. 18 DE JUNIO DE 2025.
+SEGUNDO. Todo instrumento legal, jurídico o administrativo y norma en sentido formal o material que, a la entrada en vigor del presente Decreto, se refiera a la unidad administrativa que deja de tener a su cargo el despacho de los asuntos respectivos, se entenderá atribuido a la unidad administrativa a que se refiere el presente Decreto y a la que se asignen las facultades específicas que en cada caso se relacionen.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO DEL HONORABLE CONGRESO DEL ESTADO, POR EL QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DE LA LEY DE MOVILIDAD Y SEGURIDAD VIAL DEL ESTADO DE PUEBLA”.]*
+TERCERO. En un plazo de 90 días hábiles, se deberán realizar las adecuaciones normativas a los ordenamientos jurídicos respectivos para armonizarlos con las disposiciones previstas en el presente Decreto.
 
-**Transitorio PRIMERO.**
+CUARTO. Los procedimientos y demás asuntos que con motivo de la entrada en vigor de este Decreto deban pasar de una dependencia a otra, continuarán tramitándose por las unidades administrativas de origen hasta que se establezcan las unidades administrativas que deban conocer aquéllos, en términos de este Decreto.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+QUINTO. Se derogan las disposiciones que se opongan al presente Decreto.
 
-**Transitorio SEGUNDO.**
+EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Palacio del Poder Legislativo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veinte días del mes de febrero de dos mil veinticinco. Diputado Presidente. ÓSCAR MAURICIO CÉSPEDES PEREGRINA. Rúbrica. Diputada Vicepresidenta. ELVIA GRACIELA PALOMARES RAMÍREZ. Rúbrica. Diputado Vicepresidente. ANDRÉS IVÁN VILLEGAS MENDOZA. Rúbrica. Diputada Secretaria. NORMA ESTELA PIMENTEL MÉNDEZ. Rúbrica. Diputada Secretaria. SUSANA DEL CARMEN RIESTRA PIÑA. Rúbrica.
 
-Se derogan las disposiciones que se opongan al presente Decreto.
+Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veintiún días del mes de febrero de dos mil veinticinco. El Gobernador del Estado Libre y Soberano de Puebla. CIUDADANO ALEJANDRO ARMENTA MIER. Rúbrica. El Secretario de Gobernación. CIUDADANO JOSÉ SAMUEL AGUILAR PALA. Rúbrica. La Secretaria de Movilidad y Transporte. CIUDADANA SILVIA TANÚS OSORIO. Rúbrica. La Secretaria de la Mujer e Igualdad Sustantiva. CIUDADANA VIRGINIA GONZÁLEZ MELGAREJO. Rúbrica.
 
-**Transitorio TERCERO.**
+**TRANSITORIOS**
 
-La persona Titular de la Secretaría de Planeación, Finanzas y Administración, dentro de los ciento ochenta días hábiles a partir de la entrada en vigor del presente Decreto, realizará las modificaciones necesarias a los instrumentos que tengan relación con su aplicación, y en tanto no se expidan las mismas, seguirán aplicando las disposiciones vigentes en todo aquello que no contravenga este Decreto.
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma y adiciona diversas disposiciones de la Ley de Movilidad y Seguridad Vial del Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 18 de junio de 2025, Número 13, Edición Vespertina, Tomo DCII).**
 
-**Transitorio CUARTO.**
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-La Secretaría de Movilidad y Transporte, en el ámbito de su competencia, dentro de los ciento ochenta días hábiles a partir de la entrada en vigor del presente Decreto, realizará las acciones necesarias para la implementación del mecanismo de expedición del distintivo referido dentro del presente Decreto, asegurando su diseño, producción y distribución en coordinación con las instancias competentes. Asimismo, llevará a cabo los procedimientos administrativos y contractuales que resulten necesarios para garantizar el suministro adecuado de distintivos, priorizando la continuidad del servicio y evitando afectaciones a los motociclistas en cumplimiento de las disposiciones establecidas en este Decreto.
+SEGUNDO. Se derogan las disposiciones que se opongan al presente Decreto.
 
-**Transitorio QUINTO.**
+TERCERO. La persona Titular de la Secretaría de Planeación, Finanzas y Administración, dentro de los ciento ochenta días hábiles a partir de la entrada en vigor del presente Decreto, realizará las modificaciones necesarias a los instrumentos que tengan relación con su aplicación, y en tanto no se expidan las mismas, seguirán aplicando las disposiciones vigentes en todo aquello que no contravenga este Decreto.
 
-Para el caso de los propietarios, tenedores o usuarios de motocicletas que, previo a la entrada en vigor del presente Decreto, hayan realizado el trámite de emplacamiento, la Secretaría de Planeación, Finanzas y Administración realizará, en su caso, las gestiones para la sustitución de la tarjeta de circulación.
+CUARTO. La Secretaría de Movilidad y Transporte, en el ámbito de su competencia, dentro de los ciento ochenta días hábiles a partir de la entrada en vigor del presente Decreto, realizará las acciones necesarias para la implementación del mecanismo de expedición del distintivo referido dentro del presente Decreto, asegurando su diseño, producción y distribución en coordinación con las instancias competentes. Asimismo, llevará a cabo los procedimientos administrativos y contractuales que resulten necesarios para garantizar el suministro adecuado de distintivos, priorizando la continuidad del servicio y evitando afectaciones a los motociclistas en cumplimiento de las disposiciones establecidas en este Decreto. QUINTO. Para el caso de los propietarios, tenedores o usuarios de motocicletas que, previo a la entrada en vigor del presente Decreto, hayan realizado el trámite de emplacamiento, la Secretaría de Planeación, Finanzas y Administración realizará, en su caso, las gestiones para la sustitución de la tarjeta de circulación.
 
-**Transitorio SEXTO.**
+SEXTO. Las personas Titulares de la Secretaría de Planeación, Finanzas y Administración y de la Secretaría de Movilidad y Transporte, en el ámbito de su competencia, dentro de los ciento ochenta días hábiles a partir de la entrada en vigor del presente Decreto, realizarán las gestiones necesarias para la modificación del formato y contenido de la tarjeta de circulación, a fin de que ésta contenga la información relativa al número máximo de personas que pueden viajar en el vehículo. Asimismo, deberán implementar los mecanismos administrativos, contractuales y técnicos necesarios para su expedición, procurando la continuidad del servicio y evitando afectaciones a las personas usuarias en cumplimiento de las disposiciones establecidas en este Decreto.
 
-Las personas Titulares de la Secretaría de Planeación, Finanzas y Administración y de la Secretaría de Movilidad y Transporte, en el ámbito de su competencia, dentro de los ciento ochenta días hábiles a partir de la entrada en vigor del presente Decreto, realizarán las gestiones necesarias para la modificación del formato y contenido de la tarjeta de circulación, a fin de que ésta contenga la información relativa al número máximo de personas que pueden viajar en el vehículo. Asimismo, deberán implementar los mecanismos administrativos, contractuales y técnicos necesarios para su expedición, procurando la continuidad del servicio y evitando afectaciones a las personas usuarias en cumplimiento de las disposiciones establecidas en este Decreto.
+SÉPTIMO. Las autoridades competentes realizarán las modificaciones al Acuerdo de la Secretaría de Planeación y Finanzas del Gobierno del Estado, por el que se definen, clasifican y dan a conocer las Formas Oficiales Valoradas, Formas Oficiales de Reproducción Restringida impresas o digitales que se utilizan en la prestación de los servicios establecidos en la Ley de Ingresos del Estado de Puebla, y las Formas Oficiales de Libre Reproducción necesarias para el cumplimiento de obligaciones a cargo de los contribuyentes, en un plazo que no excederá de ciento ochenta días hábiles posteriores a la entrada en vigor del mismo.
 
-**Transitorio SÉPTIMO.**
-
-Las autoridades competentes realizarán las modificaciones al Acuerdo de la Secretaría de Planeación y Finanzas del Gobierno del Estado, por el que se definen, clasifican y dan a conocer las Formas Oficiales Valoradas, Formas Oficiales de Reproducción Restringida impresas o digitales que se utilizan en la prestación de los servicios establecidos en la Ley de Ingresos del Estado de Puebla, y las Formas Oficiales de Libre Reproducción necesarias para el cumplimiento de obligaciones a cargo de los contribuyentes, en un plazo que no excederá de ciento ochenta días hábiles posteriores a la entrada en vigor del mismo.
-
-**Transitorio OCTAVO.**
-
-La Secretaría de Movilidad y Transporte dictará los mecanismos y especificaciones aplicables a los distintivos a que se refieren el presente Decreto, conforme a las disposiciones jurídicas aplicables.
+OCTAVO. La Secretaría de Movilidad y Transporte dictará los mecanismos y especificaciones aplicables a los distintivos a que se refieren el presente Decreto, conforme a las disposiciones jurídicas aplicables.
 
 Asimismo, instruirá e implementará, en el ámbito de su competencia, las acciones necesarias para integrar el sistema de información para la identificación de los distintivos de las y los motociclistas, en términos del presente Decreto.
 
-**Transitorio NOVENO.**
+NOVENO. Las autoridades competentes, en coordinación con los municipios, promoverán la adecuación de los reglamentos de tránsito locales, a fin de armonizarlos con la presente reforma. Además, promoverán la capacitación a los agentes de vialidad para el conocimiento y aplicación del contenido del presente Decreto.
 
-Las autoridades competentes, en coordinación con los municipios, promoverán la adecuación de los reglamentos de tránsito locales, a fin de armonizarlos con la presente reforma. Además, promoverán la capacitación a los agentes de vialidad para el conocimiento y aplicación del contenido del presente Decreto.
+EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Palacio del Poder Legislativo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los dieciocho días del mes de junio de dos mil veinticinco. Diputada Presidenta. LAURA GUADALUPE VARGAS VARGAS. Rúbrica. Diputado Vicepresidente. JULIO MIGUEL HUERTA GÓMEZ. Rúbrica. Diputado Vicepresidente. RAFAEL ALEJANDRO MICALCO MÉNDEZ. Rúbrica. Diputada Secretaria. MARÍA SOLEDAD AMIEVA ZAMORA. Rúbrica. Diputada Secretaria. ANGÉLICA PATRICIA ALVARADO JUÁREZ. Rúbrica.
+
+Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los dieciocho días del mes de junio de dos mil veinticinco. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. CIUDADANO ALEJANDRO ARMENTA MIER. Rúbrica. El Secretario de Gobernación. CIUDADANO JOSÉ SAMUEL AGUILAR PALA. Rúbrica. La Secretaria de Movilidad y Transporte del Gobierno del Estado de Puebla. CIUDADANA SILVIA GUILLERMINA TANÚS OSORIO. Rúbrica. La Secretaria de Planeación, Finanzas y Administración del Estado de Puebla. CIUDADANA JOSEFINA MORALES GUERRERO. Rúbrica.

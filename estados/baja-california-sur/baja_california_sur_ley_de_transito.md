@@ -7,18 +7,18 @@ jurisdiction: Baja California Sur
 published: '2005-03-20'
 last_reform: '2026-01-31'
 articles: 88
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=44507&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
+source: https://www.cbcs.gob.mx/LEYES-BCS/LTransitoTerrestreBCS-.doc
+publisher: H. Congreso del Estado de Baja California Sur
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Ley de Tránsito Terrestre del Estado y Municipios de Baja California Sur
 
-### Título PRIMERO · Título PRIMERO
+### TÍTULO PRIMERO
 
-#### Capítulo ÚNICO · Disposiciones Generales
+#### CAPÍTULO ÚNICO · Disposiciones Generales
 
 ###### Artículo 1.
 
@@ -58,9 +58,9 @@ Son de jurisdicción estatal, las vías públicas que en su totalidad o en su ma
 
 Son de jurisdicción municipal, las vías públicas ubicadas dentro de los límites de las poblaciones y ciudades comprendidas en sus territorios con excepción de las de jurisdicción federal o estatal; así como las que hubieren sido entregadas al Municipio por la Federación o el Estado, mediante convenios y formalizados en términos de la Ley de Caminos, Puentes y Autotransporte Federal. Los vehículos, sus conductores y los peatones que usen vías públicas de jurisdicción estatal o municipal, se sujetarán a lo dispuesto en la presente Ley.
 
-### Título SEGUNDO · DE LAS AUTORIDADES DE TRÁNSITO Y SUS ATRIBUCIONES
+### TÍTULO SEGUNDO · DE LAS AUTORIDADES DE TRÁNSITO Y SUS ATRIBUCIONES
 
-#### Capítulo I · De las Autoridades Estatales y Municipales
+#### CAPÍTULO I · De las Autoridades Estatales y Municipales
 
 ###### Artículo 9.
 
@@ -70,7 +70,7 @@ Cuando por razones económicas o administrativas, exista manifiesta imposibilida
 
 ###### Artículo 10.
 
-Son autoridades estatales en materia de tránsito: El Gobernador del Estado en los términos de esta Ley, la Constitución Política de los Estados Unidos Mexicanos y la del Estado de Baja California Sur.
+Son autoridades estatales en materia de tránsito: El Gobernador del Estado en los términos de esta Ley, la Constitución Política de los Estados Unidos Mexicanos y la del Estado de Baja california Sur.
 
 ###### Artículo 11.
 
@@ -86,7 +86,7 @@ IV. Los Delegados y Subdelegados de Gobierno;
 
 V. Policías de Tránsito.
 
-#### Capítulo II · De las atribuciones de las autoridades
+#### CAPÍTULO II · De las atribuciones de las autoridades
 
 ###### Artículo 12.
 
@@ -94,11 +94,11 @@ Corresponde al Titular del Poder Ejecutivo del Estado en materia de tránsito:
 
 I. Dictar lo necesario para la exacta observancia de la presente Ley;
 
-II. Celebrar conforme a lo dispuesto en la Constitución Política de los Estados Unidos Mexicanos convenios con los Ayuntamientos, a solicitud de éstos, los que deberán ser aprobados por cuando menos las dos terceras partes de los miembros del Cabildo de que se trate, para ejercer en forma concurrente o total la función pública de tránsito y vialidad en su respectiva circunscripción; en igual forma celebrar los convenios respectivos para que los ayuntamientos presten el servicio en materia de tránsito terrestre en vías de jurisdicción estatal, cuando exista imposibilidad manifiesta del Gobierno del estado a prestar dicho servicio;
+II. Celebrar conforme a lo dispuesto en la Constitución Política de los Estados Unidos Mexicanos convenios con los Ayuntamientos, a solicitud de éstos, los que deberán ser aprobados por cuando menos las dos terceras partes de los miembros del Cabildo de que se trate, para ejercer en forma concurrente o total la función pública de tránsito y vialidad en su respectiva circunscripción; en igual forma celebrar los convenios respectivos para que los ayuntamientos presten el servicio en materia de transito terrestre en vías de jurisdicción estatal, cuando exista imposibilidad manifiesta del Gobierno del estado a prestar dicho servicio.
 
-III. Acordar con los Ayuntamientos las especificaciones para la coordinación intermunicipal del tránsito y vialidad;
+III. Acordar con los Ayuntamientos las especificaciones para la coordinación intermunicipal del tránsito y vialidad
 
-IV. Coordinar la planeación, operación, regulación, seguridad y vigilancia del sistema de tránsito y vialidad en las vías de jurisdicción estatal;
+IV. Coordinar la planeación, operación, regulación, seguridad y vigilancia del sistema de tránsito y vialidad en las vías de jurisdicción estatal.
 
 V. Las demás que le otorgue la Constitución General de la República, la Constitución Política del Estado de Baja California Sur, y la presente Ley.
 
@@ -110,17 +110,11 @@ I. Celebrar convenios conforme lo dispuesto en la presente Ley;
 
 II. Disponer lo necesario para la debida observancia y aplicación de la presente Ley;
 
-III. Establecer políticas públicas que involucren a los particulares en la creación de una cultura que facilite a los discapacitados al acceso a todo tipo de negocios comerciales, y transporte y zonas peatonales, evitando los obstáculos y todo tipo de barreras arquitectónicas de conformidad a la Norma Oficial Mexicana respectiva;
-
-*ADICIONADA [N. DE E. REFORMADA], B.O. 30 DE NOVIEMBRE DE 2013*
+III. Establecer políticas públicas que involucren a los particulares en la creación de una cultura que facilite a los discapacitados al acceso a todo tipo de negocios comerciales, y transporte y zonas peatonales, evitando los obstáculos y todo tipo de barreras arquitectónicas de conformidad a la Norma Oficial Mexicana respectiva.
 
 IV. Impulsar programas encaminados al fomento del uso de la bicicleta como medio de transporte y la recreación ciudadana;
 
-*ADICIONADA, B.O. 30 DE NOVIEMBRE DE 2013*
-
 V. Incluir dentro de su presupuesto y realizar adecuaciones arquitectónicas en sus calles y avenidas para la seguridad de las personas ciclistas; y
-
-*REFORMADA [N. DE E. ADICIONADA], B.O. 30 DE NOVIEMBRE DE 2013*
 
 VI. Las demás que le otorgue la presente Ley y el Reglamento respectivo que al efecto expida.
 
@@ -166,27 +160,19 @@ VII. Presentar al Ayuntamiento, informe semestral de las actividades realizadas 
 
 VIII. Impartir los cursos de educación vial y aplicar los exámenes correspondientes;
 
-IX. Expedir licencias y permisos para conducir;
+IX. Expedir y entregar a los propietarios o legítimos poseedores de vehículos, las placas metálicas, tarjetas de circulación, calcomanías u hologramas y demás signos de identificación que por la naturaleza de los vehículos y condiciones de prestación de los servicios se requieran, una vez que hayan cumplido con los requisitos que para tal efecto establecen las disposiciones aplicables;
 
-X. Expedir y entregar a los propietarios o legítimos poseedores de vehículos, las placas metálicas, tarjetas de circulación, calcomanías u hologramas y demás signos de identificación que por la naturaleza de los vehículos y condiciones de prestación de los servicios se requieran, una vez que hayan cumplido con los requisitos que para tal efecto establecen las disposiciones aplicables;
+X. Observar que se realicen verificaciones periódicas, de las condiciones físicas y electromecánica de los vehículos;
 
-XI. Observar que se realicen verificaciones periódicas, de las condiciones físicas y electromecánica de los vehículos;
-
-*ADICIONADA [N. DE E. REFORMADA], B.O. 30 DE NOVIEMBRE DE 2013*
+XI. Ordenar y regular el tránsito de vehículos y peatones, dictando las providencias necesarias para hacer fluida, ordenada y segura la circulación; y
 
 XII. Realizar campañas encaminadas a crear una cultura de respeto hacia las personas que utilizan la bicicleta y transitan por las ciclovías.
-
-*REFORMADA, B.O. 30 DE NOVIEMBRE DE 2013*
 
 XIII. Planear y ejecutar programas encaminados al fomento del uso de la bicicleta como medio de transporte y la recreación ciudadana y para extremar medidas de seguridad de las y los ciclistas se incluyen disposiciones reglamentarias y el señalamiento necesario en las vialidades;
 
 Las medidas de seguridad para las y los ciclistas deberán basarse en el derecho de utilizar la vía pública al igual que quienes utilizan otro tipo de vehículo y a que se les respete su espacio tal como si viajaran en un automotor y no deberán ser rebasados cuando no se den las condiciones de seguridad.
 
-*ADICIONADA, B.O. 30 DE NOVIEMBRE DE 2013*
-
 XIV. Cuidar que en las vialidades se realicen adecuaciones para la seguridad de las y los ciclistas;
-
-*ADICIONADA, B.O. 30 DE NOVIEMBRE DE 2013*
 
 XV. Las que esta Ley y las demás disposiciones legales le señalen.
 
@@ -194,63 +180,61 @@ XV. Las que esta Ley y las demás disposiciones legales le señalen.
 
 A los Delegados, Subdelegados de Gobierno y Policías de Tránsito Municipal les corresponde:
 
-I. De los Delegados y subdelegados:
+I.- De los Delegados y subdelegados:
 
-a). Vigilar el cumplimiento de la presente Ley y sus reglamentos;
+a).- Vigilar el cumplimiento de la presente Ley y sus reglamentos;
 
-b). Proporcionar a las personas que lo soliciten los informes inherentes al tránsito de vehículos terrestres en las vías públicas;
+b).- Proporcionar a las personas que lo soliciten los informes inherentes al transito de vehículos terrestres en las vías públicas;
 
-c). Remitir de manera mensual a la Dirección de Seguridad y Tránsito Municipal de que se trate, un informe detallado de las infracciones aplicadas, de los permisos de circulación expedidos, y de cualquier necesidad que se registre en materia de tránsito;
+c).- Remitir de manera mensual a la Dirección de Seguridad y Transito Municipal de que se trate, un informe detallado de las infracciones aplicadas, de los permisos de circulación expedidos, y de cualquier necesidad que se registre en materia de tránsito;
 
-d). Establecer la coordinación y acuerdos necesarios para que se cumpla con las disposiciones de la presente ley;
+d).- Establecer la coordinación y acuerdos necesarios para que se cumpla con las disposiciones de la presente ley.
 
-e). Las demás que estas y otras leyes aplicables le impongan.
+e).- Las demás que estas y otras leyes aplicables le impongan.
 
-II. De los Policías de Tránsito Municipal:
+II.- De los Policías de Transito Municipal:
 
-a). Vigilar el cumplimiento de la presente Ley y sus reglamentos, interviniendo en la prevención y conocimiento de las infracciones a los mismos;
+a).- Vigilar el cumplimiento de la presente Ley y sus reglamentos, interviniendo en la prevención y conocimiento de las infracciones a los mismos;
 
-b). Hacer constar las infracciones a la presente Ley y sus reglamentos, levantando las boletas correspondientes;
+b).- Hacer constar las infracciones a la presente Ley y sus reglamentos, levantando las boletas correspondientes;
 
-c). Dirigir el tránsito en las vías públicas;
+c).- Dirigir el tránsito en las vías públicas;
 
-d). Dar oportuna asistencia a las personas que resulten lesionadas en accidentes de tránsito;
+d).- Dar oportuna asistencia a las personas que resulten lesionadas en accidentes de tránsito;
 
-e). Proporcionar a las personas que lo soliciten toda clase de facilidades e informes inherentes al tránsito en las vías públicas;
+e).- Proporcionar a las personas que lo soliciten toda clase de facilidades e informes inherentes al tránsito en las vías públicas;
 
-f). Observar estricta disciplina y buen trato en el desempeño de sus funciones;
+f).- Observar estricta disciplina y buen trato en el desempeño de sus funciones;
 
-g). Las demás que le otorguen las autoridades estatales y municipales en el cumplimiento de las disposiciones jurídicas y administrativas aplicables.
+g).- Las demás que le otorguen las autoridades estatales y municipales en el cumplimiento de las disposiciones jurídicas y administrativas aplicables.
 
 ###### Artículo 17.
 
 Queda prohibido a las autoridades estatales o municipales en materia de tránsito:
 
-I. Actuar con prepotencia, dolo, venganza y bajo consigna de autoridades o mandos superiores en la configuración de una infracción no cometida o en el desempeño de su empleo, cargo o comisión;
+I.- Actuar con prepotencia, dolo, venganza y bajo consigna de autoridades o mandos superiores en la configuración de una infracción no cometida o en el desempeño de su empleo, cargo o comisión.
 
-II. Solicitar a los conductores supuestos infractores regalías en especie o en lo económico a cambio de no levantar una infracción o modificarla;
+II.- Solicitar a los conductores supuestos infractores regalías en especie o en lo económico a cambio de no levantar una infracción o modificarla.
 
-III. Modificar los partes informativos que hayan sido levantados bajo croquis en el lugar de los hechos y bajo la presencia de los testigos.
+III.- modificar los partes informativos que hayan sido levantados bajo croquis en el lugar de los hechos y bajo la presencia de los testigos.
 
-### Título TERCERO · DE LAS VÍAS PÚBLICAS
+### TÍTULO TERCERO · DE LAS VÍAS PÚBLICAS
 
-#### Capítulo ÚNICO · Capítulo ÚNICO
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 18.
 
 Para efectos de esta Ley se entenderán por vías públicas: las avenidas, calzadas, plazas, calles, parques, andadores, caminos, callejones de acceso y sus banquetas, así como los caminos vecinales, carreteras, brechas, desviaciones, veredas, senderos, los puentes que unan vías públicas y a las zonas de protección de ambos, destinados al tránsito de vehículos, peatones y semovientes.
 
-*ADICIONADO, B.O. 31 DE DICIEMBRE DE 2006*
-
-Para los efectos de este artículo, los accesos a las playas, denomínense caminos vecinales, brechas, desviaciones, veredas o senderos, en términos de lo ordenado por el Código Civil para el Estado Libre y Soberano de Baja California Sur, son servidumbres legales de paso.
+Para los efectos de este articulo, los accesos a las playas, denomínense caminos vecinales, brechas, desviaciones, veredas o senderos, en términos de lo ordenado por el Código Civil para el Estado Libre y Soberano de Baja California Sur, son servidumbres legales de paso.
 
 ###### Artículo 19.
 
 Para la realización en cualquier vía pública de mítines políticos, desfiles, manifestaciones, eventos deportivos, culturales o religiosos deberá darse aviso a las autoridades de tránsito, a mas tardar 36 horas antes de la celebración del mismo; a fin de que se tomen las medidas conducentes.
 
-### Título CUARTO · DE LA CLASIFICACIÓN Y EQUIPO DE VEHÍCULOS
+### TÍTULO CUARTO · DE LA CLASIFICACIÓN Y EQUIPO DE VEHÍCULOS
 
-#### Capítulo I · Clasificación de los Vehículos
+#### CAPÍTULO I · Clasificación de los Vehículos
 
 ###### Artículo 20.
 
@@ -258,17 +242,17 @@ Para los efectos de esta Ley los vehículos se clasifican:
 
 I. Por el servicio a que estén destinados:
 
-a) Particular.- Para uso privado de sus propietarios, así como del transporte de sus empleados o la carga de sus negocios, sin percibir ingresos derivados de este uso;
+a) Particular.- Para uso privado de sus propietarios, así como del transporte de sus empleados o la carga de sus negocios, sin percibir ingresos derivados de este uso.
 
-b) Público.- Para la prestación del servicio público de transporte de pasajeros y carga, mediante concesión otorgada en los términos de la ley respectiva;
+b) Público.- Para la prestación del servicio público de transporte de pasajeros y carga, mediante concesión otorgada en los términos de la ley respectiva.
 
-c) Oficiales.- Para uso de dependencias públicas federales, estatales o municipales;
+c) Oficiales.- Para uso de dependencias públicas federales, estatales o municipales.
 
-d) De Emergencia.- Destinados exclusivamente al servicio de bomberos, hospitales, unidades de asistencia médica, protección civil y de Policía Federal, Estatal y Municipal;
+d) De Emergencia.- Destinados exclusivamente al servicio de bomberos, hospitales, unidades de asistencia médica, protección civil y de Policía Federal, Estatal y Municipal.
 
-e) De demostración.- Los que acrediten lo dispuesto por el Artículo 28 de la presente Ley;
+e) De demostración.- Los que acrediten lo dispuesto por el Artículo 28 de la presente Ley.
 
-f) De servicios fúnebres.- Aquellos que prestan servicios funerarios;
+f) De servicios fúnebres.- Aquellos que prestan servicios funerarios.
 
 II. Por su peso:
 
@@ -296,7 +280,7 @@ b) Pesados con más de 3,500 Kilogramos:
 
 5\. Remolques y semiremolques.
 
-#### Capítulo II · Del equipamiento de los Vehículos
+#### CAPÍTULO II · Del equipamiento de los Vehículos
 
 ###### Artículo 21.
 
@@ -308,7 +292,7 @@ Los vehículos que circulen en la vía pública deberán contar con:
 
 I. Faros principales delanteros que emitan luz blanca en alta y baja intensidad;
 
-II. Lámparas posteriores que emitan luz roja claramente visible a una distancia mínima de 300 metros en el dispositivo de frenado y de 200 metros con las luces (sic) funcionamiento;
+II. Lámparas posteriores que emitan luz roja claramente visible a una distancia mínima de 300 metros en el dispositivo de frenado y de 200 metros con las luces funcionamiento;
 
 III. Lámparas direccionales en el frente y parte posterior con proyección de luces intermitentes;
 
@@ -318,13 +302,11 @@ V. Bocina;
 
 VI. Silenciador en el sistema de escape; y
 
-VII. Parabrisas y limpiaparabrisas.
+VII. Parabrisas y limpiaparabrisas;
 
 Los vehículos oficiales y de emergencia deberán ostentar, en lugar visible, leyendas que identifiquen la dependencia pública a que pertenezcan, en su caso número de control.
 
 Las bicicletas que circulen en la vía pública deberán contar con faro frontal de luz blanca y reflejante de luz en la parte posterior.
-
-*ADICIONADO, B.O. 30 DE NOVIEMBRE DE 2013*
 
 Los conductores de bicicleta deberán contar obligatoriamente con casco protector, vestir colores claros y calzado cerrado.
 
@@ -332,25 +314,17 @@ Los conductores de bicicleta deberán contar obligatoriamente con casco protecto
 
 El vidrio parabrisas frontal de los vehículos deberá permanecer libre de cualquier obstáculo que dificulte o impida la visibilidad hacia el exterior o interior de los mismos, por lo que se prohíbe su oscurecimiento a través de cualquier medio, con excepción de una franja de un máximo de 25 centímetros de ancho que podrá colocarse en la parte superior de vidrio parabrisas.
 
-*REFORMADO, B.O. 31 DE ENERO DE 2026*
-
-Quedan exceptuados los vehículos manejados o al servicio de personas que acrediten ante la autoridad enfermedades de la piel o padecimientos médicos, que sean afectados por la exposición del sol, para lo cual se les expedirá el respectivo distintivo para el vehículo y deberá constar en certificado médico de especialista.
-
-*ADICIONADO, B.O. 31 DE ENERO DE 2026*
+Quedan exceptuados los vehículos manejados o al servicio de personas que acrediten ante la autoridad enfermedades de la piel o padecimientos médicos, que sean afectados por la exposición al sol, para lo cual se les expedirá el respectivo distintivo para el vehículo y deberá constar en certificado médico de especialista.
 
 Los demás vidrios de vehículo podrán ser obscurecidos con películas de control solar de hasta el veinte por ciento de transmisión de luz visible hacia el interior. Se respetara el oscurecimiento que haya sido instalado por el fabricante del vehículo que cumpla con los anteriores parámetros.
 
-*ADICIONADO, B.O. 31 DE ENERO DE 2026*
-
 La graduación de la película de control solar podrá ser mayor de veinte por ciento de transmisión de luz visible hacia el interior, en vidrios laterales y vidrio trasero, cuando se requiera por razones médicas, debidamente acreditadas mediante certificado por especialista.
 
-*ADICIONADO, B.O. 31 DE ENERO DE 2026*
+Las autoridades que apliquen las presentes disposiciones, deberán utilizar los instrumentos autorizados y certificados para medir la graduación de la película solar instalada.
 
-Las autoridades que apliquen las presentes disposiciones, deberán utilizar los instrumentos autorizados y certificados para mediar la graduación de la película solar instalada.
+### TÍTULO QUINTO · DE LOS REQUISITOS ADMINISTRATIVOS PARA LA CIRCULACIÓN
 
-### Título QUINTO · DE LOS REQUISITOS ADMINISTRATIVOS PARA LA CIRCULACIÓN
-
-#### Capítulo I · De las placas, la tarjeta de circulación y los permisos provisionales
+#### CAPÍTULO I · De las placas, la tarjeta de circulación y los permisos provisionales
 
 ###### Artículo 24.
 
@@ -358,17 +332,15 @@ Corresponde a la Autoridad Municipal a través de la Oficina de Tránsito Munici
 
 ###### Artículo 25.
 
-*REFORMADO, B.O. 10 DE JULIO DE 2005*
-
-Las placas metálicas y tarjetas de circulación se clasifican atendiendo al tipo de servicio que preste el vehículo para que se expidan y contendrán los datos y características que establezca el Ayuntamiento respectivo, conforme a la fracción I del artículo 20 de esta Ley, debiendo contener únicamente el escudo oficial del gobierno del estado, quedando prohibido el uso de cualquier expresión que haga alusión o identifique a algún partido, asociación política o culto religioso.
+Las placas metálicas y tarjetas de circulación se clasifican atendiendo al tipo de servicio que preste el vehículo para el que se expidan y contendrán los datos y características que establezca el Ayuntamiento respectivo, conforme a la fracción I del artículo 20 de esta Ley, debiendo contener únicamente el escudo oficial del gobierno del estado, quedando prohibido el uso de cualquier expresión que haga alusión o identifique a algún partido, asociación política o culto religioso.
 
 ###### Artículo 26.
 
 La obtención de placas y tarjeta de circulación en los casos de vehículos nuevos o usados, deberá realizarse dentro de los quince días posteriores a su adquisición.
 
-La Autoridad Municipal correspondiente cuando las circunstancias lo justifiquen, podrá expedir por una sola ocasión a los propietarios o legítimo poseedor de los vehículos, permisos por tiempo determinado que no excederá de 30 días, para transitar sin placas o sin tarjeta de circulación y calcomanía de revalidación.
+La Autoridad Municipal correspondiente cuando las circunstancias lo justifiquen, podrá expedir por una sola ocasión a los propietarios o legitimo poseedor de los vehículos, permisos por tiempo determinado que no excederá de 30 días, para transitar sin placas o sin tarjeta de circulación y calcomanía de revalidación.
 
-Los vehículos de emergencia y oficiales, aún cuando ostenten los signos que los identifiquen plenamente como tales, están obligados a transitar al amparo de placas, debidamente autorizadas por la Oficina de Tránsito Municipal correspondiente.
+Los vehículos de emergencia y oficiales, aún cuando ostenten los signos que los identifiquen plenamente como tales, están obligados a transitar al amparo de placas, debidamente autorizadas por la Oficina de Transito Municipal correspondiente.
 
 Tratándose de vehículos de alquiler, deberá proporcionarse, además de lo señalado en el Artículo 27 de esta Ley, copia de la concesión correspondiente.
 
@@ -394,11 +366,9 @@ VII. Las demás que disponga esta Ley y sus Reglamentos.
 
 ###### Artículo 28.
 
-Cualquier extravío de las placas o tarjeta de circulación deberá notificarse a la autoridad que la expidió durante los 30 días siguientes, con el objeto de que se reponga, previo pago de los derechos por reposición que se paguen, sirviendo tal notificación para amparar la circulación del vehículo durante el trámite de la misma.
+Cualquier extravío de las placas o tarjeta de circulación deberá notificarse a la autoridad que la expidió durante los 30 días siguientes, con el objeto de que se reponga, previo pago de los derechos por reposición que se paguen, sirviendo tal notificación para amparar la circulación del vehículo durante el tramite de la misma.
 
-*REFORMADO [N. DE E. ADICIONADO], B.O. 10 DE JULIO DE 2005*
-
-Las placas metálicas que se expidan para la circulación de vehículos tendrán el carácter de PERMANENTES. Las leyes fiscales municipales respectivas determinarán la cuantía de los derechos por concepto de placas metálicas de circulación, expedición de licencias para conducir, certificaciones de revisión electromagnética, permisos para circular sin placas y establecimientos exclusivos y públicos.
+Las placas metálicas que se expidan para la circulación de vehículos tendrán el carácter de PERMANENTES. Las leyes fiscales municipales respectivas determinarán la cuantía de los derechos por concepto de placas metálicas de circulación, expedición de licencias para conducir, certificaciones de revisión electromecánica, permisos para circular sin placas y estacionamientos exclusivos y públicos.
 
 ###### Artículo 29.
 
@@ -410,7 +380,7 @@ La tarjeta de circulación es intransferible.
 
 Para el caso de enajenación de un vehículo por traspaso, venta, permuta, cesión, adjudicación o cualquier otro medio de traslación de la propiedad, deberá presentarse dentro de los quince días siguientes el correspondiente aviso de baja.
 
-El vehículo enajenado podrá utilizar las mismas placas previo acuerdo entre las partes y registro ante la Oficina de Tránsito Municipal que le corresponda; en caso contrario será responsable solidario en la reparación del daño, de conformidad a lo establecido por el Código Penal del Estado.
+El vehículo enajenado podrá utilizar las mismas placas previo acuerdo entre las partes y registro ante la Oficina de Transito Municipal que le corresponda; en caso contrario será responsable solidario en la reparación del daño, de conformidad a lo establecido por el Código Penal del Estado.
 
 ###### Artículo 31.
 
@@ -418,7 +388,7 @@ Para circular vehículos automotrices en general cualquiera que sea su denominac
 
 Las motocicletas requerirán solamente placas.
 
-#### Capítulo II · De las licencias y permisos
+#### CAPÍTULO II · De las licencias y permisos
 
 ###### Artículo 32.
 
@@ -426,9 +396,7 @@ Para conducir vehículos de motor en el Estado, las personas deberán portar la 
 
 ###### Artículo 33.
 
-*REFORMADO, B.O. 20 DE JULIO DE 2013*
-
-Los ayuntamientos del Estado a través de la (sic) sus direcciones de tránsito o dependencia encargada, llevará en todo tiempo un registro actualizado de las licencias que expida, el cual contendrá como mínimo el número de la misma, nombre del titular, fotografía, grupo sanguíneo, domicilio y municipio al que corresponda, el periodo de vigencia.
+Los ayuntamientos del Estado a través de la sus direcciones de transito o dependencia encargada, llevará en todo tiempo un registro actualizado de las licencias que expida, el cual contendrá como mínimo el número de la misma, nombre del titular, fotografía, grupo sanguíneo, domicilio y municipio al que corresponda, el periodo de vigencia.
 
 Si se trata de una persona mayor de 18 años, en los formatos que se requieren para solicitar la licencia de conducir, se incluirá la información referente al deseo del solicitante de ser donador de órganos y tejidos en caso de fallecimiento. De ser afirmativa esta voluntad el documento incluirá la leyenda: “donador altruista de órganos y tejidos”; si el formato es llenado por un menor de edad, tal referencia se dejará sin efecto.
 
@@ -436,25 +404,23 @@ Si se trata de una persona mayor de 18 años, en los formatos que se requieren p
 
 Las licencias para conducir que expidan los Ayuntamientos del Estado deberán contener las siguientes características:
 
-I. La leyenda "Estados Unidos Mexicanos";
+I. La leyenda “Estados Unidos Mexicanos”
 
-II. La leyenda "Estado de Baja California Sur";
+II. La leyenda “Estado de Baja California Sur”
 
-III. El nombre del Municipio que la expida;
+III. El nombre del Municipio que la expida.
 
-IV. El escudo nacional, del estado y del municipio que la expida;
-
-*REFORMADA, B.O. 20 DE JULIO DE 2013*
+IV. El escudo nacional, del estado y del municipio que la expida.
 
 V. La fotografía del conductor, su nombre, domicilio, tipo sanguíneo y la leyenda que indique la voluntad del titular de ser donador de órganos y tejidos de conformidad a lo establecido en el artículo anterior.
 
-VI. El número de folio o control de barras.
+VI. El numero de folio o control de barras.
 
 Los Ayuntamientos podrán convenir con el Gobernador del Estado, la posibilidad de que las licencias que expidan pudieran ser rubricadas por este, mediante el uso del facsímil correspondiente, pudiendo el ejecutivo estatal llevar un padrón de las licencias que bajo esta forma fueran expedidas.
 
 ###### Artículo 35.
 
-Para los efectos de este Capítulo, se expedirán las siguientes licencias:
+Para los efectos de este Capitulo, se expedirán las siguientes licencias:
 
 I. De Automovilista;
 
@@ -464,7 +430,7 @@ III. De motociclista.
 
 ###### Artículo 36.
 
-La licencia de automovilista, autoriza todo tipo de automóviles cuyo peso sea igual o inferior a los 3500 kilogramos, con excepción de taxis, servicio colectivo y vehículos escolares cuyo (sic) conductores requieran licencia de chofer.
+La licencia de automovilista, autoriza todo tipo de automóviles cuyo peso sea igual o inferior a los 3500 kilogramos, con excepción de taxis, servicio colectivo y vehículos escolares cuyo conductores requieran licencia de chofer.
 
 ###### Artículo 37.
 
@@ -526,7 +492,7 @@ Las licencias para conducir expedidas por las autoridades de otros Estados o de 
 
 Los policías de tránsito sólo podrán detener al conductor de un vehículo y solicitar le sean presentadas la licencia de conducir, tarjeta de circulación o placas, cuando el conductor del vehículo hubiere cometido una infracción a esta ley, o su reglamento, circule en evidente estado de ebriedad, o no porte visiblemente las placas, y los permisos correspondientes.
 
-#### Capítulo III · Suspensión y cancelación de licencias
+#### CAPÍTULO III · Suspensión y cancelación de licencias
 
 ###### Artículo 46.
 
@@ -546,9 +512,9 @@ a) Por haber sido el titular de la licencia, infraccionado en más de 5 ocasione
 
 b) Por habérsele recogido al encargado de conducir una unidad destinada al servicio público de transporte en más de tres ocasiones la licencia, en un periodo de un año; y
 
-c) Por haber infraccionado al encargado de conducir una unidad destinada al servicio público de transporte por conducir en estado de ebriedad;
+c) Por haber infraccionado al encargado de conducir una unidad destinada al servicio público de transporte por conducir en estado de ebriedad.
 
-d) Por abandonar un vehículo de motor o semoviente en una vía estatal o municipal, de modo que pueda causar daño;
+d) Por abandonar un vehículo de motor o semoviente en una vía estatal o municipal, de modo que pueda causar daño.
 
 III. Procede la cancelación:
 
@@ -572,9 +538,9 @@ La cancelación de licencias de operadores de servicio público de transporte de
 
 De no existir restricción judicial o administrativa alguna, los Ayuntamientos del Estado podrán cuando así se justifique, volver a expedir nueva licencia a la persona a quien se le haya suspendido.
 
-### Título SEXTO · DE LOS SEÑALAMIENTOS VIALES, ESTACIONAMIENTOS, CONDUCTORES, PEATONES Y PERSONAS CON DISCAPACIDAD
+### TÍTULO SEXTO · DE LOS SEÑALAMIENTOS VIALES, ESTACIONAMIENTOS, CONDUCTORES, PEATONES Y PERSONAS CON DISCAPACIDAD
 
-#### Capítulo I · De los señalamientos viales
+#### CAPÍTULO I · De los señalamientos viales
 
 ###### Artículo 51.
 
@@ -600,7 +566,7 @@ En los tramos donde existan escuelas, hospitales, templos, parques infantiles, l
 
 En las avenidas, en las vías de acceso rápido y calles primarias la velocidad de los vehículos no deberá exceder de 45 kilómetros por hora.
 
-#### Capítulo II · De los estacionamientos
+#### CAPÍTULO II · De los estacionamientos
 
 ###### Artículo 56.
 
@@ -612,43 +578,43 @@ El estacionamiento de vehículos en las vías públicas se permitirá en las zon
 
 ###### Artículo 58.
 
-Los Reglamentos de Tránsito Municipal, señalarán lugares específicos de la zona peatonal en los cruceros, estacionamientos para personas con discapacidad, de áreas de ascenso y descenso del transporte público, sitios de taxi; así como de áreas exclusivas.
+Los Reglamentos de Transito Municipal, señalarán lugares específicos de la zona peatonal en los cruceros, estacionamientos para personas con discapacidad, de áreas de ascenso y descenso del transporte público, sitios de taxi ; así como de áreas exclusivas.
 
 Los sitios de taxi, tendrán como máximo 20 metros lineales.
 
-#### Capítulo III · De los conductores y pasajeros
+#### CAPÍTULO III · De los conductores y pasajeros
 
 ###### Artículo 59.
 
 Queda prohibido a conductores y pasajeros de los vehículos:
 
-a) Queda prohibido a los conductores:
+a).- Queda prohibido a los conductores
 
-I. Ingerir bebidas embriagantes o manejar en estado de ebriedad;
+I.- Ingerir bebidas embriagantes o manejar en estado de ebriedad,
 
-II. Arrojar basura u objetos desde el interior del vehículo hacia el exterior;
+II.- Arrojar basura u objetos desde el interior del vehículo hacia el exterior;
 
-III. Transportar un número de personas superior al número de plazas o asientos cuya capacidad posea el vehículo;
+III.- Transportar un número de personas superior al número de plazas o asientos cuya capacidad posea el vehículo;
 
-IV. Cargar en sus piernas niños, mascotas u objetos al conducir;
+IV.- Cargar en sus piernas niños, mascotas u objetos al conducir;
 
-V. Los menores de 3 años viajen en el asiento delantero;
+V.- Los menores de 3 años viajen en el asiento delantero;
 
-VI. Operar o accionar teléfonos celulares o cualquier otro aparato mecánico o electrónico mientras los vehículos se encuentren en movimiento, con excepción de los conductores y pasajeros de vehículos de paso preferencial o emergencia;
+VI.- Operar o accionar teléfonos celulares o cualquier otro aparato mecánico o electrónico mientras los vehículos se encuentren en movimiento, con excepción de los conductores y pasajeros de vehículos de paso preferencial o emergencia;
 
-VII. Invadir la zona peatonal;
+VII.- Invadir la zona peatonal,
 
-VIII. Rebasar vehículos en transito por la derecha y;
+VIII.- Rebasar vehículos en transito por la derecha y,
 
-IX. Operar los radios, estéreos o cualquier otro aparato electrónico en un margen de volumen tal, que le impida escuchar los sonidos emitidos por los vehículos de paso preferencial o emergencia;
+IX.- Operar los radios, estéreos o cualquier otro aparato electrónico en un margen de volumen tal, que le impida escuchar los sonidos emitidos por los vehículos de paso preferencial o emergencia.
 
-X. Las demás que establezcan la presente Ley y sus Reglamentos;
+X.- Las demás que establezcan la presente Ley y sus Reglamentos.
 
-b). Queda prohibido a los pasajeros:
+b).- Queda prohibido a los pasajeros:
 
-I. Viajar en las salpicaderas, estribos o defensas de los vehículos;
+I.- Viajar en las salpicaderas, estribos o defensas de los vehículos;
 
-II. Arrojar basura u objetos desde el interior del vehículo hacia el exterior.
+II.- Arrojar basura u objetos desde el interior del vehículo hacia el exterior.
 
 ###### Artículo 60.
 
@@ -656,11 +622,11 @@ Son obligaciones de los conductores:
 
 I. Utilizar los cinturones de seguridad del vehículo. Esta disposición es extensiva también a los pasajeros del asiento delantero;
 
-II. Hacer o realizar el alto total de los vehículos en los cruceros o lugares en que la autoridad de tránsito haya establecido la correspondiente señal de alto o pare;
+II. Hacer o realizar el alto total de los vehículos en los cruceros o lugares en que la autoridad de transito haya establecido la correspondiente señal de alto o pare.
 
 III. Disminuir su velocidad o detenerse, dando preferencia peatonal en los casos que determinen los reglamentos aplicables;
 
-IV. Conducir dentro de los límites de velocidad establecidos en la presente Ley y sus reglamentos;
+IV. Conducir dentro de los limites de velocidad establecidos en la presente Ley y sus reglamentos;
 
 V. Obedecer las luces de los semáforos y todos los señalamientos viales existentes en las vías públicas;
 
@@ -676,13 +642,13 @@ X. Obedecer las señales manuales que en los términos de los reglamentos respec
 
 XI. Presentarse ante las autoridades de tránsito, cuando sea requerido;
 
-XII. Exhibir a los policías de tránsito, la documentación inherente a la conducción y tránsito de vehículos, cuando le sea solicitada en los términos del artículo 45 de esta ley;
+XII. Exhibir a los policías de tránsito, la documentación inherente a la conducción y tránsito de vehículos, cuando le sea solicitada en los términos del articulo 45 de esta ley;
 
 XIII. Utilizar casco protector, tanto el conductor como sus acompañantes, en el caso que los vehículos fuesen motocicletas o bicicletas; y
 
 XIV. Las demás que establezcan la presente Ley y sus reglamentos.
 
-#### Capítulo IV · De los peatones y personas con discapacidad
+#### CAPÍTULO IV · De los peatones y personas con discapacidad
 
 ###### Artículo 61.
 
@@ -706,7 +672,7 @@ V. Abstenerse de cruzar las calles, avenidas, calzadas y caminos por las esquina
 
 VI. No descender o ascender a la vía de rodamiento de vehículos;
 
-VII. No transitar diagonalmente por los cruceros, excepto cuando así se permita; No transitar diagonalmente por los cruceros, excepto cuando así se permita; (SIC) y
+VII. No transitar diagonalmente por los cruceros, excepto cuando así se permita; No transitar diagonalmente por los cruceros, excepto cuando así se permita; y
 
 VIII. Las demás que se deriven de esta Ley y el Reglamento Municipal aplicable.
 
@@ -722,9 +688,9 @@ I. El ascenso y descenso de escolares de los vehículos que utilicen para trasla
 
 II. Los policías deberán proteger mediante los dispositivos e indicaciones convenientes, el tránsito de los escolares en los horarios establecidos.
 
-### Título SÉPTIMO · DE LOS ACCIDENTES
+### TITULO SÉPTIMO · DE LOS ACCIDENTES
 
-#### Capítulo ÚNICO · Capítulo ÚNICO
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 65.
 
@@ -732,7 +698,7 @@ Se entiende por accidente de tránsito todo impacto de un vehículo contra otro 
 
 ###### Artículo 66.
 
-Se entiende por accidente de tránsito todo impacto de un vehículo contra otro vehículo u otro bien mueble, inmueble o semoviente, volcadura, atropellamiento de persona o salida de un vehículo en rodamiento de una o más personas.
+El conductor de cualquier vehículo implicado en un accidente con saldo de daños materiales o pérdidas humanas, debe inmediatamente dejar estacionado el vehículo en el lugar del accidente y permanecer en dicho sitio, colocando las señales de protección hasta que tome conocimiento de los hechos la autoridad competente.
 
 ###### Artículo 67.
 
@@ -742,9 +708,9 @@ Los conductores de los demás vehículos que pasen por el lugar del accidente, p
 
 ###### Artículo 68.
 
-Si a consecuencia de un accidente no resultaren muertos ni lesionados graves y solamente se causaren daños leves a la propiedad de los particulares, las partes podrán llegar a un convenio sin dar conocimiento a las autoridades de tránsito o con autorización de éstas, si tuvieren conocimiento del caso.
+Si a consecuencia de un accidente no resultaren muertos ni lesionados graves y solamente se causaren daños leves a la propiedad de los particulares, las partes podrán llegar a un convenio sin dar conocimiento a las autoridades de tránsito o con autorización de estas, si tuvieren conocimiento del caso.
 
-Los propietarios, o poseedores serán responsables solidarios y responderán de los daños y perjuicios causados en accidentes de tránsito, ocasionados por semovientes de su propiedad, en vías de jurisdicción estatal o municipal.
+Los propietarios, o poseedores serán responsables solidarios y responderán de los daños y perjuicios causados en accidentes de transito, ocasionados por semovientes de su propiedad, en vías de jurisdicción estatal o municipal.
 
 ###### Artículo 69.
 
@@ -760,9 +726,9 @@ III. La normatividad de los peatones, pasajeros y conductores en la vía públic
 
 IV. Cualquier otra disciplina auxiliar en el logro de los objetivos de las anteriores.
 
-### Título OCTAVO · DE LAS MEDIDAS PARA LA PROTECCIÓN DE LA ECOLOGÍA
+### TÍTULO OCTAVO · DE LAS MEDIDAS PARA LA PROTECCIÓN DE LA ECOLOGÍA
 
-#### Capítulo ÚNICO · Capítulo ÚNICO
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 70.
 
@@ -772,7 +738,7 @@ I. Todo vehículo de motor esté previsto permanentemente de un silenciador de e
 
 II. Se evite el uso de aparatos de sonido que produzcan ruidos excesivos; y
 
-III. El motor de los vehículos no emita humo contaminante que rebase los estándares establecidos para la emisión de contaminantes en vehículos automotores, por lo que deberá portarse la constancia de verificación en los términos del artículo precedente.
+III. El motor de los vehículos no emita humo contaminante que rebase los estándares establecidos para la emisión de contaminantes en vehículos automotores, por lo que deberá portarse la constancia de verificación en los términos del articulo precedente.
 
 ###### Artículo 71.
 
@@ -790,11 +756,11 @@ Es obligatorio para los propietarios o poseedores de vehículos, efectuar las re
 
 ###### Artículo 74.
 
-Exclusivamente los vehículos de emergencia autorizados, además del equipo y dispositivos obligatorios, deberán estar provistos de una sirena u otro dispositivo capaz de emitir señal visual y acústica, audible o visible a una distancia no menor a 300 metros; así como dar debido cumplimiento a lo dispuesto en las Normas Oficial (sic) Mexicanas expedidas en la materia.
+Exclusivamente los vehículos de emergencia autorizados, además del equipo y dispositivos obligatorios, deberán estar provistos de una sirena u otro dispositivo capaz de emitir señal visual y acústica, audible o visible a una distancia no menor a 300 metros; así como dar debido cumplimiento a lo dispuesto en las Normas Oficial Mexicanas expedidas en la materia.
 
-### Título NOVENO · SANCIONES ADMINISTRATIVAS
+### TÍTULO NOVENO · SANCIONES ADMINISTRATIVAS
 
-#### Capítulo ÚNICO · Capítulo ÚNICO
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 75.
 
@@ -848,9 +814,9 @@ Las multas impuestas como sanciones conforme a la presente Ley, podrán ser susc
 
 Las sanciones que le corresponda a la autoridad por el incumplimiento a la presente Ley y sus Reglamentos serán aplicadas conforme a lo dispuesto por la Ley de Responsabilidades de los Servidores Públicos del Estado y de los Municipios de Baja California Sur; Código Penal vigente y los reglamentos u ordenamientos aplicables, así como las disposiciones administrativas en materia de disciplina de las Direcciones u Oficinas de Tránsito Municipal y de sus delegaciones.
 
-### Título DÉCIMO · RECURSOS ADMINISTRATIVOS
+### TÍTULO DÉCIMO · RECURSOS ADMINISTRATIVOS
 
-#### Capítulo ÚNICO · Capítulo ÚNICO
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 84.
 
@@ -874,104 +840,128 @@ Para todo lo no previsto en este título, se aplicarán supletoriamente las disp
 
 ## TRANSITORIOS
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- La presente Ley entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
-La presente Ley entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+ARTÍCULO SEGUNDO.- Se abroga la Ley de Tránsito y Transporte del Estado de Baja California Sur, publicada en el Boletín Oficial del Gobierno del Estado número 26, de fecha 30 de noviembre de 1990 y se derogan todas las disposiciones que se opongan a la presente Ley.
 
-**Artículo SEGUNDO.**
+ARTÍCULO TERCERO.- Se abroga el Reglamento de Tránsito para el Estado de Baja California Sur, publicado en el Boletín Oficial del Gobierno del Estado número 48, de fecha 30 de diciembre de 1976.
 
-Se abroga la Ley de Tránsito y Transporte del Estado de Baja California Sur, publicada en el Boletín Oficial del Gobierno del Estado número 26, de fecha 30 de noviembre de 1990 y se derogan todas las disposiciones que se opongan a la presente Ley.
+ARTÍCULO CUARTO.- Los Ayuntamiento del Estado, deberán expedir el Reglamento de Transito Municipal respectivo, a mas tardar en 90 días contados a partir de la entrada en vigor de la presente Ley.
 
-**Artículo TERCERO.**
+ARTÍCULO QUINTO.- Las autoridades municipales deberán establecer la infraestructura vial y los dispositivos de control necesario en sus respectivas jurisdicciones a mas tardar dentro de los 90 días contados a partir de la entrada en vigor del Reglamento de Transito Municipal señalado en el Articulo Cuarto Transitorio de la presente Ley.
 
-Se abroga el Reglamento de Tránsito para el Estado de Baja California Sur, publicado en el Boletín Oficial del Gobierno del Estado número 48, de fecha 30 de diciembre de 1976.
+ARTÍCULO SEXTO.- Las autoridades municipales solicitarán a la Secretaría de Salud del Estado, dentro de los 30 días naturales contados a partir de la entrada en vigor de la presente Ley, se acredite a los médicos legistas adscritos a las Oficinas de Tránsito Municipal.
 
-**Artículo CUARTO.**
+DADO EN LA SALA DE SESIO NES DEL PODER LEGISLATIVO, EN LA PAZ, ESTADO DE BAJA CALIFORNIA SUR, 25 DE FEBRERO DEL AÑO 2005. PRESIDENTE.- DIP. ING. CLARA ROJAS CONTRERAS.- Rúbrica. SECRETARIO.- DIP. DR. SERGIO YGNACIO BOJORQUEZ BLANCO.- Rúbrica.
 
-Los Ayuntamiento del Estado, deberán expedir el Reglamento de Transito Municipal respectivo, a mas tardar en 90 días contados a partir de la entrada en vigor de la presente Ley.
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
-**Artículo QUINTO.**
+DECRETO No. 1543
 
-Las autoridades municipales deberán establecer la infraestructura vial y los dispositivos de control necesario en sus respectivas jurisdicciones a más tardar dentro de los 90 días contados a partir de la entrada en vigor del Reglamento de Tránsito Municipal señalado en el Artículo Cuarto Transitorio de la presente Ley.
+POR EL QUE SE REFORMAN LOS ARTÍCULOS 25 Y 28 DE LA LEY DE TRÁNSITO TERRESTRE DEL ESTADO Y MUNICIPIOS DE BAJA CALIFORNIA SUR.
 
-**Artículo SEXTO.**
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 10 de julio de 2005
 
-Las autoridades municipales solicitarán a la Secretaría de Salud del Estado, dentro de los 30 días naturales contados a partir de la entrada en vigor de la presente Ley, se acredite a los médicos legistas adscritos a las Oficinas de Tránsito Municipal.
+ARTÍCULO ÚNICO.- Se reforman los artículos 25 y 28 de la Ley de Tránsito Terrestre del Estado y Municipios de Baja California Sur, para quedar como sigue:
 
-DADO EN LA SALA DE SESIONES DEL PODER LEGISLATIVO, EN LA PAZ, ESTADO DE BAJA CALIFORNIA SUR, 25 DE FEBRERO DEL AÑO 2005.
+……….
 
-DIP. ING. CLARA ROJAS CONTRERAS
+**TRANSITORIOS**
 
-PRESIDENTE
+ARTÍCULO PRIMERO.- El presente decreto entrará en vigencia al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-DIP. DR. SERGIO YGNACIO BORJORQUEZ BLANCO
+ARTÍCULO SEGUNDO.- Los municipios del Estado a través de sus ayuntamientos, cuentan con un plazo de noventa días hábiles para llevar a cabo la dotación de las nuevas placas del parque vehicular que circular en su territorio.
 
-SECRETARIO
+ARTÍCULO TERCERO.- Los municipios del Estado a través de sus ayuntamientos deberán convenir con el Gobierno del Estado, la expedición de placas metálicas con características únicas para todos los vehículos clasificados en la fracción I del artículo 20 de esta ley, que circulen en el territorio estatal.
 
-EN CUMPLIMIENTO DE LO DISPUESTO POR LA FRACCIÓN II DEL ARTÍCULO 79, 81 Y 83 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE BAJA CALIFORNIA SUR, EN LA RESIDENCIA DEL PODER EJECUTIVO, A LOS DIECISIETE DÍAS DEL MES DE MARZO DEL AÑO DOS MIL CINCO.
+ARTÍCULO CUARTO.- Las placas para la circulación vehicular que fueron dotadas con anterioridad a esta reforma, estarán vigentes en tanto los ayuntamientos cumplen con lo dispuesto en el artículo 25 de la ley y en el transitorio segundo del presente Decreto.
 
-A T E N T A M E N T E
+DADO EN LA SALA DE SESIONES DEL PODER LEGISLATIVO A LOS 29 DÍAS DEL MES DE JUNIO DEL 2005. PRESIDENTE.- DIP. ROGELIO MARTÍNEZ SANTILLÁN.- Rúbrica. SECRETARIA.- DIP. JESÚS ARMIDA CASTRO GUZMÁN.- Rúbrica.
 
-SUFRAGIO EFECTIVO. NO REELECCIÓN
+DECRETO No. 1648
 
-EL SECRETARIO GENERAL DE GOBIERNO, ENCARGADO DEL DESPACHO DEL GOBERNADOR DEL ESTADO DE BAJA CALIFORNIA SUR
+POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DEL CÓDIGO CIVIL, LEY DE TRÁNSITO TERRESTRE Y LEY DE DESARROLLO URBANO, TODAS DEL ESTADO DE BAJA CALIFORNIA SUR.
 
-C. PROFR. VÍCTOR MANUEL LIZÁRRAGA PERAZA
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 31 de diciembre de 2006
 
-EL SUBSECRETARIO GENERAL DE GOBIERNO
+ARTÍCULO PRIMERO.- Se adiciona un segundo párrafo al artículo 1102, se reforma el artículo 1107 y se le adicionan un párrafo segundo y un párrafo tercero, al Código Civil para el Estado Libre y Soberano de Baja California Sur, para quedar como sigue:
 
-C. LIC. VÍCTOR DANIEL MADRIGAL BARBOSA
+……….
 
-N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.
+ARTÍCULO SEGUNDO.- Se adiciona un segundo párrafo al artículo 18 de la Ley de Tránsito Terrestre del Estado y Municipios de Baja California Sur, para quedar como sigue:
 
-B.O. 10 DE JULIO DE 2005.
+……….
 
-**Artículo PRIMERO.**
+ARTÍCULO TERCERO.- Se adiciona una fracción XXXIII al artículo 2, una fracción IX al artículo 3, un artículo 45 bis, una fracción IX al artículo 68, un artículo 83 bis, se reforma el artículo 5, se reforma el primer párrafo de la fracción XV del artículo 12 y el párrafo segundo del artículo 83, de la Ley de Desarrollo Urbano para el Estado de Baja California Sur, para quedar como sigue:
 
-El presente decreto entrará en vigencia al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
+……….
 
-**Artículo SEGUNDO.**
+**TRANSITORIO**
 
-Los municipios del Estado a través de sus ayuntamientos, cuentan con un plazo de noventa días hábiles para llevar a cabo la dotación de las nuevas placas del parque vehicular que circula en su territorio.
+ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
-**Artículo TERCERO.**
+Dado en el Salón de Sesiones del Poder Legislativo del Estado, en La Paz, Baja California Sur, a los 05 días del mes diciembre de 2006. PRESIDENTE.- DIP. ARMANDO NARANJO RIVERA.- Rúbrica. SECRETARIO.- DIP. ARTURO PEÑA VALLES.- Rúbrica.
 
-Los municipios del Estado a través de sus ayuntamientos deberán convenir con el Gobierno del Estado, la expedición de placas metálicas con características únicas para todos los vehículos clasificados en la fracción I del artículo 20 de esta ley, que circulen en el territorio estatal.
+DECRETO No. 2094
 
-**Artículo CUARTO.**
+POR EL QUE SE ADICIONA UN ARTÍCULO 186 BIS A LA LEY DE SALUD Y REFORMA LOS ARTÍCULOS 33 Y 34 FRACCIÓN V DE LA LEY DE TRÁNSITO TERRESTRE DEL ESTADO Y MUNICIPIOS, AMBAS DEL ESTADO DE BAJA CALIFORNIA SUR, PARA QUEDAR COMO SIGUE:
 
-Las placas para la circulación vehicular que fueron dotadas con anterioridad a esta reforma, estarán vigentes en tanto los ayuntamientos cumplen con lo dispuesto en el artículo 25 de la ley y en el transitorio segundo del presente Decreto.
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 20 de julio de 2013
 
-B.O. 31 DE DICIEMBRE DE 2006.
+ARTÍCULO PRIMERO.- Se adiciona un Artículo 186 Bis a la Ley de Salud para el Estado de Baja California Sur, para quedar como sigue:
 
-**Transitorio ÚNICO.**
+……….
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+ARTÍCULO SEGUNDO.- Se reforman los Artículos 33 y 34 fracción V de la Ley de Tránsito Terrestre del Estado y Municipios de Baja California Sur para quedar como sigue:
 
-B.O. 20 DE JULIO DE 2013.
+……….
 
-**Artículo PRIMERO.**
+**TRANSITORIOS**
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Estado de Baja California Sur.
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Estado de Baja California Sur.
 
-**Artículo SEGUNDO.**
+ARTÍCULO SEGUNDO.- Se derogan todas las disposiciones que se opongan al presente decreto.
 
-Se derogan todas las disposiciones que se opongan al presente decreto.
+DADO EN LA SALA DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS VEINTISIETE DÍAS DEL MES DE JUNIO DEL AÑO DOS MIL TRECE. PRESIDENTE.- DIP. JESÚS SALVADOR VERDUGO OJEDA.- Rúbrica. SECRETARIA.- DIP. SANDRA LUZ ELIZARRARAS CARDOSO.- Rúbrica.
 
-B.O. 30 DE NOVIEMBRE DE 2013.
+DECRETO No. 2114
 
-**Transitorio UNICO.**
+POR EL QUE SE ADICIONAN LAS FRACCIONES IV Y V Y SE RECORRE LA NUMERACIÓN DE LA ACTUAL FRACCIÓN IV, A LA VI, DEL ARTÍCULO 13; SE ADICIONA LA FRACCIÓN XII Y SE REFORMA LA ACTUAL FRACCIÓN XII RECORRIENDO SU NUMERACIÓN PARA QUEDAR COMO XIII Y SE ADICIONAN LAS FRACCIONES XIV Y XV AL ARTÍCULO 15; SE ADICIONA UN ÚLTIMO PÁRRAFO AL ARTÍCULO 22, TODAS DE LA LEY DE TRÁNSITO TERRESTRE DEL ESTADO Y MUNICIPIOS DE BAJA CALIFORNIA SUR.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 30 de noviembre de 2013
 
-B.O. 31 DE ENERO DE 2026.
+ARTÍCULO PRIMERO.- Se adicionan las fracciones IV y V; se recorre la numeración de la actual fracción IV, a la VI del artículo 13 de la Ley de Tránsito Terrestre del Estado y Municipios de Baja California Sur, para quedar como sigue:
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 3249 SE REFORMA AL PÁRRAFO SEGUNDO DEL ARTÍCULO 23 Y ADICIONA LOS PÁRRAFOS TERCERO, CUARTO Y QUINTO DEL ARTÍCULO 23 DE LA LEY DE TRÁNSITO TERRESTRE DEL ESTADO Y MUNICIPIOS DE BAJA CALIFORNIA SUR”.]*
+……….
 
-**Artículo PRIMERO.**
+ARTÍCULO SEGUNDO.- Se adiciona la fracción XII; y se reforma la actual fracción XII, recorriéndose su numeral al XIII; se adicionan las fracciones XIV y XV al artículo 15 de la Ley de Tránsito Terrestre del Estado y Municipios de Baja California Sur, para quedar como sigue:
 
-El presente Decreto entrara en vigor al día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+……….
 
-**Artículo SEGUNDO.**
+ARTÍCULO TERCERO.- Se adiciona un último párrafo al artículo 22 de la Ley de Tránsito Terrestre del Estado de Baja California Sur, para quedar como sigue:
 
-Se Derogan todas las disposiciones legales y reglamentarias que se opongan al presente Decreto.
+……….
+
+**TRANSITORIO**
+
+UNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO, DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS DOCE DÍAS DEL MES DE NOVIEMBRE DEL AÑO DOS MIL TRECE. PRESIDENTA.- DIP. ADELA GONZÁLEZ MORENO.- Rúbrica. SECRETARIO.- DIP. AXXEL GONZALO SOTELO ESPINOSA DE LOS MONTEROS.- Rúbrica.
+
+DECRETO No. 3249
+
+POR EL QUE SE REFORMA AL PÁRRAFO SEGUNDO DEL ARTÍCULO 23 Y ADICIONA LOS PÁRRAFOS TERCERO, CUARTO Y QUINTO DEL ARTÍCULO 23 DE LA LEY DE TRÁNSITO TERRESTRE DEL ESTADO Y MUNICIPIOS DE BAJA CALIFORNIA SUR.
+
+Publicado en el Boletín Oficial del Gobierno del Estado de Baja California Sur el 31 de enero de 2026
+
+Artículo Único.- Se reforma al párrafo segundo del artículo 23 y adiciona los párrafos tercero, cuarto y quinto del artículo 23 de la Ley de Tránsito Terrestre del Estado y Municipios de Baja California Sur, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+ARTICULO PRIMERO.- El Presente Decreto entrara en vigor al día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+
+ARTICULO SEGUNDO.- Se Derogan todas las disposiciones legales y reglamentarias que se opongan al presente Decreto.
+
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS 09 DÍAS DEL MES DE DICIEMBRE DEL AÑO 2025. PRESIDENTA.- DIP. MARÍA CRISTINA CONTRERAS REBOLLO.- Rúbrica. SECRETARIO.- DIP. SERGIO GULUARTE CESEÑA.- Rúbrica.

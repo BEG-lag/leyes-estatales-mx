@@ -7,16 +7,16 @@ jurisdiction: Estado de México
 published: '2026-10-01'
 last_reform: '2026-10-01'
 articles: 181
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=190219&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
+source: https://legislacion.edomex.gob.mx/sites/legislacion.edomex.gob.mx/files/files/pdf/ley/doc/leyvig233.docx
+publisher: Legislatura del Estado de México
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Ley de Transparencia y Acceso a la Información Pública del Estado de México y Municipios
 
-### Título PRIMERO · DISPOSICIONES GENERALES
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 
 #### Capítulo I · Disposiciones Preliminares
 
@@ -262,7 +262,7 @@ IV. Constituir y mantener actualizados sus sistemas de archivo y gestión docume
 
 V. Promover la generación, documentación y publicación de la información en formatos abiertos y accesibles;
 
-VI. Proteger y resguardar la información clasificada como reservada o confidencial como lo disponga (sic) las disposiciones jurídicas aplicables;
+VI. Proteger y resguardar la información clasificada como reservada o confidencial como lo disponga las disposiciones jurídicas aplicables;
 
 VII. Reportar a las Autoridades Garantes del Estado competentes sobre las acciones de implementación de las disposiciones jurídicas aplicables en la materia, en los términos que estos determinen;
 
@@ -298,7 +298,7 @@ Los sujetos obligados serán los responsables del cumplimiento de las obligacion
 
 Los fideicomisos y fondos públicos que no cuenten con estructura orgánica y, por lo tanto, no sean considerados una entidad paraestatal, así como de los mandatos públicos y demás contratos análogos, deberán cumplir con las obligaciones de esta Ley a través de la unidad administrativa responsable de coordinar su operación.
 
-### Título SEGUNDO · RESPONSABLES EN MATERIA DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN
+### TÍTULO SEGUNDO · RESPONSABLES EN MATERIA DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN
 
 #### Capítulo I · Del Subsistema de Transparencia y Acceso a la Información del Estado de México
 
@@ -338,7 +338,7 @@ VI. La persona titular del Órgano Interno de Control o equivalente del Institut
 
 VII. La persona titular del Órgano Interno de Control o equivalente del Tribunal Electoral del Estado de México;
 
-VIII. La persona titular del órgano interno de control o equivalente el (sic) Tribunal de Justicia Administrativa del Estado de México;
+VIII. La persona titular del órgano interno de control o equivalente el Tribunal de Justicia Administrativa del Estado de México;
 
 IX. La persona titular del Órgano Interno de Control o equivalente de la Universidad Autónoma del Estado de México, y
 
@@ -530,7 +530,7 @@ Las Unidades de Transparencia deben contar con las condiciones mínimas de opera
 
 Los sujetos obligados deberán capacitar al personal que integra las Unidades de Transparencia, de conformidad con los lineamientos que para dicho efecto emita el Sistema Nacional.
 
-### Título TERCERO · CULTURA DE TRANSPARENCIA Y APERTURA INSTITUCIONAL
+### TÍTULO TERCERO · CULTURA DE TRANSPARENCIA Y APERTURA INSTITUCIONAL
 
 #### Capítulo I · De la Promoción de la Transparencia y el Derecho de Acceso a la Información
 
@@ -624,7 +624,7 @@ III. Procurar mecanismos que fortalezcan la participación y la colaboración de
 
 Las dependencias y entidades de la Administración Pública Estatal, en coordinación con la Autoridad Garante Local, deberán realizar acciones en materia de datos abiertos y gobierno abierto conforme a los lineamientos que al efecto emita la Agencia Digital del Estado de México.
 
-### Título CUARTO · DE LAS OBLIGACIONES DE TRANSPARENCIA
+### TÍTULO CUARTO · DE LAS OBLIGACIONES DE TRANSPARENCIA
 
 #### Capítulo I · De las Obligaciones Generales
 
@@ -652,7 +652,7 @@ La publicación de la información deberá indicar el sujeto obligado encargado 
 
 Las Autoridades Garantes del Estado, de oficio o a petición de las personas particulares, verificarán el cumplimiento que los sujetos obligados den a las disposiciones previstas en esta Ley y demás disposiciones aplicables.
 
-Las denuncias presentadas por las personas particulares podrán realizarse en cualquier momento, de conformidad con el procedimiento señalado en la Ley General y en (sic) presente Ley.
+Las denuncias presentadas por las personas particulares podrán realizarse en cualquier momento, de conformidad con el procedimiento señalado en la Ley General y en presente Ley.
 
 ###### Artículo 56.
 
@@ -786,7 +786,7 @@ a) De licitaciones públicas o procedimientos de invitación restringida:
 
 2\) Los nombres de las personas participantes o invitadas;
 
-3\) El nombre (sic) la persona ganadora y las razones que lo justifican;
+3\) El nombre la persona ganadora y las razones que lo justifican;
 
 4\) El área solicitante y la responsable de su ejecución;
 
@@ -1000,7 +1000,7 @@ IV. El Diario de Debates;
 
 V. Las versiones estenográficas;
 
-VI. El registro de la asistencia de cada una de sus sesiones del Pleno, de la Diputación Permanente,-y (sic) de las Comisiones y Comités;
+VI. El registro de la asistencia de cada una de sus sesiones del Pleno, de la Diputación Permanente, y de las Comisiones y Comités;
 
 VII. Las iniciativas de leyes, decretos, acuerdos, puntos de acuerdo y minutas, la fecha en que se recibió, las Comisiones a las que se turnaron, y los dictámenes que, en su caso, recaigan sobre las mismas;
 
@@ -1282,7 +1282,9 @@ II. Revisar el listado que remitió el sujeto obligado con base en las funciones
 
 III. Determinar el catálogo de información que el sujeto obligado deberá publicar como obligación de transparencia.
 
-#### Capítulo IV · De las Obligaciones Específicas de las Personas Físicas o Jurídicas Colectivas que reciben y ejercen recursos públicos o realicen actos de autoridad
+#### Capítulo IV · De las Obligaciones Específicas de las Personas Físicas o Jurídicas Colectivas
+
+que reciben y ejercen recursos públicos o realicen actos de autoridad
 
 ###### Artículo 74.
 
@@ -1458,7 +1460,7 @@ Cuando las Autoridades Garantes del Estado consideren que exista un incumplimien
 
 En caso de que las Autoridades Garantes del Estado consideren que subsiste el incumplimiento total o parcial de la resolución, en un plazo no mayor a cinco días posteriores al aviso de incumplimiento al superior jerárquico de la persona servidora pública responsable del mismo, se emitirá un acuerdo de incumplimiento y en su caso, se impondrán las medidas de apremio o determinaciones que resulten procedentes.
 
-### Título QUINTO · DE LA INFORMACIÓN CLASIFICADA
+### TÍTULO QUINTO · DE LA INFORMACIÓN CLASIFICADA
 
 #### Capítulo I · De las Disposiciones Generales de la Clasificación y Desclasificación de la Información
 
@@ -1650,7 +1652,7 @@ Los sujetos obligados deberán procurar que los sistemas o medios empleados para
 
 En las versiones públicas no podrá omitirse la información que constituya obligaciones de transparencia previstas en la presente Ley.
 
-### Título SEXTO · PROCEDIMIENTOS DE ACCESO A LA INFORMACIÓN PÚBLICA
+### TÍTULO SEXTO · PROCEDIMIENTOS DE ACCESO A LA INFORMACIÓN PÚBLICA
 
 #### Capítulo I · Del Procedimiento de Acceso a la Información Pública
 
@@ -1758,7 +1760,7 @@ Transcurridos dichos plazos, los sujetos obligados darán por concluida la solic
 
 ###### Artículo 133.
 
-Cuando las unidades de transparencia determinen la notoria incompetencia por parte de los sujetos obligados, dentro del ámbito de aplicación, para atender la solicitud de acceso a la información, deberán comunicarlo (sic) la persona solicitante, dentro de los tres días hábiles posteriores a la recepción de la solicitud y, en caso de poderlo determinar, señalar a la persona solicitante, el o los sujetos obligados competentes.
+Cuando las unidades de transparencia determinen la notoria incompetencia por parte de los sujetos obligados, dentro del ámbito de aplicación, para atender la solicitud de acceso a la información, deberán comunicarlo la persona solicitante, dentro de los tres días hábiles posteriores a la recepción de la solicitud y, en caso de poderlo determinar, señalar a la persona solicitante, el o los sujetos obligados competentes.
 
 Si los sujetos obligados son competentes para atender parcialmente la solicitud de acceso a la información, deberá dar respuesta respecto de dicha parte.
 
@@ -1820,7 +1822,7 @@ Los sujetos obligados a los que no les sea aplicable el Código Financiero del E
 
 La información deberá ser entregada sin costo, cuando implique la entrega de no más de veinte hojas simples. Las unidades de transparencia podrán exceptuar el pago de reproducción y envío atendiendo a las circunstancias socioeconómicas de la persona solicitante.
 
-### Título SÉPTIMO · DE LOS PROCEDIMIENTOS DE IMPUGNACIÓN
+### TÍTULO SÉPTIMO · DE LOS PROCEDIMIENTOS DE IMPUGNACIÓN
 
 #### Capítulo I · Del Recurso de Revisión
 
@@ -2046,7 +2048,7 @@ II. Notificará al superior jerárquico del responsable de dar cumplimiento, par
 
 III. Determinará las medidas de apremio o sanciones, según corresponda, que deberán imponerse o las acciones procedentes que deberán aplicarse, de conformidad con lo señalado en el siguiente Título.
 
-### Título OCTAVO · DE LAS MEDIDAS DE APREMIO Y SANCIONES
+### TÍTULO OCTAVO · DE LAS MEDIDAS DE APREMIO Y SANCIONES
 
 #### Capítulo I · De las Medidas de Apremio
 
@@ -2132,7 +2134,7 @@ X. Realizar actos para intimidar a las personas solicitantes de información o i
 
 XI. Denegar intencionalmente información que no se encuentre clasificada como reservada o confidencial;
 
-XII. Clasificar como reservada, con dolo o negligencia, la información sin que se cumplan las características señaladas en la presente Ley. La sanción procederá cuando exista una resolución previa (sic) las Autoridades Garantes del Estado, que haya quedado firme;
+XII. Clasificar como reservada, con dolo o negligencia, la información sin que se cumplan las características señaladas en la presente Ley. La sanción procederá cuando exista una resolución previa las Autoridades Garantes del Estado, que haya quedado firme;
 
 XIII. No desclasificar la información como reservada cuando los motivos que le dieron origen ya no existan o haya fenecido el plazo, cuando las Autoridades Garantes del Estado determinen que existe una causa de interés público que persiste o no se solicite la prórroga al Comité de Transparencia;
 
@@ -2222,29 +2224,17 @@ Las personas físicas o jurídicas colectivas que reciban y ejerzan recursos pú
 
 ## TRANSITORIOS
 
-**Transitorio PRIMERO.**
+PRIMERO. Publíquese el presente Decreto en el Periódico Oficial “Gaceta del Gobierno”.
 
-Publíquese el presente Decreto en el Periódico Oficial “Gaceta del Gobierno”.
+SEGUNDO. El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial "Gaceta del Gobierno".
 
-**Transitorio SEGUNDO.**
+TERCERO. Se abrogan la Ley de Transparencia y Acceso a la Información Pública del Estado de México y Municipios y la Ley de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de México y Municipios, publicadas en el Periódico Oficial “Gaceta del Gobierno” el 4 de mayo de 2016 y el 30 de mayo de 2017, respectivamente.
 
-El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial "Gaceta del Gobierno".
+CUARTO. Las referencias, menciones, atribuciones o funciones contenidas en leyes, reglamentos y, en general, en cualquier disposición normativa, respecto al Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de México y Municipios se entenderán hechas o conferidas a los entes públicos que adquieren tales atribuciones o funciones, según corresponda.
 
-**Transitorio TERCERO.**
+QUINTO. Los derechos laborales de las personas servidoras públicas del Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de México y Municipios, serán respetados, en términos de la legislación aplicable.
 
-Se abrogan la Ley de Transparencia y Acceso a la Información Pública del Estado de México y Municipios y la Ley de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de México y Municipios, publicadas en el Periódico Oficial “Gaceta del Gobierno” el 4 de mayo de 2016 y el 30 de mayo de 2017, respectivamente.
-
-**Transitorio CUARTO.**
-
-Las referencias, menciones, atribuciones o funciones contenidas en leyes, reglamentos y, en general, en cualquier disposición normativa, respecto al Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de México y Municipios se entenderán hechas o conferidas a los entes públicos que adquieren tales atribuciones o funciones, según corresponda.
-
-**Transitorio QUINTO.**
-
-Los derechos laborales de las personas servidoras públicas del Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de México y Municipios, serán respetados, en términos de la legislación aplicable.
-
-**Transitorio SEXTO.**
-
-De conformidad con el Artículo Cuarto Transitorio del Decreto 198 por el que se reforman y derogan diversas disposiciones de la Constitución Política del Estado Libre y Soberano de México, publicado en el Periódico Oficial “Gaceta del Gobierno” el 4 de noviembre de 2025, a la entrada en vigor del presente Decreto se extinguirá el órgano constitucional autónomo denominado Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de México y Municipios; para el cumplimiento de lo anterior, la Secretaría de Finanzas de conformidad con lo establecido en las disposiciones jurídicas aplicables, en un plazo no mayor a 5 días hábiles, contados a partir de la entrada en vigor del presente Decreto, nombrará a una persona representante legal, responsable del proceso de liquidación del referido Instituto, quien tendrá las más amplias facultades para actos de administración, dominio, pleitos y cobranzas, así como para suscribir u otorgar títulos de crédito, incluyendo aquellas que, en cualquier materia, requieran poder o cláusula especial, en términos de las disposiciones jurídicas aplicables, y para realizar cualquier acción que coadyuve al eficiente proceso de liquidación.
+SEXTO. De conformidad con el Artículo Cuarto Transitorio del Decreto 198 por el que se reforman y derogan diversas disposiciones de la Constitución Política del Estado Libre y Soberano de México, publicado en el Periódico Oficial “Gaceta del Gobierno” el 4 de noviembre de 2025, a la entrada en vigor del presente Decreto se extinguirá el órgano constitucional autónomo denominado Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de México y Municipios; para el cumplimiento de lo anterior, la Secretaría de Finanzas de conformidad con lo establecido en las disposiciones jurídicas aplicables, en un plazo no mayor a 5 días hábiles, contados a partir de la entrada en vigor del presente Decreto, nombrará a una persona representante legal, responsable del proceso de liquidación del referido Instituto, quien tendrá las más amplias facultades para actos de administración, dominio, pleitos y cobranzas, así como para suscribir u otorgar títulos de crédito, incluyendo aquellas que, en cualquier materia, requieran poder o cláusula especial, en términos de las disposiciones jurídicas aplicables, y para realizar cualquier acción que coadyuve al eficiente proceso de liquidación.
 
 El órgano constitucional autónomo denominado Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de México y Municipios conservará su personalidad jurídica, exclusivamente para efectos del proceso de liquidación y de las acciones previstas en los presentes artículos transitorios.
 
@@ -2256,63 +2246,41 @@ El Instituto de Transparencia, Acceso a la Información Pública y Protección d
 
 Las personas que se desempeñaron como servidoras públicas en el Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de México y Municipios, están obligadas a presentar la declaración patrimonial y de intereses de conclusión del encargo, conforme a las disposiciones legales aplicables y a través del Sistema de Situación Patrimonial (SITPAT), dentro de los sesenta días naturales siguientes contados a partir de la publicación del presente decreto. Las personas que dentro de los diez días previos a la entrada en vigor del presente Decreto se hayan desempeñado como personas servidoras públicas del Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de México y Municipios, incluyendo a las personas Comisionadas, deben presentar acta administrativa de entrega-recepción institucional e individual, según corresponda, a la persona servidora pública que la Secretaría de la Contraloría designe y conforme a la normativa aplicable, en los formatos de la referida dependencia o en los medios que ésta determine, en el entendido que la entrega que se realice no implica liberación alguna de responsabilidades que pudieran llegarse a determinar por la autoridad competente con posterioridad.
 
-**Transitorio SÉPTIMO.**
-
-Los recursos materiales y financieros, incluidos los bienes inmuebles, con que cuente el Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de México y Municipios a la entrada en vigor del presente Decreto, serán transferidos a la Secretaría de la Contraloría, dentro de los veinte días hábiles siguientes a la entrada en vigor del presente Decreto.
+SÉPTIMO. Los recursos materiales y financieros, incluidos los bienes inmuebles, con que cuente el Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de México y Municipios a la entrada en vigor del presente Decreto, serán transferidos a la Secretaría de la Contraloría, dentro de los veinte días hábiles siguientes a la entrada en vigor del presente Decreto.
 
 Asimismo, el Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de México y Municipios deberá entregar a la citada dependencia la información y formatos necesarios para integrar la Cuenta Pública y demás informes correspondientes al periodo aplicable, de conformidad con las disposiciones jurídicas aplicables, dentro de los diez días hábiles siguientes a la entrada en vigor del presente Decreto.
 
 La Secretaría de Finanzas, exclusivamente para efectos de la implementación del presente Decreto, podrá autorizar las adecuaciones, ampliaciones y traspasos presupuestarios estrictamente necesarios para la integración y funcionamiento del órgano desconcentrado denominado Transparencia Mexiquense, de las funciones que se transfieren, y para la protección de los derechos laborales del personal del Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de México y Municipios únicamente informando en todo caso a la Legislatura Local, incluidos en los traspasos que rebasen el 3% del presupuesto total autorizado anual a las instancias correspondientes.
 
-**Transitorio OCTAVO.**
-
-Los registros, padrones y sistemas, internos y externos con los que cuenta el Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de México y Municipios, así como los sistemas informáticos utilizados por dicho Instituto, incluso los que ya no se utilicen pero contengan registros históricos, incluida su documentación y titularidad, serán transferidos a la Secretaría de la Contraloría dentro de los quince días hábiles siguientes a la entrada en vigor del presente Decreto.
+OCTAVO. Los registros, padrones y sistemas, internos y externos con los que cuenta el Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de México y Municipios, así como los sistemas informáticos utilizados por dicho Instituto, incluso los que ya no se utilicen pero contengan registros históricos, incluida su documentación y titularidad, serán transferidos a la Secretaría de la Contraloría dentro de los quince días hábiles siguientes a la entrada en vigor del presente Decreto.
 
 La transferencia de los registros, padrones, sistemas y bases de datos deberá realizarse observando las medidas de seguridad administrativas, físicas y técnicas previstas en la Ley General de Protección de Datos Personales en Posesión de Sujetos Obligados y en la legislación estatal aplicable, a fin de garantizar su integridad, disponibilidad y confidencialidad.
 
-**Transitorio NOVENO.**
-
-Los procedimientos iniciados con anterioridad a la entrada en vigor de este Decreto ante el Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de México y Municipios, en materia de acceso a la información pública y datos personales, se sustanciarán ante Transparencia Mexiquense conforme a las disposiciones aplicables vigentes al momento de su inicio.
+NOVENO. Los procedimientos iniciados con anterioridad a la entrada en vigor de este Decreto ante el Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de México y Municipios, en materia de acceso a la información pública y datos personales, se sustanciarán ante Transparencia Mexiquense conforme a las disposiciones aplicables vigentes al momento de su inicio.
 
 La defensa legal ante autoridades administrativas, jurisdiccionales y judiciales de los actos administrativos y jurídicos emitidos por el Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de México y Municipios, en materia de acceso a la información pública, se llevará a cabo por Transparencia Mexiquense.
 
 Transparencia Mexiquense podrá remitir a la Autoridad garante competente aquellos asuntos que se mencionan en los párrafos anteriores que le corresponda conforme al ámbito de sus atribuciones para su atención.
 
-**Transitorio DÉCIMO.**
+DÉCIMO. La persona titular del Poder Ejecutivo del Estado deberá expedir las adecuaciones correspondientes a los reglamentos y demás disposiciones aplicables, incluida la emisión del Reglamento Interior de Transparencia Mexiquense, dentro de los ciento ochenta días naturales siguientes a la entrada en vigor del presente Decreto, a fin de armonizarlos a lo previsto en el mismo.
 
-La persona titular del Poder Ejecutivo del Estado deberá expedir las adecuaciones correspondientes a los reglamentos y demás disposiciones aplicables, incluida la emisión del Reglamento Interior de Transparencia Mexiquense, dentro de los ciento ochenta días naturales siguientes a la entrada en vigor del presente Decreto, a fin de armonizarlos a lo previsto en el mismo.
-
-**Transitorio DÉCIMO PRIMERO.**
-
-Los expedientes y archivos que a la entrada en vigor del presente Decreto estén a cargo del Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de México y Municipios para el ejercicio de sus facultades sustantivas, competencias o funciones, de conformidad con la Ley de Archivos y Administración de Documentos del Estado de México y Municipios y demás disposiciones jurídicas aplicables, serán transferidos a la Secretaría de la Contraloría dentro de los veinte días hábiles siguientes a la entrada en vigor del presente Decreto.
+DÉCIMO PRIMERO. Los expedientes y archivos que a la entrada en vigor del presente Decreto estén a cargo del Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de México y Municipios para el ejercicio de sus facultades sustantivas, competencias o funciones, de conformidad con la Ley de Archivos y Administración de Documentos del Estado de México y Municipios y demás disposiciones jurídicas aplicables, serán transferidos a la Secretaría de la Contraloría dentro de los veinte días hábiles siguientes a la entrada en vigor del presente Decreto.
 
 La Secretaría de la Contraloría, dentro de los treinta días naturales siguientes contados a partir de que se reciban los expedientes y archivos que se mencionan en el párrafo anterior, podrá transferirlos a la autoridad correspondiente.
 
-**Transitorio DÉCIMO SEGUNDO.**
+DÉCIMO SEGUNDO. El Órgano Interno de Control del Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de México y Municipios queda extinto y sus asuntos y procedimientos que a la entrada en vigor del presente Decreto estén a su cargo, así como los expedientes y archivos, serán transferidos al Órgano Interno de Control de la Secretaría de la Contraloría dentro de los veinte días hábiles siguientes a su entrada en vigor, y serán tramitados y resueltos por dicho órgano conforme a las disposiciones jurídicas vigentes al momento de su inicio.
 
-El Órgano Interno de Control del Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de México y Municipios queda extinto y sus asuntos y procedimientos que a la entrada en vigor del presente Decreto estén a su cargo, así como los expedientes y archivos, serán transferidos al Órgano Interno de Control de la Secretaría de la Contraloría dentro de los veinte días hábiles siguientes a su entrada en vigor, y serán tramitados y resueltos por dicho órgano conforme a las disposiciones jurídicas vigentes al momento de su inicio.
+DÉCIMO TERCERO. El Subsistema de Transparencia y Acceso a la Información del Estado de México deberá instalarse a más tardar en ciento veinte días naturales, a partir de la entrada en vigor del presente Decreto, previa convocatoria que al efecto emita la Secretaría de la Contraloría.
 
-**Transitorio DÉCIMO TERCERO.**
-
-El Subsistema de Transparencia y Acceso a la Información del Estado de México deberá instalarse a más tardar en ciento veinte días naturales, a partir de la entrada en vigor del presente Decreto, previa convocatoria que al efecto emita la Secretaría de la Contraloría.
-
-**Transitorio DÉCIMO CUARTO.**
-
-Los Poderes Legislativo y Judicial; y los órganos constitucionales autónomos del Estado de México en un plazo máximo de treinta días naturales contados a partir de la entrada en vigor del presente Decreto deberán realizar las adecuaciones necesarias a su normativa interna para dar cumplimiento a lo dispuesto en este instrumento.
+DÉCIMO CUARTO. Los Poderes Legislativo y Judicial; y los órganos constitucionales autónomos del Estado de México en un plazo máximo de treinta días naturales contados a partir de la entrada en vigor del presente Decreto deberán realizar las adecuaciones necesarias a su normativa interna para dar cumplimiento a lo dispuesto en este instrumento.
 
 Para efectos de lo previsto en este Transitorio y el Transitorio Noveno, se suspenden por un plazo de hasta noventa días naturales contados a partir de la entrada en vigor de este Decreto todos y cada uno de los trámites, procedimientos y demás medios de impugnación, establecidos en este instrumento y demás normativa aplicable, con excepción de la recepción y atención de las solicitudes de información que se tramitan a través de la Plataforma Nacional de Transparencia por las autoridades que se mencionan en el párrafo anterior y de Transparencia Mexiquense.
 
-**Transitorio DÉCIMO QUINTO.**
+DÉCIMO QUINTO. La Secretaría de la Contraloría emitirá los lineamientos a los que hace referencia el artículo 1.49 del Código Administrativo del Estado de México atendiendo al principio de progresividad sobre los lineamientos vigentes y a las disposiciones del presente Decreto en un plazo no mayor a 60 días hábiles a partir de la entrada en vigor del presente Decreto.
 
-La Secretaría de la Contraloría emitirá los lineamientos a los que hace referencia el artículo 1.49 del Código Administrativo del Estado de México atendiendo al principio de progresividad sobre los lineamientos vigentes y a las disposiciones del presente Decreto en un plazo no mayor a 60 días hábiles a partir de la entrada en vigor del presente Decreto.
+DÉCIMO SEXTO. La Secretaría de la Contraloría instalará el Comité de Registro de Testigos Sociales con base en los lineamientos correspondientes en un plazo no mayor a 90 días hábiles a partir de la entrada en vigor del presente Decreto, mientras tanto el actual Comité de Registro de Testigos Sociales mantendrá su función la que concluye con la instalación del nuevo Comité.
 
-**Transitorio DÉCIMO SEXTO.**
-
-La Secretaría de la Contraloría instalará el Comité de Registro de Testigos Sociales con base en los lineamientos correspondientes en un plazo no mayor a 90 días hábiles a partir de la entrada en vigor del presente Decreto, mientras tanto el actual Comité de Registro de Testigos Sociales mantendrá su función la que concluye con la instalación del nuevo Comité.
-
-**Transitorio DÉCIMO SÉPTIMO.**
-
-Las secretarías de Finanzas y de la Contraloría, la Consejería Jurídica y la Oficialía Mayor, en el ámbito de sus respectivas competencias, intervendrán en los procedimientos objeto del presente Decreto y proveerán lo necesario para el cumplimiento del mismo en términos de las disposiciones jurídicas aplicables.
+DÉCIMO SÉPTIMO. Las secretarías de Finanzas y de la Contraloría, la Consejería Jurídica y la Oficialía Mayor, en el ámbito de sus respectivas competencias, intervendrán en los procedimientos objeto del presente Decreto y proveerán lo necesario para el cumplimiento del mismo en términos de las disposiciones jurídicas aplicables.
 
 Lo tendrá entendido la Gobernadora del Estado, haciendo que se publique y se cumpla.
 
@@ -2321,3 +2289,11 @@ Dado en el Palacio del Poder Legislativo, en la ciudad de Toluca de Lerdo, Capit
 Por tanto, mando se publique, circule, observe y se le dé el debido cumplimiento.
 
 Toluca de Lerdo, México, a 27 de agosto de 2026.- La Gobernadora Constitucional del Estado de México, Mtra. Delfina Gómez Álvarez.- Rúbrica.- El Secretario General de Gobierno, Horacio Duarte Olivares.- Rúbrica.
+
+APROBACIÓN: 20 de agosto de 2026.
+
+PROMULGACIÓN: 27 de agosto de 2026.
+
+PUBLICACIÓN: 01 de octubre de 2026.
+
+VIGENCIA: El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial "Gaceta del Gobierno".

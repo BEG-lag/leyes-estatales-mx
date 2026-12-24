@@ -13,7 +13,7 @@
 | [Código de Organización del Poder Judicial del Estado de Chiapas](chiapas_codigo_de_organizacion_del_poder_judicial_del_estado_de_chiapas.md) | 2026-07-28 | 253 | Coincide |
 | [Código de Procedimientos Civiles](chiapas_codigo_de_procedimientos_civiles.md) | 2019-01-23 | 1,031 | Coincide |
 | [Código de Procedimientos Penales para el Estado de Chiapas, del 09 de Febrero de 2012](chiapas_codigo_de_procedimientos_penales_para_el_estado_de_chiapas_del_09_de_febrero_de_2012.md) | 2014-12-24 | 568 | Coincide · con aviso |
-| [Código Fiscal del Estado de Chiapas](chiapas_codigo_fiscal.md) | 2025-12-10 | 555 | Coincide |
+| [Código Fiscal del Estado de Chiapas](chiapas_codigo_fiscal.md) | 2026-12-16 | 555 | Coincide · con aviso |
 | [Código Fiscal Municipal](chiapas_codigo_fiscal_municipal.md) | 2010-05-26 | 133 | Coincide |
 | [Código Penal para el Estado de Chiapas](chiapas_codigo_penal.md) | 2026-10-28 | 567 | Coincide |
 | [Ley Ambiental para el Estado de Chiapas](chiapas_ley_ambiental_para_el_estado_de_chiapas.md) | 2025-08-06 | 283 | Coincide |

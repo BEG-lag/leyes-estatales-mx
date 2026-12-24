@@ -7,32 +7,32 @@ jurisdiction: Campeche
 published: '2012-07-20'
 last_reform: '2026-10-14'
 articles: 452
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=88922&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-10'
+source: https://legislacion.congresocam.gob.mx/~documents/anticorrupcion/codigo-penal-del-estado-de-campeche/?layout=file
+publisher: H. Congreso del Estado de Campeche
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Código Penal del Estado de Campeche
 
-## Libro PRIMERO · PARTE GENERAL DE LA APLICACIÓN DE LA LEY PENAL
+## LIBRO PRIMERO · PARTE GENERAL DE LA APLICACIÓN DE LA LEY PENAL
 
-### Título PRIMERO · DE LOS DERECHOS HUMANOS EN MATERIA PENAL
+### TÍTULO PRIMERO · DE LOS DERECHOS HUMANOS EN MATERIA PENAL
 
-#### Capítulo ÚNICO · PRINCIPIOS GENERALES
+#### CAPÍTULO ÚNICO · PRINCIPIOS GENERALES
 
 ###### Artículo 1.
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
-
 Este Código se aplicará en estricto apego a los Derechos Humanos consagrados en la Constitución Política de los Estados Unidos Mexicanos, en la Constitución Estatal, así como en los Tratados Internacionales y demás instrumentos internacionales que contengan disposiciones en materia de derechos humanos y de los que el Estado mexicano sea parte.
+
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 Segunda Sección de fecha 1° de diciembre de 2014.*
 
 ###### Artículo 2.
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
-
 Ante la ley penal todas las personas son iguales, sin embargo, la autoridad jurisdiccional competente deberá tomar en consideración para su aplicación las características de los grupos en situación de vulnerabilidad.
+
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O. 5621 Segunda Sección de fecha 1° de diciembre de 2014.*
 
 ###### Artículo 3.
 
@@ -44,21 +44,19 @@ Queda prohibido imponer, por simple analogía y aún por mayoría de razón, san
 
 ###### Artículo 5.
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
-
 Para que una acción u omisión sea punible se requiere que ponga en peligro o que lesione, sin causa de justificación alguna, el bien jurídico tutelado por la ley.
 
 Queda prohibida toda forma de responsabilidad objetiva, por lo que a ninguna persona se le podrá imponer sanción, medida de seguridad, o consecuencia jurídica del delito, si no ha realizado la conducta dolosa o culposamente.
 
-###### Artículo 6.
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
+###### Artículo 6.
 
 Todo imputado será considerado inocente hasta que no se declare su responsabilidad mediante sentencia que cause ejecutoria emitida por la autoridad jurisdiccional competente.
 
-###### Artículo 7.
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
+###### Artículo 7.
 
 La culpabilidad del autor o partícipe será el fundamento para establecer la sanción así como la medida de seguridad, en su caso, las cuales deberán ser proporcionales y racionales al delito y al bien jurídico tutelado. Se deben considerar los efectos derivados de éstas para la vida futura del autor o partícipe en la sociedad.
 
@@ -66,25 +64,27 @@ No podrá restringirse ninguna garantía o derecho de la persona imputada, ni im
 
 Queda prohibido todo acto u omisión, en cualquier fase del procedimiento, que vulnere la dignidad humana de la víctima o del ofendido, así como del imputado. La infracción a este principio será sancionada con arreglo al ordenamiento jurídico aplicable.
 
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
+
 ###### Artículo 8.
 
 Las medidas de seguridad tienen su base en la demostración de un hecho ilícito. No pueden resultar ni más gravosas ni de mayor duración que la sanción aplicable al delito cometido, ni exceder el límite de lo necesario en base al acto cometido.
 
 ###### Artículo 9.
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
-
 No podrá ejecutarse sanción alguna, sino en virtud de sentencia que cause ejecutoria, dictada por la autoridad jurisdiccional competente, de acuerdo con el Código Nacional de Procedimientos Penales y demás disposiciones legales aplicables en la materia.
 
-### Título SEGUNDO · DE LOS ÁMBITOS DE APLICACIÓN DE LA LEY PENAL
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
 
-#### Capítulo I · APLICACIÓN DE LA LEY EN EL ESPACIO
+### TÍTULO SEGUNDO · DE LOS ÁMBITOS DE APLICACIÓN DE LA LEY PENAL
+
+#### CAPÍTULO I · APLICACIÓN DE LA LEY EN EL ESPACIO
 
 ###### Artículo 10.
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
-
 Este Código se aplicará por los delitos cometidos en el territorio del Estado de Campeche que sean competencia de sus autoridades jurisdiccionales.
+
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O. 5621 de fecha 1° de diciembre de 2014.*
 
 ###### Artículo 11.
 
@@ -98,13 +98,13 @@ II. Que el acusado no haya sido definitivamente juzgado por los mismos hechos en
 
 Los delitos continuados y los permanentes, cometidos en otra entidad federativa, se perseguirán con arreglo a las leyes del Estado de Campeche cuando la comisión persista dentro del territorio del Estado.
 
-#### Capítulo II · APLICACIÓN DE LA LEY EN EL TIEMPO
+#### CAPÍTULO II · APLICACIÓN DE LA LEY EN EL TIEMPO
 
 ###### Artículo 13.
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
-
 Es aplicable la ley penal vigente al tiempo de la realización del hecho punible. El momento y lugar de realización del delito son aquellos en que se concretan los elementos de su descripción legal.
+
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
 
 ###### Artículo 14.
 
@@ -126,21 +126,21 @@ Cuando una nueva ley deje de considerar una acción u omisión como delito, se o
 
 Si se trata de medidas de seguridad impuestas como consecuencias del delito, se estará a lo dispuesto en los artículos anteriores.
 
-#### Capítulo III · APLICACIÓN DE LA LEY EN RELACIÓN A LAS PERSONAS
+#### CAPÍTULO III · APLICACIÓN DE LA LEY EN RELACIÓN A LAS PERSONAS
 
 ###### Artículo 19.
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
-
 Las disposiciones de este Código se aplicarán a todas las personas a partir de los dieciocho años de edad cumplidos. También se aplicarán a las personas jurídicas, conforme al catálogo de delitos respectivo, susceptibles de ser cometidos por ellas mismas.
+
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O. 5621 de fecha 1° de diciembre de 2014.*
 
 ###### Artículo 20.
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
-
 La responsabilidad penal es la consecuencia jurídica que deriva de la sentencia condenatoria que ha causado ejecutoria, la cual es atribuible sólo a la persona y a sus bienes.
 
-#### Capítulo IV · LEYES ESPECIALES Y CONCURSO APARENTE DE NORMAS
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O. 5621 de fecha 1° de diciembre de 2014.*
+
+#### CAPÍTULO IV · LEYES ESPECIALES Y CONCURSO APARENTE DE NORMAS
 
 ###### Artículo 21.
 
@@ -156,9 +156,9 @@ II. El precepto subsidiario se aplicará sólo en defecto del principal;
 
 III. El precepto penal más amplio o complejo absorberá los que castiguen las conductas de menor alcance.
 
-### Título TERCERO · EL DELITO
+### TÍTULO TERCERO · EL DELITO
 
-#### Capítulo I · FORMAS DE COMISIÓN
+#### CAPÍTULO I · FORMAS DE COMISIÓN
 
 ###### Artículo 23.
 
@@ -180,19 +180,17 @@ Quien omita evitar un resultado material descrito en un tipo de acción será co
 
 I. Es garante del bien jurídico, por:
 
-a. Aceptar efectivamente su custodia;
+a) Aceptar efectivamente su custodia;
 
-b. Generar el peligro para el bien jurídico con una actividad precedente imprudencial;
+b) Generar el peligro para el bien jurídico con una actividad precedente imprudencial;
 
-c. Hallarse en una efectiva y concreta posición de custodia de la vida, la salud o integridad corporal de algún miembro de su familia o sobre quien se ejerza la tutela.
+c) Hallarse en una efectiva y concreta posición de custodia de la vida, la salud o integridad corporal de algún miembro de su familia o sobre quien se ejerza la tutela.
 
 II. De acuerdo con las circunstancias podía evitarlo;
 
 III. Su actividad es, en su eficacia, equivalente a la actividad prohibida en el tipo.
 
 ###### Artículo 26.
-
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
 
 El delito es:
 
@@ -202,19 +200,17 @@ II. Permanente, cuando la consumación se prolonga en el tiempo;
 
 III. Continuado, cuando con una unidad de propósito delictivo y pluralidad de conductas, que afectan bienes jurídicos tutelados del mismo sujeto pasivo, se viola el mismo precepto legal.
 
-#### Capítulo II · CONCURSO DE DELITOS
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
+
+#### CAPÍTULO II · CONCURSO DE DELITOS
 
 ###### Artículo 27.
-
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
 
 Existe concurso real cuando con pluralidad de acciones u omisiones de una persona o personas se cometan varios delitos.
 
 Existe concurso ideal cuando con una sola acción u omisión se cometan varios delitos.
 
-No hay concurso cuando las conductas constituyan un delito continuado. Sin embargo, en estos casos se aumentará la sanción penal hasta en una mitad de la correspondiente al máximo del delito cometido.
-
-Tampoco existe concurso de delitos:
+No hay concurso cuando las conductas constituyan un delito continuado. Sin embargo, en estos casos se aumentará la sanción penal hasta en una mitad de la correspondiente al máximo del delito cometido. Tampoco existe concurso de delitos:
 
 I. Si las disposiciones legales violadas por el imputado son incompatibles entre sí. En este caso, se aplicará la disposición que señale la sanción más grave;
 
@@ -222,11 +218,11 @@ II. Si uno o varios delitos constituyen un grado o grados de otro delito, o un m
 
 III. Si un delito constituye un elemento de otro delito o una circunstancia agravante de su penalidad. En este caso, se aplicará la disposición que castigue este último delito.
 
-#### Capítulo III · TENTATIVA
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en el P.O. 5621 de fecha 1° de diciembre de 2014.*
+
+#### CAPÍTULO III · TENTATIVA
 
 ###### Artículo 28.
-
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
 
 Existe tentativa punible cuando, mediante el uso de medios eficaces e idóneos, se ejecutan o exteriorizan total o parcialmente actos encaminados directa o inmediatamente a la realización de un delito, o se omiten los que deberían evitarlo, si no se consuma por causas ajenas a la voluntad del agente, pero que provocan un peligro al bien jurídico tutelado.
 
@@ -234,11 +230,11 @@ Si el sujeto desiste espontáneamente de la ejecución o impide la consumación 
 
 El desistimiento del autor en ningún caso podrá beneficiar a los partícipes. Para que sea válido el desistimiento de los partícipes o coautores, se requerirá, además de lo establecido en el párrafo anterior, que hayan neutralizado el sentido de su intervención en el hecho.
 
-#### Capítulo IV · AUTORÍA Y PARTICIPACIÓN
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
+
+#### CAPÍTULO IV · AUTORÍA Y PARTICIPACIÓN
 
 ###### Artículo 29.
-
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
 
 Son responsables del delito cometido, según sea el caso:
 
@@ -260,6 +256,8 @@ Los autores o partícipes a que se refiere el presente artículo responderán ca
 
 En los casos a que se refieren las fracciones V, VI y VII se impondrá la mitad de la sanción que corresponda al delito de que se trate y, en su caso, de acuerdo con la modalidad respectiva.
 
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
+
 ###### Artículo 30.
 
 Si varias personas participan en la realización de un delito determinado y alguna de ellas comete un delito distinto al acordado, todas serán responsables de la comisión del nuevo delito, según su propia culpabilidad, cuando concurra, al menos, alguno de los siguientes requisitos:
@@ -274,11 +272,11 @@ III. Que cuando hayan estado presentes en la ejecución del nuevo delito, no hay
 
 Hay complicidad correspectiva o autoría indeterminada cuando varias personas intervienen en la comisión de un delito y no se precisa el resultado que cada quien produjo.
 
-#### Capítulo IV BIS · REINCIDENCIA Y HABITUALIDAD
+#### CAPÍTULO IV BIS · REINCIDENCIA Y HABITUALIDAD
+
+*Nota: Se adicionó mediante decreto 135 de la LXI Legislatura, publicado en P.O.5514 de fecha 27 de junio de 2014.*
 
 ###### Artículo 31 Bis.
-
-*ADICIONADO, P.O. 27 DE JUNIO DE 2014*
 
 Se considera reincidente a la persona que haya sido condenada en virtud de sentencia que haya causado ejecutoria dictada por cualquier juez o tribunal de la república mexicana, y que se le condene por la comisión de un nuevo delito de la misma naturaleza, siempre y cuando no haya transcurrido, desde el cumplimiento de la condena o desde el indulto de la misma, un término igual al de la prescripción de la sanción penal, salvo el caso de los delitos imprescriptibles establecidos en el presente código y las excepciones fijadas en la ley.
 
@@ -286,23 +284,23 @@ La sentencia puesta en otra Entidad Federativa sólo se tendrá en cuenta si pro
 
 No habrá reincidencia cuando el condenado haya obtenido el reconocimiento judicial de inocencia respecto de la sentencia posterior a la comisión del nuevo delito.
 
-###### Artículo 31 Ter.
+*Nota: Se adicionó mediante decreto 135 de la LXI Legislatura, publicado en P.O. 5514 de fecha 27 de junio de 2014.*
 
-*ADICIONADO, P.O. 27 DE JUNIO DE 2014*
+###### Artículo 31 Ter.
 
 Se considera delincuente habitual a la persona que haya sido condenada en dos ocasiones anteriores en virtud de sentencias que hayan causado ejecutoria dictadas por cualquier juez o tribunal de la república mexicana o del extranjero, y que se le condene por la comisión de un nuevo delito, sin importar la naturaleza del mismo.
 
-#### Capítulo V · PERSONAS MORALES
+*Nota: Se adicionó mediante decreto 135 de la LXI Legislatura, publicado en P.O. 5514 de fecha 27 de junio de 2014.*
+
+#### CAPÍTULO V · PERSONAS MORALES
 
 ###### Artículo 32.
 
 Para los efectos de este Código, sólo pueden ser penalmente responsables las personas físicas. Sin embargo, cuando un miembro o representante de una persona moral, con excepción de las entidades públicas del Estado, cometa algún delito con los medios que para tal objeto la misma persona moral le proporcione, de modo que el delito resulte cometido a su nombre, bajo el amparo o en beneficio de aquélla, el juez competente impondrá en la sentencia, previo el procedimiento correspondiente, con intervención del representante legal, las consecuencias previstas en este Código, independientemente de la responsabilidad en que hubieren incurrido las personas físicas por los delitos cometidos.
 
-#### Capítulo VI · CAUSAS QUE EXCLUYEN EL DELITO Y LA RESPONSABILIDAD
+#### CAPÍTULO VI · CAUSAS QUE EXCLUYEN EL DELITO Y LA RESPONSABILIDAD
 
 ###### Artículo 33.
-
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
 
 El delito se excluye cuando se actualice alguna causa de atipicidad, de justificación o de inculpabilidad.
 
@@ -326,9 +324,7 @@ b) Que el titular del bien jurídico, o quien esté legitimado para consentir, t
 
 c) Que el consentimiento sea expreso o tácito y no medie algún vicio del consentimiento.
 
-IV. Error de tipo: Se realice la acción o la omisión bajo un error invencible, respecto de alguno de los elementos que integran la descripción legal del delito de que se trate.
-
-En caso de que el error de tipo sea vencible se estará a lo establecido en el artículo 85 de este Código.
+IV. Error de tipo: Se realice la acción o la omisión bajo un error invencible, respecto de alguno de los elementos que integran la descripción legal del delito de que se trate. En caso de que el error de tipo sea vencible se estará a lo establecido en el artículo 85 de este Código.
 
 B. Causas de justificación:
 
@@ -336,15 +332,11 @@ I. Consentimiento presunto: Se presume que hay consentimiento, cuando el hecho s
 
 II. Legítima defensa: Se repela una agresión real, actual o inminente y sin derecho, en defensa de bienes jurídicos propios o ajenos, siempre que exista necesidad de la defensa empleada y no medie provocación dolosa suficiente e inmediata por parte del agredido o de su defensor. Se presumirá que concurren los requisitos de la legítima defensa, respecto de aquél que cause un daño, a quien a través de la violencia, del escalamiento o por cualquier otro medio trate de penetrar sin derecho, a su hogar o sus dependencias, a los de su familia o los de cualquier persona que tenga el mismo deber de defender o al sitio donde se encuentren bienes jurídicos propios o ajenos de los que tenga la misma obligación; o bien, cuando lo encuentre en alguno de esos lugares, en circunstancias tales que revelen la posibilidad de una agresión;
 
-*ADICIONADO [N. DE E. CON SUS INCISOS], P.O. 5 DE NOVIEMBRE DE 2025*
-
 Se considerará que actúa en legítima defensa, salvo prueba en contrario, cuando al momento de desplegar la conducta:
 
 a) La mujer sea o se encuentre en inminente peligro de ser víctima de violencia física, sexual, tentativa de homicidio o feminicidio; o
 
 b) Una tercera persona actúe en auxilio inmediato de la mujer, ante una agresión de la misma naturaleza.
-
-*ADICIONADO, P.O. 5 DE NOVIEMBRE DE 2025*
 
 En estos casos, la Fiscalía General del Estado o el órgano jurisdiccional competente deberán actuar de forma obligatoria con el principio de perspectiva de género para valorar la razonabilidad de la conducta, la proporcionalidad del medio empleado y la situación de riesgo existente, atendiendo al contexto de violencia estructural o sistemática contra las mujeres.
 
@@ -362,13 +354,17 @@ III. Inimputabilidad y acción libre en su causa: Al momento de realizar el hech
 
 IV. Inexigibilidad de otra conducta: En atención a las circunstancias que concurren en la realización de una conducta ilícita, no sea racionalmente exigible al sujeto una conducta diversa a la que realizó, en virtud de no haberse podido conducir conforme a derecho.
 
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
+
+*Nota: Se adicionaron los párrafos segundo y tercero al inciso B, fracción II mediante decreto 145 de la LXV Legislatura, publicado en P.O.2529 Quinta Sección de fecha 5 de noviembre de 2025.*
+
 ###### Artículo 34.
 
 Las causas de exclusión se investigarán y se harán valer de oficio o a petición de parte interesada, en cualquier estado del procedimiento.
 
-### Título CUARTO · DE LAS CONSECUENCIAS JURÍDICAS DEL DELITO
+### TÍTULO CUARTO · DE LAS CONSECUENCIAS JURÍDICAS DEL DELITO
 
-#### Capítulo · PRELIMINAR
+#### CAPÍTULO PRELIMINAR · DE LAS SANCIONES, CONSECUENCIAS JURÍDICAS DE LAS PERSONAS MORALES Y MEDIDAS DE SEGURIDAD
 
 ###### Artículo 35.
 
@@ -394,7 +390,7 @@ VIII. Decomiso de instrumentos, objetos y productos del delito;
 
 IX. Suspensión, destitución o inhabilitación de cargos, comisiones o empleos.
 
-B. Consecuencias jurídicas para las personas morales
+B. Consecuencias jurídicas para las personas morales:
 
 I. Suspensión;
 
@@ -420,45 +416,33 @@ V. Tratamiento especializado para alcoholismo;
 
 VI. Tratamiento psicológico o psiquiátrico.
 
-#### Capítulo I · PRISIÓN
+#### CAPÍTULO I · PRISIÓN
 
 ###### Artículo 36.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 2020*
-
 La prisión consiste en la privación de la libertad. Ninguna sanción privativa de libertad que se imponga por la comisión de algún delito podrá ser menor de tres días ni mayor de setenta años, con las excepciones que esta ley u otra aplicable prevean. Su ejecución se llevará a cabo en los establecimientos o lugares donde disponga la autoridad ejecutora de las sanciones penales en el Estado, conforme a lo dispuesto en la legislación correspondiente y en la resolución judicial respectiva. La sanción de prisión se sujetará a las reglas siguientes:
-
-*REFORMADA, P.O. 1 DE DICIEMBRE DE 2014*
 
 I. Las mujeres cumplirán sus sanciones en lugares separados de los destinados a los hombres;
 
-*REFORMADA, P.O. 1 DE DICIEMBRE DE 2014*
-
 II. Los imputados que deban guardar prisión preventiva serán recluidos en sección especial separada de la reservada a los sentenciados;
-
-*REFORMADA, P.O. 1 DE DICIEMBRE DE 2014*
 
 III. Toda sanción de prisión será medida en años, meses y días y se computará el tiempo transcurrido en prisión preventiva;
 
-*REFORMADA, P.O. 1 DE DICIEMBRE DE 2014*
-
 IV. Si se trata de dos o más sanciones de prisión impuestas en sentencias diferentes, se cumplirán invariablemente de manera sucesiva, sin que la suma de ellas sea mayor de setenta años;
-
-*REFORMADA, P.O. 1 DE DICIEMBRE DE 2014*
 
 V. Tratándose de los delitos de homicidio doloso en perjuicio de personas provenientes de grupos en situación de vulnerabilidad, especialmente mujeres o menores de edad, deberá imponerse sanción, aun cuando con ello se exceda el máximo de la sanción de prisión;
 
-.
-
-*REFORMADA, P.O. 1 DE DICIEMBRE DE 2014*
-
 VI. Cuando varios delitos dolosos sean cometidos por miembros de corporaciones policíacas, autoridades ministeriales, judiciales o de ejecución de sanciones y medidas de seguridad, en cualquier grado de participación, deberá imponérseles la sanción que corresponda para cada uno de ellos, aun cuando con ello se exceda el máximo de la sanción de prisión señalada en la fracción IV del presente artículo; y
-
-*REFORMADA, P.O. 20 DE MARZO DE 2026*
 
 VII. Lo dispuesto en la fracción anterior será aplicable a los exintegrantes de las instituciones o corporaciones citadas, cuando empleen cualquier tipo de conocimiento, habilidad o información que hubiesen adquirido u obtenido durante el ejercicio del cargo, siempre y cuando se trate de los delitos dolosos de homicidio, robo, o daños ocasionados mediante incendio, inundación o explosión. En estos casos, podrá aumentarse a la suma total de la sanción impuesta una tercera parte de aquella, aun cuando con ello se exceda el máximo de la sanción de prisión señalada en la fracción IV del presente artículo.
 
-#### Capítulo II · TRATAMIENTO EN LIBERTAD Y SEMILIBERTAD DE IMPUTABLES
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
+
+*Nota: Se reformó el párrafo primero mediante decreto 157 de la LXIII Legislatura, publicado en P.O.1332 Segunda Sección de fecha 29 de diciembre de 2020.*
+
+*Nota: Se reformó la fracción VII mediante decreto 204 de la LXV Legislatura, publicado en P.O.2618 Tercera Sección de fecha 20 de marzo de 2026.*
+
+#### CAPÍTULO II · TRATAMIENTO EN LIBERTAD Y SEMILIBERTAD DE IMPUTABLES
 
 ###### Artículo 37.
 
@@ -466,11 +450,11 @@ El tratamiento en libertad de imputables consiste en la aplicación, según el c
 
 ###### Artículo 38.
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
-
 La semilibertad implica alternación de períodos de privación de libertad y de tratamiento en libertad. Se aplicará conforme a lo establecido en la legislación en materia de ejecución de sanciones penales.
 
-#### Capítulo III · REPARACIÓN DEL DAÑO
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
+
+#### CAPÍTULO III · REPARACIÓN DEL DAÑO
 
 ###### Artículo 39.
 
@@ -508,15 +492,15 @@ b. Los descendientes y/o ascendientes que dependan económicamente de la víctim
 
 c. Quien se hubiese encargado en los últimos tres años del cuidado de la víctima, si ésta fuere persona menor de edad, mayor de setenta años, discapacitado o enfermo terminal;
 
-*REFORMADO, P.O. 28 DE OCTUBRE DE 2024*
-
 d. El Estado, a través de la Unidad para Devolver a Campeche lo Robado;
 
 III. El Estado, cuando se trate de delitos cometidos en su contra.
 
-*REFORMADO, P.O. 29 DE JULIO DE 2026*
-
 La reparación del daño que derive de hechos de corrupción deberá ser enterada y administrada por el Estado a través de la Unidad para Devolver a Campeche lo Robado, debiéndose destinar previa opinión favorable de la Comisión Intersecretarial de Gasto-Financiamiento del Estado de Campeche a programas, acciones, proyectos y servicios en materias de salud, educación, bienestar, atención a víctimas, defensoría pública, asistencia jurídica gratuita e impartición de justicia, así como a políticas públicas de desarrollo social, combate a la corrupción, protección de derechos humanos y para prevenir y erradicar las violencias contra la mujer, además de la mejora de los entornos de atención ciudadana, para ampliar y mejorar la prestación de servicios públicos en beneficio de las y los habitantes del Estado.
+
+*Nota: Se reformó el inciso d) de la fracción II y se adicionó un párrafo segundo mediante decreto 7 de la LXV Legislatura, publicado en P.O. del Estado No. 2281 de fecha 28 de octubre de 2024.*
+
+*Nota: Se reformó el párrafo segundo mediante decreto 261 de la LXV Legislatura, publicado en P.O. del Estado No. 2705 Segunda Sección de fecha 29 de julio de 2026.*
 
 ###### Artículo 41.
 
@@ -542,15 +526,13 @@ El ministerio público estará obligado a solicitar la reparación del daño, si
 
 ###### Artículo 43.
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
-
 La autoridad jurisdiccional competente no podrá absolver al sentenciado de la reparación del daño cuando haya sido solicitada por el ministerio público, o la víctima o el ofendido, y hubiese emitido sentencia condenatoria.
 
 Para tal efecto, la víctima, el ofendido, sus dependientes económicos o quien tenga derecho a la reparación del daño, deberá aportar al ministerio público o a la autoridad jurisdiccional competente, en su caso, los datos y pruebas con que cuente para demostrar la procedencia y monto de dicha reparación, en los términos que prevea el Código Nacional de Procedimientos Penales.
 
-###### Artículo 44.
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
+###### Artículo 44.
 
 La reparación será fijada por los jueces según el daño que sea preciso reparar, de acuerdo a las pruebas obtenidas en el proceso.
 
@@ -562,21 +544,17 @@ En caso de homicidio, el monto de la reparación del daño se determinará de ac
 
 En caso de violación o estupro, además de los gastos por tratamientos psicoterapéuticos y curativos, si resultaren hijos como consecuencia de su comisión, la reparación del daño incluirá el pago de los alimentos para el menor y para la madre, en la forma y términos que establece la ley civil para los casos de divorcio.
 
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
+
 ###### Artículo 45.
 
 La obligación de pagar la reparación del daño es preferente con respecto a cualesquiera otras contraídas con posterioridad al delito, a excepción de las referentes al pago de alimentos y salarios.
 
 ###### Artículo 46.
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
-
 Si no se logra hacer efectivo todo el importe de las sanciones pecuniarias, se cubrirá de preferencia la reparación del daño a favor de la víctima y, en su caso, a prorrata entre los ofendidos.
 
-*REFORMADO, P.O. 29 DE JULIO DE 2026*
-
 Si la víctima o el ofendido renunciaren a la reparación, o no la hicieren efectiva en un plazo de tres meses contados a partir del día siguiente de que cause ejecutoria la sentencia que otorgue dicha reparación, o no se encuentren identificados, el importe de ésta se aplicará al Estado a través de la Unidad para Devolver a Campeche lo Robado, debiéndose destinar, previa opinión favorable de la Comisión Intersecretarial de Gasto-Financiamiento del Estado de Campeche, a programas, acciones, proyectos y servicios en materias de salud, educación, bienestar, atención a víctimas, defensoría pública, asistencia jurídica gratuita e impartición de justicia, así como a políticas públicas de desarrollo social, combate a la corrupción, protección de derechos humanos y para prevenir y erradicar las violencias contra la mujer, además de la mejora de los entornos de atención ciudadana, para ampliar y mejorar la prestación de servicios públicos en beneficio de las y los habitantes del Estado.
-
-*ADICIONADO, P.O. 29 DE JULIO DE 2026*
 
 Para efectos de lo dispuesto en el presente artículo, también se considerará que la víctima u ofendido no se encuentra identificado cuando el delito afecte bienes jurídicos colectivos, difusos o supraindividuales tutelados por la ley penal y no exista persona física o moral determinada que pueda recibir directamente la reparación del daño.
 
@@ -584,21 +562,27 @@ Los depósitos que garanticen la reparación del daño cuando se dé la garantí
 
 Al mandarse hacer efectivos tales depósitos, se prevendrá a la autoridad ejecutora que conserve el importe a disposición de la autoridad jurisdiccional competente, para que se haga su aplicación conforme a lo dispuesto en los párrafos anteriores de este artículo.
 
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
+
+*Nota: Se reformó el párrafo segundo mediante decreto 7 de la LXV Legislatura, publicado en P.O.2281 de fecha 28 de octubre de 2024.*
+
+*Nota: Se reformó el párrafo segundo y se adicionó un párrafo tercero, recorriéndose los subsecuentes, mediante decreto 261 de la LXV Legislatura, publicado en P.O. del Estado No. 2705 Segunda Sección de fecha 29 de julio de 2026.*
+
 ###### Artículo 47.
 
 Cuando fueren varios los responsables, la reparación del daño se considerará mancomunada y solidaria.
 
 ###### Artículo 48.
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
-
 Una vez que la sentencia que imponga la reparación del daño haya causado ejecutoria, se procederá conforme a lo establecido en el Código Nacional de Procedimientos Penales y demás disposiciones legales aplicables en la materia.
+
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
 
 ###### Artículo 49.
 
 El juzgador o la autoridad a quien le corresponda el cobro, en base al monto del daño y la situación económica del obligado, podrá fijar plazos para el pago de la reparación del daño, los que en su conjunto no excederán de tres años, por lo que se podrá exigir garantía, si lo considera conveniente.
 
-#### Capítulo IV · MULTA
+#### CAPÍTULO IV · MULTA
 
 ###### Artículo 50.
 
@@ -616,17 +600,17 @@ III. El momento consumativo de la última conducta, si el delito es continuado.
 
 ###### Artículo 52.
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
-
 La autoridad jurisdiccional competente considerará las características del caso y podrá fijar un plazo razonable para el pago de la multa o para las exhibiciones parciales de la misma.
 
 Si el sentenciado no paga la multa en el tiempo establecido o se negare sin causa justificada a ello, el Estado la exigirá mediante el procedimiento administrativo de ejecución.
+
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
 
 ###### Artículo 53.
 
 El importe de la multa se destinará al Instituto de Acceso a la Justicia del Estado de Campeche.
 
-#### Capítulo V · TRABAJO A FAVOR DE LA COMUNIDAD
+#### CAPÍTULO V · TRABAJO A FAVOR DE LA COMUNIDAD
 
 ###### Artículo 54.
 
@@ -634,11 +618,9 @@ El trabajo a favor de la comunidad consiste en la prestación de servicios no re
 
 ###### Artículo 55.
 
-El trabajo se llevará a cabo en jornadas de tres horas dentro de períodos distintos al horario normal de labores que represente la fuente de ingreso del sentenciado; bajo la orientación y vigilancia de la autoridad ejecutora y procurará que sea acorde a su profesión, oficio o aptitud.
+El trabajo se llevará a cabo en jornadas de tres horas dentro de períodos distintos al horario normal de labores que represente la fuente de ingreso del sentenciado, bajo la orientación y vigilancia de la autoridad ejecutora y procurará que sea acorde a su profesión, oficio o aptitud.
 
 ###### Artículo 56.
-
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
 
 El trabajo a favor de la comunidad podrá imponerse como sanción autónoma o sustitutiva de la prisión o de la multa, en su caso.
 
@@ -646,7 +628,9 @@ El juzgador, en uso de su arbitrio judicial, podrá imponer como sanción autón
 
 Cuando se encuentre en tal hipótesis, deberá atender a lo establecido en los artículos que anteceden, además tomará en cuenta las circunstancias generales y especiales a que se refieren los artículos 97 y 98 de este ordenamiento.
 
-#### Capítulo VI · SUSPENSIÓN DE DERECHOS
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
+
+#### CAPÍTULO VI · SUSPENSIÓN DE DERECHOS
 
 ###### Artículo 57.
 
@@ -670,61 +654,63 @@ La sanción de prisión, sea o no sustituida, produce la suspensión de los dere
 
 Se aplicarán las reglas de la suspensión de derechos a la sanción de suspensión del derecho para conducir vehículos de motor.
 
-#### Capítulo VII · DECOMISO DE INSTRUMENTOS, OBJETOS Y PRODUCTOS DEL DELITO
+#### CAPÍTULO VII · DECOMISO DE INSTRUMENTOS, OBJETOS Y PRODUCTOS DEL DELITO
 
 ###### Artículo 61.
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
-
 El decomiso es la aplicación a favor del Estado, por resolución judicial, de los instrumentos, objetos o productos del delito, en los términos establecidos en el presente Código. Los instrumentos del delito, así como las cosas que sean objeto o producto de él, se decomisarán si son de uso prohibido. Si son de uso lícito se decomisarán al imputado cuando fuere condenado por delito intencional. Si pertenecen a un tercero, sólo se decomisarán cuando el tercero que los tenga en su poder o los haya adquirido bajo cualquier título, haya actuado de mala fe, independientemente de la naturaleza jurídica de dicho tercero como propietario o poseedor y de la relación que, en su caso, tenga con el delincuente.
-
-*REFORMADO, P.O. 29 DE JULIO DE 2026*
 
 Si los instrumentos o cosas decomisadas son nocivos o peligrosos, se destruirán a juicio de la autoridad jurisdiccional competente, en los términos previstos por el Código Nacional de Procedimientos Penales y demás disposiciones legales aplicables en la materia.
 
-*ADICIONADO, P.O. 29 DE JULIO DE 2026*
-
 Cuando haya causado ejecutoria la sentencia que condene el decomiso de los instrumentos, objetos o productos del delito, la autoridad jurisdiccional, sin que medie petición de parte y sin demora alguna, ordenará a la autoridad que los tenga en administración, realice la transferencia a la Unidad para Devolver a Campeche lo Robado; la que deberá realizarse conforme a lo disponga la Ley para la Administración y Destino de Bienes Asegurados, Abandonados o Decomisados y Destino de Bienes Declarados Extintos y de Sanciones Económicas por Hechos de Corrupción para el Estado de Campeche y demás disposiciones aplicables.
+
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
+
+*Nota: Se reformó el párrafo segundo y se adicionó un párrafo tercero mediante decreto 261 de la LXV Legislatura, publicado en P.O. del Estado No. 2705 Segunda Sección de fecha 29 de julio de 2026.*
 
 ###### Artículo 62.
 
-(DEROGADO, P.O. 29 DE JULIO DE 2026)
+DEROGADO.
+
+*Nota: Se derogó mediante decreto 261 de la LXV Legislatura, publicado en P.O. del Estado No. 2705 Segunda Sección de fecha 29 de julio de 2026.*
 
 ###### Artículo 63.
 
-(DEROGADO, P.O. 29 DE JULIO DE 2026)
+DEROGADO.
+
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
+
+*Nota: Se derogó mediante decreto 261 de la LXV Legislatura, publicado en P.O. del Estado No. 2705 Segunda Sección de fecha 29 de julio de 2026.*
 
 ###### Artículo 64.
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
-
 Cuando los referidos efectos e instrumentos sean de lícito comercio y su valor no guarde proporción con la naturaleza o gravedad de la infracción penal, o se haya satisfecho la reparación del daño, la autoridad jurisdiccional competente podrá no decretar el decomiso.
 
-#### Capítulo VIII · SUSPENSIÓN, DESTITUCIÓN O INHABILITACIÓN DE CARGOS, COMISIONES O EMPLEOS
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
+
+#### CAPÍTULO VIII · SUSPENSIÓN, DESTITUCIÓN O INHABILITACIÓN DE CARGOS, COMISIONES O EMPLEOS
 
 ###### Artículo 65.
 
 La suspensión consiste en la pérdida temporal del ejercicio de un cargo, comisión o empleo por tiempo determinado. En la suspensión de cargos, comisiones o empleos de cualquier naturaleza, se aplicarán las reglas establecidas en la suspensión de derechos.
 
-La destitución consiste en la privación definitiva del empleo, cargo o comisión en el servicio público. Los efectos de la sanción de destitución iniciarán a partir de que cause ejecutoria la sentencia que la imponga.
+La destitución consiste en la privación definitiva del empleo, cargo o comisión en el servicio público. Los efectos de la sanción de destitución iniciarán a partir de que cause ejecutoria la sentencia que la imponga. La inhabilitación consiste en la incapacidad temporal para obtener y ejercer cargos, comisiones o empleos en el servicio público. En la inhabilitación se aplicarán las reglas de la suspensión de derechos.
 
-La inhabilitación consiste en la incapacidad temporal para obtener y ejercer cargos, comisiones o empleos en el servicio público. En la inhabilitación se aplicarán las reglas de la suspensión de derechos.
-
-#### Capítulo IX · TRABAJO OBLIGATORIO PARA LA REPARACIÓN DEL DAÑO
+#### CAPÍTULO IX · TRABAJO OBLIGATORIO PARA LA REPARACIÓN DEL DAÑO
 
 ###### Artículo 66.
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
-
 El trabajo obligatorio como sanción tiene como objeto la reparación del daño a la víctima u ofendido. Tendrá lugar como sanción sustitutiva a la privativa de libertad, cuando el sentenciado acredite que con su empleo podrá cubrir el importe decretado por la autoridad jurisdiccional competente, en la forma y términos establecidos en la ley aplicable.
 
-#### Capítulo X · SUSPENSIÓN DE ACTIVIDADES, DISOLUCIÓN, PROHIBICIÓN, REMOCIÓN E INTERVENCIÓN DE LAS PERSONAS MORALES
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O. 5621 de fecha 1° de diciembre de 2014.*
+
+#### CAPÍTULO X · SUSPENSIÓN DE ACTIVIDADES, DISOLUCIÓN, PROHIBICIÓN, REMOCIÓN E INTERVENCIÓN DE LAS PERSONAS MORALES
 
 ###### Artículo 67.
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
-
 La suspensión de actividades consiste en la cesación de la actividad de la persona moral durante el tiempo que determine la autoridad jurisdiccional competente, la cual no podrá exceder de dos años.
+
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O. 5621 de fecha 1° de diciembre de 2014.*
 
 ###### Artículo 68.
 
@@ -732,49 +718,47 @@ La disolución consiste en la conclusión definitiva de toda actividad de la per
 
 ###### Artículo 69.
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
-
 La prohibición de realizar determinados negocios u operaciones se refiere exclusivamente a los que determine la autoridad jurisdiccional competente, que deberán tener relación directa con el delito cometido, y podrá ser hasta por cinco años.
+
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O. 5621 de fecha 1° de diciembre de 2014.*
 
 ###### Artículo 70.
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
-
 La remoción consiste en la sustitución, durante un período máximo de tres años, de los administradores por uno designado por la autoridad jurisdiccional competente.
 
-###### Artículo 71.
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
+###### Artículo 71.
 
 La intervención consiste en la vigilancia de las funciones que realizan los órganos de representación de la persona moral, hasta por tres años.
 
 Al imponer las sanciones previstas en este capítulo, la autoridad jurisdiccional competente tomará las medidas pertinentes para dejar a salvo los derechos de los trabajadores y terceros frente a la persona moral, así como aquellos otros derechos que sean exigibles frente a otras personas, derivados de actos celebrados con la persona moral sancionada.
 
-#### Capítulo XI · VIGILANCIA DE LA AUTORIDAD
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
+
+#### CAPÍTULO XI · VIGILANCIA DE LA AUTORIDAD
 
 ###### Artículo 72.
-
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
 
 La vigilancia de la autoridad consiste en la supervisión y orientación de la conducta del sentenciado, ejercidas por personal especializado dependiente de la autoridad competente, con la finalidad exclusiva de coadyuvar a la reinserción social del sentenciado y a la protección de la comunidad.
 
 La autoridad jurisdiccional competente deberá disponer esta supervisión cuando en la sentencia imponga una sanción que restrinja la libertad o derechos, sustituya la privación de libertad por otra sanción o conceda la condena condicional, y en los demás casos en los que la ley disponga. Su duración no deberá exceder de la correspondiente a la sanción o medida de seguridad impuesta.
 
-#### Capítulo XII · PROHIBICIÓN DE RESIDIR O ACUDIR A UN LUGAR DETERMINADO
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O. 5621 de fecha 1° de diciembre de 2014.*
+
+#### CAPÍTULO XII · PROHIBICIÓN DE RESIDIR O ACUDIR A UN LUGAR DETERMINADO
 
 ###### Artículo 73.
-
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
 
 En atención a las circunstancias del delito, del responsable y de la víctima o del ofendido, la autoridad jurisdiccional competente impondrá la prohibición al sentenciado de que vaya a un lugar determinado o de que resida en él, y conciliará la exigencia de tranquilidad pública y la seguridad de la víctima o del ofendido.
 
 Estas sanciones no podrán ser menores a seis meses ni mayores al término de la sanción de prisión a la que correspondería imponer.
 
-#### Capítulo XIII · TRATAMIENTO DE INIMPUTABLES
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
+
+#### CAPÍTULO XIII · TRATAMIENTO DE INIMPUTABLES
 
 ###### Artículo 74.
-
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
 
 Cuando se trate de sujetos activos del delito con inimputabilidad permanente, la autoridad jurisdiccional competente dispondrá la medida de tratamiento aplicable, ya sea en internamiento o en libertad, previo el procedimiento penal respectivo. En el primer caso, el inimputable será internado en la institución correspondiente para su tratamiento durante el tiempo que se estime necesario para su cuidado y control, sin rebasar el tiempo máximo de prisión previsto en este Código.
 
@@ -784,41 +768,43 @@ En caso de personas con desarrollo intelectual retardado o trastorno mental, la 
 
 Queda prohibido aplicar la medida de seguridad en instituciones de reclusión preventiva o de ejecución de sanciones penales, o sus anexos.
 
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
+
 ###### Artículo 75.
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
+La autoridad competente podrá entregar al inimputable a sus familiares o a las personas que conforme a la ley tengan la obligación de hacerse cargo de él, siempre y cuando reparen el daño, se obliguen a tomar las medidas adecuadas para el tratamiento y vigilancia del inimputable y garanticen, a satisfacción la autoridad jurisdiccional competente, el cumplimiento de las obligaciones contraídas.
 
-La autoridad competente podrá entregar al inimputable a sus familiares o a las personas que conforme a la ley tengan la obligación de hacerse cargo de él, siempre y cuando reparen el daño, se obliguen a tomar las medidas adecuadas para el tratamiento y vigilancia del inimputable y garanticen, a satisfacción (sic) la autoridad jurisdiccional competente, el cumplimiento de las obligaciones contraídas.
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
 
-#### Capítulo XIV · TRATAMIENTO ESPECIALIZADO PARA FARMACODEPENDENCIA
+#### CAPÍTULO XIV · TRATAMIENTO ESPECIALIZADO PARA FARMACODEPENDENCIA
 
 ###### Artículo 76.
 
 Cuando el sujeto haya sido sentenciado por un delito cuya comisión haya sido determinada por la adicción en el uso de estupefacientes, psicotrópicos o sustancias que produzcan efectos similares, independientemente de la sanción que corresponda, se le aplicará tratamiento especializado para farmacodependencia, el cual no podrá exceder del término de la sanción impuesta por el delito cometido.
 
-#### Capítulo XV · TRATAMIENTO ESPECIALIZADO PARA ALCOHOLISMO
+#### CAPÍTULO XV · TRATAMIENTO ESPECIALIZADO PARA ALCOHOLISMO
 
 ###### Artículo 77.
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
-
 El tratamiento especializado para alcoholismo se destinará a cualquier sentenciado con adicción al consumo de bebidas alcohólicas que, a juicio de la autoridad jurisdiccional competente o en los casos previstos en este Código, lo amerite.
 
-No podrá exceder del término de la sanción impuesta por el delito cometido.
+No podrá exceder del término de la sanción impuesta por el delito cometido
 
-#### Capítulo XVI · TRATAMIENTO PSICOLÓGICO O PSIQUIÁTRICO
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
+
+#### CAPÍTULO XVI · TRATAMIENTO PSICOLÓGICO O PSIQUIÁTRICO
 
 ###### Artículo 78.
-
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
 
 El tratamiento psicológico o psiquiátrico se destinará a cualquier sentenciado con trastornos mentales temporales que, a juicio de la autoridad jurisdiccional competente o en los casos previstos en este Código, lo ameriten. Estos tratamientos tendrán como objetivo principal el de mejorar las posibilidades de reinserción social y de no reincidencia en el delito.
 
 No podrán exceder del término de la sanción impuesta por el delito cometido.
 
-### Título QUINTO · DE LA APLICACIÓN DE LAS SANCIONES
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
 
-#### Capítulo I · REGLAS GENERALES
+### TÍTULO QUINTO · DE LA APLICACIÓN DE LAS SANCIONES
+
+#### CAPÍTULO I · REGLAS GENERALES
 
 ###### Artículo 79.
 
@@ -832,13 +818,11 @@ III. La reinserción del sentenciado en la sociedad.
 
 ###### Artículo 80.
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
-
 Dentro de los límites fijados por la ley, la autoridad jurisdiccional competente impondrá las sanciones establecidas para cada delito y tendrá en cuenta las circunstancias exteriores de ejecución, las particulares del sujeto activo y las demás señaladas en el artículo siguiente.
 
-###### Artículo 81.
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
+###### Artículo 81.
 
 La autoridad jurisdiccional competente, al dictar sentencia condenatoria, determinará la sanción y las medidas de seguridad establecidas para cada delito y las individualizará, dentro de los límites señalados, con base en la gravedad del delito, el grado de culpabilidad del sujeto activo y el bien jurídico dañado y tomará en cuenta:
 
@@ -860,15 +844,15 @@ VIII. La extracción urbana o rural del agente, el desempleo, o la índole de su
 
 IX. Las demás circunstancias especiales del agente que sean relevantes para determinar la posibilidad que tuvo de haber ajustado su conducta a los requerimientos de la norma.
 
-###### Artículo 82.
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
+###### Artículo 82.
 
 Cuando la ley permita sustituir una sanción mayor por otra de menor gravedad, la autoridad jurisdiccional competente deberá aplicar ésta de manera preferente o, en su defecto, manifestará las razones que tenga para no hacerlo.
 
-###### Artículo 83.
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
+###### Artículo 83.
 
 La autoridad jurisdiccional competente, a petición de parte, podrá prescindir de la imposición de alguna o algunas de las sanciones previstas en este Código, de manera total o parcial, si la imposición resulta notoriamente innecesaria, o inconveniente, en cualquiera de los casos siguientes:
 
@@ -882,6 +866,8 @@ Se exceptúan la reparación del daño y la sanción económica, por lo que no s
 
 En estos casos, la autoridad jurisdiccional competente tomará en cuenta el resultado de los dictámenes médicos y manifestará con toda precisión las razones de su determinación.
 
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
+
 ###### Artículo 84.
 
 Cuando se disponga la disminución o el aumento de una sanción, se entenderá que dicho aumento o disminución operará en relación a los mínimos y máximos de la sanción legal que sirva de referencia, sin rebasar los límites generales previstos en este Código.
@@ -890,13 +876,11 @@ Lo dispuesto en el párrafo anterior no es aplicable a la reparación del daño.
 
 ###### Artículo 85.
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
-
 La autoridad jurisdiccional competente determinará el momento a partir del cual deberán cumplirse las sanciones o medidas de seguridad impuestas.
 
-###### Artículo 86.
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
+###### Artículo 86.
 
 Las circunstancias modificativas de la sanción que tienen relación con la acción u omisión sancionada benefician o perjudican a todos los que intervengan, en cualquier grado, en la comisión de un delito.
 
@@ -904,7 +888,9 @@ Las circunstancias personales de alguno o algunos de los delincuentes, cuando se
 
 No es imputable al acusado el aumento de gravedad proveniente de circunstancias particulares de la víctima o el ofendido, si las ignoraba inculpablemente al cometer el delito.
 
-#### Capítulo II · DELITOS CULPOSOS
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
+
+#### CAPÍTULO II · DELITOS CULPOSOS
 
 ###### Artículo 87.
 
@@ -917,8 +903,6 @@ Igualmente se impondrá, en su caso, inhabilitación o suspensión hasta de diez
 Si al delito doloso corresponde sanción alternativa, el juez competente impondrá al responsable del delito culposo la sanción no privativa de libertad que corresponda.
 
 ###### Artículo 89.
-
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
 
 La calificación de la gravedad de la culpa queda al prudente arbitrio de la autoridad jurisdiccional, quien deberá tomar en consideración las circunstancias generales señaladas en los artículos 87 y 88, y las especiales siguientes:
 
@@ -934,7 +918,9 @@ V. El estado de las cosas, entorno y demás condiciones externas que hayan contr
 
 VI. Cualesquiera otras circunstancias relevantes.
 
-#### Capítulo III · ERROR VENCIBLE Y EXCESO
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
+
+#### CAPÍTULO III · ERROR VENCIBLE Y EXCESO
 
 ###### Artículo 90.
 
@@ -948,13 +934,13 @@ La misma sanción se impondrá a quien por error vencible se exceda en alguna de
 
 ###### Artículo 91 Bis.
 
-*ADICIONADO, P.O. 5 DE NOVIEMBRE DE 2025*
-
 La persona que incurra en exceso respecto de alguna causa de justificación será sancionada conforme a lo previsto en el artículo 90 de este Código, sin perjuicio de que el hecho se atribuya como realizado con dolo.
 
 No se considerará que existe exceso en los casos de legítima defensa ejercida por una mujer, cuando ésta haya sido víctima de violencia física, sexual o feminicida, o se haya encontrado en peligro inminente de serlo, y al momento de los hechos acredite haber actuado bajo un estado de miedo, terror o confusión que le haya impedido valorar adecuadamente los límites de su respuesta o la racionalidad de los medios empleados.
 
-#### Capítulo IV · TENTATIVA
+*Nota: Se adicionó mediante decreto 145 de la LXV Legislatura, publicado en P.O.2529 Quinta Sección de fecha 5 de noviembre de 2025.*
+
+#### CAPÍTULO IV · TENTATIVA
 
 ###### Artículo 92.
 
@@ -962,11 +948,11 @@ La punibilidad aplicable a la tentativa, salvo disposición en contrario, será 
 
 En los casos de tentativa en que no fuere posible determinar el daño que se pretendió causar, cuando éste fuera determinante para la correcta adecuación de la conducta al tipo penal, se impondrá la mitad de la sanción señalada en el párrafo anterior.
 
-*ADICIONADO, P.O. 26 DE JUNIO DE 2018*
-
 Cuando la tentativa corresponda al delito de feminicidio, la punibilidad aplicable será de entre la mitad de la mínima y dos terceras partes de la máxima de las sanciones previstas para el correspondiente delito doloso consumado.
 
-#### Capítulo V · CONCURSO Y DELITO CONTINUADO
+*Nota: Se adicionó un párrafo tercero mediante decreto 271 de la LXII Legislatura, publicado en P.O.0713 Tercera Sección de fecha 26 de junio de 2018.*
+
+#### CAPÍTULO V · CONCURSO Y DELITO CONTINUADO
 
 ###### Artículo 93.
 
@@ -980,21 +966,21 @@ En caso de concurso ideal se aplicará la penalidad que corresponda al delito qu
 
 En caso de delito continuado se aumentará la sanción en una mitad de la establecida, para cuyos efectos el juzgador tomará en cuenta el daño causado y el número de actos ejecutivos realizados, sin que se exceda del máximo que dispone este Código, salvo las excepciones que se establecen en el artículo 27 del mismo.
 
-#### Capítulo VI · AUTORÍA INDETERMINADA
+#### CAPÍTULO VI · AUTORÍA INDETERMINADA
 
 ###### Artículo 96.
 
 Cuando varios sujetos, sin concierto alguno, intervengan en la comisión de un delito, y no pueda precisarse el daño que cada quien produjo, la penalidad para cada uno será de las tres cuartas partes del mínimo a las tres cuartas partes del máximo de las sanciones o medidas de seguridad correspondientes para el delito cometido, según su modalidad.
 
-#### Capítulo VII · SUSTITUCIÓN DE SANCIONES
+#### CAPÍTULO VII · SUSTITUCIÓN DE SANCIONES
 
 ###### Artículo 97.
-
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
 
 La autoridad jurisdiccional competente, a petición de parte, de manera fundada y motivada, podrá sustituir la sanción de prisión, bajo las reglas establecidas en el presente Capítulo.
 
 Las sanciones de multa, trabajo a favor de la comunidad, tratamiento en libertad y tratamiento en semilibertad de imputables podrán ser impuestas como sanciones sustitutas, bajo las reglas establecidas en el presente Capítulo.
+
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
 
 ###### Artículo 98.
 
@@ -1016,13 +1002,11 @@ II. Que el sentenciado no haya sido condenado anteriormente por delito doloso y 
 
 ###### Artículo 100.
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
-
 Cuando se acredite que el sentenciado no puede pagar el importe de la multa impuesta o solamente puede cubrir parte de ella, la autoridad jurisdiccional competente podrá sustituirla total o parcialmente por trabajo a favor de la comunidad, en razón de una jornada de trabajo por un día de salario mínimo.
 
-###### Artículo 101.
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
+###### Artículo 101.
 
 La autoridad jurisdiccional competente podrá dejar sin efecto la sustitución y ordenar que se ejecute la sanción de prisión impuesta:
 
@@ -1032,41 +1016,45 @@ II. Cuando al sentenciado se le condene en otro proceso por delito doloso, si el
 
 En caso de hacerse efectiva la sanción de prisión sustituida, se tomará en cuenta el tiempo durante el cual el sentenciado hubiera cumplido la sanción sustitutiva.
 
-###### Artículo 102.
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
+###### Artículo 102.
 
 Cuando el sentenciado o un tercero hubiesen otorgado garantía patrimonial para el cumplimiento de los deberes inherentes a la sustitución, la obligación de aquéllos concluirá al extinguirse la sanción impuesta. Si el condenado solicita que se le releve de la garantía otorgada sin ofrecer otra, se estará a lo dispuesto en el artículo siguiente.
 
-###### Artículo 103.
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
+###### Artículo 103.
 
 Cuando el tercero tenga motivos fundados para cesar en su condición de garante, los expondrá a la autoridad jurisdiccional competente a fin de que, si éste los estima justificados, prevenga al sentenciado que constituya nueva garantía dentro del plazo que prudentemente deberá fijarle, apercibido de que, si no lo hace, se ejecutará la sanción sustituida.
 
-###### Artículo 104.
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
+###### Artículo 104.
 
 Cuando un tercero sea el garante, deberá comunicar a la autoridad jurisdiccional competente su insolvencia, así como cualquiera otra circunstancia que afecte la garantía otorgada, para el efecto de que se constituya nueva garantía o se ejecute la sanción.
 
 En caso de muerte del garante, el sentenciado deberá informarlo a la autoridad jurisdiccional competente.
 
-#### Capítulo VIII · CONDENA CONDICIONAL
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
+
+#### CAPÍTULO VIII · CONDENA CONDICIONAL
 
 ###### Artículo 105.
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
-
 La condena condicional es una facultad por la cual la autoridad jurisdiccional competente, al emitir sentencia, podrá suspender la ejecución de la sanción de prisión. Tiene por objeto fundamental permitir al sentenciado incorporarse a la sociedad. La condena condicional se aplicará de conformidad con lo dispuesto en la ley en la materia.
 
-### Título SEXTO · DE LA PRETENSIÓN PUNITIVA Y DE LA RESPONSABILIDAD PENAL
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
 
-#### Capítulo ÚNICO · PROCEDENCIA
+### TÍTULO SEXTO · DE LA PRETENSIÓN PUNITIVA Y DE LA RESPONSABILIDAD PENAL
+
+*Nota: Título reformado mediante decreto 135 de la LXI Legislatura, publicado en P.O. No. 5514 de fecha 27 de junio de 2014.*
+
+#### CAPÍTULO ÚNICO · PROCEDENCIA
+
+*Nota: Capítulo reformado mediante decreto 135 de la LXI Legislatura, publicado en P.O. No. 5514 de fecha 27 de junio de 2014.*
 
 ###### Artículo 106.
-
-*REFORMADO, P.O. 27 DE JUNIO DE 2014*
 
 La pretensión punitiva y la potestad para ejecutar las sanciones y medidas de seguridad se extinguirán por las siguientes causas:
 
@@ -1094,85 +1082,93 @@ La extinción de la pretensión punitiva o de la responsabilidad penal podrá de
 
 La extinción a que se refiere el presente Capítulo no abarca el decomiso de instrumentos, objetos y productos del delito, ni afecta la reparación del daño, salvo cuando la extinción de ésta sea consecuencia necesaria de la causa extintiva correspondiente.
 
-##### Sección PRIMERA · CUMPLIMIENTO DE LA SANCIÓN O MEDIDA DE SEGURIDAD
+*Nota: Se reformó mediante decreto 135 de la LXI Legislatura, publicado en P.O. No. 5514 de fecha 27 de junio de 2014.*
+
+##### SECCIÓN PRIMERA · CUMPLIMIENTO DE LA SANCIÓN O MEDIDA DE SEGURIDAD
 
 ###### Artículo 107.
-
-*REFORMADO, P.O. 27 DE JUNIO DE 2014*
 
 Se extingue la responsabilidad penal por el cumplimiento de la sanción impuesta o por el cumplimiento de las sanciones por las que se hubiera sustituido.
 
 La sanción privativa de libertad que haya sido sustituida se extinguirá por el cumplimiento de los requisitos establecidos para el otorgamiento de la sustitución, en los términos y dentro de los plazos legalmente aplicables.
 
-##### Sección SEGUNDA · MUERTE DEL ACUSADO O SENTENCIADO
+*Nota: Se reformó mediante decreto 135 de la LXI Legislatura, publicado en P.O. No. 5514 de fecha 27 de junio de 2014.*
+
+##### SECCIÓN SEGUNDA · MUERTE DEL ACUSADO O SENTENCIADO
 
 ###### Artículo 108.
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2014*
-
 La muerte del imputado, acusado o sentenciado extingue la pretensión punitiva así como las sanciones y medidas de seguridad impuestas, a excepción de la reparación del daño y del decomiso de los instrumentos, objetos y productos del delito.
 
-##### Sección TERCERA · RECONOCIMIENTO DE INOCENCIA DEL SENTENCIADO O ANULACIÓN DE LA SENTENCIA
+*Nota: Se reformó mediante decreto 135 de la LXI Legislatura, publicado en P.O. No. 5514 de fecha 27 de junio de 2014.*
+
+##### SECCIÓN TERCERA · RECONOCIMIENTO DE INOCENCIA DEL SENTENCIADO O ANULACIÓN DE LA SENTENCIA
 
 ###### Artículo 109.
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2014*
-
 La tramitación y procedencia del reconocimiento de inocencia, así como de la anulación de la sentencia se realizarán de conformidad con lo dispuesto en el Código Nacional de Procedimientos Penales.
 
-##### Sección CUARTA · PERDÓN DE LA PERSONA OFENDIDA
+*Nota: Se reformó mediante decreto 135 de la LXI Legislatura, publicado en P.O. No. 5514 de fecha 27 de junio de 2014.*
+
+##### SECCIÓN CUARTA · PERDÓN DE LA PERSONA OFENDIDA
 
 ###### Artículo 110.
-
-*REFORMADO, P.O. 27 DE JUNIO DE 2014*
 
 El perdón del ofendido o del legitimado para otorgarlo extingue la pretensión punitiva y la responsabilidad penal respecto de los delitos que se persiguen por querella, cuando se expresa ante el Ministerio Público o la autoridad judicial competente antes de que cause ejecutoria la sentencia.
 
 El perdón del ofendido sólo beneficia al imputado, acusado o sentenciado a favor de quien se otorga. Una vez otorgado el perdón del ofendido, no podrá revocarse.
 
-###### Artículo 111.
+*Nota: Se reformó mediante decreto 135 de la LXI Legislatura, publicado en P.O. No. 5514 de fecha 27 de junio de 2014.*
 
-*REFORMADO, P.O. 3 DE AGOSTO DE 2015*
+###### Artículo 111.
 
 Si la sentencia ha causado ejecutoria, el ofendido deberá otorgar el perdón legal ante el Juez de Ejecución de Sanciones, quien dictará resolución que declare extinta la responsabilidad penal y pondrá en libertad al sentenciado.
 
-###### Artículo 112.
+*Nota: Se reformó mediante decreto 135 de la LXI Legislatura, publicado en P.O. No. 5514 de fecha 27 de junio de 2014.*
 
-*REFORMADO, P.O. 3 DE AGOSTO DE 2015*
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O. No. 5621 de fecha 1° de diciembre de 2014.*
+
+*Nota: Se reformó mediante decreto 269 de la LXI Legislatura, publicado en P.O. No. 5787 de fecha 3 de agosto de 2015.*
+
+###### Artículo 112.
 
 Cuando sean varias las víctimas y los ofendidos, y cada una pueda ejercer separadamente la facultad de perdonar al responsable del delito, el perdón sólo surtirá efectos en relación con quien lo otorga.
 
-En caso de delitos que se comentan contra personas menores de edad o con discapacidad, la autoridad jurisdiccional competente ante quien se otorgue el perdón del ofendido o del legitimado para otorgarlo, oirá al ministerio público y al representante del menor o de la persona con discapacidad, para resolver lo relativo a la eficacia del perdón otorgado.
+En caso de delitos que se comentan contra personas menores de edad o con discapacidad, la autoridad jurisdiccional competente ante quien se otorgue el perdón del ofendido o del legitimado para otorgarlo, oirá al ministerio público y al representante del menor o de la persona con discapacidad, para resolver lo relativo a la eficacia del perdón otorgado
 
-##### Sección QUINTA · INDULTO
+*Nota: Se reformó mediante decreto 135 de la LXI Legislatura, publicado en P.O. No. 5514 de fecha 27 de junio de 2014.*
+
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O. No. 5621 de fecha 1° de diciembre de 2014.*
+
+*Nota: Se reformó mediante decreto 269 de la LXI Legislatura, publicado en P.O. No.5787 de fecha 3 de agosto de 2015.*
+
+##### SECCIÓN QUINTA · INDULTO
 
 ###### Artículo 113.
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2014*
-
 El indulto extingue la responsabilidad penal del sentenciado cuando queden satisfechos los requisitos y se otorgue de conformidad con lo establecido en la Constitución Política del Estado de Campeche y demás normas jurídicas aplicables.
 
-##### Sección SEXTA · AMNISTÍA
+*Nota: Se reformó mediante decreto 135 de la LXI Legislatura, publicado en P.O. No. 5514 de fecha 27 de junio de 2014.*
+
+##### SECCIÓN SEXTA · AMNISTÍA
 
 ###### Artículo 114.
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2014*
-
 Se extingue la responsabilidad penal por amnistía en los términos de la ley que se dicte concediéndola y, si no lo determina, se entenderá que la acción penal, así como las sanciones y medidas de seguridad impuestas se extinguen con todos sus efectos y respecto a todos los responsables del delito.
 
-##### Sección SÉPTIMA · PRESCRIPCIÓN
+*Nota: Se reformó mediante decreto 135 de la LXI Legislatura, publicado en P.O. No. 5514 de fecha 27 de junio de 2014.*
+
+##### SECCIÓN SÉPTIMA · PRESCRIPCIÓN
 
 ###### Artículo 115.
-
-*REFORMADO, P.O. 27 DE JUNIO DE 2014*
 
 La prescripción extingue la pretensión punitiva y la responsabilidad penal, así como las sanciones y medidas de seguridad impuestas. Es personal y para ella bastará el simple transcurso del tiempo señalado por la ley.
 
 La prescripción de la pretensión punitiva producirá su efecto aunque no lo alegue en su defensa el imputado, acusado o sentenciado.
 
-###### Artículo 116.
+*Nota: Se reformó mediante decreto 135 de la LXI Legislatura, publicado en P.O. No. 5514 de fecha 27 de junio de 2014.*
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2014*
+###### Artículo 116.
 
 Los plazos para la prescripción de la pretensión punitiva del Estado serán continuos y se les aplicarán las siguientes disposiciones:
 
@@ -1182,21 +1178,25 @@ II. Se aumentarán un tercio si el imputado permanece fuera del territorio del E
 
 III. Se aumentarán en dos tercios si el imputado permanece fuera del país.
 
-###### Artículo 117.
+*Nota: Se reformó mediante decreto 135 de la LXI Legislatura, publicado en P.O. No. 5514 de fecha 27 de junio de 2014.*
 
-*REFORMADO, P.O. 3 DE AGOSTO DE 2015*
+###### Artículo 117.
 
 Los plazos para la prescripción de la pretensión punitiva del Estado se contarán:
 
 I. A partir del día en que se consumó, si se trata de delito instantáneo;
 
-II. Desde el día en que se realizó el último acto de ejecución, si se trata de delito continuado o en grado de tentativa;
+II. Desde el día en que se realizó el último acto de ejecución, si se trata de delito continuado o en grado de tentativa; y
 
 III. Desde el día en que cesó la consumación del delito, si éste es permanente.
 
-###### Artículo 118.
+*Nota: Se reformó mediante decreto 135 de la LXI Legislatura, publicado en P.O. No. 5514 de fecha 27 de junio de 2014.*
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2014*
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
+
+*Nota: Se reformó mediante decreto 269 publicado en P.O. No. 5787 de fecha 3 de agosto de 2015.*
+
+###### Artículo 118.
 
 La pretensión punitiva del Estado que provenga de la probable comisión de un delito que se persiga de oficio prescribirá:
 
@@ -1206,15 +1206,19 @@ II. Si la sanción correspondiente al delito no es privativa de libertad, en un 
 
 Se exceptúan de la regla anterior los delitos imprescriptibles señalados en el artículo 122 de este Código.
 
-###### Artículo 119.
+*Nota: Se reformó mediante decreto 135 de la LXI Legislatura, publicado en P.O. No. 5514 de fecha 27 de junio de 2014.*
 
-*REFORMADO, P.O. 3 DE AGOSTO DE 2015*
+###### Artículo 119.
 
 La pretensión punitiva del Estado que provenga de la probable comisión de un delito que se persiga por querella prescribirá en un año, contado a partir del día en el que la víctima o el ofendido tengan conocimiento del delito y del nombre del imputado. Fuera de esta circunstancia o cuando haya un convenio derivado del uso de algún mecanismo de solución de controversias, el término de prescripción será de tres años.
 
-###### Artículo 120.
+*Nota: Se reformó mediante decreto 135 de la LXI Legislatura, publicado en P.O. No. 5514 de fecha 27 de junio de 2014.*
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2014*
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O. 5621 de fecha 1° de diciembre de 2014.*
+
+*Nota: Se reformó mediante decreto 269 de la LXI Legislatura, publicado en P.O. No. 5787 de fecha 3 de agosto de 2015.*
+
+###### Artículo 120.
 
 En los casos de concurso ideal de delitos, la pretensión punitiva del Estado prescribe conforme a las reglas aplicables al delito que merezca la sanción mayor.
 
@@ -1222,15 +1226,19 @@ En los casos de concurso real de delitos, los plazos para la prescripción de la
 
 Se exceptúan de la regla anterior los delitos imprescriptibles señalados en el artículo 122 de este Código.
 
-###### Artículo 121.
+*Nota: Se reformó mediante decreto 135 de la LXI Legislatura, publicado en P.O. No. 5514 de fecha 27 de junio de 2014.*
 
-*REFORMADO, P.O. 3 DE AGOSTO DE 2015*
+###### Artículo 121.
 
 La prescripción de la pretensión punitiva del Estado se interrumpe por las actuaciones que el ministerio público practique en la investigación del delito. Si se dejare de actuar, la prescripción comenzará a contarse de nuevo desde el día siguiente al de la última actuación.
 
-###### Artículo 122.
+*Nota: Se reformó mediante decreto 135 de la LXI Legislatura, publicado en P.O. No. 5514 de fecha 27 de junio de 2014.*
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2014*
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O. 5621 de fecha 1° de diciembre de 2014.*
+
+*Nota: Se reformó mediante decreto 269 de la LXI Legislatura, publicado en P.O. No. 5787 de fecha 3 de agosto de 2015.*
+
+###### Artículo 122.
 
 Serán imprescriptibles los siguientes delitos:
 
@@ -1242,39 +1250,33 @@ III. Violación;
 
 IV. Tortura;
 
-*REFORMADA, P.O. 10 DE ABRIL DE 2026*
-
 V. Desaparición forzada de personas y la Desaparición cometida por particulares;
-
-*REFORMADA, P.O. 13 DE MAYO DE 2025*
 
 VI. Secuestro;
 
-*REFORMADA, P.O. 13 DE MAYO DE 2025*
+VII. Trata de personas.
 
-VII. Trata de personas;
-
-*ADICIONADA, P.O. 4 DE JULIO DE 2025*
-
-VII Bis. Transfeminicidio;
-
-*ADICIONADA, P.O. 13 DE MAYO DE 2025*
+VII Bis.Transfeminicidio;
 
 VIII. Aquellos que atenten contra el cumplimiento de la obligación alimentaria; y
 
-*ADICIONADA, P.O. 13 DE MAYO DE 2025*
-
 IX. Aquellos que atenten contra la libertad y el normal desarrollo psicosexual, así como contra el libre desarrollo de la personalidad, cuando el sujeto pasivo sea una persona menor de edad o no tuviere la capacidad de comprender el significado del hecho o resistirlo.
+
+*Nota: Se reformó mediante decreto 135 de la LXI Legislatura, publicado en P.O. No. 5514 de fecha 27 de junio de 2014.*
+
+*Nota: Se reformaron las fracciones VI y VII y adicionaron las fracciones VIII y IX mediante decreto 83 de la LXV Legislatura, publicado en P.O. No. 2406 de fecha 13 de mayo de 2025.*
+
+*Nota: Se adicionó la fracción VII Bis mediante decreto 96 de la LXV Legislatura, publicado en P.O. 2444 Sexta Sección de fecha 4 de julio de 2025.*
+
+*Nota: Se reformó la fracción V mediante decreto 211 de la LXV Legislatura, publicado en P.O. 2630 Segunda Sección de fecha 10 de abril de 2026.*
 
 ###### Artículo 123.
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2014*
-
 La prescripción extingue la responsabilidad penal, así como las sanciones y medidas de seguridad impuestas.
 
-###### Artículo 124.
+*Nota: Se reformó mediante decreto 135 de la LXI Legislatura, publicado en P.O. No. 5514 de fecha 27 de junio de 2014.*
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2014*
+###### Artículo 124.
 
 Los plazos para la prescripción de la responsabilidad penal o de la facultad para ejecutar las sanciones y medidas de seguridad serán continuos, y se les aplicarán las siguientes disposiciones:
 
@@ -1284,9 +1286,9 @@ II. Se aumentarán un tercio si el acusado o sentenciado permanece fuera del ter
 
 III. Se aumentarán en dos tercios si el acusado o sentenciado permanece fuera del país.
 
-###### Artículo 125.
+*Nota: Se reformó mediante decreto 135 de la LXI Legislatura, publicado en P.O. No. 5514 de fecha 27 de junio de 2014.*
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2014*
+###### Artículo 125.
 
 Las sanciones impuestas por sentencia que haya causado ejecutoria prescriben:
 
@@ -1300,33 +1302,37 @@ Los plazos para la prescripción de las sanciones se computarán desde la fecha 
 
 Cuando alguna sanción deba ser cumplida con posterioridad a una sanción privativa de libertad, el plazo para la prescripción de aquélla comenzará a computarse desde la extinción de la sanción anterior.
 
-###### Artículo 126.
+*Nota: Se reformó mediante decreto 135 de la LXI Legislatura, publicado en P.O. No. 5514 de fecha 27 de junio de 2014.*
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2014*
+###### Artículo 126.
 
 La prescripción de la sanción privativa de libertad sólo se interrumpe con la aprehensión del sentenciado, aunque se ejecute por delito diverso, o por la solicitud formal de entrega que la autoridad judicial competente haga a la autoridad judicial competente de otra entidad federativa en la que se encuentre detenido, en cuyo caso subsistirá la interrupción hasta en tanto la autoridad requerida niegue dicha entrega o desaparezca la situación legal del detenido que motive a aplazar el cumplimiento de lo solicitado.
 
-La prescripción de las demás sanciones se interrumpirá por cualquier acto de la autoridad judicial competente para hacerlas efectivas.
+La prescripción de las demás sanciones se interrumpirá por cualquier acto de la autoridad judicial competente para hacerlas efectivas
+
+*Nota: Se reformó mediante decreto 135 de la LXI Legislatura, publicado en P.O. No. 5514 de fecha 27 de junio de 2014.*
 
 ###### Artículo 127.
 
-*REFORMADO, P.O. 3 DE AGOSTO DE 2015*
-
 Las medidas de seguridad prescriben en un término de cinco años, a partir del día en que se hayan decretado.
 
-##### Sección OCTAVA · SUPRESIÓN DEL TIPO PENAL
+*Nota: Se reformó mediante decreto 135 de la LXI Legislatura, publicado en P.O. No. 5514 de fecha 27 de junio de 2014.*
+
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
+
+*Nota: Se reformó mediante decreto 269 de la LXI Legislatura, publicado en P.O. No. 5787 de fecha 3 de agosto de 2015.*
+
+##### SECCIÓN OCTAVA · SUPRESIÓN DEL TIPO PENAL
 
 ###### Artículo 128.
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2014*
-
 Cuando la ley suprima un tipo penal se extinguirá la pretensión punitiva respectiva o la de ejecutar las sanciones o medidas de seguridad impuestas, se pondrá en absoluta e inmediata libertad al imputado, al acusado o al sentenciado y cesarán de derecho todos los efectos del procedimiento penal o de la sentencia.
 
-##### Sección NOVENA · EXISTENCIA DE UNA SENTENCIA ANTERIOR DICTADA EN PROCESO INSTAURADO POR LOS MISMOS HECHOS
+*Nota: Se reformó mediante decreto 135 de la LXI Legislatura, publicado en P.O. No. 5514 de fecha 27 de junio de 2014.*
+
+##### SECCIÓN NOVENA · EXISTENCIA DE UNA SENTENCIA ANTERIOR DICTADA EN PROCESO INSTAURADO POR LOS MISMOS HECHOS
 
 ###### Artículo 129.
-
-*REFORMADO, P.O. 27 DE JUNIO DE 2014*
 
 Nadie puede ser juzgado dos veces por los mismos hechos, ya sea que en el juicio anterior se le absuelva o se le condene.
 
@@ -1338,19 +1344,23 @@ II. Una sentencia y un procedimiento distinto, se archivará o se sobreseerá de
 
 III. Dos sentencias dictadas en procesos distintos, se hará la declaratoria de nulidad de la sentencia que corresponda al proceso que se inició en segundo término y se extinguirán sus efectos.
 
-##### Sección DÉCIMA · CUMPLIMIENTO DEL CRITERIO DE OPORTUNIDAD O LA SOLUCIÓN ALTERNA CORRESPONDIENTE
+*Nota: Se reformó mediante decreto 135 de la LXI Legislatura, publicado en P.O. No. 5514 de fecha 27 de junio de 2014.*
+
+##### SECCIÓN DÉCIMA · CUMPLIMIENTO DEL CRITERIO DE OPORTUNIDAD O LA SOLUCIÓN ALTERNA CORRESPONDIENTE
 
 ###### Artículo 130.
 
-*REFORMADO, P.O. 27 DE JUNIO DE 2014*
+El cumplimiento del criterio de oportunidad o de la solución alterna, de conformidad con lo establecido en el Código Nacional de Procedimientos Penales, extinguen la pretensión punitiva del Estado
 
-El cumplimiento del criterio de oportunidad o de la solución alterna, de conformidad con lo establecido en el Código Nacional de Procedimientos Penales, extinguen la pretensión punitiva del Estado.
+*Nota: Se reformó mediante decreto 135 de la LXI Legislatura, publicado en P.O. No. 5514 de fecha 27 de junio de 2014.*
 
-## Libro SEGUNDO · PARTE ESPECIAL DE LOS DELITOS Y SUS SANCIONES
+## LIBRO SEGUNDO
 
-### Título PRIMERO · DELITOS CONTRA LA VIDA Y LA INTEGRIDAD CORPORAL
+## PARTE ESPECIAL · DE LOS DELITOS Y SUS SANCIONES
 
-#### Capítulo I · HOMICIDIO
+### TÍTULO PRIMERO · DELITOS CONTRA LA VIDA Y LA INTEGRIDAD CORPORAL
+
+#### CAPÍTULO I · HOMICIDIO
 
 ###### Artículo 131.
 
@@ -1374,7 +1384,7 @@ A quien cometa homicidio calificado se le impondrán de veinticinco a cincuenta 
 
 A quien prive de la vida a otro en riña se le impondrán de cinco a diez años de prisión, si se tratare del provocador y de tres a siete años, si se tratare del provocado.
 
-#### Capítulo II · LESIONES
+#### CAPÍTULO II · LESIONES
 
 ###### Artículo 136.
 
@@ -1400,11 +1410,11 @@ A quien cause lesiones a un ascendiente o descendiente consanguíneo en línea r
 
 ###### Artículo 138.
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
-
 Cuando las lesiones se infieran a un menor de edad o a un incapaz, sujetos a la patria potestad, tutela o custodia del agente, las sanciones que correspondan se aumentarán en dos terceras partes.
 
 En ambos casos, a juicio de la autoridad jurisdiccional competente, se decretará la suspensión de los derechos que tenga el sujeto activo en relación con el sujeto pasivo, por un tiempo igual al de la sanción de prisión que se imponga. Asimismo, la autoridad jurisdiccional competente podrá decretar la pérdida de estos derechos.
+
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
 
 ###### Artículo 139.
 
@@ -1414,11 +1424,11 @@ A quien infiera a otro lesiones en riña, se le impondrán dos terceras partes d
 
 Cuando las lesiones sean calificadas, la sanción correspondiente a las lesiones simples se aumentará en una mitad.
 
-#### Capítulo II BIS · LESIONES COMETIDAS CONTRA LA MUJER POR RAZONES DE GÉNERO
+#### CAPÍTULO II BIS · LESIONES COMETIDAS CONTRA LA MUJER POR RAZONES DE GÉNERO
+
+*Nota: Se adicionó mediante decreto 271 de la LXIV Legislatura, publicado en P.O. 2048 Tercera Sección de fecha 14 de noviembre de 2023.*
 
 ###### Artículo 140 Bis.
-
-*ADICIONADO, P.O. 14 DE NOVIEMBRE DE 2023*
 
 Comete el delito de lesiones por razones de género quien dolosamente, por sí o por interpósita persona, cause a una mujer un daño o alteración en su salud, y se le impondrán de 8 a 12 años de prisión y multa de trescientas a setecientas Unidades de Medida y Actualización, sin perjuicio de las sanciones aplicables por la comisión de otros delitos.
 
@@ -1428,8 +1438,6 @@ I. Que las lesiones causadas sean infamantes, degradantes o una mutilación;
 
 II. Cuando existan antecedentes o datos de algún tipo de violencia en cualquier ámbito por parte del sujeto activo en contra de la víctima;
 
-*REFORMADA, P.O. 10 DE ABRIL DE 2026) (F. DE E., P.O. 10 DE JUNIO DE 2026*
-
 III. Cuando se haya utilizado cualquier tipo de agente o sustancia corrosiva, cáustica, irritante, tóxica o inflamable, álcali, ácido, líquido en altas temperaturas o cualquier otra sustancia, incluyendo las que necesiten otro agente para reaccionar y que causen lesiones, ya sean internas, externas o ambas; y
 
 IV. Cuando entre el sujeto activo y la víctima exista o haya existido cualquier tipo de relación que implique confianza.
@@ -1438,11 +1446,13 @@ Se deberá garantizar en todo momento la incorporación de la perspectiva de gé
 
 Este delito se perseguirá de oficio.
 
+*Nota: Se adicionó mediante decreto 271 de la LXIV Legislatura, publicado en P.O. 2048 Tercera Sección de fecha 14 de noviembre de 2023.*
+
+*Nota: Se reformó la fracción III mediante decreto 212 de la LXV Legislatura, publicado en P.O. 2630 Segunda Sección de fecha 10 de abril de 2026.*
+
 ###### Artículo 140 Ter.
 
-*REFORMADO, P.O. 10 DE ABRIL DE 2026*
-
-Las sanciones a que se refiere el artículo anterior se aumentarán en una mitad cuando:
+Las sanciones a que se refiere el artículo anterior se aumentarán en una mitad, cuando:
 
 I. Cause deformidad en el rostro o daño físico permanente en algún órgano interno, externo o ambos, o incapacidad permanente para trabajar, o entorpezca o debilite permanentemente una extremidad o cualquier otro órgano;
 
@@ -1452,15 +1462,19 @@ III. Cuando la víctima sea una niña, niño o adolescente; y
 
 IV. Cuando la víctima cuente con alguna discapacidad.
 
-#### Capítulo III · REGLAS COMUNES PARA LOS DELITOS DE HOMICIDIO Y LESIONES
+*Nota: Se adicionó mediante decreto 271 de la LXIV Legislatura, publicado en P.O. 2048 Tercera Sección de fecha 14 de noviembre de 2023.*
+
+*Nota: Se reformó mediante decreto 212 de la LXV Legislatura, publicado en P.O. 2630 Segunda Sección de fecha 10 de abril de 2026.*
+
+#### CAPÍTULO III · REGLAS COMUNES PARA LOS DELITOS DE HOMICIDIO Y LESIONES
 
 ###### Artículo 141.
-
-*REFORMADO, P.O. 26 DE MARZO DE 2019*
 
 Al que en estado de emoción violenta cometa homicidio o inflija lesiones, se le impondrá una tercera parte de las sanciones que correspondan por su comisión. El estado de emoción violenta consiste en una reacción motora, circulatoria y secretoria hacia un sentimiento de gran intensidad, el cual produce una perturbación psicológica transitoria que se manifiesta a través de formas violentas de expresión, falta de razonamiento, de discernimiento y de voluntad y, como consecuencia, se atenúa la imputabilidad del agente.
 
 No podrá alegarse estado de emoción violenta por las lesiones u homicidio cometidos en perjuicio de niñas, niños y adolescentes.
+
+*Nota: Se reformó mediante decreto 41 de la LXIII Legislatura, publicado en P.O.0900 Segunda Sección de fecha 26 de marzo de 2019.*
 
 ###### Artículo 142.
 
@@ -1468,21 +1482,19 @@ Para efectos de este Código, la riña es el enfrentamiento entre dos o más per
 
 ###### Artículo 143.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 10 DE ABRIL DE 2026*
-
 El homicidio y las lesiones son calificados cuando se cometan con premeditación; ventaja; traición; alevosía; retribución; por el medio empleado; saña; en perjuicio de menor de edad; o cuando dolosamente se cometan en perjuicio de agentes policiales, así como de servidores públicos que se encarguen de la administración o procuración de justicia, o en contra del personal docente o personas que trabajen en instituciones educativas, si se encuentran en el ejercicio de sus funciones y con motivo de las mismas, siempre que se cumplan con arreglo a la ley. También serán lesiones calificadas cuando se cometan en perjuicio de mujer. Para efectos de aplicar esta disposición se atenderá a lo siguiente:
 
 I. Existe premeditación cuando se ejecuta la conducta después de haber reflexionado sobre el delito que se va a cometer;
 
 II. Existe ventaja:
 
-a) Cuando el agente es superior en fuerza física a la víctima y ésta no se halla armada;
+a. Cuando el agente es superior en fuerza física a la víctima y ésta no se halla armada;
 
-b) Cuando es superior por las armas que emplea, por su mayor destreza en el manejo de ellas o por el número de los que intervengan con él;
+b. Cuando es superior por las armas que emplea, por su mayor destreza en el manejo de ellas o por el número de los que intervengan con él;
 
-c) Cuando el agente se vale de algún medio que debilita la defensa de la víctima;
+c. Cuando el agente se vale de algún medio que debilita la defensa de la víctima;
 
-d) Cuando la víctima se halla inerme o caída y el agente armado o de pie. La ventaja no se tomará en consideración si el que se halla armado o de pie fuere el agredido y además hubiere corrido peligro su vida por no aprovechar esa circunstancia.
+d. Cuando la víctima se halla inerme o caída y el agente armado o de pie. La ventaja no se tomará en consideración si el que se halla armado o de pie fuere el agredido y además hubiere corrido peligro su vida por no aprovechar esa circunstancia.
 
 III. Existe traición cuando el agente realiza el hecho y quebranta la confianza o seguridad que expresamente le había prometido a la víctima, o las mismas que en forma tácita debía ésta esperar de aquél por las relaciones de confianza real y actual que existen entre ambos;
 
@@ -1493,6 +1505,8 @@ V. Existe retribución cuando el agente lo cometa por pago o prestación prometi
 VI. Por el medio empleado, cuando se cause por inundación, incendio, explosivos, o bien por envenenamiento, asfixia, tortura o por medio de cualquier sustancia nociva para la salud;
 
 VII. Existe saña cuando se aumenta deliberadamente el dolor de la víctima.
+
+*Nota: Se reformó el párrafo primero mediante decreto 213 de la LXV Legislatura, publicado en P.O. del Estado No. 2630 Segunda Sección de fecha 10 de abril de 2026.*
 
 ###### Artículo 144.
 
@@ -1520,31 +1534,27 @@ Además, se impondrá suspensión de los derechos en cuyo ejercicio hubiese come
 
 ###### Artículo 147.
 
-Cuando por imprudencia se cause homicidio de dos o más personas, en las circunstancias previstas en el artículo anterior se aumentarán en dos terceras partes las sanciones previstas en el artículo 87 y se suspenderán los derechos en cuyo ejercicio hubiese cometido el delito por un período igual al de la sanción de prisión impuesta; si es servidor público, además se impondrán destitución e inhabilitación por igual período para obtener empleo, cargo o comisión de la misma naturaleza.
+Cuando por imprudencia se cause homicidio de dos o más personas, en las circunstancias previstas en el artículo anterior, se aumentarán en dos terceras partes las sanciones previstas en el artículo 87 y se suspenderán los derechos en cuyo ejercicio hubiese cometido el delito por un período igual al de la sanción de prisión impuesta; si es servidor público, además se impondrán destitución e inhabilitación por igual período para obtener empleo, cargo o comisión de la misma naturaleza.
 
 ###### Artículo 148.
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
-
 En todos los casos de homicidio, además de la sanción señalada para cada uno de los tipos penales, se deberá imponer por la autoridad jurisdiccional competente un tratamiento psicológico o psiquiátrico al sujeto activo del delito el cual tendrá la duración que dicha autoridad disponga, sin que exceda del tiempo establecido para la sanción de prisión y sin perjuicio de la aplicación de otros tratamientos.
 
-#### Capítulo IV · OMISIÓN DE AUXILIO O DE CUIDADO
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
+
+#### CAPÍTULO IV · OMISIÓN DE AUXILIO O DE CUIDADO
 
 ###### Artículo 149.
 
-*REFORMADO PRIMER PÁRRAFO [N. DE E. ADICIONADO], P.O. 5 DE DICIEMBRE DE 2016*
-
-los descendientes consanguíneos en línea recta o cualquier otro familiar que conforme a la legislación civil, tenga la obligación de cuidar a un adulto mayor y lo abandone sin causa justificada se le impondrán de seis meses a cinco años de prisión si no resultare lesión o daño alguno.
-
-*REFORMADO, P.O. 5 DE DICIEMBRE DE 2016*
+Los descendientes consanguíneos en línea recta o cualquier otro familiar que conforme a la legislación civil, tenga la obligación de cuidar a un adulto mayor y lo abandone sin causa justificada se le impondrán de seis meses a cinco años de prisión si no resultare lesión o daño alguno.
 
 A quien abandone a cualquier otra persona incapaz de valerse por sí misma y tenga la obligación de cuidarla, se le impondrán de tres meses a tres años si no resultare lesión o daño alguno. Si el sujeto activo fuese médico o profesionista similar o auxiliar, también se le suspenderá en el ejercicio de su profesión hasta por un término igual al de la sanción de prisión.
 
 Las mismas sanciones se aplicarán a quien, cuando se encuentre a cargo de un establecimiento asistencial, público o privado, realice la conducta descrita en el párrafo anterior.
 
-###### Artículo 149 Bis.
+*Nota: Se reformó mediante decreto 91 de la LXII Legislatura, publicado en P.O. 0331 de fecha 5 de diciembre de 2016.*
 
-*ADICIONADO, P.O. 12 DE OCTUBRE DE 2026*
+###### Artículo 149 Bis.
 
 Comete el delito de abandono de mujer o persona gestante quien, con conocimiento del embarazo y estando obligado por ley o resolución judicial a prestar auxilio material durante la gestación, cuente con posibilidad real de proporcionarlo y, sin causa justificada, deliberadamente omita el auxilio indispensable para atender las necesidades básicas de la mujer o persona gestante, cuando con ello se genere un peligro real y concreto para su vida, salud o integridad física, o para la del producto de la gestación.
 
@@ -1558,6 +1568,8 @@ Si de la omisión resultaren lesiones o la muerte de la mujer o persona gestante
 
 La persecución de este delito será por querella.
 
+*Nota: Se adicionó mediante decreto 292 de la LXV Legislatura, publicado en P.O. 2756 Segunda Sección de fecha 12 de octubre de 2026.*
+
 ###### Artículo 150.
 
 A quien después de lesionar a una persona, imprudencial o fortuitamente, no le preste auxilio o no solicite la asistencia que requiere cuando pueda hacerlo, se le impondrá multa de cincuenta a trescientos días de salario, independientemente de la sanción que proceda por el o los delitos cometidos. Si la víctima fuere menor de edad, discapacitado, adulto mayor de setenta años o mujer embarazada, la sanción se aumentará en dos terceras partes.
@@ -1566,13 +1578,13 @@ A quien después de lesionar a una persona, imprudencial o fortuitamente, no le 
 
 A quien exponga en una institución o ante cualquier otra persona a un incapaz de valerse por sí mismo, respecto del cual tenga la obligación de cuidar o se encuentre legalmente a su cargo, se le impondrán de tres meses a un año de prisión y pérdida de los derechos de familia y sucesorios que pudieran corresponderle con respecto a la víctima.
 
-#### Capítulo V · AYUDA O INDUCCIÓN AL SUICIDIO
+#### CAPÍTULO V · AYUDA O INDUCCIÓN AL SUICIDIO
 
 ###### Artículo 152.
 
 A quien induzca a otro para que se prive de la vida, se le impondrán de uno a cinco años de prisión, si el suicidio se consuma. A quien ayude a otro para que se prive de la vida se le impondrá prisión de tres a ocho años, si el suicidio se consuma.
 
-Si el suicidio no se consuma por causas ajenas a la voluntad del que induce o ayuda la sanción será de una cuarta parte de las señaladas.
+Si el suicidio no se consuma por causas ajenas a la voluntad del que induce o ayuda, la sanción será de una cuarta parte de las señaladas.
 
 Si el suicidio no se consuma por causas ajenas a la voluntad del que induce o ayuda, pero sí se causan lesiones, se impondrán las dos terceras partes de la sanción que corresponda por inducir o ayudar al suicidio, sin que exceda de la sanción por lesiones de que se trate.
 
@@ -1584,23 +1596,21 @@ Si la persona a quien se induce o ayuda al suicidio fuese menor de edad o no tuv
 
 ###### Artículo 154.
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
-
 En todos los casos del presente Capítulo, si el agente y la víctima tuvieren parentesco ascendente o descendente consanguíneo en línea recta sin limitación de grado, pariente consanguíneo colateral hasta el cuarto grado, adoptante o adoptado, cónyuge, concubina o concubinario, pareja, ex pareja, con conocimiento de esa relación, a juicio de la autoridad jurisdiccional competente, se podrá decretar la suspensión o pérdida de los derechos de familia y hereditarios.
 
-#### Capítulo VI · ABORTO
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
+
+#### CAPÍTULO VI · ABORTO
 
 ###### Artículo 155.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE FEBRERO DE 2025*
-
 Aborto es la interrupción del embarazo después de la décima segunda semana de gestación.
-
-*REFORMADO [N. DE E. REPUBLICADO], P.O. 25 DE FEBRERO DE 2025*
 
 Se entiende por embarazo, al período que transcurre entre la implantación en el endometrio del óvulo fecundado y el momento del parto.
 
-*DEROGADO ÚLTIMO PÁRRAFO, P.O. 25 DE FEBRERO DE 2025*
+Se deroga.
+
+*Nota: Se reformó mediante decreto 62 de la LXV Legislatura, publicado en P.O. 2361 Segunda Sección de fecha 25 de febrero de 2025.*
 
 ###### Artículo 156.
 
@@ -1612,61 +1622,45 @@ Para efectos del presente artículo y del artículo anterior, sólo se sancionar
 
 ###### Artículo 157.
 
-*REFORMADO, P.O. 25 DE FEBRERO DE 2025*
-
 Al que obligue a abortar a una mujer o persona con capacidad de gestar en cualquier momento del embarazo, por cualquier medio, se le impondrán de cinco a ocho años de prisión. A quien participe en un aborto o ejecute el mismo, sin consentimiento de la mujer o persona con capacidad de gestar, se le impondrán de cuatro a siete años de prisión. En este último caso, si mediare violencia física o psicológica, se impondrá al agente de ocho a diez años de prisión.
+
+*Nota: Se reformó mediante decreto 62 de la LXV Legislatura, publicado en P.O.2361 Segunda Sección de fecha 25 de febrero de 2025.*
 
 ###### Artículo 158.
 
-*REFORMADO, P.O. 25 DE FEBRERO DE 2025*
-
 Si el aborto lo causare personal médico, de enfermería o practicante de estas disciplinas, así como por personas comadronas o personas parteras en los supuestos del artículo 157, además de las sanciones que le correspondan conforme a ese artículo, se le suspenderá por un tiempo igual al de la sanción impuesta en el ejercicio de su profesión u oficio.
+
+*Nota: Se reformó mediante decreto 62 de la LXV Legislatura, publicado en P.O.2361 Segunda Sección de fecha 25 de febrero de 2025.*
 
 ###### Artículo 159.
 
-*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 25 DE FEBRERO DE 2025*
-
 Se consideran como excluyentes de responsabilidad penal en el delito de aborto:
-
-*REFORMADA, P.O. 25 DE FEBRERO DE 2025*
 
 I. Cuando sea el resultado de una conducta imprudencial de la mujer embarazada o persona gestante;
 
-*REFORMADA, P.O. 25 DE FEBRERO DE 2025*
-
 II. Cuando el embarazo sea resultado de una violación o de una inseminación artificial no consentida;
-
-*REFORMADA, P.O. 25 DE FEBRERO DE 2025*
 
 III. Cuando de no provocarse el aborto, la mujer embarazada o persona con capacidad de gestar corra peligro, corra peligro de afectación grave a su salud o esté en peligro su vida;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 25 DE FEBRERO DE 2025*
-
 IV. Cuando la mujer embarazada o persona con capacidad de gestar haya sido víctima de lenocinio o trata de personas y el embarazo sea resultado de esos delitos;
-
-*REFORMADA [N. DE E. ADICIONADA], P.O. 25 DE FEBRERO DE 2025*
 
 V. Cuando a juicio de un médico especialista exista razón suficiente para diagnosticar que el feto presenta alteraciones genéticas o congénitas que puedan dar como resultado daños físicos o mentales, al límite que puedan poner en riesgo la sobrevivencia del mismo, siempre que se tenga el consentimiento de la mujer embarazada o persona gestante;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 25 DE FEBRERO DE 2025*
-
 VI. Cuando el aborto obedezca a causas económicas graves y justificadas a partir del reconocimiento de la condición de desigualdad estructural histórica en la que vive la mujer, particularmente mujeres y personas con capacidad de gestar en condiciones precarizadas como indígenas, rurales, migrantes o que fueron sobrevivientes de delitos de violencia sexual o tentativa de feminicidio; y
-
-*REFORMADA [N. DE E. ADICIONADA], P.O. 25 DE FEBRERO DE 2025*
 
 VII. Cuando una autoridad le hubiese negado previamente la posibilidad de interrumpir su embarazo dentro del plazo de las primeras doce semanas de gestión bajo cualquier argumento.
 
-*DEROGADO SEGUNDO PÁRRAFO, P.O. 25 DE FEBRERO DE 2025*
-
-*REFORMADO, P.O. 25 DE FEBRERO DE 2025*
+Se deroga.
 
 En los casos de las fracciones II y IV de este artículo, el personal médico tiene la obligación de proporcionar información objetiva, veraz, suficiente y oportuna sobre los procedimientos y derechos a las mujeres y personas gestantes; así como de los apoyos y alternativas existentes, para que puedan tomar la decisión de manera libre e informada. El ejercicio de este derecho no podrá condicionarse a la presentación de la denuncia ni a la presentación de estudios médicos o psicológicos.
 
-#### Capítulo VI BIS · ESTERILIDAD FORZADA
+*Nota: Se reformó mediante decreto 62 de la LXV Legislatura, publicado en P.O.2361 Segunda Sección de fecha 25 de febrero de 2025.*
+
+#### CAPÍTULO VI BIS · ESTERILIDAD FORZADA
+
+*Nota: Se adicionó mediante decreto 272 de la LXIV Legislatura, publicado en P.O. 2048 Tercera Sección de fecha 14 de noviembre de 2023.*
 
 ###### Artículo 159 Bis.
-
-*ADICIONADO, P.O. 14 DE NOVIEMBRE DE 2023*
 
 Comete el delito de esterilidad forzada quien practique u ordene que se realicen en una persona cualquier procedimiento, sea químico, quirúrgico o de cualquier otra índole sin su consentimiento, después de haber sido plenamente informada de las posibles consecuencias, y que le provoque esterilidad, entendiéndose ésta como la incapacidad permanente de reproducción sexual.
 
@@ -1674,9 +1668,9 @@ Este delito se sancionará con una pena de tres a diez años de prisión y multa
 
 Si como consecuencia de algún procedimiento médico o quirúrgico que se realice con el consentimiento de la persona se provoca esterilidad por negligencia o falta de cuidado, se le impondrá al sujeto activo una sanción de dos a cuatro años de prisión y multa de cincuenta a ciento cincuenta Unidades de Medida y Actualización.
 
-###### Artículo 159 Ter.
+*Nota: Se adicionó mediante decreto 272 de la LXIV Legislatura, publicado en P.O. 2048 Tercera Sección de fecha 14 de noviembre de 2023.*
 
-*ADICIONADO, P.O. 14 DE NOVIEMBRE DE 2023*
+###### Artículo 159 Ter.
 
 La sanción prevista en el párrafo segundo del artículo 159 Bis, se aumentará hasta en una mitad cuando la conducta se cometa:
 
@@ -1686,13 +1680,15 @@ b) En persona que padezca alguna condición ya sea psicológica, psiquiátrica, 
 
 c) En persona que por cualquier causa no pueda resistirlo.
 
-###### Artículo 159 Quáter.
+*Nota: Se adicionó mediante decreto 272 de la LXIV Legislatura, publicado en P.O. 2048 Tercera Sección de fecha 14 de noviembre de 2023.*
 
-*ADICIONADO, P.O. 14 DE NOVIEMBRE DE 2023*
+###### Artículo 159 Quáter.
 
 Además de las penas señaladas en los artículos 159 Bis y 159 Ter, se impondrá al responsable, la suspensión del empleo o profesión por un plazo igual al de la pena de prisión impuesta hasta la inhabilitación definitiva, siempre que en virtud de su ejercicio haya resultado un daño para la víctima; o bien, en caso de que el responsable sea servidor público se le impondrá también destitución e inhabilitación del empleo, cargo o comisión público que haya estado desempeñando, siempre que en virtud de su ejercicio se haya cometido dicha conducta típica.
 
-#### Capítulo VII · FEMINICIDIO
+*Nota: Se adicionó mediante decreto 272 de la LXIV Legislatura, publicado en P.O. 2048 Tercera Sección de fecha 14 de noviembre de 2023.*
+
+#### CAPÍTULO VII · FEMINICIDIO
 
 ###### Artículo 160.
 
@@ -1700,11 +1696,7 @@ Comete el delito de feminicidio quien priva de la vida a una mujer por razones d
 
 I. La víctima presente signos de violencia sexual de cualquier tipo;
 
-*REFORMADA, P.O. 14 DE NOVIEMBRE DE 2023*
-
 II. A la víctima se le hayan infligido lesiones o mutilaciones infamantes o degradantes, tortura o tratos crueles e inhumanos, previas o posteriores a la privación de la vida o actos de necrofilia;
-
-*REFORMADA, P.O. 14 DE NOVIEMBRE DE 2023*
 
 III. Existan antecedentes o datos que refieran algún tipo de violencia en cualquier ámbito, del sujeto activo en contra de la víctima;
 
@@ -1712,45 +1704,33 @@ IV. Existan datos que establezcan que hubo amenazas relacionadas con el hecho de
 
 V. La víctima haya sido incomunicada, cualquiera que sea el tiempo previo a la privación de la vida;
 
-*REFORMADA, P.O. 14 DE NOVIEMBRE DE 2023*
-
 VI. El cuerpo de la víctima sea expuesto, arrojado, depositado o exhibido en un lugar público;
 
-*ADICIONADA, P.O. 29 DE MAYO DE 2020*
+VII. Exista o haya existido entre el activo y la víctima una relación de cualquier naturaleza que implique confianza;
 
-VII. Exista o haya existido entre el activo y la víctima una relación de cualquier naturaleza que implique confianza.
-
-*ADICIONADA, P.O. 10 DE ABRIL DE 2026*
-
-VII. Bis. Cuando la muerte de la víctima haya sido provocada por lesiones hechas mediante el uso de cualquier tipo de agente o sustancia corrosiva, cáustica, irritante, tóxica o inflamable, álcali, ácido, líquido en altas temperaturas o cualquier otra sustancia incluyendo las que necesiten otro agente para reaccionar;
-
-*ADICIONADA, P.O. 14 DE NOVIEMBRE DE 2023*
+VII Bis. Cuando la muerte de la víctima haya sido provocada por lesiones hechas mediante el uso de cualquier tipo de agente o sustancia corrosiva, cáustica, irritante, tóxica o inflamable, álcali, ácido, líquido en altas temperaturas o cualquier otra sustancia incluyendo las que necesiten otro agente para reaccionar;
 
 VIII. El cuerpo o restos de la víctima hayan sido enterrados, ocultos, incinerados, desmembrados o sometidos a cualquier sustancia que los desintegre; y
 
-*ADICIONADA, P.O. 14 DE NOVIEMBRE DE 2023*
-
 IX. Cuando la víctima se haya encontrado en un estado de indefensión o vulnerabilidad, antes o durante la privación de la vida, entendiéndose esta como la situación de desprotección real o incapacidad que imposibilite su defensa o la solicitud de auxilio.
 
-*REFORMADO, P.O. 21 DE MAYO DE 2025*
-
-A quien cometa el delito de feminicidio se le impondrán de cuarenta y cinco a setenta años de prisión y multa de quinientas a mil Unidades de Medida y Actualización. La pena se agravará hasta en un tercio cuando la víctima sea mujer menor de edad, embarazada, adulta mayor o con discapacidad, así como cuando el sujeto activo sea servidor público y haya cometido la conducta valiéndose de esta condición.
-
-*REFORMADO, P.O. 21 DE MAYO DE 2025*
-
-Además de las sanciones que correspondan al sujeto activo, éste perderá, si los tuviere, todos los derechos con relación a la víctima, incluidos los de carácter sucesorio. En su caso, también perderá todo derecho con relación a las hijas e hijos de la víctima, garantizando el interés superior de la niñez en términos de lo previsto por la Ley General de los Derechos de Niñas, Niños y Adolescentes y la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Campeche.
-
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
+A quien cometa el delito de feminicidio se le impondrán de cuarenta y cinco a setenta años de prisión y multa de quinientas a mil Unidades de Medida y Actualización. La pena se agravará hasta en un tercio cuando la víctima sea mujer menor de edad, embarazada, adulta mayor o con discapacidad, así como cuando el sujeto activo sea servidor público y haya cometido la conducta valiéndose de esta condición. Además de las sanciones que correspondan al sujeto activo, éste perderá, si los tuviere, todos los derechos con relación a la víctima, incluidos los de carácter sucesorio. En su caso, también perderá todo derecho con relación a las hijas e hijos de la víctima, garantizando el interés superior de la niñez en términos de lo previsto por la Ley General de los Derechos de Niñas, Niños y Adolescentes y la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Campeche.
 
 En caso de que no se acredite el feminicidio, se aplicarán las reglas del homicidio.
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
-
 Al servidor público que retarde o entorpezca maliciosamente o por negligencia la procuración o administración de justicia tratándose del delito de feminicidio, será sancionado conforme dispone el artículo 315 de este código penal.
 
-###### Artículo 160 Bis.
+*Nota: Se adicionó una fracción VII y reformó el segundo párrafo y adicionaron tres subsecuentes párrafos mediante decreto 50 de la LXIII Legislatura, publicado en P.O.1185 Quinta Sección de fecha 29 de mayo de 2020.*
 
-*ADICIONADO, P.O. 4 DE JULIO DE 2025*
+*Nota: Se reformó el párrafo segundo mediante decreto 157 de la LXIII Legislatura, publicado en el P.O. 1332 Segunda Sección de fecha 29 de diciembre de 2020.*
+
+*Nota: Se reformaron las fracciones II, III y VI, el párrafo segundo y se adicionaron las fracciones VIII y IX mediante decreto 272 de la LXIV Legislatura, publicado en el P.O. 2048 Tercera Sección de fecha 14 de noviembre de 2023.*
+
+*Nota: Se reformaron los párrafos segundo y tercero mediante decreto 88 de la LXV Legislatura, publicado en el P.O. 2412 Cuarta Sección de fecha 21 de mayo de 2025.*
+
+*Nota: Se adicionó la fracción VII Bis mediante decreto 212 de la LXV Legislatura, publicado en P.O. 2630 Segunda Sección de fecha 10 de abril de 2026.*
+
+###### Artículo 160 Bis.
 
 Comete el delito de transfeminicidio quien, por razón de identidad de género o expresión de género, prive de la vida a una mujer trans o a una persona cuya identidad o expresión de género, real o percibida, se encuentre dentro del espectro femenino de género.
 
@@ -1794,11 +1774,13 @@ En el caso de que no se pueda acreditar el delito de transfeminicidio, se aplica
 
 Para la acreditación del delito de transfeminicidio, la Fiscalía y demás instancias correspondientes deberán seguir los requisitos establecidos por el Protocolo Nacional de Actuación LGBTI+.
 
-#### Capítulo VII BIS · VIOLENCIA OBSTÉTRICA
+*Nota: Se adicionó mediante decreto 96 de la LXV Legislatura, publicado en el P.O. 2444 Sexta Sección de fecha 4 de julio de 2025.*
+
+#### CAPÍTULO VII BIS · VIOLENCIA OBSTÉTRICA
+
+*Nota: Se adicionó mediante decreto 225 de la LXV Legislatura, publicado en el P.O. 2651 Tercera Sección de fecha 14 de mayo de 2026.*
 
 ###### Artículo 160 Ter.
-
-*ADICIONADO, P.O. 14 DE MAYO DE 2026*
 
 Comete el delito de violencia obstétrica el personal médico, paramédico, de enfermería y administrativo de las instituciones de salud públicas o privadas que, durante el embarazo, el parto, el puerperio o en emergencias obstétricas de las niñas, adolescentes o mujeres, dañe, denigre, realice un abuso de medicalización y patologización de los procesos naturales o cuando en la prestación de sus labores vulnere derechos por medio de tratos crueles o inhumanos.
 
@@ -1820,91 +1802,107 @@ A quien realice las conductas señaladas en las fracciones I, II, III y IV, se l
 
 Si el sujeto activo del delito fuere servidora o servidor público, además de las penas señaladas, se procederá a la destitución de su empleo, cargo o comisión y a la inhabilitación por el mismo lapso de la sanción impuesta para su desempeño en el mismo orden.
 
-### Título SEGUNDO · DELITOS CONTRA LA LIBERTAD Y EL NORMAL DESARROLLO PSICOSEXUAL
+*Nota: Se adicionó mediante decreto 225 de la LXV Legislatura, publicado en el P.O. 2651 Tercera Sección de fecha 14 de mayo de 2026.*
 
-#### Capítulo I · VIOLACIÓN
+### TÍTULO SEGUNDO · DELITOS CONTRA LA LIBERTAD Y EL NORMAL DESARROLLO PSICOSEXUAL
+
+#### CAPÍTULO I · VIOLACIÓN
 
 ###### Artículo 161.
-
-*REFORMADO, P.O. 3 DE SEPTIEMBRE DE 2018*
 
 Al que por medio de violencia física o moral, realice cópula con persona de cualquier sexo, se le impondrá prisión de ocho a veinticinco años y multa de trescientas a quinientas Unidades Diarias de Medida y Actualización. Por cópula se entiende la introducción de pene o miembro viril en el cuerpo de la víctima, por vía vaginal, anal u oral.
 
 Se sancionará con la misma penalidad a quien introduzca en una persona, por medio de violencia física o moral, por vía vaginal o anal, cualquier elemento, instrumento o parte del cuerpo humano, distinto al miembro viril.
 
-*REFORMADO, P.O. 14 DE FEBRERO DE 2025*
-
 La misma sanción que establece este artículo se impondrá si entre el activo y el pasivo de la violación existe vínculo matrimonial, de concubinato o de pareja de hecho.
-
-*ADICIONADO, P.O. 14 DE FEBRERO DE 2025*
 
 Este delito se perseguirá de oficio.
 
-###### Artículo 162.
+*Nota: Se reformaron los párrafos primero y segundo mediante decreto 77 de la LXI Legislatura, publicado en P.O. 5366 de fecha 14 de noviembre de 2013.*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE MAYO DE 2026*
+*Nota: Se reformó párrafo tercero mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
+
+*Nota: Se reformó mediante decreto 302 de la LXII Legislatura, publicado en P.O.0765 Segunda Sección de fecha 3 de septiembre de 2018.*
+
+*Nota: Se reformó el párrafo tercero y se adicionó un párrafo cuarto mediante decreto 161 de la LXV Legislatura, publicado en P.O 2354*
+
+Quinta Sección de fecha 14 de febrero de 2025.
+
+###### Artículo 162.
 
 Se equipara a la violación al que, sin violencia, realice cópula o al que introduzca por vía vaginal o anal, cualquier elemento, instrumento o parte del cuerpo humano, distinto al miembro viril, en persona de cualquier sexo menor de dieciocho años de edad o que no tenga la capacidad de comprender el significado del hecho o que por cualquier otra causa no pueda resistirlo, se le impondrá prisión de diez a treinta años y multa de cuatrocientas a seiscientas Unidades Diarias de Medida y Actualización.
 
-*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2024*
-
 Si se ejerciere violencia, física o moral, el mínimo y el máximo de la pena se aumentarán en una mitad.
+
+*Nota: Se reformó mediante decreto 77 de la LXI Legislatura, publicado en el P.O.5366 de fecha 14 de noviembre de 2013.*
+
+*Nota: Se reformó mediante decreto 302 de la LXII Legislatura, publicado en el P.O.0765 Segunda Sección de fecha 3 de septiembre de 2018.*
+
+*Nota: Se reformó mediante decreto 397 de la LXIV Legislatura, publicado en el P.O. 2254 Quinta Sección de fecha 18 de septiembre de 2024.*
+
+*Nota: Se reformó mediante decreto 224 de la LXV Legislatura publicado en el P.O. 2651 Tercera Sección de fecha 14 de mayo de 2026.*
 
 ###### Artículo 163.
 
-*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 3 DE SEPTIEMBRE DE 2018*
-
 Las sanciones que señalan los artículos 161 y 162 se aumentarán de uno a cinco años de prisión cuando concurra alguna de las circunstancias siguientes:
 
-I. (DEROGADA, P.O. 14 DE NOVIEMBRE DE 2013) (REPUBLICADA, P.O. 3 DE SEPTIEMBRE DE 2018)
-
-*REFORMADA [N. DE E. REPUBLICADA], P.O. 3 DE SEPTIEMBRE DE 2018*
+I. SE DEROGA;
 
 II. Se cometa cuando se aprovechen los medios o circunstancias del empleo, cargo, comisión, profesión, arte u oficio que se ejerza. En este caso, además de la sanción privativa de libertad, el sentenciado, será destituido del empleo, cargo o comisión, en su caso, o suspendido en el ejercicio de su profesión u oficio por un período igual al de la sanción de prisión impuesta;
 
-*ADICIONADA, P.O. 18 DE SEPTIEMBRE DE 2024*
-
 II bis. Se cometa cuando se aproveche de la confianza, ignorancia, extrema necesidad económica o alimentaria o subordinación de la víctima, o de la relación de superioridad o de cualquier índole que sobre ésta tenga;
-
-*REFORMADA [N. DE E. REPUBLICADA], P.O. 3 DE SEPTIEMBRE DE 2018*
 
 III. Ocurra en un centro de reinserción, internamiento o separo de alguna institución de seguridad pública;
 
-*REFORMADA, P.O. 3 DE SEPTIEMBRE DE 2018*
-
 IV. Sea cometido por, un pariente de la víctima, sin limitación de grado en línea recta ascendente o descendente, o hasta el cuarto grado en línea colateral; por el padrastro o madrastra en contra del hijastro o hijastra; por la pareja o por la persona que vive en concubinato con el padre o la madre de la víctima. En estos casos, el culpable perderá además todos los derechos familiares y sucesorios que le puedan corresponder por su vínculo con la víctima;
-
-*REFORMADA [N. DE E. REPUBLICADA], P.O. 3 DE SEPTIEMBRE DE 2018*
 
 V. Sea cometido por servidor público o por persona que tenga a la víctima bajo su custodia, tutela, guarda o educación, o que aproveche la confianza en ella depositada; y
 
-*REFORMADA [N. DE E. REPUBLICADA], P.O. 3 DE SEPTIEMBRE DE 2018*
-
 VI. Sea cometido por agente con cualidad de servidor público o que ejerciere autoridad sobre la víctima o se trate de un ministro de culto religioso o por quien se ostente como tal.
-
-*REFORMADO, P.O. 18 DE SEPTIEMBRE DE 2024*
 
 Si los delitos previstos en los artículos 161 y 162 fueren cometidos con la participación de dos o más personas, la prisión será de doce a treinta y dos años y la multa de cuatrocientas a seiscientas Unidades Diarias de Medida y Actualización.
 
-#### Capítulo II · ESTUPRO
+*Nota: Se reformó primero y último párrafo y se deroga la fracción I mediante decreto 77 de la LXI Legislatura, publicado en P.O. 5366 de fecha 14 de noviembre de 2013.*
+
+*Nota: Se reformaron las fracciones V y VI mediante decreto 91 de la LXII Legislatura, publicado en P.O. 0331 de fecha 5 de diciembre de 2016.*
+
+*Nota: Se reformó mediante decreto 302 de la LXII Legislatura, publicado en P.O.0765 Segunda Sección de fecha 3 de septiembre de 2018.*
+
+*Nota: Se reformó el párrafo segundo y se adicionó la fracción II bis mediante decreto 397 de la LXIV Legislatura, publicado en P.O. 2254*
+
+Quinta Sección de fecha 18 de septiembre de 2024.
+
+#### CAPÍTULO II · ESTUPRO Se deroga
+
+*Nota: Se derogó mediante decreto 224 de la LXV Legislatura publicado en P.O. 2651 Tercera Sección de fecha 14 de mayo de 2026.*
 
 ###### Artículo 164.
 
-(DEROGADO, P.O. 14 DE MAYO DE 2026)
+Se deroga.
+
+*Nota: Se reformó el párrafo primero mediante decreto 309 de la LXII legislatura, publicado en el P.O. No. 0765 Segunda Sección de fecha 3 de septiembre de 2018.*
+
+*Nota: Se derogó mediante decreto 224 de la LXV Legislatura publicado en el P.O. 2651 Tercera Sección de fecha 14 de mayo de 2026.*
 
 ###### Artículo 165.
 
-(DEROGADO, P.O. 14 DE MAYO DE 2026)
+Se deroga.
+
+*Nota: Se derogó mediante decreto 224 de la LXV Legislatura publicado en el P.O. 2651 Tercera Sección de fecha 14 de mayo de 2026.*
 
 ###### Artículo 166.
 
-(DEROGADO, P.O. 14 DE MAYO DE 2026)
+Se deroga.
 
-#### Capítulo III · HOSTIGAMIENTO Y ACOSO SEXUAL
+*Nota: Se reformó mediante decreto 54 de la LXII legislatura, publicado en el P.O. No. 0190 Segunda Sección de fecha 16 de mayo de 2016.*
+
+*Nota: Se derogó mediante decreto 224 de la LXV Legislatura publicado en el P.O. 2651 Tercera Sección de fecha 14 de mayo de 2026.*
+
+#### CAPÍTULO III · HOSTIGAMIENTO Y ACOSO SEXUAL
+
+*Nota: Se modificó mediante decreto 309 de la LXII legislatura, publicado en el P.O. No. 0765 Segunda Sección de fecha 3 de septiembre de 2018.*
 
 ###### Artículo 167.
-
-*REFORMADO, P.O. 3 DE SEPTIEMBRE DE 2018*
 
 Al que con fines sexuales hostigue a una persona, a pesar de su oposición manifiesta, se le impondrán de seis meses a dos años de prisión y multa de cien a doscientas Unidades de Medida y Actualización.
 
@@ -1916,9 +1914,9 @@ Si el hostigador fuese servidor público y utilice los medios o circunstancias q
 
 El delito previsto en este artículo será perseguido por querella de parte.
 
-###### Artículo 167 bis.
+*Nota: Se reformó mediante decreto 309 de la LXII legislatura, publicado en el P.O. No. 0765 Segunda Sección de fecha 3 de septiembre de 2018.*
 
-*ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2018*
+###### Artículo 167 bis.
 
 Al que con fines sexuales acose a una persona, a pesar de su oposición manifiesta, se le impondrán de seis meses a dos años de prisión y multa de cien a doscientas Unidades de Medida y Actualización.
 
@@ -1926,11 +1924,11 @@ Se entiende por acoso sexual una forma de violencia sin que exista una relación
 
 El delito previsto en este artículo será perseguido por querella de parte.
 
-#### Capítulo IV · ABUSO SEXUAL
+*Nota: Se adicionó mediante decreto 309 de la LXII legislatura, publicado en el P.O. No. 0765 Segunda Sección de fecha 3 de septiembre de 2018.*
+
+#### CAPÍTULO IV · ABUSO SEXUAL
 
 ###### Artículo 168.
-
-*REFORMADO, P.O. 11 DE FEBRERO DE 2026*
 
 Comete el delito de abuso sexual quien, sin el consentimiento de la víctima y sin el propósito de llegar a la cópula, ejecute en ella, en el ámbito público o privado, cualquier acto de naturaleza sexual, la obligue a observarlo, o la haga ejecutarlo sobre sí, para un tercero o para el propio sujeto activo. También se considera abuso sexual cuando se obligue a la víctima a exhibir su cuerpo con fines de naturaleza sexual.
 
@@ -1942,15 +1940,15 @@ El consentimiento no podrá presumirse del silencio, la pasividad o de la falta 
 
 A quien cometa este delito se le impondrá una sanción de tres a siete años de prisión y multa de doscientas a quinientas veces el valor diario de la Unidad de Medida y Actualización.
 
-Así mismo, la autoridad judicial podrá imponer, como medidas complementarias orientadas a la reinserción social y a la no repetición, la obligación de acudir a programas reeducativos con perspectiva de género y derechos humanos, con enfoque en la no violencia contra las mujeres y/o prestar servicio social en favor del Estado o de instituciones de beneficencia pública, atendiendo a las circunstancias particulares del caso.
-
-Este delito se perseguirá de oficio.
+Así mismo, la autoridad judicial podrá imponer, como medidas complementarias orientadas a la reinserción social y a la no repetición, la obligación de acudir a programas reeducativos con perspectiva de género y derechos humanos, con enfoque en la no violencia contra las mujeres y/o prestar servicio social en favor del Estado o de instituciones de beneficencia pública, atendiendo a las circunstancias particulares del caso. Este delito se perseguirá de oficio.
 
 Adicional a las sanciones establecidas en este artículo, se impondrá al sujeto activo la obligación del cumplimiento de reparar integralmente el daño, de conformidad con la Ley General de Víctimas, la atención psicológica especializada para la víctima, hasta su total recuperación.
 
-###### Artículo 169.
+*Nota: Se reformó mediante decreto 309 de la LXII Legislatura, publicado en el P.O. No. 0765 Segunda Sección de fecha 3 de septiembre de 2018.*
 
-*REFORMADO, P.O. 11 DE FEBRERO DE 2026*
+*Nota: Se reformó mediante decreto 195 de la LXV Legislatura, publicado en el P.O. No. 2595 Segunda Sección de fecha 11 de febrero de 2026.*
+
+###### Artículo 169.
 
 Las penas previstas en el artículo anterior, se aumentarán en una tercera parte cuando el delito se cometa en cualquiera de las siguientes circunstancias:
 
@@ -1959,8 +1957,6 @@ I. Se hiciere uso de violencia física, psicológica o moral;
 II. Sea cometido por dos o más personas;
 
 III. Sea cometido en un lugar despoblado, solitario o poco accesible;
-
-*ADICIONADA, P.O. 15 DE MAYO DE 2026*
 
 III Bis. Sea cometido en lugar y espacio público, institución gubernamental, establecimiento comercial, transporte público de personas pasajeras, transporte privado de personas pasajeras y/o vehículo que brinde servicio contratado a través de plataformas digitales;
 
@@ -1988,21 +1984,33 @@ Dicha penalidad podrá aumentarse hasta en una mitad, si se hiciera uso de viole
 
 En los supuestos previstos y en los casos señalados en los dos párrafos anteriores este delito se perseguirá de oficio.
 
-#### Capítulo V · DISPOSICIÓN COMÚN
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
+
+*Nota: Se reformó la fracción III y se adicionó una fracción V mediante decreto 91 de la LXII Legislatura, publicado en P.O. 0331 de fecha 5 de diciembre de 2016.*
+
+*Nota: Se reformó el párrafo segundo y se adicionaron los párrafos tercero, cuarto y quinto mediante decreto 80 de la LXIII Legislatura, publicado en P.O. 1052 de fecha 5 de noviembre de 2019.*
+
+*Nota: Se derogó la fracción V y se reformaron los párrafos tercero y cuarto mediante decreto 100 de la LXIV Legislatura, publicado en P.O. 1731 Tercera Sección de fecha 26 de julio de 2022.*
+
+*Nota: Se reformó el párrafo primero mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
+
+*Nota: Se reformó mediante decreto 195 de la LXV Legislatura, publicado en el P.O. No. 2595 Segunda Sección de fecha 11 de febrero de 2026.*
+
+*Nota: Se adicionó la fracción III Bis mediante decreto 227 de la LXV Legislatura, publicado en el P.O. No. 2652 Cuarta Sección de fecha 15 de mayo de 2026.*
+
+#### CAPÍTULO V · DISPOSICIÓN COMÚN
 
 ###### Artículo 170.
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
-
 En todos los casos del presente Título, además de la sanción señalada para cada uno de los tipos penales, se aplicará un tratamiento psicológico o psiquiátrico al sujeto activo del delito y tendrá la duración que la autoridad jurisdiccional competente disponga, sin exceder el tiempo de la sanción de prisión y sin perjuicio de la aplicación de otros tratamientos.
 
-### Título TERCERO · DELITOS CONTRA LA PAZ Y LA SEGURIDAD SOCIAL
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
 
-#### Capítulo I · AMENAZAS
+### TÍTULO TERCERO · DELITOS CONTRA LA PAZ Y LA SEGURIDAD SOCIAL
+
+#### CAPÍTULO I · AMENAZAS
 
 ###### Artículo 171.
-
-*REFORMADO, P.O. 31 DE MARZO DE 2025*
 
 Se impondrá de un mes a un año de prisión y multa de veinte a cien Unidades de Medida y Actualización, sin perjuicio de la sanción aplicable si el agente realiza el mal con el que amenaza, en los siguientes supuestos:
 
@@ -2022,21 +2030,23 @@ Si el ofendido por la amenaza fuere víctima u ofendido o testigo en un procedim
 
 Los delitos previstos en este artículo se perseguirán por querella, con excepción del establecido en el párrafo anterior, que se perseguirá de oficio.
 
-###### Artículo 171 Bis.
+*Nota: Se reformó mediante decreto 74 de la LXV Legislatura, publicado en el P.O. 2381 Segunda Sección de fecha 31 de marzo de 2025.*
 
-*REFORMADO, P.O. 31 DE MARZO DE 2025*
+###### Artículo 171 Bis.
 
 A quien por cualquier medio, fuera de los procedimientos judiciales establecidos en la ley, y empleando amenazas, intimidación u hostigamiento que impliquen el uso de violencia física, verbal o psicológica, realice uno o más requerimientos de pago, a la o el deudor, a sus familiares o a las personas que habiten el mismo domicilio que él, se le impondrán de cuatro a ocho años de prisión y multa de cien a mil Unidades de Medida y Actualización.
 
-No se considerará ilegal informar sobre aquellas consecuencias posibles y jurídicamente válidas del impago o la capacidad de iniciar acciones legales en contra del deudor, aval, obligado solidario o cualquier tercero relacionado a éstos, siempre y cuando se haga de conformidad con la normatividad aplicable en la materia.
+No se considerará ilegal informar sobre aquellas consecuencias posibles y jurídicamente válidas del impago o la capacidad de iniciar acciones legales en contra del deudor, aval, obligado solidario o cualquier tercero relacionado a éstos, siempre y cuando se haga de conformidad con la normatividad aplicable en la materia. El delito establecido en este artículo se perseguirá de oficio.
 
-El delito establecido en este artículo se perseguirá de oficio.
+*Nota: Se adicionó mediante decreto 160 de la LXII Legislatura, publicado en el P.O. 0478 de fecha 13 de julio de 2017.*
+
+*Nota: Se reformó mediante decreto 74 de la LXV Legislatura, publicado en el P.O. 2381 Segunda Sección de fecha 31 de marzo de 2025.*
 
 ###### Artículo 172.
 
 Se impondrán de dos a cuatro años de prisión y multa de cien a trescientos días de salario a quien, por cualquier forma, ya sea escrita, oral, electrónica o medio de comunicación, informe a un servidor público o particular, a sabiendas de su falsedad, la existencia de explosivos, sustancias tóxicas, biológicas, incendiarias o de cualquier otro medio capaz de causar daños en instalaciones públicas o privadas, que produzcan alarma, temor o terror a las personas que se encuentren en su interior, perturben la paz pública o suspendan un servicio.
 
-#### Capítulo II · ALLANAMIENTO DE MORADA O DE ESTABLECIMIENTO PÚBLICO O PRIVADO
+#### CAPÍTULO II · ALLANAMIENTO DE MORADA O DE ESTABLECIMIENTO PÚBLICO O PRIVADO
 
 ###### Artículo 173.
 
@@ -2046,91 +2056,83 @@ Se impondrán de dos a cuatro años de prisión y multa de veinte a ciento veint
 
 Las mismas sanciones del artículo anterior se impondrán al que, sin motivo justificado, sin orden de autoridad competente y fuera de los casos en que la ley lo permite, se introduzca furtivamente o con engaño o violencia, o sin permiso de la persona autorizada para darlo, en algún establecimiento o espacio público o privado mientras se encuentre cerrado.
 
-#### Capítulo III · VIOLACIÓN A LA INTIMIDAD PERSONAL, VIOLACIÓN A LA INTIMIDAD SEXUAL Y ACECHO
+#### CAPÍTULO III · VIOLACIÓN A LA INTIMIDAD PERSONAL, VIOLACIÓN A LA INTIMIDAD SEXUAL Y ACECHO
 
-##### Sección I · VIOLACIÓN A LA INTIMIDAD PERSONAL
+*Nota: Se reformó mediante decreto 158 de la LXIII Legislatura, publicado en P.O No. 1331 Cuarta Sección de fecha 28 de diciembre de 2020.*
+
+*Nota: Se reformó mediante decreto 82 de la LXV Legislatura, publicado en P.O No. 2406 Tercera Sección de fecha 13 de mayo de 2025.*
+
+##### SECCIÓN I · VIOLACIÓN A LA INTIMIDAD PERSONAL
+
+*Nota: Se adicionó mediante decreto 158 de la LXIII Legislatura, publicado en P.O No. 1331 Cuarta Sección de fecha 28 de diciembre de 2020.*
 
 ###### Artículo 175.
 
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2020*
-
 Sin perjuicio de las sanciones que se impongan por la comisión de otros delitos, se impondrán de tres a cinco años de prisión y multa de cien a trescientas Unidades de Medida y Actualización a la persona que, sin consentimiento de otra o sin autorización judicial, en su caso, y para conocer asuntos relacionados con la intimidad de aquélla:
 
-I. Se apodere de documentos, objetos, imágenes, audios o videos, de cualquier clase, con excepción de los de índoles (sic) sexual; y/o
+I. Se apodere de documentos, objetos, imágenes, audios o videos, de cualquier clase, con excepción de los de índoles sexual; y/o
 
 II. Reproduzca, circule o publique, por cualquier medio, los documentos, objetos, imágenes, audios o videos señalados en la fracción anterior; y/o
 
 III. Utilice medios técnicos o tecnologías de la información para escuchar u observar, transmitir, grabar o reproducir imágenes, audios o videos en espacios privados, con excepción de aquéllos de índole sexual.
 
-*REFORMADO, P.O. 9 DE OCTUBRE DE 2024*
-
 Si la persona fuese servidora o servidor público y utilizare los medios o circunstancias que el encargo le proporcione, se incrementará en una tercera parte la pena prevista y además se procederá a su destitución y la inhabilitación de cinco a diez años para su desempeño en el mismo orden.
 
 Este delito se perseguirá por querella de parte.
 
-##### Sección II · VIOLACIÓN A LA INTIMIDAD SEXUAL
+*Nota: Se reformó mediante decreto 158 de la LXIII Legislatura, publicado en P.O No. 1331 Cuarta Sección de fecha 28 de diciembre de 2020.*
+
+*Nota: Se reformó el párrafo segundo mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
+
+##### SECCIÓN II · VIOLACIÓN A LA INTIMIDAD SEXUAL
+
+*Nota: Se adicionó mediante decreto 158 de la LXIII Legislatura, publicado en P.O No. 1331 Cuarta Sección de fecha 28 de diciembre de 2020.*
 
 ###### Artículo 175 Bis.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 10 DE JUNIO DE 2026*
-
 Comete el delito de violación a la intimidad sexual, aquella persona que divulgue, comparta, distribuya o publique imágenes, videos o audios de contenido íntimo sexual de una persona, sin su consentimiento, su aprobación o su autorización.
-
-*ADICIONADO, P.O. 28 DE DICIEMBRE DE 2020*
 
 Así como quien produzca, edite, videograbe, audiograbe, fotografíe, imprima o elabore imágenes, audios o videos con contenido íntimo sexual de una persona sin su consentimiento, sin su aprobación, o sin su autorización.
 
-*ADICIONADO, P.O. 28 DE DICIEMBRE DE 2020*
-
 Estas conductas se sancionarán con una pena de tres a seis años de prisión y una multa de quinientos a mil Unidades de Medida y Actualización.
-
-*REFORMADO, P.O. 10 DE JUNIO DE 2026*
 
 Se impondrán las mismas penas previstas en el párrafo anterior cuando las imágenes, videos o audios de contenido íntimo sexual que se divulguen, compartan, distribuyan o publiquen no correspondan con la persona que es señalada o identificada en los mismos, así como a quien haciendo uso de la inteligencia artificial, manipule imágenes, audios o videos de contenido íntimo sexual de una persona, para crear hechos falsos con apariencia real, con el propósito de divulgar, difundir, distribuir, publicar, exhibir, intercambiar y/o compartirlos a través de materiales impresos, correo electrónico, mensajes telefónicos, redes sociales o cualquier otro medio tecnológico, sin su consentimiento, su aprobación o su autorización.
 
-*ADICIONADO, P.O. 28 DE DICIEMBRE DE 2020*
-
 El mínimo y el máximo de la sanción señalada en este artículo se aumentará hasta en una mitad:
 
-I. Cuando el delito sea cometido por la o el cónyuge, concubinario o concubina, o por cualquier persona con la que la víctima tenga o haya tenido una relación sentimental, afectiva o de confianza;
+I.- Cuando el delito sea cometido por la o el cónyuge, concubinario o concubina, o por cualquier persona con la que la víctima tenga o haya tenido una relación sentimental, afectiva o de confianza;
 
-II. Cuando el delito sea cometido por una o un servidor público en ejercicio de sus funciones;
+II.- Cuando el delito sea cometido por una o un servidor público en ejercicio de sus funciones;
 
-III. Cuando se cometa contra una persona que no pueda comprender el significado del hecho o no tenga la capacidad para resistirlo;
+III.- Cuando se cometa contra una persona que no pueda comprender el significado del hecho o no tenga la capacidad para resistirlo;
 
-IV. Cuando se obtenga algún tipo de beneficio no lucrativo o con fines lucrativos;
+IV.- Cuando se obtenga algún tipo de beneficio no lucrativo o con fines lucrativos;
 
-V. Cuando a consecuencia de los efectos o impacto del delito, la víctima atente contra su integridad o contra su propia vida;
+V.- Cuando a consecuencia de los efectos o impacto del delito, la víctima atente contra su integridad o contra su propia vida;
 
-VI. Cuando la víctima se encuentre en situaciones de vulnerabilidad por su condición económica, social, cultural o étnica;
+VI.- Cuando la víctima se encuentre en situaciones de vulnerabilidad por su condición económica, social, cultural o étnica;
 
-VII. Cuando la o el sujeto activo haya obtenido, para tales efectos, dicho material mediante robo o acceso no autorizado o intervención de comunicaciones o de archivos privados, o cualquier otro medio de obtención sin consentimiento de la víctima;
+VII.- Cuando la o el sujeto activo haya obtenido, para tales efectos, dicho material mediante robo o acceso no autorizado o intervención de comunicaciones o de archivos privados, o cualquier otro medio de obtención sin consentimiento de la víctima;
 
-*REFORMADA, P.O. 10 DE JUNIO DE 2026*
+VIII.- Cuando la o el sujeto activo sea ministro de cualquier culto;
 
-VIII. Cuando la o el sujeto activo sea ministro de cualquier culto;
+IX.- Cuando los actos se cometan en un contexto de violencia de género; y
 
-*ADICIONADA, P.O. 10 DE JUNIO DE 2026*
-
-IX. Cuando los actos se cometan en un contexto de violencia de género; y
-
-*ADICIONADA, P.O. 10 DE JUNIO DE 2026*
-
-X. Cuando la víctima sea menor de edad.
-
-*ADICIONADO, P.O. 28 DE DICIEMBRE DE 2020*
+X.- Cuando la víctima sea menor de edad.
 
 Si la persona fuese servidora o servidor público se procederá a la destitución de su empleo, cargo o comisión y a la inhabilitación de cinco a diez años para su desempeño en el mismo orden.
 
-*ADICIONADO, P.O. 28 DE DICIEMBRE DE 2020*
-
 En todo caso, el Ministerio Público o la autoridad judicial, en el ámbito de su competencia, solicitará u ordenará el retiro y eliminación inmediata de la publicación de las imágenes, audios o videos no autorizados a las plataformas o medios de que se tratare, a efectos de salvaguardar la integridad de la víctima.
 
-##### Sección III · ACECHO
+*Nota: Se adicionó mediante decreto 158 de la LXIII Legislatura, publicado en P.O No. 1331 Cuarta Sección de fecha 28 de diciembre de 2020.*
+
+*Nota: Se reformaron los párrafos primero y cuarto y la fracción VIII, y se adicionaron las fracciones IX y X mediante decreto 245 de la LXV Legislatura, publicado en P.O No. 2670 Segunda Sección de fecha 10 de junio de 2026.*
+
+##### SECCIÓN III · ACECHO
+
+*Nota: Se adicionó mediante decreto 82 de la LXV Legislatura, publicado en P.O No. 2406 Tercera Sección de fecha 13 de mayo de 2025.*
 
 ###### Artículo 175 Ter.
-
-*ADICIONADO, P.O. 13 DE MAYO DE 2025*
 
 Comete el delito de acecho quien siga, vigile o se comunique, de manera continua y persistente con alguna persona en contra de su voluntad, provocándole miedo o temor.
 
@@ -2138,51 +2140,67 @@ Al que cometa el delito de acecho se le impondrá una pena de dos a cuatro años
 
 El mínimo y el máximo de la sanción señalada en este artículo se incrementarán hasta en una mitad cuando concurra cualquiera de las circunstancias siguientes:
 
-I. Cuando la conducta provenga de una persona adulta en contra de una persona menor de edad;
+I.- Cuando la conducta provenga de una persona adulta en contra de una persona menor de edad;
 
-II. Cuando los actos se cometan en contra de una mujer, de una persona adulta mayor o de una persona especialmente vulnerable por su condición de discapacidad o situación socioeconómica;
+II.- Cuando los actos se cometan en contra de una mujer, de una persona adulta mayor o de una persona especialmente vulnerable por su condición de discapacidad o situación socioeconómica;
 
-III. Cuando los actos se cometan en razón de la identidad de género u orientación sexual de la persona víctima;
+III.- Cuando los actos se cometan en razón de la identidad de género u orientación sexual de la persona víctima;
 
-IV. Cuando se utilicen dispositivos tecnológicos para la vigilancia, persecución o contacto no deseado, directamente por el agente activo o por interpósita persona; y
+IV.- Cuando se utilicen dispositivos tecnológicos para la vigilancia, persecución o contacto no deseado, directamente por el agente activo o por interpósita persona; y
 
-V. Cuando la conducta altere la vida normal de la víctima, provocándole cambiar su itinerario normal, hábitos, costumbres, número de teléfono, correo electrónico, perfiles de redes sociales, su lugar de residencia o de trabajo.
+V.- Cuando la conducta altere la vida normal de la víctima, provocándole cambiar su itinerario normal, hábitos, costumbres, número de teléfono, correo electrónico, perfiles de redes sociales, su lugar de residencia o de trabajo.
 
 Este delito se perseguirá por querella de parte.
 
-#### Capítulo IV · TORTURA
+*Nota: Se adicionó mediante decreto 82 de la LXV Legislatura, publicado en P.O No. 2406 Tercera Sección de fecha 13 de mayo de 2025.*
+
+#### CAPÍTULO IV · TORTURA
+
+*Nota: Se derogó mediante decreto 193 de la LXII Legislatura, publicado en P.O No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
 
 ###### Artículo 176.
 
-(DEROGADO, P.O. 13 DE JULIO DE 2017)
+DEROGADO.
+
+*Nota: Se derogó mediante decreto 193 de la LXII Legislatura, publicado en P.O No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
 
 ###### Artículo 177.
 
-(DEROGADO, P.O. 13 DE JULIO DE 2017)
+DEROGADO.
+
+*Nota: Se derogó mediante decreto 193 de la LXII Legislatura, publicado en P.O No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
 
 ###### Artículo 178.
 
-(DEROGADO, P.O. 13 DE JULIO DE 2017)
+DEROGADO.
+
+*Nota: Se derogó mediante decreto 193 de la LXII Legislatura, publicado en P.O No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
 
 ###### Artículo 179.
 
-(DEROGADO, P.O. 13 DE JULIO DE 2017)
+DEROGADO.
+
+*Nota: Se derogó mediante decreto 193 de la LXII Legislatura, publicado en P.O No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
 
 ###### Artículo 180.
 
-(DEROGADO, P.O. 13 DE JULIO DE 2017)
+DEROGADO.
 
-#### Capítulo V · DESAPARICIÓN FORZADA DE PERSONAS
+*Nota: Se derogó mediante decreto 193 de la LXII Legislatura, publicado en P.O No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
+
+#### CAPÍTULO V · DESAPARICIÓN FORZADA DE PERSONAS
+
+*Nota: Se derogó mediante decreto 193 de la LXII Legislatura, publicado en P.O No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
 
 ###### Artículo 181.
 
-(DEROGADO, P.O. 13 DE JULIO DE 2017)
+DEROGADO.
 
-#### Capítulo VI · ASALTO
+*Nota: Se derogó mediante decreto 193 de la LXII Legislatura, publicado en P.O No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
+
+#### CAPÍTULO VI · ASALTO
 
 ###### Artículo 181 Bis.
-
-*ADICIONADO, P.O. 14 DE NOVIEMBRE DE 2013*
 
 Al que en despoblado o en paraje solitario haga uso de violencia sobre una persona con el propósito de causarle un mal, obtener un lucro o de exigir su asentimiento para cualquier fin y cualesquiera que sean los medios y el grado de violencia que se emplee, e independientemente de cualquier hecho delictuoso que resulte cometido, se le castigará con prisión de dos a nueve años.
 
@@ -2190,15 +2208,17 @@ Para este efecto se entenderá por paraje solitario o desprotegido aquel que se 
 
 La pena será de diez a treinta años de prisión para el que en caminos o carreteras haga uso de la violencia en contra de los ocupantes de un vehículo, ya sea de transporte público o particular.
 
-###### Artículo 181 Ter.
+*Nota: Se adicionó mediante decreto 77 de la LXI Legislatura, publicado en P.O. 5366 de fecha 14 de noviembre de 2013.*
 
-*ADICIONADO, P.O. 14 DE NOVIEMBRE DE 2013*
+###### Artículo 181 Ter.
 
 Si los salteadores atacaren una población, se aplicarán de veinte a treinta años de prisión a los cabecillas o jefes y de quince a veinte años a los demás.
 
-### Título CUARTO · DELITOS CONTRA LA INVIOLABILIDAD DEL SECRETO
+*Nota: Se adicionó mediante decreto 77 de la LXI Legislatura, publicado en P.O. 5366 de fecha 14 de noviembre de 2013.*
 
-#### Capítulo ÚNICO · REVELACIÓN DE SECRETOS
+### TÍTULO CUARTO · DELITOS CONTRA LA INVIOLABILIDAD DEL SECRETO
+
+#### CAPÍTULO ÚNICO · REVELACIÓN DE SECRETOS
 
 ###### Artículo 182.
 
@@ -2210,35 +2230,27 @@ En este caso, este delito será perseguido por querella de parte.
 
 Se impondrán de dos a cuatro años de prisión y multa de ciento sesenta a doscientos cuarenta días de salario, a quien revele, divulgue o utilice indebidamente, o en perjuicio de otro, información o imágenes obtenidas en una intervención de comunicación privada sin autorización legal.
 
-### Título QUINTO · DELITOS CONTRA EL PATRIMONIO
+### TÍTULO QUINTO · DELITOS CONTRA EL PATRIMONIO
 
-#### Capítulo I · ROBO
+#### CAPÍTULO I · ROBO
 
 ###### Artículo 184.
 
-*REFORMADO, P.O. 14 DE NOVIEMBRE DE 2013*
-
 Comete el delito de robo el que se apodere de una cosa ajena mueble, sin derecho y sin consentimiento de la persona que pueda disponer de ella con arreglo a la ley. Este delito se sancionará en los términos siguientes:
-
-*REFORMADA, P.O. 11 DE DICIEMBRE DE 2023*
 
 I. Cuando el monto de lo robado no exceda de cien veces el valor diario de la Unidad de Medida y Actualización, de seis meses a dos años de prisión y multa de veinte a cincuenta veces el valor diario de la Unidad de Medida y Actualización;
 
-*REFORMADA, P.O. 11 DE DICIEMBRE DE 2023*
-
 II. Cuando el monto de lo robado exceda de cien, pero no de trescientas veces el valor diario de la Unidad de Medida y Actualización, de dos a cuatro años de prisión y multa de cincuenta a cien veces el valor diario de la Unidad de Medida y Actualización;
-
-*REFORMADA, P.O. 11 DE DICIEMBRE DE 2023*
 
 III. Cuando el monto de lo robado exceda de trescientas, pero no de seiscientas veces el valor diario de la Unidad de Medida y Actualización, de cuatro a seis años de prisión y multa de cien a doscientas veces el valor diario de la Unidad de Medida y Actualización;
 
-*REFORMADA, P.O. 11 DE DICIEMBRE DE 2023*
-
 IV. Cuando el monto de lo robado exceda de seiscientas, pero no de mil veces el valor diario de la Unidad de Medida y Actualización, de seis a ocho años de prisión y multa de doscientas a cuatrocientas veces el valor diario de la Unidad de Medida y Actualización;
 
-*REFORMADA, P.O. 11 DE DICIEMBRE DE 2023*
-
 V. Cuando el monto de lo robado exceda de mil veces el valor diario de la Unidad de Medida y Actualización, de ocho a diez años de prisión y multa de cuatrocientas a seiscientas veces el valor diario de la Unidad de Medida y Actualización.
+
+*Nota: Se reformó mediante decreto 77 de la LXI Legislatura, publicado en P.O. 5366 de fecha 14 de noviembre de 2013.*
+
+*Nota: Se reformaron las fracciones I, II, III, IV y V mediante decreto 285 de la LXIV Legislatura, publicado en el P.O. del Estado No. 2066 Quinta Sección de fecha 11 de diciembre de 2023.*
 
 ###### Artículo 185.
 
@@ -2250,8 +2262,6 @@ Para estimar la cuantía del robo se atenderá al monto comercial de la cosa, pe
 
 ###### Artículo 187.
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
-
 Se equipara al robo y se sancionará como tal:
 
 I. La disposición o apoderamiento de una cosa mueble, ejecutada dolosamente por su dueño, si la cosa se encuentra en poder de otro a título de prenda o de depósito decretado por una autoridad jurisdiccional competente o hecho con su intervención, o mediante contrato público o privado;
@@ -2259,6 +2269,8 @@ I. La disposición o apoderamiento de una cosa mueble, ejecutada dolosamente por
 II. El aprovechamiento de algún fluido, líneas de televisión por cable, telefónicas y de internet, sin consentimiento de la persona que legalmente pueda disponer y autorizar aquel;
 
 III. El hecho de encontrarse una cosa perdida y no entregarla a su dueño a sabiendas de quién es.
+
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
 
 ###### Artículo 188.
 
@@ -2288,8 +2300,6 @@ Además pagará a la víctima u ofendido, como reparación del daño, el doble d
 
 ###### Artículo 193.
 
-*REFORMADO, P.O. 11 DE DICIEMBRE DE 2023*
-
 Además de la sanción que corresponda al agente por la comisión del delito de robo simple:
 
 A) Se aumentarán de seis meses a dos años de prisión, en los siguientes casos:
@@ -2316,7 +2326,7 @@ I. Cuando se realice aprovechando alguna relación de trabajo, servicio u hospit
 
 II. Cuando se cometa por un servidor público que actúe en ejercicio y con motivo de sus funciones;
 
-III. (DEROGADA, P.O. 16 DE AGOSTO DE 2024)
+III. DEROGADA;
 
 IV. Cuando recaiga sobre materiales destinados a la prestación de un servicio público;
 
@@ -2326,15 +2336,13 @@ VI. Cuando se cometa por quien haya sido o sea miembro de algún cuerpo de segur
 
 VII. Cuando recaiga sobre material, infraestructura o parte de ésta, que proporcione suministro de agua, energía eléctrica o cualquier otro servicio público o privado;
 
-VIII. (DEROGADA, P.O. 22 DE OCTUBRE DE 2025)
+VIII. SE DEROGA;
 
 IX. Cuando recaiga sobre componente o mobiliario del equipamiento urbano e infraestructura vial y urbana del Estado y/o los Municipios.
 
 Se entenderá por equipamiento urbano el conjunto de inmuebles, instalaciones, construcciones y mobiliario utilizado para prestar a la población los servicios urbanos para desarrollar actividades económicas, sociales, culturales, deportivas, educativas de traslado y abasto.
 
 Se entenderá por infraestructura vial y urbana la pavimentación de calles y avenidas; el mantenimiento de vías; la construcción y rehabilitación de la red de agua potable; urbanización; ciclovías; puentes; alumbrado público; drenaje y alcantarillado.
-
-*REFORMADO [N. DE E. ADICIONADO], P.O. 22 DE OCTUBRE DE 2025*
 
 C) Se aumentarán de uno a cuatro años de prisión, en los siguientes casos:
 
@@ -2344,35 +2352,51 @@ II. Cuando recaiga sobre implementos o infraestructura de producción acuícola;
 
 III. Cuando recaiga sobre embarcaciones, motores o redes, destinados a la actividad pesquera o acuícola.
 
-*ADICIONADO [N. DE E. REUBICADO], P.O. 22 DE OCTUBRE DE 2025*
-
 D) Se aumentarán de dos a nueve años de prisión, en el siguiente caso:
 
-I. Cuando recaiga sobre bienes de instituciones educativas, sean públicas o privadas de nivel básico, medio o superior, centros de investigación, espacios culturales o científicos y museos.
-
-En caso de reincidencia se aumentará en una tercera parte la sanción que corresponda.
+I. Cuando recaiga sobre bienes de instituciones educativas, sean públicas o privadas de nivel básico, medio o superior, centros de investigación, espacios culturales o científicos y museos. En caso de reincidencia se aumentará en una tercera parte la sanción que corresponda.
 
 El delito previsto en la presente fracción, se perseguirá de oficio.
 
-###### Artículo 194.
+*Nota: Se reformó el primer párrafo y se adicionan las fracciones XII, XIII y XIV mediante decreto 77 de la LXI Legislatura, publicado en P.O. 5366 de fecha 14 de noviembre de 2013.*
 
-*REFORMADO, P.O. 8 DE ABRIL DE 2022*
+*Nota: Se adicionó la fracción XV mediante decreto 232 de la LXI Legislatura, publicado en P.O.5639 de fecha 26 de diciembre de 2014.*
+
+*Nota: Se adicionó la fracción XVI mediante decreto 146 de la LXII Legislatura, publicado en P.O. 0435 de fecha 15 de mayo de 2017.*
+
+*Nota: Se reformaron las fracciones III y VI mediante decreto 173 de la LXIII Legislatura, publicado en P.O. 1318 Segunda Sección de fecha 8 de diciembre de 2020.*
+
+*Nota: Se reformó mediante decreto 285 de la LXIV Legislatura, publicado en el P.O. del Estado No. 2066 Quinta Sección de fecha 11 de diciembre de 2023.*
+
+*Nota: Se reformó mediante decreto 285 de la LXIV Legislatura, publicado en el P.O. del Estado No. 2066 Quinta Sección de fecha 11 de diciembre de 2023.*
+
+*Nota: Se derogó la fracción III del apartado B) y se adicionó un apartado C) con la fracción I, mediante decreto 393 de la LXIV Legislatura, publicado en el P.O. del Estado No. 2232 Quinta Sección de fecha 16 de agosto de 2024.*
+
+*Nota: Se reformó el inciso C) y se adicionó un último párrafo a la fracción I mediante decreto 74 de la LXV Legislatura, publicado en el P.O. 2381 Segunda Sección de fecha 31 de marzo de 2025.*
+
+*Nota: Se derogó la fracción VIII del inciso B); se reformó el inciso C) y, se adicionó el inciso D) mediante decreto 141 de la LXV Legislatura, publicado en el P.O. 2519 Tercera Sección de fecha 22 de octubre de 2025.*
+
+###### Artículo 194.
 
 La sanción que conforme a este Código deba imponerse por la comisión del delito de robo simple, se aumentará de uno a cinco años de prisión cuando se cometa en edificio, vivienda, aposento o cuarto que estén habitados o inhabitados pero destinados para habitación o en lugar cerrado, así como en aquellos lugares o establecimientos destinados a actividades comerciales. Comprende esta denominación no sólo los que estén fijos en la tierra, sino también los movibles, sea cual fuere la materia de que estén construidos. En los mismos términos se sancionará al que se apodere de un vehículo estacionado y no ocupado por persona alguna, así como a quien sustraiga de instituciones públicas o privadas destinadas a prestar los servicios de salud, cualquier tipo de insumos médicos, ya sean materiales médicos o medicamentos.
 
-###### Artículo 195.
+*Nota: Se reformó mediante decreto 84 de la LXIII Legislatura, publicado en P.O.1076 de fecha 10 de diciembre de 2019.*
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
+*Nota: Se reformó mediante decreto 4 de la LXIV Legislatura, publicado en P.O.1545 Segunda Sección de fecha 22 de octubre de 2021.*
+
+*Nota: Se reformó mediante decreto 45 de la LXIV Legislatura, publicado en P.O.1658 Segunda Sección de fecha 8 de abril de 2022.*
+
+###### Artículo 195.
 
 En todo caso de robo, la autoridad jurisdiccional competente podrá suspender al sentenciado por un tiempo igual al de la sanción de prisión impuesta, en el ejercicio de los derechos de patria potestad, tutela, curatela, perito, depositario o interventor judicial, síndico o interventor en concursos o quiebras, asesor o representante de ausentes y en el ejercicio de cualquier profesión de las que exijan título.
 
-#### Capítulo II · ABIGEATO
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
+
+#### CAPÍTULO II · ABIGEATO
 
 ###### Artículo 196.
 
-*REFORMADO, P.O. 20 DE JULIO DE 2026*
-
-Comete del (sic) delito de abigeato el que se apodere, sin derecho y sin consentimiento de quien legalmente pueda disponer de ellos e independientemente del lugar en que se encuentren, de uno o más semovientes de cualquier especie ganadera, formen o no hato, o de una o más colonias de abejas en un apiario o meliponario.
+Comete del delito de abigeato el que se apodere, sin derecho y sin consentimiento de quien legalmente pueda disponer de ellos e independientemente del lugar en que se encuentren, de uno o más semovientes de cualquier especie ganadera, formen o no hato, o de una o más colonias de abejas en un apiario o meliponario.
 
 Para los efectos de este capítulo:
 
@@ -2398,31 +2422,35 @@ Las mismas penas se aplicarán a quien destruya colonias o colmenas de abejas, p
 
 Cuando la destrucción de colonias o colmenas de abejas, panales, abejas, miel y productos apícolas se deriven del uso y aplicación de plaguicidas y herbicidas, el cual genere perjuicio al patrimonio del productor y que éste sea superior a quinientas unidades de medida y actualización, se aumentará hasta en una mitad la pena que corresponda.
 
+*Nota: Se reformó mediante decreto 232 de la LXI Legislatura, publicado en P.O.5639 de fecha 26 de diciembre de 2014.*
+
+*Nota: Se reformó mediante decreto 216 de la LXII Legislatura, publicado en el P.O. No. 582, Segunda Sección, de fecha 12 de diciembre de 2017.*
+
+*Nota: Se reformaron las fracciones I, II y III del inciso c) mediante decreto 137 de la LXIV Legislatura, publicado en el P.O. del Estado No. 1794, Tercera Sección, de fecha 26 de octubre de 2022.*
+
+*Nota: Se reformó mediante decreto 97 de la LXV Legislatura, publicado en el P.O. del Estado No. 2447, Tercera Sección, de fecha 9 de julio de 2025.*
+
+*Nota: Se reformó mediante decreto 258 de la LXV Legislatura, publicado en el P.O. del Estado No. 2698 Segunda Sección, de fecha 20 de julio de 2026.*
+
 ###### Artículo 196 Bis.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE JULIO DE 2025*
+Se equiparará al abigeato la sustracción o el apoderamiento sin derecho y sin consentimiento de quien legalmente pueda disponer de aves, conejos o peces, de cuya crianza pueda o no consistir en una actividad de producción pecuaria y se encuentren en las granjas destinadas a estos efectos. Este delito se sancionará de la forma siguiente:
 
-Se equiparará al abigeato la sustracción o el apoderamiento sin derecho y sin consentimiento de quien legalmente pueda disponer de aves, conejos o peces, de cuya crianza pueda o no consistir en una actividad de producción pecuaria y se encuentren en las granjas destinadas a estos efectos.
+I.- Con prisión de tres meses a un año y multa de cien a doscientos días de salario cuando se cometa en hasta cinco aves que no rebasen un metro de altura cada una; conejos; o el equivalente a 20 kilogramos de peces de granja.
 
-*ADICIONADO [N. DE E. CON SUS FRACCIONES], P.O. 26 DE DICIEMBRE DE 2014*
+II.- Con prisión de uno a dos años y multa de doscientos a trescientos días de salario cuando se cometa en más de cinco aves que no rebasen un metro de altura cada una; conejos; o el equivalente a 20 kilogramos de peces de granja.
 
-Este delito se sancionará de la forma siguiente:
+III.- Con prisión de dos a cuatro años y multa de trescientos a cuatrocientos días de salario cuando se cometa en un ave con altura mayor de un metro.
 
-I. Con prisión de tres meses a un año y multa de cien a doscientos días de salario cuando se cometa en hasta cinco aves que no rebasen un metro de altura cada una; conejos; o el equivalente a 20 kilogramos de peces de granja.
-
-II. Con prisión de uno a dos años y multa de doscientos a trescientos días de salario cuando se cometa en más de cinco aves que no rebasen un metro de altura cada una; conejos; o el equivalente a 20 kilogramos de peces de granja.
-
-III. Con prisión de dos a cuatro años y multa de trescientos a cuatrocientos días de salario cuando se cometa en un ave con altura mayor de un metro.
-
-IV. Con prisión de cuatro a cinco años y multa de cuatrocientos a quinientos días de salario cuando se cometa en dos o más aves con altura mayor de un metro.
-
-*ADICIONADO, P.O. 26 DE DICIEMBRE DE 2014*
+IV.- Con prisión de cuatro a cinco años y multa de cuatrocientos a quinientos días de salario cuando se cometa en dos o más aves con altura mayor de un metro.
 
 En el supuesto de las fracciones I y III, el delito será perseguido por querella de parte.
 
-###### Artículo 196 Bis-I.
+*Nota: Se adicionó mediante decreto 232 de la LXI Legislatura, publicado en P.O. 5639 de fecha 26 de diciembre de 2014.*
 
-*ADICIONADO, P.O. 9 DE JULIO DE 2025*
+*Nota: Se reformó el párrafo primero mediante decreto 97 de la LXV Legislatura, publicado en el P.O. No. 2447, Tercera Sección, de fecha 9 de julio de 2025.*
+
+###### Artículo 196 Bis-I.
 
 Se equiparará también al delito de abigeato y se sancionará con las mismas penas establecidas en el artículo 196, a quién incurra en alguna de las conductas siguientes:
 
@@ -2434,123 +2462,129 @@ III. Al que destace o sacrifique ganado sin el consentimiento de quien legalment
 
 IV. Al que permita el sacrificio de ganado robado en rastros a sabiendas o sin cerciorarse de la legal procedencia del mismo.
 
-###### Artículo 196 Ter.
+*Nota: Se adicionó mediante decreto 97 de la LXV Legislatura, publicado en el P.O. No. 2447, Tercera Sección, de fecha 9 de julio de 2025.*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE JULIO DE 2025*
+###### Artículo 196 Ter.
 
 Con independencia de las penas que correspondan por la comisión de otros delitos, para los efectos de este Capítulo las sanciones contenidas en los artículos 196, 196 bis y 196 bis-I, se aumentarán en una mitad cuando:
 
-*ADICIONADO, P.O. 26 DE DICIEMBRE DE 2014*
+a) El delito lo cometan los encargados de la custodia, vigilancia o traslado de los animales materia del ilícito;
 
-a) el delito lo cometan los encargados de la custodia, vigilancia o traslado de los animales materia del ilícito;
+b) El apoderamiento se realice con violencia; o por la noche; o con horadación de paredes o cercas; o con fractura de cerraduras, puertas o ventanas, ya sea al perpetrarse el hecho o después de consumado para lograr la fuga o defender el producto;
 
-*ADICIONADO, P.O. 26 DE DICIEMBRE DE 2014*
+c) Participen del hecho dos o más personas;
 
-b) el apoderamiento se realice con violencia; o por la noche; o con horadación de paredes o cercas; o con fractura de cerraduras, puertas o ventanas, ya sea al perpetrarse el hecho o después de consumado para lograr la fuga o defender el producto;
+d) Participe en el hecho una persona que se dedique a la crianza, cuidado, faena, elaboración o transporte de animales, productos o subproductos de origen animal;
 
-*ADICIONADO, P.O. 26 DE DICIEMBRE DE 2014*
+e) Participe en el hecho el funcionario público o personal habilitado para la identificación individual del ganado o la emisión de documentación oficial para la movilización de animales de producción pecuaria, o colonias o colmenas de abejas, que violando sus deberes o aprovechando su posición o conocimientos técnicos, facilite directa o indirectamente su comisión;
 
-c) participen del hecho dos o más personas;
-
-*ADICIONADO, P.O. 26 DE DICIEMBRE DE 2014*
-
-d) participe en el hecho una persona que se dedique a la crianza, cuidado, faena, elaboración o transporte de animales, productos o subproductos de origen animal;
-
-*REFORMADO, P.O. 3 DE DICIEMBRE DE 2020*
-
-e) Participe en el hecho el funcionario público o personal habilitado para la identificación individual del ganado o la emisión de documentación oficial para la movilización de animales de producción pecuaria, o colonias o colmenas de abejas, que violando sus deberes o aprovechando su posición o conocimientos técnicos, facilite directa o indirectamente su comisión.
-
-*ADICIONADO, P.O. 26 DE DICIEMBRE DE 2014*
-
-f) el delito se desarrolle en diferentes entidades federativas;
-
-*ADICIONADO, P.O. 26 DE DICIEMBRE DE 2014*
+f) El delito se desarrolle en diferentes entidades federativas;
 
 g) El responsable sea, o simule ser, miembro de algún cuerpo de seguridad pública o alguna otra autoridad;
 
-*ADICIONADO, P.O. 26 DE DICIEMBRE DE 2014*
-
 h) El responsable lleve algún arma, aun cuando no haga uso de ella;
 
-*REFORMADO, P.O. 3 DE DICIEMBRE DE 2020*
-
-i) Se trate de sementales o de vientres de registro para el mejoramiento genético.
-
-*ADICIONADO, P.O. 26 DE DICIEMBRE DE 2014*
+i) Se trate de sementales o de vientres de registro para el mejoramiento genético;
 
 j) Los animales sean destazados en el lugar de crianza y sustraídos en todo o en parte.
 
-*ADICIONADO, P.O. 3 DE DICIEMBRE DE 2020*
-
 k) El o los responsables sean propietarios o posesionarios de los predios colindantes o contiguos, de los que sean sustraídos los animales;
-
-*REFORMADO, P.O. 9 DE JULIO DE 2025*
 
 l) Cuando para cometer el delito el sujeto activo utilice o se sirva de documentación falsa o alterada;
 
-*ADICIONADO, P.O. 9 DE JULIO DE 2025*
-
 m) Cuando sea cometido por quien tenga una relación laboral o, la persona o personas que lo realicen tengan un parentesco por consanguinidad o afinidad hasta el cuarto grado con el propietario; y
-
-*ADICIONADO, P.O. 9 DE JULIO DE 2025*
 
 n) Sea perpetrado por persona o personas que estén formalmente registradas como ganaderos en cualquier institución, unión, asociación o agrupación relacionada con la ganadería.
 
-###### Artículo 197.
+*Nota: Se adicionó mediante decreto 232 de la LXI Legislatura, publicado en P.O.5639 de fecha 26 de diciembre de 2014.*
 
-*REFORMADO, P.O. 20 DE JULIO DE 2026*
+*Nota: Se adicionó mediante decreto 216 de la LXII Legislatura, publicado en el P.O. No. 582, Segunda Sección, de fecha 12 de diciembre de 2017.*
+
+*Nota: Se reformó el párrafo primero y los incisos e) e i) y se adicionó los incisos k y l mediante decreto 170 de la LXIII Legislatura, publicado en el P.O. No. 1315 Tercera Sección, de fecha 3 de diciembre de 2020.*
+
+*Nota: Se reformó el párrafo primero y el inciso l), y se adicionaron los incisos m y n mediante decreto 97 de la LXV Legislatura, publicado en el P.O. No. 2447 Tercera Sección, de fecha 9 de julio de 2025.*
+
+###### Artículo 197.
 
 Se impondrán las mismas sanciones que se señalan en el artículo anterior al que para sí o para otros adquiera semovientes, colonias o colmenas de abejas, panales, miel, productos apícolas, aves, conejos o peces robados, a sabiendas de su procedencia u origen ilícitos y a quienes no acrediten su legítima posesión o propiedad ante las autoridades competentes.
 
-###### Artículo 198.
+*Nota: Se reformó mediante decreto 232 de la LXI Legislatura, publicado en P.O.5639 de fecha 26 de diciembre de 2014.*
 
-*REFORMADO, P.O. 20 DE JULIO DE 2026*
+*Nota: Se reformó mediante decreto 170 de la LXIII Legislatura, publicado en el P.O. del Estado No. 1315 Tercera Sección, de fecha 3 de diciembre de 2020.*
+
+*Nota: Se reformó mediante decreto 258 de la LXV Legislatura, publicado en el P.O. del Estado No. 2698 Segunda Sección, de fecha 20 de julio de 2026.*
+
+###### Artículo 198.
 
 Al servidor público que intervenga en la legalización de los documentos que acrediten la propiedad del semoviente, colonias o colmenas de abejas, panales, miel o productos apícolas, o al encargado del rastro o lugar destinado a este fin, si no toma las medidas indispensables para cerciorarse de la procedencia legítima del mismo, se le impondrán de uno a tres años de prisión y multa de cien a trescientas unidades diarias de medida y actualización y destitución del empleo, cargo o comisión.
 
-###### Artículo 199.
+*Nota: Se reformó mediante decreto 414 de la LXIV Legislatura, publicado en P.O. del Estado 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
 
-*REFORMADO, P.O. 20 DE JULIO DE 2026*
+*Nota: Se reformó mediante decreto 258 de la LXV Legislatura, publicado en el P.O. del Estado No. 2698 Segunda Sección, de fecha 20 de julio de 2026.*
+
+###### Artículo 199.
 
 Al que, con o sin documentos, ampare animales en pie o sacrificados, colonias o colmenas de abejas a sabiendas de su origen ilícito, se le impondrán de uno a tres años de prisión y multa de cincuenta a doscientas unidades diarias de medida y actualización. Igual sanción se aplicará al que comercie, posea, suministre y transporte productos o derivados robados de origen animal, miel o productos apícolas.
 
-###### Artículo 200.
+*Nota: Se reformó mediante decreto 232 de la LXI Legislatura, publicado en P.O.5639 de fecha 26 de diciembre de 2014.*
 
-*REFORMADO, P.O. 20 DE JULIO DE 2026*
+*Nota: Se reformó mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
+
+*Nota: Se reformó mediante decreto 97 de la LXV Legislatura, publicado en el P.O. No. 2447 Tercera Sección, de fecha 9 de julio de 2025.*
+
+*Nota: Se reformó mediante decreto 258 de la LXV Legislatura, publicado en el P.O. del Estado No. 2698 Segunda Sección, de fecha 20 de julio de 2026.*
+
+###### Artículo 200.
 
 Al que lucre, comercie, posea, transporte o suministre productos como pieles, carnes, colonias o colmenas de abejas, panales u otros derivados obtenidos del abigeato sin haber tomado las medidas necesarias para cerciorarse de su legal procedencia, se le impondrán las sanciones previstas en la fracción I del inciso e) del artículo 196.
 
-###### Artículo 201.
+*Nota: Se reformó mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
 
-*REFORMADO, P.O. 20 DE JULIO DE 2026*
+*Nota: Se reformó mediante decreto 97 de la LXV Legislatura, publicado en el P.O. No. 2447 Tercera Sección, de fecha 9 de julio de 2025.*
+
+*Nota: Se reformó mediante decreto 258 de la LXV Legislatura, publicado en el P.O. del Estado No. 2698 Segunda Sección, de fecha 20 de julio de 2026.*
+
+###### Artículo 201.
 
 Al que altere, modifique o elimine, fierros, marcas o señales, marque, señale, contramarque o contraseñale semovientes o colonias o colmenas de abejas, subproductos o derivados de origen animal o productos o subproductos de origen apícola, en terreno propio o ajeno, sin el consentimiento de quien legalmente pueda otorgarlo, con o sin ánimo de apropiación, se le impondrán de dos a cuatro años de prisión y multa de cien a trescientas unidades de medida y actualización.
 
-###### Artículo 202.
+*Nota: Se reformó mediante decreto 232 de la LXI Legislatura, publicado en P.O.5639 de fecha 26 de diciembre de 2014.*
 
-*ADICIONADO, P.O. 9 DE JULIO DE 2025*
+*Nota: Se reformó mediante decreto 170 de la LXIII Legislatura, publicado en el P.O. No. 1315 Tercera Sección, de fecha 3 de diciembre de 2020.*
+
+*Nota: Se reformó mediante decreto 97 de la LXV Legislatura, publicado en el P.O. No. 2447 Tercera Sección, de fecha 9 de julio de 2025.*
+
+*Nota: Se reformó mediante decreto 258 de la LXV Legislatura, publicado en el P.O. del Estado No. 2698 Segunda Sección, de fecha 20 de julio de 2026.*
+
+###### Artículo 202.
 
 Se le impondrán hasta dos terceras partes de las sanciones previstas en los artículos 196 y 196 bis, a quien fomente o preste ayuda o auxilio o colaboración o asesore a otro para la comisión de las conductas previstas en los artículos 196, 196 bis y 196 bis-I, con conocimiento previo de las circunstancias, sin perjuicio de los procedimientos que correspondan conforme a la legislación aplicable, y sin perjuicio de las sanciones que correspondan por la comisión de otros delitos.
 
+*Nota: Se derogó mediante decreto 232 de la LXI Legislatura, publicado en P.O.5639 de fecha 26 de diciembre de 2014.*
+
+*Nota: Se reformó mediante decreto 97 de la LXV Legislatura, publicado en el P.O. No. 2447 Tercera Sección, de fecha 9 de julio de 2025.*
+
 ###### Artículo 203.
 
-(DEROGADO, P.O. 26 DE DICIEMBRE DE 2014)
+DEROGADO.
 
-###### Artículo 203 Bis.
+*Nota: Se derogó mediante decreto 232 de la LXI Legislatura, publicado en P.O.5639 de fecha 26 de diciembre de 2014.*
 
-*ADICIONADO, P.O. 26 DE DICIEMBRE DE 2014*
+###### Artículo 203 bis.
 
 Cuando el abigeato sea cometido entre parientes consanguíneos o por afinidad, se ejercitará acción penal únicamente por querella de parte.
 
-#### Capítulo II BIS · DELITO CONTRA LA GANADERÍA
+*Nota: Se adicionó mediante decreto 232 de la LXI Legislatura, publicado en P.O. 5639 de fecha 26 de diciembre de 2014.*
 
-###### Artículo 203 Ter.
+#### CAPÍTULO II BIS · DELITO CONTRA LA GANADERÍA
 
-*ADICIONADO, P.O. 3 DE DICIEMBRE DE 2020*
+*Nota: Se adicionó mediante decreto 170 de la LXIII Legislatura, publicado en el P.O. No. 1315 Tercera Sección, de fecha 3 de diciembre de 2020.*
+
+###### Artículo 203 ter.
 
 Comete el delito contra la ganadería y se le sancionará con prisión de tres a cinco años y multa de doscientas a trescientas Unidades de Medida y Actualización, quien:
 
-a) Introduzca o enajene en territorio estatal, uno o más semovientes de cualquier especie ganadera o una o más colonias o colmenos de abejas o aves, sin la documentación legal que corresponda de conformidad con la Ley de Fomento Pecuario del Estado y demás disposiciones legales aplicables.
+a) Introduzca o enajene en territorio estatal, uno o más semovientes de cualquier especie ganadera o una o más colonias o colmenas de abejas o aves, sin la documentación legal que corresponda de conformidad con la Ley de Fomento Pecuario del Estado y demás disposiciones legales aplicables.
 
 b) Por cualquier medio movilice en tránsito y de paso por el territorio estatal, semovientes de cualquier especie ganadera sin la correspondiente documentación que acredite su legal procedencia, trazabilidad, legal introducción o movilización que refiera su origen y destino.
 
@@ -2568,7 +2602,9 @@ g) Coloque en uno o más semovientes o en una o más colonias o colmenas de abej
 
 h) Utilice o comercialice aretes o dispositivos de identificación oficial de semovientes de cualquier especie ganadera o de colmenas de abejas, sin autorización legal.
 
-#### Capítulo III · ABUSO DE CONFIANZA
+*Nota: Se adicionó mediante decreto 170 de la LXIII Legislatura, publicado en el P.O. No. 1315 Tercera Sección, de fecha 3 de diciembre de 2020.*
+
+#### CAPÍTULO III · ABUSO DE CONFIANZA
 
 ###### Artículo 204.
 
@@ -2600,7 +2636,7 @@ IV. Al que reciba mercancía con subsidio o franquicia para darles un destino de
 
 V. Al gerente, directivo, administrador, mandatario o intermediario de personas morales, o constructor o vendedor que reciba dinero, títulos o valores por el importe total o parcial del precio de alguna compraventa de inmuebles o para constituir un gravamen real sobre éstos y no los destine en todo o en parte al objeto de la operación concertada y disponga de ellos en provecho propio o de tercero.
 
-#### Capítulo IV · FRAUDE
+#### CAPÍTULO IV · FRAUDE
 
 ###### Artículo 206.
 
@@ -2618,13 +2654,13 @@ V. De cuatro a diez años de prisión y multa de ochocientos a mil doscientos d�
 
 VI. De uno a cinco años de prisión y multa de trescientos a seiscientos días de salario cuando no sea posible determinar el monto o valor de lo defraudado.
 
-*ADICIONADO, P.O. 11 DE JUNIO DE 2025*
-
 Cuando el fraude se cometa en contra de una persona adulta mayor o que no pueda comprender el significado del hecho o no tenga la capacidad para resistirlo, las penas se incrementarán en una tercera parte.
 
 Cuando el delito se cometa en contra de tres o más personas, se aumentará la sanción hasta en una mitad.
 
 En el supuesto de la fracción I, el delito será perseguido por querella de parte.
+
+*Nota: Se adicionó un párrafo segundo, recorriéndose los subsecuentes en su orden, mediante decreto 94 de la LXV Legislatura, publicado en el P.O. No. 2427 Tercera Sección, de fecha 11 de junio de 2025.*
 
 ###### Artículo 207.
 
@@ -2644,8 +2680,6 @@ VI. Realice un acto jurídico, contrato o acto judicial, simulado en perjuicio d
 
 VII. Siendo fabricante, empresario, contratista o constructor de una obra, emplee en ésta materiales o realice construcciones de calidad o cantidad inferior a las ofrecidas, si ha recibido el precio convenido o parte de él, o no realice las obras que amparen la cantidad pagada;
 
-*REFORMADA, P.O. 26 DE DICIEMBRE DE 2014*
-
 VIII. Provoque deliberadamente cualquier acontecimiento y simule que se trata de caso fortuito o fuerza mayor, o de un delito, para liberarse de obligaciones, cobrar fianzas o seguros, o recibir apoyos o beneficios de entidades públicas o privadas;
 
 IX. Reciba dinero, valores o cualquier otra cosa mediante el ofrecimiento de encargarse de la defensa penal de una persona, o de la dirección o patrocinio de un asunto civil, administrativo, o de cualquier otra rama de derecho, y no realice lo ofrecido, sea porque no se haga cargo legalmente de la defensa o de la dirección o patrocinio, o porque renuncie a ella o la abandone sin causa justificada;
@@ -2660,11 +2694,11 @@ XIII. Con ánimo de lucro, por sí o por interpósita persona, cause perjuicio a
 
 XIV. Alcance un lucro indebido para sí o para otro valiéndose de alguna manipulación informática, alteración de programas sistematizados, o del empleo no autorizado de datos, o engaño semejante.
 
-#### Capítulo V · USURA
+*Nota: Se reformó la fracción VIII mediante decreto 232 de la LXI Legislatura, publicado en P.O.5639 de fecha 26 de diciembre de 2014.*
+
+#### CAPÍTULO V · USURA
 
 ###### Artículo 208.
-
-*REFORMADO, P.O. 31 DE MARZO DE 2025*
 
 Se impondrán de cuatro a ocho años de prisión y multa de cuatrocientas a un mil Unidades de Medida y Actualización y el pago total de la reparación de los daños y perjuicios ocasionados, a quien:
 
@@ -2676,25 +2710,33 @@ Se considerarán intereses o ganancias notoriamente superiores a las usuales en 
 
 Será considerada como agravante, incrementándose la pena de prisión en una mitad más del máximo previsto, cuando la persona que realice el préstamo no cuente con los permisos necesarios para operar dentro del sistema financiero formal.
 
-(F. DE E., P.O. 2 DE MAYO DE 2025)
+El delito establecido en este artículo se perseguirá de oficio.
 
-El delito establecido en este artículo se perseguirá de oficio
+*Nota: Se reformó mediante decreto 225 de la LXIII Legislatura, publicado en P.O.1437 Quinta Sección de fecha 24 de mayo de 2021.*
 
-#### Capítulo VI · EXTORSIÓN
+*Nota: Se reformó mediante decreto 74 de la LXV Legislatura, publicado en el P.O. 2381 Segunda Sección de fecha 31 de marzo de 2025.*
+
+#### CAPÍTULO VI · EXTORSIÓN (Se deroga)
+
+*Nota: Se derogó mediante decreto 204 de la LXV Legislatura, publicado en P.O. 2618 Tercera Sección de fecha 20 de marzo de 2026.*
 
 ###### Artículo 209.
 
-(DEROGADO, P.O. 20 DE MARZO DE 2026)
+Se deroga.
+
+*Nota: Se reformó mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
+
+*Nota: Se derogó mediante decreto 204 de la LXV Legislatura, publicado en P.O. 2618 Tercera Sección de fecha 20 de marzo de 2026.*
 
 ###### Artículo 210.
 
-(DEROGADO, P.O. 20 DE MARZO DE 2026)
+Se deroga.
 
-#### Capítulo VII · DESPOJO
+*Nota: Se derogó mediante decreto 204 de la LXV Legislatura, publicado en P.O. 2618 Tercera Sección de fecha 20 de marzo de 2026.*
+
+#### CAPÍTULO VII · DESPOJO
 
 ###### Artículo 211.
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE OCTUBRE DE 2024*
 
 Se impondrán de seis meses a cuatro años de prisión y multa de doscientas a cuatrocientas Unidades Diarias de Medida y Actualización al que sin consentimiento de quien tenga derecho a otorgarlo:
 
@@ -2707,6 +2749,8 @@ III. Con el propósito de apropiarse de una fracción o de la totalidad del inmu
 IV. Desvíe o derive las aguas ajenas o haga uso de ellas o de un derecho real que no le pertenezca;
 
 V. Desvíe o derive aguas propias en los casos en que la ley lo prohíbe o ejerza actos de dominio que lesionen derechos del ocupante.
+
+*Nota: Se reformó el párrafo primero mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
 
 ###### Artículo 212.
 
@@ -2722,35 +2766,35 @@ II. El que lo ejecutare fuera reincidente, instigador o dirigente de la invasió
 
 III. El que lo ejecutare fuera servidor público en ejercicio de sus funciones o con motivo de ellas;
 
-*REFORMADA, P.O. 12 DE OCTUBRE DE 2022*
-
 IV. En la ejecución del hecho punible obrara violencia o engaño;
-
-*ADICIONADA, P.O. 12 DE OCTUBRE DE 2022*
 
 V. La víctima sea una persona en situación de vulnerabilidad.
 
+*Nota: Se reformó la fracción IV y se adicionó una fracción V mediante decreto 129 de la LXIV Legislatura, publicado en P.O. 1784*
+
+Tercera Sección de fecha 12 de octubre de 2022.
+
 ###### Artículo 214.
-
-*[N. DE E., DEL ANÁLISIS PARA LA APLICACIÓN DE LA REFORMA DEL P.O. 14 DE NOVIEMBRE DE 2013, SE ADVIERTE QUE EL TEXTO ANTERIOR CONSTABA DE DOS PÁRRAFOS.]*
-
-*REFORMADO, P.O. 14 DE NOVIEMBRE DE 2013*
 
 En el caso de la fracción III del artículo anterior, procederá la destitución del empleo, cargo o comisión.
 
-###### Artículo 214 bis.
+*Nota: Se reformó mediante decreto 77 de la LXI Legislatura, publicado en P.O. 5366 de fecha 14 de noviembre de 2013.*
 
-*REFORMADO, P.O. 9 DE OCTUBRE DE 2024*
+###### Artículo 214 bis.
 
 Cuando el despojo se realice por grupo o grupos de tres o más personas, a los intelectuales y a quienes dirijan la invasión, se les aplicará de siete a doce años de prisión y multa de doscientas a cuatrocientas Unidades de Medida y Actualización.
 
-###### Artículo 214 ter.
+*Nota: Se adicionó mediante decreto 77 de la LXI Legislatura, publicado en P.O. 5366 de fecha 14 de noviembre de 2013.*
 
-*ADICIONADO, P.O. 14 DE NOVIEMBRE DE 2013*
+*Nota: Se reformó mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
+
+###### Artículo 214 ter.
 
 Estos delitos se perseguirán por querella, salvo el caso previsto en el artículo anterior en que se procederá de oficio.
 
-#### Capítulo VIII · DAÑO EN PROPIEDAD AJENA
+*Nota: Se adicionó mediante decreto 77 de la LXI Legislatura, publicado en P.O. 5366 de fecha 14 de noviembre de 2013.*
+
+#### CAPÍTULO VIII · DAÑO EN PROPIEDAD AJENA
 
 ###### Artículo 215.
 
@@ -2780,11 +2824,9 @@ Si además de los daños directos resulta consumado algún otro ilícito, se apl
 
 Los delitos previstos en el presente Capítulo serán perseguidos por querella de parte, salvo que los delitos se cometan mediante incendio, inundación o explosión.
 
-#### Capítulo IX · ENCUBRIMIENTO POR RECEPTACIÓN
+#### CAPÍTULO IX · ENCUBRIMIENTO POR RECEPTACIÓN
 
 ###### Artículo 218.
-
-*REFORMADA, P.O. 11 DE DICIEMBRE DE 2023*
 
 A quien a sabiendas de la comisión de un delito y sin haber participado en éste, adquiera o reciba el producto del mismo, se le impondrán de seis meses a cuatro años de prisión y multa de ciento cincuenta a doscientos cincuenta veces el valor diario de la Unidad de Medida y Actualización.
 
@@ -2792,15 +2834,15 @@ Si el que recibió la cosa en venta, prenda o bajo cualquier otro concepto, no t
 
 Además de las sanciones que correspondan, la prisión se aumentará en tres cuartas partes, cuando quien adquiera o reciba la cosa se dedique en forma permanente o habitual a la compraventa o pignoración de objetos, accesorios o partes nuevas o usadas, a sabiendas de su procedencia ilícita.
 
-A las sanciones que correspondan, el mínimo y el máximo de la pena se aumentarán en una mitad, cuando la persona adquiera o reciba material, componente o mobiliario del equipamiento urbano o infraestructura vial y urbana o cualquier otra o parte de ésta que proporcione suministro de agua, energía eléctrica o cualquier otro servicio público o privado, por no obtener la plena identificación de la persona o personas que entregan el o los bienes, a través de los documentos de identificación oficial vigentes, así como constancia de manifestación expresa e inequívoca de ser el legítimo poseedor o propietario, si resultare robada.
+A las sanciones que correspondan, el mínimo y el máximo de la pena se aumentarán en una mitad, cuando la persona adquiera o reciba material, componente o mobiliario del equipamiento urbano o infraestructura vial y urbana o cualquier otra o parte de ésta que proporcione suministro de agua, energía eléctrica o cualquier otro servicio público o privado, por no obtener la plena identificación de la persona o personas que entregan el o los bienes, a través de los documentos de identificación oficial vigentes, así como constancia de manifestación expresa e inequívoca de ser el legítimo poseedor o propietario, si resultare robada. Se deroga.
 
-*DEROGADO ÚLTIMO PÁRRAFO, P.O. 11 DE DICIEMBRE DE 2023*
+*Nota: Se reformó mediante decreto 77 de la LXI Legislatura, publicado en P.O. 5366 de fecha 14 de noviembre de 2013.*
+
+*Nota: Se reformó mediante decreto 285 de la LXIV Legislatura, publicado en el P.O. del Estado No. 2066 Quinta Sección de fecha 11 de diciembre de 2023.*
 
 ###### Artículo 219.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE OCTUBRE DE 2024*
-
-Se impondrán de dos a cuatro años de prisión y multa de ciento ochenta doscientos ochentas (sic) Unidades Diarias de Medida y Actualización, a quien sin haber participado en la comisión del delito de robo de vehículo y a sabiendas de la procedencia ilícita de dos o más de estos vehículos:
+Se impondrán de dos a cuatro años de prisión y multa de ciento ochenta doscientos ochentas Unidades Diarias de Medida y Actualización, a quien sin haber participado en la comisión del delito de robo de vehículo y a sabiendas de la procedencia ilícita de dos o más de estos vehículos:
 
 I. Los desmantele o comercialice conjunta o separadamente sus partes;
 
@@ -2818,15 +2860,17 @@ Se aumentará hasta en una mitad la sanción de prisión impuesta, si quien come
 
 Se aplicará la mitad de las sanciones que correspondan a quien de acuerdo con las circunstancias en que adquiera o reciba, debió suponer la procedencia ilegítima de los vehículos.
 
-#### Capítulo IX BIS · OPERACIONES CON RECURSOS DE PROCEDENCIA ILÍCITA
+*Nota: Se reformó el párrafo primero mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
+
+#### CAPÍTULO IX BIS · OPERACIONES CON RECURSOS DE PROCEDENCIA ILÍCITA
+
+*Nota: Se adicionó capítulo mediante decreto 53 de la LXIII Legislatura, publicado en P.O.0949 Tercera Sección de fecha 10 de junio de 2019.*
 
 ###### Artículo 219 BIS.
 
-*ADICIONADO, P.O. 10 DE JUNIO DE 2019*
-
 Se impondrá de cinco a quince años de prisión y de mil a cinco mil Unidades de Medida y Actualización al que, por sí o por interpósita persona, realice cualquiera de las siguientes conductas:
 
-I. Enajene, administre, custodie, posea, cambie, convierta, deposite, retire, dé, invierta, traspase, transporte o transfiera, dentro del territorio estatal, o de este hacia fuera o a la inversa, recursos, derechos o bienes de cualquier naturaleza, cuando tenga conocimiento de que proceden o representan el producto de una actividad ilícita,
+I. Enajene, administre, custodie, posea, cambie, convierta, deposite, retire, dé, invierta, traspase, transporte o transfiera, dentro del territorio estatal, o de este hacia fuera o a la inversa, recursos, derechos o bienes de cualquier naturaleza, cuando tenga conocimiento de que proceden o representan el producto de una actividad ilícita.
 
 II. Oculte, encubra o pretenda ocultar o encubrir la naturaleza, origen, ubicación, destino, movimiento, propiedad o titularidad de recursos, derechos o bienes, cuando tenga conocimiento de que proceden o representan el producto de una actividad ilícita.
 
@@ -2840,49 +2884,49 @@ Para efectos de este Capítulo se entenderá que son producto de una actividad i
 
 Cuando la autoridad competente, en ejercicio de sus facultades de fiscalización, encuentre elementos que permitan presumir la comisión de alguno de los delitos referidos en este Capítulo deberá ejercer, respecto de estos, las facultades de comprobación que le confieren las leyes y denunciar los hechos que puedan constituir dicho ilícito.
 
-###### Artículo 219 Ter.
+*Nota: Se adicionó mediante decreto 53 de la LXIII Legislatura, publicado en P.O.0949 Tercera Sección de fecha 10 de junio de 2019.*
 
-*ADICIONADO, P.O. 10 DE JUNIO DE 2019*
+###### Artículo 219 Ter.
 
 La misma penalidad del artículo anterior se impondrá a quien fomente o preste ayuda o auxilio o colaboración o asesore a otro para la comisión de las conductas previstas en las fracciones I y II del artículo 219 bis, con conocimiento previo de las circunstancias, sin perjuicio de los procedimientos que correspondan conforme a la legislación aplicable, y sin perjuicio de las sanciones que correspondan por la comisión de otros delitos.
 
-###### Artículo 219 Quáter.
+*Nota: Se adicionó mediante decreto 53 de la LXIII Legislatura, publicado en P.O.0949 Tercera Sección de fecha 10 de junio de 2019.*
 
-*ADICIONADO, P.O. 10 DE JUNIO DE 2019*
+###### Artículo 219 Quáter.
 
 Se impondrán de tres a diez años de prisión y de ochocientas a dos mil seiscientas Unidades de Medida y Actualización a quien haga uso de recursos de procedencia ilícita para alentar alguna actividad que la ley prevea como tipo penal o ayudar a cualquier persona a eludir las consecuencias jurídicas de su participación en un delito a través de la realización de cualquiera de las conductas señaladas en las fracciones I y II del artículo 219 bis, siempre que no se incurra en el delito de operaciones con recursos de procedencia ilícita.
 
-###### Artículo 219 Quinquies.
+*Nota: Se adicionó mediante decreto 53 de la LXIII Legislatura, publicado en P.O.0949 Tercera Sección de fecha 10 de junio de 2019.*
 
-*ADICIONADO, P.O. 10 DE JUNIO DE 2019*
+###### Artículo 219 Quinquies.
 
 Se impondrán de tres a nueve años de prisión y de mil a dos mil quinientas Unidades de Medida y Actualización al que permita que se intitulen bajo su nombre, bienes o derechos adquiridos con recursos, derechos o bienes que procedan o representen el producto de una actividad ilícita cuando haya tenido conocimiento previo de esta última circunstancia.
 
 Cuando la persona que realiza los actos jurídicos, con el resultado mencionado en el párrafo anterior, revele a la autoridad competente la identidad de quien haya aportado los recursos o de quien se conduzca como dueño, la pena podrá ser reducida hasta en dos terceras partes.
 
-###### Artículo 219 Sexies.
+*Nota: Se adicionó mediante decreto 53 de la LXIII Legislatura, publicado en P.O.0949 Tercera Sección de fecha 10 de junio de 2019.*
 
-*ADICIONADO, P.O. 10 DE JUNIO DE 2019*
+###### Artículo 219 Sexies.
 
 Se impondrá de cuatro a doce años de prisión y de mil a tres mil Unidades de Medida y Actualización, a quien realice cualquiera de las conductas señaladas en las fracciones I y II del artículo 219 bis, sin conocimiento de que proceden o representan el producto de una actividad ilícita, siempre que, de las características de la operación o de las circunstancias de los sujetos involucrados y elementos objetivos acreditables, pueda desprenderse aquella ilicitud del origen de los bienes y recursos.
 
 Cuando la persona que realiza la conducta referida en el párrafo anterior, revele a la autoridad competente la identidad de quien haya aportado los recursos o de quien se conduzca como dueño, la pena podrá ser reducida hasta en dos terceras partes.
 
-###### Artículo 219 Septies.
+*Nota: Se adicionó mediante decreto 53 de la LXIII Legislatura, publicado en P.O.0949 Tercera Sección de fecha 10 de junio de 2019.*
 
-*ADICIONADO, P.O. 10 DE JUNIO DE 2019*
+###### Artículo 219 Septies.
 
 Las penas previstas en este Capítulo se aumentarán, desde un tercio hasta en una mitad, si la conducta es cometida por servidores públicos encargados de prevenir, detectar, denunciar, investigar o juzgar la comisión de delitos o ejecutar las sanciones penales, así como a los ex servidores públicos que hayan estado encargados de tales funciones, que cometan dicha conducta en los dos años posteriores a su terminación. Además, se les impondrá inhabilitación para desempeñar empleo, cargo o comisión hasta por un tiempo igual al de la pena de prisión impuesta, la cual comenzará a partir del cumplimiento de dicha pena.
 
 Asimismo, las penas previstas en este Capítulo se aumentarán hasta en una mitad si quien realiza cualquiera de las conductas previstas en los artículos 219 bis, fracciones I y II, 219 Ter y 219 Quáter, utiliza a personas menores de 18 años de edad o personas que no tienen capacidad para comprender el significado del hecho o que no tienen capacidad para resistirlo.
 
-### Título SEXTO · DELITOS CONTRA LA FAMILIA
+*Nota: Se adicionó mediante decreto 53 de la LXIII Legislatura, publicado en P.O.0949 Tercera Sección de fecha 10 de junio de 2019.*
 
-#### Capítulo I · DELITOS CONTRA EL ESTADO CIVIL
+### TÍTULO SEXTO · DELITOS CONTRA LA FAMILIA
+
+#### CAPÍTULO I · DELITOS CONTRA EL ESTADO CIVIL
 
 ###### Artículo 220.
-
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
 
 Se impondrán de seis meses a dos años de prisión y multa de cien a quinientos días de salario a quien, con el fin de alterar el estado civil, incurra en alguna de las conductas siguientes:
 
@@ -2906,107 +2950,95 @@ En el caso a que se refiere la fracción I de este artículo, la autoridad juris
 
 Este delito se perseguirá por querella de parte.
 
-#### Capítulo II · DELITOS QUE ATENTAN CONTRA El CUMPLIMIENTO DE LA OBLIGACIÓN ALIMENTARIA
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
+
+#### CAPÍTULO II · DELITOS QUE ATENTAN CONTRA EL CUMPLIMIENTO DE LA OBLIGACIÓN ALIMENTARIA
 
 ###### Artículo 221.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE MAYO DE 2025*
-
 A quien incumpla con su obligación de dar alimentos a las personas que tienen derecho a recibirlos, se le aplicará sanción de dos a cinco años de prisión y multa de cien a cuatrocientas Unidades de Medida y Actualización.
-
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
 
 En todos los casos se condenará al pago como reparación del daño de las cantidades no suministradas oportunamente y, a criterio de la autoridad jurisdiccional competente, se decretará suspensión o pérdida de los derechos de familia.
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
-
 Para los efectos de este artículo, se tendrá por consumado el delito aun cuando el o los acreedores alimentarios se dejen al cuidado o reciban ayuda de un tercero.
-
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
 
 Cuando no sean comprobables el salario o los ingresos del deudor alimentario para efectos de cubrir los alimentos o la reparación del daño, se determinarán con base en la capacidad económica y el nivel de vida que el deudor y sus acreedores alimentarios hayan llevado en los dos últimos años.
 
-*ADICIONADO, P.O. 28 DE MAYO DE 2025*
-
 Si el obligado tiene un ingreso económico variable se tomará como base diaria la cantidad que normalmente perciba entre el mínimo y el máximo en un periodo de quince días y sobre la cual el Juez fijará un porcentaje que no podrá ser superior al cincuenta, ni inferior al treinta por ciento.
-
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
 
 El delito de incumplimiento de obligaciones alimentarias, se perseguirá por querella cuando el sujeto pasivo sea el cónyuge, concubina o concubinario o con quien se mantenga una relación de pareja, y se perseguirá de oficio cuando el sujeto pasivo del abandono sea cualquiera otra persona respecto de quien el activo mantenga la obligación de proporcionar alimentos.
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
+Cuando el sujeto pasivo sea persona diversa al cónyuge, concubina o concubinario o cualquiera otro con quien mantenga relación de pareja, el perdón que aquel otorgue a favor del sujeto activo sólo surtirá efecto legal si éste cubre los alimentos no suministrados y garantiza satisfactoriamente a juicio del juez, el pago oportuno de sus obligaciones futuras.
 
-Cuando el sujeto pasivo sea persona diversa al cónyuge, concubina o concubinario o cualquiera otro con quien mantenga, relación de pareja, el perdón que aquel otorgue a favor del sujeto activo sólo surtirá efecto legal si éste cubre los alimentos no suministrados y garantiza, satisfactoriamente a juicio del juez, el pago oportuno de sus obligaciones futuras.
+*Nota: Se reformó mediante decreto 77 de la LXI Legislatura, publicado en P.O. 5366 de fecha 14 de noviembre de 2013.*
+
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O. 5621 de fecha 1° de diciembre de 2014.*
+
+*Nota: Se reformó el párrafo primero y se adicionó un párrafo quinto, recorriéndose los subsecuentes en su orden, mediante decreto 90 de la LXV Legislatura, publicado en P.O. 2417 Tercera Sección de fecha 28 de mayo de 2025.*
 
 ###### Artículo 222.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE SEPTIEMBRE DE 2018*
-
 A quien renuncie a su empleo o solicite licencia sin goce de sueldo y sea éste el único medio de obtener ingresos o se coloque en estado de insolvencia, con el objeto de eludir el cumplimiento de las obligaciones alimentarias que la ley determina, se le impondrán de uno a tres años de prisión y multa de trescientas a un mil Unidades de Medida y Actualización, suspensión o pérdida de los derechos de familia y pago, como reparación del daño, de las cantidades no suministradas oportunamente.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 14 DE NOVIEMBRE DE 2013*
-
 La misma pena se aplicará a aquellas personas que, estando obligadas a informar acerca de los ingresos de quienes deban cumplir con la obligación alimentaria, desobedezcan la orden judicial de hacerlo o informen con datos falsos.
+
+*Nota: Se reformó mediante decreto 77 de la LXI Legislatura, publicado en P.O. 5366 de fecha 14 de noviembre de 2013.*
+
+*Nota: Se reformó el párrafo primero mediante decreto 309 de la LXII Legislatura, publicado en el P.O. No. 0765 Segunda Sección de fecha 3 de septiembre de 2018.*
 
 ###### Artículo 223.
 
 Si la omisión en el cumplimiento de las obligaciones alimentarias, ocurre en desacato de una resolución judicial, las sanciones se incrementarán en una mitad.
 
-#### Capítulo III · VIOLENCIA FAMILIAR
+#### CAPÍTULO III · VIOLENCIA FAMILIAR
 
 ###### Artículo 224.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE SEPTIEMBRE DE 2018*
-
 Se entiende por violencia familiar la omisión o el acto de poder, recurrente, intencional y cíclico, dirigido a dominar, someter, controlar o agredir física, verbal, psicológica o sexualmente a cualquier miembro de la familia que cohabite en el mismo domicilio, realizado por quien con él tenga parentesco de consanguinidad o afinidad en línea recta ascendente o descendente sin limitación de grado, parentesco de consanguinidad colateral hasta el cuarto grado, cónyuge, concubina o concubinario, pareja de hecho, por una relación de tutela o curatela, y que tenga por efecto causar daño en cualquiera de las clases señaladas en la Ley de Prevención y Atención de la Violencia Intrafamiliar para el Estado de Campeche.
 
-*REFORMADO, P.O. 9 DE OCTUBRE DE 2024*
-
 Al que cometa este delito dentro o fuera del domicilio familiar o del lugar en que cohabiten se le impondrán de dos a seis años de prisión, suspensión o pérdida de los derechos de familia y hereditarios y, a criterio de la autoridad jurisdiccional competente, la prohibición de acudir o residir en lugar determinado. En todo caso, se aplicará al victimario un tratamiento psicológico o psiquiátrico, en su caso. En el caso, de que el agresor sea reincidente, se aumentará en un cuarto la pena privativa de libertad; si el agresor es servidor público la pena se aumentará en una cuarta parte.
-
-*REFORMADO [N. DE E. ADICIONADO], P.O. 29 DE DICIEMBRE DE 2020*
 
 La penalidad descrita en el párrafo anterior se aumentará hasta en una tercera parte, en caso de que la víctima sea un adulto mayor.
 
 La educación o formación del menor de edad o incapaz no será, en ningún caso, considerada justificante de maltrato.
 
-###### Artículo 224 bis.
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
 
-*ADICIONADO, P.O. 29 DE DICIEMBRE DE 2020*
+*Nota: Se reformaron los párrafos primero y segundo mediante decreto 309 de la LXII legislatura, publicado en el P.O. No. 0765 Segunda Sección de fecha 3 de septiembre de 2018.*
+
+*Nota: Se reformó mediante decreto 157 de la LXIII Legislatura, publicado en el P.O. No. 1332 Segunda Sección de fecha 29 de diciembre de 2020.*
+
+*Nota: Se reformó el párrafo segundo mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
+
+###### Artículo 224 bis.
 
 Se equipara al delito de violencia familiar y se sancionará como tal a quien sin tener parentesco de consanguinidad o afinidad con la víctima, pero que cohabite o conviva con ésta por cuestiones de orden familiar, cometa las conductas establecidas en el artículo anterior.
 
-###### Artículo 224 ter.
+*Nota: Se adicionó mediante decreto 157 de la LXIII Legislatura, publicado en el P.O. No. 1332 Segunda Sección de fecha 29 de diciembre de 2020.*
 
-*ADICIONADO, P.O. 29 DE DICIEMBRE DE 2020*
+###### Artículo 224 ter.
 
 Cuando la violencia familiar se cometa en presencia de niñas, niños o adolescentes, la pena se aumentará en una cuarta parte.
 
-###### Artículo 224 quater.
+*Nota: Se adicionó mediante decreto 157 de la LXIII Legislatura, publicado en el P.O. No. 1332 Segunda Sección de fecha 29 de diciembre de 2020.*
 
-*ADICIONADO, P.O. 29 DE DICIEMBRE DE 2020*
+###### Artículo 224 quater.
 
 Cuando la violencia familiar se cometa en contra de una mujer que se encuentre en estado de embarazo la pena se aumentará en una mitad.
 
-###### Artículo 224 Quinquies.
+*Nota: Se adicionó mediante decreto 157 de la LXIII legislatura, publicado en el P.O. No. 1332 Segunda Sección de fecha 29 de diciembre de 2020.*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE JUNIO DE 2026*
+###### Artículo 224 quinquies.
 
-Se entiende por violencia vicaria la acción u omisión por parte de quien mantenga o haya mantenido una relación afectiva o sentimental o vínculo familiar con la víctima y que tenga por objeto por sí o por interpósita persona infligir a los hijos o hijas de ésta o a otras personas con vínculo afectivo cercano a ésta un daño, menoscabo o sufrimiento de cualquier naturaleza con el propósito de ejercer control, coerción o causarle una afectación o daño físico, psicológico, emocional, patrimonial o de cualquier otra índole a la víctima.
-
-*ADICIONADO [N. DE E. CON SUS FRACCIONES], P.O. 5 DE DICIEMBRE DE 2022*
+Se entiende por violencia vicaria la acción u omisión por parte de quien mantenga o haya mantenido una relación afectiva o sentimental o vínculo familiar con la víctima y que tenga por objeto por sí o por interpósita persona infligir a los hijos o hijas de ésta o a otras personas con vínculo afectivo cercano a ésta un daño, menoscabo o sufrimiento de cualquier naturaleza con el propósito de ejercer control, coerción o causarle una afectación o daño físico, psicológico, emocional, patrimonial o de cualquier otra índole a la víctima..
 
 Se considera que existe la finalidad de dañar a la víctima, utilizando a los hijos o hijas de ésta, cuando ocurra cualquiera de las circunstancias siguientes:
 
 I. Cuando existan antecedentes de violencia familiar contra la víctima o sus hijos o hijas;
 
-*REFORMADA, P.O. 8 DE JUNIO DE 2026*
-
 II. Cuando sin orden de la autoridad competente se sustraiga o retenga de la custodia o guarda de la víctima a sus hijos o hijas;
 
 III. Existan amenazas de la o el agresor hacia la víctima, de no volver a ver a los hijos o hijas de ésta, o tener la custodia de aquellos;
-
-*REFORMADA, P.O. 8 DE JUNIO DE 2026*
 
 IV. Se evite o se obstaculice de manera indebida la convivencia de niñas, niños y adolescentes con la víctima, teniendo ésta la custodia o guarda de éstos;
 
@@ -3014,35 +3046,31 @@ V. Exista cualquier acto de manipulación que tenga por objeto que los hijos o h
 
 VI. Se provoque dilación dolosa de los procesos jurídicos existentes con la intención de romper el vínculo filial;
 
-*REFORMADA, P.O. 8 DE JUNIO DE 2026*
-
 VII. Se cause daño físico, psicológico o emocional a los hijos o hijas o a otra persona con vínculo afectivo cercano a la víctima, se ponga en riesgo su integridad, o se ocasione su muerte o se induzca al suicidio, como medio para afectar a la víctima.
-
-*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2022*
 
 A quien cometa el delito de violencia vicaria se le impondrá de cuatro a siete años de prisión y multa de cien a doscientas Unidades de Medida y Actualización.
 
-*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2022*
-
 Las penas previstas se incrementarán hasta en una tercera parte en su mínimo y máximo si se incurre en daño físico a los hijos o hijas de la víctima.
-
-*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2022*
 
 Este delito se perseguirá de oficio.
 
-###### Artículo 224 Sexies.
+*Nota: Se adicionó mediante decreto 150 de la LXIV legislatura, publicado en el P.O. No. 1818 Segunda Sección de fecha 5 de diciembre de 2022.*
 
-*ADICIONADO, P.O. 5 DE DICIEMBRE DE 2022*
+*Nota: Se reformó el párrafo primero y las fracciones II, IV y VII mediante decreto 238 de la LXV Legislatura, publicado en el P.O. No. 2668 Tercera Sección de fecha 8 de junio de 2026.*
+
+###### Artículo 224 Sexies.
 
 Al servidor público que retarde o entorpezca maliciosamente o por negligencia la procuración o administración de justicia, cuando se trate de la investigación de un delito de violencia vicaria o violencia familiar, se le impondrán de tres a seis años de prisión y multa de quinientas a mil quinientas Unidades de Medida y Actualización. Además será destituido e inhabilitado por un plazo de tres a seis años para desempeñar otro empleo, cargo o comisión públicos.
 
-###### Artículo 225.
+*Nota: Se adicionó mediante decreto 150 de la LXIV legislatura, publicado en el P.O. No. 1818 Segunda Sección de fecha 5 de diciembre de 2022.*
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
+###### Artículo 225.
 
 En cualquier momento, el ministerio público podrá solicitar a la autoridad jurisdiccional la aplicación de medidas de protección para la víctima, conforme a la legislación correspondiente, y la autoridad jurisdiccional resolverá sin dilación.
 
-#### Capítulo IV · SUSTRACCIÓN DE MENORES O INCAPACES
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
+
+#### CAPÍTULO IV · SUSTRACCIÓN DE MENORES O INCAPACES
 
 ###### Artículo 226.
 
@@ -3058,9 +3086,9 @@ Además de las sanciones señaladas, se podrá privar de los derechos de patria 
 
 Se impondrán de dos meses a dos años de prisión y multa de ochenta a ciento cuarenta días de salario al ascendiente sin limitación de grado o pariente consanguíneo colateral o por afinidad hasta el cuarto grado, de un menor o incapaz, que lo sustraiga o cambie del domicilio donde habitualmente reside, lo retenga o impida que regrese al mismo, sin la autorización de autoridad competente o de quien o quienes ejerzan la patria potestad, tutela o curatela, y no permitan a la madre o al padre convivir con el menor o visitarlo.
 
-### Título SÉPTIMO · DELITOS CONTRA LA SEGURIDAD DE LA COMUNICACIÓN
+### TÍTULO SÉPTIMO · DELITOS CONTRA LA SEGURIDAD DE LA COMUNICACIÓN
 
-#### Capítulo I · DELITOS CONTRA EL SERVICIO PÚBLICO DE COMUNICACIÓN
+#### CAPÍTULO I · DELITOS CONTRA EL SERVICIO PÚBLICO DE COMUNICACIÓN
 
 ###### Artículo 228.
 
@@ -3096,19 +3124,19 @@ Al que ponga en movimiento un medio de transporte público y provoque culpableme
 
 ###### Artículo 232.
 
-Al que, cuando emplee explosivos o materias incendiarias, destruya total o parcialmente un vehículo de servicio público local, se le impondran de cinco a diez años de prisión y multa de cuatrocientos a seiscientos días de salario. Lo previsto en este precepto se aplicará sin perjuicio de la sanción que corresponda por la comisión de otros delitos.
+Al que, cuando emplee explosivos o materias incendiarias, destruya total o parcialmente un vehículo de servicio público local, se le impondrán de cinco a diez años de prisión y multa de cuatrocientos a seiscientos días de salario. Lo previsto en este precepto se aplicará sin perjuicio de la sanción que corresponda por la comisión de otros delitos.
 
 ###### Artículo 233.
 
 Al que para la comisión de un delito utilice o permita que se utilicen, con conocimiento de causa, instalaciones o medios de comunicación o de transporte públicos, que sean de su propiedad o que tenga bajo su cuidado, se le impondrán de dos a cuatro años de prisión y multa de ciento veinte a ciento sesenta días de salario.
 
-#### Capítulo II · SUPRESIÓN DE DISPOSITIVOS O DE SEÑALES DE SEGURIDAD
+#### CAPÍTULO II · SUPRESIÓN DE DISPOSITIVOS O DE SEÑALES DE SEGURIDAD
 
 ###### Artículo 234.
 
 Se impondrán de doce a setenta y dos jornadas de trabajo a favor de la comunidad y multa de veinte a ciento cincuenta días de salario, a quien destruya, inutilice, quite o modifique, dolosamente, dispositivos o señales para el control de tránsito en las vías públicas.
 
-#### Capítulo III · VIOLACIÓN DE CORRESPONDENCIA
+#### CAPÍTULO III · VIOLACIÓN DE CORRESPONDENCIA
 
 ###### Artículo 235.
 
@@ -3118,9 +3146,9 @@ No se sancionará a quienes en ejercicio de la patria potestad, tutela o custodi
 
 Este delito se perseguirá por querella.
 
-### Título OCTAVO · DELITOS CONTRA LA FE PÚBLICA Y LA AUTENTICIDAD DOCUMENTAL
+### TÍTULO OCTAVO · DELITOS CONTRA LA FE PÚBLICA Y LA AUTENTICIDAD DOCUMENTAL
 
-#### Capítulo I · FALSIFICACIÓN DE TÍTULOS O DOCUMENTOS DE CRÉDITO PÚBLICO
+#### CAPÍTULO I · FALSIFICACIÓN DE TÍTULOS O DOCUMENTOS DE CRÉDITO PÚBLICO
 
 ###### Artículo 236.
 
@@ -3130,11 +3158,9 @@ I. Falsifique o altere acciones, obligaciones u otros documentos de crédito pú
 
 II. Introduzca al territorio del Estado o ponga en circulación los documentos mencionados en la fracción anterior, a sabiendas de su falsedad o alteración.
 
-#### Capítulo II · FALSIFICACIÓN Y USO DE SELLOS, MARCAS, LLAVES Y OTROS
+#### CAPÍTULO II · FALSIFICACIÓN Y USO DE SELLOS, MARCAS, LLAVES Y OTROS
 
 ###### Artículo 237.
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE OCTUBRE DE 2024*
 
 Se impondrán de uno a cinco años de prisión y multa de cien a trescientas Unidades Diarias de Medida y Actualización al que, con el fin de obtener un beneficio o causar un daño:
 
@@ -3148,23 +3174,23 @@ IV. Falsifique boletos o fichas de un espectáculo público organizado por autor
 
 V. Use o enajene los objetos falsificados o alterados señalados en las fracciones anteriores.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 9 DE OCTUBRE DE 2024*
-
 Si quien comete las conductas es servidor público y utilizará su posición para realizar las conductas descritas en las fracciones anteriores, la pena se aumentará en una cuarta parte.
+
+*Nota: Se reformó el párrafo primero y segundo mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
 
 ###### Artículo 238.
 
-*REFORMADO, P.O. 9 DE OCTUBRE DE 2024*
-
 Cuando las conductas descritas en el artículo anterior se cometan en perjuicio de un particular, se impondrán de seis meses a cuatro años de prisión y multa de cien a doscientas cincuenta Unidades Diarias de Medida y Actualización.
 
-#### Capítulo III · FALSIFICACIÓN O ALTERACIÓN DE DOCUMENTOS PÚBLICOS O PRIVADOS
+*Nota: Se reformó mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
+
+#### CAPÍTULO III · FALSIFICACIÓN O ALTERACIÓN DE DOCUMENTOS PÚBLICOS O PRIVADOS
 
 ###### Artículo 239.
 
-*REFORMADO, P.O. 9 DE OCTUBRE DE 2024*
-
 Se impondrán de seis meses a cuatro años de prisión y multa de ciento cincuenta a doscientos cincuenta Unidades Diarias de Medida y Actualización a la persona que cometa el delito de falsificación o alteración de documentos públicos o privados.
+
+*Nota: Se reformó mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
 
 ###### Artículo 240.
 
@@ -3196,41 +3222,41 @@ XI. En su calidad de médico, falsamente haga constar en un documento que una pe
 
 Se incrementará en una mitad la sanción prevista en el artículo 239, cuando la falsificación sirva como medio para la comisión de otros delitos.
 
-###### Artículo 241 Bis.
-
-*ADICIONADO, P.O. 1 DE JULIO DE 2021*
+###### Artículo 241 bis.
 
 Se equipara a la falsificación de documentos privados y se impondrán de seis meses a cuatro años de prisión y multa de ciento cincuenta a doscientos cincuenta Unidades de Medida y Actualización, al que por cualquier medio, obligue o condicione a un trabajador a firmar documentación en blanco, en la contratación o en cualquier momento de la relación laboral, que implique renuncia de sus derechos o le imponga obligaciones a fin de vulnerarlos o anularlos.
 
-#### Capítulo IV · USO INDEBIDO DE DOCUMENTOS
+*Nota: Se adicionó mediante decreto 234 de la LXIII Legislatura, publicado en P.O. 1467 Tercera Sección de fecha 1° de julio de 2021.*
+
+#### CAPÍTULO IV · USO INDEBIDO DE DOCUMENTOS
 
 ###### Artículo 242.
 
-*REFORMADO, P.O. 9 DE OCTUBRE DE 2024*
-
 Se impondrán de tres meses a tres años de prisión y multa de cincuenta a ciento cincuenta Unidades Diarias de Medida y Actualización al que haga uso de un documento falso o alterado, o use indebidamente un documento verdadero expedido a favor de otro, como si hubiere sido expedido legalmente a su nombre.
 
-#### Capítulo IV BIS · SUPLANTACIÓN DE IDENTIDAD
+*Nota: Se reformó mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
 
-###### Artículo 242 Bis.
+#### CAPÍTULO IV BIS · SUPLANTACIÓN DE IDENTIDAD
 
-*ADICIONADO, P.O. 15 DE MAYO DE 2017*
+*Nota: Se adicionó mediante decreto 148 de la LXII Legislatura, publicado en P.O. 0435 de fecha 15 de mayo de 2017.*
+
+###### Artículo 242 bis.
 
 Comete el delito de suplantación de identidad quien se atribuya por cualquier medio la identidad de otra persona, u otorgue su consentimiento para llevarla a cabo, causando con ello, un daño o perjuicio obteniendo con ello un lucro indebido para sí o para otra persona. Este delito se sancionará con prisión de dos a cinco años y de doscientos a mil unidades de medida y actualización y en su caso la reparación del daño causado.
 
-#### Capítulo V · DISPOSICIONES COMUNES
+*Nota: Se adicionó mediante decreto 148 de la LXII Legislatura, publicado en P.O. 0435 de fecha 15 de mayo de 2017.*
+
+#### CAPÍTULO V · DISPOSICIONES COMUNES
 
 ###### Artículo 243.
 
 Cuando alguno de los delitos previstos en este Título sea cometido por un servidor público, como resultado del ejercicio de sus funciones, se le impondrán, además de las sanciones que correspondan, destitución del empleo, cargo o comisión e inhabilitación por un término igual al de la sanción de prisión.
 
-### Título NOVENO · DELITOS CONTRA LA DIGNIDAD Y EL HONOR DE LAS PERSONAS
+### TÍTULO NOVENO · DELITOS CONTRA LA DIGNIDAD Y EL HONOR DE LAS PERSONAS
 
-#### Capítulo I · DELITOS DE ODIO
+#### CAPÍTULO I · DELITOS DE ODIO
 
 ###### Artículo 244.
-
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
 
 Para los efectos del presente Capítulo se entenderá por:
 
@@ -3240,27 +3266,27 @@ II. Violencia física: Cualquier acto de agresión intencional, en el que se uti
 
 III. Violencia psicológica: Cualquier conducta que consista en actos u omisiones, cuyas formas de expresión pueden ser prohibiciones, coacciones, condicionamientos, intimidaciones, amenazas, ofensas, vejación, exclusión, insultos y burlas que provoquen en quien las recibe un deterioro, disminución o afectación de su personalidad.
 
-###### Artículo 245.
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
 
-*REFORMADO, P.O. 9 DE OCTUBRE DE 2024*
+###### Artículo 245.
 
 Se impondrán de seis meses a cinco años de prisión y multa de cien a trescientos cincuenta Unidades Diarias de Medida y Actualización a quien cometa actos de violencia física o psicológica en contra de una persona o su patrimonio por motivos de odio.
 
-###### Artículo 245 Bis.
+*Nota: Se reformó mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
+###### Artículo 245 bis.
 
 Cuando las conductas descritas en el artículo anterior, se cometan en contra de médicos, cirujanos, personal de enfermería, y demás profesionistas o empleados del área de salubridad, durante el periodo que comprenda la declaración de una emergencia sanitaria o crisis de salud pública, se impondrán de dos a cinco años de prisión y multa de doscientas a quinientas unidades de medida y actualización.
 
-###### Artículo 246.
+*Nota: Se adicionó mediante decreto 134 de la LXIII Legislatura, publicado en P.O 1185 Segunda Sección de fecha 29 de mayo de 2020.*
 
-*REFORMADO, P.O. 9 DE OCTUBRE DE 2024*
+###### Artículo 246.
 
 Se impondrán de tres meses a dos años de prisión y multa de treinta a ciento treinta Unidades Diarias de Medida y Actualización a quien, públicamente o mediante cualquier medio apto para su difusión pública, provoque o incite, a través del odio, a cualquier forma de violencia física o psicológica.
 
-###### Artículo 247.
+*Nota: Se reformó mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
+###### Artículo 247.
 
 La misma sanción del artículo 245 se impondrá a quien con motivo de odio:
 
@@ -3270,9 +3296,9 @@ II. Niegue o retarde a una persona un trámite, servicio o una prestación a la 
 
 III. Niegue o restrinja los derechos laborales o el acceso a los mismos, sin causa justificada.
 
-###### Artículo 248.
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
+###### Artículo 248.
 
 Los tipos penales previstos en el presente capítulo se aplicarán sin perjuicio de las sanciones que correspondan por la comisión de otros delitos, salvo el caso de feminicidio en el que el delito de odio se subsumirá.
 
@@ -3282,7 +3308,9 @@ Cuando alguno de los delitos previstos en este capítulo sea cometido por un ser
 
 Los delitos contenidos en este capítulo se perseguirán por querella, excepto el tipo penal establecido en el artículo 246 que se perseguirá de oficio.
 
-#### Capítulo II · CALUMNIA
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
+
+#### CAPÍTULO II · CALUMNIA
 
 ###### Artículo 249.
 
@@ -3292,35 +3320,33 @@ Si la calumnia se difunde por cualquier medio de comunicación, internet o medio
 
 Si el responsable del delito recibió o le prometieron alguna recompensa o dádiva por su comisión, las sanciones serán de uno a tres años de prisión y multa de trescientos a seiscientos días de salario.
 
-### Título DÉCIMO · DELITOS CONTRA EL LIBRE DESARROLLO DE LA PERSONALIDAD
+### TÍTULO DÉCIMO · DELITOS CONTRA EL LIBRE DESARROLLO DE LA PERSONALIDAD
 
-#### Capítulo I · CORRUPCIÓN DE MENORES O INCAPACES
+#### CAPÍTULO I · CORRUPCIÓN DE MENORES O INCAPACES
 
 ###### Artículo 250.
-
-*REFORMADO, P.O. 9 DE OCTUBRE DE 2024*
 
 A quien por cualquier medio induzca, presione u obligue a una persona menor de edad o a quien no tenga la capacidad para comprender el significado del hecho, al consumo de bebidas alcohólicas, se le impondrán de veinticuatro a ciento dos jornadas de trabajo a favor de la comunidad y multa de diez a cien Unidades Diarias de Medida y Actualización.
 
 Cuando de la práctica reiterada del activo, el pasivo del delito adquiera el hábito del alcoholismo, la penalidad será de seis meses a dos años de prisión y multa de cien a doscientos cincuenta Unidades Diarias de Medida y Actualización.
 
-###### Artículo 251.
+*Nota: Se reformó mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
 
-*REFORMADO, P.O. 9 DE OCTUBRE DE 2024*
+###### Artículo 251.
 
 A quien por cualquier medio induzca, presione u obligue a una persona menor de edad o a quien no tenga la capacidad para comprender el significado del hecho, al consumo de narcóticos, se le impondrán de seis meses a dos años de prisión y multa de cincuenta a doscientas Unidades Diarias de Medida y Actualización.
 
 Cuando de la práctica reiterada del activo, el pasivo del delito adquiera el hábito de la farmacodependencia, la penalidad será de dos a cuatro años de prisión y multa de doscientas a cuatrocientas Unidades Diarias de Medida y Actualización.
 
-###### Artículo 252.
+*Nota: Se reformó mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
 
-*REFORMADO, P.O. 9 DE OCTUBRE DE 2024*
+###### Artículo 252.
 
 A quien por cualquier medio induzca, presione u obligue a una persona menor de edad o a quien no tenga la capacidad para comprender el significado del hecho, a formar parte de una asociación delictuosa, se le impondrán de uno a cuatro años de prisión y multa de doscientas a quinientas Unidades Diarias de Medida y Actualización.
 
-###### Artículo 253.
+*Nota: Se reformó mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE OCTUBRE DE 2024*
+###### Artículo 253.
 
 A quien por cualquier medio, y sin obtener beneficio alguno, induzca a una persona menor de edad o a quien no tenga la capacidad para comprender el significado del hecho, a practicar la prostitución o a realizar actos de exhibicionismo corporal obsceno, se le impondrán de dos a seis años de prisión y multa de trescientas a setecientas Unidades Diarias de Medida y Actualización.
 
@@ -3328,89 +3354,91 @@ Cuando, derivado de la conducta del activo, el pasivo del delito practique habit
 
 Para efectos de este artículo, se entiende por actos de exhibicionismo corporal obsceno a toda presentación del cuerpo humano con fin lascivo sexual.
 
-###### Artículo 254.
+*Nota: Se reformó el párrafo primero mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
 
-*REFORMADO, P.O. 9 DE OCTUBRE DE 2024*
+###### Artículo 254.
 
 A quien emplee, aún gratuitamente, a personas menores de edad o que no tengan la capacidad para comprender el significado del hecho y utilicen sus servicios en lugares o establecimientos donde preponderantemente se expendan bebidas alcohólicas para su consumo inmediato o se presenten al público espectáculos con contenido exclusivo para adultos, se le impondrán de doce a setenta y dos jornadas de trabajo a favor de la comunidad y multa de cien a trescientas Unidades Diarias de Medida y Actualización. En caso de reincidencia, se ordenará la clausura definitiva del establecimiento.
 
-###### Artículo 255.
+*Nota: Se reformó mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE OCTUBRE DE 2024*
+###### Artículo 255.
 
 A quien induzca a una persona menor de edad o que no tenga la capacidad para comprender el significado del hecho, directa o indirectamente, a observar escenas, espectáculos, obras gráficas o audiovisuales de carácter pornográfico u obsceno, se le impondrán de tres meses a dos años de prisión y multa de cincuenta a doscientas Unidades Diarias de Medida y Actualización.
 
-*REFORMADO, P.O. 10 DE JUNIO DE 2026*
-
 Las mismas sanciones se impondrán a quien oferte, venda, distribuya, difunda, haga circular, exponga o exhiba material pornográfico consistente en libros, escritos, grabaciones, filmes, fotografías, anuncios impresos, imágenes u objetos, o contenido creado con el uso de la Inteligencia Artificial, reales o simulados, sea de manera física o a través de cualquier medio, entre personas menores de edad o personas que no tengan la capacidad para comprender el significado del hecho.
 
-###### Artículo 256.
+*Nota: Se reformó el párrafo primero mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE OCTUBRE DE 2024*
+*Nota: Se reformó el párrafo segundo mediante decreto 245 de la LXV Legislatura, publicado en P.O No. 2670 Segunda Sección de fecha 10 de junio de 2026.*
+
+###### Artículo 256.
 
 Al que ejecute intencionalmente o haga ejecutar a otra persona actos de exhibicionismo corporal obsceno ante personas menores de edad o que no tengan la capacidad para comprender el significado del hecho, se le impondrán de uno a tres años de prisión y multa de ciento cincuenta a trescientas Unidades Diarias de Medida y Actualización.
 
 Las mismas sanciones se impondrán a quien pague o prometa pagarle con dinero u otra ventaja de cualquier naturaleza a un tercero para que tenga cópula o realice actos sexuales o eróticos con una persona menor o que no tenga la capacidad para comprender el significado del hecho. La misma sanción se impondrá al tercero involucrado en los tipos penales contenidos en este artículo, excepto cuando el tercero involucrado sea víctima de los delitos de trata de personas o lenocinio.
 
-###### Artículo 257.
+*Nota: Se reformó el párrafo primero mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
 
-*REFORMADO, P.O. 9 DE OCTUBRE DE 2024*
+###### Artículo 257.
 
 A quien pague o prometa pagarle con dinero u otra ventaja de cualquier naturaleza a una persona menor de edad o que no tenga la capacidad para comprender el significado del hecho, para que tenga cópula o realice actos sexuales o eróticos con el sujeto activo o con un tercero, se le impondrán de uno a cuatro años de prisión y multa de cien a cuatrocientas Unidades Diarias de Medida y Actualización, sin perjuicio de las sanciones que correspondan por la comisión de otros delitos.
 
+*Nota: Se reformó mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
+
 ###### Artículo 258.
 
-*REFORMADO, P.O. 9 DE OCTUBRE DE 2024*
-
 Las sanciones establecidas en los artículos anteriores se aumentarán en una mitad cuando el responsable sea servidor público, tenga parentesco por consanguinidad, por afinidad o civil, o habite ocasional o permanentemente en el mismo domicilio con la víctima, aunque no existiera parentesco alguno, así como por el tutor o curador.
+
+*Nota: Se reformó mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
 
 ###### Artículo 259.
 
 No se actualizarán los delitos de este Capítulo cuando se trate de programas educativos o informativos que diseñen e impartan las instituciones públicas, privadas o sociales, particulares en el ejercicio profesional, ascendientes en línea recta sin límite de grado, tutores, o quienes ejerzan la patria potestad, siempre que tengan por objeto la educación sexual, la educación sobre la función reproductiva, la prevención de infecciones de transmisión sexual y el embarazo no deseado de adolescentes.
 
-#### Capítulo II · PORNOGRAFÍA CON PERSONAS MENORES DE EDAD O QUE NO TIENEN LA CAPACIDAD PARA COMPRENDER EL SIGNIFICADO DEL HECHO O RESISTIRLO
+#### CAPÍTULO II · PORNOGRAFÍA CON PERSONAS MENORES DE EDAD O QUE NO TIENEN LA CAPACIDAD PARA COMPRENDER EL SIGNIFICADO DEL HECHO O RESISTIRLO
+
+*Nota: Se reformó mediante decreto 158 de la LXIII Legislatura, publicado en P.O.1331 Cuarta Sección de fecha 28 de diciembre de 2020.*
 
 ###### Artículo 260.
 
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2020*
-
 Se impondrán de cinco a diez años de prisión y multa de cuatrocientas a ochocientas Unidades de Medida y Actualización:
-
-*REFORMADA, P.O. 10 DE JUNIO DE 2026*
 
 I. A quien produzca, fije, grabe, videograbe, fotografíe, filme, altere o genere imágenes, la voz o video digital usando datos de reconocimiento facial y reconstrucción de aspectos físicos, mediante el uso de la Inteligencia Artificial, de una persona menor de edad o de una persona que no tenga la capacidad para comprender el significado del hecho o resistirlo, sea en forma directa, informática, audiovisual, virtual o por cualquier otro medio, en las que se manifiesten actividades sexuales o eróticas, explícitas o no, reales o simuladas.
 
-*REFORMADA, P.O. 10 DE JUNIO DE 2026*
-
 II. A quien reproduzca, publique, publicite, distribuya, difunda, exponga, envíe, transmita, importe, exporte o comercialice de cualquier forma imágenes, la voz o videos digitales usando datos de reconocimiento facial y reconstrucción de aspectos físicos, mediante el uso de la Inteligencia Artificial, de una persona menor de edad o de una persona que no tenga la capacidad para comprender el significado del hecho o resistirlo, sea en forma directa, informática, audiovisual, virtual o por cualquier otro medio, en las que se manifiesten actividades sexuales o eróticas, explícitas o no, reales o simuladas.
+
+*Nota: Se reformó mediante decreto 158 de la LXIII Legislatura, publicado en P.O.1331 Cuarta Sección de fecha 28 de diciembre de 2020.*
+
+*Nota: Se reformaron las fracciones I y II mediante decreto 245 de la LXV Legislatura, publicado en P.O No. 2670 Segunda Sección de fecha 10 de junio de 2026.*
 
 ###### Artículo 261.
 
-*REFORMADO, P.O. 9 DE OCTUBRE DE 2024*
-
 A quien financie, dirija, administre o supervise cualquiera de las actividades previstas en las fracciones del artículo anterior, se le impondrán de cuatro a doce años de prisión y multa de ochocientas a mil doscientas Unidades Diarias de Medida y Actualización.
 
-###### Artículo 262.
+*Nota: Se reformó mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
 
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2020*
+###### Artículo 262.
 
 A quien ofrezca, posea o almacene intencionalmente, el material a que se refieren las fracciones I y II del artículo 260 de este código, sea en forma directa, informática, audiovisual, virtual o por cualquier otro medio, se le impondrán de tres a cinco años de prisión y multa de doscientas a quinientas Unidades de Medida y Actualización.
 
 La pena se aumentará en una mitad cuando quien ofrezca, posea o almacene intencionalmente dicho material, lo haga con fines de comercialización.
 
-#### Capítulo III · LENOCINIO
+*Nota: Se reformó mediante decreto 158 de la LXIII Legislatura, publicado en P.O.1331 Cuarta Sección de fecha 28 de diciembre de 2020.*
+
+#### CAPÍTULO III · LENOCINIO
 
 ###### Artículo 263.
 
-*REFORMADO, P.O. 9 DE OCTUBRE DE 2024*
-
 A quien obtenga una ventaja financiera u otro beneficio procedente de los servicios sexuales de otra persona, con consentimiento de ésta, sin que medie engaño, violencia física o moral, abuso de poder, aprovechamiento de una situación de vulnerabilidad, daño grave o amenaza de daño grave, amenaza de denunciarle ante autoridades respecto de su situación migratoria en el país o cualquier otro abuso de la utilización de ley o de procedimientos legales que provoque que el sujeto pasivo se someta a las exigencias del activo, o se trate de personas menores de edad o personas que no tienen capacidad para comprender el significado del hecho, se le impondrán de dos a siete años de prisión y multa de quinientas a mil Unidades Diarias de Medida y Actualización.
 
-#### Capítulo III BIS · COHABITACIÓN FORZADA DE PERSONAS MENORES DE DIECIOCHO AÑOS DE EDAD O DE PERSONAS QUE NO TIENEN CAPACIDAD PARA COMPRENDER EL SIGNIFICADO DEL HECHO O DE PERSONAS QUE NO TIENEN CAPACIDAD PARA RESISTIRLO.
+*Nota: Se reformó mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
 
-###### Artículo 263 Bis.
+#### CAPÍTULO III BIS · COHABITACIÓN FORZADA DE PERSONAS MENORES DE DIECIOCHO AÑOS DE EDAD O DE PERSONAS QUE NO TIENEN CAPACIDAD PARA COMPRENDER EL SIGNIFICADO DEL HECHO O DE PERSONAS QUE NO TIENEN CAPACIDAD PARA RESISTIRLO.
 
-*ADICIONADO, P.O. 13 DE MAYO DE 2025*
+*Nota: Se adicionó mediante decreto 85 de la LXV Legislatura, publicado en P.O. 2406 Tercera Sección de fecha 13 de mayo de 2025.*
+
+###### Artículo 263 bis.
 
 Comete el delito de cohabitación forzada de personas menores de dieciocho años de edad o de personas que no tienen capacidad para comprender el significado del hecho o de personas que no tienen capacidad para resistirlo, quien obligue, coaccione, induzca, solicite, gestione u oferte a una o varias de estas personas a unirse informal o consuetudinariamente, con o sin su consentimiento, con alguien de su misma condición o con persona mayor de dieciocho años de edad, con el fin de convivir en forma constante y equiparable a la de un matrimonio.
 
@@ -3418,7 +3446,9 @@ Al responsable de este delito se le impondrá pena de ocho a quince años de pri
 
 La pena prevista en el párrafo anterior se aumentará hasta en una mitad, en su mínimo y en su máximo, si la víctima perteneciere algún pueblo o comunidad indígena o afromexicana, o si se encontrare en situación de migración o refugiada.
 
-#### Capítulo IV · DISPOSICIONES COMUNES
+*Nota: Se adicionó mediante decreto 85 de la LXV Legislatura, publicado en P.O. 2406 Tercera Sección de fecha 13 de mayo de 2025.*
+
+#### CAPÍTULO IV · DISPOSICIONES COMUNES
 
 ###### Artículo 264.
 
@@ -3430,19 +3460,19 @@ Si en la comisión de los delitos previstos en este Título el sujeto se valiese
 
 ###### Artículo 266.
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
-
 En todos los casos del presente Título, además de la sanción señalada para cada uno de los tipos penales, se aplicará un tratamiento psicológico o psiquiátrico al sujeto activo del delito y tendrá la duración que la autoridad jurisdiccional disponga, sin que exceda del tiempo que dure la sanción de prisión y sin perjuicio de la aplicación de otros tratamientos.
 
-### Título DÉCIMO PRIMERO · DELITOS EN MATERIA DE INHUMACIONES Y EXHUMACIONES
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
 
-#### Capítulo ÚNICO · DELITOS CONTRA LAS NORMAS DE INHUMACIÓN Y EXHUMACIÓN DE CADÁVERES Y RESTOS HUMANOS
+### TÍTULO DÉCIMO PRIMERO · DELITOS EN MATERIA DE INHUMACIONES Y EXHUMACIONES
+
+#### CAPÍTULO ÚNICO · DELITOS CONTRA LAS NORMAS DE INHUMACIÓN Y EXHUMACIÓN DE CADÁVERES Y RESTOS HUMANOS
 
 ###### Artículo 267.
 
-*REFORMADO, P.O. 9 DE OCTUBRE DE 2024*
-
 El que por sí mismo, o por interpósita persona, oculte, destruya, mutile o traslade un cadáver, un feto o restos humanos, o practique una inhumación o exhumación, y contravenga lo dispuesto por las leyes o reglamentos sanitarios respecto al tiempo, sitio y demás formalidades prescritas para ello, se le impondrán de seis meses a tres años de prisión y multa de cien a doscientos cincuenta Unidades Diarias de Medida y Actualización.
+
+*Nota: Se reformó mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
 
 ###### Artículo 268.
 
@@ -3464,21 +3494,19 @@ Las sanciones de los artículos anteriores se aumentarán en una mitad a quien o
 
 ###### Artículo 270.
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
-
 Las sanciones previstas en el artículo 267 se incrementarán en una mitad si el hecho punible se cometiera por una o más personas de alguna institución de gobierno o educativa, en clínica, sanatorio u hospital público o privado, sin previa autorización del ministerio público, de la autoridad jurisdiccional y de los familiares o de los deudos.
+
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
 
 ###### Artículo 271.
 
 En todos los casos de este Capítulo, si el hecho punible derivara en la ejecución del acto de necrofilia, consistente en la realización de coito con un cadáver, se impondrá el doble de las sanciones establecidas en el artículo 267, además de tratamiento psicológico o psiquiátrico por un tiempo igual al de la prisión.
 
-### Título DÉCIMO SEGUNDO · DELITOS CONTRA LA SEGURIDAD PÚBLICA
+### TÍTULO DÉCIMO SEGUNDO · DELITOS CONTRA LA SEGURIDAD PÚBLICA
 
-#### Capítulo ÚNICO · PORTACIÓN Y FABRICACIÓN DE ARMAS PROHIBIDAS
+#### CAPÍTULO ÚNICO · PORTACIÓN Y FABRICACIÓN DE ARMAS PROHIBIDAS
 
 ###### Artículo 272.
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE OCTUBRE DE 2024*
 
 Se impondrán de seis meses a tres años de prisión, multa de cien a trescientos cincuenta Unidades Diarias de Medida y Actualización y decomiso de los objetos del delito, al que porte, fabrique, importe o acopie, sin un fin lícito, alguna o algunas de las armas siguientes:
 
@@ -3492,15 +3520,17 @@ En caso de que cualquiera de las armas mencionadas en las fracciones anteriores 
 
 Se entiende por acopio la reunión de tres o más armas de las mencionadas en las fracciones anteriores, sin un fin lícito.
 
-###### Artículo 273.
+*Nota: Se reformó el párrafo primero mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
 
-*REFORMADO, P.O. 9 DE OCTUBRE DE 2024*
+###### Artículo 273.
 
 Se impondrán de uno a cuatro años de prisión, multa de doscientas a cuatrocientas Unidades Diarias de Medida y Actualización, decomiso y suspensión hasta por un año para desempeñar empleo, cargo o comisión públicos, al servidor público que fuera de sus actividades laborales, en estado de ebriedad o bajo los efectos de estupefacientes o sustancias tóxicas, porte las armas autorizadas para el ejercicio de su cargo.
 
-### Título DÉCIMO TERCERO · DELITOS CONTRA LA PRESTACIÓN ADECUADA DEL SERVICIO PROFESIONAL
+*Nota: Se reformó mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
 
-#### Capítulo I · ABANDONO, NEGACIÓN Y PRÁCTICA INDEBIDA DEL SERVICIO MÉDICO
+### TÍTULO DÉCIMO TERCERO · DELITOS CONTRA LA PRESTACIÓN ADECUADA DEL SERVICIO PROFESIONAL
+
+#### CAPÍTULO I · ABANDONO, NEGACIÓN Y PRÁCTICA INDEBIDA DEL SERVICIO MÉDICO
 
 ###### Artículo 274.
 
@@ -3528,7 +3558,7 @@ En caso de reincidencia se impondrá sanción de inhabilitación de cargo, comis
 
 Para efectos del presente Capítulo, si con motivo de los hechos punibles se produjeran otros ilícitos, se aplicarán las reglas del concurso de delitos.
 
-#### Capítulo II · REQUERIMIENTO ARBITRARIO DE LA CONTRAPRESTACIÓN
+#### CAPÍTULO II · REQUERIMIENTO ARBITRARIO DE LA CONTRAPRESTACIÓN
 
 ###### Artículo 278.
 
@@ -3540,7 +3570,7 @@ II. Retener sin motivo justificado a un recién nacido;
 
 III. Retardar o negar la entrega de un cadáver, excepto cuando se requiera orden de autoridad competente.
 
-#### Capítulo III · USURPACIÓN DE PROFESIÓN
+#### CAPÍTULO III · USURPACIÓN DE PROFESIÓN
 
 ###### Artículo 279.
 
@@ -3556,9 +3586,9 @@ IV. Use un título o autorización para ejercer alguna actividad profesional sin
 
 V. Con objeto de lucrar, se una a profesionales legalmente autorizados con fines de ejercicio profesional o administre alguna asociación profesional.
 
-### Título DÉCIMO CUARTO · DELITOS CONTRA LA SEGURIDAD DE LOS BIENES JURÍDICOS
+### TÍTULO DÉCIMO CUARTO · DELITOS CONTRA LA SEGURIDAD DE LOS BIENES JURÍDICOS
 
-#### Capítulo I · PROVOCACIÓN A LA COMISIÓN DE UN DELITO O APOLOGÍA DEL DELITO
+#### CAPÍTULO I · PROVOCACIÓN A LA COMISIÓN DE UN DELITO O APOLOGÍA DEL DELITO
 
 ###### Artículo 280.
 
@@ -3566,7 +3596,7 @@ Se impondrán de veinticuatro a ciento cuarenta y cuatro jornadas de trabajo a f
 
 Para los efectos de este Capítulo, se entiende por provocación cuando directamente se incita por cualquier medio que facilite la publicidad, o ante una concurrencia de personas, a la comisión de un delito. Se entiende por apología la exposición ante una concurrencia de personas o por cualquier medio que facilite la publicidad, de ideas o doctrinas que ensalcen el crimen o enaltezcan a su autor. La apología sólo será delictiva como forma de provocación y si por su naturaleza y circunstancias constituye una incitación directa a cometer un delito.
 
-#### Capítulo II · PANDILLA Y ASOCIACIÓN DELICTUOSA
+#### CAPÍTULO II · PANDILLA Y ASOCIACIÓN DELICTUOSA
 
 ###### Artículo 281.
 
@@ -3576,9 +3606,9 @@ Se entiende por pandilla, para los efectos de esta disposición, la reunión hab
 
 ###### Artículo 282.
 
-*REFORMADO, P.O. 9 DE OCTUBRE DE 2024*
-
 Se impondrán de uno a cinco años de prisión y multa de doscientas a cuatrocientas Unidades Diarias de Medida y Actualización al que forme parte de una asociación o banda integrada por tres o más personas organizadas con fines delictuosos, por el sólo hecho de ser miembro de la asociación e independientemente de las sanciones que le correspondan por el delito que haya cometido. No se aplicará esta disposición, si el delito cometido es alguno de los contenidos en la legislación federal en materia de delincuencia organizada.
+
+*Nota: Se reformó mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
 
 ###### Artículo 283.
 
@@ -3588,11 +3618,11 @@ I. Si el miembro de la asociación delictuosa es o ha sido servidor público de 
 
 II. Cuando la asociación o alguno de sus miembros, utilice a menores de edad o incapaces para delinquir.
 
-*REFORMADO, P.O. 29 DE JULIO DE 2026*
-
 En todos los casos de este Capítulo, se aplicará el decomiso en los términos previstos en el Código Nacional de Procedimientos Penales y en la Ley para la Administración y Destino de Bienes Asegurados, Abandonados o Decomisados y Destino de Bienes Declarados Extintos y de Sanciones Económicas por Hechos de Corrupción para el Estado de Campeche y demás disposiciones aplicables.
 
-#### Capítulo III · EJERCICIO INDEBIDO DEL PROPIO DERECHO
+*Nota: Se reformó el párrafo segundo mediante decreto 261 de la LXV Legislatura, publicado en P.O. del Estado No.2705 Segunda Sección de fecha 29 de julio de 2026.*
+
+#### CAPÍTULO III · EJERCICIO INDEBIDO DEL PROPIO DERECHO
 
 ###### Artículo 284.
 
@@ -3600,83 +3630,75 @@ Al que para hacer efectivo un derecho o pretendido derecho, empleare violencia, 
 
 Este delito se perseguirá por querella.
 
-### Título DÉCIMO QUINTO · DELITOS CONTRA EL ERARIO Y EL SERVICIO PÚBLICO POR HECHOS DE CORRUPCIÓN
+### TÍTULO DÉCIMO QUINTO · DELITOS CONTRA EL ERARIO Y EL SERVICIO PÚBLICOS POR HECHOS DE CORRUPCIÓN
 
-#### Capítulo I · EJERCICIO ILÍCITO O ABANDONO DE SERVICIO PÚBLICO
+*Nota: Se reformó la denominación del título mediante decreto 193 de la LXII Legislatura, publicado en P.O No. 0478 Tercera Sección de*
+
+fecha 13 de julio de 2017.
+
+#### CAPÍTULO I · EJERCICIO ILÍCITO O ABANDONO DE SERVICIO PÚBLICO
+
+*Nota: Se reformó la denominación del Capítulo I mediante decreto 135 de la LXIV Legislatura, publicado en P.O No. 1789 Segunda*
+
+Sección de fecha 19 de octubre de 2022.
 
 ###### Artículo 285.
 
-(DEROGADO, P.O. 13 DE JULIO DE 2017)
+DEROGADO.
+
+*Nota: Se derogó mediante decreto 193 de la LXII Legislatura, publicado en P.O No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
 
 ###### Artículo 286.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE OCTUBRE DE 2022*
-
 Comete el delito de ejercicio ilícito de servicio público, el que:
-
-*REFORMADA, P.O. 13 DE JULIO DE 2017*
 
 I. Ejerza funciones de un empleo, cargo o comisión, sin haber tomado posesión legítima o sin satisfacer todos los requisitos legales;
 
-*REFORMADA, P.O. 13 DE JULIO DE 2017*
-
 II. Continúe ejerciendo las funciones de un empleo, cargo o comisión después de saber que se ha revocado su nombramiento o que se le ha suspendido o destituido, o después de haber renunciado, salvo que por disposición de la ley deba continuar ejerciendo sus funciones hasta ser relevado;
 
-*REFORMADA, P.O. 13 DE JULIO DE 2017*
+III. Teniendo conocimiento por razón de su empleo, cargo o comisión de cualquier acto u omisión que puedan afectar gravemente el patrimonio o los intereses de alguna dependencia, entidad, órgano, poder o ente de los mencionadas en el artículo 89 de la Constitución Política del Estado, y no lo informe por escrito a su superior jerárquico, o no lo evite si está dentro de sus facultades;
 
-III. Teniendo conocimiento por razón de su empleo, cargo o comisión de cualquier acto u omisión que puedan afectar gravemente el patrimonio o los intereses de alguna dependencia, entidad, órgano, poder o ente de los mencionadas (sic) en el artículo 89 de la Constitución Política del Estado, y no lo informe por escrito a su superior jerárquico, o no lo evite si está dentro de sus facultades;
-
-*REFORMADA, P.O. 23 DE OCTUBRE DE 2020*
-
-IV. Por sí o por interpósita persona, sustraiga, destruya, oculte, utilice o inutilice ilícitamente por cualquier medio, información o documentación que se encuentre bajo su custodia o a la cual tenga acceso, o de la que tenga conocimiento en virtud de su empleo, cargo o comisión en alguna dependencia, entidad, órgano, poder o ente de los mencionadas (sic) en el artículo 89 de la Constitución Política del Estado.
-
-*REFORMADA, P.O. 13 DE JULIO DE 2017*
+IV. Por sí o por interpósita persona, sustraiga, destruya, oculte, utilice o inutilice ilícitamente por cualquier medio, información o documentación que se encuentre bajo su custodia o a la cual tenga acceso, o de la que tenga conocimiento en virtud de su empleo, cargo o comisión en alguna dependencia, entidad, órgano, poder o ente de los mencionadas en el artículo 89 de la Constitución Política del Estado;
 
 V. Por sí o por interpósita persona, cuando legalmente le sean requeridos, rinda informes en los que manifieste hechos o circunstancias falsos o niegue la verdad en todo o en parte sobre los mismos;
 
-*REFORMADA, P.O. 13 DE JULIO DE 2017*
-
 VI. Sin habérsele admitido la renuncia de una comisión, empleo o cargo, o antes de que se presente la persona que haya de reemplazarlo, lo abandone sin causa justificada;
-
-*REFORMADA, P.O. 13 DE JULIO DE 2017*
 
 VII. Teniendo obligación por razones de empleo, cargo o comisión, de custodiar, vigilar, proteger o dar seguridad a personas, lugares, instalaciones u objetos incumpla su deber, o en cualquier forma propicie daño a las personas, o a los lugares, instalaciones u objetos, o propicie la pérdida o sustracción de objetos que se encuentren bajo su cuidado.
 
-*REFORMADO, P.O. 13 DE JULIO DE 2017*
-
 Al que incurra en alguna de las conductas a que se refieren las fracciones I, II y VI de este artículo, se le impondrán de uno a tres años de prisión, multa de treinta a cien Unidades de Medida y Actualización.
-
-*REFORMADO, P.O. 13 DE JULIO DE 2017*
 
 Al que incurra en alguna de las conductas previstas en las fracciones III, IV, V, y VII antes señaladas, se le impondrán de dos a siete años de prisión, multa de treinta a ciento cincuenta Unidades de Medida y Actualización.
 
-###### Artículo 287.
+*Nota: Se reformó mediante decreto 193 de la LXII Legislatura, publicado en P.O No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE JULIO DE 2017*
+*Nota: Se reformó la fracción IV mediante decreto 159 de la LXIII Legislatura, publicado en P.O No. 1289 Segunda Sección de fecha 23 de octubre de 2020.*
+
+*Nota: Se reformó el párrafo primero mediante decreto 135 de la LXIV Legislatura, publicado en P.O No. 1789 Segunda Sección de fecha 19 de octubre de 2022.*
+
+###### Artículo 287.
 
 Se impondrán de uno a tres años de prisión y multa de treinta a trescientas Unidades de Medida y Actualización al servidor público que, sin causa justificada, abandone sus funciones sin haber presentado su renuncia, o al que habiéndole sido aceptada, no entregue todo aquello que haya sido objeto de su responsabilidad a la persona autorizada para recibirlo, siempre que se cause perjuicio a la buena marcha de la función a su cargo.
 
 Para los efectos de este artículo, el abandono de funciones se consumará cuando el servidor público se separe sin dar aviso a su superior jerárquico con la debida anticipación, conforme a la normatividad aplicable o, de no existir ésta, en un plazo previo de tres días.
 
-###### Artículo 288.
+*Nota: Se reformó el párrafo primero mediante decreto 193 de la LXII Legislatura, publicado en P.O No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE OCTUBRE DE 2022*
+###### Artículo 288.
 
 Se impondrán de uno a ocho años de prisión y multa de cincuenta a cien Unidades de Medida y Actualización al servidor público que, en el ejercicio de sus funciones o con motivo de ellas, otorgue o autorice el nombramiento de un empleo, cargo o comisión en el servicio público, o para participar en adquisiciones, arrendamientos, servicios u obras públicas, a persona que por resolución firme de autoridad competente se encuentre inhabilitada para desempeñarlo.
 
-*REFORMADO, P.O. 13 DE JULIO DE 2017*
-
 Las mismas sanciones se impondrán al servidor público que otorgue cualquier identificación en la que se acredite como servidor público a persona que realmente no desempeñe el empleo, cargo o comisión a que se haga referencia en dicha identificación.
-
-*REFORMADO, P.O. 13 DE JULIO DE 2017*
 
 Las mismas sanciones se impondrán a quien acepte la identificación.
 
-#### Capítulo II · ABUSO DE AUTORIDAD
+*Nota: Se reformó mediante decreto 193 de la LXII Legislatura, publicado en P.O No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
+
+*Nota: Se reformó el párrafo primero mediante decreto 135 de la LXIV Legislatura, publicado en P.O No. 1789 Segunda Sección de fecha 19 de octubre de 2022.*
+
+#### CAPÍTULO II · ABUSO DE AUTORIDAD
 
 ###### Artículo 289.
-
-*REFORMADO, P.O. 13 DE JULIO DE 2017*
 
 Comete el delito de abuso de autoridad el servidor público cuando:
 
@@ -3691,8 +3713,6 @@ IV. Retarde o entorpezca, de mala fe, el despacho de los asuntos de su competenc
 V. Se abstenga o se niegue a conocer de asuntos de su competencia, sin tener impedimento legal, o a intervenir en ellos si estuviere legalmente obligado;
 
 VI. No cumpla cualquier disposición oficial que legalmente le comunique su superior, o un acuerdo u orden del mismo, sin causa fundada para ello;
-
-*REFORMADA, P.O. 19 DE OCTUBRE DE 2022*
 
 VII. Ejecute u ordene actos o incurra en omisiones en beneficio propio, o que produzcan daño o concedan alguna ventaja a cualquier persona;
 
@@ -3712,115 +3732,113 @@ Al que incurra en alguna de las conductas previstas en las demás fracciones, se
 
 En el caso del agente del ministerio público o servidor público investigador que incurra en la conducta prevista en la fracción VI, será sancionado de conformidad por lo dispuesto en el artículo 313 bis del presente Código.
 
-#### Capítulo II BIS · DESAPARICIÓN FORZADA DE PERSONAS
+*Nota: Se reformó mediante decreto 193 de la LXII Legislatura, publicado en P.O No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
 
-###### Artículo 289 Bis.
+*Nota: Se reformó la fracción VII mediante decreto 135 de la LXIV Legislatura, publicado en P.O No. 1789 Segunda Sección de fecha 19 de octubre de 2022.*
 
-(DEROGADO, P.O. 10 DE ABRIL DE 2026)
+#### CAPÍTULO II BIS · DESAPARICIÓN FORZADA DE PERSONAS
 
-###### Artículo 289 Ter.
+*Nota: Se adicionó mediante decreto 193 de la LXII Legislatura, publicado en P.O No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
 
-(DEROGADO, P.O. 10 DE ABRIL DE 2026)
+*Nota: Se derogó mediante decreto 211 de la LXV Legislatura, publicado en P.O. No. 2630 Segunda Sección de fecha 10 de abril de 2026.*
 
-###### Artículo 289 Quáter.
+###### Artículo 289 bis.
 
-(DEROGADO, P.O. 10 DE ABRIL DE 2026)
+Se deroga.
 
-###### Artículo 289 Quinquies.
+*Nota: Se adicionó mediante decreto 193 de la LXII Legislatura, publicado en P.O. No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
 
-(DEROGADO, P.O. 10 DE ABRIL DE 2026)
+*Nota: Se derogó mediante decreto 211 de la LXV Legislatura, publicado en P.O. No. 2630 Segunda Sección de fecha 10 de abril de 2026.*
 
-#### Capítulo II TER · SIMULACIÓN DE REINTEGRO DE RECURSOS
+###### Artículo 289 ter.
 
-###### Artículo 289 Sexies.
+Se deroga.
 
-*ADICIONADO, P.O. 19 DE OCTUBRE DE 2022*
+*Nota: Se adicionó mediante decreto 193 de la LXII Legislatura, publicado en P.O. No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
+
+*Nota: Se derogó mediante decreto 211 de la LXV Legislatura, publicado en P.O. No. 2630 Segunda Sección de fecha 10 de abril de 2026.*
+
+###### Artículo 289 quáter.
+
+Se deroga.
+
+*Nota: Se adicionó mediante decreto 193 de la LXII Legislatura, publicado en P.O. No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
+
+*Nota: Se derogó mediante decreto 211 de la LXV Legislatura, publicado en P.O. No. 2630 Segunda Sección de fecha 10 de abril de 2026.*
+
+###### Artículo 289 quinquies.
+
+Se deroga.
+
+*Nota: Se adicionó mediante decreto 193 de la LXII Legislatura, publicado en P.O No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
+
+*Nota: Se derogó mediante decreto 211 de la LXV Legislatura, publicado en P.O. No. 2630 Segunda Sección de fecha 10 de abril de 2026.*
+
+#### CAPÍTULO II TER · SIMULACIÓN DE REINTEGRO DE RECURSOS
+
+###### Artículo 289 sexties.
 
 Comete el delito de simulación de reintegro de recursos el servidor público que ordene, autorice o realice el reintegro de recursos públicos a las cuentas bancarias aperturadas para el depósito de recursos financieros de carácter federal, estatal o municipal que le sean asignados al ente público, con la finalidad de resarcir el patrimonio público o solventar las observaciones que hayan sido determinadas por la Auditoría Superior de la Federación, la Auditoría Superior del Estado, la Secretaría de la Contraloría del Estado o cualquier otra autoridad que lo hubiere ordenado, y posteriormente los asigne o desvíe nuevamente a un fin distinto al que originalmente estaban reservados o destinados por disposición de ley.
 
 Al que cometa el delito a que se refiere este artículo, se le impondrán de dos a nueve años de prisión y multa de cien a cuatrocientas Unidades de Medida y Actualización.
 
-#### Capítulo III · COALICIÓN DE SERVIDORES PÚBLICOS
+*Nota: Se adicionó mediante decreto 135 de la LXIV legislatura, publicado en P.O No. 1789 Segunda Sección de fecha 19 de octubre de 2022.*
+
+#### CAPÍTULO III · COALICIÓN DE SERVIDORES PÚBLICOS
+
+*Nota: Se reformó la denominación mediante decreto 135 de la LXIV Legislatura, publicado en P.O No. 1789 Segunda Sección de fecha 19 de octubre de 2022.*
 
 ###### Artículo 290.
 
-*REFORMADO, P.O. 13 DE JULIO DE 2017*
-
 Se le impondrán de dos a siete años de prisión, multa de treinta a trescientas Unidades de Medida y Actualización, a los servidores públicos que se coaliguen para tomar medidas contrarias a una ley, reglamento o disposición de carácter general, para evitar su ejecución, o impedir o suspender las funciones legislativas, administrativas o jurisdiccionales.
 
-No comenten (sic) este delito los trabajadores que se coaliguen en ejercicio de sus derechos constitucionales o que hagan uso del derecho de huelga, de conformidad con las leyes en la materia.
+No comenten este delito los trabajadores que se coaliguen en ejercicio de sus derechos constitucionales o que hagan uso del derecho de huelga, de conformidad con las leyes en la materia.
 
-#### Capítulo IV · USO ILÍCITO DE ATRIBUCIONES Y FACULTADES
+*Nota: Se reformó mediante decreto 193 de la LXII Legislatura, publicado en P.O No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
+
+#### CAPÍTULO IV · USO ILÍCITO DE ATRIBUCIONES Y FACULTADES
 
 ###### Artículo 291.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 19 DE OCTUBRE DE 2022*
-
 Comete el delito de uso ilícito de atribuciones y facultades:
-
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 19 DE OCTUBRE DE 2022*
 
 I. El servidor público que ilícitamente:
 
-*REFORMADO, P.O. 13 DE JULIO DE 2017*
-
 a) Otorgue concesiones de prestación de servicio público o de explotación, aprovechamiento y uso de bienes de dominio del Estado o de los municipios;
-
-*REFORMADO, P.O. 13 DE JULIO DE 2017*
 
 b) Otorgue permisos, licencias o autorizaciones de contenido económico;
 
-*REFORMADO, P.O. 13 DE JULIO DE 2017*
-
 c) Otorgue franquicias, exenciones, deducciones o subsidios sobre impuestos, derechos, productos, aprovechamientos o aportaciones y cuotas de seguridad social, en general sobre los ingresos fiscales o sobre precios y tarifas de los bienes y servicios producidos o prestados en la administración pública estatal o municipal;
-
-*REFORMADO, P.O. 13 DE JULIO DE 2017*
 
 d) Otorgue, realice o contrate obras públicas, adquisiciones, arrendamientos, enajenaciones de bienes o servicios, con recursos públicos;
 
-*REFORMADO, P.O. 13 DE JULIO DE 2017*
-
 e) Contrate deuda o realice colocaciones de fondos y valores con recursos públicos;
-
-*REFORMADO, P.O. 19 DE OCTUBRE DE 2022*
 
 f) Otorgue licencias de construcción, obras de infraestructura, uso de suelo, asentamientos humanos o cualquier otro permiso similar, sin estar legalmente facultado para ello o estándolo no solicite a la autoridad competente los dictámenes de análisis de riesgo en los términos de la Ley de Protección Civil, Prevención y Atención de Desastres del Estado de Campeche;
 
-*REFORMADO, P.O. 19 DE OCTUBRE DE 2022*
-
 g) Otorgue licencias de construcción, obras de infraestructura, uso de suelo, asentamientos humanos o cualquier otro permiso similar, sin solicitar las medidas de mitigación cuando sean procedentes o que al autorizar las medidas de mitigación deriven en la generación o incremento de peligros o riesgos en construcciones o centros de población aledaños en los términos de la Ley de Protección Civil, Prevención y Atención de Desastres del Estado de Campeche;
-
-*REFORMADA, P.O. 13 DE JULIO DE 2017*
 
 II. El servidor público que, cuando tenga a su cargo fondos públicos, les dé, a sabiendas, una aplicación pública distinta de aquélla a que estuvieren destinados o hiciere un pago ilegal;
 
-III. (DEROGADA, P.O. 19 DE OCTUBRE DE 2022)
+III. Derogado;
 
-IV. (DEROGADA, P.O. 19 DE OCTUBRE DE 2022)
-
-*REFORMADA, P.O. 13 DE JULIO DE 2017*
+IV. Derogado;
 
 V. El servidor público que a sabiendas de la ilicitud del acto, y en perjuicio del patrimonio o del servicio público o de otra persona:
 
-*REFORMADO, P.O. 13 DE JULIO DE 2017*
-
 a) Niegue el otorgamiento o contratación de las operaciones a que hace referencia la fracción I, existiendo todos los requisitos establecidos en la normatividad aplicable para su otorgamiento, o
-
-*REFORMADO, P.O. 13 DE JULIO DE 2017*
 
 b) Siendo responsable de administrar y verificar directamente el cumplimiento de los términos de una concesión, permiso, asignación o contrato, se haya abstenido de cumplir con dicha obligación.
 
-*REFORMADO, P.O. 13 DE JULIO DE 2017*
-
 Se impondrán las mismas sanciones previstas a cualquier persona que a sabiendas de la ilicitud del acto, y en perjuicio del patrimonio o el servicio público o de otra persona participe, solicite o promueva la perpetración de cualquiera de los delitos previstos en este artículo.
-
-*REFORMADO, P.O. 19 DE OCTUBRE DE 2022*
 
 Al que cometa el delito al que se refiere el presente artículo, se le impondrán de uno a doce años de prisión y multa de treinta a ciento cincuenta Unidades de Medida y Actualización.
 
-###### Artículo 291 Bis.
+*Nota: Se reformó mediante decreto 193 de la LXII Legislatura, publicado en P.O. No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
 
-*ADICIONADO, P.O. 13 DE JULIO DE 2017*
+*Nota: Se reformaron el párrafo primero, la fracción I y sus incisos f) y g) y el último párrafo y se derogan las fracciones III y IV mediante decreto 135 de la LXIV Legislatura, publicado en P.O. No. 1789 Segunda Sección de fecha 19 de octubre de 2022.*
+
+###### Artículo 291 bis.
 
 Al particular que, en su carácter de contratista, permisionario, asignatario, titular de una concesión de prestación de un servicio público de explotación, aprovechamiento o uso de bienes del dominio del Estado, con la finalidad de obtener un beneficio para sí o para un tercero:
 
@@ -3828,13 +3846,15 @@ I. Genere y utilice información falsa o alterada, respecto de los rendimientos 
 
 II. Cuando estando legalmente obligado a entregar a una autoridad información sobre los rendimientos o beneficios que obtenga, la oculte.
 
-Al que cometa el delito a que se refiere el presente artículo, se le impondrán de tres meses a nueve años de prisión y multa de treinta a cien Unidad (sic) de Medida y Actualización.
+Al que cometa el delito a que se refiere el presente artículo, se le impondrán de tres meses a nueve años de prisión y multa de treinta a cien Unidad de Medida y Actualización.
 
-#### Capítulo IV BIS · EJERCICIO ABUSIVO DE FUNCIONES
+*Nota: Se adicionó mediante decreto 193 de la LXII Legislatura, publicado en P.O. No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
 
-###### Artículo 291 Ter.
+#### CAPÍTULO IV BIS · EJERCICIO ABUSIVO DE FUNCIONES
 
-*ADICIONADO, P.O. 19 DE OCTUBRE DE 2022*
+*Nota: Se adicionó mediante decreto 135 de la LXIV Legislatura, publicado en P.O. No. 1789 Segunda Sección de fecha 19 de octubre de 2022.*
+
+###### Artículo 291 ter.
 
 Comete el delito de ejercicio abusivo de funciones:
 
@@ -3848,51 +3868,53 @@ Cuando la cuantía a que asciendan las operaciones a que hace referencia este ar
 
 Cuando la cuantía a que asciendan las operaciones a que hace referencia este artículo exceda de quinientas veces el valor diario de la Unidad de Medida y Actualización en el momento de cometerse el delito, se impondrán de dos años a doce años de prisión y multa de cien a ciento cincuenta Unidades de Medida y Actualización.
 
-#### Capítulo IV TER · INCUMPLIMIENTO DEL DEBER LEGAL
+*Nota: Se adicionó mediante decreto 135 de la LXIV legislatura, publicado en P.O No. 1789 segunda sección de fecha 19 de octubre de 2022.*
 
-###### Artículo 291 Quater.
+#### CAPÍTULO IV TER · INCUMPLIMIENTO DEL DEBER LEGAL
 
-*ADICIONADO, P.O. 19 DE OCTUBRE DE 2022*
+*Nota: Se adicionó mediante decreto 135 de la LXIV legislatura, publicado en P.O No. 1789 segunda sección de fecha 19 de octubre de 2022.*
+
+###### Artículo 291 quater.
 
 Comete el delito de incumplimiento del deber legal el servidor público que sin causa justificada deje de cumplir con los deberes inherentes a su empleo, cargo o comisión en perjuicio de los derechos de un tercero, la buena administración o en beneficio propio o ajeno.
 
 Al que cometa el delito previsto en este artículo se impondrán de uno a ocho años de prisión y multa de treinta a ciento cincuenta Unidades de Medida y Actualización.
 
-#### Capítulo V · CONCUSIÓN
+*Nota: Se adicionó mediante decreto 135 de la LXIV legislatura, publicado en P.O No. 1789 segunda sección de fecha 19 de octubre de 2022.*
+
+#### CAPÍTULO V · CONCUSIÓN
 
 ###### Artículo 292.
 
 Comete el delito de concusión el servidor público que con tal carácter y a título de impuesto o contribución, recargo, renta, rédito, salario o emolumento, exija por sí o por medio de otro, dinero, valores, servicios o cualquier otra cosa indebida, o en mayor cantidad que la señalada por la ley. Al que cometa el delito de concusión se le impondrán las siguientes sanciones:
 
-*REFORMADA, P.O. 13 DE JULIO DE 2017*
-
 I. Cuando la cantidad o el valor de lo exigido indebidamente no exceda del equivalente a quinientas Unidades de Medida y Actualización, o no sea valuable, de tres meses a dos años de prisión y multa de treinta a cien Unidades de Medida y Actualización;
 
-*REFORMADA, P.O. 13 DE JULIO DE 2017*
+II. Cuando la cantidad o el valor de lo exigido indebidamente exceda de quinientas Unidad de Medida y Actualización, de dos a doce años de prisión y multa de cien a ciento cincuenta Unidades de Medida y Actualización.
 
-II. Cuando la cantidad o el valor de lo exigido indebidamente exceda de quinientas Unidad (sic) de Medida y Actualización, de dos a doce años de prisión y multa de cien a ciento cincuenta Unidades de Medida y Actualización.
+*Nota: Se reformó mediante decreto 193 de la LXII Legislatura, publicado en P.O. No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
 
-#### Capítulo VI · INTIMIDACIÓN
+#### CAPÍTULO VI · INTIMIDACIÓN
 
 ###### Artículo 293.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE OCTUBRE DE 2024*
-
 Se le impondrán de dos a nueve años de prisión, multa de treinta a cien Unidades Diarias de Medida y Actualización, al servidor público que:
-
-*REFORMADA, P.O. 12 DE DICIEMBRE DE 2017*
 
 I. Por sí, o por interpósita persona, utilice violencia física o psicológica contra cualquier persona para evitar que ésta o un tercero denuncie, formule querella o aporte información relativa a la presunta comisión de una conducta sancionada por la legislación penal o por la Ley General de Responsabilidades Administrativas;
 
-*REFORMADA, P.O. 12 DE DICIEMBRE DE 2017*
-
 II. Por sí, o por interpósita persona, ejerza represalia contra persona que ha formulado denuncia o querella o aportado información o pruebas sobre la presunta comisión de un delito o sobre el presunto incumplimiento de algún servidor público en una conducta sancionada por la legislación penal o por la Ley General de Responsabilidades Administrativas, o ejerza cualquier represalia contra persona ligada por vínculo familiar, afectivo o de negocios con el denunciante, querellante o informante.
 
-#### Capítulo VI BIS · TRÁFICO DE INFLUENCIAS
+*Nota: Se reformó mediante decreto 193 de la LXII Legislatura, publicado en P.O. No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
 
-###### Artículo 293 Bis.
+*Nota: Se reformó mediante decreto 217 de la LXII Legislatura, publicado en el P.O. No. 582, Segunda Sección, de fecha 12 de diciembre de 2017.*
 
-*ADICIONADO, P.O. 13 DE JULIO DE 2017*
+*Nota: Se reformó el párrafo primero mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
+
+#### CAPÍTULO VI BIS · TRÁFICO DE INFLUENCIAS
+
+*Nota: Se adicionó mediante decreto 193 de la LXII Legislatura, publicado en P.O. No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
+
+###### Artículo 293 BIS.
 
 Comete el delito de tráfico de influencias:
 
@@ -3904,15 +3926,15 @@ III. El servidor público que por sí, o por interpósita persona indebidamente,
 
 IV. El particular que, sin estar autorizado legalmente para intervenir en un negocio público, afirme tener influencia ante los servidores públicos facultados para tomar decisiones dentro de dichos negocios, e intervenga ante ellos para promover la resolución ilícita de los mismos, a cambio de obtener un beneficio para sí o para otro.
 
-*REFORMADO, P.O. 9 DE OCTUBRE DE 2024*
-
 Al que cometa el delito de tráfico de influencia, se le impondrán de dos a seis años de prisión y multa de treinta a cien Unidades Diarias de Medida y Actualización.
 
-#### Capítulo VII · COHECHO
+*Nota: Se adicionó mediante decreto 193 de la LXII Legislatura, publicado en P.O. No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
+
+*Nota: Se reformó el párrafo segundo mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
+
+#### CAPÍTULO VII · COHECHO
 
 ###### Artículo 294.
-
-*REFORMADO, P.O. 31 DE MARZO DE 2025*
 
 Cometen el delito de cohecho:
 
@@ -3928,21 +3950,27 @@ II. Cuando la cantidad o el valor de la dádiva o promesa exceda de quinientas U
 
 En ningún caso se devolverá el dinero o dádivas entregadas, mismas que se destinarán a la Unidad para Devolver a Campeche lo Robado.
 
-#### Capítulo VIII · PECULADO
+*Nota: Se reformaron las fracciones I y II del párrafo tercero, y el párrafo cuarto mediante decreto 193 de la LXII Legislatura, publicado en P.O. No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
+
+*Nota: Se reformó mediante decreto 74 de la LXV Legislatura, publicado en el P.O. 2381 Segunda Sección de fecha 31 de marzo de 2025.*
+
+#### CAPÍTULO VIII · PECULADO
 
 ###### Artículo 295.
 
-*REFORMADO, P.O. 13 DE JULIO DE 2017*
-
 Comete el delito de peculado el servidor público que, para usos propios o ajenos, utilice o distraiga de su objeto, dinero, valores, fincas o cualquier otra cosa perteneciente al Estado, municipios, poderes legislativo y judicial del Estado, dependencias o entidades de la administración pública estatal, organismos autónomos estatales, o a un particular, si por razón de su cargo los hubiere recibido en administración, depósito, posesión o por otra causa.
 
-###### Artículo 296.
+*Nota: Se reformó mediante decreto 193 de la LXII Legislatura, publicado en P.O. No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
 
-*REFORMADO, P.O. 9 DE OCTUBRE DE 2024*
+###### Artículo 296.
 
 Cuando el monto de lo distraído o de los fondos utilizados indebidamente no exceda del equivalente a quinientas Unidades de Medida y Actualización, o no sea valuable, se sancionará al responsable con tres meses a dos años de prisión, multa de treinta a cien Unidades Diarias de Medida y Actualización.
 
 Si el monto excede del equivalente a quinientas Unidades Diarias de Medida y Actualización, la sanción será de dos a catorce años de prisión y multa de cien a ciento cincuenta Unidades Diarias de Medida y Actualización.
+
+*Nota: Se reformó mediante decreto 193 de la LXII Legislatura, publicado en P.O No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
+
+*Nota: Se reformó mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
 
 ###### Artículo 297.
 
@@ -3950,69 +3978,75 @@ Cuando el servidor público utilice fondos públicos u otorgue alguno de los act
 
 ###### Artículo 298.
 
-*REFORMADO, P.O. 13 DE JULIO DE 2017*
-
 Se impondrán las sanciones establecidas en el artículo 296, al particular que:
 
 I. Solicite o acepte realizar la promoción de la imagen política o social de un servidor público o de un tercero, o la denigración de cualquier persona, con fondos públicos obtenidos indebidamente; u
 
 II. Obligado legalmente a la custodia, administración o aplicación de recursos públicos estatales, los distraiga de su objeto para usos propios o ajenos o les dé una aplicación distinta a la que se les destinó.
 
+*Nota: Se reformó mediante decreto 193 de la LXII Legislatura, publicado en P.O No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
+
 ###### Artículo 299.
 
-(DEROGADO, P.O. 13 DE JULIO DE 2017)
+DEROGADO.
 
-#### Capítulo IX · ENRIQUECIMIENTO ILÍCITO
+*Nota: Se derogó mediante decreto 193 de la LXII Legislatura, publicado en P.O No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
+
+#### CAPÍTULO IX · ENRIQUECIMIENTO ILÍCITO
 
 ###### Artículo 300.
 
-*REFORMADO, P.O. 13 DE JULIO DE 2017*
+Comete el delito de enriquecimiento ilícito el servidor público que durante el tiempo de su encargo, o por motivos del mismo, por sí o por interpósita persona, aumente su patrimonio, adquiera bienes o se conduzca como dueño sobre ellos, cuya procedencia licita no pudiese justificar.
 
-Comete el delito de enriquecimiento ilícito el servidor público que durante el tiempo de su encargo, o por motivos del mismo, por sí o por interpósita persona, aumente su patrimonio, adquiera bienes o se conduzca como dueño sobre ellos, cuya procedencia lícita no pudiese justificar.
-
-Para efectos del párrafo anterior, se computarán entre los bienes que adquieran los servidores públicos o con respecto de los cuales se conduzcan como dueños, los que reciban o de los que dispongan (sic) su cónyuge, independientemente de su régimen matrimonial, los de su concubina o concubinario, los que aparezcan acreditados a favor de sus hijos y sus dependientes económicos directos, salvo que el servidor público acredite que éstos los obtuvieron por sí mismos.
+Para efectos del párrafo anterior, se computarán entre los bienes que adquieran los servidores públicos o con respecto de los cuales se conduzcan como dueños, los que reciban o de los que dispongan su cónyuge, independientemente de su régimen matrimonial, los de su concubina o concubinario, los que aparezcan acreditados a favor de sus hijos y sus dependientes económicos directos, salvo que el servidor público acredite que éstos los obtuvieron por sí mismos.
 
 No será enriquecimiento ilícito en caso de que el aumento del patrimonio sea producto de una conducta que encuadre en otro tipo penal del presente Título. En este caso se aplicará el tipo penal al que haya lugar y la sanción correspondiente, sin que dé lugar al concurso de delitos.
+
+*Nota: Se reformó mediante decreto 193 de la LXII Legislatura, publicado en P.O No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
 
 ###### Artículo 301.
 
 Al servidor público que cometa el delito de enriquecimiento ilícito, se le sancionará:
 
-*REFORMADA, P.O. 9 DE OCTUBRE DE 2024*
-
 I. Cuando el monto al que ascienda el enriquecimiento ilícito no exceda del equivalente a cinco mil Unidades Diarias de Medida y Actualización, con prisión de seis meses a dos años y multa de treinta a cien Unidades Diarias de Medida y Actualización;
-
-*REFORMADA, P.O. 9 DE OCTUBRE DE 2024*
 
 II. Cuando el monto al que ascienda el enriquecimiento ilícito exceda del equivalente a quinientas mil Unidades Diarias de Medida y Actualización, con prisión de dos a diez años y multa de mil a dos mil Unidades Diarias de Medida y Actualización.
 
-*REFORMADO, P.O. 29 DE JULIO DE 2026*
-
 En ambos casos, en términos del artículo 109 de la Constitución Política de los Estados Unidos Mexicanos, además de las sanciones señaladas, se decretará el decomiso y la privación de la propiedad de los bienes mal habidos, los cuales se destinarán de acuerdo a lo establecido en el Código Nacional de Procedimientos Penales y la Ley para la Administración y Destino de Bienes Asegurados, Abandonados o Decomisados y Destino de Bienes Declarados Extintos y de Sanciones Económicas por Hechos de Corrupción para el Estado de Campeche y demás disposiciones aplicables.
+
+*Nota: Se reformaron las fracciones I y II del párrafo primero mediante decreto 193 de la LXII Legislatura, publicado en P.O No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
+
+*Nota: Se reformaron las fracciones I y II del párrafo primero mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268*
+
+Cuarta Sección de fecha 9 de octubre de 2024.
+
+*Nota: Se reformó el párrafo segundo mediante decreto 261 de la LXV Legislatura, publicado en P.O. del Estado No. 2705 Segunda Sección de fecha 29 de julio de 2026.*
 
 ###### Artículo 302.
 
-*REFORMADO, P.O. 12 DE DICIEMBRE DE 2017*
+Se le impondrá un tercio de las sanciones señaladas en el artículo anterior al particular que haga figurar como suyos bienes que un servidor público adquiera o haya adquirido en contravención de lo dispuesto en la Ley General de Responsabilidades Administrativas
 
-Se le impondrá un tercio de las sanciones señaladas en el artículo anterior al particular que haga figurar como suyos bienes que un servidor público adquiera o haya adquirido en contravención de lo dispuesto en la Ley General de Responsabilidades Administrativas.
+*Nota: Se reformó mediante decreto 193 de la LXII Legislatura, publicado en P.O No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
 
-#### Capítulo X · REGLAS COMUNES
+*Nota: Se reformó mediante decreto 217 de la LXII Legislatura, publicado en P.O. No. 582, Segunda Sección, de fecha 12 de diciembre de 2017.*
 
-###### Artículo 302 Bis.
+#### CAPÍTULO X · REGLAS COMUNES
 
-*ADICIONADO, P.O. 13 DE JULIO DE 2017*
+*Nota: Se adicionó mediante decreto 193 de la LXII Legislatura, publicado en P.O No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
+
+###### Artículo 302 bis.
 
 Para los efectos de este Código, son servidores públicos las personas mencionadas en el artículo 89 de la Constitución Política del Estado de Campeche.
 
-###### Artículo 302 Ter.
+*Nota: Se adicionó mediante decreto 193 de la LXII Legislatura, publicado en P.O No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
 
-*ADICIONADO, P.O. 13 DE JULIO DE 2017*
+###### Artículo 302 ter.
 
 Se impondrán las mismas sanciones previstas para el delito de que se trate a cualquier persona que participe en la perpetración de alguno de los delitos previstos en este Título o el subsecuente.
 
 De manera adicional a dichas sanciones, se impondrá a los responsables de su comisión, la sanción de destitución y la inhabilitación para desempeñar empleo, cargo o comisión públicos, así como para participar en adquisiciones, arrendamientos, servicios u obras públicas, concesiones de prestación de servicio público o de explotación, aprovechamiento y uso de bienes de dominio del Estado por un plazo de uno a veinte años, atendiendo a los siguientes criterios:
 
-I. Será por un plazo de uno hasta diez años cuando no exista daño o perjuicio o cuando el monto de la afectación o beneficio obtenido por la comisión del delito no exceda de doscientas Unidad (sic) de Medida y Actualización, y
+I. Será por un plazo de uno hasta diez años cuando no exista daño o perjuicio o cuando el monto de la afectación o beneficio obtenido por la comisión del delito no exceda de doscientas Unidad de Medida y Actualización, y
 
 II. Será por un plazo de diez a veinte años si dicho monto excede el límite señalado en la fracción anterior.
 
@@ -4032,215 +4066,185 @@ Sin perjuicio de lo anterior, la categoría de funcionario o empleado de confian
 
 Cuando los delitos a que se refieren los artículos 286, 291, 293 BIS, 294, 295 y 300 del presente Código sean cometidos por servidores públicos electos popularmente o cuyo nombramiento este sujeto a ratificación del Congreso del Estado de Campeche, las sanciones previstas serán aumentadas hasta en un tercio.
 
-###### Artículo 302 Quáter.
+*Nota: Se adicionó mediante decreto 193 de la LXII Legislatura, publicado en P.O No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
 
-*ADICIONADO, P.O. 13 DE JULIO DE 2017*
+###### Artículo 302 quáter.
 
 Para la individualización de las sanciones previstas en este Título, el juez tomará en cuenta, en su caso, el nivel jerárquico del servidor público y el grado de responsabilidad del encargo, su antigüedad en el empleo, sus antecedentes de servicio, sus percepciones, su grado de instrucción, la necesidad de reparar los daños y perjuicios causados por la conducta ilícita y las circunstancias especiales de los hechos constitutivos del delito. Sin perjuicio de lo anterior, la categoría de funcionario o empleado de confianza será una circunstancia que podrá dar lugar a una agravación de la sanción.
 
-###### Artículo 302 Quinquies.
+*Nota: Se adicionó mediante decreto 193 de la LXII Legislatura, publicado en P.O No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
 
-*ADICIONADO, P.O. 13 DE JULIO DE 2017*
+###### Artículo 302 Quinquies.
 
 Cuando los delitos a que se refieren los artículos 215, 219 y 222 del presente Código, sean cometidos por servidores públicos miembros de alguna Institución de Seguridad Pública, las sanciones previstas serán aumentadas hasta en una mitad.
 
-### Título DÉCIMO SEXTO · DELITOS COMETIDOS POR SERVIDORES PÚBLICOS EN EL ÁMBITO DE LA ADMINISTRACIÓN DE JUSTICIA
+*Nota: Se adicionó mediante decreto 193 de la LXII Legislatura, publicado en P.O No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
 
-#### Capítulo I · DELITOS COMETIDOS POR LA AUTORIDAD INVESTIGADORA
+### TÍTULO DÉCIMO SEXTO · DELITOS COMETIDOS POR SERVIDORES PÚBLICOS EN EL ÁMBITO DE LA ADMINISTRACIÓN DE JUSTICIA
 
-##### Sección PRIMERA · APREHENSIÓN ILEGAL
+#### CAPÍTULO I · DELITOS COMETIDOS POR LA AUTORIDAD INVESTIGADORA
+
+##### SECCIÓN PRIMERA · APREHENSIÓN ILEGAL
 
 ###### Artículo 303.
 
-*REFORMADO, P.O. 13 DE JULIO DE 2017*
-
 Se impondrán de cuatro a diez años de prisión, multa de cien a ciento cincuenta Unidades de Medida y Actualización, al servidor público que, sin orden de aprehensión librada por la autoridad jurisdiccional competente, detenga a una persona, fuera de los casos de delito flagrante o urgencia, en términos del artículo 16 de la Constitución Política de los Estados Unidos Mexicanos.
 
-##### Sección SEGUNDA · RETARDO ILEGÍTIMO EN LA ENTREGA DE UN DETENIDO
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O. 5621 de fecha 1° de diciembre de 2014.*
+
+*Nota: Se reformó mediante decreto 193 de la LXII Legislatura, publicado en P.O. No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
+
+##### SECCIÓN SEGUNDA · RETARDO ILEGÍTIMO EN LA ENTREGA DE UN DETENIDO
 
 ###### Artículo 304.
 
-*REFORMADO, P.O. 13 DE JULIO DE 2017*
-
 Se impondrán de tres a ocho años de prisión, multa de treinta a mil cien Unidades de Medida y Actualización, al agente del ministerio público que se abstenga de poner al detenido a disposición del juez competente dentro del término señalado por la Constitución Política de los Estados Unidos Mexicanos, cuando la detención se realice en cumplimiento de una orden de aprehensión.
+
+*Nota: Se reformó mediante decreto 193 de la LXII Legislatura, publicado en P.O. No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
 
 ###### Artículo 305.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE JULIO DE 2017*
-
 Al agente ministerial que reciba a un detenido en flagrante delito por un particular o por otro servidor público y no lo ponga a disposición de la autoridad jurisdiccional competente dentro del término de las cuarenta y ocho horas siguientes al momento en que dicho detenido le fue entregado, se le impondrán de tres a ocho años de prisión, multa de treinta a mil cien Unidades de Medida y Actualización.
-
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
 
 La misma sanción será impuesta al policía ministerial o de seguridad pública que, al realizar la detención de un imputado en los casos de delito flagrante o casos urgentes, no ponga injustificadamente al detenido a disposición de la autoridad competente sin dilación alguna.
 
-##### Sección TERCERA · EJERCICIO INDEBIDO DE LA FUNCIÓN INVESTIGADORA
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
+
+*Nota: Se reformó el primer párrafo mediante decreto 193 de la LXII Legislatura, publicado en P.O. No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
+
+##### SECCIÓN TERCERA · EJERCICIO INDEBIDO DE LA FUNCIÓN INVESTIGADORA
 
 ###### Artículo 306.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 2016*
-
 Comete el delito de ejercicio indebido de la función investigadora el agente del ministerio público o servidor público investigador que:
-
-*REFORMADA, P.O. 1 DE DICIEMBRE DE 2014*
 
 I. Se niegue a recibir una denuncia o querella o impida o retarde la presentación de la misma sin causa justificada;
 
-*REFORMADA, P.O. 1 DE DICIEMBRE DE 2014*
-
 II. Se niegue a ejercitar, sin causa justificada, la acción penal;
-
-*REFORMADA, P.O. 1 DE DICIEMBRE DE 2014*
 
 III. Ejercite acción penal en contra de persona alguna sin que preceda denuncia o querella;
 
-*REFORMADA, P.O. 29 DE DICIEMBRE DE 2016*
-
 IV. Obligue al imputado a declarar usando la incomunicación, intimidación o tortura;
-
-*REFORMADA, P.O. 1 DE DICIEMBRE DE 2014*
 
 V. Incomunique al imputado, o niegue, a quien tiene derecho a saber, que una persona está detenida;
 
-*REFORMADA, P.O. 1 DE DICIEMBRE DE 2014*
-
 VI. Practique un cateo fuera de los casos autorizados y sin cumplir los requisitos exigidos por la Constitución Política de los Estados Unidos Mexicanos y las leyes correspondientes;
-
-*REFORMADA, P.O. 29 DE DICIEMBRE DE 2016*
 
 VII. No le haga saber al imputado, desde el primer momento de su intervención, sus derechos, omita informarle la naturaleza y causa de la imputación o el delito que se le atribuye, no le nombre un defensor público si el imputado no cuenta con defensor particular o se niegue a nombrar uno y, no realice el descubrimiento probatorio conforme a lo que establece el Código Nacional de Procedimientos Penales;
 
-*REFORMADA, P.O. 1 DE DICIEMBRE DE 2014*
-
 VIII. No realice los trámites necesarios o los retarde para celebrar la audiencia inicial, una vez que el imputado haya manifestado su derecho a declarar;
-
-*REFORMADA, P.O. 1 DE DICIEMBRE DE 2014*
 
 IX. Demore injustificadamente el cumplimiento de la resolución judicial que ordene poner en libertad a un detenido.
 
-###### Artículo 307.
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
 
-*REFORMADO, P.O. 9 DE OCTUBRE DE 2024*
+*Nota: Se reformaron el párrafo primero y las fracciones IV y VII mediante decreto 128 de la LXII Legislatura, publicado en el P.O. del Estado No. 0349 Tercera Sección de fecha 29 de diciembre de 2016.*
+
+###### Artículo 307.
 
 A quien cometa los delitos previstos en las fracciones I, II, III y VIII del artículo anterior, se le impondrá pena de prisión de tres a ocho años y multa de treinta a mil cien Unidades Diarias de Medida y Actualización.
 
 A quien cometa los delitos previstos en las fracciones IV, V, VI, VII y IX del artículo anterior, se le impondrá pena de prisión de cuatro a diez años y de cien a ciento cincuenta Unidades Diarias de Medida y Actualización.
 
-###### Artículo 307 Bis.
+*Nota: Se reformó mediante decreto 193 de la LXII Legislatura, publicado en P.O. No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
 
-*REFORMADO, P.O. 13 DE JULIO DE 2017*
+*Nota: Se reformó mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
+
+###### Artículo 307 bis.
 
 Se impondrán de cuatro a diez años de prisión y de cien a ciento cincuenta Unidades de Medida y Actualización al servidor público que dé a conocer a quien no tenga derecho, documentos, constancias o información que obren en una carpeta de investigación o en un proceso penal y que por disposición de la ley o resolución judicial, sean reservados o confidenciales.
 
-##### Sección CUARTA · INCUMPLIMIENTO DE UNA MEDIDA DE PROTECCIÓN
+*Nota: Se adicionó mediante decreto 128 de la LXII Legislatura, publicado en el P.O. del Estado No. 0349 Tercera Sección de fecha 29 de diciembre de 2016.*
+
+*Nota: Se reformó mediante decreto 193 de la LXII Legislatura, publicado en P.O. No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
+
+##### SECCIÓN CUARTA · INCUMPLIMIENTO DE UNA MEDIDA DE PROTECCIÓN
 
 ###### Artículo 308.
 
-*REFORMADO, P.O. 13 DE JULIO DE 2017*
-
 El agente del ministerio público a quien corresponda acatar la medida de protección dictada por autoridad jurisdiccional competente a favor de los sujetos en situación de riesgo, que no le diere cabal cumplimiento en los términos y condiciones establecidos en la legislación en la materia, se le impondrá multa de cien a quinientas Unidades de Medida y Actualización.
 
-#### Capítulo II · DELITOS COMETIDOS POR LOS JUECES
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O. 5621 de fecha 1° de diciembre de 2014.*
 
-##### Sección PRIMERA · PREVARICACIÓN
+*Nota: Se reformó mediante decreto 193 de la LXII Legislatura, publicado en P.O. No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
+
+#### CAPÍTULO II · DELITOS COMETIDOS POR LOS JUECES
+
+##### SECCIÓN PRIMERA · PREVARICACIÓN
 
 ###### Artículo 309.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE JULIO DE 2017*
-
 Se impondrán de cuatro a diez años de prisión, multa de cien a ciento cincuenta Unidades de Medida y Actualización, al juez que:
-
-*REFORMADA, P.O. 1 DE DICIEMBRE DE 2014*
 
 I. Dolosamente libre orden de aprehensión cuando el ministerio público o, en su caso, la víctima o el ofendido, no haya ejercitado acción penal en contra del imputado;
 
-*REFORMADA, P.O. 1 DE DICIEMBRE DE 2014*
-
 II. Ponga injustificadamente en libertad a un detenido;
-
-*REFORMADA, P.O. 1 DE DICIEMBRE DE 2014*
 
 III. Permita ilegalmente la salida temporal de las personas que estén privadas de la libertad;
 
-*REFORMADA, P.O. 1 DE DICIEMBRE DE 2014*
-
 IV. No cumpla, sin causa fundada, una disposición relativa al ejercicio de sus funciones que legalmente deba de realizar;
-
-*REFORMADA, P.O. 13 DE JULIO DE 2017*
 
 V. No ordene la libertad del imputado cuando sea acusado por delito que tenga señalada sanción no privativa de libertad, o cuando realice una solución alterna al procedimiento penal, y aquella señale o el imputado se encuentre en la posibilidad de estar en libertad a causa de la aplicación de la figura.
 
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
+
+*Nota: Se reformó el párrafo primero y la fracción V mediante decreto 193 de la LXII Legislatura, publicado en P.O No. 0478*
+
+Tercera Sección de fecha 13 de julio de 2017.
+
 ###### Artículo 310.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE OCTUBRE DE 2024*
-
 Se impondrán de tres a ocho años de prisión, multa de treinta a mil cien Unidades Diarias de Medida y Actualización, al juez que:
-
-*REFORMADA [N. DE E. REPUBLICADA], P.O. 1 DE DICIEMBRE DE 2014*
 
 I. Conozca de un negocio respecto del cual tenga impedimento legal;
 
-*REFORMADA [N. DE E. REPUBLICADA], P.O. 1 DE DICIEMBRE DE 2014*
-
 II. Ejecute un acto o incurra en una omisión que produzca un daño o conceda a alguien una ventaja indebida;
-
-*REFORMADA [N. DE E. REPUBLICADA], P.O. 1 DE DICIEMBRE DE 2014*
 
 III. Adquiera, por sí o por medio de otro, algún bien objeto del remate en cuyo procedimiento haya intervenido;
 
-*REFORMADA [N. DE E. REPUBLICADA], P.O. 1 DE DICIEMBRE DE 2014*
-
 IV. Sin el cumplimiento de los requisitos legales correspondientes, admita o nombre un depositario, o le entregue a éste los bienes secuestrados;
-
-*REFORMADA [N. DE E. REPUBLICADA], P.O. 1 DE DICIEMBRE DE 2014*
 
 V. Aproveche el poder, empleo, cargo o comisión para satisfacer indebidamente algún interés propio;
 
-*REFORMADA [N. DE E. REPUBLICADA], P.O. 1 DE DICIEMBRE DE 2014*
-
 VI. Indebidamente haga conocer al demandado, con anticipación, la providencia de embargo decretada en su contra;
-
-*REFORMADA [N. DE E. REPUBLICADA], P.O. 1 DE DICIEMBRE DE 2014*
 
 VII. Nombre síndico o interventor, en un concurso mercantil, a un deudor, pariente, abogado o ex abogado del sujeto en quiebra, a un pariente o amigo estrecho del servidor público, o a persona ligada con éste por algún negocio de interés común;
 
-*REFORMADA [N. DE E. REPUBLICADA], P.O. 1 DE DICIEMBRE DE 2014*
-
 VIII. Dicte, por imprudencia o por motivos ilícitos, una sentencia contraria a las constancias de autos y que produzca daño en la persona, el honor, los intereses o los bienes de alguien, o en perjuicio del interés social.
 
-##### Sección SEGUNDA · EJERCICIO INDEBIDO DE LA FUNCIÓN JUDICIAL
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014*
+
+*Nota: Se reformó el párrafo primero mediante decreto 193 de la LXII Legislatura, publicado en P.O. No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
+
+*Nota: Se reformó el párrafo primero mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
+
+##### SECCIÓN SEGUNDA · EJERCICIO INDEBIDO DE LA FUNCIÓN JUDICIAL
 
 ###### Artículo 311.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE OCTUBRE DE 2024*
-
 Se impondrán de tres a ocho años de prisión, multa de treinta a mil cien Unidades Diarias de Medida y Actualización, al juez que:
-
-*REFORMADA, P.O. 1 DE DICIEMBRE DE 2014*
 
 I. Admita recursos notoriamente improcedentes o conceda términos o prórrogas indebidos;
 
-*REFORMADA, P.O. 3 DE AGOSTO DE 2015*
-
 II. No dicte auto de vinculación a proceso o de libertad, en su caso, dentro de los plazos previstos en el artículo 19 de la Constitución Política de los Estados Unidos Mexicanos, a partir de que el imputado sea puesto a su disposición, o no comunique oportunamente su determinación a los encargados de los centros preventivos donde estuviere recluido;
-
-*REFORMADA, P.O. 1 DE DICIEMBRE DE 2014*
 
 III. Exija gabelas o contribuciones a los encargados o empleados de lugares de reclusión o internamiento, a los internos o a sus familiares, a cambio de proporcionarles bienes o servicios que gratuitamente brinde el Estado, o para otorgarles condiciones de privilegio en el alojamiento, alimentación o régimen;
 
-*REFORMADA, P.O. 1 DE DICIEMBRE DE 2014*
-
 IV. Prolongue injustificadamente la prisión preventiva, sin sentencia definitiva, por más tiempo del que como máximo fija la Constitución Federal;
-
-*REFORMADA, P.O. 1 DE DICIEMBRE DE 2014*
 
 V. No otorgue la libertad provisional legalmente procedente, cuando ésta haya sido solicitada.
 
-#### Capítulo III · DENEGACIÓN DE JUSTICIA
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
+
+*Nota: Se reformó la fracción II mediante decreto 269 de la LXI Legislatura, publicado en P.O. No. 5787 de fecha 3 de agosto de 2015.*
+
+*Nota: Se reformó el párrafo primero mediante decreto 193 de la LXII Legislatura, publicado en P.O. No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
+
+*Nota: Se reformó el párrafo primero mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
+
+#### CAPÍTULO III · DENEGACIÓN DE JUSTICIA
 
 ###### Artículo 312.
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE JULIO DE 2017*
 
 Se impondrán de tres a ocho años de prisión, multa de treinta a mil cien Unidades de Medida y Actualización, al juez que:
 
@@ -4252,111 +4256,113 @@ III. Retarde o entorpezca la administración de justicia;
 
 IV. Bajo el pretexto de oscuridad o silencio de la ley o cualquier otro, se niegue injustificadamente a despachar, dentro del plazo legal, un negocio pendiente ante él.
 
-#### Capítulo IV · DELITOS COMETIDOS POR SERVIDORES PÚBLICOS EN EL ÁMBITO DE LA ADMINISTRACIÓN DE JUSTICIA
+*Nota: Se reformó el párrafo primero mediante decreto 193 de la LXII Legislatura, publicado en P.O. No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
+
+#### CAPÍTULO IV · DELITOS COMETIDOS POR SERVIDORES PÚBLICOS EN EL ÁMBITO DE LA ADMINISTRACIÓN DE JUSTICIA
 
 ###### Artículo 313.
 
-*REFORMADO, P.O. 9 DE OCTUBRE DE 2024*
-
 A la autoridad judicial o al agente del ministerio público que litigue, por sí o por interpósita persona, cuando la ley le prohíba el ejercicio de su profesión, se impondrán de uno a ocho años de prisión, multa de treinta a mil cien Unidades Diarias de Medida y Actualización.
 
-###### Artículo 313 Bis.
+*Nota: Se reformó mediante decreto 193 de la LXII Legislatura, publicado en P.O. No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
 
-*REFORMADO, P.O. 13 DE JULIO DE 2017*
+*Nota: Se reformó mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
+
+###### Artículo 313 bis.
 
 Se impondrán de cuatro a diez años de prisión y de cien a ciento cincuenta Unidades de Medida y Actualización al servidor público que no cumpla una disposición que legalmente se le comunique por su superior competente sin causa fundada para ello.
 
-###### Artículo 313 ter.
+*Nota: Se adicionó mediante decreto 128 de la LXII Legislatura, publicado en el P.O. del Estado No. 0349 Tercera Sección de fecha 29 de diciembre de 2016.*
 
-*REFORMADO, P.O. 9 DE OCTUBRE DE 2024*
+*Nota: Se reformó mediante decreto 193 de la LXII Legislatura, publicado en P.O. No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
+
+###### Artículo 313 ter.
 
 Se impondrá de tres a ocho años de prisión y multa de treinta a mil cien Unidades Diarias de Medida y Actualización al servidor público que obligue a una persona o a su representante a otorgar el perdón en los delitos que se persiguen por querella.
 
-###### Artículo 314.
+*Nota: Se adicionó mediante decreto 128 de la LXII Legislatura, publicado en el P.O. del Estado No. 0349 Tercera Sección de fecha 29 de diciembre de 2016.*
 
-*REFORMADO, P.O. 13 DE JULIO DE 2017*
+*Nota: Se reformó mediante decreto 193 de la LXII Legislatura, publicado en P.O. No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
+
+*Nota: Se reformó mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
+
+###### Artículo 314.
 
 Se impondrán de cuatro a diez años de prisión, multa de cien a ciento cincuenta Unidades de Medida y Actualización, a la autoridad judicial que dirija o aconseje a las personas que litiguen ante él.
 
-###### Artículo 315.
+*Nota: Se reformó mediante decreto 193 de la LXII Legislatura, publicado en P.O. No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
 
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
+###### Artículo 315.
 
 Se impondrán de tres a ocho años de prisión y multa de quinientas a mil quinientas Unidades de Medida y Actualización, al servidor público que retarde o entorpezca maliciosamente o por negligencia la procuración e impartición de justicia tratándose de delitos graves. Además será destituido e inhabilitado de tres a diez años para desempeñar otro empleo, cargo o comisión públicos.
 
-#### Capítulo V · DELITOS COMETIDOS POR LOS SUPERVISORES DE LIBERTAD.
+*Nota: Se derogó mediante decreto 128 de la LXII Legislatura, publicado en el P.O. del Estado No. 0349 Tercera Sección de fecha 29 de diciembre de 2016.*
 
-###### Artículo 315 Bis.
+*Nota: Se repone con nuevo texto mediante decreto 50 de la LXIII Legislatura, publicado en el P.O. del Estado No. 1185 Quinta Sección de fecha 29 de mayo de 2020.*
 
-*ADICIONADO, P.O. 29 DE DICIEMBRE DE 2016*
+#### CAPÍTULO V · DELITOS COMETIDOS POR LOS SUPERVISORES DE LIBERTAD.
+
+*Nota: Se adicionó mediante decreto 128 de la LXII Legislatura, publicado en el P.O. del Estado No. 0349 Tercera Sección de fecha 29 de diciembre de 2016.*
+
+###### Artículo 315 bis.
 
 Se le impondrá pena de prisión de dos a cinco años y de cien a ciento cincuenta Unidades de Medida y Actualización a quien ejerciendo funciones de supervisor de libertad o con motivo de ellas hiciere amenazas, hostigue o ejerza violencia en contra de la persona procesada o sentenciada, o bien, su familia o posesiones.
 
-###### Artículo 315 Ter.
+*Nota: Se adicionó mediante decreto 128 de la LXII Legislatura, publicado en el P.O. del Estado No. 0349 Tercera Sección de fecha 29 de diciembre de 2016.*
 
-*ADICIONADO, P.O. 29 DE DICIEMBRE DE 2016*
+###### Artículo 315 ter.
 
 A quien ejerciendo funciones de supervisor de libertad indebidamente requiera favores, acciones o cualquier transferencia de bienes de la persona procesada o sentenciada o su familia, se le impondrá pena de prisión de dos a cinco años y de cien a ciento cincuenta Unidades de Medida y Actualización.
 
-###### Artículo 315 Quáter.
+*Nota: Se adicionó mediante decreto 128 de la LXII Legislatura, publicado en el P.O. del Estado No. 0349 Tercera Sección de fecha 29 de diciembre de 2016.*
 
-*ADICIONADO, P.O. 29 DE DICIEMBRE DE 2016*
+###### Artículo 315 quáter.
 
 A quien ejerciendo funciones de supervisor de libertad falsee informes o reportes al Juez de Ejecución se le impondrá pena de prisión de dos a cinco años y de cien a ciento cincuenta Unidades de Medida y Actualización.
 
-En caso de tratarse de particulares realizando funciones propias del supervisor de libertad, y con independencia de la responsabilidad penal individual de trabajadores o administradores, la organización podrá ser acreedora a las penas y medidas en materia de responsabilidad penal de las personas jurídicasestipuladas (sic) en este Código.
+En caso de tratarse de particulares realizando funciones propias del supervisor de libertad, y con independencia de la responsabilidad penal individual de trabajadores o administradores, la organización podrá ser acreedora a las penas y medidas en materia de responsabilidad penal de las personas jurídicas estipuladas en este Código.
 
-### Título DÉCIMO SÉPTIMO · DELITOS CONTRA LA ADMINISTRACIÓN DE LA JUSTICIA
+*Nota: Se adicionó mediante decreto 128 de la LXII Legislatura, publicado en el P.O. del Estado No. 0349 Tercera Sección de fecha 29 de diciembre de 2016.*
 
-#### Capítulo I · OBSTRUCCIÓN DE LA JUSTICIA
+### TÍTULO DÉCIMO SÉPTIMO · DELITOS CONTRA LA ADMINISTRACIÓN DE LA JUSTICIA
+
+#### CAPÍTULO I · OBSTRUCCIÓN DE LA JUSTICIA
 
 ###### Artículo 316.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE OCTUBRE DE 2024*
-
 Se impondrá de seis meses a cuatro años de prisión y multa de cincuenta a doscientos cincuenta Unidades Diarias de Medida y Actualización, sin que exceda de la sanción correspondiente al delito cometido, al que después de la ejecución del mismo y sin haber participado en éste:
-
-*REFORMADA, P.O. 1 DE DICIEMBRE DE 2014*
 
 I. Ayude en cualquier forma al imputado a eludir las investigaciones de la autoridad competente o a sustraerse de la acción de la justicia;
 
-*REFORMADA, P.O. 1 DE DICIEMBRE DE 2014*
-
 II. Oculte, altere, inutilice, destruya, remueva o haga desaparecer los indicios, instrumentos u otras pruebas del delito;
-
-*REFORMADA, P.O. 1 DE DICIEMBRE DE 2014*
 
 III. Oculte o asegure el instrumento, el objeto, el producto o el provecho del delito;
 
-*REFORMADA, P.O. 1 DE DICIEMBRE DE 2014*
-
 IV. Perturbe el lugar de los hechos relacionado con un hecho delictivo o el procedimiento de cadena de custodia.
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
+Estas sanciones se duplicarán si la conducta es cometida por servidores públicos
 
-Estas sanciones se duplicarán si la conducta es cometida por servidores públicos.
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
+
+*Nota: Se reformó el párrafo primero mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
 
 ###### Artículo 317.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE OCTUBRE DE 2024*
-
 Se impondrá de un mes a dos años de prisión y multa de cien a doscientos cincuenta Unidades Diarias de Medida y Actualización, al que:
-
-*REFORMADA, P.O. 1 DE DICIEMBRE DE 2014*
 
 I. Pueda impedir un delito con su intervención inmediata y sin riesgo propio o ajeno, y se abstuviere voluntariamente de hacerlo;
 
-*REFORMADA, P.O. 3 DE AGOSTO DE 2015*
-
 II. No denuncie ante el ministerio público y, en caso de urgencia, ante cualquier funcionario o agente de policía, los delitos que sepa se han cometido, se estén cometiendo o vayan a cometerse, si son de los que deben perseguirse de oficio, y particularmente si los pasivos u ofendidos por dichos ilícitos provienen de grupos en situación de vulnerabilidad;
-
-*REFORMADA, P.O. 1 DE DICIEMBRE DE 2014*
 
 III. Requerido por la autoridad, no dé auxilio para la investigación de los delitos o para la persecución de los imputados;
 
-*REFORMADA, P.O. 1 DE DICIEMBRE DE 2014*
-
 IV. Al que, aunque conozca la procedencia ilícita de los objetos los reciba en prenda o depósito.
+
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
+
+*Nota: Se reformó la fracción II mediante decreto 269 de la LXI Legislatura, publicado en P.O. No. 5787 de fecha 3 de agosto 2015.*
+
+*Nota: Se reformó el párrafo primero mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
 
 ###### Artículo 318.
 
@@ -4368,33 +4374,33 @@ II. Cónyuge, concubina o concubinario, pareja de hecho o pariente consanguíneo
 
 ###### Artículo 319.
 
-*REFORMADO, P.O. 9 DE OCTUBRE DE 2024*
-
 Se impondrán de seis meses a dos años de prisión y multa de setenta a doscientas Unidades Diarias de Medida y Actualización, así como la suspensión del ejercicio de la profesión de seis meses a un año, al médico, cirujano, partero, enfermero o cualquier otro profesionista sanitario que omitiera denunciar a la autoridad correspondiente los delitos de que hubiere tenido conocimiento con motivo del ejercicio de su profesión.
+
+*Nota: Se reformó mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
 
 ###### Artículo 320.
 
-*REFORMADO, P.O. 9 DE OCTUBRE DE 2024*
-
 Al que, sin ser parte en un procedimiento judicial, influya, por cualquier medio, en quien es perito, intérprete o testigo en un procedimiento para que se retracte de su dictamen, declaración, informe o traducción, o lo preste y así falte a su deber o a la verdad, se le impondrán de seis meses a dos años de prisión y multa de cien a cuatrocientas Unidades Diarias de Medida y Actualización. Cuando el medio empleado sea la violencia, las sanciones se incrementarán en una mitad.
+
+*Nota: Se reformó mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
 
 ###### Artículo 321.
 
 Las sanciones a que se refiere el artículo anterior se aumentarán en una mitad cuando se trate de un servidor público que tenga un interés personal sobre el caso y utilice los medios derivados de su cargo, en ejercicio de sus funciones. En este caso, procederá la destitución del empleo, cargo o comisión y, en su caso, suspensión por un término igual al de la sanción de prisión.
 
-#### Capítulo II · EVASIÓN DE PRESOS, DETENIDOS O RETENIDOS
+#### CAPÍTULO II · EVASIÓN DE PRESOS, DETENIDOS O RETENIDOS
 
 ###### Artículo 322.
 
-*REFORMADO, P.O. 9 DE OCTUBRE DE 2024*
-
 Se impondrán de dos a seis años de prisión, multa de doscientas a setecientas Unidades Diarias de Medida y Actualización y, en su caso, suspensión para desempeñar cargo, empleo o profesión hasta por igual término que la sanción de prisión, a quien indebidamente ponga en libertad o favorezca la evasión de una persona que se encuentre legalmente privada de aquélla.
+
+*Nota: Se reformó mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
 
 ###### Artículo 323.
 
-*REFORMADO, P.O. 9 DE OCTUBRE DE 2024*
-
 Si quien favorece la fuga es ascendiente o descendiente consanguíneo en línea recta sin limitación de grado, pariente consanguíneo colateral hasta el cuarto grado, adoptante o adoptado, pariente por afinidad hasta el segundo grado, cónyuge, concubina o concubinario, se le impondrán de seis meses a dos años de prisión y multa de cien a doscientas Unidades Diarias de Medida y Actualización.
+
+*Nota: Se reformó mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
 
 ###### Artículo 324.
 
@@ -4412,7 +4418,7 @@ II. Siendo servidor público, indebidamente ponga en libertad o favorezca la eva
 
 Si la reaprehensión del prófugo se lograre por gestión del responsable de la evasión, se impondrán a éste un tercio de las sanciones que correspondan al delito cometido.
 
-#### Capítulo III · QUEBRANTAMIENTO DE SANCIONES
+#### CAPÍTULO III · QUEBRANTAMIENTO DE SANCIONES
 
 ###### Artículo 327.
 
@@ -4434,17 +4440,15 @@ II. A quien se le hubiere prohibido ir a determinado lugar o a residir en él y 
 
 Al que esté suspendido o inhabilitado para ejercer su empleo, cargo, comisión, profesión u oficio, y quebrante su condena, se le impondrá multa de doscientos a cuatrocientos días de salario.
 
-#### Capítulo IV · REVELACIÓN DE INFORMACIÓN SOBRE SUJETOS EN SITUACIÓN DE RIESGO
+#### CAPÍTULO IV · REVELACIÓN DE INFORMACIÓN SOBRE SUJETOS EN SITUACIÓN DE RIESGO
 
 ###### Artículo 331.
 
 Con independencia de las responsabilidades civiles y administrativas que pudieren corresponder, al que revele información relacionada con las medidas de protección acordadas para algún sujeto en situación de riesgo, y comprometa con ello la vida, la integridad corporal o la seguridad de la persona protegida, se le impondrán de uno a tres años de prisión y multa de cien a doscientos cincuenta días de salario. En caso de tratarse de un servidor público, la sanción se incrementará en una tercera parte, y se impondrá destitución del cargo e inhabilitación para ejercer empleo, cargo o comisión por un tiempo igual al de la sanción de prisión.
 
-#### Capítulo V · DELITOS DE ABOGADOS, DEFENSORES O LITIGANTES
+#### CAPÍTULO V · DELITOS DE ABOGADOS, DEFENSORES O LITIGANTES
 
 ###### Artículo 332.
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE OCTUBRE DE 2024*
 
 Se impondrán de tres meses a tres años de prisión o multa de doscientas a quinientas Unidades Diarias de Medida y Actualización, al abogado, defensor o litigante que:
 
@@ -4462,41 +4466,43 @@ VI. Use cualquier incidente o medio notoriamente improcedente o ilegal con la fi
 
 VII. No ofrezca ni desahogue pruebas fundamentales para la defensa dentro de los plazos previstos por la ley, cuando tenga la posibilidad de ofrecerlas y desahogarlas.
 
-###### Artículo 333.
+*Nota: Se reformó mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
+###### Artículo 333.
 
 Si el responsable de los delitos previstos en este Capítulo fuere defensor particular, se le impondrá, además, suspensión para desempeñar empleo o su profesión hasta por igual término que la sanción de prisión. Si el responsable fuere defensor público, se le impondrá, además, destitución e inhabilitación para desempeñar cargo, empleo o profesión de defensor. Para este efecto, los jueces comunicarán al director general de defensores públicos y a las asociaciones y barras de abogados las sanciones respectivas.
 
-### Título DÉCIMO OCTAVO · DELITOS CONTRA LA VERACIDAD NECESARIA PARA LA ADECUADA ADMINISTRACIÓN DE JUSTICIA
+*Nota: Se reformó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
 
-#### Capítulo I · FRAUDE PROCESAL
+### TÍTULO DÉCIMO OCTAVO · DELITOS CONTRA LA VERACIDAD NECESARIA PARA LA ADECUADA ADMINISTRACIÓN DE JUSTICIA
+
+#### CAPÍTULO I · FRAUDE PROCESAL
 
 ###### Artículo 334.
 
 Al que sin ser abogado, defensor o litigante, simule un acto jurídico o escrito judicial, altere algún elemento de prueba o realice cualquier otro acto tendiente a inducir a error a la autoridad para obtener una resolución judicial o administrativa de la que derive algún perjuicio o beneficio indebido, se le impondrá de seis meses a cuatro años de prisión y multa de cien a quinientos días de salario.
 
-#### Capítulo II · FALSEDAD ANTE AUTORIDAD
+#### CAPÍTULO II · FALSEDAD ANTE AUTORIDAD
 
 ###### Artículo 335.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2025*
-
 Al que rinda protesta, ante cualquier autoridad, Notaria o Notario Público en ejercicio de sus funciones o con motivo de ellas, de que en sus declaraciones se conducirá con verdad y lo haga con falsedad, se le impondrán de uno a tres años de prisión y multa de ciento cincuenta a trescientas veces el valor diario de la Unidad de Medida y Actualización.
+
+*Nota: Se reformó mediante decreto 155 de la LXV Legislatura, publicado en P.O.2564 Segunda Sección de fecha 26 de diciembre de 2025.*
 
 ###### Artículo 336.
 
 Si antes de la resolución correspondiente, la persona se retracta espontáneamente de sus declaraciones falsas, se reducirán en un tercio las sanciones previstas en el artículo anterior.
 
-#### Capítulo III · VARIACIÓN DEL NOMBRE O DOMICILIO
+#### CAPÍTULO III · VARIACIÓN DEL NOMBRE O DOMICILIO
 
 ###### Artículo 337.
 
 Se impondrá de tres meses a un año de prisión, o de cincuenta a ciento veinte jornadas de trabajo a favor de la comunidad, al que, ante una autoridad en ejercicio de sus funciones, oculte o niegue su nombre o apellidos, se atribuya uno distinto del verdadero, oculte o niegue su domicilio o designe como tal uno distinto al verdadero.
 
-### Título DÉCIMO NOVENO · DELITOS CONTRA EL EJERCICIO LEGÍTIMO DE LA AUTORIDAD
+### TÍTULO DÉCIMO NOVENO · DELITOS CONTRA EL EJERCICIO LEGÍTIMO DE LA AUTORIDAD
 
-#### Capítulo I · IMPOSICIÓN FORZADA DE UN ACTO ILEGAL
+#### CAPÍTULO I · IMPOSICIÓN FORZADA DE UN ACTO ILEGAL
 
 ###### Artículo 338.
 
@@ -4504,15 +4510,15 @@ Se impondrán de uno a cuatro años de prisión y multa de ochenta a ciento sese
 
 Cuando el delito se cometiere por grupo o grupos de tres o más personas, a los instigadores, dirigentes o autores intelectuales se les aumentará en una mitad las sanciones señaladas en el párrafo anterior.
 
-#### Capítulo II · DESOBEDIENCIA Y RESISTENCIA DE PARTICULARES
+#### CAPÍTULO II · DESOBEDIENCIA Y RESISTENCIA DE PARTICULARES
 
 ###### Artículo 339.
-
-*REFORMADO, P.O. 14 DE OCTUBRE DE 2026*
 
 Al que sin causa legítima rehúse prestar un servicio al que la ley le obliga, o desobedezca un mandato legítimo de la autoridad, se le impondrán de seis meses a un año de prisión y multa de cien a doscientas Unidades Diarias de Medida y Actualización.
 
 Asimismo, al que sin causa justificada quebrante la providencia precautoria de arraigo de la persona o radicación de persona, dictada por autoridad judicial competente y legalmente notificada, se ausente del lugar donde se tramita el juicio sin designar expresamente a una persona representante legal facultada para intervenir en el procedimiento y recibir las notificaciones correspondientes, en un procedimiento de naturaleza civil o familiar en términos de la legislación procesal civil o familiar aplicable, se le impondrán de uno a dos años de prisión y multa de doscientas a cuatrocientas Unidades Diarias de Medida y Actualización.
+
+*Nota: Se reformó mediante decreto 300 de la LXV Legislatura, publicado en P.O. 2758 Tercera Sección de fecha 14 de octubre de 2026.*
 
 ###### Artículo 340.
 
@@ -4526,7 +4532,7 @@ El que cuando esté obligado a declarar ante la autoridad u otorgar la protesta 
 
 Cuando la ley autorice el empleo de medidas de apremio para hacer efectivos los mandatos de la autoridad, la consumación de los delitos de desobediencia y resistencia de particulares se producirá en el momento en que se agote el empleo de tales medidas de apremio.
 
-#### Capítulo III · OPOSICIÓN A QUE SE EJECUTE ALGUNA OBRA O TRABAJOS PÚBLICOS
+#### CAPÍTULO III · OPOSICIÓN A QUE SE EJECUTE ALGUNA OBRA O TRABAJOS PÚBLICOS
 
 ###### Artículo 343.
 
@@ -4534,41 +4540,41 @@ Al que con actos materiales, y empleando violencia, trate de impedir la ejecuci�
 
 Cuando este delito se cometa de común acuerdo por varias personas, se impondrá de dos a cuatro años de prisión y multa de ciento veinte a doscientos cincuenta días de salario, sin perjuicio de las sanciones aplicables por la comisión de otros delitos.
 
-#### Capítulo IV · QUEBRANTAMIENTO DE SELLOS
+#### CAPÍTULO IV · QUEBRANTAMIENTO DE SELLOS
 
 ###### Artículo 344.
 
 Al que quebrante los sellos puestos por orden de la autoridad, se le impondrá de veinticuatro a setenta y dos jornadas de trabajo a favor de la comunidad y multa de cincuenta a ciento cincuenta días de salario.
 
-#### Capítulo V · ULTRAJES A LA AUTORIDAD
+#### CAPÍTULO V · ULTRAJES A LA AUTORIDAD
 
 ###### Artículo 345.
 
 Al que cometa un delito en contra de un servidor público en el acto de ejercer sus funciones, o con motivo de ellas, se le impondrá de un mes a un año de tratamiento en semilibertad, sin perjuicio de las sanciones que sean aplicables por el delito cometido.
 
-###### Artículo 345 Bis.
-
-*ADICIONADO, P.O. 29 DE MAYO DE 2020*
+###### Artículo 345 bis.
 
 Cuando las conductas descritas en el artículo anterior, se cometan en contra de cualquier servidor público o empleado del Sistema Estatal de Salud, durante el periodo que comprenda la declaración de una emergencia sanitaria o crisis de salud pública, se impondrán de uno a tres años de prisión y multa de trescientas a quinientas unidades de medida y actualización.
 
-### Título VIGÉSIMO · DELITOS CONTRA EL RESPETO A LOS SÍMBOLOS INSTITUCIONALES
+*Nota: Se adicionó mediante decreto 134 de la LXIII Legislatura, publicado en P.O.1185 Segunda Sección de fecha 29 de mayo de 2020.*
 
-#### Capítulo I · USO INDEBIDO DE CONDECORACIONES O UNIFORMES
+### TÍTULO VIGÉSIMO · DELITOS CONTRA EL RESPETO A LOS SÍMBOLOS INSTITUCIONALES
+
+#### CAPÍTULO I · USO INDEBIDO DE CONDECORACIONES O UNIFORMES
 
 ###### Artículo 346.
 
 Se impondrán de noventa a ciento ochenta días de tratamiento en semilibertad y multa de cincuenta a ciento cincuenta días de salario al que, públicamente y sin derecho, use uniforme, insignia, distintivo, identificación o condecoración oficial. Si se tratare de aquellos considerados de uso exclusivo de alguna corporación policíaca, la sanción será de uno a cuatro años de prisión y multa de ochenta a ciento sesenta días de salario.
 
-#### Capítulo II · ULTRAJE O USO INDEBIDO DE INSIGNIAS PÚBLICAS
+#### CAPÍTULO II · ULTRAJE O USO INDEBIDO DE INSIGNIAS PÚBLICAS
 
 ###### Artículo 347.
 
 Al que ultraje las insignias del Estado, de un municipio o de cualquiera de sus instituciones, o haga uso indebido de ellos, se le impondrán de un mes a un año de prisión y multa de cien a doscientos cincuenta días de salario.
 
-### Título VIGÉSIMO · PRIMERO
+### TÍTULO VIGÉSIMO PRIMERO · DELITOS CONTRA LA LIBERTAD PERSONAL
 
-#### Capítulo ÚNICO · PRIVACIÓN ILEGAL DE LA LIBERTAD
+#### CAPÍTULO ÚNICO · PRIVACIÓN ILEGAL DE LA LIBERTAD
 
 ###### Artículo 348.
 
@@ -4582,13 +4588,13 @@ III. Causar un daño o perjuicio al sujeto pasivo o a cualquier tercero;
 
 IV. Detener en calidad de rehén a una persona y amenazar con privarla de la vida o causarle daño para obligar a sus familiares o a un particular a que realice o deje de realizar un acto cualquiera.
 
-Lo anterior, con independencia de las demás sanciones que conforme a esta (sic) Código le correspondan por otros delitos que de su conducta resulten.
+Lo anterior, con independencia de las demás sanciones que conforme a este Código le correspondan por otros delitos que de su conducta resulten.
 
 ###### Artículo 349.
 
 Las sanciones previstas en el artículo anterior se aumentarán en un tercio cuando la privación de la libertad:
 
-I. Se lleve a cabo en persona menor de edad o mayor de setenta años, o en aquélla que, por cualquier circunstancia, esté (sic) imposibilidad de resistir o en situación de inferioridad física respecto del agente;
+I. Se lleve a cabo en persona menor de edad o mayor de setenta años, o en aquélla que, por cualquier circunstancia, esté imposibilidad de resistir o en situación de inferioridad física respecto del agente;
 
 II. Se prolongue por más de cuarenta y ocho horas;
 
@@ -4596,9 +4602,9 @@ III. Se realice por quien sea servidor público o haya sido integrante de alguna
 
 IV. Que el o los autores tengan vínculos de parentesco, amistad, confianza o relación laboral con la víctima o persona relacionada con ésta.
 
-### Título VIGÉSIMO · SEGUNDO
+### TÍTULO VIGÉSIMO SEGUNDO · DELITOS CONTRA LA SALUD PÚBLICA, EL AMBIENTE Y LOS ECOSISTEMAS
 
-#### Capítulo I · RIESGOS PARA LA SALUD
+#### CAPÍTULO I · RIESGOS PARA LA SALUD
 
 ###### Artículo 350.
 
@@ -4618,85 +4624,83 @@ II. Sin cumplir con las disposiciones sanitarias, sitúe dentro de las zonas urb
 
 Al que fabrique, venda, suministre o distribuya bebidas adulteradas con sustancias que pongan en riesgo la salud o produzcan la muerte, se le impondrán de uno a cinco años de prisión, multa de trescientos a ochocientos días de salario y decomiso del producto del delito, sin perjuicio de las sanciones que sean aplicables por la comisión de otros delitos.
 
-#### Capítulo I BIS · DE LOS DELITOS COMETIDOS POR MOTIVO DE LA VENTA ILÍCITA DE BEBIDAS ALCOHÓLICAS
+#### CAPÍTULO I BIS · DE LOS DELITOS COMETIDOS POR MOTIVO DE LA VENTA ILÍCITA DE BEBIDAS ALCOHÓLICAS
 
-###### Artículo 352 Bis.
+*Nota: Capítulo adicionado mediante decreto 286 de la LXI Legislatura, publicado en el P.O. 0028 segunda sección de fecha 14 de septiembre de 2015.*
 
-*ADICIONADO, P.O. 14 DE SEPTIEMBRE DE 2015*
+###### Artículo 352 bis.
 
 Se impondrá sanción de prisión de uno a cuatro años, multa de cuarenta a quinientos días de salario y decomiso de las bebidas alcohólicas, al que en forma ilícita permita, auspicie, induzca o realice la venta de bebidas alcohólicas en casa-habitación o en cualquier otro lugar, sin contar con la licencia o permiso respectivo.
 
 La misma sanción se aplicará a los representantes legales, gerentes, encargados o repartidores de las distribuidoras de bebidas alcohólicas cuando comercialicen sus productos con negocios o personas que no cuenten con licencia o permiso para la venta de las citadas bebidas. Igual sanción será aplicable a los titulares de licencias o permisos para la venta de bebidas alcohólicas que permitan, auspicien, induzcan ordenen o realicen la venta o la distribución de bebidas alcohólicas a quienes en forma clandestina realicen la venta de dichas bebidas.
 
-###### Artículo 352 Ter.
+*Nota: Se adicionó mediante decreto 286 de la LXI Legislatura, publicado en el P.O. 0028 segunda sección de fecha 14 de septiembre de 2015.*
 
-*ADICIONADO, P.O. 14 DE SEPTIEMBRE DE 2015*
+###### Artículo 352 ter.
 
 Procederá el decomiso de las bebidas alcohólicas, siempre que éstas no hayan sido aseguradas por la autoridad administrativa competente, caso en el cual, el acta circunstanciada levantada por tal motivo, hará prueba de la preexistencia de dichas bebidas, cuyo documento en copia certificada, deberá ser puesto a disposición del agente investigador del Ministerio Público, a solicitud de éste.
 
 Una vez decretada la sentencia condenatoria y la misma haya causado ejecutoria, la autoridad jurisdiccional competente deberá poner de inmediato a disposición de la Secretaría de Finanzas, las bebidas alcohólicas y los envases decomisados para que ésta proceda a su destrucción o remate.
 
-#### Capítulo II · PELIGRO DE CONTAGIO Y PROPAGACION DE ENFERMEDADES
+*Nota: Se adicionó mediante decreto 286 de la LXI Legislatura, publicado en el P.O. 0028 segunda sección de fecha 14 de septiembre de 2015.*
+
+#### CAPÍTULO II · PELIGRO DE CONTAGIO Y PROPAGACION DE ENFERMEDADES
 
 ###### Artículo 353.
 
-*REFORMADO, P.O. 1 DE DICIEMBRE DE 2014*
-
-A quien con conocimiento de padecer una enfermedad grave en período infectante, ponga en peligro de contagio a otro, por relaciones sexuales u otro medio de transmisión, siempre y cuando la víctima no tenga conocimiento de esa circunstancia, se le impondrán de seis meses a tres años de prisión y multa de cincuenta a trescientos días de salario, sin perjuicio de que la autoridad jurisdiccional competente determine su cuidado o vigilancia en un establecimiento adecuado hasta que cese el período infectante.
-
-Si la enfermedad padecida fuera incurable o la víctima fuera la pareja habitual, se le impondrán de dos a ocho años de prisión y multa de quinientos a dos mil días de salario.
+A quien con conocimiento de padecer una enfermedad grave en período infectante, ponga en peligro de contagio a otro, por relaciones sexuales u otro medio de transmisión, siempre y cuando la víctima no tenga conocimiento de esa circunstancia, se le impondrán de seis meses a tres años de prisión y multa de cincuenta a trescientos días de salario, sin perjuicio de que la autoridad jurisdiccional competente determine su cuidado o vigilancia en un establecimiento adecuado hasta que cese el período infectante. Si la enfermedad padecida fuera incurable o la víctima fuera la pareja habitual, se le impondrán de dos a ocho años de prisión y multa de quinientos a dos mil días de salario.
 
 Este delito se perseguirá por querella.
+
+*Nota: Se adicionó mediante decreto 187 de la LXI Legislatura, publicado en P.O.5621 de fecha 1° de diciembre de 2014.*
 
 ###### Artículo 354.
 
 Además de las sanciones establecidas en el artículo anterior, el sujeto activo pagará a la víctima todos los gastos del tratamiento médico derivados de la enfermedad contagiada, como parte de la reparación del daño y los perjuicios que se ocasionen.
 
-#### Capítulo III · ALTERACIÓN Y DAÑOS AL AMBIENTE
+#### CAPÍTULO III · ALTERACIÓN Y DAÑOS AL AMBIENTE
 
 ###### Artículo 355.
-
-*REFORMADO, P.O. 9 DE OCTUBRE DE 2024*
 
 Se impondrán de un mes a tres años de prisión y multa de cincuenta a tres mil Unidades Diarias de Medida y Actualización al que, sin contar con las autorizaciones relativas, o en violación a las normas de seguridad y operación a que se refiere la legislación ambiental del Estado, realice, autorice u ordene la realización de actividades que, consideradas como no riesgosas en ese mismo ordenamiento, ocasionen graves daños a la salud pública o a los ecosistemas.
 
 Cuando las actividades consideradas como no riesgosas a que se refiere el párrafo anterior se llevan a cabo en un centro de población, se podrán aumentar las sanciones hasta por un año más de prisión y multa hasta por el importe de seis mil Unidades Diarias de Medida y Actualización.
 
-###### Artículo 356.
+*Nota: Se reformó mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
 
-*REFORMADO, P.O. 9 DE OCTUBRE DE 2024*
+###### Artículo 356.
 
 Se impondrán de un mes a tres años de prisión y multa de quinientas a cinco mil Unidades Diarias de Medida y Actualización al que, sin autorización de la autoridad estatal o municipal, o en contravención a los términos en que esta autorización haya sido concedida, fabrique, elabore, transporte, distribuya, comercie, almacene, posea, use, reutilice, recicle, recolecte, trate, deseche, descargue, disponga o, en general, realice actos con materiales o residuos que no sean considerados peligrosos según la legislación ambiental del Estado que le competa conocer al Estado o Municipios, y que ocasionen o puedan ocasionar graves daños a la salud pública, a los ecosistemas o sus elementos, previo dictamen que al efecto deberá emitir la dependencia u organismo que para la aplicación de la ley en la materia se haya designado.
 
-###### Artículo 357.
+*Nota: Se reformó mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
 
-*REFORMADO, P.O. 9 DE OCTUBRE DE 2024*
+###### Artículo 357.
 
 Se impondrán de un mes a tres años de prisión y multa de cincuenta a tres mil Unidades Diarias de Medida y Actualización al que, con violación a lo establecido en las disposiciones legales y reglamentarias, despida o descargue en la atmósfera, o lo autorice u ordene, gases, humos o polvos, que ocasionen o puedan ocasionar daños graves a la salud pública, la flora, la fauna o a los ecosistemas, en el ámbito de la competencia estatal o municipal.
 
-###### Artículo 358.
+*Nota: Se reformó mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE OCTUBRE DE 2024*
+###### Artículo 358.
 
 Se impondrán de un mes a tres años de prisión y multa de cincuenta a tres mil Unidades Diarias de Medida y Actualización al que, sin autorización de la autoridad competente y en contravención a las disposiciones legales y reglamentarias aplicables, descargue, deposite o infiltre, u ordene o autorice que se haga, aguas residuales, desechos o contaminantes, en los suelos, aguas marinas, ríos, cuencas, vasos o demás depósitos o corrientes de aguas de jurisdicción estatal o, en su caso municipal, que ocasione o puedan ocasionar graves daños a la salud pública, la flora, la fauna o a los ecosistemas.
 
 Cuando se trate de aguas que sean destinadas para ser entregadas en bloque a los centros de población, la sanción de prisión se podrá aumentar hasta un año más a la fijada en el presente artículo.
 
-###### Artículo 359.
+*Nota: Se reformó el párrafo primero mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
 
-*REFORMADO, P.O. 9 DE OCTUBRE DE 2024*
+###### Artículo 359.
 
 Se impondrán de un mes a tres años de prisión y multa de cincuenta a tres mil Unidades Diarias de Medida y Actualización a quien, en contravención a las disposiciones legales aplicables, rebase los límites fijados en las normas oficiales mexicanas, en la generación de ruidos, vibraciones, energía térmica, lumínica, olores o contaminación visual, en zonas de jurisdicción estatal o municipal, que ocasionen graves daños a la salud pública, en su caso, o a los ecosistemas.
 
-###### Artículo 360.
+*Nota: Se reformó mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
 
-*REFORMADO, P.O. 9 DE OCTUBRE DE 2024*
+###### Artículo 360.
 
 Se impondrán de dos a seis años de prisión y multa de cien a seis mil Unidades Diarias de Medida y Actualización a quien, sin tomar las debidas precauciones y sin informar previamente a las autoridades municipales y ejidales, inicie un incendio que rebase los límites del terreno que posea y dé lugar a un daño generalizado.
 
-###### Artículo 361.
+*Nota: Se reformó mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE OCTUBRE DE 2024*
+###### Artículo 361.
 
 Se impondrán de tres a nueve años de prisión y multa de mil a cinco mil Unidades Diarias de Medida y Actualización, a quien, por sí, interpósita persona o con el carácter de representante legal, ocupe, construya, edifique, realice obras de infraestructura y asentamientos humanos, en los siguientes lugares:
 
@@ -4708,7 +4712,9 @@ III. Drenajes naturales o no naturales; y,
 
 IV. Área verde en suelo urbano.
 
-Las penas previstas en este artículo se aumentaran en una mitad cuando la ocupación se realice con violencia, así como a quien instigue, promueva, dirija o incite la comisión de las conductas anteriores.
+Las penas previstas en este artículo se aumentarán en una mitad cuando la ocupación se realice con violencia, así como a quien instigue, promueva, dirija o incite la comisión de las conductas anteriores.
+
+*Nota: Se reformó el párrafo primero mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
 
 ###### Artículo 362.
 
@@ -4720,57 +4726,79 @@ I. La realización de las acciones necesarias para restablecer las condiciones d
 
 II. La suspensión, modificación o demolición de las construcciones, obras o actividades, que hubieren dado lugar al delito ambiental respectivo.
 
-### Título VIGÉSIMO · TERCERO
+### TÍTULO VIGÉSIMO TERCERO · DELITOS EN MATERIA ELECTORAL
 
-#### Capítulo ÚNICO · Capítulo ÚNICO
+*Nota: Título derogado mediante decreto 135 de la LXI Legislatura, publicado en periódico oficial No. 5514 de fecha 27 de junio de 2014.*
+
+#### CAPÍTULO ÚNICO
+
+*Nota: Título derogado mediante decreto 135 publicado en periódico oficial No.5514 de fecha 27 de junio de 2014.*
 
 ###### Artículo 363.
 
-(DEROGADO, P.O. 27 DE JUNIO DE 2014)
+DEROGADO.
+
+*Nota: Se derogó mediante decreto 135 de la LXI Legislatura, publicado en periódico oficial No.5514 de fecha 27 de junio de 2014.*
 
 ###### Artículo 364.
 
-(DEROGADO, P.O. 27 DE JUNIO DE 2014)
+DEROGADO.
+
+*Nota: Se derogó mediante decreto 135 de la LXI Legislatura, publicado en periódico oficial No.5514 de fecha 27 de junio de 2014.*
 
 ###### Artículo 365.
 
-(DEROGADO, P.O. 27 DE JUNIO DE 2014)
+DEROGADO.
+
+*Nota: Se derogó mediante decreto 135 de la LXI Legislatura, publicado en periódico oficial No.5514 de fecha 27 de junio de 2014.*
 
 ###### Artículo 366.
 
-(DEROGADO, P.O. 27 DE JUNIO DE 2014)
+DEROGADO.
+
+*Nota: Se derogó mediante decreto 135 de la LXI Legislatura, publicado en periódico oficial No.5514 de fecha 27 de junio de 2014*
 
 ###### Artículo 367.
 
-(DEROGADO, P.O. 27 DE JUNIO DE 2014)
+DEROGADO.
+
+*Nota: Se derogó mediante decreto 135 de la LXI Legislatura, publicado en periódico oficial No.5514 de fecha 27 de junio de 2014.*
 
 ###### Artículo 368.
 
-(DEROGADO, P.O. 27 DE JUNIO DE 2014)
+DEROGADO.
+
+*Nota: Se derogó mediante decreto 135 de la LXI Legislatura, publicado en periódico oficial No.5514 de fecha 27 de junio de 2014.*
 
 ###### Artículo 369.
 
-(DEROGADO, P.O. 27 DE JUNIO DE 2014)
+DEROGADO.
+
+*Nota: Se derogó mediante decreto 135 de la LXI Legislatura, publicado en periódico oficial No.5514 de fecha 27 de junio de 2014.*
 
 ###### Artículo 370.
 
-(DEROGADO, P.O. 27 DE JUNIO DE 2014)
+DEROGADO.
+
+*Nota: Se derogó mediante decreto 135 de la LXI Legislatura, publicado en periódico oficial No.5514 de fecha 27 de junio de 2014.*
 
 ###### Artículo 371.
 
-(DEROGADO, P.O. 27 DE JUNIO DE 2014)
+DEROGADO.
+
+*Nota: Se derogó mediante decreto 135 de la LXI Legislatura, publicado en periódico oficial No.5514 de fecha 27 de junio de 2014.*
 
 ###### Artículo 372.
 
-(DEROGADO, P.O. 27 DE JUNIO DE 2014)
+DEROGADO.
 
-### Título VIGÉSIMO · CUARTO
+*Nota: Se derogó mediante decreto 135 de la LXI Legislatura, publicado en periódico oficial No.5514 de fecha 27 de junio de 2014.*
 
-#### Capítulo I · REBELIÓN
+### TÍTULO VIGÉSIMO CUARTO · DELITOS CONTRA LA SEGURIDAD DEL ESTADO
+
+#### CAPÍTULO I · REBELIÓN
 
 ###### Artículo 373.
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 9 DE OCTUBRE DE 2024*
 
 Se impondrán de dos a quince años de prisión y multa de cincuenta a ciento cincuenta Unidades Diarias de Medida y Actualización a los que, sin ser militares, con violencia y uso de armas traten de:
 
@@ -4780,11 +4808,13 @@ II. Separar de su cargo al Gobernador, a los Diputados Locales, al Procurador Ge
 
 Será aplicable la misma sanción a quien resida en el Estado y proporcione a los rebeldes armas, municiones, dinero, víveres o medios de transporte o de comunicación, o impida que las tropas regulares reciban esos auxilios. La sanción podrá disminuirse hasta la mitad si reside dentro del territorio ocupado por los rebeldes.
 
+*Nota: Se reformó el párrafo primero mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
+
 ###### Artículo 374.
 
-*REFORMADO, P.O. 9 DE OCTUBRE DE 2024*
-
 Si se trata de servidor público, estatal o municipal, que en virtud de su cargo tenga acceso a documentos o informes de interés estratégico y los proporcione a los rebeldes se le impondrán sanción de cinco a veinte años de prisión, multa de mil a dos mil Unidades Diarias de Medida y Actualización e inhabilitación definitiva para desempeñar cargo o empleo público.
+
+*Nota: Se reformó mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
 
 ###### Artículo 375.
 
@@ -4794,7 +4824,7 @@ Cuando durante una rebelión se cometiere otro ilícito, se aplicarán las regla
 
 No se sancionará a los que depongan las armas antes de ser detenidos, si no hubiesen cometido algún delito.
 
-#### Capítulo II · SABOTAJE
+#### CAPÍTULO II · SABOTAJE
 
 ###### Artículo 377.
 
@@ -4806,17 +4836,17 @@ II. Instalaciones fundamentales de instituciones de docencia o investigación;
 
 III. Recursos esenciales que el Estado destine para el mantenimiento del orden público.
 
-#### Capítulo III · MOTÍN
+#### CAPÍTULO III · MOTÍN
 
 ###### Artículo 378.
 
 Se impondrán de uno a siete años de prisión y multa de cien a doscientos días de salario a los que, para conseguir que se les reconozca o conceda algún derecho, o pretextando su ejercicio, o para evitar el cumplimiento de una ley, se reúnan de forma tumultuaria y perturben el orden público con violencia o amenacen a una autoridad estatal para intimidarla y obligarla a tomar una determinación.
 
-#### Capítulo IV · USO INDEBIDO DE LOS SISTEMAS DE EMERGENCIA
+#### CAPÍTULO IV · USO INDEBIDO DE LOS SISTEMAS DE EMERGENCIA
+
+*Nota: Capítulo adicionado mediante decreto 6 de la LXII Legislatura, publicado en P.O. No. 0089 de fecha 9 de diciembre de 2015.*
 
 ###### Artículo 378 bis.
-
-*ADICIONADO, P.O. 9 DE DICIEMBRE DE 2015*
 
 Comete el delito de uso indebido de los sistemas de emergencia el que dolosamente por cualquier medio reporte hechos falsos a instituciones públicas que presten servicios de emergencia, protección civil, bomberos o seguridad pública, que haga necesaria la movilización y presencia de elementos de dichas instituciones, el desalojo de edificios públicos o privados o cualquier otro, que altere el orden público.
 
@@ -4826,37 +4856,63 @@ En caso de reincidencia se impondrá de uno a dos años de prisión y multa de c
 
 Si por la comisión de este delito se provoca un accidente o algún daño, ya sea personal o material, se le impondrá de dos a tres años de prisión y multa de trescientos a quinientos días de salario.
 
-### Título VIGÉSIMO · QUINTO
+*Nota: Se adicionó mediante decreto 6 de la LXII Legislatura, publicado en P.O. No. 0089 de fecha 9 de diciembre de 2015.*
 
-#### Capítulo I · Capítulo I
+### TÍTULO VIGÉSIMO QUINTO · DELITOS CONTENIDOS EN LEYES ESPECIALES
+
+#### CAPÍTULO I
+
+NARCOMENUDEO, SECUESTRO, TRATA DE PERSONAS, TORTURA Y OTROS TRATOS O PENAS CRUELES, INHUMANOS O DEGRADANTES, DELITOS ELECTORALES, DELITO DE EXTORSIÓN Y LOS DELITOS VINCULADOS CON EL DELITO DE EXTORSIÓN Y DESAPARICIÓN FORZADA DE PERSONAS Y DESAPARICIÓN COMETIDA POR PARTICULARES.
+
+*Nota: Se reformó mediante decreto 135 de la LXI Legislatura, publicado en P.O. No. 5514 de fecha 27 de junio de 2014.*
+
+*Nota: Se reformó mediante decreto 193 de la LXII Legislatura, publicado en P.O. No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
+
+*Nota: Se reformó mediante decreto 204 de la LXV Legislatura, publicado en P.O. No. 2618 Tercera Sección de fecha 20 de marzo de 2026.*
+
+*Nota: Se reformó mediante decreto 211 de la LXV Legislatura, publicado en P.O. No. 2630 Segunda Sección de fecha 10 de abril de 2026.*
 
 ###### Artículo 379.
 
-*REFORMADO, P.O. 10 DE ABRIL DE 2026*
-
 En los casos de Narcomenudeo, Secuestro, Trata de Personas, Tortura y Otros Tratos o Penas Crueles, Inhumanos o Degradantes, Delitos Electorales, Delito de Extorsión y los Delitos vinculados al Delito de Extorsión y Desaparición forzada de personas y Desaparición cometida por particulares se aplicarán las disposiciones contenidas en la Ley General de Salud, la Ley General para Prevenir y Sancionar los Delitos en materia de Secuestro, Reglamentaria de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos, la Ley General para Prevenir, Sancionar y Erradicar los Delitos en materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos, la Ley General para Prevenir, Investigar y Sancionar la Tortura y otros Tratos o Penas Crueles, Inhumanos o Degradantes, la Ley General en Materia de Delitos Electorales, la Ley General para Prevenir, Investigar y Sancionar los Delitos en materia Extorsión, Reglamentaria de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos, y la Ley General en materia de Desaparición Forzada de Personas, Desaparición Cometida por Particulares y del Sistema Nacional de Búsqueda de Personas, respectivamente.
 
-#### Capítulo II · PROTECCIÓN CIVIL
+*Nota: Se reformó mediante decreto 135 de la LXI Legislatura, publicado en P.O. No. 5514 de fecha 27 de junio de 2014.*
+
+*Nota: Se reformó mediante decreto 193 de la LXII Legislatura, publicado en P.O. No. 0478 Tercera Sección de fecha 13 de julio de 2017.*
+
+*Nota: Se reformó mediante decreto 204 de la LXV Legislatura, publicado en P.O. No. 2618 Tercera Sección de fecha 20 de marzo de 2026.*
+
+*Nota: Se reformó mediante decreto 211 de la LXV Legislatura, publicado en P.O. No. 2630 Segunda Sección de fecha 10 de abril de 2026.*
+
+#### CAPÍTULO II · PROTECCIÓN CIVIL
 
 ###### Artículo 380.
 
 Se impondrán de dos a ocho años de prisión y multa de mil a cinco mil días de salario al que incurra en alguna de las conductas contenidas en el artículo 84 de la Ley General de Protección Civil.
 
-### Título VIGÉSIMO · SEXTO
+### TÍTULO VIGÉSIMO SEXTO · DELITOS EN CONTRA DE LOS ANIMALES
 
-#### Capítulo ÚNICO · Capítulo ÚNICO
+*Nota: Título adicionado mediante decreto 292 de la LXI Legislatura, publicado en P.O. No. 0028 de fecha 14 de septiembre de 2015.*
+
+#### CAPÍTULO ÚNICO
+
+*Nota: Capítulo adicionado mediante decreto 292 de la LXI Legislatura, publicado en P.O. No. 0028 de fecha 14 de septiembre de 2015.*
 
 ###### Artículo 381.
-
-*REFORMADO, P.O. 10 DE OCTUBRE DE 2024*
 
 Para los efectos de este capítulo se considera animal lo que determine la Ley para la Protección y Bienestar de los Animales del Estado de Campeche.
 
 Los delitos establecidos en este capítulo se perseguirán de oficio.
 
-###### Artículo 382.
+*Nota: Se adicionó mediante decreto 292 de la LXI Legislatura, publicado en P.O. No. 0028 de fecha 14 de septiembre de 2015.*
 
-*REFORMADO, P.O. 10 DE OCTUBRE DE 2024*
+*Nota: Se reformó mediante decreto 281 de la LXII Legislatura, publicado en P.O. No. 0725 de fecha 12 de julio de 2018.*
+
+*Nota: Se reformó el párrafo primero mediante decreto 61 de la LXIV Legislatura, publicado en P.O. No. 1676 Segunda Sección de fecha 10 de mayo de 2022.*
+
+*Nota: Se reformó mediante decreto 418 de la LXIV Legislatura, publicado en P.O. 2269 Segunda Sección de fecha 10 de octubre de 2024.*
+
+###### Artículo 382.
 
 Comete el delito de maltrato o crueldad en contra de animales quien, mediante acción u omisión, realice actos de maltrato o crueldad en contra de algún animal con la intención de ocasionarle dolor, sufrimiento o afectar su bienestar de manera ilícita o sin causa justificada, provocándole lesiones que no pongan en peligro la vida.
 
@@ -4870,9 +4926,11 @@ III. Les pueda ocasionar dolor o sufrimiento físico instintivo o emocional.
 
 A estos delitos se le impondrán de seis meses a tres años de prisión y multa de cien a doscientas Unidades de Medidas y Actualización.
 
-###### Artículo 383.
+*Nota: Se adicionó mediante decreto 292 de la LXI Legislatura, publicado en P.O. No. 0028 de fecha 14 de septiembre de 2015.*
 
-*REFORMADO, P.O. 10 DE OCTUBRE DE 2024*
+*Nota: Se reformó mediante decreto 418 de la LXIV Legislatura, publicado en P.O. 2269 Segunda Sección de fecha 10 de octubre de 2024.*
+
+###### Artículo 383.
 
 Las penas establecidas en el artículo anterior, se incrementarán hasta en dos terceras partes en los siguientes supuestos:
 
@@ -4880,35 +4938,35 @@ I. Si las lesiones ponen en peligro la vida del animal;
 
 II. Si causan mutilación, alteración de la integridad física o modificación negativa de sus instintos naturales de manera parcial o total y permanente al animal sin fines médicos o justificación realizada por especialista o persona que cuente con conocimientos técnicos en la materia;
 
-*REFORMADA, P.O. 20 DE JUNIO DE 2025*
-
 III. Si provocan una incapacidad parcial o total al animal o disminuyen alguna de sus facultades o el normal funcionamiento de un órgano o miembro del animal;
-
-*REFORMADA, P.O. 20 DE JUNIO DE 2025*
 
 IV. Si además de realizar los actos de maltrato o crueldad en contra de cualquier animal, el sujeto activo los fotografíe o videograbe para hacerlos públicos por cualquier medio;
 
-*ADICIONADA, P.O. 20 DE JUNIO DE 2025*
-
 V. Si los hechos se hubieren ejecutado en presencia de un menor de edad, con excepción de lo establecido en el artículo 385 Bis de este Código;
-
-*ADICIONADA, P.O. 20 DE JUNIO DE 2025*
 
 VI. Si en el acto de maltrato o crueldad animal se emplee el uso de pirotecnia o armas de fuego; y
 
-*ADICIONADA, P.O. 20 DE JUNIO DE 2025*
-
 VII. Cuando se atropelle de manera intencional a un animal, pudiendo evitarse, ya sea en calles, avenidas o carreteras de cualquier tipo, vías primarias o secundarias, caminos rurales o comunales, o se traslade o arroje a un animal a estas vías de comunicación para ser atropellado.
+
+*Nota: Se adicionó mediante decreto 292 de la LXI Legislatura, publicado en P.O. No. 0028 de fecha 14 de septiembre de 2015.*
+
+*Nota: Se reformó mediante decreto 418 de la LXIV Legislatura, publicado en P.O. 2269 Segunda Sección de fecha 10 de octubre de 2024.*
+
+*Nota: Se reformaron las fracciones III y IV y, se adicionaron las fracciones V, VI, y VII mediante decreto 95 de la LXV Legislatura, publicado en P.O. 2434 Cuarta Sección de fecha 20 de junio de 2025.*
 
 ###### Artículo 384.
 
-*REFORMADO, P.O. 10 DE OCTUBRE DE 2024*
-
 A quien abandone a cualquier animal de tal manera que quede expuesto a riesgos que amenacen la integridad de otros animales o de personas, se le impondrá una pena de un año a dos años de prisión y multa de trescientos a quinientas Unidades de Medida y Actualización.
 
-###### Artículo 385.
+*Nota: Se adicionó mediante decreto 292 de la LXI Legislatura, publicado en P.O. No. 0028 de fecha 14 de septiembre de 2015.*
 
-*REFORMADO, P.O. 10 DE OCTUBRE DE 2024*
+*Nota: Se reformó mediante decreto 281 de la LXII Legislatura, publicado en P.O. No. 0725 de fecha 12 de julio de 2018.*
+
+*Nota: Se reformó el párrafo primero mediante decreto 61 de la LXIV Legislatura, publicado en P.O. No. 1676 Segunda Sección de fecha 10 de mayo de 2022.*
+
+*Nota: Se reformó mediante decreto 418 de la LXIV Legislatura, publicado en P.O. 2269 Segunda Sección de fecha 10 de octubre de 2024.*
+
+###### Artículo 385.
 
 A quien cometa actos de maltrato o crueldad en contra de cualquier animal que derivan en zoofilia o provoquen la muerte, ya sea este último, sin fines médicos o justificación realizada por especialista o persona que cuente con conocimientos técnicos en la materia, se le impondrá una pena de uno a cuatro años de prisión y una multa de cuatrocientas a ochocientas Unidades de Medidas y Actualización.
 
@@ -4916,1270 +4974,1146 @@ En caso de que se haga uso de métodos que provoquen un grave sufrimiento al ani
 
 Se impondrán las penas del primer párrafo de este artículo a quien incurra en las conductas previstas en el artículo 20 de la Ley de Protección y Bienestar de los Animales del Estado de Campeche.
 
-###### Artículo 385 BIS.
+*Nota: Se adicionó mediante decreto 292 de la LXI Legislatura, publicado en P.O. No. 0028 de fecha 14 de septiembre de 2015.*
 
-*REFORMADO, P.O. 10 DE OCTUBRE DE 2024*
+*Nota: Se reformó mediante decreto 281 de la LXII Legislatura, publicado en P.O. No. 0725 de fecha 12 de julio de 2018.*
+
+*Nota: Se reformó mediante decreto 61 de la LXIV Legislatura, publicado en P.O. No. 1676 Segunda Sección de fecha 10 de mayo de 2022.*
+
+*Nota: Se reformó mediante decreto 414 de la LXIV Legislatura, publicado en P.O. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
+
+*Nota: Se reformó mediante decreto 418 de la LXIV Legislatura, publicado en P.O. 2269 Segunda Sección de fecha 10 de octubre de 2024.*
+
+###### Artículo 385 Bis.
 
 Se impondrán de dos a diez años de prisión y multa de quinientos a mil Unidades de Medida y Actualización a quien realice, patrocine, promueva, difunda o permita la realización de actos de maltrato animal que deriven en zoofilia o peleas de perros u otros animales, en predios de su propiedad o posesión o en cualquier otro lugar, establecimiento, inmueble sea público o privado, incluidas las vías de comunicación y demás lugares públicos, así como, ocasione o permita que menores de edad asistan o presencien cualquier exhibición, espectáculo o actividad que involucre una pelea entre dos o más perros.
 
 Incurre en responsabilidad penal, quien asista como espectador a cualquier exhibición, espectáculo o actividad que involucre una pelea entre dos o más perros, a sabiendas de esta circunstancia. En dichos casos, se impondrá un tercio de la pena prevista en este artículo.
 
-###### Artículo 385 TER.
+*Nota: Se adicionó mediante decreto 61 de la LXIV Legislatura, publicado en P.O. No. 1676 Segunda Sección de fecha 10 de mayo de 2022.*
 
-*REFORMADO, P.O. 10 DE OCTUBRE DE 2024*
+*Nota: Se reformó mediante decreto 418 de la LXIV Legislatura, publicado en P.O. 2269 Segunda Sección de fecha 10 de octubre de 2024.*
+
+###### Artículo 385 Ter.
 
 Además de las sanciones previstas para este delito, cuando el maltrato o crueldad en contra de cualquier animal sea cometido por una servidora o servidor público que derivado de su función tenga por encargo el cuidado de animales, será sancionado con inhabilitación o suspensión para ejercer un cargo o comisión por un tiempo igual a la pena de prisión. La autoridad podrá sustituir total o parcialmente la pena por tratamiento psicológico hasta de 180 días, o por la prestación de jornadas de trabajo en favor de la comunidad de hasta 180 días.
 
-###### Artículo 386.
+*Nota: Se adicionó mediante decreto 61 de la LXIV Legislatura, publicado en P.O. No. 1676 Segunda Sección de fecha 10 de mayo de 2022.*
 
-*ADICIONADO, P.O. 14 DE SEPTIEMBRE DE 2015*
+*Nota: Se reformó mediante decreto 418 de la LXIV Legislatura, publicado en P.O. 2269 Segunda Sección de fecha 10 de octubre de 2024.*
+
+###### Artículo 386.
 
 La autoridad judicial o ministerial deberá asegurar y resguardar los animales en depositaría o enviarlos a los lugares destinados a tales efectos por los Municipios, el Estado o la Federación, previendo la debida atención a los animales de que se trate.
 
-###### Artículo 387.
+*Nota: Se adicionó mediante decreto 292 de la LXI Legislatura, publicado en P.O. No. 0028 de fecha 14 de septiembre de 2015.*
 
-*ADICIONADO, P.O. 14 DE SEPTIEMBRE DE 2015*
+###### Artículo 387.
 
 Se exceptúan de las disposiciones anteriores, los espectáculos tradicionales de fiestas mexicanas consistentes en charrería, tauromaquia, peleas de gallos, carreras de caballos y otros animales, las actividades cinegéticas y las de pesca, autorizadas por las instancias legales.
 
-### Título VIGÉSIMO · SÉPTIMO
+*Nota: Se adicionó mediante decreto 292 de la LXI Legislatura, publicado en P.O. No. 0028 de fecha 14 de septiembre de 2015.*
 
-#### Capítulo ÚNICO · Capítulo ÚNICO
+### TÍTULO VIGÉSIMO SÉPTIMO · DELITOS INFORMÁTICOS
+
+*Nota: Se adicionó mediante decreto 159 de la LXIII Legislatura, publicado en P.O. No. 1289 Segunda Sección de fecha 23 de octubre de 2020.*
+
+#### CAPÍTULO ÚNICO
+
+*Nota: Se adicionó mediante decreto 159 de la LXIII Legislatura, publicado en P.O. No. 1289 Segunda Sección de fecha 23 de octubre de 2020.*
 
 ###### Artículo 388.
-
-*ADICIONADO, P.O. 23 DE OCTUBRE DE 2020*
 
 Sin perjuicio de las sanciones que correspondan por la comisión de otros delitos, se impondrán de dos a cinco años de prisión y multa de trescientas a cuatrocientas Unidades de Medida y Actualización a quien dolosamente y sin derecho:
 
 I. Por medio de un ordenador accese a una o más bases de datos de sistemas informáticos con el propósito de conocer, copiar, alterar o destruir la información que contengan.
 
-II. A través de medios informáticos o electrónicos, Intercepte, interfiera, reciba, use, altere o destruya un sistema, soporte o programa de cómputo o los datos contenidos en este.
+II. A través de medios informáticos o electrónicos, intercepte, interfiera, reciba, use, altere o destruya un sistema, soporte o programa de cómputo o los datos contenidos en este.
 
 III. Sirviéndose de medios informáticos o electrónicos, altere o configure dispositivos de la misma naturaleza, para obtener, modificar o transmitir información.
 
+*Nota: Se adicionó mediante decreto 159 de la LXIII Legislatura, publicado en P.O. No. 1289 Segunda Sección de fecha 23 de octubre de 2020.*
+
 ## TRANSITORIOS
 
-**Transitorio Primero.**
+PRIMERO.- El presente decreto entrará en vigor a los treinta días hábiles de su publicación en el Periódico Oficial del Estado.
 
-El presente decreto entrará en vigor a los treinta días hábiles de su publicación en el Periódico Oficial del Estado.
+SEGUNDO.- Se abroga el Código Penal del Estado de Campeche, no vigente, aprobado mediante decreto No. 169, publicado en el Periódico Oficial del Estado de Campeche No. 4090 de fecha 04 de Agosto de 2008.
 
-**Transitorio Segundo.**
+TERCERO.- Como consecuencia de lo señalado en el transitorio segundo que antecede, al entrar en vigor el presente Código quedará abrogado el Código Penal del Estado de Campeche, vigente desde el 2 de enero de 1976, publicado en el Periódico Oficial del Estado el día 16 de diciembre de 1975, pero seguirá aplicándose por los hechos ejecutados durante su vigencia, salvo que las disposiciones del nuevo Código beneficien al imputado o sentenciado o que manifiesten su voluntad de acogerse al presente ordenamiento.
 
-Se abroga el Código Penal del Estado de Campeche, no vigente, aprobado mediante decreto No. 169, publicado en el Periódico Oficial del Estado de Campeche No. 4090 de fecha 04 de Agosto de 2008.
+CUARTO.- Se derogan los tipos penales contenidos en la Ley para Prevenir y Sancionar la Tortura en el Estado de Campeche y en la Ley de Equilibrio Ecológico y Protección al Ambiente del Estado de Campeche, así como las disposiciones legales y reglamentarias del marco jurídico estatal que se opongan al contenido del presente decreto.
 
-**Transitorio Tercero.**
+QUINTO.- La modificación o reubicación de cualquier tipo penal a que se refiere este decreto, no implicará la libertad de los responsables por los delitos cometidos con anterioridad a su vigencia, siempre que los hechos se comprendan en los tipos penales modificados. Asimismo, las acciones u omisiones que en el presente decreto hayan dejado de tipificarse como delitos, producirán la inmediata libertad de los procesados o sentenciados y cesará el procedimiento o los efectos de la sentencia, con excepción de la reparación del daño cuando ésta ya se hubiere hecho efectiva.
 
-Como consecuencia de lo señalado en el transitorio segundo que antecede, al entrar en vigor el presente Código quedará abrogado el Código Penal del Estado de Campeche, vigente desde el 2 de enero de 1976, publicado en el Periódico Oficial del Estado el día 16 de diciembre de 1975, pero seguirá aplicándose por los hechos ejecutados durante su vigencia, salvo que las disposiciones del nuevo Código beneficien al imputado o sentenciado o que manifiesten su voluntad de acogerse al presente ordenamiento.
-
-**Transitorio Cuarto.**
-
-Se derogan los tipos penales contenidos en la Ley para Prevenir y Sancionar la Tortura en el Estado de Campeche y en la Ley de Equilibrio Ecológico y Protección al Ambiente del Estado de Campeche, así como las disposiciones legales y reglamentarias del marco jurídico estatal que se opongan al contenido del presente decreto.
-
-**Transitorio Quinto.**
-
-La modificación o reubicación de cualquier tipo penal a que se refiere este decreto, no implicará la libertad de los responsables por los delitos cometidos con anterioridad a su vigencia, siempre que los hechos se comprendan en los tipos penales modificados. Asimismo, las acciones u omisiones que en el presente decreto hayan dejado de tipificarse como delitos, producirán la inmediata libertad de los procesados o sentenciados y cesará el procedimiento o los efectos de la sentencia, con excepción de la reparación del daño cuando ésta ya se hubiere hecho efectiva.
-
-**Transitorio Sexto.**
-
-Forma parte de este decreto un Anexo Único denominado Tabla de Delitos.
+SEXTO.- Forma parte de este decreto un Anexo Único denominado Tabla de Delitos.
 
 Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los treinta días del mes de junio del año dos mil doce.
 
-C. Gloria del Carmen Gutiérrez Ocampo. Diputada Presidenta.- C. Silvia María Avilés Rivera, Diputada Secretaria.- C. José Manuel Cambranis Caballero, Diputado Secretario. Rúbricas.
+C. Gloria del Carmen Gutiérrez Ocampo, Diputada Presidenta.- C. Silvia María Avilés Rivera, Diputada Secretaria.- C. José Manuel Cambranis Caballero, Diputado Secretario.- Rúbricas.
 
 En cumplimiento de lo dispuesto por los artículos 48, 49 y 71 fracción XVIII de la Constitución Política del Estado, lo sanciono, mando se imprima, publique y circule para su debida observancia.
 
-Dado en el Palacio de Gobierno del Estado, en San Francisco de Campeche, Campeche a los tres días del mes de julio del año dos mil doce.- EL GOBERNADOR CONSTITUCIONAL DEL ESTADO, LIC. FERNANDO EUTIMIO ORTEGA BERNES.- LA SUBSECRETARIA "A" DE GOBIERNO, ENCARGADA DEL DESPACHO DE LA SECRETARIA DE GOBIERNO, MTRA. PERLA KARINA CASTRO FARIAS.- RUBRICAS.
+Dado en el Palacio de Gobierno del Estado, en San Francisco de Campeche, Campeche, a los tres días del mes de julio del año dos mil doce.- EL GOBERNADOR CONSTITUCIONAL DEL ESTADO, LIC. FERNANDO EUTIMIO ORTEGA BERNES.- LA SUBSECRETARIA “A” DE GOBIERNO, ENCARGADA DEL DESPACHO DE LA SECRETARIA DE GOBIERNO, MTRA. PERLA KARINA CASTRO FARIAS.- RÚBRICAS.
 
-*[N. DE E. VÉASE TABLA DE DELITOS EN EL P.O. DEL ESTADO DE CAMPECHE DE 20 DE JULIO DE 2012, PÁGINA 77.]*
+EXPEDIDO MEDIANTE DECRETO NO. 235 DE LA LX LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO NO. 5042 DE FECHA 20 DE JULIO DE 2012.
 
-*[N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.]*
+DECRETO 77, QUE REFORMÓ LOS ARTÍCULOS 161 PRIMERO Y SEGUNDO PÁRRAFOS, 162, 163 PRIMERO Y ÚLTIMO PÁRRAFOS, 184, 193 PRIMER PÁRRAFO, 214, 218, 221, 222; Y ADICIONÓ UN
 
-P.O. 14 DE NOVIEMBRE DE 2013.
+CAPÍTULO VI DENOMINADO “ASALTO” AL TÍTULO TERCERO DE “DELITOS CONTRA LA PAZ Y LA SEGURIDAD SOCIAL” Y LOS ARTÍCULOS 181 BIS, 181 TER, LAS FRACCIONES XII, XIII Y XIV AL ARTÍCULO 193, LOS ARTÍCULOS 214 BIS Y 214 TER, Y DEROGÓ LA FRACCIÓN I DEL ARTÍCULO 163 EXPEDIDO POR LA LXI LEGISLATURA, PUBLICADO EN PERIÓDICO OFICIAL No. 5366 DE 14 DE NOVIEMBRE DE 2013.
 
-(F. DE E., P.O. 15 DE NOVIEMBRE DE 2013)
+*FE DE ERRATAS PUBLICADA EN EL P.O. NO. 5367 SEGUNDA SECCIÓN DE FECHA 15 DE NOVIEMBRE DE 2013.*
 
-**Transitorio PRIMERO.**
+**TRANSITORIOS**
 
-El presente decreto entrará en vigor tres días después de su publicación en el Periódico Oficial del Estado.
+PRIMERO.- El presente decreto entrará en vigor tres días después de su publicación en el Periódico Oficial del Estado.
 
-**Transitorio SEGUNDO.**
+*Fe de erratas publicada en el P.O. No. 5367 Segunda Sección de fecha 15 de noviembre de 2013.*
 
-Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, continuarán su trámite de conformidad con las disposiciones vigentes a su inicio.
+SEGUNDO.- Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, continuarán su trámite de conformidad con las disposiciones vigentes a su inicio.
 
-**Transitorio TERCERO.**
+TERCERO.- Se derogan las disposiciones legales y reglamentarias que se opongan al contenido del presente decreto
 
-Se derogan las disposiciones legales y reglamentarias que se opongan al contenido del presente decreto
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los doce días del mes de noviembre del año dos mil trece.- C. Jorge José Sáenz de Miera Lara, Diputado Presidente.- C. Carlos Martín Ruíz Ortega, Diputado Secretario.- C. Jorge Alberto Nordhausen Carrizalez, Diputado Secretario.- Rúbricas.- - - - -- - - - - - - - - - -- - - - - - - - - - - -- - - - - - - - -
 
-P.O. 27 DE JUNIO DE 2014.
+DECRETO 135, QUE REFORMÓ DEL LIBRO PRIMERO, EL TÍTULO SEXTO DENOMINADO “EXTINCIÓN DE LA RESPONSABILIDAD PENAL” PARA QUEDAR COMO “DE LA PRETENSIÓN PUNITIVA Y DE LA RESPONSABILIDAD PENAL”, SU CAPÍTULO PRELIMINAR DENOMINADO “REGLAS GENERALES” PARA QUEDAR COMO CAPÍTULO ÚNICO DENOMINADO “PROCEDENCIA”, LOS ARTÍCULOS 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129 Y 130; DEL LIBRO SEGUNDO, EN EL TÍTULO VIGÉSIMO QUINTO DENOMINADO “DELITOS CONTENIDOS EN LEYES ESPECIALES”, EL CAPÍTULO I DENOMINADO “NARCOMENUDEO, SECUESTRO Y TRATA DE PERSONAS” PARA QUEDAR COMO “NARCOMENUDEO, SECUESTRO, TRATA DE PERSONAS Y DELITOS ELECTORALES” Y SU ARTÍCULO 379; ADICIONÓ EN EL LIBRO PRIMERO, AL TÍTULO TERCERO DENOMINADO “EL DELITO” EL CAPÍTULO IV BIS DENOMINADO “REINCIDENCIA Y HABITUALIDAD”, Y EN EL NUEVO CAPÍTULO LOS ARTÍCULOS 31 BIS Y 31 TER; TERCERO Y DEROGÓ DEL LIBRO SEGUNDO, EL CONTENIDO DEL TÍTULO VIGÉSIMO TERCERO DENOMINADO “DELITOS EN MATERIA ELECTORAL” QUE COMPRENDE EL CAPÍTULO ÚNICO CON LOS ARTÍCULOS 363, 364, 365, 366, 367, 368, 369, 370, 371 Y 372; EXPEDIDO POR LA LXI LEGISLATURA, PUBLICADO EN P. O. NO. 5514 DE FECHA 27 DE JUNIO DE 2014.
 
-**Transitorio PRIMERO.**
+**TRANSITORIOS**
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-**Transitorio SEGUNDO.**
+SEGUNDO.- Las disposiciones del presente decreto no se aplicarán a los hechos ejecutados anteriormente a la entrada de su vigencia, salvo que estas disposiciones beneficien al imputado, acusado o sentenciado o que manifiesten su voluntad de acogerse a estas disposiciones.
 
-Las disposiciones del presente decreto no se aplicarán a los hechos ejecutados anteriormente a la entrada de su vigencia, salvo que estas disposiciones beneficien al imputado, acusado o sentenciado o que manifiesten su voluntad de acogerse a estas disposiciones.
+TERCERO.- Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía, del marco jurídico estatal, que se opongan al contenido del presente decreto.
 
-**Transitorio TERCERO.**
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los diecisiete días del mes de junio del año dos mil catorce.- C. Francisco Elías Romellón Herrera, Diputado Presidente.- C. Miguel Ángel García Escalante, Diputado Secretario.- C. Yolanda del Carmen Montalvo López, Diputada Secretaria.- Rúbricas.- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -- -
 
-Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía, del marco jurídico estatal, que se opongan al contenido del presente decreto.
+DECRETO 187, QUE REFORMÓ LOS ARTÍCULOS 1, 2, 5, 6, 7, 9, 10, 13, 19, 20, 26, 27, 28, 29, 33, 36, 38, 43, 44, 46, 48, 52, 56, 61, 63, 64, 66, 67, 69, 70, 71, 72, 73, 74, 75, 77, 78, 80, 81, 82, 83, 85, 86, 89, 97, 100, 101, 102, 103, 104, 105, 111, 112, 117, 119, 121, 127, 138, 148, 154, EL PÁRRAFO TERCERO DEL ARTÍCULO 161,169, 170, 187, 195, 220, 221, 224, 225, 244, 247, 248, 266, 270, 303, 305, 306, 308, 309, 310, 311, 316, 317, 333 Y 353, EXPEDIDO POR LA LXI LEGISLATURA, PUBLICADO EN P. O. No. 5621 SEGUNDA SECCIÓN DE FECHA 1 DE DICIEMBRE DE 2014.
 
-P.O. 1 DE DICIEMBRE DE 2014.
+**TRANSITORIOS**
 
-**Transitorio PRIMERO.**
+PRIMERO.- El presente decreto entrará en vigor el día 3 de diciembre del 2014, previa su publicación en el Periódico Oficial del Estado.
 
-El presente decreto entrará en vigor el día 3 de diciembre del 2014, previa su publicación en el Periódico Oficial del Estado.
+SEGUNDO.- Se derogan todas las disposiciones legales y reglamentarias, de igual o menor jerarquía, del marco jurídico estatal, que se opongan al contenido del presente decreto.
 
-**Transitorio SEGUNDO.**
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, al primer día del mes de diciembre del año dos mil catorce.- C. Pablo Hernán Sánchez Silva, Diputado Presidente.- C. Marcos Alberto Pinzón Charles, Diputado Secretario.- C. Carlos Martín Ruíz Ortega, Diputado Secretario.- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
-Se derogan todas las disposiciones legales y reglamentarias, de igual o menor jerarquía, del marco jurídico estatal, que se opongan al contenido del presente decreto.
+DECRETO 232, QUE REFORMÓ LOS ARTÍCULOS 196, 197, 199 Y 201 Y LA FRACCIÓN VIII DEL ARTÍCULO 207; ADICIONÓ UNA FRACCIÓN XV AL ARTÍCULO 193 Y LOS ARTÍCULOS 196 BIS, 196 TER Y 203 BIS; DEROGÓ LOS ARTÍCULOS 202 Y 203, EXPEDIDO POR LA LXI LEGISLATURA, PUBLICADO EN P. O. No. 5639 DE FECHA 26 DE DICIEMBRE DE 2014.
 
-P.O. 26 DE DICIEMBRE DE 2014.
+**TRANSITORIOS**
 
-**Transitorio PRIMERO.**
+PRIMERO: El presente decreto entrará en vigor quince días después de su publicación en el Periódico Oficial del Estado.
 
-: El presente decreto entrará en vigor quince días después de su publicación en el Periódico Oficial del Estado.
+SEGUNDO: Se derogan todas las disposiciones legales y reglamentarias que se opongan al presente decreto.
 
-**Transitorio SEGUNDO.**
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los veinte días del mes de diciembre del año dos mil catorce.- C. Pablo Hernán Sánchez Silva, Diputado Presidente.- C. Marcos Alberto Pinzón Charles, Diputado Secretario.- C. Yolanda del Carmen Montalvo López, Diputada Secretaria.- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
-: Se derogan todas las disposiciones legales y reglamentarias que se opongan al presente decreto.
+DECRETO 269, QUE REFORMÓ LOS ARTÍCULOS 111, 112, 117, 119, 121, 127; LA FRACCIÓN II DEL ARTÍCULO 311 Y LA FRACCIÓN II DEL ARTÍCULO 317, EXPEDIDO POR LA LXI LEGISLATURA PUBLICADO EN EL P.O. 5787 DE FECHA 3 DE AGOSTO DE 2015.-
 
-P.O. 3 DE AGOSTO DE 2015.
+**TRANSITORIOS**
 
-**Transitorio PRIMERO.**
+PRIMERO.- El presente decreto entrará en vigor tres días después de su publicación en el Periódico Oficial del Estado.
 
-El presente decreto entrará en vigor tres días después de su publicación en el Periódico Oficial del Estado.
+SEGUNDO.- Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
 
-**Transitorio SEGUNDO.**
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los veintiún días del mes de julio del año dos mil quince. - - - - - - - - - - - - - - - - - - - - - - - - - -
 
-Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
+DECRETO 286 QUE ADICIONÓ UN CAPÍTULO I BIS AL TÍTULO VIGÉSIMO SEGUNDO “DELITOS CONTRA LA SALUD PÚBLICA, EL AMBIENTE Y LOS ECOSISTEMAS”, DENOMINADO “DE LOS DELITOS COMETIDOS POR MOTIVO DE LA VENTA ILÍCITA DE BEBIDAS ALCOHÓLICAS” CON LOS ARTÍCULOS 352 BIS Y 352 TER, EXPEDIDO POR LA LXI LEGISLATURA, PUBLICADO EN EL P.O. 0028 SEGUNDA SECCIÓN DE FECHA 14 DE SEPTIEMBRE DE 2015.
 
-P.O. 14 DE SEPTIEMBRE DE 2015.
+**TRANSITORIOS**
 
-DECRETO NÚMERO 292, POR EL QUE SE ADICIONA UN TÍTULO VIGÉSIMO SEXTO "DELITOS EN CONTRA DE LOS ANIMALES" Y UN CAPÍTULO ÚNICO CON LOS ARTÍCULOS 381, 382, 383, 384, 385, 386, 387 AL CÓDIGO PENAL DEL ESTADO DE CAMPECHE.
+PRIMERO.- El presente decreto entrará en vigor a los 10 días siguientes de su publicación en el Periódico Oficial del Estado.
 
-**Transitorio PRIMERO.**
+SEGUNDO.- Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
 
-El presente decreto entrará en vigor el día 1 de enero de 2016, previa publicación en el Periódico Oficial del Estado.
+TERCERO.- Se abroga la Ley para el Funcionamiento, Expedición y Revalidación de Licencias y Permisos a Distribuidores y Comercializadores de Bebidas Alcohólicas del Estado de Campeche publicada en el Periódico Oficial del Estado de Campeche con fecha 30 de mayo de 1996 CUARTO.-. Quedan sin efectos los Convenios de Colaboración Administrativa en Materia Hacendaria de Ingresos, relativo a la Coordinación de Acciones de Inspección y Vigilancia, y Delegación de Facultades del cumplimiento de la Ley para el Funcionamiento, Expedición y Revalidación de Licencias y Permisos a Distribuidores y Comercializadores de Bebidas Alcohólicas celebrados por el Gobierno del Estado de Campeche con los Ayuntamientos de los Municipios de Calakmul, Calkiní, Campeche, Candelaria, Carmen, Champotón, Escárcega, Hecelchakán, Hopelchén, Palizada y Tenabo suscritos bajo la vigencia de la Ley que se abroga.
 
-**Transitorio SEGUNDO.**
+QUINTO.- Aquellas personas físicas o morales que al 31 de diciembre de 2015 ostenten la titularidad de licencia vigente que hubieren efectuado su renovación para el ejercicio fiscal 2015, estarán exentas, por única ocasión, en el pago de derechos por la obtención de la nueva licencia con vigencia de 15 años; concluida la vigencia de la primera licencia por 15 años, las subsecuentes sí causarán los derechos que por su expedición establece la Ley de Hacienda del Estado de Campeche. Esta excepción no será aplicable para aquellas personas físicas y morales que a partir de la vigencia de esta Ley soliciten licencia para nuevo establecimiento o, que habiendo tenido licencia, ésta no haya sido renovada dentro del plazo de la Ley que se abroga.
 
-Las autoridades estatales competentes tomarán las previsiones presupuestales necesarias para el debido cumplimiento de este decreto.
+SEXTO.- El Titular del Poder Ejecutivo del Estado deberá expedir el Reglamento de la presente Ley en un término de noventa días naturales a partir de la entrada en vigor de la misma.
 
-**Transitorio TERCERO.**
+SÉPTIMO.- Los licenciatarios, permisionarios, franquiciatarios, administradores, responsables o encargados de los establecimientos contarán con sesenta días naturales contados a partir de la publicación de la presente Ley, para llevar a cabo la regularización de la situación de sus giros y establecimientos, de conformidad con lo establecido en esta Ley.
 
-Se derogan todas las disposiciones legales y reglamentarias que se opongan al presente decreto.
+OCTAVO.- Las licencias expedidas bajo la Ley que se abroga, mantendrán su vigencia solamente durante el ejercicio fiscal 2015, no obstante, les serán aplicables toda la regulación que esta nueva Ley establece. Para el ejercicio fiscal 2016 todas las licencias tendrán el tratamiento de esta nueva Ley y se regirán conforme a ésta.
 
-P.O. 14 DE SEPTIEMBRE DE 2015.
+NOVENO.- La Junta Reguladora deberá instalarse en los primeros 15 días hábiles siguientes a partir de la entrada en vigor de esta Ley. En el caso de cambio de gobierno la instalación será dentro de los 45 días naturales siguientes al cambio del mismo.
 
-DECRETO NÚMERO 286, POR EL QUE SE ADICIONA UN CAPÍTULO I BIS AL TÍTULO VIGÉSIMO SEGUNDO "DELITOS CONTRA LA SALUD PÚBLICA, EL AMBIENTE Y LOS ECOSISTEMAS", DENOMINADO "DE LOS DELITOS COMETIDOS POR MOTIVO DE LA VENTA ILÍCITA DE BEBIDAS ALCOHÓLICAS" CON LOS ARTÍCULOS 352 BIS Y 352 TER, TODOS DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE.
-
-**Transitorio PRIMERO.**
-
-El presente decreto entrará en vigor a los 10 días siguientes de su publicación en el Periódico Oficial del Estado.
-
-**Transitorio SEGUNDO.**
-
-Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
-
-**Transitorio TERCERO.**
-
-Se abroga la Ley para el Funcionamiento, Expedición y Revalidación de Licencias y Permisos a Distribuidores y Comercializadores de Bebidas Alcohólicas del Estado de Campeche publicada en el Periódico Oficial del Estado de Campeche con fecha 30 de mayo de 1996
-
-**Transitorio CUARTO.**
-
-Quedan sin efectos los Convenios de Colaboración Administrativa en Materia Hacendaria de Ingresos, relativo a la Coordinación de Acciones de Inspección y Vigilancia, y Delegación de Facultades del cumplimiento de la Ley para el Funcionamiento, Expedición y Revalidación de Licencias y Permisos a Distribuidores y Comercializadores de Bebidas Alcohólicas celebrados por el Gobierno del Estado de Campeche con los Ayuntamientos de los Municipios de Calakmúl, Calkiní, Campeche, Candelaria, Carmen, Champotón, Escárcega, Hecelchakán, Hopelchén, Palizada y Tenabo suscritos bajo la vigencia de la Ley que se abroga.
-
-**Transitorio QUINTO.**
-
-Aquellas personas físicas o morales que al 31 de diciembre de 2015 ostenten la titularidad de licencia vigente que hubieren efectuado su renovación para el ejercicio fiscal 2015, estarán exentas, por única ocasión, en el pago de derechos por la obtención de la nueva licencia con vigencia de 15 años; concluida la vigencia de la primera licencia por 15 años, las subsecuentes sí causarán los derechos que por su expedición establece la Ley de Hacienda del Estado de Campeche. Esta excepción no será aplicable para aquellas personas físicas y morales que a partir de la vigencia de esta Ley soliciten licencia para nuevo establecimiento o, que habiendo tenido licencia, ésta no haya sido renovada dentro del plazo de la Ley que se abroga.
-
-**Transitorio SEXTO.**
-
-El Titular del Poder Ejecutivo del Estado deberá expedir el Reglamento de la presente Ley en un término de noventa días naturales a partir de la entrada en vigor de la misma.
-
-**Transitorio SÉPTIMO.**
-
-Los licenciatarios, permisionarios, franquiciatarios, administradores, responsables o encargados de los establecimientos contarán con sesenta días naturales contados a partir de la publicación de la presente Ley, para llevar a cabo la regularización de la situación de sus giros y establecimientos, de conformidad con lo establecido en esta Ley.
-
-**Transitorio OCTAVO.**
-
-Las licencias expedidas bajo la Ley que se abroga, mantendrán su vigencia solamente durante el ejercicio fiscal 2015, no obstante, les serán aplicables toda la regulación que esta nueva Ley establece. Para el ejercicio fiscal 2016 todas las licencias tendrán el tratamiento de esta nueva Ley y se regirán conforme a ésta.
-
-**Transitorio NOVENO.**
-
-La Junta Reguladora deberá instalarse en los primeros 15 días hábiles siguientes a partir de la entrada en vigor de esta Ley. En el caso de cambio de gobierno la instalación será dentro de los 45 días naturales siguientes al cambio del mismo.
-
-**Transitorio DECIMO.**
-
-Los recursos que se perciban por concepto de derechos por arrendamiento o comodato de las licencias, serán destinadas para constituir un Fondo para la Atención de Adicciones y Fomento al Deporte. Los recursos que obtenga el Estado por los conceptos restantes en la materia que esta Ley regula, serán destinados prioritariamente a la verificación, control, vigilancia, inspección de establecimientos del ramo, adecuación de instalaciones destinadas para las áreas de arresto administrativo, adquisición de mobiliario y equipo de alcoholimetría, así como para educación y prevención para un consumo responsable. Los remanentes ingresarán al gasto público en general.
+DÉCIMO.- Los recursos que se perciban por concepto de derechos por arrendamiento o comodato de las licencias, serán destinadas para constituir un Fondo para la Atención de Adicciones y Fomento al Deporte. Los recursos que obtenga el Estado por los conceptos restantes en la materia que esta Ley regula, serán destinados prioritariamente a la verificación, control, vigilancia, inspección de establecimientos del ramo, adecuación de instalaciones destinadas para las áreas de arresto administrativo, adquisición de mobiliario y equipo de alcoholimetría, así como para educación y prevención para un consumo responsable. Los remanentes ingresarán al gasto público en general.
 
 UNDÉCIMO.- Para el caso de la obligación contenida en la fracción XI del artículo 9 de esta Ley, se concede un plazo de hasta 2 años contados a partir de la vigencia de esta ley para su debido cumplimiento a cargo de los propietarios, franquiciatarios, representantes legales o encargados de los locales o establecimientos en que se expendan bebidas alcohólicas.
 
-P.O. 9 DE DICIEMBRE DE 2015.
+Dado en el Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los dos días del mes de septiembre del año dos mil quince. . C. Ramón Gabriel Ochoa Peña, Diputado Presidente.- C. Jesús Antonio Quiñones Loeza, Diputado Secretario.- C. Adda Luz Ferrer González, Diputada Secretaria.- - - - - - - - - - - - - -- - - - - - -- - - - - - -- - - - - - -- - - - - - -- - - - - - -- - - - - - -- - - - - - -- - - - - - -- - - - DECRETO 292, QUE ADICIONÓ UN TÍTULO VIGÉSIMO SEXTO “DELITOS EN CONTRA DE LOS ANIMALES” Y UN CAPÍTULO ÚNICO CON LOS ARTÍCULOS 381, 382, 383, 384, 385, 386, 387, EXPEDIDO POR LA LXI LEGISLATURA, PUBLICADO EN EL P.O. 0028 DE FECHA 14 DE SEPTIEMBRE DE 2015.
 
-**Transitorio PRIMERO.**
+**TRANSITORIOS**
 
-El presente decreto entrará en vigor a los quince días siguientes de su publicación en el Periódico Oficial del Estado.
+PRIMERO.- El presente decreto entrará en vigor el día 1 de enero de 2016, previa publicación en el Periódico Oficial del Estado.
 
-**Transitorio SEGUNDO.**
+SEGUNDO.- Las autoridades estatales competentes tomarán las previsiones presupuestales necesarias para el debido cumplimiento de este decreto.
 
-Las instituciones estatales y municipales encargadas de brindar auxilio, difundirán ampliamente el contenido del presente decreto, a efecto de fomentar el uso responsable de los sistemas de aviso de emergencias.
+TERCERO.- Se derogan todas las disposiciones legales y reglamentarias que se opongan al presente decreto.
 
-**Transitorio TERCERO.**
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los diez días del mes de septiembre del año dos mil quince. .C. Ramón Gabriel Ochoa Peña, Diputado Presidente.- C. Jesús Antonio Quiñones Loeza, Diputado Secretario.- C. Adda Luz Ferrer González, Diputada Secretaria.- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
-Se derogan todas las disposiciones legales y reglamentarias que se opongan al presente decreto.
+DECRETO 6, QUE ADICIONÓ UN CAPÍTULO IV DENOMINADO “USO INDEBIDO DE LOS SISTEMAS DE EMERGENCIA” AL TÍTULO VIGÉSIMO CUARTO Y UN ARTÍCULO 378 BIS, EXPEDIDO POR LA LXII LEGISLATURA, PUBLICADO EN EL P.O. 0089 DE FECHA 9 DE DICIEMBRE DE 2015.
 
-P.O. 16 DE MAYO DE 2016.
+**TRANSITORIOS**
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 54 POR EL QUE “SE REFORMA EL ARTÍCULO 166 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE”]*
+PRIMERO.- El presente decreto entrará en vigor a los quince días siguientes de su publicación en el Periódico Oficial del Estado.
 
-**Transitorio PRIMERO.**
+SEGUNDO.- Las instituciones estatales y municipales encargadas de brindar auxilio, difundirán ampliamente el contenido del presente decreto, a efecto de fomentar el uso responsable de los sistemas de aviso de emergencias.
 
-El presente decreto entrará en vigor tres días después de su publicación en el Periódico Oficial del Estado.
+TERCERO.- Se derogan todas las disposiciones legales y reglamentarias que se opongan al presente decreto.
 
-**Transitorio SEGUNDO.**
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los veintisiete días del mes de octubre del año dos mil quince.
 
-Se derogan todas las disposiciones legales y reglamentarias del marco jurídico estatal en lo que se opongan al contenido de este decreto.
+C. Ángela del Carmen Cámara Damas, Diputada Presidenta.- C. Luis Ramón Peralta May, Diputado Secretario.- C. Eliseo Fernández Montúfar, Diputado Secretario.- Rúbricas.- - - - - - - - - - - - - - - - - - - - -
 
-P.O. 5 DE DICIEMBRE DE 2016.
+DECRETO 54, QUE REFORMÓ EL ARTÍCULO 166, EXPEDIDO POR LA LXII LEGISLATURA, PUBLICADO EN EL P.O. 0190 SEGUNDA SECCIÓN DE FECHA 16 DE MAYO DE 2016.
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 91 POR EL QUE "SE REFORMA EL ARTÍCULO 149; LAS FRACCIONES V Y VI DEL ARTÍCULO 163; LA FRACCIÓN III Y SE ADICIONA UNA FRACCIÓN V AL ARTÍCULO 169, TODOS DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE".]*
+**TRANSITORIOS**
 
-**Transitorio PRIMERO.**
+PRIMERO.- El presente decreto entrará en vigor tres días después de su publicación en el Periódico Oficial del Estado.
 
-El presente decreto entrará en vigor treinta días después de su publicación en el Periódico Oficial del Estado.
+SEGUNDO.- Se derogan todas las disposiciones legales y reglamentarias del marco jurídico estatal en lo que se opongan al contenido de este decreto.
 
-**Transitorio SEGUNDO.**
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los diez días del mes de mayo del año dos mil dieciséis.
 
-Se derogan todas las disposiciones legales y reglamentarias en lo que se opongan al contenido del presente decreto.
+C. Eliseo Fernández Montúfar, Diputado Presidente.- C. Fredy F. Martínez Quijano, Diputado Secretario.- C. Leticia del R. Enríquez Cachón, Diputada Secretaria.- Rúbricas.- - - - - - - - - - - - - - - - - -
 
-P.O. 29 DE DICIEMBRE DE 2016.
+DECRETO 91, QUE REFORMÓ EL ARTÍCULO 149; LAS FRACCIONES V Y VI DEL ARTÍCULO 163; LA FRACCIÓN III Y ADICIONÓ UNA FRACCIÓN V AL ARTÍCULO 169, EXPEDIDO POR LA LXII LEGISLATURA, PUBLICADO EN EL P.O. No. 0331 DE FECHA 5 DE DICIEMBRE DE 2016.
 
-*[N. DE E. TRANSITORIO DEL DECRETO NÚMERO 128 POR EL QUE SE "REFORMA EL ARTÍCULO 306, SE ADICIONAN LOS ARTÍCULOS 307 BIS, 313 BIS, 313 TER Y EL CAPÍTULO V AL TÍTULO DÉCIMO SEXTO CON LOS ARTÍCULOS 315 BIS, 315 TER Y 315 QUÁTER, DENOMINADO "DELITOS COMETIDOS POR LOS SUPERVISORES DE LIBERTAD" Y SE DEROGA EL ARTÍCULO 315, TODOS DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE".]*
+**TRANSITORIOS**
 
-**Transitorio ÚNICO.**
+PRIMERO.- El presente decreto entrará en vigor treinta días después de su publicación en el Periódico Oficial del Estado.
 
-El presente decreto entrará en vigor el día 30 de noviembre de 2017 previa publicación en el Periódico Oficial del Estado.
+SEGUNDO.- Se derogan todas las disposiciones legales y reglamentarias en lo que se opongan al contenido del presente decreto.
 
-P.O. 15 DE MAYO DE 2017.
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los tres días del mes de noviembre del año dos mil dieciséis.
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 146 POR EL QUE "SE ADICIONA UNA FRACCIÓN XVI AL ARTÍCULO 193 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE".]*
+C. Juan Carlos Damián Vera, Diputado Presidente.- C. Leticia del Rosario Enríquez Cachón, Diputada Secretaria.- C. Sandra Guadalupe Sánchez Diaz, Diputada Secretaria.- Rúbricas. - - - - - - - - - - - - - - - - -
 
-**Transitorio PRIMERO.**
+DECRETO 128, QUE REFORMÓ EL ARTÍCULO 306, ADICIONÓ LOS ARTÍCULOS 307 BIS, 313 BIS, 313 TER Y EL CAPÍTULO V AL TÍTULO DÉCIMO SEXTO CON LOS ARTÍCULOS 315 BIS, 315 TER Y 315 QUÁTER, DENOMINADO “DELITOS COMETIDOS POR LOS SUPERVISORES DE LIBERTAD” Y SE DEROGA EL ARTÍCULO 315, EXPEDIDO POR LA LXII LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 0349 TERCERA SECCIÓN DE FECHA 29 DE DICIEMBRE DE 2016.
 
-El presente decreto entrará en vigor a los quince días siguientes de su publicación en el Periódico Oficial del Estado.
+**TRANSITORIO**
 
-**Transitorio SEGUNDO.**
+ÚNICO. El presente decreto entrará en vigor el día 30 de noviembre de 2017 previa publicación en el Periódico Oficial del Estado.
 
-Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía, en todo lo que se opongan al contenido del presente decreto.
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los dieciséis días del mes de diciembre del año dos mil dieciséis.
 
-P.O. 15 DE MAYO DE 2017.
+C. Juan Carlos Damián Vera, Diputado Presidente.- C. Leticia del Rosario Enríquez Cachón, Diputada Secretaria.- C. Sandra Guadalupe Sánchez Diaz, Diputada Secretaria.- Rúbricas. - - - - - - - - - - - - - - - - - DECRETO 146, QUE ADICIONÓ UNA FRACCIÓN XVI AL ARTÍCULO 193, EXPEDIDO POR LA LXII LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 0435 DE FECHA 15 DE MAYO DE 2017.
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 148 POR EL QUE “SE ADICIONA EL CAPÍTULO IV BIS DENOMINADO “SUPLANTACIÓN DE IDENTIDAD” Y EL ARTÍCULO 242 BIS AL TÍTULO OCTAVO DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE”.]*
+**TRANSITORIOS**
 
-**Transitorio PRIMERO.**
+PRIMERO.- El presente decreto entrará en vigor a los quince días siguientes de su publicación en el Periódico Oficial del Estado.
 
-El presente decreto entrará en vigor a los treinta días siguientes de su publicación en el Periódico Oficial del Estado.
+SEGUNDO.- Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía, en todo lo que se opongan al contenido del presente decreto.
 
-**Transitorio SEGUNDO.**
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los cuatro días del mes de abril del año dos mil diecisiete.
 
-Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía, en todo lo que se opongan al contenido del presente decreto.
+C. Sandra Guadalupe Sánchez Diaz, Diputada Presidenta.- C. Fredy Fernando Martínez Quijano, Diputado Secretario.- C. Rosario de Fátima Gamboa Castillo, Diputada Secretaria.- - - - - - - - - - - - - - -
 
-P.O. 13 DE JULIO DE 2017.
+DECRETO 148, QUE ADICIONÓ EL CAPÍTULO IV BIS DENOMINADO “SUPLANTACIÓN DE IDENTIDAD” Y EL ARTÍCULO 242 BIS AL TÍTULO OCTAVO, EXPEDIDO POR LA LXII LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 0435 DE FECHA 15 DE MAYO DE 2017
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 160 POR EL QUE "SE ADICIONA EL ARTÍCULO 171 BIS AL CÓDIGO PENAL DEL ESTADO DE CAMPECHE".]*
+**TRANSITORIOS**
 
-**Transitorio PRIMERO.**
+PRIMERO.- El presente decreto entrará en vigor a los treinta días siguientes de su publicación en el Periódico Oficial del Estado.
 
-El presente decreto entrará en vigor a los quince días siguientes de su publicación en el Periódico Oficial del Estado.
+SEGUNDO.- Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía, en todo lo que se opongan al contenido del presente decreto.
 
-**Transitorio SEGUNDO.**
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los veintiún días del mes de abril del año dos mil diecisiete.
 
-Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía, en todo lo que se opongan al contenido del presente decreto.
+C. Sandra Guadalupe Sánchez Diaz, Diputada Presidenta.- C. Fredy Fernando Martínez Quijano, Diputado Secretario.- C. María del Carmen Pérez López, Diputada Secretaria.- - - - - - - - - - - - - - - - - - - -
 
-P.O. 13 DE JULIO DE 2017.
+DECRETO 160, QUE ADICIONÓ EL ARTÍCULO 171 BIS, EXPEDIDO POR LA LXII LEGISLATURA, PUBLICADO EN EL P.O. DEL ESTADO No. 0478 DE FECHA 13 DE JULIO DE 2017.
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 193 POR EL QUE “SE REFORMA LA DENOMINACIÓN DEL TÍTULO DÉCIMO QUINTO DENOMINADO: “DELITOS CONTRA EL ERARIO Y EL SERVICIO PÚBLICOS” Y LOS ARTÍCULOS 286, 287 PÁRRAFO PRIMERO, 288, 289, 290, 291, 292 FRACCIONES I Y II, 293, 294 FRACCIONES I, II Y PÁRRAFO CUARTO, 295, 296, 298 PÁRRAFO PRIMERO, 300, 301 FRACCIONES I Y II, 302, 303, 304, 305 PÁRRAFO PRIMERO, 307, 307 BIS, 308, 309 PÁRRAFO PRIMERO Y FRACCIÓN V, 310 PÁRRAFO PRIMERO, 311 PÁRRAFO PRIMERO, 312 PÁRRAFO PRIMERO, 313, 313 BIS, 313 TER Y 314, ASÍ COMO EL CAPÍTULO I DENOMINADO: “NARCOMENUDEO, SECUESTRO, TRATA DE PERSONAS Y DELITOS ELECTORALES” Y SU ARTÍCULO 379 DEL TÍTULO VIGÉSIMO QUINTO DENOMINADO: “DELITOS CONTENIDOS EN LEYES ESPECIALES”; SE ADICIONA EL CAPÍTULO II BIS DENOMINADO: “DESAPARICIÓN FORZADA DE PERSONAS” CON LOS ARTÍCULOS 289 BIS, 289 TER, 289 QUÁTER, 289 QUINQUIES, EL ARTÍCULO 291, EL CAPÍTULO VI BIS DENOMINADO: “TRÁFICO DE INFLUENCIAS” CON EL ARTÍCULO 293 BIS, EL CAPÍTULO X DENOMINADO: “REGLAS COMUNES” CON LOS ARTÍCULOS 302 BIS, 302 TER, 302 QUÁTER Y 302 QUINQUIES, AL TÍTULO DÉCIMO QUINTO DENOMINADO: “DELITOS CONTRA EL ERARIO Y EL SERVICIO PÚBLICOS” Y SE DEROGA EL CAPÍTULO IV DENOMINADO: “TORTURA” Y SUS ARTÍCULOS 176, 177, 178, 179 Y 180, EL CAPÍTULO V DENOMINADO: “DESAPARICIÓN FORZADA DE PERSONAS” Y SU ARTÍCULO 181, DEL TÍTULO TERCERO DENOMINADO: “DELITOS CONTRA LA PAZ Y LA SEGURIDAD SOCIAL”, EL ARTÍCULO 285 Y 299 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE”.]*
+**TRANSITORIOS**
 
-**Transitorio PRIMERO.**
+PRIMERO.- El presente decreto entrará en vigor a los quince días siguientes de su publicación en el Periódico Oficial del Estado.
 
-El presente decreto entrará en vigor el día 19 de julio de 2017.
+SEGUNDO.- Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía, en todo lo que se opongan al contenido del presente decreto.
 
-**Transitorio SEGUNDO.**
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los quince días del mes de junio del año dos mil diecisiete.
 
-Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
+C. Sandra Guadalupe Sánchez Diaz, Diputada Presidenta.- C. Fredy Fernando Martínez Quijano, Diputado Secretario.- C. María del Carmen Pérez López, Diputada Secretaria.- - - - - - - - - - - - - - - - - - - -
 
-**Transitorio TERCERO.**
+DECRETO 193, QUE REFORMÓ LA DENOMINACIÓN DEL TÍTULO DÉCIMO QUINTO DENOMINADO: “DELITOS CONTRA EL ERARIO Y EL SERVICIO PÚBLICOS” Y LOS ARTÍCULOS 286, 287 PÁRRAFO PRIMERO, 288, 289, 290, 291, 292 FRACCIONES I Y II, 293, 294 FRACCIONES I, II Y PÁRRAFO CUARTO, 295, 296, 298 PÁRRAFO PRIMERO, 300, 301 FRACCIONES I Y II, 302, 303, 304, 305 PÁRRAFO PRIMERO, 307, 307 BIS, 308, 309 PÁRRAFO PRIMERO Y FRACCIÓN V, 310 PÁRRAFO PRIMERO, 311 PÁRRAFO PRIMERO, 312 PÁRRAFO PRIMERO, 313, 313 BIS, 313 TER Y 314, ASÍ COMO EL CAPÍTULO I DENOMINADO: “NARCOMENUDEO, SECUESTRO, TRATA DE PERSONAS Y DELITOS ELECTORALES” Y SU ARTÍCULO 379 DEL TÍTULO VIGÉSIMO QUINTO DENOMINADO: “DELITOS CONTENIDOS EN LEYES ESPECIALES; ADICIONÓ EL CAPÍTULO II BIS DENOMINADO: “DESAPARICIÓN FORZADA DE PERSONAS” CON LOS ARTÍCULOS 289 BIS, 289 TER, 289 QUÁTER, 289 QUINQUIES, EL ARTÍCULO 291, EL CAPÍTULO VI BIS DENOMINADO: “TRÁFICO DE INFLUENCIAS” CON EL ARTÍCULO 293 BIS, EL CAPÍTULO X DENOMINADO: “REGLAS COMUNES” CON LOS ARTÍCULOS 302 BIS, 302 TER, 302 QUÁTER Y 302 QUINQUIES, AL TÍTULO DÉCIMO QUINTO DENOMINADO: “DELITOS CONTRA EL ERARIO Y EL SERVICIO PÚBLICOS” Y DEROGÓ EL
 
-De conformidad con lo dispuesto por el decreto por el que se declara (sic) reformadas y adicionadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de desindexación del salario mínimo, publicado el 27 de enero de 2016 en el Diario Oficial de la Federación, todas las menciones a días de salario o salario mínimo en el Código Penal del Estado de Campeche, se entenderán referidas a la Unidad de Medida y Actualización.
+CAPÍTULO IV DENOMINADO: “TORTURA” Y SUS ARTÍCULOS 176, 177, 178, 179 Y 180, EL CAPÍTULO V DENOMINADO: “DESAPARICIÓN FORZADA DE PERSONAS” Y SU ARTÍCULO 181, DEL TÍTULO TERCERO DENOMINADO: “DELITOS CONTRA LA PAZ Y LA SEGURIDAD SOCIAL, EXPEDIDO POR LA LXII LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL No.0478 TERCERA SECCIÓN DE FECHA 13 DE JULIO DE 2017.
 
-P.O. 12 DE DICIEMBRE DE 2017.
+**TRANSITORIOS**
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 216 POR EL QUE "SE REFORMAN LOS ARTÍCULOS 196 Y 196 TER DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE".]*
+PRIMERO.- El presente decreto entrará en vigor el día 19 de julio de 2017.
 
-**Transitorio PRIMERO.**
+SEGUNDO.- Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
 
-El presente decreto entrará en vigor a los quince días siguientes de su publicación en el Periódico Oficial del Estado.
+TERCERO.- De conformidad con lo dispuesto por el decreto por el que se declara reformadas y adicionadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de desindexación del salario mínimo, publicado el 27 de enero de 2016 en el Diario Oficial de la Federación, todas las menciones a días de salario o salario mínimo en el Código Penal del Estado de Campeche, se entenderán referidas a la Unidad de Medida y Actualización.
 
-**Transitorio SEGUNDO.**
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los trece días del mes de julio del año dos mil diecisiete.
 
-Se derogan todas las disposiciones legales que se opongan al contenido de este decreto.
+C. Sandra Guadalupe Sánchez Diaz, Diputada Presidenta.- C. Fredy Fernando Martínez Quijano, Diputado Secretario.- C. María del Carmen Pérez López, Diputada Secretaria.- - - - - - - - - - - - - - - - - - - -
 
-P.O. 12 DE DICIEMBRE DE 2017.
+DECRETO 216, QUE REFORMÓ LOS ARTÍCULOS 196 Y 196 TER DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXII LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL NO. 582, SEGUNDA SECCIÓN, DE FECHA 12 DE DICIEMBRE DE 2017.
 
-*[N. DE E. TRANSITORIOS DECRETO NÚMERO 217 POR EL QUE "SE REFORMAN LAS FRACCIONES I Y II DEL ARTÍCULO 293 Y EL ARTÍCULO 302 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE".]*
+**TRANSITORIOS**
 
-**Transitorio PRIMERO.**
+PRIMERO.- El presente decreto entrará en vigor a los quince días siguientes de su publicación en el Periódico Oficial del Estado.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+SEGUNDO.- Se derogan todas las disposiciones legales que se opongan al contenido de este decreto.
 
-**Transitorio SEGUNDO.**
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los nueve días del mes de noviembre del año dos mil diecisiete.
 
-Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
+C. Javier Francisco Barrera Pacheco, Diputado Presidente.- C. Aurora Candelaria Ceh Reyna, Diputada Secretaria. C. Elia Ocaña Hernández, Diputada Secretaria.-.- - - - - - - - - - - - - - - - - - - - - - - - -
 
-P.O. 26 DE JUNIO DE 2018.
+DECRETO 217, QUE REFORMÓ LAS FRACCIONES I Y II DEL ARTÍCULO 293 Y EL ARTÍCULO 302 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXII LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL NO. 582, SEGUNDA SECCIÓN, DE FECHA 12 DE DICIEMBRE DE 2017.
 
-*[N. DE E. TRANSITORIOS DEL DECRETO 271 POR EL QUE “SE ADICIONA UN PÁRRAFO TERCERO AL ARTÍCULO 92 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE”.]*
+**TRANSITORIOS**
 
-**Transitorio PRIMERO.**
+PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-El presente decreto entrará en vigor a los quince días siguientes de su publicación en el Periódico Oficial del Estado.
+SEGUNDO.- Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
 
-**Transitorio SEGUNDO.**
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los catorce días del mes de noviembre del año dos mil diecisiete.
 
-Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía, en todo lo que se opongan al contenido del presente decreto.
+C. Javier Francisco Barrera Pacheco, Diputado Presidente.- C. Elia Ocaña Hernández, Diputada Secretaria.- C. Alejandrina Moreno Barona, Diputada Secretaria.- - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
-P.O. 12 DE JULIO DE 2018.
+DECRETO 271, QUE ADICIONÓ UN PÁRRAFO TERCERO AL ARTÍCULO 92 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXII LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL No. 0713, TERCERA SECCIÓN DE FECHA 26 DE JUNIO DE 2018.
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 281 POR EL QUE SE “REFORMAN LOS ARTÍCULOS 381, 384 Y 385 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE”.]*
+**TRANSITORIOS**
 
-**Transitorio PRIMERO.**
+PRIMERO.- El presente decreto entrará en vigor a los quince días siguientes de su publicación en el Periódico Oficial del Estado.
 
-El presente decreto entrará en vigor a los quince días siguientes de su publicación en el Periódico Oficial del Estado.
+SEGUNDO.- Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía, en todo lo que se opongan al contenido del presente decreto.
 
-**Transitorio SEGUNDO.**
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los doce días del mes de junio del año dos mil dieciocho.
 
-Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, se sustanciarán de acuerdo con las disposiciones vigentes en el momento de la comisión del ilícito que corresponda.
+C. Leticia del Rosario Enríquez Cachón, Diputada Presidenta.- C. Guadalupe Tejocote González, Diputada Secretaria.- C. Aurora Candelaria Ceh Reyna, Diputada Secretaria.- - - - - - - - - - - - - - - - - - - DECRETO 281, QUE REFORMÓ LOS ARTÍCULOS 381, 384 Y 385 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXII LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL No. 0725 DE FECHA 12 DE JULIO DE 2018.
 
-P.O. 3 DE SEPTIEMBRE DE 2018.
+**TRANSITORIOS**
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 302 POR EL QUE “SE REFORMAN LOS ARTÍCULOS 161, 162 Y 163 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE”.]*
+PRIMERO.- El presente decreto entrará en vigor a los quince días siguientes de su publicación en el Periódico Oficial del Estado.
 
-**Transitorio PRIMERO.**
+SEGUNDO.- Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, se sustanciarán de acuerdo con las disposiciones vigentes en el momento de la comisión del ilícito que corresponda.
 
-El presente decreto entrará en vigor a los quince días siguientes de su publicación en el Periódico Oficial del Estado.
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los veintiún días del mes de junio del año dos mil dieciocho.
 
-**Transitorio SEGUNDO.**
+C. Leticia del Rosario Enríquez Cachón, Diputada Presidenta.- C. Guadalupe Tejocote González, Diputada Secretaria.- C. Aurora Candelaria Ceh Reyna, Diputada Secretaria.- - - - - - - - - - - - - - - - - - - -
 
-Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía, en todo lo que se opongan al contenido del presente decreto.
+DECRETO 302, QUE REFORMÓ LOS ARTÍCULOS 161, 162 Y 163 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXII LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL No. 0775 SEGUNDA SECCIÓN DE FECHA 3 DE SEPTIEMBRE DE 2018.
 
-P.O. 3 DE SEPTIEMBRE DE 2018.
+**TRANSITORIOS**
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 309 POR EL QUE “SE REFORMA EL PÁRRAFO PRIMERO DEL ARTÍCULO 164; SE MODIFICA LA DENOMINACIÓN DEL CAPÍTULO III "ASEDIO SEXUAL" DEL TÍTULO SEGUNDO, PARA QUEDAR COMO CAPÍTULO III "HOSTIGAMIENTO Y ACOSO SEXUAL"; SE REFORMAN LOS ARTÍCULOS 167; 168; EL PÁRRAFO PRIMERO DEL ARTÍCULO 222; LOS PÁRRAFOS PRIMERO Y SEGUNDO DEL ARTÍCULO 224; Y SE ADICIONA UN ARTÍCULO 167 BIS AL CÓDIGO PENAL DEL ESTADO DE CAMPECHE”.]*
+PRIMERO.- El presente decreto entrará en vigor a los quince días siguientes de su publicación en el Periódico Oficial del Estado.
 
-**Transitorio PRIMERO.**
+SEGUNDO.- Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía, en todo lo que se opongan al contenido del presente decreto.
 
-El presente decreto entrará en vigor a los quince días siguientes de su publicación en el Periódico Oficial del Estado.
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los treinta y un días del mes de julio del año dos mil dieciocho.
 
-**Transitorio SEGUNDO.**
+C. Leticia del Rosario Enríquez Cachón, Diputada Presidenta.- C. Silverio Baudelio Cruz Quevedo, Diputado Secretario.- C. Guadalupe Tejocote González, Diputada Secretaria.-Rúbricas.- - - - - - - - - - - -
 
-Se derogan todas las disposiciones legales y reglamentarias que se opongan al presente decreto.
+DECRETO 309, QUE REFORMÓ EL PÁRRAFO PRIMERO DEL ARTÍCULO 164; SE MODIFICA LA DENOMINACIÓN DEL CAPÍTULO III “ASEDIO SEXUAL” DEL TÍTULO SEGUNDO, PARA QUEDAR COMO CAPÍTULO III “HOSTIGAMIENTO Y ACOSO SEXUAL”; REFORMÓ LOS ARTÍCULOS 167; 168; EL PÁRRAFO PRIMERO DEL ARTÍCULO 222; LOS PÁRRAFOS PRIMERO Y SEGUNDO DEL ARTÍCULO 224; Y ADICIONÓ UN ARTÍCULO 167 BIS AL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXII LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No.0765 SEGUNDA SECCIÓN DE FECHA 3 DE SEPTIEMBRE DE 2018.
 
-P.O. 26 DE MARZO DE 2019.
+**TRANSITORIOS**
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 41 POR EL QUE “SE REFORMA EL ARTÍCULO 141 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE”.]*
+PRIMERO.- El presente decreto entrará en vigor a los quince días siguientes de su publicación en el Periódico Oficial del Estado.
 
-**Transitorio PRIMERO.**
+SEGUNDO.- Se derogan todas las disposiciones legales y reglamentarias que se opongan al presente decreto.
 
-El presente decreto entrará en vigor a los quince días siguientes de su publicación en el Periódico Oficial del Estado.
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los treinta días del mes de agosto del año dos mil dieciocho.
 
-**Transitorio SEGUNDO.**
+C. Laura Baquerio Ramos, Diputada Presidenta.- C. Alejandrina Moreno Barona, Diputada Secretaria.- C. Edda Marlene Uuh Xool, Diputada Secretaria.-Rúbricas.- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
-Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, se sustanciarán de acuerdo con las disposiciones vigentes en el momento de la comisión del ilícito que corresponda.
+DECRETO 41, QUE REFORMÓ EL ARTÍCULO 141 DEL CÓDIGO PENAL DEL ESTADO, EXPEDIDO POR LA LXIII LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 0900 SEGUNDA SECCIÓN DE FECHA 26 DE MARZO DE 2019.
 
-P.O. 10 DE JUNIO DE 2019.
+**TRANSITORIOS**
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NO. 53 POR EL QUE “SE ADICIONA EL CAPÍTULO IX BIS, AL TÍTULO QUINTO, LIBRO SEGUNDO; Y LOS ARTÍCULOS 219 BIS, 219 TER, 219 QUÁTER, 219 QUINQUIES, 219 SEXIES Y 219 SEPTIES, DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE”.]*
+PRIMERO.- El presente decreto entrará en vigor a los quince días siguientes de su publicación en el Periódico Oficial del Estado.
 
-**Transitorio PRIMERO.**
+SEGUNDO.- Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, se sustanciarán de acuerdo con las disposiciones vigentes en el momento de la comisión del ilícito que corresponda.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los veinte días del mes de marzo del año dos mil diecinueve.
 
-**Transitorio SEGUNDO.**
+C. Rashid Trejo Martínez, Diputado Presidente.- C. Leonor Elena Piña Sabido, Diputada Secretaria.- C. Álvar Eduardo Ortiz Azar, Diputado Secretario.- Rúbricas. - - - - - - - - - - - - - - - - - - - - - - -- - - - - - - - - - -
 
-Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
+DECRETO 50, QUE ADICIONÓ UNA FRACCIÓN VII Y REFORMÓ EL SEGUNDO PÁRRAFO Y ADICIONÓ TRES SUBSECUENTES PÁRRAFOS AL ARTÍCULO 160 Y REPUSO CON NUEVO TEXTO EL ARTÍCULO 315 AL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXIII LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE CAMPECHE No. 1185 QUINTA SECCIÓN DE FECHA 29 DE MAYO 2020.
 
-**Transitorio TERCERO.**
+**TRANSITORIOS**
 
-Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, se sustanciarán de acuerdo con las disposiciones vigentes en el momento de la comisión del ilícito que corresponda.
+PRIMERO.- El presente decreto entrará en vigor a los quince días siguientes de su publicación en el Periódico Oficial del Estado.
 
-P.O. 5 DE NOVIEMBRE DE 2019.
+SEGUNDO.- Se derogan todas las disposiciones legales y reglamentarias que se opongan al presente decreto.
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 80 POR EL QUE "SE REFORMA EL PÁRRAFO SEGUNDO Y SE ADICIONAN LOS PÁRRAFOS TERCERO, CUARTO Y QUINTO AL ARTÍCULO 169 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE".]*
+TERCERO.- Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, se sustanciarán de acuerdo con las disposiciones vigentes al momento de la comisión del ilícito que corresponda.
 
-**Transitorio PRIMERO.**
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los siete días del mes de mayo del año dos mil diecinueve.
 
-El presente decreto entrará en vigor tres días después de su publicación en el Periódico Oficial del Estado.
+C. María de los Dolores Oviedo Rodríguez, Diputada Presidenta.- C. Rigoberto Figueroa Ortiz, Diputado Secretario.- C. Teresa Xóchitl Pitzáhuatl Mejía Ortiz. Rúbricas. - - - - - - - - - - - - - - - - - - - - - - -
 
-**Transitorio SEGUNDO.**
+DECRETO 53, QUE ADICIONÓ EL CAPÍTULO IX BIS, AL TÍTULO QUINTO, LIBRO SEGUNDO; Y LOS ARTÍCULOS 219 BIS, 219 TER, 219 QUÁTER, 219 QUINQUIES, 219 SEXIES Y 219 SEPTIES, DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXIII LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 0949 TERCERA SECCIÓN DE FECHA 10 DE JUNIO DE 2019.
 
-Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
+**TRANSITORIOS**
 
-**Transitorio TERCERO.**
+PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, se sustanciarán de acuerdo con las disposiciones vigentes en el momento de la comisión del ilícito que corresponda.
+SEGUNDO.- Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
 
-P.O. 10 DE DICIEMBRE DE 2019.
+TERCERO.- Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, se sustanciarán de acuerdo con las disposiciones vigentes en el momento de la comisión del ilícito que corresponda.
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 84 “SE REFORMA EL ARTÍCULO 194 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE”.]*
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los treinta días del mes de mayo del año dos mil diecinueve.
 
-**Transitorio PRIMERO.**
+C. María de los Dolores Oviedo Rodríguez, Diputada Presidenta.- C. Rigoberto Figueroa Ortiz, Diputado Secretario.- C. Jorge Jesús Ortega Pérez, Diputado Secretario.- Rúbricas- - - - - - - - - - - - - - -
 
-El presente decreto entrará en vigor a los tres días siguientes de su publicación en el Periódico Oficial del Estado.
+DECRETO 80, QUE REFORMÓ EL PÁRRAFO SEGUNDO Y ADICIONÓ LOS PÁRRAFOS TERCERO, CUARTO Y QUINTO AL ARTÍCULO 169 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXIII LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 1052 DE FECHA 5 DE NOVIEMBRE DE 2019.
 
-**Transitorio SEGUNDO.**
+**TRANSITORIOS**
 
-Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
+PRIMERO.- El presente decreto entrará en vigor tres días después de su publicación en el Periódico Oficial del Estado.
 
-**Transitorio TERCERO.**
+SEGUNDO.- Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
 
-Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, se sustanciarán de acuerdo con las disposiciones vigentes en el momento de la comisión del ilícito que corresponda.
+TERCERO.- Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, se sustanciarán de acuerdo con las disposiciones vigentes en el momento de la comisión del ilícito que corresponda.
 
-P.O. 29 DE MAYO DE 2020.
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los diez días del mes de octubre del año dos mil diecinueve.
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 134 POR EL QUE “SE ADICIONAN UN ARTÍCULO 245 BIS Y UN ARTÍCULO 345 BIS AL CÓDIGO PENAL DEL ESTADO DE CAMPECHE”.]*
+C. Celia Rodríguez Gil, Diputada Presidenta.- C. Carlos César Jasso Rodríguez, Diputado Secretario.- C. Ricardo Sánchez Cerino, Diputado Secretario.- Rúbricas. - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - DECRETO 84, QUE REFORMÓ EL ARTÍCULO 194 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXIII LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 1076 DE FECHA 10 DE DICIEMBRE DE 2019.
 
-**Transitorio PRIMERO.**
+**TRANSITORIOS**
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+PRIMERO.- El presente decreto entrará en vigor a los tres días siguientes de su publicación en el Periódico Oficial del Estado.
 
-**Transitorio SEGUNDO.**
+SEGUNDO.- Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
 
-Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
+TERCERO.- Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, se sustanciarán de acuerdo con las disposiciones vigentes en el momento de la comisión del ilícito que corresponda.
 
-**Transitorio TERCERO.**
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los trece días del mes de noviembre del año dos mil diecinueve.
 
-Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, se sustanciarán de acuerdo con las disposiciones vigentes en el momento de la comisión del ilícito que corresponda.
+C. Karla Guadalupe Toledo Zamora, Diputada Presidenta.- C. Carlos César Jasso Rodríguez, Diputado Secretario.- C. Leonor Elena Piña Sabido, Diputada Secretaria.- Rúbricas. - - - - - - - - - - - - - - - - - - - - -
 
-P.O. 29 DE MAYO DE 2020.
+DECRETO 134, QUE ADICIONÓ UN ARTÍCULO 245 BIS Y UN ARTÍCULO 345 BIS AL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXIII LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 1185 SEGUNDA SECCIÓN DE FECHA 29 DE MAYO DE 2020.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 50 POR EL QUE “SE ADICIONA UNA FRACCIÓN VII; SE REFORMA EL PÁRRAFO SEGUNDO; SE ADICIONAN TRES SUBSECUENTES PÁRRAFOS TODOS AL ARTÍCULO 160 Y, SE REPONE CON NUEVO TEXTO EL ARTÍCULO 315 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE”.”]*
+**TRANSITORIOS**
 
-**Transitorio PRIMERO.**
+PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-El presente decreto entrará en vigor a los quince días siguientes de su publicación en el Periódico Oficial del Estado.
+SEGUNDO.- Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
 
-**Transitorio SEGUNDO.**
+TERCERO.- Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, se sustanciarán de acuerdo con las disposiciones vigentes en el momento de la comisión del ilícito que corresponda.
 
-Se derogan todas las disposiciones legales y reglamentarias que se opongan al presente decreto.
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los veintiséis días del mes de mayo del año dos mil veinte.
 
-**Transitorio TERCERO.**
+C. Celia Rodríguez Gil, Diputada Presidenta.- C. Rigoberto Figueroa Ortiz, Diputado Secretario.- C. Óscar Eduardo Uc Dzul, Diputado Secretario.- Rúbricas. - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
-Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, se sustanciarán de acuerdo con las disposiciones vigentes al momento de la comisión del ilícito que corresponda.
+DECRETO 157, QUE REFORMÓ EL PÁRRAFO PRIMERO DEL ARTÍCULO 36, EL PÁRRAFO SEGUNDO DEL ARTÍCULO 160 Y EL ARTÍCULO 224, Y ADICIONÓ LOS ARTÍCULOS 224 BIS, 224 TER Y 224 QUATER AL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXIII LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 1332 SEGUNDA SECCIÓN DE FECHA 29 DE DICIEMBRE DE 2020.
 
-P.O. 23 DE OCTUBRE DE 2020.
+**TRANSITORIOS**
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 159 POR EL QUE “SE REFORMA LA FRACCIÓN IV DEL ARTÍCULO 286 Y SE ADICIONA UN TÍTULO VIGÉSIMO SÉPTIMO DENOMINADO “DELITOS INFORMÁTICOS”, CON UN CAPÍTULO ÚNICO Y UN ARTÍCULO 388 AL CÓDIGO PENAL DEL ESTADO DE CAMPECHE”.]*
+PRIMERO.- El presente decreto entrará en vigor a los quince días siguientes de su publicación en el Periódico Oficial del Estado.
 
-**Transitorio PRIMERO.**
+SEGUNDO.- Se derogan todas las disposiciones legales y reglamentarias en lo que se opongan al contenido del presente decreto.
 
-El presente decreto entrará en vigor a los quince días siguientes de su publicación en el Periódico Oficial del Estado.
+TERCERO.- Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, se sustanciarán de acuerdo con las disposiciones vigentes en el momento de la comisión del ilícito que corresponda.
 
-**Transitorio SEGUNDO.**
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los siete días del mes de octubre del año dos mil veinte.
 
-Se derogan todas las disposiciones legales en lo que se opongan al contenido de este decreto
+C. Carlos César Jasso Rodríguez, Diputado Presidente.- C. Leonor Elena Piña Sabido, Diputada Secretaria.- C. Jorge Jesús Ortega Pérez, Diputado Secretario. RÚBRICAS.- - - - - - - - - - - - - - - - - - - - -
 
-**Transitorio TERCERO.**
+DECRETO 158, QUE REFORMÓ LA DENOMINACIÓN DEL CAPÍTULO III DEL TÍTULO TERCERO PARA QUEDAR COMO “VIOLACIÓN A LA INTIMIDAD PERSONAL Y VIOLACIÓN A LA INTIMIDAD SEXUAL”; LOS ARTÍCULOS 175; 260; 262 Y LA DENOMINACIÓN DEL CAPÍTULO II DEL TÍTULO DÉCIMO PARA QUEDAR COMO “PORNOGRAFÍA CON PERSONAS MENORES DE EDAD O QUE NO TIENEN LA CAPACIDAD PARA COMPRENDER EL SIGNIFICADO DEL HECHO O RESISTIRLO”, Y ADICIONÓ LA
 
-Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, se sustanciarán de acuerdo con las disposiciones vigentes en el momento de la comisión del ilícito que corresponda.
+SECCIÓN I DENOMINADA “VIOLACIÓN A LA INTIMIDAD PERSONAL”, Y LA SECCIÓN II DENOMINADA “VIOLACIÓN A LA INTIMIDAD SEXUAL” AL CAPÍTULO III DEL TÍTULO TERCERO Y UN ARTÍCULO 175 BIS AL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXIII LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 1331 CUARTA SECCIÓN DE FECHA 28 DE DICIEMBRE DE 2020.
 
-P.O. 3 DE DICIEMBRE DE 2020.
+**TRANSITORIOS**
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 170 PRIMERO POR EL QUE "SE REFORMAN EL PÁRRAFO PRIMERO Y LOS INCISOS E) E I) DEL ARTÍCULO 196 TER; LOS ARTÍCULOS 197 Y 201 Y, SE ADICIONAN LOS INCISOS K) Y L) AL ARTÍCULO 196 TER Y UN CAPÍTULO II BIS DENOMINADO "DELITOS CONTRA LA GANADERÍA" AL TÍTULO QUINTO "DELITOS CONTRA EL PATRIMONIO" CON UN ARTÍCULO 203 TER, TODOS DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE".]*
+PRIMERO.- El presente decreto entrará en vigor a los quince días siguientes de su publicación en el Periódico Oficial del Estado.
 
-**Transitorio PRIMERO.**
+SEGUNDO.- Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
 
-El presente decreto entrará en vigor el 1° de enero de 2021, previa su publicación en el Periódico Oficial del Estado.
+TERCERO.- Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, se sustanciarán de acuerdo con las disposiciones vigentes en el momento de la comisión del ilícito que corresponda.
 
-**Transitorio SEGUNDO.**
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los dieciocho días del mes de diciembre del año dos mil veinte.
 
-Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
+C. Carlos César Jasso Rodríguez, Diputado Presidente.- C. Leonor Elena Piña Sabido, Diputada Secretaria.- C. Jorge Jesús Ortega Pérez, Diputado Secretario. RÚBRICAS.- - - - - - - - - - - - - - - - - - - - - DECRETO 159, QUE REFORMÓ LA FRACCIÓN IV DEL ARTÍCULO 286 Y ADICIONÓ UN TÍTULO VIGÉSIMO SÉPTIMO DENOMINADO “DELITOS INFORMÁTICOS”, CON UN CAPÍTULO ÚNICO Y UN ARTÍCULO 388 AL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXIII LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No.1289 SEGUNDA SECCIÓN DE FECHA 23 DE OCTUBRE DE 2020.
 
-**Transitorio TERCERO.**
+**TRANSITORIOS**
 
-Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, se sustanciarán de acuerdo con las disposiciones vigentes en el momento de la comisión del ilícito que corresponda.
+PRIMERO.- El presente decreto entrará en vigor a los quince días siguientes de su publicación en el Periódico Oficial del Estado.
 
-P.O. 8 DE DICIEMBRE DE 2020.
+SEGUNDO.- Se derogan todas las disposiciones legales en lo que se opongan al contenido de este decreto
 
-N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 173 POR EL QUE “SE REFORMAN LAS FRACCIONES III Y VI DEL ARTÍCULO 193 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE”.]
+TERCERO.- Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, se sustanciarán de acuerdo con las disposiciones vigentes en el momento de la comisión del ilícito que corresponda.
 
-**Transitorio PRIMERO.**
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los catorce días del mes de octubre del año dos mil veinte.
 
-El presente decreto entrará en vigor el 1º de enero de 2021, previa su publicación en el Periódico Oficial del Estado.
+C. Carlos César Jasso Rodríguez, Diputado Presidente.- C. Leonor Elena Piña Sabido, Diputada Secretaria.- C. Jorge Jesús Ortega Pérez, Diputado Secretario. RÚBRICAS.- - - - - - - - - - - - - - - - - - - - -
 
-**Transitorio SEGUNDO.**
+DECRETO 170, QUE REFORMÓ EL PÁRRAFO PRIMERO Y LOS INCISOS E) E I) DEL ARTÍCULO 196 TER; LOS ARTÍCULOS 197 Y 201 Y, ADICIONÓ LOS INCISOS K) Y L) AL ARTÍCULO 196 TER Y UN
 
-Se derogan todas las disposiciones legales y reglamentarias que se opongan al contenido del presente decreto.
+CAPÍTULO II BIS DENOMINADO “DELITOS CONTRA LA GANADERÍA” AL TÍTULO QUINTO “DELITOS CONTRA EL PATRIMONIO” CON UN ARTÍCULO 203 TER, TODOS DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXIII LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 1315 TERCERA SECCIÓN DE FECHA 3 DE DICIEMBRE DE 2020.
 
-**Transitorio TERCERO.**
+**TRANSITORIOS**
 
-Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, se sustanciarán de acuerdo con las disposiciones vigentes en el momento de la comisión del ilícito que corresponda.
+PRIMERO.- El presente decreto entrará en vigor el 1° de enero de 2021, previa su publicación en el Periódico Oficial del Estado.
 
-P.O. 28 DE DICIEMBRE DE 2020.
+SEGUNDO.- Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 158 POR EL QUE “SE REFORMAN LA DENOMINACIÓN DEL CAPÍTULO III DEL TÍTULO TERCERO PARA QUEDAR COMO “VIOLACIÓN A LA INTIMIDAD PERSONAL Y VIOLACIÓN A LA INTIMIDAD SEXUAL”; LOS ARTÍCULOS 175; 260; 262 Y LA DENOMINACIÓN DEL CAPÍTULO II DEL TÍTULO DÉCIMO PARA QUEDAR COMO “PORNOGRAFÍA CON PERSONAS MENORES DE EDAD O QUE NO TIENEN LA CAPACIDAD PARA COMPRENDER EL SIGNIFICADO DEL HECHO O RESISTIRLO”, Y SE ADICIONAN LA SECCIÓN I DENOMINADA “VIOLACIÓN A LA INTIMIDAD PERSONAL”, Y LA SECCIÓN II DENOMINADA “VIOLACIÓN A LA INTIMIDAD SEXUAL” AL CAPÍTULO III DEL TÍTULO TERCERO Y UN ARTÍCULO 175 BIS AL CÓDIGO PENAL DEL ESTADO DE CAMPECHE”.]*
+TERCERO.- Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, se sustanciarán de acuerdo con las disposiciones vigentes en el momento de la comisión del ilícito que corresponda.
 
-**Transitorio PRIMERO.**
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los dieciocho días del mes de noviembre del año dos mil veinte.
 
-El presente decreto entrará en vigor a los quince días siguientes de su publicación en el Periódico Oficial del Estado.
+C. Carlos César Jasso Rodríguez, Diputado Presidente.- C. Leonor Elena Piña Sabido, Diputada Secretaria.- C. Jorge Jesús Ortega Pérez, Diputado Secretario. RÚBRICAS.- - - - - - - - - - - - - - - - - - - - - DECRETO 173, QUE REFORMÓ LAS FRACCIONES III Y VI DEL ARTÍCULO 193 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXIII LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No.1318 SEGUNDA SECCIÓN DE FECHA 8 DE DICIEMBRE DE 2020.
 
-**Transitorio SEGUNDO.**
+**TRANSITORIOS**
 
-Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
+PRIMERO.- El presente decreto entrará en vigor el 1° de enero de 2021, previa su publicación en el Periódico Oficial del Estado.
 
-**Transitorio TERCERO.**
+SEGUNDO.- Se derogan todas las disposiciones legales y reglamentarias que se opongan al contenido del presente decreto.
 
-Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, se sustanciarán de acuerdo con las disposiciones vigentes en el momento de la comisión del ilícito que corresponda.
+TERCERO.- Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, se sustanciarán de acuerdo con las disposiciones vigentes en el momento de la comisión del ilícito que corresponda.
 
-P.O. 29 DE DICIEMBRE DE 2020.
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los veinticinco días del mes de noviembre del año dos mil veinte.
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 157 POR EL QUE “SE REFORMA EL PÁRRAFO PRIMERO DEL ARTÍCULO 36, EL PÁRRAFO SEGUNDO DEL ARTÍCULO 160 Y EL ARTÍCULO 224, Y SE ADICIONAN LOS ARTÍCULOS 224 BIS, 224 TER Y 224 QUÁTER AL CÓDIGO PENAL DEL ESTADO DE CAMPECHE”.]*
+C. Carlos César Jasso Rodríguez, Diputado Presidente.- C. Leonor Elena Piña Sabido, Diputada Secretaria.- C. Jorge Jesús Ortega Pérez, Diputado Secretario. RÚBRICAS.- - - - - - - - - - - - - - - - - - - - -
 
-**Transitorio PRIMERO.**
+DECRETO 225, QUE REFORMÓ EL ARTÍCULO 208, EXPEDIDO POR LA LXIII LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO NO 1437 QUINTA SECCIÓN DE FECHA 24 DE MAYO DE 2021.
 
-El presente decreto entrará en vigor a los quince días siguientes de su publicación en el Periódico Oficial del Estado.
+**TRANSITORIOS**
 
-**Transitorio SEGUNDO.**
+PRIMERO.- El presente decreto entrará en vigor a quince días después de su publicación en el Periódico Oficial del Estado.
 
-Se derogan todas las disposiciones legales y reglamentarias en lo que se opongan al contenido del presente decreto.
+SEGUNDO.- Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, se sustanciarán de acuerdo con las disposiciones vigentes en el momento de la comisión del ilícito que corresponda.
 
-**Transitorio TERCERO.**
+TERCERO.- Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
 
-Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, se sustanciarán de acuerdo con las disposiciones vigentes en el momento de la comisión del ilícito que corresponda.
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los seis días del mes de mayo del año dos mil veintiuno.
 
-P.O. 16 DE MARZO DE 2021.
+C. Leonor Elena Piña Sabido, Diputada Presidenta.- C. Óscar Eduardo Uc Dzul, Diputado Secretario.- C. Alvar Eduardo Ortiz Azar, Diputado Secretario. RÚBRICAS.- - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
-*[N. DE E. TRANSITORIOS DEL DECRETO POR EL QUE "SE ADICIONA UNA FRACCIÓN XVII AL ARTÍCULO 193 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE".]*
+DECRETO 234, QUE ADICIONÓ EL ARTÍCULO 241 bis, EXPEDIDO POR LA LXIII LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO NO 1467 TERCERA SECCIÓN DE FECHA 1° DE JULIO DE 2021.
 
-**Transitorio PRIMERO.**
+**TRANSITORIOS**
 
-El presente decreto entrará en vigor quince días después de su publicación en el Periódico Oficial del Estado.
+PRIMERO.- El presente decreto entrará en vigor a los quince días siguientes de su publicación en el Periódico Oficial del Estado.
 
-**Transitorio SEGUNDO.**
+SEGUNDO.- Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
 
-La Secretaría de Seguridad Pública de la Administración Pública del Estado, determinará dentro de su estructura orgánica y con el personal con que cuenta, el área encargada de llevar el Registro Estatal de Prestadores de Servicios de Cerrajería a que se refiere el presente decreto.
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los dieciséis días del mes de junio del año dos mil veintiuno.
 
-**Transitorio TERCERO.**
+C. Leonor Elena Piña Sabido, Diputada Presidenta.- C. Óscar Eduardo Uc Dzul, Diputado Secretario.- C. Alvar Eduardo Ortiz Azar, Diputado Secretario. RÚBRICAS.- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
-En un plazo no mayor a 180 días contados a partir de la entrada en vigor del presente decreto, el Ejecutivo del Estado realizará las adecuaciones necesarias en el Reglamento Interior de la Secretaría de Seguridad Pública y demás disposiciones aplicables para el debido cumplimiento de este decreto.
+DECRETO 4, QUE REFORMÓ EL ARTÍCULO 194, EXPEDIDO POR LA LXIV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 1545 SEGUNDA SECCIÓN DE FECHA 22 DE OCTUBRE DE 2021.
 
-**Transitorio CUARTO.**
+**TRANSITORIOS**
 
-Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
+PRIMERO.- El presente decreto entrará en vigor quince días después de su publicación en el Periódico Oficial del Estado.
 
-P.O. 24 DE MAYO DE 2021.
+SEGUNDO.- Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, se sustanciarán de acuerdo con las disposiciones vigentes en el momento de la comisión del ilícito que corresponda.
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 255 POR EL QUE "SE REFORMA EL ARTÍCULO 208 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE".]*
+TERCERO.- Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
 
-**Transitorio PRIMERO.**
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los siete días del mes de octubre del año dos mil veintiuno. - - - - - - - - - - - - - - - - - - - - - - - - - -
 
-El presente decreto entrará en vigor a (sic) quince días después de su publicación en el Periódico Oficial del Estado.
+C. Balbina Alejandra Hidalgo Zavala, Diputada Presidenta.- C. Irayde del Carmen Avilez Kantún, Diputada Secretaria.- C. Karla Guadalupe Toledo Zamora, Diputada Secretaria. RÚBRICAS.- - - - - - - -
 
-**Transitorio SEGUNDO.**
+DECRETO 45, QUE REFORMÓ EL ARTÍCULO 194, EXPEDIDO POR LA LXIV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 1658 SEGUNDA SECCIÓN DE FECHA 08 DE ABRIL DE 2022.
 
-Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, se sustanciarán de acuerdo con las disposiciones vigentes en el momento de la comisión del ilícito que corresponda.
+**TRANSITORIOS**
 
-**Transitorio TERCERO.**
+Primero. El presente decreto entrará en vigor a los quince días después de su publicación en el Periódico Oficial del Estado.
 
-Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
+Segundo. Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal en lo que se opongan al contenido del presente decreto.
 
-P.O. 1 DE JULIO DE 2021.
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los quince días del mes de marzo del año dos mil veintidós.
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 234 POR EL QUE “SE ADICIONA UN ARTÍCULO 241 BIS AL CÓDIGO PENAL DEL ESTADO DE CAMPECHE”.]*
+C. Balbina Alejandra Hidalgo Zavala, Diputada Presidenta.- C. Irayde del Carmen Avilez Kantún, Diputada Secretaria.- C. Daniela Guadalupe Martínez Hernández, Diputada Secretaria. RÚBRICAS.- - -
 
-**Transitorio PRIMERO.**
+DECRETO 61, QUE REFORMÓ EL PÁRRAFO PRIMERO DEL ARTÍCULO 381, EL PÁRRAFO PRIMERO DEL ARTÍCULO 384, EL ARTÍCULO 385 Y ADICIONÓ LOS ARTÍCULOS 385 BIS Y 385 TER, EXPEDIDO POR LA LXIV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 1676 SEGUNDA SECCIÓN DE FECHA 10 DE MAYO DE 2022.
 
-El presente decreto entrará en vigor a los quince días siguientes de su publicación en el Periódico Oficial del Estado.
+**TRANSITORIOS**
 
-**Transitorio SEGUNDO.**
+PRIMERO.- El presente decreto entrará en vigor quince días después de su publicación en el Periódico Oficial del Estado.
 
-Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
+SEGUNDO.- Se derogan las disposiciones legales y reglamentarias en lo que se opongan al presente decreto.
 
-P.O. 22 DE OCTUBRE DE 2021.
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los tres días del mes de mayo del año dos mil veintidós.
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 4 POR EL QUE “SE REFORMA EL ARTÍCULO 194 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE”.]*
+C. José Héctor Hernán Malavé Gamboa, Diputado Presidente.- C. Landy María Velásquez May, Diputada Secretaria.- C. Diana Consuelo Campos, Diputada Secretaria. RÚBRICAS.- - - - - - - - - - - - - -
 
-**Transitorio PRIMERO.**
+DECRETO 100, QUE DEROGÓ LA FRACCIÓN V Y REFORMÓ LOS PÁRRAFOS TERCERO Y CUARTO DEL ARTÍCULO 169 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXIV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 1731 TERCERA SECCIÓN DE FECHA 26 DE JULIO DE 2022.
 
-El presente decreto entrará en vigor quince días después de su publicación en el Periódico Oficial del Estado.
+**TRANSITORIOS**
 
-**Transitorio SEGUNDO.**
+Primero. El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, se sustanciarán de acuerdo con las disposiciones vigentes en el momento de la comisión del ilícito que corresponda.
+Segundo. Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía en lo que se opongan al contenido del presente decreto.
 
-**Transitorio TERCERO.**
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los diecinueve días del mes de julio del año dos mil veintidós.
 
-Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
+C. José Héctor Hernán Malavé Gamboa, Diputado Presidente.- C. Landy María Velásquez May, Diputada Secretaria.- C. Diana Consuelo Campos, Diputada Secretaria. RÚBRICAS.- - - - - - - - - - - - - -
 
-P.O. 8 DE ABRIL DE 2022.
+DECRETO 129, QUE REFORMÓ LA FRACCIÓN IV Y ADICIONÓ UNA FRACCIÓN V AL ARTÍCULO 213 DEL CÓDIGO PENAL DEL ESTADO, EXPEDIDO POR LA LXIV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No.1784 TERCERA SECCIÓN DE FECHA 12 DE OCTUBRE DE 2022.
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 45 POR EL QUE “SE REFORMA EL ARTÍCULO 194 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE”.]*
+**TRANSITORIOS**
 
-**Transitorio Primero.**
+PRIMERO.- El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-El presente decreto entrará en vigor a los quince días después de su publicación en el Periódico Oficial del Estado.
+SEGUNDO.- Se derogan las disposiciones legales y reglamentarias en lo que se opongan al presente decreto.
 
-**Transitorio Segundo.**
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los siete días del mes de octubre del año dos mil veintidós.
 
-Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal en lo que se opongan al contenido del presente decreto.
+C. José Héctor Hernán Malavé Gamboa, Diputado Presidente.- C. Landy María Velásquez May, Diputada Secretaria.- C. Diana Consuelo Campos, Diputada Secretaria. RÚBRICAS.- - - - - - - - - - - -
 
-P.O. 10 DE MAYO DE 2022.
+DECRETO 135, QUE REFORMÓ LA DENOMINACIÓN DEL CAPÍTULO I DEL TÍTULO DÉCIMO QUINTO PARA QUEDAR COMO CAPÍTULO I “EJERCICIO ILÍCITO O ABANDONO DE SERVICIO PÚBLICO”; EL PÁRRAFO PRIMERO DEL ARTÍCULO 286; EL PÁRRAFO PRIMERO DEL ARTÍCULO 288; LA FRACCIÓN VII DEL ARTÍCULO 289; LA DENOMINACIÓN DEL CAPÍTULO III DEL TÍTULO DÉCIMO QUINTO PARA QUEDAR COMO CAPÍTULO III “COALICIÓN DE SERVIDORES PÚBLICOS”; LA DENOMINACIÓN DEL CAPÍTULO IV DEL TÍTULO DÉCIMO QUINTO PARA QUEDAR COMO CAPÍTULO IV “USO ILÍCITO DE ATRIBUCIONES Y FACULTADES”; EL PÁRRAFO PRIMERO, LA FRACCIÓN PRIMERA Y SUS INCISOS F) Y G) Y EL ÚLTIMO PÁRRAFO DEL ARTÍCULO 291; ADICIONÓ UN
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 61 POR EL QUE “SE REFORMA EL PÁRRAFO PRIMERO DEL ARTÍCULO 381, EL PÁRRAFO PRIMERO DEL ARTÍCULO 384, EL ARTÍCULO 385 Y; SE ADICIONAN LOS ARTÍCULOS 385 BIS Y 385 TER AL CÓDIGO PENAL DEL ESTADO DE CAMPECHE”.]*
+CAPÍTULO II TER DENOMINADO “SIMULACIÓN DE REINTEGRO DE RECURSOS” CON UN ARTÍCULO 289 SEXTIES; UN CAPÍTULO IV BIS DENOMINADO “EJERCICIO ABUSIVO DE FUNCIONES” CON UN ARTÍCULO 291 TER; UN CAPÍTULO IV TER DENOMINADO “INCUMPLIMIENTO DEL DEBER LEGAL” CON UN ARTÍCULO 291 QUATER, Y DEROGÓ LAS FRACCIONES III Y IV DEL ARTÍCULO 291, TODOS DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXIV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 1789 SEGUNDA SECCIÓN DE FECHA 19 DE OCTUBRE DE 2022.
 
-**Transitorio PRIMERO.**
+**TRANSITORIOS**
 
-El presente decreto entrará en vigor quince días después de su publicación en el Periódico Oficial del Estado.
+Primero.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-**Transitorio SEGUNDO.**
+Segundo.- Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto en materia de delitos previstos en el mismo, se seguirán tramitando hasta su conclusión conforme a las disposiciones vigentes al momento de la comisión de los hechos que les dieron origen. Lo mismo se observará respecto de la ejecución de las penas correspondientes.
 
-Se derogan las disposiciones legales y reglamentarias en lo que se opongan al presente decreto.
+Tercero.- La modificación o reubicación de los tipos penales a que se refiere este decreto, no implicará la libertad de los responsables por los delitos cometidos con anterioridad a su vigencia, siempre que los hechos se comprendan en los tipos penales modificados.
 
-P.O. 26 DE JULIO DE 2022.
+Cuarto.- Se derogan las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal en lo que se opongan al contenido del presente decreto.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 100. SE DEROGA LA FRACCIÓN V Y SE REFORMAN LOS PÁRRAFOS TERCERO Y CUARTO DEL ARTÍCULO 169 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE.”]*
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los diecisiete días del mes de octubre del año dos mil veintidós
 
-**Transitorio Primero.**
+C. José Héctor Hernán Malavé Gamboa, Diputado Presidente.- C. Landy María Velásquez May, Diputada Secretaria.- C. Diana Consuelo Campos, Diputada Secretaria. RÚBRICAS.- - - - - - - - - - - - - - -
 
-El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
+DECRETO 137, QUE REFORMÓ LAS FRACCIONES I, II Y III DEL INCISO C) DEL PÁRRAFO SEGUNDO DEL ARTÍCULO 196 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXIV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 1794 TERCERA SECCIÓN DE FECHA 26 DE OCTUBRE DE 2022.
 
-**Transitorio Segundo.**
+**TRANSITORIOS**
 
-Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía en lo que se opongan al contenido del presente decreto.
+Primero.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-P.O. 12 DE OCTUBRE DE 2022.
+Segundo.- Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, se sustanciarán de acuerdo con las disposiciones vigentes en el momento de la comisión del ilícito que corresponda.
 
-[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 129 POR EL QUE "SE REFORMA LA FRACCIÓN IV Y SE ADICIONA UNA FRACCIÓN V AL ARTÍCULO 213 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE".
+Tercero.- Se derogan todas las disposiciones legales en lo que se opongan al contenido del presente decreto.
 
-**Transitorio PRIMERO.**
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los veintiún días del mes de octubre del año dos mil veintidós.
 
-El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
+C. José Héctor Hernán Malavé Gamboa, Diputado Presidente.- C. Landy María Velásquez May, Diputada Secretaria.- C. Hipsi Marisol Estrella Guillermo, Diputada Secretaria. RÚBRICAS.- - - - - - - - -
 
-**Transitorio SEGUNDO.**
+DECRETO 150, QUE ADICIONÓ LOS ARTÍCULOS 224 QUINQUIES Y 224 SEXIES AL CAPÍTULO III DENOMINADO “VIOLENCIA FAMILIAR”, DEL TÍTULO SEXTO DENOMINADO “DELITOS CONTRA LA FAMILIA” DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXIV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 1818 SEGUNDA SECCIÓN DE FECHA 5 DE DICIEMBRE DE 2022.
 
-Se derogan las disposiciones legales y reglamentarias en lo que se opongan al presente decreto.
+**TRANSITORIOS**
 
-P.O. 19 DE OCTUBRE DE 2022.
+PRIMERO.- Este decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 135 POR EL QUE "SE REFORMA LA DENOMINACIÓN DEL CAPÍTULO I DEL TÍTULO DÉCIMO QUINTO PARA QUEDAR COMO CAPÍTULO I "EJERCICIO ILÍCITO O ABANDONO DE SERVICIO PÚBLICO"; EL PÁRRAFO PRIMERO DEL ARTÍCULO 286; EL PÁRRAFO PRIMERO DEL ARTÍCULO 288; LA FRACCIÓN VII DEL ARTÍCULO 289; LA DENOMINACIÓN DEL CAPÍTULO III DEL TÍTULO DÉCIMO QUINTO PARA QUEDAR COMO CAPÍTULO III "COALICIÓN DE SERVIDORES PÚBLICOS"; LA DENOMINACIÓN DEL CAPÍTULO IV DEL TÍTULO DÉCIMO QUINTO PARA QUEDAR COMO CAPÍTULO IV "USO ILÍCITO DE ATRIBUCIONES Y FACULTADES"; EL PÁRRAFO PRIMERO, LA FRACCIÓN PRIMERA Y SUS INCISOS F) Y G) Y EL ÚLTIMO PÁRRAFO DEL ARTÍCULO 291; SE ADICIONA UN CAPÍTULO II TER DENOMINADO "SIMULACIÓN DE REINTEGRO DE RECURSOS" CON UN ARTÍCULO 289 SEXTIES; UN CAPÍTULO IV BIS DENOMINADO "EJERCICIO ABUSIVO DE FUNCIONES" CON UN ARTÍCULO 291 TER; UN CAPÍTULO IV TER DENOMINADO "INCUMPLIMIENTO DEL DEBER LEGAL" CON UN ARTÍCULO 291 QUATER, Y SE DEROGAN LAS FRACCIONES III Y IV DEL ARTÍCULO 291, TODOS DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE".]*
+SEGUNDO.- Se derogan todas las disposiciones legales de igual o menor jerarquía en lo que se opongan a este decreto.
 
-**Transitorio Primero.**
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los veinticinco días del mes de noviembre del año dos mil veintidós.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+C. José Héctor Hernán Malavé Gamboa, Diputado Presidente.- C. Landy María Velásquez May, Diputada Secretaria.- C. Hipsi Marisol Estrella Guillermo, Diputada Secretaria. RÚBRICAS.- - - - - - - - - DECRETO 271, QUE ADICIONÓ EL CAPÍTULO II BIS DENOMINADO “LESIONES COMETIDAS CONTRA LA MUJER POR RAZONES DE GÉNERO”, CON LOS ARTÍCULOS 140 BIS Y 140 TER AL
 
-**Transitorio Segundo.**
+TÍTULO PRIMERO DENOMINADO “DELITOS CONTRA LA VIDA Y LA INTEGRIDAD CORPORAL” DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXIV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 2048 TERCERA SECCIÓN DE FECHA 14 DE NOVIEMBRE DE 2023.
 
-Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto en materia de delitos previstos en el mismo, se seguirán tramitando hasta su conclusión conforme a las disposiciones vigentes al momento de la comisión de los hechos que les dieron origen. Lo mismo se observará respecto de la ejecución de las penas correspondientes.
+**TRANSITORIOS**
 
-**Transitorio Tercero.**
+Primero.- El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-La modificación o reubicación de los tipos penales a que se refiere este decreto, no implicará la libertad de los responsables por los delitos cometidos con anterioridad a su vigencia, siempre que los hechos se comprendan en los tipos penales modificados.
+Segundo.- Se derogan todas las disposiciones legales y reglamentarias del marco jurídico estatal en lo que se opongan al presente decreto.
 
-**Transitorio Cuarto.**
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los seis días del mes de noviembre del año dos mil veintitrés.
 
-Se derogan las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal en lo que se opongan al contenido del presente decreto.
+C. Irayde del Carmen Avilez Kantún, Diputada Presidenta. Rúbrica.- C. Genoveva Morales Fuentes, Diputada Secretaria. Rúbrica.- C. Abigaíl Gutiérrez Morales, Diputada Secretaria. Rúbrica.- - - - - - - - -
 
-P.O. 26 DE OCTUBRE DE 2022.
+DECRETO 272, QUE REFORMÓ LAS FRACCIONES II, III Y VI, EL PÁRRAFO SEGUNDO Y ADICIONÓ LAS FRACCIONES VIII Y IX AL ARTÍCULO 160; UN CAPÍTULO VI BIS DENOMINADO “ESTERILIDAD FORZADA”, CON LOS ARTÍCULOS 159 BIS, 159 TER Y 159 QUÁTER; AL TÍTULO PRIMERO DENOMINADO “DELITOS CONTRA LA VIDA Y LA INTEGRIDAD CORPORAL” TODOS DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXIV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 2048 TERCERA SECCIÓN DE FECHA 14 DE NOVIEMBRE DE 2023.
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 136 POR EL QUE “SE REFORMAN LAS FRACCIONES I, II Y III DEL INCISO C) DEL PÁRRAFO SEGUNDO DEL ARTÍCULO 196 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE”.]*
+**TRANSITORIOS**
 
-**Transitorio Primero.**
+Primero.- El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+Segundo.- Los procedimientos penales antes de la entrada en vigor del presente decreto, continuará su trámite de conformidad con las disposiciones vigentes a su inicio.
 
-**Transitorio Segundo.**
+Tercero. -Se derogan todas las disposiciones legales y reglamentarias del marco jurídico estatal en lo que se opongan al presente decreto.
 
-Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, se sustanciarán de acuerdo con las disposiciones vigentes en el momento de la comisión del ilícito que corresponda.
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los seis días del mes de noviembre del año dos mil veintitrés.
 
-**Transitorio Tercero.**
+C. Irayde del Carmen Avilez Kantún, Diputada Presidenta. Rúbrica.- C. Genoveva Morales Fuentes, Diputada Secretaria. Rúbrica.- C. Abigaíl Gutiérrez Morales, Diputada Secretaria. Rúbrica.- - - - - - - - -
 
-Se derogan todas las disposiciones legales en lo que se opongan al contenido del presente decreto.
+DECRETO 285, QUE REFORMÓ LAS FRACCIONES I, II, III, IV Y V DEL ARTÍCULO 184, LOS ARTÍCULOS 193 Y 218 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXIV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 2066 QUINTA SECCIÓN DE FECHA 11 DE DICIEMBRE 2023.
 
-P.O. 5 DE DICIEMBRE DE 2022.
+**TRANSITORIOS**
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 150 POR EL QUE “SE ADICIONAN LOS ARTÍCULOS 224 QUINQUIES Y 224 SEXIES AL CAPÍTULO III DENOMINADO “VIOLENCIA FAMILIAR”, DEL TÍTULO SEXTO DENOMINADO “DELITOS CONTRA LA FAMILIA” DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE”.]*
+Primero.- El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-**Transitorio PRIMERO.**
+Segundo.- Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, se sustanciarán de acuerdo con las disposiciones vigentes en el momento de la comisión del ilícito que corresponda.
 
-Este decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+Tercero.- Se derogan todas las disposiciones legales y reglamentarias del marco jurídico estatal en lo que se opongan al presente decreto.
 
-**Transitorio SEGUNDO.**
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, al primer día del mes de diciembre del año dos mil veintitrés.
 
-Se derogan todas las disposiciones legales de igual o menor jerarquía en lo que se opongan a este decreto.
+C. Irayde del Carmen Avilez Kantún, Diputada Presidenta. Rúbrica.- C. Genoveva Morales Fuentes, Diputada Secretaria. Rúbrica.- C. Abigaíl Gutiérrez Morales, Diputada Secretaria.- Rúbrica.- - - - - - - - -
 
-P.O. 14 DE NOVIEMBRE DE 2023.
+DECRETO 393, QUE DEROGÓ LA FRACCIÓN III DEL APARTADO B) Y ADICIONÓ UN APARTADO C) CON LA FRACCIÓN I AL ARTÍCULO 193 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXIV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 2232 QUINTA SECCIÓN DE FECHA 16 DE AGOSTO 2024.
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 271 POR EL QUE “SE ADICIONA EL CAPÍTULO II BIS DENOMINADO “LESIONES COMETIDAS CONTRA LA MUJER POR RAZONES DE GÉNERO” CON LOS ARTÍCULOS 140 BIS Y 140 TER AL TÍTULO PRIMERO DENOMINADO “DELITOS CONTRA LA VIDA Y LA INTEGRIDAD CORPORAL” DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE”.]*
+**TRANSITORIOS**
 
-**Transitorio Primero.**
+Primero.- El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
+Segundo.- Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, continuarán su trámite de conformidad con las disposiciones vigentes en el momento de la comisión de los hechos que les dieron origen.
 
-**Transitorio Segundo.**
+Tercero.- Se derogan todas las disposiciones legales y reglamentarias del marco jurídico estatal en lo que se opongan al presente decreto.
 
-Se derogan todas las disposiciones legales y reglamentarias del marco jurídico estatal en lo que se opongan al presente decreto.
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los siete días del mes de agosto del año dos mil veinticuatro.
 
-P.O. 14 DE NOVIEMBRE DE 2023.
+C. José Antonio Jiménez Gutiérrez, Diputado Presidente. Rúbrica.- C. Jorge Luis López Gamboa, Diputado Secretario. Rúbrica.- C. Jesús Humberto Aguilar Díaz, Diputado Secretario.- Rúbrica.- - - - - -
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 272 POR EL QUE "SE REFORMAN LAS FRACCIONES II, III Y VI, EL PÁRRAFO SEGUNDO Y SE ADICIONAN LAS FRACCIONES VIII Y IX AL ARTÍCULO 160; UN CAPÍTULO VI BIS DENOMINADO "ESTERILIDAD FORZADA", CON LOS ARTÍCULOS 159 BIS, 159 TER Y 159 QUÁTER; AL TÍTULO PRIMERO DENOMINADO "DELITOS CONTRA LA VIDA Y LA INTEGRIDAD CORPORAL" TODOS DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE".]*
+DECRETO 397, QUE REFORMÓ EL ARTÍCULO 162 Y EL PÁRRAFO SEGUNDO DEL ARTÍCULO 163 Y, SE ADICIONA LA FRACCIÓN II BIS AL ARTÍCULO 163 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXIV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 2254 QUINTA SECCIÓN DE FECHA 18 DE SEPTIEMBRE DE 2024.
 
-**Transitorio Primero.**
+**TRANSITORIOS**
 
-El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
+PRIMERO.- El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-**Transitorio Segundo.**
+SEGUNDO.- Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, se sustanciarán de acuerdo con las disposiciones vigentes en el momento de la comisión del ilícito que corresponda.
 
-Los procedimientos penales antes de la entrada en vigor del presente decreto, continuará su trámite de conformidad con las disposiciones vigentes a su inicio.
+TERCERO.- Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal en lo que se opongan al contenido del presente decreto.
 
-**Transitorio Tercero.**
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los nueve días del mes de septiembre del año dos mil veinticuatro.
 
-Se derogan todas las disposiciones legales y reglamentarias del marco jurídico estatal en lo que se opongan al presente decreto.
+C. José Antonio Jiménez Gutiérrez, Diputado Presidente. Rúbrica.- C. Jorge Luis López Gamboa, Diputado Secretario. Rúbrica.- C. César Andrés González David, Diputado Secretario.- Rúbrica.- - - - -
 
-P.O. 11 DE DICIEMBRE DE 2023.
+DECRETO 414, QUE REFORMÓ EL PÁRRAFO PRIMERO DEL ARTÍCULO 169; EL PÁRRAFO SEGUNDO DEL ARTÍCULO 175; LOS ARTÍCULOS 198; 199; 200; 209; EL PÁRRAFO PRIMERO DEL ARTÍCULO 211; EL ARTÍCULO 214 BIS; EL PÁRRAFO PRIMERO DEL ARTÍCULO 219; EL PÁRRAFO SEGUNDO DEL ARTÍCULO 224; LOS PÁRRAFOS PRIMERO Y SEGUNDO DEL ARTÍCULO 237; LOS ARTÍCULOS 238; 239; 242; 245; 246; 250; 251; 252; EL PÁRRAFO PRIMERO DEL ARTÍCULO 253; EL ARTÍCULO 254; EL PÁRRAFO PRIMERO DEL ARTÍCULO 255; EL PÁRRAFO PRIMERO DEL ARTÍCULO 256; LOS ARTÍCULOS 257; 258; 261; 263; 267; EL PÁRRAFO PRIMERO DEL ARTÍCULO 272; LOS ARTÍCULOS 273 Y 282; EL PÁRRAFO PRIMERO DEL ARTÍCULO 293; EL PÁRRAFO SEGUNDO DEL ARTÍCULO 293 BIS; EL ARTÍCULO 296; LAS FRACCIONES I Y II DEL PÁRRAFO PRIMERO DEL ARTÍCULO 301; EL ARTÍCULO 307; EL PÁRRAFO PRIMERO DEL ARTÍCULO 310; EL PÁRRAFO PRIMERO DEL ARTÍCULO 311; LOS ARTÍCULOS 313 Y 313 TER; EL PÁRRAFO PRIMERO DEL ARTÍCULO 316; EL PÁRRAFO PRIMERO DEL ARTÍCULO 317; LOS ARTÍCULOS 319; 320; 322; 323; EL PÁRRAFO PRIMERO DEL ARTÍCULO 332; LOS ARTÍCULOS 355; 356 Y 357; EL PÁRRAFO PRIMERO DEL ARTÍCULO 358; LOS ARTÍCULOS 359 Y 360; EL PÁRRAFO PRIMERO DEL ARTÍCULO 361; EL PÁRRAFO PRIMERO DEL ARTÍCULO 373; LOS ARTÍCULOS 374 Y 385, TODOS DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE; EXPEDIDO POR LA LXIV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO NO. 2268 CUARTA SECCIÓN DE FECHA 9 DE OCTUBRE DE 2024.
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 285 POR EL QUE “SE REFORMAN LAS FRACCIONES I, II, III, IV Y V DEL ARTÍCULO 184, LOS ARTÍCULOS 193 Y 218 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE”.]*
+**TRANSITORIOS**
 
-**Transitorio Primero.**
+Artículo Primero. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Campeche.
 
-El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
+Artículo Segundo. Los Procedimientos penales iniciados antes de la entrada en vigor del presente decreto, se sustanciarán de acuerdo con las disposiciones vigentes en el momento de la comisión del ilícito que corresponda.
 
-**Transitorio Segundo.**
+Artículo Tercero. Se derogan todas las disposiciones legales en lo que se opongan al contenido del presente decreto.
 
-Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, se sustanciarán de acuerdo con las disposiciones vigentes en el momento de la comisión del ilícito que corresponda.
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los veintiocho días del mes de septiembre del año dos mil veinticuatro.
 
-**Transitorio Tercero.**
+C. José Antonio Jiménez Gutiérrez, Diputado Presidente. Rúbrica.- C. Jorge Luis López Gamboa, Diputado Secretario. Rúbrica.- C. César Andrés González David, Diputado Secretario.- Rúbrica.- - - - -
 
-Se derogan todas las disposiciones legales y reglamentarias del marco jurídico estatal en lo que se opongan al presente decreto.
+DECRETO 418, QUE REFORMÓ LOS ARTÍCULOS 381, 382, 383, 384, 385, 385 BIS Y 385 TER DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXIV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO, EXPEDIDO POR LA LXIV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO NO. 2269 SEGUNDA SECCIÓN DE FECHA 10 DE OCTUBRE DE 2024.
 
-P.O. 16 DE AGOSTO DE 2024.
+**TRANSITORIOS**
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 393 POR EL QUE "SE DEROGA LA FRACCIÓN III DEL APARTADO B) Y SE ADICIONA UN APARTADO C) CON LA FRACCIÓN I AL ARTÍCULO 193 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE".]*
+PRIMERO.- El presente Decreto entrará en vigor al día siguiente día de su publicación en el Periódico Oficial del Estado de Campeche.
 
-**Transitorio Primero.**
+SEGUNDO.- Los procedimientos penales y administrativos iniciados antes de la entrada en vigor del presente decreto, continuarán su trámite de conformidad con las disposiciones vigentes en el momento de la comisión de los hechos que les dieron origen.
 
-El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
+TERCERO.- Se derogan todas las disposiciones legales y reglamentarias del marco jurídico estatal en lo que se opongan al presente Decreto.
 
-**Transitorio Segundo.**
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los veintinueve días del mes de septiembre del año dos mil veinticuatro.
 
-Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, continuarán su trámite de conformidad con las disposiciones vigentes en el momento de la comisión de los hechos que les dieron origen.
+C. José Antonio Jiménez Gutiérrez, Diputado Presidente. Rúbrica.- C. Jorge Luis López Gamboa, Diputado Secretario. Rúbrica.- C. César Andrés González David, Diputado Secretario.- Rúbrica.- - - - -
 
-**Transitorio Tercero.**
+DECRETO 7, QUE REFORMÓ EL INCISO D. DE LA FRACCIÓN II Y LA FRACCIÓN III DEL ARTÍCULO 40; EL PÁRRAFO SEGUNDO DEL ARTÍCULO 46 Y ADICIONÓ UN PÁRRAFO SEGUNDO AL ARTÍCULO 40, TODOS DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO NO. 2281 SEGUNDA SECCIÓN DE FECHA 28 DE OCTUBRE DE 2024.
 
-Se derogan todas las disposiciones legales y reglamentarias del marco jurídico estatal en lo que se opongan al presente decreto.
+**TRANSITORIOS**
 
-P.O. 18 DE SEPTIEMBRE DE 2024.
+PRIMERO.- El presente decreto entrará en vigor al día siguiente al de inicio de vigencia del Decreto por el que se reforma el párrafo segundo del artículo 76 Bis de la Constitución Política del Estado de Campeche, previa su publicación en el Periódico Oficial del Estado.
 
-*[N. DE E. TRANSITORIOS EL DECRETO NÚMERO 397 POR EL QUE “SE REFORMA EL ARTÍCULO 162 Y EL PÁRRAFO SEGUNDO DEL ARTÍCULO 163 Y, SE ADICIONA LA FRACCIÓN II BIS AL ARTÍCULO 163 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE”.]*
+SEGUNDO.- Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente Decreto.
 
-**Transitorio PRIMERO.**
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los dieciocho días del mes de octubre del año dos mil veinticuatro.
 
-El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
+C. Maricela Flores Moo, Diputada Presidenta. Rúbrica.- C. Ena América García García, Diputada Secretaria. Rúbrica.- C. Tania Domínguez Fernández, Diputada Secretaria.- Rúbrica.- - - - - - - - - - - - - -
 
-**Transitorio SEGUNDO.**
+DECRETO 60, QUE REFORMÓ EL PÁRRAFO TERCERO Y ADICIONÓ UN PÁRRAFO CUARTO AL ARTÍCULO 161 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO NO. 2354 QUINTA SECCIÓN DE FECHA 14 DE FEBRERO DE 2025.
 
-Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, se sustanciarán de acuerdo con las disposiciones vigentes en el momento de la comisión del ilícito que corresponda.
+**TRANSITORIOS**
 
-**Transitorio TERCERO.**
+PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal en lo que se opongan al contenido del presente decreto.
+SEGUNDO.- Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto se sustanciarán de acuerdo con las disposiciones vigentes en el momento de la comisión del ilícito que corresponda.
 
-P.O. 9 DE OCTUBRE DE 2024.
+TERCERO.- Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 414 POR EL QUE “SE REFORMAN EL PÁRRAFO PRIMERO DEL ARTÍCULO 169; EL PÁRRAFO SEGUNDO DEL ARTÍCULO 175; LOS ARTÍCULOS 198; 199; 200; 209; EL PÁRRAFO PRIMERO DEL ARTÍCULO 211; EL ARTÍCULO 214 BIS; EL PÁRRAFO PRIMERO DEL ARTÍCULO 219; EL PÁRRAFO SEGUNDO DEL ARTÍCULO 224; LOS PÁRRAFOS PRIMERO Y SEGUNDO DEL ARTÍCULO 237; LOS ARTÍCULOS 238; 239; 242; 245; 246; 250; 251; 252; EL PÁRRAFO PRIMERO DEL ARTÍCULO 253; EL ARTÍCULO 254; EL PÁRRAFO PRIMERO DEL ARTÍCULO 255; EL PÁRRAFO PRIMERO DEL ARTÍCULO 256; LOS ARTÍCULOS 257; 258; 261; 263; 267; EL PÁRRAFO PRIMERO DEL ARTÍCULO 272; LOS ARTÍCULOS 273 Y 282; EL PÁRRAFO PRIMERO DEL ARTÍCULO 293; EL PÁRRAFO SEGUNDO DEL ARTÍCULO 293 BIS; EL ARTÍCULO 296; LAS FRACCIONES I Y II DEL PÁRRAFO PRIMERO DEL ARTÍCULO 301; EL ARTÍCULO 307; EL PÁRRAFO PRIMERO DEL ARTÍCULO 310; EL PÁRRAFO PRIMERO DEL ARTÍCULO 311; LOS ARTÍCULOS 313 Y 313 TER; EL PÁRRAFO PRIMERO DEL ARTÍCULO 316; EL PÁRRAFO PRIMERO DEL ARTÍCULO 317; LOS ARTÍCULOS 319; 320; 322; 323; EL PÁRRAFO PRIMERO DEL ARTÍCULO 332; LOS ARTÍCULOS 355; 356 Y 357; EL PÁRRAFO PRIMERO DEL ARTÍCULO 358; LOS ARTÍCULOS 359 Y 360; EL PÁRRAFO PRIMERO DEL ARTÍCULO 361; EL PÁRRAFO PRIMERO DEL ARTÍCULO 373; LOS ARTÍCULOS 374 Y 385, TODOS DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE”.]*
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los seis días del mes de febrero del año dos mil veinticinco.
 
-**Artículo Primero.**
+C. Balbina Alejandra Hidalgo Zavala, Diputada Presidenta. Rúbrica.- C. Gladys Sofía Rivera López, Diputada Secretaria. Rúbrica.- C. Diana Luisa Aguilar Ruelas, Diputada Secretaria.- Rúbrica.- - - - - - -
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Campeche.
+DECRETO 62, QUE REFORMÓ LOS ARTÍCULOS 155, 157, 158 Y 159 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO NO. 2361 SEGUNDA SECCIÓN DE FECHA 25 DE FEBRERO DE 2025.
 
-**Artículo Segundo.**
+**TRANSITORIOS**
 
-Los Procedimientos penales iniciados antes de la entrada en vigor del presente decreto, se sustanciarán de acuerdo con las disposiciones vigentes en el momento de la comisión del ilícito que corresponda.
+Primero.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-**Artículo Tercero.**
+Segundo.- Se derogan las disposiciones legales y reglamentarias en lo que se opongan al contenido de este decreto.
 
-Se derogan todas las disposiciones legales en lo que se opongan al contenido del presente decreto
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los veinticuatro días del mes de febrero del año dos mil veinticinco.
 
-P.O. 10 DE OCTUBRE DE 2024.
+C. Balbina Alejandra Hidalgo Zavala, Diputada Presidenta. Rúbrica.- C. Gladys Sofía Rivera López, Diputada Secretaria. Rúbrica.- C. Diana Luisa Aguilar Ruelas, Diputada Secretaria.- Rúbrica.- - - - - - -
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 418 POR EL QUE “SE REFORMAN LOS ARTÍCULOS 381, 382, 383, 384, 385, 385 BIS Y 385 TER DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE”.]*
+DECRETO 74, QUE REFORMÓ LOS ARTÍCULOS 171, 171 BIS, EL INCISO C) DEL ARTÍCULO 193, LOS ARTÍCULOS 208 Y 294 Y, ADICIONÓ UN ÚLTIMO PÁRRAFO A LA FRACCIÓN I DEL INCISO C) DEL ARTÍCULO 193, TODOS DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO NO. 2381 SEGUNDA SECCIÓN DE FECHA 31 DE MARZO DE 2025.
 
-**Transitorio PRIMERO.**
+**TRANSITORIOS**
 
-El presente Decreto entrará en vigor al día siguiente día (sic) de su publicación en el Periódico Oficial del Estado de Campeche.
+PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-**Transitorio SEGUNDO.**
+SEGUNDO.- Los procedimientos penales iniciados antes de la entrada en vigor de presente decreto, se sustanciarán de acuerdo con las disposiciones vigentes en el momento de la comisión del ilícito que corresponda.
 
-Los procedimientos penales y administrativos iniciados antes de la entrada en vigor del presente decreto, continuarán su trámite de conformidad con las disposiciones vigentes en el momento de la comisión de los hechos que les dieron origen.
+TERCERO.- Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
 
-**Transitorio TERCERO.**
+Dado en la Congregación “Ranchería Pimental II” del Municipio de Candelaria, Campeche, a los treinta y un días del mes de marzo del año dos mil veinticinco.
 
-Se derogan todas las disposiciones legales y reglamentarias del marco jurídico estatal en lo que se opongan al presente Decreto.
+C. Balbina Alejandra Hidalgo Zavala, Diputada Presidenta. Rúbrica.- C. Gladys Sofía Rivera López, Diputada Secretaria. Rúbrica.- C. Diana Luisa Aguilar Ruelas, Diputada Secretaria.- Rúbrica.- - - - - - -
 
-P.O. 28 DE OCTUBRE DE 2024.
+DECRETO 82, QUE REFORMÓ LA DENOMINACIÓN DEL CAPÍTULO III PARA QUEDAR COMO “VIOLACIÓN A LA INTIMIDAD PERSONAL, VIOLACIÓN A LA INTIMIDAD SEXUAL Y ACECHO” DEL
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 7 POR EL QUE "SE REFORMA EL INCISO D. DE LA FRACCIÓN II DEL ARTÍCULO 40; EL PÁRRAFO SEGUNDO DEL ARTÍCULO 46 Y SE ADICIONA UN PÁRRAFO SEGUNDO AL ARTÍCULO 40, TODOS DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE".]*
+TÍTULO TERCERO “DELITOS CONTRA LA PAZ Y SEGURIDAD SOCIAL”; Y ADICIONÓ LA SECCIÓN III DENOMINADA “ACECHO” CON EL ARTÍCULO 175 TER, AL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO NO. 2406 TERCERA SECCIÓN DE FECHA 13 DE MAYO DE 2025.
 
-**Transitorio PRIMERO.**
+**TRANSITORIOS**
 
-El presente decreto entrará en vigor al día siguiente al de inicio de vigencia del Decreto por el que se reforma el párrafo segundo del artículo 76 Bis de la Constitución Política del Estado de Campeche, previa su publicación en el Periódico Oficial del Estado.
+PRIMERO.- El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-**Transitorio SEGUNDO.**
+SEGUNDO.- Se derogan todas las disposiciones legales y reglamentarias en lo que se opongan al contenido del presente decreto.
 
-Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente Decreto.
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, al primer día del mes de mayo del año dos mil veinticinco.
 
-P.O. 14 DE FEBRERO DE 2025.
+C. Gladys Sofía Rivera López, Diputada Presidenta.- Rúbrica.- C. Mayda Aracely Mas Tun, Diputada Secretaria. Rúbrica. - C. Pedro Hernández Macdonald, Diputado Secretario. - Rúbrica.- - - - - - - - - - - - -
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 60 POR EL QUE "SE REFORMA EL PÁRRAFO TERCERO Y SE ADICIONA UN PÁRRAFO CUARTO AL ARTÍCULO 161 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE".]*
+DECRETO 83, QUE REFORMÓ LAS FRACCIONES VI Y VII; Y ADICIONÓ LAS FRACCIONES VIII Y IX AL ARTÍCULO 122 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO NO. 2406 TERCERA SECCIÓN DE FECHA 13 DE MAYO DE 2025.
 
-**Transitorio PRIMERO.**
+**TRANSITORIOS**
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+Primero.- El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-**Transitorio SEGUNDO.**
+Segundo.- Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, se sustanciarán de acuerdo con las disposiciones vigentes en el momento de la comisión del ilícito que corresponda.
 
-Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto se sustanciarán de acuerdo con las disposiciones vigentes en el momento de la comisión del ilícito que corresponda.
+Tercero.- Se derogan las disposiciones legales y reglamentarias de igual o menor jerarquía en lo que se opongan al presente decreto.
 
-**Transitorio TERCERO.**
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, al primer día del mes de mayo del año dos mil veinticinco.
 
-Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
+C. Gladys Sofía Rivera López, Diputada Presidenta.- Rúbrica.- C. Mayda Aracely Mas Tun, Diputada Secretaria. Rúbrica. - C. Pedro Hernández Macdonald, Diputado Secretario. - Rúbrica.- - - - - - - - - - - -
 
-P.O. 25 DE FEBRERO DE 2025.
+DECRETO 85, QUE ADICIONÓ UN CAPÍTULO III BIS DENOMINADO “COHABITACIÓN FORZADA DE PERSONAS MENORES DE DIECIOCHO AÑOS DE EDAD O DE PERSONAS QUE NO TIENEN CAPACIDAD PARA COMPRENDER EL SIGNIFICADO DEL HECHO O DE PERSONAS QUE NO TIENEN CAPACIDAD PARA RESISTIRLO”, CON UN ARTÍCULO 263 BIS AL TÍTULO DÉCIMO “DELITOS CONTRA EL LIBRE DESARROLLO DE LA PERSONALIDAD” DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO NO. 2406 TERCERA SECCIÓN DE FECHA 13 DE MAYO DE 2025.
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 62 POR EL QUE "SE REFORMAN LOS ARTÍCULOS 155, 157, 158 Y 159 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE".]*
+**TRANSITORIOS**
 
-**Transitorio Primero.**
+PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+SEGUNDO.- Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
 
-**Transitorio Segundo.**
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los seis días del mes de mayo del año dos mil veinticinco.
 
-Se derogan las disposiciones legales y reglamentarias en lo que se opongan al contenido de este decreto.
+C. Gladys Sofía Rivera López, Diputada Presidenta.- Rúbrica.- C. Mayda Aracely Mas Tun, Diputada Secretaria. Rúbrica. - C. Pedro Hernández Macdonald, Diputado Secretario. - Rúbrica.- - - - - - - - - - - - -
 
-P.O. 31 DE MARZO DE 2025.
+DECRETO 88, QUE REFORMÓ LOS PÁRRAFOS SEGUNDO Y TERCERO DEL ARTÍCULO 160 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO NO. 2412 CUARTA SECCIÓN DE FECHA 21 DE MAYO DE 2025.
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 74 POR EL QUE “SE REFORMAN LOS ARTÍCULOS 171, 171 BIS, EL INCISO C) DEL ARTÍCULO 193, LOS ARTÍCULOS 208 Y 294 Y, SE ADICIONA UN ÚLTIMO PÁRRAFO A LA FRACCIÓN I DEL INCISO C) DEL ARTÍCULO 193, TODOS DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE”.]*
+**TRANSITORIOS**
 
-**Transitorio PRIMERO.**
+PRIMERO.- El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+SEGUNDO.- Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, continuarán su trámite de conformidad con las disposiciones vigentes en el momento de la comisión de los hechos que les dieron origen.
 
-**Transitorio SEGUNDO.**
+TERCERO.- Se derogan todas las disposiciones legales y reglamentarias en lo que se opongan al contenido del presente decreto.
 
-Los procedimientos penales iniciados antes de la entrada en vigor de (sic) presente decreto, se sustanciarán de acuerdo con las disposiciones vigentes en el momento de la comisión del ilícito que corresponda.
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los trece días del mes de mayo del año dos mil veinticinco.
 
-**Transitorio TERCERO.**
+C. Gladys Sofía Rivera López, Diputada Presidenta.- Rúbrica.- C. Mayda Aracely Mas Tun, Diputada Secretaria. Rúbrica. - C. Pedro Hernández Macdonald, Diputado Secretario. - Rúbrica.- - - - - - - - - - - - -
 
-Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
+DECRETO 90, QUE REFORMÓ EL PÁRRAFO PRIMERO Y ADICIONÓ UN PÁRRAFO QUINTO, RECORRIÉNDOSE LOS SUBSECUENTES EN SU ORDEN, AL ARTÍCULO 221 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO NO. 2417 TERCERA SECCIÓN DE FECHA 28 DE MAYO DE 2025.
 
-P.O. 13 DE MAYO DE 2025.
+**TRANSITORIOS**
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 82 POR EL QUE "SE REFORMA LA DENOMINACIÓN DEL CAPÍTULO III PARA QUEDAR COMO "VIOLACIÓN A LA INTIMIDAD PERSONAL, VIOLACIÓN A LA INTIMIDAD SEXUAL Y ACECHO" DEL TÍTULO TERCERO "DELITOS CONTRA LA PAZ Y SEGURIDAD SOCIAL" Y, SE ADICIONA LA SECCIÓN III DENOMINADA "ACECHO" CON EL ARTÍCULO 175 TER DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE".]*
+PRIMERO.- El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-**Transitorio PRIMERO.**
+SEGUNDO.- Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, se sustanciarán de acuerdo con las disposiciones vigentes en el momento de la comisión del ilícito que corresponda.
 
-El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
+TERCERO.- Se derogan las disposiciones legales y reglamentarias de igual o menor jerarquía en lo que se opongan al presente decreto.
 
-**Transitorio SEGUNDO.**
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los veinte días del mes de mayo del año dos mil veinticinco.
 
-Se derogan todas las disposiciones legales y reglamentarias en lo que se opongan al contenido del presente decreto.
+C. Gladys Sofía Rivera López, Diputada Presidenta. Rúbrica.- C. Mayda Aracely Mas Tun, Diputada Secretaria. Rúbrica. - C. Pedro Hernández Macdonald, Diputado Secretario.- Rúbrica.- - - - - - - - - - - - -
 
-P.O. 13 DE MAYO DE 2025.
+DECRETO 94, QUE ADICIONÓ UN PÁRRAFO SEGUNDO AL ARTÍCULO 206 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, RECORRIÉNDOSE LOS SUBSECUENTES EN SU ORDEN, EXPEDIDO POR LA LXV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO NO. 2427 TERCERA SECCIÓN DE FECHA 11 DE JUNIO DE 2025.
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 83 POR EL QUE "SE REFORMAN LAS FRACCIONES VI Y VII Y, SE ADICIONAN LAS FRACCIONES VIII Y IX AL ARTÍCULO 122 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE".]*
+**TRANSITORIOS**
 
-**Transitorio Primero.**
+Artículo Primero.- El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
+Artículo Segundo.- Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, continuarán su trámite de conformidad con las disposiciones vigentes en el momento de la comisión de los hechos que les dieron origen.
 
-**Transitorio Segundo.**
+Artículo Tercero.- Se derogan todas las disposiciones legales y reglamentarias en lo que se opongan al contenido del presente decreto.
 
-Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, se sustanciarán de acuerdo con las disposiciones vigentes en el momento de la comisión del ilícito que corresponda.
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los tres días del mes de junio del año dos mil veinticinco.
 
-**Transitorio Tercero.**
+C. Gladys Sofía Rivera López, Diputada Presidenta. Rúbrica.- C. Mayda Aracely Mas Tun, Diputada Secretaria. Rúbrica. - C. Pedro Hernández Macdonald, Diputado Secretario.- Rúbrica.- - - - - - - - - - - - -
 
-Se derogan las disposiciones legales y reglamentarias de igual o menor jerarquía en lo que se opongan al presente decreto.
+DECRETO 95, QUE REFORMÓ LAS FRACCIONES III Y IV Y, ADICIONÓ LAS FRACCIONES V, VI Y VII AL ARTÍCULO 383 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 2434 CUARTA SECCIÓN DE FECHA 20 DE JUNIO DE 2025.
 
-P.O. 13 DE MAYO DE 2025.
+**TRANSITORIOS**
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 85 POR EL QUE “SE ADICIONA UN CAPÍTULO III BIS DENOMINADO “COHABITACIÓN FORZADA DE PERSONAS MENORES DE DIECIOCHO AÑOS DE EDAD O DE PERSONAS QUE NO TIENEN CAPACIDAD PARA COMPRENDER EL SIGNIFICADO DEL HECHO O DE PERSONAS QUE NO TIENEN CAPACIDAD PARA RESISTIRLO”, CON UN ARTÍCULO 263 BIS AL TÍTULO DÉCIMO “DELITOS CONTRA EL LIBRE DESARROLLO DE LA PERSONALIDAD” DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE”.]*
+Primero.- El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-**Transitorio PRIMERO.**
+Segundo.- Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, se sustanciarán de acuerdo con las disposiciones vigentes en el momento de la comisión del ilícito que corresponda.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+Tercero.- Se derogan las disposiciones legales y reglamentarias de igual o menor jerarquía en lo que se opongan al presente decreto.
 
-**Transitorio SEGUNDO.**
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los doce días del mes de junio del año dos mil veinticinco.
 
-Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
+C. Gladys Sofía Rivera López, Diputada Presidenta. Rúbrica.- C. Dalila del Carmen Mata Pérez, Diputada Secretaria. Rúbrica. - C. Pedro Hernández Macdonald, Diputado Secretario.- Rúbrica.- - - - - -
 
-P.O. 21 DE MAYO DE 2025.
+DECRETO 96, QUE ADICIONÓ LA FRACCIÓN VII BIS AL ARTÍCULO 122 Y EL ARTÍCULO 160 BIS AL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 2444 SEXTA SECCIÓN DE FECHA 04 DE JULIO DE 2025.
 
-*[N. DE E. TRANSITORIO DEL DECRETO NÚMERO 88 POR EL QUE “SE REFORMAN LOS PÁRRAFOS SEGUNDO Y TERCERO DEL ARTÍCULO 160 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE”.]*
+**TRANSITORIOS**
 
-**Transitorio PRIMERO.**
+PRIMERO.- El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
+SEGUNDO.- Se derogan todas las disposiciones legales y reglamentarias en lo que se opongan al contenido del presente decreto.
 
-**Transitorio SEGUNDO.**
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los veintiséis días del mes de junio del año dos mil veinticinco.
 
-Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, continuarán su trámite de conformidad con las disposiciones vigentes en el momento de la comisión de los hechos que les dieron origen.
+C. Gladys Sofía Rivera López, Diputada Presidenta. Rúbrica.- C. Mayda Aracely Mas Tun, Diputada Secretaria. Rúbrica. - C. Pedro Hernández Macdonald, Diputado Secretario.- Rúbrica.- - -- - - - - - - - - - -
 
-**Transitorio TERCERO.**
+DECRETO 97, QUE REFORMÓ EL ARTÍCULO 196; EL PÁRRAFO PRIMERO DEL ARTÍCULO 196 BIS; EL PÁRRAFO PRIMERO Y EL INCISO L) DEL ARTÍCULO 196 TER; LOS ARTÍCULOS 199, 200, 201; Y ADICIONÓ EL ARTÍCULO 196 BIS-I; LOS INCISOS M) Y N) AL ARTÍCULO 196 TER, Y REPUSO CON NUEVO TEXTO EL ARTÍCULO 202, TODOS DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No.2447 TERCERA SECCIÓN DE FECHA 09 DE JULIO DE 2025.
 
-Se derogan todas las disposiciones legales y reglamentarias en lo que se opongan al contenido del presente decreto.
+**TRANSITORIOS**
 
-P.O. 28 DE MAYO DE 2025.
+PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 90 POR EL QUE “SE REFORMA EL PÁRRAFO PRIMERO Y SE ADICIONA UN PÁRRAFO QUINTO, RECORRIÉNDOSE LOS SUBSECUENTES EN SU ORDEN, AL ARTÍCULO 221 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE”.]*
+SEGUNDO.- Los procedimientos penales iniciados antes de la entrada en vigor de presente decreto, se sustanciarán de acuerdo con las disposiciones vigentes en el momento de la comisión del ilícito que corresponda.
 
-**Transitorio PRIMERO.**
+TERCERO.- Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
 
-El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, al primer día del mes de julio del año dos mil veinticinco.
 
-**Transitorio SEGUNDO.**
+C. Gladys Sofía Rivera López, Diputada Presidenta. Rúbrica.- C. Mayda Aracely Mas Tun, Diputada Secretaria. Rúbrica. - C. Aldo Román Contreras Uc, Diputado Secretario.- Rúbrica.- - - - - - - - - - - - - - -
 
-Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, se sustanciarán de acuerdo con las disposiciones vigentes en el momento de la comisión del ilícito que corresponda.
+DECRETO 141, QUE DEROGÓ LA FRACCIÓN VIII DEL INCISO B); REFORMÓ EL INCISO C) Y,
 
-**Transitorio TERCERO.**
+*ADICIONÓ EL INCISO D) DEL ARTÍCULO 193 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 2519 TERCERA SECCIÓN DE FECHA 22 DE OCTUBRE DE 2025.*
 
-Se derogan las disposiciones legales y reglamentarias de igual o menor jerarquía en lo que se opongan al presente decreto.
+**TRANSITORIOS**
 
-P.O. 11 DE JUNIO DE 2025.
+PRIMERO.- El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 94 POR EL QUE “SE ADICIONA UN PÁRRAFO SEGUNDO AL ARTÍCULO 206 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE”.]*
+SEGUNDO.- Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, continuarán su trámite de conformidad con las disposiciones vigentes en el momento de la comisión de los hechos que les dieron origen.
 
-**Artículo Primero.**
+TERCERO.- Se derogan todas las disposiciones legales y reglamentarias en lo que se opongan al contenido del presente decreto.
 
-El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
+Dado en la Sala de Capacitación de la Auditoría Superior del Estado, en la ciudad de San Francisco de Campeche, Campeche, a los catorce días del mes de octubre del año dos mil veinticinco.
 
-**Artículo Segundo.**
+C. Balbina Alejandra Hidalgo Zavala, Diputada Presidenta. Rúbrica.- C. María del Carmen Ávalos Trujillo, Diputada Secretaria. Rúbrica. - C. Ignacio José Muñoz Hernández, Diputado Secretario.- Rúbrica.- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
-Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, continuarán su trámite de conformidad con las disposiciones vigentes en el momento de la comisión de los hechos que les dieron origen.
+DECRETO 145, QUE ADICIONÓ LOS PÁRRAFOS SEGUNDO Y TERCERO AL INCISO B, FRACCIÓN II, DEL ARTÍCULO 33 Y UN ARTÍCULO 91 BIS AL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 2529 QUINTA SECCIÓN DE FECHA 5 DE NOVIEMBRE DE 2025.
 
-**Artículo Tercero.**
+**TRANSITORIOS**
 
-Se derogan todas las disposiciones legales y reglamentarias en lo que se opongan al contenido del presente decreto.
+Primero.- El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-P.O. 20 DE JUNIO DE 2025.
+Segundo.- Dentro de los ciento ochenta días siguientes a la entrada en vigor del presente decreto la Fiscalía General, el Poder Judicial y el Instituto de Acceso a la Justicia, todos del Estado, deberán implementar programas de capacitación obligatoria en materia de perspectiva de género aplicada a la legítima defensa, con base en los criterios emitidos por la Suprema Corte de Justicia de la Nación y los Tratados Internacionales en la materia.
 
-*[N. DE E. TRANSITORIO DEL DECRETO NÚMERO 95 POR EL QUE "SE REFORMAN LAS FRACCIONES III Y IV Y, SE ADICIONAN LAS FRACCIONES V, VI Y VII AL ARTÍCULO 383 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE".]*
+Tercero.- La Fiscalía General del Estado presentará un informe anual ante el Congreso del Estado sobre los criterios y resultados de la aplicación de esta figura, sin vulnerar procesos en curso.
 
-**Transitorio Primero.**
+Cuarto.- Se derogan las disposiciones legales y reglamentarias de igual o menor jerarquía en lo que se opongan al presente decreto.
 
-El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
+Dado en la Sala de Capacitación de la Auditoría Superior del Estado, en la ciudad de San Francisco de Campeche, Campeche, a los veintiún días del mes de octubre del año dos mil veinticinco.
 
-**Transitorio Segundo.**
+C. Balbina Alejandra Hidalgo Zavala, Diputada Presidenta. Rúbrica.- C. Ena América García García, Diputada Secretaria. Rúbrica. - C. Ignacio José Muñoz Hernández, Diputado Secretario.- Rúbrica.- - - -
 
-Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, se sustanciarán de acuerdo con las disposiciones vigentes en el momento de la comisión del ilícito que corresponda.
+DECRETO 155, QUE REFORMÓ EL ARTÍCULO 335 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 2564 SEGUNDA SECCIÓN DE FECHA 26 DE DICIEMBRE DE 2025.
 
-**Transitorio Tercero.**
+**TRANSITORIOS**
 
-Se derogan las disposiciones legales y reglamentarias de igual o menor jerarquía en lo que se opongan al presente decreto.
+PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-P.O. 4 DE JULIO DE 2025.
+SEGUNDO.- Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 96 POR EL QUE “SE ADICIONAN LA FRACCIÓN VII BIS AL ARTÍCULO 122 Y EL ARTÍCULO 160 BIS AL CÓDIGO PENAL DEL ESTADO DE CAMPECHE”.]*
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los dieciséis días del mes de diciembre del año dos mil veinticinco.
 
-**Transitorio PRIMERO.**
+C. Balbina Alejandra Hidalgo Zavala, Diputada Presidenta. Rúbrica.- C. Ena América García García, Diputada Secretaria. Rúbrica. - C. Ignacio José Muñoz Hernández, Diputado Secretario.- Rúbrica.- - - - DECRETO 195, QUE REFORMÓ LOS ARTÍCULOS 168 Y 169 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 2595 SEGUNDA SECCIÓN DE FECHA 11 DE FEBRERO DE 2026.
 
-El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
+**TRANSITORIOS**
 
-**Transitorio SEGUNDO.**
+Primero.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-Se derogan todas las disposiciones legales y reglamentarias en lo que se opongan al contenido del presente decreto.
+Segundo.- Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, continuarán su trámite de conformidad con las disposiciones vigentes en el momento de la comisión de los hechos que les dieron origen.
 
-P.O. 9 DE JULIO DE 2025.
+Tercero.- Se derogan todas las disposiciones legales y reglamentarias en lo que se opongan al contenido del presente decreto.
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 97 POR EL QUE “SE REFORMAN EL ARTÍCULO 196; EL PÁRRAFO PRIMERO DEL ARTÍCULO 196 BIS; EL PÁRRAFO PRIMERO Y EL INCISO L) DEL ARTÍCULO 196 TER; LOS ARTÍCULOS 199, 200, 201; SE ADICIONAN EL ARTÍCULO 196 BIS-I; LOS INCISOS M) Y N) AL ARTÍCULO 196 TER, Y SE REPONE CON NUEVO TEXTO EL ARTÍCULO 202, TODOS DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE”.]*
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, al primer día del mes de febrero del año dos mil veintiséis.
 
-**Transitorio PRIMERO.**
+C. Paul Alfredo Arce Ontiveros, Diputado Presidente. Rúbrica.- C. Jorge Salim Abraham Quijano, Diputado Secretario. Rúbrica.- C. Tania González Pérez, Diputada Secretaria.- Rúbrica.- - - - - - - - - - - -
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+DECRETO 204, QUE REFORMÓ LA FRACCIÓN VII DEL ARTÍCULO 36; LA DENOMINACIÓN DEL
 
-**Transitorio SEGUNDO.**
+CAPÍTULO I, DENOMINADO “NARCOMENUDEO, SECUESTRO, TRATA DE PERSONAS, TORTURA Y OTROS TRATOS O PENAS CRUELES, INHUMANOS O DEGRADANTES Y DELITOS ELECTORALES” PARA QUEDAR COMO “NARCOMENUDEO, SECUESTRO, TRATA DE PERSONAS, TORTURA Y OTROS TRATOS O PENAS CRUELES, INHUMANOS O DEGRADANTES, DELITOS ELECTORALES, DELITO DE EXTORSIÓN Y LOS DELITOS VINCULADOS CON EL DELITO DE EXTORSIÓN” Y SU ARTÍCULO 379, DEL TÍTULO VIGÉSIMO QUINTO, DENOMINADO “DELITOS CONTENIDOS EN LEYES ESPECIALES”; Y DEROGÓ EL CAPÍTULO VI, DENOMINADO “EXTORSIÓN” Y SUS ARTÍCULOS 209 Y 210 DEL TÍTULO QUINTO DENOMINADO “DELITOS CONTRA EL PATRIMONIO”, TODOS DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXV LEGISLATURA, PUBLCADO EN EL PERIÓDICO OFICIAL DEL ESTADO No.2618 TERCERA SECCIÓN DE FECHA 20 DE MARZO DE 2026.
 
-Los procedimientos penales iniciados antes de la entrada en vigor de presente decreto, se sustanciarán de acuerdo con las disposiciones vigentes en el momento de la comisión del ilícito que corresponda.
+**TRANSITORIOS**
 
-**Transitorio TERCERO.**
+PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
+SEGUNDO.- Las disposiciones relativas a los delitos de extorsión previstas en el Código Penal del Estado de Campeche que mediante este decreto se derogan, seguirán aplicándose por los hechos realizados durante su vigencia, de conformidad con lo dispuesto en el Artículo Quinto Transitorio del Decreto de expedición de la Ley General para Prevenir, Investigar y Sancionar los Delitos en materia de Extorsión, Reglamentaria de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos, publicado el 28 de noviembre de 2025 en el Diario Oficial de la Federación.
 
-P.O. 22 DE OCTUBRE DE 2025.
+TERCERO.- Se derogan todas las disposiciones legales y reglamentarias del marco jurídico estatal en lo que se opongan al contenido del presente decreto.
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 141 POR EL QUE "SE DEROGA LA FRACCIÓN VIII DEL INCISO B); SE REFORMA EL INCISO C) Y, SE ADICIONA EL INCISO D) DEL ARTÍCULO 193 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE".]*
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los once días del mes de marzo del año dos mil veintiséis.
 
-**Transitorio PRIMERO.**
+C. Paul Alfredo Arce Ontiveros, Diputado Presidente. Rúbrica.- C. Jorge Salim Abraham Quijano, Diputado Secretario. Rúbrica.- C. Tania González Pérez, Diputada Secretaria.- Rúbrica.- - - - - - - - - - - -
 
-El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
+DECRETO 211, QUE REFORMÓ LA FRACCIÓN V DEL ARTÍCULO 122; LA DENOMINACIÓN DEL
 
-**Transitorio SEGUNDO.**
+CAPÍTULO I DENOMINADO “NARCOMENUDEO, SECUESTRO, TRATA DE PERSONAS, TORTURA Y OTROS TRATOS O PENAS CRUELES, INHUMANOS O DEGRADANTES, DELITOS ELECTORALES, DELITO DE EXTORSIÓN Y LOS DELITOS VINCULADOS CON EL DELITO DE EXTORSIÓN” PARA QUEDAR COMO “NARCOMENUDEO, SECUESTRO, TRATA DE PERSONAS, TORTURA Y OTROS TRATOS O PENAS CRUELES, INHUMANOS O DEGRADANTES, DELITOS ELECTORALES, DELITO DE EXTORSIÓN Y LOS DELITOS VINCULADOS CON EL DELITO DE EXTORSIÓN Y DESAPARICIÓN FORZADA DE PERSONAS Y DESAPARICIÓN COMETIDA POR PARTICULARES” Y SU ARTÍCULO 379 DEL TÍTULO VIGÉSIMO QUINTO, DENOMINADO “DELITOS CONTENIDOS EN LEYES ESPECIALES”; Y DEROGÓ EL CAPÍTULO II BIS DENOMINADO “DESAPARICIÓN FORZADA DE PERSONAS” Y SUS ARTÍCULOS 289 BIS, 289 TER, 289 QUÁTER Y 289 QUINQUIES DEL TÍTULO DÉCIMO QUINTO DENOMINADO “DELITOS CONTRA EL ERARIO Y EL SERVICIO PÚBLICO POR HECHOS DE CORRUPCIÓN”, TODOS DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 2630 SEGUNDA SECCIÓN DE FECHA 10 DE ABRIL DE 2026.
 
-Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, continuarán su trámite de conformidad con las disposiciones vigentes en el momento de la comisión de los hechos que les dieron origen.
+**TRANSITORIOS**
 
-**Transitorio TERCERO.**
+PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-Se derogan todas las disposiciones legales y reglamentarias en lo que se opongan al contenido del presente decreto.
+SEGUNDO.- Se derogan todas las disposiciones legales y reglamentarias del marco jurídico estatal en lo que se opongan al contenido del presente decreto.
 
-P.O. 5 DE NOVIEMBRE DE 2025.
+TERCERO.- El Ejecutivo Estatal deberá realizar las modificaciones que estime necesarias a las demás disposiciones normativas aplicables en la materia, en un plazo que no exceda de noventa días hábiles posteriores a la entrada en vigor del presente decreto.
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 145 POR EL QUE “SE ADICIONAN LOS PÁRRAFOS SEGUNDO Y TERCERO AL INCISO B, FRACCIÓN II, DEL ARTÍCULO 33 Y UN ARTÍCULO 91 BIS AL CÓDIGO PENAL DEL ESTADO DE CAMPECHE”.]*
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los treinta días del mes de marzo del año dos mil veintiséis.
 
-**Transitorio Primero.**
+C. Paul Alfredo Arce Ontiveros, Diputado Presidente. Rúbrica.- C. Jorge Salim Abraham Quijano, Diputado Secretario. Rúbrica.- C. Tania González Pérez, Diputada Secretaria.- Rúbrica.- - - - - - - - - - - -
 
-El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
+DECRETO 212, QUE REFORMÓ LA FRACCIÓN III DEL ARTÍCULO 140 BIS; EL ARTÍCULO 140 TER Y,
 
-**Transitorio Segundo.**
+*ADICIONÓ LA FRACCIÓN VII BIS AL ARTÍCULO 160, TODOS DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 2630 SEGUNDA SECCIÓN DE FECHA 10 DE ABRIL DE 2026.*
 
-Dentro de los ciento ochenta días siguientes a la entrada en vigor del presente decreto la Fiscalía General, el Poder Judicial y el Instituto de Acceso a la Justicia, todos del Estado, deberán implementar programas de capacitación obligatoria en materia de perspectiva de género aplicada a la legítima defensa, con base en los criterios emitidos por la Suprema Corte de Justicia de la Nación y los Tratados Internacionales en la materia.
+**TRANSITORIOS**
 
-**Transitorio Tercero.**
+PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-La Fiscalía General del Estado presentará un informe anual ante el Congreso del Estado sobre los criterios y resultados de la aplicación de esta figura, sin vulnerar procesos en curso.
+SEGUNDO.- Los procedimientos penales iniciados antes de la entrada en vigor de presente decreto, se sustanciarán de acuerdo con las disposiciones vigentes en el momento de la comisión del ilícito que corresponda.
 
-**Transitorio Cuarto.**
+TERCERO.- Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
 
-Se derogan las disposiciones legales y reglamentarias de igual o menor jerarquía en lo que se opongan al presente decreto.
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los treinta días del mes de marzo del año dos mil veintiséis.
 
-P.O. 26 DE DICIEMBRE DE 2025.
+C. Paul Alfredo Arce Ontiveros, Diputado Presidente. Rúbrica.- C. Jorge Salim Abraham Quijano, Diputado Secretario. Rúbrica.- C. Tania González Pérez, Diputada Secretaria.- Rúbrica.- - - - - - - - - - - -
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 155 POR EL QUE "SE REFORMA EL ARTÍCULO 335 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE".]*
+DECRETO 213, QUE REFORMÓ EL PÁRRAFO PRIMERO DEL ARTÍCULO 143 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 2630 SEGUNDA SECCIÓN DE FECHA 10 DE ABRIL DE 2026.
 
-**Transitorio PRIMERO.**
+**TRANSITORIOS**
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+PRIMERO.- El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-**Transitorio SEGUNDO.**
+SEGUNDO.- Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, continuarán su trámite de conformidad con las disposiciones vigentes en el momento de la comisión de los hechos que les dieron origen.
 
-Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
+TERCERO.- Se derogan las disposiciones legales y reglamentarias de igual o menor jerarquía en lo que se opongan al contenido del presente decreto.
 
-P.O. 11 DE FEBRERO DE 2026.
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los treinta días del mes de marzo del año dos mil veintiséis.
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 195 POR EL QUE “SE REFORMAN LOS ARTÍCULOS 168 Y 169 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE”.]*
+C. Paul Alfredo Arce Ontiveros, Diputado Presidente. Rúbrica.- C. Jorge Salim Abraham Quijano, Diputado Secretario. Rúbrica.- C. Tania González Pérez, Diputada Secretaria.- Rúbrica.- - - - - - - - - - - -
 
-**Transitorio Primero.**
+DECRETO 224, QUE REFORMÓ EL PÁRRAFO PRIMERO DEL ARTÍCULO 162 Y DEROGÓ EL
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+CAPÍTULO II DENOMINADO “ESTUPRO” Y LOS ARTÍCULOS 164, 165 Y 166 DEL TÍTULO SEGUNDO DENOMINADO “DELITOS CONTRA LA LIBERTAD Y EL NORMAL DESARROLLO PSICOSEXUAL, TODOS DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXV LEGISLATURA, PUBLICADO EN EL PERIODICO OFICIAL DEL ESTADO No. 2651 TERCERA SECCIÓN DE FECHA 14 DE MAYO DEL 2026.
 
-**Transitorio Segundo.**
+**TRANSITORIOS**
 
-Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, continuarán su trámite de conformidad con las disposiciones vigentes en el momento de la comisión de los hechos que les dieron origen.
+PRIMERO.- El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-**Transitorio Tercero.**
+SEGUNDO.- Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, se sustanciarán de acuerdo con las disposiciones vigentes en el momento de la comisión del ilícito que corresponda.
 
-Se derogan todas las disposiciones legales y reglamentarias en lo que se opongan al contenido del presente decreto.
+TERCERO.- Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal en lo que se opongan al contenido del presente decreto.
 
-P.O. 20 DE MARZO DE 2026.
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, al primer día del mes de mayo del año dos mil veintiséis.
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 204 POR EL QUE “SE REFORMA LA FRACCIÓN VII DEL ARTÍCULO 36; LA DENOMINACIÓN DEL CAPÍTULO I, DENOMINADO “NARCOMENUDEO, SECUESTRO, TRATA DE PERSONAS, TORTURA Y OTROS TRATOS O PENAS CRUELES, INHUMANOS O DEGRADANTES Y DELITOS ELECTORALES” PARA QUEDAR COMO “NARCOMENUDEO, SECUESTRO, TRATA DE PERSONAS, TORTURA Y OTROS TRATOS O PENAS CRUELES, INHUMANOS O DEGRADANTES, DELITOS ELECTORALES, DELITO DE EXTORSIÓN Y LOS DELITOS VINCULADOS CON EL DELITO DE EXTORSIÓN” Y SU ARTÍCULO 379, DEL TÍTULO VIGÉSIMO QUINTO, DENOMINADO “DELITOS CONTENIDOS EN LEYES ESPECIALES”; Y SE DEROGA EL CAPÍTULO VI, DENOMINADO “EXTORSIÓN” Y SUS ARTÍCULOS 209 Y 210 DEL TÍTULO QUINTO DENOMINADO “DELITOS CONTRA EL PATRIMONIO”, TODOS DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE”.]*
+C. Maricela Flores Moo, Diputada Presidenta. Rúbrica.- C. Diana Luisa Aguilar Ruelas, Diputada Secretaria. Rúbrica.- C. Delma del Carmen Rabelo Cuevas, Diputada Secretaria.- Rúbrica.- - - - - - - - -
 
-**Transitorio PRIMERO.**
+DECRETO 225, QUE ADICIONÓ UN CAPÍTULO VII BIS DENOMINADO “VIOLENCIA OBSTÉTRICA” Y EL ARTÍCULO 160 TER AL TÍTULO PRIMERO DENOMINADO “DELITOS CONTRA LA VIDA Y LA INTEGRIDAD CORPORAL” AL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXV LEGISLATURA, PUBLICADO EN EL PERIODICO OFICIAL DEL ESTADO No. 2651 TERCERA SECCIÓN DE FECHA 14 DE MAYO DEL 2026.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+**TRANSITORIOS**
 
-**Transitorio SEGUNDO.**
+PRIMERO.- El presente decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial del Estado.
 
-Las disposiciones relativas a los delitos de extorsión previstas en el Código Penal del Estado de Campeche que mediante este decreto se derogan, seguirán aplicándose por los hechos realizados durante su vigencia, de conformidad con lo dispuesto en el Artículo Quinto Transitorio del Decreto de expedición de la Ley General para Prevenir, Investigar y Sancionar los Delitos en materia de Extorsión, Reglamentaria de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos, publicado el 28 de noviembre de 2025 en el Diario Oficial de la Federación.
+SEGUNDO.- Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
 
-**Transitorio TERCERO.**
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, al primer día del mes de mayo del año dos mil veintiséis.
 
-Se derogan todas las disposiciones legales y reglamentarias del marco jurídico estatal en lo que se opongan al contenido del presente decreto.
+C. Maricela Flores Moo, Diputada Presidenta. Rúbrica.- C. Diana Luisa Aguilar Ruelas, Diputada Secretaria. Rúbrica.- C. Delma del Carmen Rabelo Cuevas, Diputada Secretaria.- Rúbrica.- - - - - - - - - -
 
-P.O. 10 DE ABRIL DE 2026.
+DECRETO 227, QUE ADICIONÓ LA FRACCIÓN III BIS AL ARTÍCULO 169 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXV LEGISLATURA, PUBLICADO EN EL PERIODICO OFICIAL DEL ESTADO No. 2652 CUARTA SECCIÓN DE FECHA 15 DE MAYO DEL 2026.
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 211 POR EL QUE SE "SE REFORMA LA FRACCIÓN V DEL ARTÍCULO 122; LA DENOMINACIÓN DEL CAPÍTULO I DENOMINADO “NARCOMENUDEO, SECUESTRO, TRATA DE PERSONAS, TORTURA Y OTROS TRATOS O PENAS CRUELES, INHUMANOS O DEGRADANTES, DELITOS ELECTORALES, DELITO DE EXTORSIÓN Y LOS DELITOS VINCULADOS CON EL DELITO DE EXTORSIÓN” PARA QUEDAR COMO “NARCOMENUDEO, SECUESTRO, TRATA DE PERSONAS, TORTURA Y OTROS TRATOS O PENAS CRUELES, INHUMANOS O DEGRADANTES, DELITOS ELECTORALES, DELITO DE EXTORSIÓN Y LOS DELITOS VINCULADOS CON EL DELITO DE EXTORSIÓN Y DESAPARICIÓN FORZADA DE PERSONAS Y DESAPARICIÓN COMETIDA POR PARTICULARES” Y SU ARTÍCULO 379 DEL TÍTULO VIGÉSIMO QUINTO, DENOMINADO “DELITOS CONTENIDOS EN LEYES ESPECIALES”; Y SE DEROGA EL CAPÍTULO II BIS DENOMINADO “DESAPARICIÓN FORZADA DE PERSONAS” Y SUS ARTÍCULOS 289 BIS, 289 TER, 289 QUÁTER Y 289 QUINQUIES DEL TÍTULO DÉCIMO QUINTO DENOMINADO “DELITOS CONTRA EL ERARIO Y EL SERVICIO PÚBLICO POR HECHOS DE CORRUPCIÓN”, TODOS DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE".]*
+**TRANSITORIOS**
 
-**Transitorio PRIMERO.**
+PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+SEGUNDO.- Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, continuarán su trámite de conformidad con las disposiciones vigentes en el momento de la comisión de los hechos que les dieron origen.
 
-**Transitorio SEGUNDO.**
+TERCERO.- Se derogan todas las disposiciones legales y reglamentarias en lo que se opongan al contenido del presente decreto.
 
-Se derogan todas las disposiciones legales y reglamentarias del marco jurídico estatal en lo que se opongan al contenido del presente decreto.
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los siete días del mes de mayo del año dos mil veintiséis.
 
-**Transitorio TERCERO.**
+C. Maricela Flores Moo, Diputada Presidenta. Rúbrica.- C. Diana Luisa Aguilar Ruelas, Diputada Secretaria. Rúbrica.- C. Delma del Carmen Rabelo Cuevas, Diputada Secretaria.- Rúbrica.- - - - - - - - - -
 
-El Ejecutivo Estatal deberá realizar las modificaciones que estime necesarias a las demás disposiciones normativas aplicables en la materia, en un plazo que no exceda de noventa días hábiles posteriores a la entrada en vigor del presente decreto.
+DECRETO 238, QUE REFORMÓ EL PÁRRAFO PRIMERO, LAS FRACCIONES II, IV Y VII DEL ARTÍCULO 224 QUINQUIES DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXV LEGISLATURA, PUBLICADO EN EL PERIODICO OFICIAL DEL ESTADO No. 2668 TERCERA SECCIÓN DE FECHA 08 DE JUNIO DEL 2026.
 
-P.O. 10 DE ABRIL DE 2026.
+**TRANSITORIOS**
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 212 POR EL QUE “SE REFORMAN LA FRACCIÓN III DEL ARTÍCULO 140 BIS; EL ARTÍCULO 140 TER Y, SE ADICIONA LA FRACCIÓN VII BIS AL ARTÍCULO 160, TODOS DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE”.]*
+PRIMERO.- El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-**Transitorio PRIMERO.**
+SEGUNDO.- Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, continuarán su trámite de conformidad con las disposiciones vigentes en el momento de la comisión de los hechos que les dieron origen.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+TERCERO.- Se derogan las disposiciones legales y reglamentarias de igual o menor jerarquía en lo que se opongan al contenido del presente decreto.
 
-**Transitorio SEGUNDO.**
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los veintiocho días del mes de mayo del año dos mil veintiséis.
 
-Los procedimientos penales iniciados antes de la entrada en vigor de presente decreto, se sustanciarán de acuerdo con las disposiciones vigentes en el momento de la comisión del ilícito que corresponda.
+C. Maricela Flores Moo, Diputada Presidenta. Rúbrica.- C. Diana Luisa Aguilar Ruelas, Diputada Secretaria. Rúbrica.- C. Delma del Carmen Rabelo Cuevas, Diputada Secretaria.- Rúbrica.- - - - - - - - - -
 
-**Transitorio TERCERO.**
+DECRETO 245, QUE REFORMÓ LOS PÁRRAFOS PRIMERO Y CUARTO, LA FRACCIÓN VIII DEL ARTÍCULO 175 BIS; EL PÁRRAFO SEGUNDO DEL ARTÍCULO 255; LAS FRACCIONES I Y II DEL ARTÍCULO 260 Y, ADICIONÓ LAS FRACCIONES IX Y X AL ARTÍCULO 175 BIS, TODOS DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXV LEGISLATURA, PUBLICADO EN EL PERIODICO OFICIAL DEL ESTADO No. 2670 SEGUNDA SECCIÓN DE FECHA 10 DE JUNIO DEL 2026.
 
-Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
+**TRANSITORIOS**
 
-P.O. 10 DE ABRIL DE 2026.
+PRIMERO.- El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 213 POR EL QUE "SE REFORMA EL PÁRRAFO PRIMERO DEL ARTÍCULO 143 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE".]*
+SEGUNDO.- Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto se sustanciarán de acuerdo con las disposiciones vigentes en el momento de la comisión del ilícito que corresponda.
 
-**Transitorio PRIMERO.**
+TERCERO.- Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
 
-El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los cuatro días del mes de junio del año dos mil veintiséis.
 
-**Transitorio SEGUNDO.**
+C. Maricela Flores Moo, Diputada Presidenta. Rúbrica.- C. Diana Luisa Aguilar Ruelas, Diputada Secretaria. Rúbrica.- C. Jorge Salim Abraham Quijano, Diputado Secretario.- Rúbrica.- - - - - - - - - - - - -
 
-Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, continuarán su trámite de conformidad con las disposiciones vigentes en el momento de la comisión de los hechos que les dieron origen.
+DECRETO 258, QUE REFORMÓ LOS ARTÍCULOS 196, 197, 198, 199, 200 Y 201 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXV LEGISLATURA, PUBLICADO EN EL PERIODICO OFICIAL DEL ESTADO No. 2698 SEGUNDA SECCIÓN DE FECHA 20 DE JULIO DEL 2026.
 
-**Transitorio TERCERO.**
+**TRANSITORIOS**
 
-Se derogan las disposiciones legales y reglamentarias de igual o menor jerarquía en lo que se opongan al contenido del presente decreto.
+PRIMERO.- El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-P.O. 14 DE MAYO DE 2026.
+SEGUNDO.- Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, continuarán su trámite de conformidad con las disposiciones vigentes en el momento de la comisión de los hechos que les dieron origen.
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 224 POR EL QUE "SE REFORMA EL PÁRRAFO PRIMERO DEL ARTÍCULO 162 Y SE DEROGAN EL CAPÍTULO II DENOMINADO “ESTUPRO” Y LOS ARTÍCULOS 164, 165 Y 166 DEL TÍTULO SEGUNDO DENOMINADO “DELITOS CONTRA LA LIBERTAD Y EL NORMAL DESARROLLO PSICOSEXUAL, TODOS DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE".]*
+TERCERO.- Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía en lo que se opongan al contenido del presente decreto.
 
-**Transitorio PRIMERO.**
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los diez días del mes de julio del año dos mil veintiséis.
 
-El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
+C. Maricela Flores Moo, Diputada Presidenta. Rúbrica.- C. Tania González Pérez, Diputada Secretaria. Rúbrica.- C. Delma del Carmen Rabelo Cuevas, Diputada Secretaria.- Rúbrica.- - - - - - - - - - - - - - - - - - -
 
-**Transitorio SEGUNDO.**
+DECRETO 261, QUE REFORMÓ LOS ARTÍCULOS 40, PÁRRAFO SEGUNDO; 46, PÁRRAFO SEGUNDO; 61 PÁRRAFO SEGUNDO; 283, PÁRRAFO SEGUNDO; 301, PÁRRAFO SEGUNDO; ADICIONÓ UN PÁRRAFO TERCERO RECORRIÉNDOSE LOS SUBSECUENTES AL ARTÍCULO 46; UN PÁRRAFO TERCERO AL ARTÍCULO 61 Y DEROGÓ LOS ARTÍCULOS 62 Y 63, TODOS DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXV LEGISLATURA, PUBLICADO EN EL PERIODICO OFICIAL DEL ESTADO No. 2705 SEGUNDA SECCIÓN DE FECHA 29 DE JULIO DEL 2026.
 
-Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, se sustanciarán de acuerdo con las disposiciones vigentes en el momento de la comisión del ilícito que corresponda.
+**TRANSITORIOS**
 
-**Transitorio TERCERO.**
+PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal en lo que se opongan al contenido del presente decreto.
+SEGUNDO.- Todos los recursos económicos que hubieren sido recibidos por la UNDECAR, con anterioridad a la entrada en vigor del presente Decreto; podrán ser destinados a programas, acciones, proyectos y servicios en materias de salud, educación, bienestar, atención a víctimas, defensoría pública, asistencia jurídica gratuita e impartición de justicia, así como a políticas públicas de desarrollo social, combate a la corrupción, protección de derechos humanos y para prevenir y erradicar las violencias contra la mujer. Además, podrán utilizarse para la mejora de los entornos de atención ciudadana, para ampliar y mejorar la prestación de servicios públicos en beneficio de las y los habitantes del Estado, sin que la fecha de su recepción constituya limitación alguna.
 
-P.O. 14 DE MAYO DE 2026.
+TERCERO.- El Ejecutivo del Estado contará con un plazo de ciento ochenta días naturales para expedir el Reglamento de la Ley, posterior a la entrada en vigor del presente Decreto. Por su parte, el Ejecutivo del Estado, a través de la Secretaría de Administración, Finanzas y Planeación, deberá emitir en el mismo plazo los lineamientos a los que hace referencia esta Ley.
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 225 POR EL QUE “SE ADICIONA UN CAPÍTULO VII BIS DENOMINADO “VIOLENCIA OBSTÉTRICA” Y EL ARTÍCULO 160 TER AL TÍTULO PRIMERO DENOMINADO “DELITOS CONTRA LA VIDA Y LA INTEGRIDAD CORPORAL” AL CÓDIGO PENAL DEL ESTADO DE CAMPECHE”.]*
+CUARTO.- Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente Decreto.
 
-**Transitorio PRIMERO.**
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los veintiún días del mes de julio del año dos mil veintiséis.
 
-El presente decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial del Estado.
+C. Maricela Flores Moo, Diputada Presidenta. Rúbrica.- C. Diana Luisa Aguilar Ruelas, Diputada Secretaria. Rúbrica.- C. Delma del Carmen Rabelo Cuevas, Diputada Secretaria.- Rúbrica.- - - - - - - - -
 
-**Transitorio SEGUNDO.**
+DECRETO 292, QUE ADICIONÓ EL ARTÍCULO 149 BIS AL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXV LEGISLATURA, PUBLICADO EN EL PERIODICO OFICIAL DEL ESTADO No. 2756 SEGUNDA SECCIÓN DE FECHA 12 DE OCTUBRE DEL 2026.
 
-Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
+**TRANSITORIOS**
 
-P.O. 15 DE MAYO DE 2026.
+Primero.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 227 POR EL QUE SE “ADICIONA LA FRACCIÓN III BIS AL ARTÍCULO 169 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE”.]*
+Segundo.- Se derogan todas las disposiciones legales y reglamentarias en lo que se opongan al contenido del presente decreto.
 
-**Transitorio PRIMERO.**
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, al primer día del mes de octubre del año dos mil veintiséis.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+C. Verónica Margarita Roca Méndez, Diputada Presidenta. Rúbrica.- C. Ana María López Hernández, Diputada Secretaria. Rúbrica.- C. Aldo Román Contreras Uc, Diputado Secretario.- Rúbrica.- - - - - - -
 
-**Transitorio SEGUNDO.**
+DECRETO 300, QUE REFORMÓ EL ARTÍCULO 339 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXV LEGISLATURA, PUBLICADO EN EL PERIODICO OFICIAL DEL ESTADO No. 2758 TERCERA SECCIÓN DE FECHA 14 DE OCTUBRE DEL 2026.
 
-Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, continuarán su trámite de conformidad con las disposiciones vigentes en el momento de la comisión de los hechos que les dieron origen.
+**TRANSITORIOS**
 
-**Transitorio TERCERO.**
+Primero.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-Se derogan todas las disposiciones legales y reglamentarias en lo que se opongan al contenido del presente decreto.
+Segundo.- Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, continuarán su trámite de conformidad con las disposiciones vigentes en el momento de la comisión de los hechos que les dieron origen.
 
-P.O. 8 DE JUNIO DE 2026.
+Tercero.- Se derogan todas las disposiciones legales y reglamentarias en lo que se opongan al contenido del presente decreto.
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 238 POR EL QUE "SE REFORMAN EL PÁRRAFO PRIMERO, LAS FRACCIONES II, IV Y VII DEL ARTÍCULO 224 QUINQUIES DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE".]*
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los seis días del mes de octubre del año dos mil veintiséis.
 
-**Transitorio PRIMERO.**
-
-El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
-
-**Transitorio SEGUNDO.**
-
-Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, continuarán su trámite de conformidad con las disposiciones vigentes en el momento de la comisión de los hechos que les dieron origen.
-
-**Transitorio TERCERO.**
-
-Se derogan las disposiciones legales y reglamentarias de igual o menor jerarquía en lo que se opongan al contenido del presente decreto.
-
-P.O. 10 DE JUNIO DE 2026.
-
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 245 POR EL QUE “SE REFORMAN LOS PÁRRAFOS PRIMERO Y CUARTO, LA FRACCIÓN VIII DEL ARTÍCULO 175 BIS; EL PÁRRAFO SEGUNDO DEL ARTÍCULO 255; LAS FRACCIONES I Y II DEL ARTÍCULO 260 Y, SE ADICIONAN LAS FRACCIONES IX Y X AL ARTÍCULO 175 BIS, TODOS DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE”.]*
-
-**Transitorio PRIMERO.**
-
-El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
-
-**Transitorio SEGUNDO.**
-
-Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto se sustanciarán de acuerdo con las disposiciones vigentes en el momento de la comisión del ilícito que corresponda.
-
-**Transitorio TERCERO.**
-
-Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
-
-P.O. 20 DE JULIO DE 2026.
-
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 258 POR EL QUE “SE REFORMAN LOS ARTÍCULOS 196, 197, 198, 199, 200 Y 201 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE”.]*
-
-**Transitorio PRIMERO.**
-
-El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
-
-**Transitorio SEGUNDO.**
-
-Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, continuarán su trámite de conformidad con las disposiciones vigentes en el momento de la comisión de los hechos que les dieron origen.
-
-**Transitorio TERCERO.**
-
-Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía en lo que se opongan al contenido del presente decreto.
-
-P.O. 29 DE JULIO DE 2026.
-
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 261 POR EL QUE "SE REFORMAN LOS ARTÍCULOS 40, PÁRRAFO SEGUNDO; 46, PÁRRAFO SEGUNDO; 61 PÁRRAFO SEGUNDO; 283, PÁRRAFO SEGUNDO; 301, PÁRRAFO SEGUNDO; SE ADICIONAN UN PÁRRAFO TERCERO RECORRIÉNDOSE LOS SUBSECUENTES AL ARTÍCULO 46; UN PÁRRAFO TERCERO AL ARTÍCULO 61 Y SE DEROGAN LOS ARTÍCULOS 62 Y 63, TODOS DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE".]*
-
-**Transitorio PRIMERO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
-
-**Transitorio SEGUNDO.**
-
-Todos los recursos económicos que hubieren sido recibidos por la UNDECAR, con anterioridad a la entrada en vigor del presente Decreto; podrán ser destinados a programas, acciones, proyectos y servicios en materias de salud, educación, bienestar, atención a víctimas, defensoría pública, asistencia jurídica gratuita e impartición de justicia, así como a políticas públicas de desarrollo social, combate a la corrupción, protección de derechos humanos y para prevenir y erradicar las violencias contra la mujer. Además, podrán utilizarse para la mejora de los entornos de atención ciudadana, para ampliar y mejorar la prestación de servicios públicos en beneficio de las y los habitantes del Estado, sin que la fecha de su recepción constituya limitación alguna.
-
-**Transitorio TERCERO.**
-
-El Ejecutivo del Estado contará con un plazo de ciento ochenta días naturales para expedir el Reglamento de la Ley, posterior a la entrada en vigor del presente Decreto. Por su parte, el Ejecutivo del Estado, a través de la Secretaría de Administración, Finanzas y Planeación, deberá emitir en el mismo plazo los lineamientos a los que hace referencia esta Ley.
-
-**Transitorio CUARTO.**
-
-Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente Decreto.
-
-P.O. 12 DE OCTUBRE DE 2026.
-
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 290 POR EL QUE "SE ADICIONA EL ARTÍCULO 149 BIS AL CÓDIGO PENAL DEL ESTADO DE CAMPECHE".]*
-
-**Transitorio Primero.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
-
-**Transitorio Segundo.**
-
-Se derogan todas las disposiciones legales y reglamentarias en lo que se opongan al contenido del presente decreto.
-
-P.O. 14 DE OCTUBRE DE 2026.
-
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 300 POR EL QUE "SE REFORMA EL ARTÍCULO 339 DEL CÓDIGO PENAL DEL ESTADO DE CAMPECHE".]*
-
-**Transitorio Primero.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
-
-**Transitorio Segundo.**
-
-Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto, continuarán su trámite de conformidad con las disposiciones vigentes en el momento de la comisión de los hechos que les dieron origen.
-
-**Transitorio Tercero.**
-
-Se derogan todas las disposiciones legales y reglamentarias en lo que se opongan al contenido del presente decreto.
+C. Verónica Margarita Roca Méndez, Diputada Presidenta. Rúbrica.- C. Abigaíl Gutiérrez Morales, Diputada Secretaria. Rúbrica.- C. Aldo Román Contreras Uc, Diputado Secretario.- Rúbrica.- - - - - - -

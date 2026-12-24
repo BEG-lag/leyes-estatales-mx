@@ -7,11 +7,11 @@ jurisdiction: Chiapas
 published: '2020-10-28'
 last_reform: '2026-02-05'
 articles: 164
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=144707&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
+source: https://www.congresochiapas.gob.mx/new/Info-Parlamentaria/LEY_0055.pdf?v=OQ==
+publisher: H. Congreso del Estado de Chiapas
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Ley de Movilidad y Transporte del Estado de Chiapas
@@ -62,7 +62,7 @@ III. Banqueta: Al área pavimentada a cada lado de una calle, generalmente más 
 
 IV. Central de transferencia modal: A las instalaciones autorizadas por la Secretaría para concentrar unidades del servicio público de transporte que permitan a los usuarios la conectividad de diversas rutas o modos de transporte.
 
-*REFORMADA, P.O. 5 DE FEBRERO DE 2026*
+*REFORMA MEDIANTE P.O. NÚM. 090 DE FECHA 05 DE FEBRERO DE 2026*
 
 V. Certificado de Aptitud: Al documento expedido por la Secretaría, mediante el cual se autoriza a los conductores operar vehículos del servicio de transporte del Estado de Chiapas en sus distintas modalidades.
 
@@ -78,17 +78,19 @@ X. Concesionario: A la persona que es titular de una concesión.
 
 XI. Conductor: A la persona que lleva el dominio del movimiento de un vehículo.
 
-*REFORMADA, P.O. 18 DE JUNIO DE 2025*
+*REFORMA MEDIANTE P.O. NÚM. 045 DE FECHA 18 DE JUNIO DE 2025*
 
 XII. Constancia de Autorización de Plataforma Tecnológica y/o Informática: Al documento expedido por la Secretaría mediante el cual autoriza a personas morales para promover, administrar u operar plataformas tecnológicas que brinden el servicio público de transporte con unidades concesionadas o con permiso.
 
-*ADICIONADA, P.O. 18 DE JUNIO DE 2025*
+(ADICIÓN MEDIANTE P.O. NÚM. 045 DE FECHA 18 DE JUNIO DE 2025)
 
 XII. Bis. Constancia de Registro: Documento expedido por la Secretaría, previo pago de derechos correspondientes, por medio del cual se hace constar el registro de las personas morales que operan, administran y/o utilizan aplicaciones o plataformas informáticas para el control, programación y/o geolocalización en dispositivos fijos o móviles, para la prestación del Servicio de transporte de pasajeros privado especializado con chofer.
 
 Para los efectos del pago antes referido, se estará a lo establecido en Ley de Derechos del Estado de Chiapas.
 
-*REFORMADA, P.O. 5 DE FEBRERO DE 2026*
+(ADICIÓN MEDIANTE P.O. NÚM. 045 DE FECHA 18 DE JUNIO DE 2025)
+
+*REFORMA MEDIANTE P.O. NÚM. 090 DE FECHA 05 DE FEBRERO DE 2026*
 
 XII. Ter. Constancia de Registro Vehicular: Al engomado expedido por la Secretaría, previo pago de derechos correspondientes, otorgado a las personas físicas que operan, administran y/o utilizan aplicaciones o plataformas informáticas para el control, programación y/o geolocalización en dispositivos fijos o móviles, para la prestación del Servicio de transporte de pasajeros privado especializado con chofer, en el que consta el registro de cada vehículo para la prestación del servicio, previo cumplimiento de los requisitos y características que emita la Secretaría.
 
@@ -106,13 +108,15 @@ XVIII. Intermunicipal: A la vinculación operacional, administrativa, gubernamen
 
 XIX. Itinerario: Al recorrido o trayecto autorizado por la Secretaría que realizan las unidades de transporte público.
 
-*REFORMADA, P.O. 18 DE JUNIO DE 2025*
+*REFORMA MEDIANTE P.O. NÚM. 045 DE FECHA 18 DE JUNIO DE 2025*
 
-XX. Jerarquía de movilidad: A la prioridad que se otorga para la utilización del espacio vial, de acuerdo al siguiente orden: 1) Personas con discapacidad o movilidad reducida; 2) Peatones; 3) Ciclistas y usuarios de otros medios no motorizados; 4) Usuarios del servicio público de transporte; 5) Prestadores del servicio público de transporte de pasajeros; 6) Prestadores del servicio público de transporte de bienes y mercancías; 7) Conductores y usuarios del servicio privado particular de transporte; 8) Conductores y operadores (sic) Servicio de transporte de pasajeros privado especializado con chofer.
+XX. Jerarquía de movilidad: A la prioridad que se otorga para la utilización del espacio vial, de acuerdo al siguiente orden: 1) Personas con discapacidad o movilidad reducida;
+
+2\) Peatones; 3) Ciclistas y usuarios de otros medios no motorizados; 4) Usuarios del servicio público de transporte; 5) Prestadores del servicio público de transporte de pasajeros; 6) Prestadores del servicio público de transporte de bienes y mercancías; 7) Conductores y usuarios del servicio privado particular de transporte; 8) Conductores y operadores del Servicio de transporte de pasajeros privado especializado con chofer.
 
 XXI. Ley: A la Ley de Movilidad y Transporte del Estado de Chiapas.
 
-XXII. Movilidad: Al derecho de toda persona y de la colectividad, a disponer de un sistema integral de movilidad que se ajuste (sic) la jerarquía y principios establecidos en esta ley que, en condiciones de igualdad y sostenibilidad, permita el efectivo desplazamiento de todas las personas y bienes para la satisfacción de sus necesidades, ejercicio de sus derechos y pleno desarrollo, mediante los diferentes modos de transporte de calidad, aceptables, suficientes y accesibles.
+XXII. Movilidad: Al derecho de toda persona y de la colectividad, a disponer de un sistema integral de movilidad que se ajuste la jerarquía y principios establecidos en esta ley que, en condiciones de igualdad y sostenibilidad, permita el efectivo desplazamiento de todas las personas y bienes para la satisfacción de sus necesidades, ejercicio de sus derechos y pleno desarrollo, mediante los diferentes modos de transporte de calidad, aceptables, suficientes y accesibles.
 
 XXIII. Movilidad reducida: Al desplazamiento de una persona limitada de forma temporal o permanente, ya sea por edad, embarazo, discapacidad o cualquier otra situación por la que requiere atención adecuada y la adaptación del servicio público de transporte y de la infraestructura a sus necesidades particulares.
 
@@ -156,7 +160,7 @@ XL. Servicio particular de transporte: A la actividad que tiene por objeto satis
 
 XLI. Servicio privado de transporte: A la actividad que se lleva a cabo como complemento necesario o adecuado para el eficaz cumplimiento de las actividades esenciales que realizan empresas o establecimientos.
 
-*ADICIONADA, P.O. 18 DE JUNIO DE 2025*
+(ADICIÓN MEDIANTE P.O. NÚM. 045 DE FECHA 18 DE JUNIO DE 2025)
 
 XLI. Bis. Servicio de transporte de pasajeros privado especializado con chofer: A la actividad que se presta con base en tecnologías que permiten conectar a usuarios que demandan servicio de transporte con conductores privados que ofrecen dicho servicio mediante el uso de las aplicaciones o plataformas tecnológicas y/o informáticas. Este concepto incluye asimismo el servicio de entregas a domicilio y de transporte privado de mercaderías.
 
@@ -210,7 +214,7 @@ Todas las personas que transiten por las vías públicas o hagan uso del transpo
 
 ###### Artículo 7.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2025*
+*REFORMA PUBLICADA MEDIANTE P. O. NÚMERO 012 DE FECHA 22 DE ENERO DE 2025*
 
 Todas las personas acataran los ordenamientos de tránsito, el señalamiento vial y las indicaciones que haga la Policía Vial Preventiva estatal y municipal.
 
@@ -242,7 +246,7 @@ VIII. Igualdad: Condición para que la población ejerza su derecho a la movilid
 
 IX. Innovación tecnológica: Uso de sistemas tecnológicos que permitan un desarrollo eficiente de la movilidad, generando eficacia y seguridad en los sistemas y modalidades de transporte y en el desplazamiento de personas, bienes y mercancías.
 
-*REFORMADA, P.O. 18 DE JUNIO DE 2025*
+*REFORMA MEDIANTE P.O. NÚM. 045 DE FECHA 18 DE JUNIO DE 2025*
 
 X. Jerarquización de Movilidad: A la prioridad que se otorga para la utilización del espacio vial, de acuerdo al siguiente orden: 1) Personas con discapacidad o movilidad reducida; 2) Peatones; 3) Ciclistas y usuarios de otros medios no motorizados; 4) Usuarios del servicio público de transporte; 5) Prestadores del servicio público de transporte de pasajeros; 6) Prestadores del servicio público de transporte de bienes y mercancías; 7) Conductores y usuarios del servicio privado particular de transporte; 8) Conductores y operadores del Servicio de transporte de pasajeros privado especializado con chofer.
 
@@ -312,9 +316,7 @@ XX. Expedir concesiones o permisos por conducto de su titular de conformidad con
 
 XXI. Expedir constancias mediante las cuales autoriza a una persona moral para promover, administrar u operar plataformas tecnológicas que brinden el servicio público de transporte de pasajeros con unidades concesionadas de conformidad con la Ley, el Reglamento y demás disposiciones aplicables.
 
-*ADICIONADA, P.O. 5 DE FEBRERO DE 2026*
-
-XXI Bis. Expedir las constancias de conformidad con la Ley, el Reglamento y demás disposiciones aplicables, para el Servicio de transporte de pasajeros privado especializado con chofer.
+(ADICIÓN MEDIANTE P.O. NÚM. 090 DE FECHA 05 DE FEBRERO DE 2026) XXI Bis. Expedir las constancias de conformidad con la Ley, el Reglamento y demás disposiciones aplicables, para el Servicio de transporte de pasajeros privado especializado con chofer.
 
 XXII. Expedir permisos temporales en los términos y condiciones que señala esta Ley y el Reglamento.
 
@@ -330,7 +332,7 @@ XXVII. Suscribir los acuerdos administrativos que autoriza esta Ley, el Reglamen
 
 XXVIII. Vigilar el cumplimiento de la Ley, el Reglamento, Normas Técnicas y demás normatividad aplicable en la materia.
 
-XXIX. Solicitar al (sic) auxilio de la fuerza pública, estatal y municipal, para el ejercicio de las facultades establecidas en el presente artículo, así como para garantizar el orden y la seguridad de las personas y sus bienes.
+XXIX. Solicitar al auxilio de la fuerza pública, estatal y municipal, para el ejercicio de las facultades establecidas en el presente artículo, así como para garantizar el orden y la seguridad de las personas y sus bienes.
 
 #### Capítulo II · Del Comité Consultivo en Materia de Transporte Público
 
@@ -408,7 +410,7 @@ V. Prestadores del servicio público de transporte de pasajeros.
 
 VI. Prestadores del servicio público de transporte de bienes y mercancías.
 
-*REFORMADA, P.O. 18 DE JUNIO DE 2025*
+*REFORMA MEDIANTE P.O. NÚM. 045 DE FECHA 18 DE JUNIO DE 2025*
 
 VII. Conductores del servicio privado, particular de transporte y servicio de transporte de pasajeros privado especializado con chofer.
 
@@ -458,7 +460,7 @@ Considerando la perspectiva de género, las autoridades estatales y municipales 
 
 ###### Artículo 19.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE ENERO DE 2025*
+*REFORMA PUBLICADA MEDIANTE P. O. NÚMERO 012 DE FECHA 22 DE ENERO DE 2025*
 
 Los peatones gozarán de preferencia de paso en las intersecciones y en las zonas que tengan señalamientos al respecto. La autoridad vial tendrá el control de los señalamientos y cuidará de la seguridad de los peatones.
 
@@ -466,7 +468,7 @@ Los peatones tienen el deber de cuidar su integridad física y la de sus acompa�
 
 Los escolares tendrán derecho de paso preferencial en las intersecciones y zonas señaladas para esos fines. Tendrán prioridad para el ascenso y descenso de los vehículos destinados a su transportación, sin que se obstruya el tránsito vial.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2025*
+*REFORMA PUBLICADA MEDIANTE P. O. NÚMERO 012 DE FECHA 22 DE ENERO DE 2025*
 
 La autoridad vial deberá proteger mediante dispositivos, señalamientos e indicaciones adecuadas el tránsito de los escolares en los lugares y horarios establecidos.
 
@@ -478,7 +480,7 @@ En el caso de la infraestructura vial ciclista deberán garantizar que éstas se
 
 ###### Artículo 21.
 
-Los ciclistas o grupos de ciclistas que transiten juntos tendrán además de las establecidas (sic) en la Ley de la materia, los derechos siguientes:
+Los ciclistas o grupos de ciclistas que transiten juntos tendrán además de las establecidas en la Ley de la materia, los derechos siguientes:
 
 I. Disfrutar de una movilidad segura y preferencial en relación con el transporte motorizado con las salvedades que establece la Ley.
 
@@ -498,7 +500,7 @@ VIII. Gozar de preferencia de paso con relación al transporte motorizado.
 
 IX. Circular por las vialidades del Estado a excepción de los carriles de alta velocidad y vialidades que estén expresamente prohibidas mediante señalización.
 
-*REFORMADA, P.O. 22 DE ENERO DE 2025*
+*REFORMA PUBLICADA MEDIANTE P. O. NÚMERO 012 DE FECHA 22 DE ENERO DE 2025*
 
 X. Contar con apoyo vial de las autoridades competentes en materia de seguridad y vialidad.
 
@@ -506,7 +508,7 @@ X. Contar con apoyo vial de las autoridades competentes en materia de seguridad 
 
 Son obligaciones de los ciclistas, además de las establecidas en la Ley de la materia las siguientes:
 
-*REFORMADA, P.O. 22 DE ENERO DE 2025*
+*REFORMA PUBLICADA MEDIANTE P. O. NÚMERO 012 DE FECHA 22 DE ENERO DE 2025*
 
 I. Respetar las disposiciones legales y reglamentarias, el señalamiento vial y las indicaciones que haga la Policía Vial Preventiva estatal y municipal.
 
@@ -528,7 +530,7 @@ La red de infraestructura vial ciclista deberá contar con señalética que iden
 
 ###### Artículo 24.
 
-Los usuarios del servicio de público (sic) transporte tienen derecho a:
+Los usuarios del servicio de público transporte tienen derecho a:
 
 I. Recibir un servicio de calidad, en forma permanente, regular, continua, uniforme e ininterrumpida y en las mejores condiciones de accesibilidad, higiene, seguridad, comodidad y eficiencia.
 
@@ -618,13 +620,9 @@ II. Ocupar un carril para su desplazamiento, evitando interferir entre vehículo
 
 III. Contar y portar licencia de motociclista vigente, tarjeta de circulación, póliza o constancia de seguro que garantice por lo menos daños a terceros, placa y holograma. La placa deberá colocarse en el lugar que el fabricante designó para ese efecto. En el caso de que el holograma no se pudiera colocar a la vista, deberán portarlo mientras circulan.
 
-*ADICIONADO, P.O. 22 DE ENERO DE 2025*
+(SE ADICIONA MEDIANTE P. O. NÚMERO 012 DE FECHA 22 DE ENERO DE 2025) La persona conductora deberá portar el casco de seguridad debidamente colocado y abrochado, además deberá cumplir con las especificaciones de protección que establezcan las Normas Oficiales Mexicanas y demás normatividad aplicable, debiendo llevar una estampa con el número de placa correspondiente; asimismo, el número de placa deberá portarse en un lugar claramente visible tanto en la parte frontal como en la parte posterior del chaleco mencionado en la fracción V de este artículo.
 
-La persona conductora deberá portar el casco de seguridad debidamente colocado y abrochado, además deberá cumplir con las especificaciones de protección que establezcan las Normas Oficiales Mexicanas y demás normatividad aplicable, debiendo llevar una estampa con el número de placa correspondiente; asimismo, el número de placa deberá portarse en un lugar claramente visible tanto en la parte frontal como en la parte posterior del chaleco mencionado en la fracción V de este artículo.
-
-*ADICIONADO, P.O. 22 DE ENERO DE 2025*
-
-Los requisitos relativos al chaleco y al casco de seguridad, debidamente identificados, serán igualmente exigibles al pasajero que acompañe al conductor.
+(SE ADICIONA MEDIANTE P. O. NÚMERO 012 DE FECHA 22 DE ENERO DE 2025) Los requisitos relativos al chaleco y al casco de seguridad, debidamente identificados, serán igualmente exigibles al pasajero que acompañe al conductor.
 
 IV. Conducir todo el tiempo con los medios necesarios para su protección y la de los pasajeros.
 
@@ -886,7 +884,7 @@ X. Preservar y garantizar la seguridad de los usuarios.
 
 XI. En su caso, circular en los carriles confinados para el transporte público de pasajeros.
 
-*REFORMADA, P.O. 22 DE ENERO DE 2025*
+*REFORMA PUBLICADA MEDIANTE P. O. NÚMERO 012 DE FECHA 22 DE ENERO DE 2025*
 
 XII. Respetar las señales y los límites de velocidad establecidas por las autoridades en materia vial.
 
@@ -1076,9 +1074,7 @@ Cada unidad contará con seguro de viajero y daños a terceros y será operado e
 
 Todas las unidades tendrán una imagen uniforme de acuerdo con la identidad institucional de servicio público de transporte que determine la Secretaría. Contarán con capota rígida y número económico visible.
 
-Por seguridad de los usuarios no podrán exceder la velocidad de treinta kilómetros por hora y deberán contar con los medios de protección y sujeción que determine la Secretaría para el operador y los usuarios, así como contar con llanta de repuesto y cintas reflectoras.
-
-El servicio de ecotaxi se prestará exclusivamente en el horario comprendido de seis a dieciocho horas, circulando únicamente en zonas autorizadas por la Secretaría, respetando el sentido de la circulación, sin incorporarse a carreteras federales o estatales y, en su caso, ni a vialidades primarias y libramientos.
+Por seguridad de los usuarios no podrán exceder la velocidad de treinta kilómetros por hora y deberán contar con los medios de protección y sujeción que determine la Secretaría para el operador y los usuarios, así como contar con llanta de repuesto y cintas reflectoras. El servicio de ecotaxi se prestará exclusivamente en el horario comprendido de seis a dieciocho horas, circulando únicamente en zonas autorizadas por la Secretaría, respetando el sentido de la circulación, sin incorporarse a carreteras federales o estatales y, en su caso, ni a vialidades primarias y libramientos.
 
 Los usuarios podrán llevar equipaje de mano que no exceda de diez kilogramos.
 
@@ -1222,7 +1218,7 @@ I. Transporte particular.
 
 II. Transporte privado.
 
-*ADICIONADA, P.O. 18 DE JUNIO DE 2025*
+(ADICIÓN MEDIANTE P.O. NÚM. 045 DE FECHA 18 DE JUNIO DE 2025)
 
 III. Transporte de pasajeros privado especializado con chofer.
 
@@ -1230,13 +1226,13 @@ III. Transporte de pasajeros privado especializado con chofer.
 
 Se considera transporte particular el que tiene por objeto satisfacer las necesidades de movilidad de carácter personal del titular del vehículo.
 
-*REFORMADO, P.O. 18 DE JUNIO DE 2025*
+*REFORMA MEDIANTE P.O. NÚM. 045 DE FECHA 18 DE JUNIO DE 2025*
 
 En ningún caso el particular podrá utilizar su vehículo, por sí o a través de otra persona, para prestar un servicio mediante contraprestación monetaria y/o para el uso de las aplicaciones o plataformas tecnológicas y/o informáticas, sin cumplir con las disposiciones normativas contenidas en la presente ley.
 
 ###### Artículo 104.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2025*
+*REFORMA PUBLICADA MEDIANTE P. O. NÚMERO 012 DE FECHA 22 DE ENERO DE 2025*
 
 El transporte particular no está sujeto a autorización administrativa de la Secretaría, y sólo le serán aplicables las normas que regulen la utilización de infraestructura, las disposiciones de vialidad, las de preservación del medio ambiente, las de salud que establezcan las leyes y dicten las autoridades competentes, las de protección civil y demás normatividad aplicable.
 
@@ -1252,9 +1248,9 @@ II. Para trasladar mercancías o personas de los establecimientos.
 
 Queda prohibido exigir un pago por la prestación de este servicio de transporte.
 
-###### Artículo 105 Bis.
+(ADICIÓN MEDIANTE P.O. NÚM. 045 DE FECHA 18 DE JUNIO DE 2025)
 
-*ADICIONADO, P.O. 18 DE JUNIO DE 2025*
+###### Artículo 105 Bis.
 
 Se considera Transporte de pasajeros privado especializado con chofer, al servicio que conecta a usuarios que demandan servicio de transporte con conductores privados que ofrecen dicho servicio mediante el uso de las aplicaciones o plataformas tecnológicas y/o informáticas. Este concepto incluye asimismo el servicio de entregas a domicilio y de transporte privado de mercaderías.
 
@@ -1262,7 +1258,7 @@ El pago por la prestación de este servicio de transporte queda sujeto en los t�
 
 ###### Artículo 106.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE JUNIO DE 2025*
+*REFORMA MEDIANTE P.O. NÚM. 045 DE FECHA 18 DE JUNIO DE 2025*
 
 Las instituciones, empresas o establecimientos que ofrezcan el servicio privado de transporte y el servicio de transporte de pasajeros privado especializado con chofer, deberán cumplir las siguientes condiciones:
 
@@ -1270,23 +1266,23 @@ I. Transporte de personas. Podrán trasladar a trabajadores, educandos o persona
 
 II. Transporte de mercancías. Podrán trasladar productos para su almacenamiento, entrega, venta, compra, alquiler, reparación o transformación.
 
-*REFORMADA, P.O. 18 DE JUNIO DE 2025*
+*REFORMA MEDIANTE P.O. NÚM. 045 DE FECHA 18 DE JUNIO DE 2025*
 
 III. Los vehículos podrán ser propiedad de las instituciones, empresas o establecimientos y estar matriculados a nombre de los mismos y/o de personas físicas. En su caso, los vehículos podrán ser arrendados.
 
-*REFORMADA, P.O. 18 DE JUNIO DE 2025*
+*REFORMA MEDIANTE P.O. NÚM. 045 DE FECHA 18 DE JUNIO DE 2025*
 
 IV. Los vehículos serán conducidos por el personal de la institución, empresa o establecimiento y/o personas físicas en su carácter de socios, debidamente acreditados.
 
 ###### Artículo 107.
 
-*REFORMADO, P.O. 18 DE JUNIO DE 2025*
+*REFORMA MEDIANTE P.O. NÚM. 045 DE FECHA 18 DE JUNIO DE 2025*
 
 La institución, empresa o establecimiento que no cumpla las condiciones establecidas en el presente capítulo, será sancionada conforme al régimen jurídico del servicio público y privado de transporte; así como del servicio de transporte de pasajeros privado especializado con chofer, según sea el caso.
 
 ###### Artículo 108.
 
-*REFORMADO, P.O. 18 DE JUNIO DE 2025*
+*REFORMA MEDIANTE P.O. NÚM. 045 DE FECHA 18 DE JUNIO DE 2025*
 
 Para que las instituciones, empresas o establecimientos puedan operar el servicio privado y de Transporte de pasajeros privado especializado con chofer, deberán registrar previamente al inicio de sus operaciones ante la Secretaría los vehículos con los que se preste el Servicio, así como los socios acreditados por ellos.
 
@@ -1338,11 +1334,13 @@ VI. Informar oportunamente a la autoridad competente sobre cualquier irregularid
 
 VII. Realizar los cobros por la prestación del servicio público de transporte contratado a través de plataformas tecnológicas o efectivo.
 
-VIII. (DEROGADA, P.O. 5 DE FEBRERO DE 2026)
+(SE DEROGA MEDIANTE P.O. NÚM. 090 DE FECHA 05 DE FEBRERO DE 2026)
+
+VIII. Se Deroga.
 
 IX. Abstenerse de hacer sitio y ofrecer el servicio en la vía pública, a fin de no competir con los taxis. El incumplimiento a esta disposición será causal de revocación de la autorización otorgada a la persona moral.
 
-X. Establecer tarifas preferenciales para estudiantes, personas con discapacidad o personas de la tercera edad, siempre y cuando los usuarios tengan acreditado (sic) su condición preferencial en la plataforma correspondiente. El incumplimiento a esta disposición será causal de revocación de la autorización otorgada a la persona moral.
+X. Establecer tarifas preferenciales para estudiantes, personas con discapacidad o personas de la tercera edad, siempre y cuando los usuarios tengan acreditado su condición preferencial en la plataforma correspondiente. El incumplimiento a esta disposición será causal de revocación de la autorización otorgada a la persona moral.
 
 ###### Artículo 115.
 
@@ -1360,7 +1358,7 @@ IV. Apoyar y brindar todas las facilidades durante la prestación del servicio a
 
 Los vehículos a través de los cuales se prestará el servicio público de transporte de pasajeros contratado a través de plataformas tecnológicas no deberán exceder una antigüedad de cinco años y deberán contar con seguro de cobertura amplia.
 
-*REFORMADO, P.O. 22 DE ENERO DE 2025*
+*REFORMA PUBLICADA MEDIANTE P. O. NÚMERO 012 DE FECHA 22 DE ENERO DE 2025*
 
 Deberán cumplir con la capacidad que determinen la Ley y el Reglamento y estar equipados con cinturones de seguridad en condiciones de uso óptimo para todos los pasajeros, bolsas de aire delanteras, aire acondicionado y equipo de sonido, independientemente de los requisitos que para su circulación establezcan los ordenamientos de vialidad correspondientes.
 
@@ -1368,11 +1366,13 @@ Deberán cumplir con la capacidad que determinen la Ley y el Reglamento y estar 
 
 Los servicios de plataformas tecnológicas o sistemas electrónicos que desarrolle el Estado para la mejora y modernización del servicio público de transporte en todas sus modalidades serán regulados de acuerdo a lo establecido en el Reglamento.
 
+(ADICIÓN MEDIANTE P.O. NÚM. 045 DE FECHA 18 DE JUNIO DE 2025)
+
 #### Capítulo II Bis · Del Servicio de transporte de pasajeros privado especializado con chofer
 
-###### Artículo 117 Bis.
+(ADICIÓN MEDIANTE P.O. NÚM. 045 DE FECHA 18 DE JUNIO DE 2025)
 
-*ADICIONADO, P.O. 18 DE JUNIO DE 2025*
+###### Artículo 117 Bis.
 
 Las personas morales que operen, administren y/o utilicen aplicaciones o plataformas informáticas para el control, programación y/o geolocalización en dispositivos fijos o móviles, por medio de los cuales los particulares pueden contratar el Servicio de Transporte de Pasajeros Privado, Especializado con Chofer, están obligados a registrarse ante la Secretaría, en los términos y plazos que ésta determine.
 
@@ -1380,23 +1380,23 @@ Toda empresa y/o sociedad que pretenda obtener su registro ante la Secretaría c
 
 Cualquier empresa que cuyo objeto social sea distinto al señalado en este artículo, no podrá obtener el registro.
 
-###### Artículo 117 Ter.
+(ADICIÓN MEDIANTE P.O. NÚM. 045 DE FECHA 18 DE JUNIO DE 2025)
 
-*ADICIONADO, P.O. 18 DE JUNIO DE 2025*
+###### Artículo 117 Ter.
 
 Las personas morales que presten el Servicio de transporte de pasajeros privado especializado con chofer a través de plataformas tecnológicas tendrán las siguientes obligaciones:
 
-*REFORMADA, P.O. 5 DE FEBRERO DE 2026*
+*REFORMA MEDIANTE P.O. NÚM. 090 DE FECHA 05 DE FEBRERO DE 2026*
 
 I. Realizar el pago de derechos para la expedición de la Constancia de Registro que establece la presente Ley y su Reglamento.
 
 II. Contar con la constancia vigente anual.
 
-*REFORMADA, P.O. 5 DE FEBRERO DE 2026*
+*REFORMA MEDIANTE P.O. NÚM. 090 DE FECHA 05 DE FEBRERO DE 2026*
 
 III. Obtener la Constancia de Registro y constatar que sus socios y/o conductores y/o operadores y/o trabajadores que prestan el servicio de referencia obtengan y porten en forma visible la Constancia de Registro Vehicular vigente expedida por la Secretaría. Para obtener o renovar la Constancia de Registro, las personas morales deberán realizar el procedimiento de conformidad con los términos que especifique esta Ley, su Reglamento y en las disposiciones y/o lineamientos que para el efecto emita la Secretaría.
 
-*REFORMADA, P.O. 5 DE FEBRERO DE 2026*
+*REFORMA MEDIANTE P.O. NÚM. 090 DE FECHA 05 DE FEBRERO DE 2026*
 
 IV. Generar y actualizar permanentemente un padrón de los operadores y vehículos que prestan el Servicio de Transporte en todas sus modalidades, el cual estará a disposición de la Secretaría.
 
@@ -1412,11 +1412,9 @@ El incumplimiento a lo establecido en el Convenio será causal para revocar la c
 
 IX. Prohibición de hacer sitio y ofrecer el servicio en la vía pública, a fin de no competir con el servicio público de transporte en su modalidad de pasajero tipo taxi.
 
-X. Las demás que establezca esta Ley, el Reglamento y demás ordenamientos aplicables.
+X. Las demás que establezca esta Ley, el Reglamento y demás ordenamientos aplicables. (ADICIÓN MEDIANTE P.O. NÚM. 045 DE FECHA 18 DE JUNIO DE 2025)
 
 ###### Artículo 117 Quater.
-
-*ADICIONADO, P.O. 18 DE JUNIO DE 2025*
 
 Los operadores del Servicio de transporte de pasajeros privado especializado con chofer, contratados a través de plataformas tecnológicas y/o informáticas, tienen las siguientes obligaciones:
 
@@ -1428,7 +1426,7 @@ III. Podrá prestar dicho servicio en más de una aplicación o plataforma infor
 
 IV. En ningún caso, la persona moral titular de la Constancia de Registro podrá establecer condiciones de exclusividad para las personas conductoras o vehículos dados de alta en sus plataformas informáticas para el control, programación y/o geolocalización en dispositivos fijos o móviles.
 
-*REFORMADA, P.O. 5 DE FEBRERO DE 2026*
+*REFORMA MEDIANTE P.O. NÚM. 090 DE FECHA 05 DE FEBRERO DE 2026*
 
 V. Realizar una validación vehicular anual; la cuál constará de:
 
@@ -1440,11 +1438,11 @@ c. La consulta del número de identificación vehicular (NIV), actualizada.
 
 d. Póliza de seguro vigente, que especifique el uso para prestar el Servicio de transporte de pasajeros privado especializado con chofer, que indemnice los daños y perjuicios que pudiese ocasionar a los usuarios, peatones, conductores o terceros en su persona o patrimonio, con una cobertura mínima de 2500 veces la Unidad de Medida y Actualización vigente.
 
-*ADICIONADA, P.O. 5 DE FEBRERO DE 2026*
+(ADICIÓN MEDIANTE P.O. NÚM. 090 DE FECHA 05 DE FEBRERO DE 2026)
 
 VI. Contar con el certificado de Aptitud.
 
-*ADICIONADA, P.O. 5 DE FEBRERO DE 2026*
+(ADICIÓN MEDIANTE P.O. NÚM. 090 DE FECHA 05 DE FEBRERO DE 2026)
 
 VII. Contar con la Constancia de Registro Vehicular.
 
@@ -1514,7 +1512,7 @@ VII. Los demás que señale el Reglamento.
 
 ###### Artículo 125.
 
-*REFORMADO, P.O. 18 DE JUNIO DE 2025*
+*REFORMA MEDIANTE P.O. NÚM. 045 DE FECHA 18 DE JUNIO DE 2025*
 
 En la conformación de sistemas integrados de transporte se podrán considerar dentro de la infraestructura vial redes de ciclovías, las cuales contarán con señalética que identifiquen claramente los puntos de cruce, sentido de circulación y demás características necesarias para el adecuado uso y respeto de la misma, otorgando a los ciclistas movilidad segura y preferencial ante el transporte del servicio público, privado, de transporte de pasajeros privado especializado con chofer y el particular, en términos de lo que establece la Ley, el Reglamento y demás ordenamientos aplicables.
 
@@ -1640,7 +1638,7 @@ II. Vigilar el cumplimiento y aplicación de horarios, itinerarios, rutas, zonas
 
 III. Vigilar el cumplimiento de las disposiciones de seguridad, comodidad e higiene de las terminales y de los vehículos destinados a la prestación del servicio público de transporte.
 
-*REFORMADA, P.O. 18 DE JUNIO DE 2025*
+*REFORMA MEDIANTE P.O. NÚM. 045 DE FECHA 18 DE JUNIO DE 2025*
 
 IV. Vigilar que los operadores, durante la prestación del servicio, porten la documentación vigente que acredita la autorización correspondiente: placas, tarjeta de circulación, copia de la factura del vehículo, póliza de seguro, copia de la concesión o permiso, constancia de autorización de ruta o zona, permiso de penetración si se trata de transporte foráneo, certificado vehicular para el servicio de transporte a través de plataformas y/o informáticas, constancia de registro, constancia de registro vehicular para el servicio de transporte de pasajeros privado especializado con chofer, licencia de chofer y certificado de aptitud. La documentación referida deberá ser presentada cuando las autoridades competentes la requieran.
 
@@ -1704,7 +1702,7 @@ La Secretaría, en el ámbito de su competencia, tomará las medidas necesarias 
 
 ###### Artículo 150.
 
-*REFORMADO, P.O. 18 DE JUNIO DE 2025*
+*REFORMA MEDIANTE P.O. NÚM. 045 DE FECHA 18 DE JUNIO DE 2025*
 
 Los conductores del servicio público de transporte, del servicio particular, privado y del servicio de transporte de pasajeros privado especializado con chofer, se abstendrán de usar de manera innecesaria el claxon o bocina, y evitarán la modificación de los silenciadores y la instalación de otros accesorios que produzcan un ruido mayor a los niveles establecidos por el fabricante del vehículo y permitidos por la ley de la materia. Para el cumplimiento de lo establecido se estará sujeto a la presente Ley y el Reglamento.
 
@@ -1736,7 +1734,7 @@ Se cancelará el expediente de solicitud de concesión o permiso al conductor y 
 
 ###### Artículo 156.
 
-*REFORMADO, P.O. 18 DE JUNIO DE 2025*
+*REFORMA MEDIANTE P.O. NÚM. 045 DE FECHA 18 DE JUNIO DE 2025*
 
 Cuando el operador incurra en conducta que implique faltas a la moral y al buen trato que debe dar a los usuarios se le cancelará el Certificado de Aptitud, Certificado Vehicular, la Constancia de Registro y la Constancia de Registro Vehicular, en su caso, y además se le sancionará como dispone el Reglamento.
 
@@ -1762,124 +1760,96 @@ La imposición de sanciones por incumplimiento de las disposiciones contenidas e
 
 ## TRANSITORIOS
 
-**Artículo Primero.**
+Artículo Primero.- La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial.
 
-La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial.
+Artículo Segundo.- Se derogan todas las disposiciones que se opongan a lo dispuesto en el presente Decreto.
 
-**Artículo Segundo.**
+Artículo Tercero.- Se abroga la Ley de Transportes del Estado de Chiapas, publicada mediante Decreto número 293, en el Periódico Oficial número 36, de fecha 24 de junio de 1998.
 
-Se derogan todas las disposiciones que se opongan a lo dispuesto en el presente Decreto.
-
-**Artículo Tercero.**
-
-Se abroga la Ley de Transportes del Estado de Chiapas, publicada mediante Decreto número 293, en el Periódico Oficial número 36, de fecha 24 de junio de 1998.
-
-**Artículo Cuarto.**
-
-Se concede un plazo de 60 días hábiles a partir de la entrada en vigor de la presente Ley, para que quienes hayan presentado solicitud de concesión la ratifiquen ante la Secretaría, satisfaciendo los requisitos establecidos por esta Ley.
+Artículo Cuarto.- Se concede un plazo de 60 días hábiles a partir de la entrada en vigor de la presente Ley, para que quienes hayan presentado solicitud de concesión la ratifiquen ante la Secretaría, satisfaciendo los requisitos establecidos por esta Ley.
 
 Transcurrido este plazo, las solicitudes que no se ratifiquen se tendrán por no presentadas, procediéndose a la cancelación y destrucción de los expedientes conforme a lo establecido en la Ley de la materia.
 
 La Secretaría analizará las solicitudes que hayan sido ratificadas y comunicará el resultado a los interesados en un término de sesenta días hábiles contados a partir de la fecha de ratificación.
 
-**Artículo Quinto.**
+Artículo Quinto.- Los convenios que los transportistas hubieren establecido entre sí o con la participación de fedatarios públicos o con dependencias de la administración pública de los tres órdenes de gobierno, se sujetarán a revisión de la Secretaría, teniendo los interesados un plazo de 60 días hábiles, a partir de la entrada en vigor de la presente Ley, para presentarse y entregar los convenios referidos, a efecto de analizar si su contenido se ajusta al interés público y contribuye a la estabilidad política y social del estado, y en su caso se proceda a su regularización con apego a la presente Ley y su Reglamento.
 
-Los convenios que los transportistas hubieren establecido entre sí o con la participación de fedatarios públicos o con dependencias de la administración pública de los tres órdenes de gobierno, se sujetarán a revisión de la Secretaría, teniendo los interesados un plazo de 60 días hábiles, a partir de la entrada en vigor de la presente Ley, para presentarse y entregar los convenios referidos, a efecto de analizar si su contenido se ajusta al interés público y contribuye a la estabilidad política y social del estado, y en su caso se proceda a su regularización con apego a la presente Ley y su Reglamento.
+Artículo Sexto.- La Secretaría llevará a cabo las acciones necesarias para la instalación del Comité Consultivo en Materia de Transporte Público, en cumplimiento a las disposiciones de la presente Ley. En tanto se instala el nuevo Comité Consultivo en Materia de Transporte Público, el Comité en funciones continuará operando únicamente para el proceso de concesión, con base en las Reglas de Operación que para tales efectos emita la Secretaría.
 
-**Artículo Sexto.**
+Artículo Séptimo.- La Secretaría instrumentará un programa de sustitución de los títulos de concesiones existentes con el objeto de actualizar el registro y el control de las unidades con base en las disposiciones de esta Ley y el Reglamento. Los concesionarios deberán acudir a las oficinas autorizadas de la Secretaría a realizar el trámite.
 
-La Secretaría llevará a cabo las acciones necesarias para la instalación del Comité Consultivo en Materia de Transporte Público, en cumplimiento a las disposiciones de la presente Ley. En tanto se instala el nuevo Comité Consultivo en Materia de Transporte Público, el Comité en funciones continuará operando únicamente para el proceso de concesión, con base en las Reglas de Operación que para tales efectos emita la Secretaría.
-
-**Artículo Séptimo.**
-
-La Secretaría instrumentará un programa de sustitución de los títulos de concesiones existentes con el objeto de actualizar el registro y el control de las unidades con base en las disposiciones de esta Ley y el Reglamento. Los concesionarios deberán acudir a las oficinas autorizadas de la Secretaría a realizar el trámite.
-
-**Artículo Octavo.**
-
-En los municipios en los que a la fecha de publicación de la presente Ley existan vehículos denominados mototaxis prestando el servicio público de pasajeros, la Secretaría con base en el estudio técnico de factibilidad concederá permisos para su circulación exclusivamente a aquellos que se encuentren operando con una antigüedad mínima de tres años y cumplan los requisitos señalados en esta Ley y demás ordenamientos aplicables.
+Artículo Octavo.- En los municipios en los que a la fecha de publicación de la presente Ley existan vehículos denominados mototaxis prestando el servicio público de pasajeros, la Secretaría con base en el estudio técnico de factibilidad concederá permisos para su circulación exclusivamente a aquellos que se encuentren operando con una antigüedad mínima de tres años y cumplan los requisitos señalados en esta Ley y demás ordenamientos aplicables.
 
 Cuando la vida útil del mototaxi concluya, la Secretaría, preservando el derecho del permisionario, podrá sustituir el permiso otorgado por un permiso de ecotaxi. Los permisionarios deberán sujetarse a las disposiciones establecidas para la modalidad especial tipo ecotaxi y las que determinen la Ley, el Reglamento y demás normas aplicables.
 
 No se otorgarán permisos a quienes no cumplan con los supuestos establecidos en el primer párrafo del presente artículo. Queda prohibida la operación de este servicio en las localidades o cabeceras municipales en donde, a la entrada en vigor de esta Ley, no exista.
 
-**Artículo Noveno.**
+Artículo Noveno.- El Secretario deberá someter a consideración y aprobación del Titular del Ejecutivo del Estado, el proyecto del Reglamento de la presente Ley, en un plazo no mayor a noventa días hábiles siguientes a la publicación de la misma.
 
-El Secretario deberá someter a consideración y aprobación del Titular del Ejecutivo del Estado, el proyecto del Reglamento de la presente Ley, en un plazo no mayor a noventa días hábiles siguientes a la publicación de la misma.
-
-**Artículo Décimo.**
-
-El Secretario expedirá una medida de carácter general, en el momento oportuno y cuando las condiciones sociales y económicas del Estado lo permitan, a través de la cual se iniciará la recepción de solicitudes de personas morales interesadas en prestar el servicio público de transporte a través de plataformas tecnológicas, a fin de que obtengan la autorización correspondiente y puedan operar en el territorio (sic) la Entidad.
+Artículo Décimo.- El Secretario expedirá una medida de carácter general, en el momento oportuno y cuando las condiciones sociales y económicas del Estado lo permitan, a través de la cual se iniciará la recepción de solicitudes de personas morales interesadas en prestar el servicio público de transporte a través de plataformas tecnológicas, a fin de que obtengan la autorización correspondiente y puedan operar en el territorio la Entidad.
 
 El Ejecutivo del Estado dispondrá se publique, circule y se le dé el debido cumplimiento.
 
-Dado en el Honorable Congreso del Estado Libre y Soberano de Chiapas, en la Ciudad de Tuxtla Gutiérrez, Chiapas a los 22 días del mes de Octubre del año dos mil veinte.- D. P. C. JOSÉ OCTAVIO GARCÍA MACÍAS.- D. S. C. MAYRA ALICIA MENDOZA ÁLVAREZ.- Rubricas.
+Dado en el Honorable Congreso del Estado Libre y Soberano de Chiapas, en la Ciudad de Tuxtla Gutiérrez, Chiapas a los 22 días del mes de Octubre del año dos mil veinte. D P. C. JOSÉ OCTAVIO GARCÍA MACÍAS. D. S. C. MAYRA ALICIA MENDOZA ÁLVAREZ. Rubricas.
 
-De conformidad con la fracción I del artículo 59 de la Constitución Política Local y para su observancia, promulgo el presente Decreto en la Residencia del Poder Ejecutivo del Estado, en la Ciudad de Tuxtla Gutiérrez, Chiapas; a los 28 días del mes de octubre del año dos mil veinte.- Rutilio Escandón Cadenas, Gobernador del Estado de Chiapas.- Ismael Brito Mazariegos, Secretario General de Gobierno.- Rúbricas.
+De conformidad con la fracción I del artículo 59 de la Constitución Política Local y para su observancia, promulgo el presente Decreto en la Residencia del Poder Ejecutivo del Estado, en la Ciudad de Tuxtla Gutiérrez, Chiapas; a los 28 días del mes de octubre del año dos mil veinte. - Rutilio Escandón Cadenas, Gobernador del Estado de Chiapas. - Ismael Brito Mazariegos, Secretario General de Gobierno. – Rúbricas.
 
-*[N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.]*
+*REFORMA PUBLICADA MEDIANTE P. O. NÚMERO 012 DE FECHA 22 DE ENERO DE 2025*
 
-P.O. 22 DE ENERO DE 2025.
+**TRANSITORIOS**
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NO. 182 DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE MOVILIDAD Y TRANSPORTE DEL ESTADO DE CHIAPAS; POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY QUE ESTABLECE LAS BASES DE OPERACIÓN DE LA SECRETARÍA DE SEGURIDAD DEL PUEBLO DEL ESTADO DE CHIAPAS; POR EL QUE SE REFORMA EL SEGUNDO PÁRRAFO DEL ARTÍCULO 185 DEL CÓDIGO DE LA HACIENDA PÚBLICA PARA EL ESTADO; Y POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE DERECHOS DEL ESTADO DE CHIAPAS”.]*
+Artículo Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial.
 
-**Artículo Primero.**
+Artículo Segundo. Se derogan todas las disposiciones que se opongan a lo dispuesto en el presente Decreto.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial.
+Artículo Tercero. En un plazo no mayor a treinta días hábiles siguientes a la entrada en vigor del presente Decreto, los Titulares de las Secretarías de Movilidad y Transporte, y de Seguridad del Pueblo, deberán someter a consideración y aprobación del Titular del Ejecutivo del Estado las adecuaciones al Reglamento de Tránsito para el Estado de Chiapas, y demás normatividad que resulte aplicable para el debido cumplimiento del presente Decreto.
 
-**Artículo Segundo.**
+Artículo Cuarto. Los ayuntamientos municipales en un plazo no mayor a treinta días hábiles siguientes a la entrada en vigor del presente decreto deberán adecuar sus Reglamentos en materia de Tránsito y Vialidad Municipal, para el debido cumplimiento del presente Decreto.
 
-Se derogan todas las disposiciones que se opongan a lo dispuesto en el presente Decreto.
-
-**Artículo Tercero.**
-
-En un plazo no mayor a treinta días hábiles siguientes a la entrada en vigor del presente Decreto, los Titulares de las Secretarías de Movilidad y Transporte, y de Seguridad del Pueblo, deberán someter a consideración y aprobación del Titular del Ejecutivo del Estado las adecuaciones al Reglamento de Tránsito para el Estado de Chiapas, y demás normatividad que resulte aplicable para el debido cumplimiento del presente Decreto.
-
-**Artículo Cuarto.**
-
-Los ayuntamientos municipales en un plazo no mayor a treinta días hábiles siguientes a la entrada en vigor del presente decreto deberán adecuar sus Reglamentos en materia de Tránsito y Vialidad Municipal, para el debido cumplimiento del presente Decreto.
-
-**Artículo Quinto.**
-
-Para el cumplimiento de lo establecido en el presente Decreto, el Poder Ejecutivo a través de la Secretaría de Finanzas, implementará un “Programa para el Suministro Gratuito de Estampas para Cascos y de Chalecos para las Personas Conductoras de Motocicletas en el Estado de Chiapas.
+Artículo Quinto. Para el cumplimiento de lo establecido en el presente Decreto, el Poder Ejecutivo a través de la Secretaría de Finanzas, implementará un “Programa para el Suministro Gratuito de Estampas para Cascos y de Chalecos para las Personas Conductoras de Motocicletas en el Estado de Chiapas.
 
 Las erogaciones que se generen con motivo de la implementación del programa mencionado en el párrafo anterior, se cubrirán con cargo al presupuesto asignado a la Secretaría de Finanzas, por lo que no se asignarán partidas presupuestales adicionales durante el presente ejercicio fiscal.
 
-P.O. 18 DE JUNIO DE 2025.
+El Ejecutivo del Estado dispondrá se publique, circule y se dé el debido cumplimiento al presente Decreto.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NO. 263 POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE MOVILIDAD Y TRANSPORTE DEL ESTADO DE CHIAPAS”.]*
+Dado en el Salón de Sesiones “Sergio Armando Valls Hernández” del Honorable Congreso del Estado Libre y Soberano de Chiapas, en la Ciudad de Tuxtla Gutiérrez, Chiapas, a los 20 días del mes de enero del año dos mil veinticinco. D.P. C. Luis Ignacio Avendaño Bermúdez. -D. S. C. Marcela Castillo Atristain.-Rúbricas.
 
-**Artículo Primero.**
+De conformidad con la fracción I del artículo 59 de la Constitución Política Local y para su observancia, promulgo el presente Decreto en la Residencia del Poder Ejecutivo del Estado, en la Ciudad de Tuxtla Gutiérrez, Chiapas; a los veintidós días del mes de Enero del año dos mil veinticinco.- Óscar Eduardo Ramírez Aguilar, Gobernador del Estado de Chiapas.- Patricia del Carmen Conde Ruiz, Secretaria General de Gobierno y Mediación.- Rúbricas.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el periódico oficial.
+*REFORMA MEDIANTE P.O. NÚM. 045 DE FECHA 18 DE JUNIO DE 2025*
 
-**Artículo Segundo.**
+**Transitorios**
 
-Se derogan todas las disposiciones de igual o menor jerarquía que se opongan a lo dispuesto en el presente Decreto.
+Artículo Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en el periódico oficial.
 
-**Artículo Tercero.**
+Artículo Segundo. Se derogan todas las disposiciones de igual o menor jerarquía que se opongan a lo dispuesto en el presente Decreto.
 
-La Secretaría de Finanzas deberá en un término de 60 días naturales realizar todas las adecuaciones presupuestales necesarias, así como la creación de los instrumentos jurídicos necesarios para el cumplimiento del presente Decreto.
+Artículo Tercero. La Secretaría de Finanzas deberá en un término de 60 días naturales realizar todas las adecuaciones presupuestales necesarias, así como la creación de los instrumentos jurídicos necesarios para el cumplimiento del presente Decreto.
 
-**Artículo Cuarto.**
+Artículo Cuarto. Las plataformas digitales, personas morales y socios que presten los servicios contenidos en el presente decreto contarán con un plazo de 30 días naturales para ajustarse a las disposiciones contenidas en esta normatividad.
 
-Las plataformas digitales, personas morales y socios que presten los servicios contenidos en el presente decreto contarán con un plazo de 30 días naturales para ajustarse a las disposiciones contenidas en esta normatividad.
+Artículo Quinto. La Secretaría de Movilidad y Transporte deberá realizar las adecuaciones necesarias a su Reglamento en un término de 120 días hábiles contados a partir de la entrada en vigor del presente Decreto.
 
-**Artículo Quinto.**
+El Ejecutivo del Estado dispondrá se publique, circule y se le dé debido cumplimiento al presente Decreto.
 
-La Secretaría de Movilidad y Transporte deberá realizar las adecuaciones necesarias a su Reglamento en un término de 120 días hábiles contados a partir de la entrada en vigor del presente Decreto.
+Dado en el Salón de Sesiones “Sergio Armando Valls Hernández” del Honorable Congreso del Estado Libre y Soberano de Chiapas, en la Ciudad de Tuxtla Gutiérrez, Chiapas a los 04 días del mes de junio del año dos mil Veinticinco. D. P.C. LUIS IGNACIO AVENDAÑO BERMÚDEZ.- D. S.C. MARCELA CASTILLO ATRISTAIN.- Rúbricas.-
 
-P.O. 5 DE FEBRERO DE 2026.
+De conformidad con la fracción I del artículo 59 de la Constitución Política Local y para su observancia, promulgo el presente Decreto en la Residencia del Poder Ejecutivo del Estado, en la Ciudad de Tuxtla Gutiérrez, Chiapas; a los dieciocho días del mes de junio del año dos mil veinticinco. - Óscar Eduardo Ramírez Aguilar, Gobernador del Estado de Chiapas. - Patricia del Carmen Conde Ruiz, secretaria General de Gobierno y Mediación.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO No. 201 POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY DE MOVILIDAD Y TRANSPORTE DEL ESTADO DE CHIAPAS”.]*
+\- Rúbricas.
 
-**Artículo Primero.**
+*REFORMA MEDIANTE P.O. NÚM. 090 DE FECHA 05 DE FEBRERO DE 2026*
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el periódico oficial.
+**Transitorios**
 
-**Artículo Segundo.**
+Artículo Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en el periódico oficial.
 
-Se derogan todas las disposiciones de igual o menor jerarquía que se opongan a lo dispuesto en el presente Decreto.
+Artículo Segundo. Se derogan todas las disposiciones de igual o menor jerarquía que se opongan a lo dispuesto en el presente Decreto.
 
-**Artículo Tercero.**
+Artículo Tercero. Las Dependencias normativas del Poder Ejecutivo de Estado, en el ámbito de sus respectivas competencias, llevaran a cabo de inmediato las acciones que resulten necesarias para el cumplimiento del presente Decreto.
 
-Las Dependencias normativas del Poder Ejecutivo de (sic) Estado, en el ámbito de sus respectivas competencias, llevaran a cabo de inmediato las acciones que resulten necesarias para el cumplimiento del presente Decreto.
+El Ejecutivo del Estado dispondrá se publique, circule y se le dé debido cumplimiento al presente Decreto.
+
+Dado en el Salón de Sesiones “Sergio Armando Valls Hernández” del Honorable Congreso del Estado Libre y Soberano de Chiapas, en la Ciudad de Tuxtla Gutiérrez, Chiapas a los 05 días del mes de febrero del año dos mil veintiséis. D. P.C. ALEJANDRA GÓMEZ MENDOZA.- D. S. C. JOSÉ ÁNGEL DEL VALLE MOLINA.- Rúbricas.-
+
+De conformidad con la fracción I del artículo 59 de la Constitución Política Local y para su observancia, promulgo el presente Decreto en la Residencia del Poder Ejecutivo del Estado, en la Ciudad de Tuxtla Gutiérrez, Chiapas; a los cinco días del mes de febrero del año dos mil veintiséis.- Óscar Eduardo Ramírez Aguilar, Gobernador del Estado de Chiapas.- Dulce María Rodríguez Ovando, Secretaria General de Gobierno y Mediación.- Rúbricas.

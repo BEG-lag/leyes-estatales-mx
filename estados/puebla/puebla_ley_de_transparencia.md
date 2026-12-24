@@ -7,18 +7,18 @@ jurisdiction: Puebla
 published: '2025-07-31'
 last_reform: '2026-06-30'
 articles: 195
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=180951&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
+source: https://ojp.puebla.gob.mx/media/k2/attachments/Ley_de_Transparencia_y_Acceso_a_la_Informaci%C3%B3n_P%C3%BAblica_del_Estado_de_Puebla_28072026.pdf
+publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Ley de Transparencia y Acceso a la Información Pública del Estado de Puebla
 
-### Título PRIMERO · DISPOSICIONES GENERALES
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 
-#### Capítulo I · PRINCIPIOS PRELIMINARES
+#### CAPÍTULO I · PRINCIPIOS PRELIMINARES
 
 ###### Artículo 1.
 
@@ -30,11 +30,11 @@ El presente ordenamiento contempla los principios establecidos en los artículos
 
 Esta Ley tiene por objeto:
 
-*REFORMADA, P.O. 30 DE JUNIO DE 2026*
-
 I. Establecer los principios, bases generales y procedimientos para garantizar el derecho de acceso a la información pública en posesión de cualquier autoridad, agencia, comisión, comité, corporación, ente, dependencia, entidad, institución, órgano, organismo o equivalente de los poderes Ejecutivo, Legislativo y Judicial del Estado y sus Ayuntamientos, órganos constitucionalmente autónomos, fideicomisos y fondos públicos, así como de cualquier persona física o moral que reciba y ejerza recursos públicos o realice actos de autoridad en el Estado de Puebla y sus Ayuntamientos;
 
 II. Distribuir competencias de las autoridades garantes en materia de transparencia y acceso a la información pública, conforme a sus respectivos ámbitos de responsabilidad;
+
+*Fracción reformada el 25/jun/2026.*
 
 III. Establecer las bases mínimas que regirán los procedimientos para garantizar el ejercicio del derecho de acceso a la información pública;
 
@@ -70,15 +70,11 @@ IV. Los Tribunales Administrativos, en su caso;
 
 V. Los Ayuntamientos;
 
-*REFORMADA, P.O. 30 DE JUNIO DE 2026*
+VI. Los Órganos constitucionalmente autónomos;
 
-VI. Los órganos constitucionalmente autónomos;
-
-VII. (DEROGADA, P.O. 30 DE JUNIO DE 2026)
+VII. Se deroga.
 
 VIII. Fideicomisos y fondos públicos, y
-
-*REFORMADA, P.O. 30 DE JUNIO DE 2026*
 
 IX. Cualquier persona física o moral que reciba y ejerza recursos públicos o realice actos de autoridad en el Estado y sus Municipios.
 
@@ -88,8 +84,6 @@ El derecho humano de acceso a la información comprende solicitar, investigar, d
 
 Toda la información generada, obtenida, adquirida, transformada o en posesión de los sujetos obligados, es pública y accesible a cualquier persona, en los términos y condiciones que se establezcan en la presente Ley, y en las disposiciones jurídicas aplicables.
 
-*REFORMADO, P.O. 30 DE JUNIO DE 2026*
-
 La información podrá ser clasificada como reservada temporalmente por razones de interés público o seguridad nacional.
 
 ###### Artículo 5.
@@ -97,6 +91,14 @@ La información podrá ser clasificada como reservada temporalmente por razones 
 El derecho de acceso a la información pública y la clasificación de la información se interpretarán conforme a los principios establecidos en la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado Libre y Soberano de Puebla, en los tratados internacionales de los que el Estado mexicano sea parte, en la Ley General y en la presente Ley.
 
 En la aplicación e interpretación de la presente Ley, deberá prevalecer el principio de máxima publicidad, conforme a lo dispuesto en la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado Libre y Soberano de Puebla, en los tratados internacionales de los que el Estado mexicano sea parte, así como en las resoluciones y sentencias vinculantes que emitan los órganos nacionales e internacionales especializados. En todo momento, se deberá favorecer la protección más amplia de los derechos de las personas.
+
+*Fracción reformada el 25/jun/2026.*
+
+*Fracción derogada el 25/jun/2026.*
+
+*Fracción reformada el 25/jun/2026.*
+
+*Párrafo reformado el 25/jun/2026.*
 
 Para el caso de la interpretación, se podrán considerar los criterios, determinaciones y opiniones de las autoridades garantes y los organismos internacionales en dicha materia.
 
@@ -108,8 +110,6 @@ De manera supletoria y en lo conducente, será aplicable el Código Procedimenta
 
 ###### Artículo 7.
 
-*REFORMADO, P.O. 30 DE JUNIO DE 2026*
-
 El Estado garantizará el efectivo acceso de toda persona a la información en posesión de cualquier autoridad, agencia, comisión, comité, corporación, ente, dependencia, entidad, institución, órgano, organismo o equivalente de los poderes Ejecutivo, Legislativo y Judicial del Estado y sus Ayuntamientos, órganos constitucionalmente autónomos, fideicomisos y fondos públicos, así como de cualquier persona física o moral que reciba y ejerza recursos públicos o realice actos de autoridad en el Estado de Puebla y sus Municipios.
 
 ###### Artículo 8.
@@ -120,13 +120,13 @@ I. Ajustes Razonables: Modificaciones o adaptaciones necesarias y adecuadas que 
 
 II. Archivo: Al conjunto organizado de documentos producidos o recibidos por los sujetos obligados en el ejercicio de sus atribuciones y funciones, con independencia del soporte, espacio o lugar que se resguarde;
 
+*Artículo reformado el 25/jun/2026.*
+
 III. Áreas: Instancias que disponen o pueden disponer de la información pública. En el sector público, serán aquellas que estén previstas en el reglamento interior, el estatuto orgánico respectivo o sus equivalentes de los sujetos obligados;
 
 IV. Autoridad garante federal: Transparencia para el Pueblo, Órgano Administrativo Desconcentrado de la Secretaría Anticorrupción y Buen Gobierno Federal;
 
-*REFORMADA, P.O. 30 DE JUNIO DE 2026*
-
-V. Autoridades garantes: El Órgano Administrativo Desconcentrado: el órgano encargado de la contraloría interna u homólogo del Poder Legislativo; el órgano encargado de la contraloría interna u homólogo del Poder Judicial; y los órganos internos de control o equivalentes de los órganos constitucionalmente autónomos.
+V. Autoridades garantes: El Órgano Administrativo Desconcentrado; el órgano encargado de la contraloría interna u homólogo del Poder Legislativo; el órgano encargado de la contraloría interna u homólogo del Poder Judicial; y los órganos internos de control o equivalentes de los órganos constitucionalmente autónomos.
 
 VI. Comité de Transparencia: Instancia a la que hace referencia el artículo 32 de la presente Ley;
 
@@ -148,13 +148,13 @@ e) Oportunos: Son actualizados periódicamente, conforme se generen;
 
 f) Permanentes: Se conservan en el tiempo, para lo cual, las versiones históricas relevantes para uso público se mantendrán disponibles con identificadores adecuados al efecto;
 
+*Fracción reformada el 25/jun/2026.*
+
 g) Primarios: Provienen de la fuente de origen con el máximo nivel de desagregación posible;
 
 h) Legibles por máquinas: Deberán estar estructurados, total o parcialmente, para ser procesados e interpretados por equipos electrónicos de manera automática;
 
-i) En formatos abiertos: Los datos estarán disponibles con el conjunto de características técnicas y de presentación que corresponden a la estructura lógica usada para almacenar datos en un archivo digital, cuyas especificaciones técnicas están disponibles públicamente, que no suponen una dificultad de acceso y que su aplicación y reproducción no estén condicionadas a contraprestación alguna, y
-
-j) De libre uso: Requieren la cita de la fuente de origen como único requisito para su uso;
+i) En formatos abiertos: Los datos estarán disponibles con el conjunto de características técnicas y de presentación que corresponden a la estructura lógica usada para almacenar datos en un archivo digital, cuyas especificaciones técnicas están disponibles públicamente, que no suponen una dificultad de acceso y que su aplicación y reproducción no estén condicionadas a contraprestación alguna, y j) De libre uso: Requieren la cita de la fuente de origen como único requisito para su uso;
 
 X. Datos Personales: Cualquier información concerniente a una persona identificada o identificable. Se considera que una persona es identificable cuando su identidad pueda determinarse directa o indirectamente a través de cualquier información;
 
@@ -210,8 +210,6 @@ XXXV. Solicitante: Toda persona que requiere a los sujetos obligados informació
 
 XXXVI. Solicitud de Acceso: Solicitud de acceso a la información pública;
 
-*REFORMADA, P.O. 30 DE JUNIO DE 2026*
-
 XXXVII. Sujetos obligados: Cualquier autoridad, agencia, comisión, comité, corporación, ente, dependencia, entidad, institución, órgano, organismo o equivalente de los poderes Ejecutivo, Legislativo y Judicial en el Estado, y sus Ayuntamientos, órganos constitucionalmente autónomos, fideicomisos y fondos públicos, así como cualquier persona física o moral que reciba y ejerza recursos públicos o realice actos de autoridad en los referidos niveles de gobierno;
 
 XXXVIII. Suplencia de la Deficiencia de la Queja: Intervención de la autoridad garante con el fin de subsanar en la resolución respectiva, los errores del recurrente respecto de los motivos de su inconformidad al interponer el recurso de revisión;
@@ -224,7 +222,9 @@ XLI. Unidad de Transparencia: Instancia a la que hace referencia el artículo 28
 
 XLII. Versión Pública: Documento o expediente en el que se otorga acceso a la información pública, previa eliminación u omisión de aquellas partes o secciones que se encuentren clasificadas conforme a la Ley.
 
-#### Capítulo II · DE LOS SUJETOS OBLIGADOS
+*Fracción reformada el 25/jun/2026.*
+
+#### CAPÍTULO II · DE LOS SUJETOS OBLIGADOS
 
 ###### Artículo 9.
 
@@ -292,15 +292,15 @@ Los fideicomisos y fondos públicos que no cuenten con estructura orgánica y, p
 
 ###### Artículo 13.
 
-Los sujetos obligados que generen, obtengan, manejen, archiven o custodien información pública serán responsables de la misma en los términos de esta Ley y de las demás disposiciones jurídicas aplicables.
-
-Toda la información en poder de los sujetos obligados estará a disposición de las personas interesadas en los términos y plazos de esta Ley, salvo aquélla que se considere como información reservada o confidencial.
+Los sujetos obligados que generen, obtengan, manejen, archiven o custodien información pública serán responsables de la misma en los términos de esta Ley y de las demás disposiciones jurídicas aplicables. Toda la información en poder de los sujetos obligados estará a disposición de las personas interesadas en los términos y plazos de esta Ley, salvo aquélla que se considere como información reservada o confidencial.
 
 La persona servidora pública responsable de la pérdida, destrucción, modificación, alteración u ocultamiento de los documentos, archivos, registros o datos en que se contenga información pública será sancionado en los términos de la legislación aplicable.
 
-#### Capítulo III · DE LOS PRINCIPIOS GENERALES
+#### CAPÍTULO III · DE LOS PRINCIPIOS GENERALES
 
-##### Sección PRIMERA · DE LOS PRINCIPIOS GENERALES EN MATERIA DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA
+##### SECCIÓN PRIMERA · DE LOS PRINCIPIOS GENERALES EN MATERIA DE
+
+TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA
 
 ###### Artículo 14.
 
@@ -334,7 +334,7 @@ I. Propiciar las condiciones necesarias para garantizar que este sea accesible a
 
 II. Sustanciarse de manera sencilla, clara y expedita, conforme a las disposiciones establecidas en esta Ley.
 
-##### Sección SEGUNDA · DE LOS PRINCIPIOS RECTORES DE LAS AUTORIDADES GARANTES
+##### SECCIÓN SEGUNDA · DE LOS PRINCIPIOS RECTORES DE LAS AUTORIDADES GARANTES
 
 ###### Artículo 20.
 
@@ -348,9 +348,9 @@ III. Excepcionalidad: Implica que la información podrá ser clasificada como re
 
 IV. Exhaustividad: Significa que la respuesta se refiera expresamente a cada uno de los puntos solicitados, con las limitantes del principio de documentación.
 
-### Título SEGUNDO · RESPONSABLES EN MATERIA DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN
+### TÍTULO SEGUNDO · RESPONSABLES EN MATERIA DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN
 
-#### Capítulo I · DEL SUBSISTEMA DE TRANSPARENCIA
+#### CAPÍTULO I · DEL SUBSISTEMA DE TRANSPARENCIA
 
 ###### Artículo 21.
 
@@ -382,13 +382,13 @@ II. El Poder Legislativo;
 
 III. El Poder Judicial;
 
-*REFORMADA, P.O. 30 DE JUNIO DE 2026*
-
-IV. Cada uno de los órganos constitucionalmente autónomos, y
+IV. Cada uno de los Órganos Constitucionalmente Autónomos, y
 
 V. Los Ayuntamientos, según su representación.
 
 Para efectos de la fracción V del presente artículo, la representación de los Ayuntamientos se hará a través de las Microrregiones establecidas en el Plan Estatal de Desarrollo y demás disposiciones aplicables.
+
+*Fracción reformada el 25/jun/2026*
 
 Las personas integrantes del Comité del Subsistema de Transparencia, podrán ser suplidas en su ausencia por la persona servidora pública que al efecto designen, quienes deberán tener el nivel jerárquico inmediato inferior al de ellas.
 
@@ -402,7 +402,7 @@ El Comité del Subsistema de Transparencia sesionará válidamente con la asiste
 
 El Comité del Subsistema de Transparencia podrá invitar, por la naturaleza de los asuntos a tratar, a las personas, instituciones, representantes de los sujetos obligados y de la sociedad para el desahogo de las reuniones del mismo. En todo caso, los sujetos obligados tendrán la potestad de solicitar ser invitados a estas reuniones.
 
-#### Capítulo II · DE LAS AUTORIDADES GARANTES
+#### CAPÍTULO II · DE LAS AUTORIDADES GARANTES
 
 ###### Artículo 24.
 
@@ -482,7 +482,7 @@ Las autoridades garantes para el ejercicio y desempeño de las atribuciones que 
 
 La persona titular del Órgano Administrativo Desconcentrado, será nombrada por la persona titular del Ejecutivo del Estado.
 
-#### Capítulo III · DE LAS UNIDADES DE TRANSPARENCIA
+#### CAPÍTULO III · DE LAS UNIDADES DE TRANSPARENCIA
 
 ###### Artículo 28.
 
@@ -542,7 +542,7 @@ XXII. Las demás necesarias para el cumplimiento de la presente Ley.
 
 Las Unidades de Transparencia deberán garantizar que las solicitudes se turnen a todas las áreas competentes que cuenten con la información o deban tenerla de acuerdo a sus facultades, competencias y funciones, con el objeto de que realicen una búsqueda exhaustiva y razonable de la información solicitada.
 
-En caso (sic) que alguna área de los sujetos obligados se negara a colaborar con la Unidad de Transparencia, esta informará a su superior jerárquico para que le ordene realizar sin demora las acciones conducentes. Si persiste la negativa de colaboración, la Unidad de Transparencia lo hará del conocimiento de la autoridad competente, quien podrá iniciar el procedimiento de responsabilidad respectivo.
+En caso que alguna área de los sujetos obligados se negara a colaborar con la Unidad de Transparencia, esta informará a su superior jerárquico para que le ordene realizar sin demora las acciones conducentes. Si persiste la negativa de colaboración, la Unidad de Transparencia lo hará del conocimiento de la autoridad competente, quien podrá iniciar el procedimiento de responsabilidad respectivo.
 
 ###### Artículo 31.
 
@@ -550,7 +550,7 @@ Las oficinas que ocupen las Unidades de Transparencia se deben ubicar en lugares
 
 Los sujetos obligados deberán capacitar al personal que integran las Unidades de Transparencia, de conformidad con los lineamientos que para dicho efecto emita el Sistema Nacional.
 
-#### Capítulo IV · DE LOS COMITÉS DE TRANSPARENCIA
+#### CAPÍTULO IV · DE LOS COMITÉS DE TRANSPARENCIA
 
 ###### Artículo 32.
 
@@ -570,15 +570,11 @@ V. Las personas integrantes del Comité de Transparencia no percibirán remunera
 
 VI. Para la designación de las personas integrantes del Comité de Transparencia se procurará que haya igualdad de género.
 
-Quienes integren los Comités de Transparencia contarán con personas suplentes cuya designación se realizará de conformidad con la normatividad interna de los respectivos sujetos obligados, y deberán corresponder a personas que ocupen cargos de la jerarquía inmediata inferior a la de las personas integrantes propietarias.
-
-El Comité de Transparencia adoptará sus resoluciones por mayoría de votos, en caso de empate, quien presida el Comité tendrá voto de calidad. A sus sesiones podrán asistir como personas invitadas, aquéllas que sus personas integrantes consideren necesarias, quienes tendrán voz, pero no voto.
+Quienes integren los Comités de Transparencia contarán con personas suplentes cuya designación se realizará de conformidad con la normatividad interna de los respectivos sujetos obligados, y deberán corresponder a personas que ocupen cargos de la jerarquía inmediata inferior a la de las personas integrantes propietarias. El Comité de Transparencia adoptará sus resoluciones por mayoría de votos, en caso de empate, quien presida el Comité tendrá voto de calidad. A sus sesiones podrán asistir como personas invitadas, aquéllas que sus personas integrantes consideren necesarias, quienes tendrán voz, pero no voto.
 
 El Comité de Transparencia sesionará las veces necesarias para desahogar los temas que son de su competencia de acuerdo a lo establecido por esta Ley y la Ley General. No podrán celebrarse menos de dos sesiones al mes.
 
-Las resoluciones del Comité de Transparencia deberán ser fundadas y motivadas y quedarán asentadas en acta firmada por sus personas integrantes. Estas actas tendrán carácter de información pública.
-
-Las personas integrantes del Comité de Transparencia tendrán acceso a la información para determinar su clasificación, conforme a la normatividad previamente establecida por los sujetos obligados para el resguardo o salvaguarda de la información.
+Las resoluciones del Comité de Transparencia deberán ser fundadas y motivadas y quedarán asentadas en acta firmada por sus personas integrantes. Estas actas tendrán carácter de información pública. Las personas integrantes del Comité de Transparencia tendrán acceso a la información para determinar su clasificación, conforme a la normatividad previamente establecida por los sujetos obligados para el resguardo o salvaguarda de la información.
 
 Todas las personas integrantes del sujeto obligado deberán facilitar el trabajo del Comité otorgando la información que el mismo solicite de manera clara, completa y en el menor tiempo posible.
 
@@ -606,9 +602,9 @@ VIII. Solicitar y autorizar la ampliación del plazo de reserva de la informaci�
 
 IX. Las demás que se desprendan de las disposiciones jurídicas aplicables.
 
-### Título TERCERO · PLATAFORMA NACIONAL DE TRANSPARENCIA
+### TÍTULO TERCERO · PLATAFORMA NACIONAL DE TRANSPARENCIA
 
-#### Capítulo ÚNICO · DE LA PLATAFORMA NACIONAL DE TRANSPARENCIA
+#### CAPÍTULO ÚNICO · DE LA PLATAFORMA NACIONAL DE TRANSPARENCIA
 
 ###### Artículo 34.
 
@@ -634,15 +630,13 @@ El Sistema Nacional establecerá las medidas necesarias para garantizar la estab
 
 Los sujetos obligados deben utilizar la Plataforma a la que se refiere el artículo anterior cumpliendo con los requerimientos que establece la presente Ley.
 
-### Título CUARTO · CULTURA DE TRANSPARENCIA Y APERTURA INSTITUCIONAL
+### TÍTULO CUARTO · CULTURA DE TRANSPARENCIA Y APERTURA INSTITUCIONAL
 
-#### Capítulo I · DE LA PROMOCIÓN DE LA TRANSPARENCIA Y EL DERECHO DE ACCESO A LA INFORMACIÓN
+#### CAPÍTULO I · DE LA PROMOCIÓN DE LA TRANSPARENCIA Y EL DERECHO DE ACCESO A LA INFORMACIÓN
 
 ###### Artículo 37.
 
-Los sujetos obligados en coordinación con las autoridades garantes deberán capacitar y actualizar de forma permanente, a todas sus personas servidoras públicas en materia del derecho de acceso a la información, a través de los medios que se considere pertinentes.
-
-Con el objeto de crear una cultura de la transparencia, transparencia con sentido social y acceso a la información entre las personas habitantes del Estado de Puebla, las autoridades garantes podrán promover, en colaboración con instituciones educativas y culturales del sector público o privado, actividades, mesas de trabajo, exposiciones y concursos relativos a la transparencia y acceso a la información.
+Los sujetos obligados en coordinación con las autoridades garantes deberán capacitar y actualizar de forma permanente, a todas sus personas servidoras públicas en materia del derecho de acceso a la información, a través de los medios que se considere pertinentes. Con el objeto de crear una cultura de la transparencia, transparencia con sentido social y acceso a la información entre las personas habitantes del Estado de Puebla, las autoridades garantes podrán promover, en colaboración con instituciones educativas y culturales del sector público o privado, actividades, mesas de trabajo, exposiciones y concursos relativos a la transparencia y acceso a la información.
 
 ###### Artículo 38.
 
@@ -666,7 +660,7 @@ VIII. Impulsar estrategias que pongan al alcance de los diversos sectores de la 
 
 IX. Desarrollar, con el concurso de centros comunitarios digitales y bibliotecas públicas, universitarias, gubernamentales y especializadas, programas para la asesoría y orientación de sus personas usuarias en el ejercicio y aprovechamiento del derecho de acceso a la información.
 
-#### Capítulo II · DE LA TRANSPARENCIA CON SENTIDO SOCIAL
+#### CAPÍTULO II · DE LA TRANSPARENCIA CON SENTIDO SOCIAL
 
 ###### Artículo 39.
 
@@ -682,7 +676,7 @@ El Sistema Nacional emitirá los criterios para evaluar la efectividad de la pol
 
 La información que se publique, como resultado de las políticas de transparencia, deberá permitir la generación de conocimiento público útil, para disminuir asimetrías de la información, mejorar los accesos a trámites y servicios, optimizar la toma de decisiones de autoridades o cualquier persona y deberá tener un objeto claro enfocado en las necesidades de sectores de la sociedad determinados o determinables.
 
-#### Capítulo III · DE LA APERTURA INSTITUCIONAL
+#### CAPÍTULO III · DE LA APERTURA INSTITUCIONAL
 
 ###### Artículo 42.
 
@@ -702,9 +696,9 @@ III. Procurar mecanismos que fortalezcan la participación y la colaboración de
 
 Los Sujetos Obligados del Poder Ejecutivo deberán realizar acciones en materia de datos abiertos y apertura institucional conforme a los lineamientos que al efecto emita la autoridad correspondiente de la Secretaría de Ciencia, Humanidades, Tecnología e Innovación.
 
-### Título QUINTO · OBLIGACIONES DE TRANSPARENCIA
+### TÍTULO QUINTO · OBLIGACIONES DE TRANSPARENCIA
 
-#### Capítulo I · DE LAS OBLIGACIONES GENERALES
+#### CAPÍTULO I · DE LAS OBLIGACIONES GENERALES
 
 ###### Artículo 45.
 
@@ -760,7 +754,7 @@ Los sujetos obligados y las personas particulares serán responsables de los dat
 
 Los sujetos obligados no podrán difundir, distribuir o comercializar los datos personales contenidos en los sistemas de información, desarrollados en el ejercicio de sus funciones, salvo que medie el consentimiento expreso, por escrito o por un medio de autenticación similar, de las personas a que haga referencia la información de acuerdo a las disposiciones jurídicas aplicables. Lo anterior, sin perjuicio a lo establecido por el artículo 118 de esta Ley.
 
-#### Capítulo II · DE LAS OBLIGACIONES DE TRANSPARENCIA COMUNES
+#### CAPÍTULO II · DE LAS OBLIGACIONES DE TRANSPARENCIA COMUNES
 
 ###### Artículo 54.
 
@@ -850,7 +844,7 @@ XXIV. Los montos, criterios, convocatorias y listado de personas físicas o mora
 
 XXV. Las concesiones, contratos, convenios, permisos, licencias o autorizaciones otorgados, especificando las personas titulares de aquéllos, debiendo publicarse su objeto, nombre o razón social de la persona titular, vigencia, tipo, términos, condiciones, monto y modificaciones, así como si el procedimiento involucra el aprovechamiento de bienes, servicios y/o recursos públicos;
 
-XXVI. Los resultados de los procedimientos de adjudicación directa, invitación restringida y licitación de cualquier naturaleza, incluyendo la versión púbica (sic) del expediente respectivo y de los contratos celebrados, que deberá contener, por lo menos, lo siguiente:
+XXVI. Los resultados de los procedimientos de adjudicación directa, invitación restringida y licitación de cualquier naturaleza, incluyendo la versión púbica del expediente respectivo y de los contratos celebrados, que deberá contener, por lo menos, lo siguiente:
 
 a) De licitaciones públicas o procedimientos de invitación restringida:
 
@@ -954,7 +948,7 @@ Una vez que cuenten con la validación de referencia los sujetos obligados proce
 
 La información a que se refiere este artículo estará disponible de tal forma que facilite su uso y comprensión por las personas, y que permita asegurar su calidad, veracidad, oportunidad y confiabilidad.
 
-#### Capítulo III · DE LAS OBLIGACIONES ESPECÍFICAS
+#### CAPÍTULO III · DE LAS OBLIGACIONES ESPECÍFICAS
 
 ###### Artículo 55.
 
@@ -1262,7 +1256,7 @@ XI. Estadísticas sobre los recursos interpuestos en las que se identifique con 
 
 ###### Artículo 67.
 
-(DEROGADO, P.O. 30 DE JUNIO DE 2026)
+Se deroga.
 
 ###### Artículo 68.
 
@@ -1278,6 +1272,8 @@ IV. El saldo total al cierre del ejercicio fiscal, sin perjuicio de los demás i
 
 V. Las modificaciones que, en su caso, sufran los contratos o decretos de constitución del fideicomiso o del fondo público;
 
+*Artículo derogado el 25/jun/2026.*
+
 VI. El padrón de beneficiarios, en su caso;
 
 VII. Causas por las que, en su caso, se inicie el proceso de constitución o extinción del fideicomiso o fondo público, especificando, de manera detallada, los recursos financieros destinados para tal efecto, y
@@ -1286,7 +1282,7 @@ VIII. Los contratos de obras, adquisiciones y servicios que involucren recursos 
 
 ###### Artículo 69.
 
-(DEROGADO, P.O. 30 DE JUNIO DE 2026)
+Se deroga.
 
 ###### Artículo 70.
 
@@ -1298,11 +1294,17 @@ II. Revisar el listado que remitió el sujeto obligado con base en las funciones
 
 III. Determinar el catálogo de información que el sujeto obligado deberá publicar como obligación de transparencia.
 
-#### Capítulo IV · DE LAS OBLIGACIONES ESPECÍFICAS DE LAS PERSONAS FÍSICAS O MORALES QUE RECIBEN Y EJERCEN RECURSOS PÚBLICOS O EJERCEN ACTOS DE AUTORIDAD
+#### CAPÍTULO IV · DE LAS OBLIGACIONES ESPECÍFICAS DE LAS PERSONAS
+
+FÍSICAS O MORALES QUE RECIBEN Y EJERCEN RECURSOS PÚBLICOS O EJERCEN ACTOS DE AUTORIDAD
 
 ###### Artículo 71.
 
-Las autoridades garantes, determinarán los casos en que las personas físicas o morales que reciban y ejerzan recursos públicos o realicen actos de autoridad, cumplirán con las obligaciones de transparencia y acceso a la información directamente a través de los sujetos obligados que les asignen dichos recursos o, en los términos de las disposiciones aplicables, realicen actos de autoridad.
+Las autoridades garantes, determinarán los casos en que las personas físicas o morales que reciban y ejerzan recursos públicos o realicen actos de autoridad, cumplirán con las obligaciones de transparencia y acceso a la información directamente a través de los sujetos obligados
+
+*Artículo derogado el 25/jun/2026.*
+
+que les asignen dichos recursos o, en los términos de las disposiciones aplicables, realicen actos de autoridad.
 
 Los sujetos obligados correspondientes deberán enviar a las autoridades garantes un listado de las personas físicas o morales a los que, por cualquier motivo, asignaron recursos públicos o, en los términos que establezcan las disposiciones aplicables, ejercen actos de autoridad.
 
@@ -1322,7 +1324,7 @@ III. Determinar las obligaciones de transparencia que deben cumplir y los plazos
 
 Las personas físicas o morales que reciban y ejerzan recursos públicos o ejerzan actos de autoridad deberán proporcionar la información que permita al sujeto obligado que corresponda, cumplir con sus obligaciones de transparencia y para atender las solicitudes de acceso correspondientes.
 
-#### Capítulo V · DE LA VERIFICACIÓN DE LAS OBLIGACIONES DE TRANSPARENCIA
+#### CAPÍTULO V · DE LA VERIFICACIÓN DE LAS OBLIGACIONES DE TRANSPARENCIA
 
 ###### Artículo 74.
 
@@ -1360,7 +1362,7 @@ En caso de que las autoridades garantes consideren que subsiste el incumplimient
 
 Adicionalmente, las autoridades garantes podrán emitir recomendaciones a los sujetos obligados, a fin de procurar que los formatos en que se publique la información, sean de mayor utilidad.
 
-#### Capítulo VI · DE LA DENUNCIA POR INCUMPLIMIENTO A LAS OBLIGACIONES DE TRANSPARENCIA
+#### CAPÍTULO VI · DE LA DENUNCIA POR INCUMPLIMIENTO A LAS OBLIGACIONES DE TRANSPARENCIA
 
 ###### Artículo 79.
 
@@ -1474,9 +1476,7 @@ III. Sobreseyendo, cuando exista una modificación del acto reclamado, independi
 
 Las autoridades garantes, en el ámbito de sus competencias, deben notificar la resolución a la persona denunciante y al sujeto obligado, dentro de los tres días hábiles siguientes a su emisión.
 
-Las resoluciones que emitan las autoridades garantes, a que se refiere este Capítulo, son definitivas e inatacables para los sujetos obligados.
-
-El particular podrá impugnar la resolución por la vía del juicio de amparo que corresponda, en los términos del artículo 94 de la Constitución Política de los Estados Unidos Mexicanos.
+Las resoluciones que emitan las autoridades garantes, a que se refiere este Capítulo, son definitivas e inatacables para los sujetos obligados. El particular podrá impugnar la resolución por la vía del juicio de amparo que corresponda, en los términos del artículo 94 de la Constitución Política de los Estados Unidos Mexicanos.
 
 El sujeto obligado deberá cumplir con la resolución en un plazo de quince días hábiles, a partir del día hábil siguiente de la notificación de la misma.
 
@@ -1492,9 +1492,9 @@ Cuando las autoridades garantes consideren que existe un incumplimiento total o 
 
 En caso de que las autoridades garantes consideren que subsiste el incumplimiento total o parcial de la resolución, en un plazo no mayor a cinco días hábiles posteriores al aviso de incumplimiento al superior jerárquico de la persona servidora pública responsable del mismo, se emitirá un acuerdo de incumplimiento y, en su caso, se impondrán las medidas de apremio o determinaciones que resulten procedentes.
 
-### Título SEXTO · INFORMACIÓN CLASIFICADA
+### TÍTULO SEXTO · INFORMACIÓN CLASIFICADA
 
-#### Capítulo I · DE LAS DISPOSICIONES GENERALES DE LA CLASIFICACIÓN Y DESCLASIFICACIÓN DE LA INFORMACIÓN
+#### CAPÍTULO I · DE LAS DISPOSICIONES GENERALES DE LA CLASIFICACIÓN Y DESCLASIFICACIÓN DE LA INFORMACIÓN
 
 ###### Artículo 95.
 
@@ -1550,7 +1550,7 @@ Los documentos clasificados parcial o totalmente deberán llevar una leyenda que
 
 Cuando un sujeto obligado en ejercicio de sus atribuciones transmita a otro sujeto obligado información clasificada, deberá incluir, en el oficio de remisión, una leyenda donde se refiera que se trata de información clasificada, especificando si se es información reservada o confidencial, indicando claramente la fecha de la clasificación, el fundamento legal, que su divulgación es motivo de responsabilidad y, en su caso, el periodo de reserva.
 
-#### Capítulo II · DE LA INFORMACIÓN RESERVADA
+#### CAPÍTULO II · DE LA INFORMACIÓN RESERVADA
 
 ###### Artículo 105.
 
@@ -1626,9 +1626,7 @@ La clasificación de información reservada se realizará conforme a un análisi
 
 ###### Artículo 112.
 
-En los casos en que se niegue el acceso a la información, por actualizarse alguno de los supuestos de clasificación, el Comité de Transparencia deberá confirmar, modificar o revocar la decisión.
-
-Para motivar la clasificación de la información y la ampliación del plazo de reserva, se deberán señalar las razones, motivos o circunstancias especiales que llevaron al sujeto obligado a concluir que el caso particular se ajusta al supuesto previsto por la norma legal invocada como fundamento. Además, el sujeto obligado deberá, en todo momento, aplicar una prueba de daño.
+En los casos en que se niegue el acceso a la información, por actualizarse alguno de los supuestos de clasificación, el Comité de Transparencia deberá confirmar, modificar o revocar la decisión. Para motivar la clasificación de la información y la ampliación del plazo de reserva, se deberán señalar las razones, motivos o circunstancias especiales que llevaron al sujeto obligado a concluir que el caso particular se ajusta al supuesto previsto por la norma legal invocada como fundamento. Además, el sujeto obligado deberá, en todo momento, aplicar una prueba de daño.
 
 Tratándose de aquella información que actualice los supuestos de clasificación, deberá señalarse el plazo al que estará sujeta la reserva.
 
@@ -1652,7 +1650,7 @@ Para los casos previstos por la fracción II del presente artículo, cuando se t
 
 Cuando concluya el periodo de reserva o hayan desaparecido las causas que le dieron origen, la información será pública sin necesidad de acuerdo previo, debiendo proteger el sujeto obligado la información confidencial que posea.
 
-#### Capítulo III · DE LA INFORMACIÓN CONFIDENCIAL
+#### CAPÍTULO III · DE LA INFORMACIÓN CONFIDENCIAL
 
 ###### Artículo 115.
 
@@ -1676,9 +1674,7 @@ Los datos personales deberán tratarse y protegerse de acuerdo a lo establecido 
 
 Ninguna autoridad podrá proporcionarlos o hacerlos públicos, salvo que medie consentimiento expreso, por escrito, del titular de la información, o que alguna disposición o autoridad competente así lo determine.
 
-Cuando las personas entreguen a los sujetos obligados información confidencial derivada de un trámite o procedimiento deberán señalar los documentos o secciones de ellos que contengan tal información.
-
-En el caso de que exista una solicitud de acceso que incluya información confidencial, los sujetos obligados podrán entregarla siempre y cuando medie el consentimiento expreso, por escrito, de la persona titular de dicha información. De lo contrario y de ser procedente, se elaborarán versiones públicas salvaguardando que no se pueda inferir el contenido de aquélla clasificada como confidencial.
+Cuando las personas entreguen a los sujetos obligados información confidencial derivada de un trámite o procedimiento deberán señalar los documentos o secciones de ellos que contengan tal información. En el caso de que exista una solicitud de acceso que incluya información confidencial, los sujetos obligados podrán entregarla siempre y cuando medie el consentimiento expreso, por escrito, de la persona titular de dicha información. De lo contrario y de ser procedente, se elaborarán versiones públicas salvaguardando que no se pueda inferir el contenido de aquélla clasificada como confidencial.
 
 ###### Artículo 118.
 
@@ -1716,7 +1712,7 @@ Las autoridades competentes tomarán las previsiones debidas para que la informa
 
 Para los efectos del párrafo anterior, las autoridades que tramiten procesos o procedimientos jurisdiccionales requerirán a las partes, en el primer acuerdo que dicten, su consentimiento por escrito para restringir el acceso público a la información confidencial, en el entendido de que la omisión a desahogar dicho requerimiento, constituirá su negativa para que dicha información sea pública.
 
-#### Capítulo IV · DE LAS VERSIONES PÚBLICAS
+#### CAPÍTULO IV · DE LAS VERSIONES PÚBLICAS
 
 ###### Artículo 123.
 
@@ -1730,9 +1726,9 @@ Los sujetos obligados deberán procurar que los sistemas o medios empleados para
 
 En las versiones públicas no podrá omitirse la información que constituya obligaciones de transparencia previstas en la presente Ley.
 
-### Título SÉPTIMO · PROCEDIMIENTOS DE ACCESO A LA INFORMACIÓN PÚBLICA
+### TÍTULO SÉPTIMO · PROCEDIMIENTOS DE ACCESO A LA INFORMACIÓN PÚBLICA
 
-#### Capítulo I · DEL PROCEDIMIENTO DE ACCESO A LA INFORMACIÓN
+#### CAPÍTULO I · DEL PROCEDIMIENTO DE ACCESO A LA INFORMACIÓN
 
 ###### Artículo 126.
 
@@ -1808,11 +1804,7 @@ Cuando la solicitud tenga por objeto información considerada como obligación d
 
 ###### Artículo 135.
 
-Cuando los sujetos obligados determinen de manera notoria su incompetencia para atender una solicitud de acceso a la información, deberán comunicarlo a la persona solicitante dentro de los tres días hábiles siguientes a la recepción de la solicitud y, en caso de poderlo determinar, señalar a la persona solicitante el o los sujetos obligados competentes, sin necesidad de someter dicha determinación a consideración de su Comité de Transparencia.
-
-Por el contrario, cuando la incompetencia no sea notoria, será necesario que el Comité de Transparencia confirme dicha determinación
-
-Si los sujetos obligados son competentes para atender parcialmente la solicitud de acceso a la información, deberán dar respuesta respecto de dicha parte dentro de los plazos legales.
+Cuando los sujetos obligados determinen de manera notoria su incompetencia para atender una solicitud de acceso a la información, deberán comunicarlo a la persona solicitante dentro de los tres días hábiles siguientes a la recepción de la solicitud y, en caso de poderlo determinar, señalar a la persona solicitante el o los sujetos obligados competentes, sin necesidad de someter dicha determinación a consideración de su Comité de Transparencia. Por el contrario, cuando la incompetencia no sea notoria, será necesario que el Comité de Transparencia confirme dicha determinación Si los sujetos obligados son competentes para atender parcialmente la solicitud de acceso a la información, deberán dar respuesta respecto de dicha parte dentro de los plazos legales.
 
 ###### Artículo 136.
 
@@ -1842,9 +1834,7 @@ I. Confirmar la clasificación;
 
 II. Modificar la clasificación y otorgar total o parcialmente el acceso a la información, y
 
-III. Revocar la clasificación y conceder el acceso a la información.
-
-El Comité de Transparencia podrá tener acceso a la información que esté en poder del área correspondiente, de la cual se haya solicitado su clasificación.
+III. Revocar la clasificación y conceder el acceso a la información. El Comité de Transparencia podrá tener acceso a la información que esté en poder del área correspondiente, de la cual se haya solicitado su clasificación.
 
 La resolución del Comité de Transparencia será notificada a la persona interesada en el plazo de respuesta a la solicitud que establece el artículo 134 de la presente Ley.
 
@@ -1932,7 +1922,7 @@ La elaboración de versiones públicas, cuya modalidad de reproducción o envío
 
 Ante la falta de respuesta a una solicitud en el plazo previsto y en caso de que proceda el acceso, los costos de reproducción y envío correrán a cargo del sujeto obligado.
 
-#### Capítulo II · DE LAS CUOTAS DE ACCESO A LA INFORMACIÓN PÚBLICA
+#### CAPÍTULO II · DE LAS CUOTAS DE ACCESO A LA INFORMACIÓN PÚBLICA
 
 ###### Artículo 151.
 
@@ -1942,9 +1932,7 @@ I. El costo de los materiales utilizados en la reproducción de la información;
 
 II. El costo de envío, en su caso, y
 
-III. El pago de la certificación de los documentos, cuando proceda.
-
-Las cuotas de los derechos deberán establecerse en la Ley de Ingresos del Estado de Puebla para el Ejercicio Fiscal vigente y las correspondientes a los Ayuntamientos. En su determinación se deberá considerar que los montos permitan o faciliten el ejercicio del derecho de acceso a la información, asimismo, se establecerá la obligación de fijar una cuenta bancaria única y exclusivamente para que la persona solicitante realice el pago íntegro del costo de la información que solicitó.
+III. El pago de la certificación de los documentos, cuando proceda. Las cuotas de los derechos deberán establecerse en la Ley de Ingresos del Estado de Puebla para el Ejercicio Fiscal vigente y las correspondientes a los Ayuntamientos. En su determinación se deberá considerar que los montos permitan o faciliten el ejercicio del derecho de acceso a la información, asimismo, se establecerá la obligación de fijar una cuenta bancaria única y exclusivamente para que la persona solicitante realice el pago íntegro del costo de la información que solicitó.
 
 Los costos de reproducción no deberán ser mayores a las dispuestas en la Ley Federal de Derechos.
 
@@ -1956,9 +1944,9 @@ Transcurrido el plazo al que se refiere el párrafo anterior, el solicitante con
 
 Transcurridos dichos plazos, los sujetos obligados darán por concluida la solicitud y procederán, de ser el caso, a la destrucción del material en el que se reprodujo la información.
 
-### Título OCTAVO · DE LOS PROCEDIMIENTOS DE IMPUGNACIÓN
+### TÍTULO OCTAVO · DE LOS PROCEDIMIENTOS DE IMPUGNACIÓN
 
-#### Capítulo I · DEL RECURSO DE REVISIÓN
+#### CAPÍTULO I · DEL RECURSO DE REVISIÓN
 
 ###### Artículo 152.
 
@@ -2140,7 +2128,7 @@ III. El sujeto obligado responsable del acto lo modifique o revoque de tal maner
 
 IV. Admitido el recurso de revisión, surja alguna causal de improcedencia en los términos del presente Capítulo.
 
-#### Capítulo II · DEL CUMPLIMIENTO DE LAS RESOLUCIONES
+#### CAPÍTULO II · DEL CUMPLIMIENTO DE LAS RESOLUCIONES
 
 ###### Artículo 165.
 
@@ -2200,17 +2188,17 @@ Cuando las autoridades garantes determinen durante la substanciación del recurs
 
 Las autoridades garantes deben notificar a las partes, a más tardar, al tercer día siguiente de su emisión.
 
-### Título NOVENO · MEDIDAS DE APREMIO Y SANCIONES
+### TÍTULO NOVENO · MEDIDAS DE APREMIO Y SANCIONES
 
-#### Capítulo I · DE LAS MEDIDAS DE APREMIO
+#### CAPÍTULO I · DE LAS MEDIDAS DE APREMIO
 
 ###### Artículo 175.
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE JUNIO DE 2026*
 
 Las autoridades garantes, en sus respectivos ámbitos de competencia, podrán imponer a la persona servidora pública encargada de cumplir con la resolución, o a la persona física o moral responsable, las siguientes medidas de apremio para asegurar el cumplimiento de sus determinaciones:
 
 I. Amonestación pública; o
+
+Acápite reformado el 25/jun/2026.
 
 II. Multa de ciento cincuenta hasta mil quinientas veces la Unidad de Medida y Actualización vigente al momento en que se cometa el incumplimiento.
 
@@ -2238,9 +2226,7 @@ Transcurrido el plazo, sin que se haya dado cumplimiento, en su caso, determinar
 
 ###### Artículo 178.
 
-Las medidas de apremio a que se refiere el presente Capítulo, deberán ser impuestas por autoridades garantes y ejecutadas por sí mismas o con el apoyo de la autoridad competente, de conformidad con los procedimientos que establezcan las disposiciones jurídicas aplicables.
-
-Las multas que determinen las autoridades garantes se fijarán en cantidad líquida, cierta y determinada y una vez que sean definitivas y queden firmes, tendrán el carácter de créditos fiscales y su cobro se realizará, a través de la autoridad competente mediante el procedimiento administrativo de ejecución, en términos de lo dispuesto en el Código Fiscal del Estado y demás disposiciones aplicables.
+Las medidas de apremio a que se refiere el presente Capítulo, deberán ser impuestas por autoridades garantes y ejecutadas por sí mismas o con el apoyo de la autoridad competente, de conformidad con los procedimientos que establezcan las disposiciones jurídicas aplicables. Las multas que determinen las autoridades garantes se fijarán en cantidad líquida, cierta y determinada y una vez que sean definitivas y queden firmes, tendrán el carácter de créditos fiscales y su cobro se realizará, a través de la autoridad competente mediante el procedimiento administrativo de ejecución, en términos de lo dispuesto en el Código Fiscal del Estado y demás disposiciones aplicables.
 
 ###### Artículo 179.
 
@@ -2264,7 +2250,7 @@ Se considerará reincidente al que habiendo incurrido en una infracción que hay
 
 Será supletorio a los mecanismos de notificación y ejecución de medidas de apremio, lo dispuesto en la Ley del Procedimiento Contencioso Administrativo del Estado de Puebla.
 
-#### Capítulo II · DE LAS SANCIONES
+#### CAPÍTULO II · DE LAS SANCIONES
 
 ###### Artículo 184.
 
@@ -2310,15 +2296,11 @@ Para tales efectos, las autoridades garantes podrán denunciar ante las autorida
 
 ###### Artículo 186.
 
-*REFORMADO, P.O. 30 DE JUNIO DE 2026*
-
 En el caso de probables infracciones relacionadas con fideicomisos o fondos públicos, o personas físicas o morales que reciban y ejerzan recursos públicos o realicen actos de autoridad, las autoridades garantes deberán dar vista al órgano interno de control del sujeto obligado relacionado con estos, cuando sean personas servidoras públicas, con el fin de que instrumenten los procedimientos administrativos a que haya lugar.
 
 ###### Artículo 187.
 
-En aquellos casos en que la persona presunta infractora tenga la calidad de persona servidora pública, las autoridades garantes deberán remitir a la autoridad competente, junto con la denuncia correspondiente, un expediente en que se contengan todos los elementos que sustenten la presunta responsabilidad administrativa.
-
-La autoridad que conozca del asunto deberá informar de la conclusión del procedimiento y, en su caso, de la ejecución de la sanción a la autoridad denunciante.
+En aquellos casos en que la persona presunta infractora tenga la calidad de persona servidora pública, las autoridades garantes deberán remitir a la autoridad competente, junto con la denuncia correspondiente, un expediente en que se contengan todos los elementos que sustenten la presunta responsabilidad administrativa. La autoridad que conozca del asunto deberá informar de la conclusión del procedimiento y, en su caso, de la ejecución de la sanción a la autoridad denunciante.
 
 ###### Artículo 188.
 
@@ -2330,7 +2312,11 @@ El procedimiento a que se refiere el artículo anterior dará comienzo con la no
 
 La autoridad garante admitirá las pruebas que estime pertinentes y procederá a su desahogo. Una vez desahogadas las pruebas, la autoridad garante notificará a la persona presunta infractora el derecho que le asiste para que, de considerarlo necesario, presente sus alegatos dentro de los cinco días hábiles siguientes a su notificación.
 
-Una vez analizadas las pruebas y demás elementos de convicción, la autoridad garante resolverá, en definitiva, dentro de los treinta días siguientes a la fecha en que inició el procedimiento sancionador. Dicha resolución deberá ser notificada a la persona presunta infractora y, dentro de los diez días hábiles siguientes a la notificación, se hará pública la resolución correspondiente.
+Una vez analizadas las pruebas y demás elementos de convicción, la autoridad garante resolverá, en definitiva, dentro de los treinta días siguientes a la fecha en que inició el procedimiento sancionador.
+
+*Artículo reformado el 25/jun/2026.*
+
+Dicha resolución deberá ser notificada a la persona presunta infractora y, dentro de los diez días hábiles siguientes a la notificación, se hará pública la resolución correspondiente.
 
 Cuando haya causa justificada debidamente fundada y motivada, la autoridad que conozca del asunto podrá ampliar el plazo de resolución por una sola vez y hasta por un periodo igual.
 
@@ -2366,9 +2352,7 @@ IV. En su caso, el cumplimiento espontáneo de las obligaciones que dieron orige
 
 ###### Artículo 193.
 
-El incumplimiento de las obligaciones establecidas en la materia de la presente ley, prescribirán en un plazo de cinco años a partir del día siguiente en que se hubieran cometido las infracciones o a partir del momento en que hubieren cesado, si fueren de carácter continuo.
-
-Las sanciones de carácter económico no podrán ser cubiertas con recursos público (sic).
+El incumplimiento de las obligaciones establecidas en la materia de la presente ley, prescribirán en un plazo de cinco años a partir del día siguiente en que se hubieran cometido las infracciones o a partir del momento en que hubieren cesado, si fueren de carácter continuo. Las sanciones de carácter económico no podrán ser cubiertas con recursos público.
 
 ###### Artículo 194.
 
@@ -2380,126 +2364,70 @@ En las normas respectivas de las autoridades correspondiente se precisará toda 
 
 ## TRANSITORIOS
 
-**Transitorio PRIMERO.**
+**(Del DECRETO del Honorable Congreso del Estado, por el que expide la Ley de Transparencia y Acceso a la Información Pública del Estado de Puebla; la Ley de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Puebla, así mismo se reforman las fracciones XLIV y XLV, y se adiciona la fracción XLVI, del artículo 34 de la Ley Orgánica de la Administración Pública del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 31 de julio de 2025, Número 23, Segunda Sección, Tomo DCIII).**
 
-El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor al día siguiente de su publicación.
+PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor al día siguiente de su publicación. SEGUNDO. Se abroga la Ley de Transparencia y Acceso a la Información Pública del Estado de Puebla, publicada en el Periódico Oficial del Estado de Puebla, el cuatro de mayo de dos mil dieciséis y la Ley de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Puebla, publicada en el Periódico Oficial del Estado el veintiséis de julio de dos mil diecisiete.
 
-**Transitorio SEGUNDO.**
+TERCERO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-Se abroga la Ley de Transparencia y Acceso a la Información Pública del Estado de Puebla, publicada en el Periódico Oficial del Estado de Puebla, el cuatro de mayo de dos mil dieciséis y la Ley de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Puebla, publicada en el Periódico Oficial del Estado el veintiséis de julio de dos mil diecisiete.
+CUARTO. Todo instrumento legal, jurídico o administrativo y norma en sentido formal o material, que, a la entrada en vigor del presente ordenamiento, se refiera al Instituto de Transparencia, Acceso a la Información pública y Protección de Datos Personales del Estado de Puebla, se entenderá atribuido a los entes públicos que adquieren tales atribuciones o funciones, según corresponda.
 
-**Transitorio TERCERO.**
+QUINTO. Los bienes muebles e inmuebles que a la entrada en vigor del presente Decreto se encuentren en posesión o resguardo y aquellos que formen parte del patrimonio del Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Puebla, deberán ser transmitidos o revertidos según sea el caso, en propiedad al Gobierno del Estado de Puebla para su administración, a través de la Secretaría de Planeación, Finanzas y Administración, con destino a los que resulten necesarios a la Secretaría Anticorrupción y Buen Gobierno.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+SEXTO. El Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Puebla, deberá realizar las gestiones y acciones pertinentes para llevar a cabo los procesos de liquidación de las personas servidoras públicas sujetas a una relación laboral con el referido Instituto al momento de su extinción, de conformidad con la legislación aplicable, siempre y cuando se cuente con suficiencia presupuestaria.
 
-**Transitorio CUARTO.**
+SÉPTIMO. El Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Puebla transferirá los recursos financieros a la Secretaría de Planeación, Finanzas y Administración, de conformidad con las disposiciones jurídicas aplicables, con destino a la Secretaría Anticorrupción y Buen Gobierno del Estado de Puebla.
 
-Todo instrumento legal, jurídico o administrativo y norma en sentido formal o material, que, a la entrada en vigor del presente ordenamiento, se refiera al Instituto de Transparencia, Acceso a la Información pública y Protección de Datos Personales del Estado de Puebla, se entenderá atribuido a los entes públicos que adquieren tales atribuciones o funciones, según corresponda.
+OCTAVO. Los registros, padrones y sistemas internos y externos, con los que cuente el Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Puebla, incluso los que ya no se utilicen, pero contengan registros históricos, incluida su documentación y titularidad, serán transferidos a la Secretaría Anticorrupción y Buen Gobierno dentro de los quince días hábiles siguientes a la entrada en vigor del presente Decreto.
 
-**Transitorio QUINTO.**
+NOVENO. Los procedimientos iniciados con anterioridad a la entrada en vigor de este Decreto ante el Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Puebla, en materia de transparencia, acceso a la información pública y protección de datos personales, se sustanciarán ante el Órgano Administrativo Desconcentrado de la Secretaría Anticorrupción y Buen Gobierno del Estado de Puebla y demás autoridades garantes, según corresponda, y conforme a las disposiciones aplicables vigentes al momento de su inicio.
 
-Los bienes muebles e inmuebles que a la entrada en vigor del presente Decreto se encuentren en posesión o resguardo y aquellos que formen parte del patrimonio del Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Puebla, deberán ser transmitidos o revertidos según sea el caso, en propiedad al Gobierno del Estado de Puebla para su administración, a través de la Secretaría de Planeación, Finanzas y Administración, con destino a los que resulten necesarios a la Secretaría Anticorrupción y Buen Gobierno.
-
-**Transitorio SEXTO.**
-
-El Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Puebla, deberá realizar las gestiones y acciones pertinentes para llevar a cabo los procesos de liquidación de las personas servidoras públicas sujetas a una relación laboral con el referido Instituto al momento de su extinción, de conformidad con la legislación aplicable, siempre y cuando se cuente con suficiencia presupuestaria.
-
-**Transitorio SÉPTIMO.**
-
-El Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Puebla transferirá los recursos financieros a la Secretaría de Planeación, Finanzas y Administración, de conformidad con las disposiciones jurídicas aplicables, con destino a la Secretaría Anticorrupción y Buen Gobierno del Estado de Puebla.
-
-**Transitorio OCTAVO.**
-
-Los registros, padrones y sistemas internos y externos, con los que cuente el Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Puebla, incluso los que ya no se utilicen, pero contengan registros históricos, incluida su documentación y titularidad, serán transferidos a la Secretaría Anticorrupción y Buen Gobierno dentro de los quince días hábiles siguientes a la entrada en vigor del presente Decreto.
-
-**Transitorio NOVENO.**
-
-Los procedimientos iniciados con anterioridad a la entrada en vigor de este Decreto ante el Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Puebla, en materia de transparencia, acceso a la información pública y protección de datos personales, se sustanciarán ante el Órgano Administrativo Desconcentrado de la Secretaría Anticorrupción y Buen Gobierno del Estado de Puebla y demás autoridades garantes, según corresponda, y conforme a las disposiciones aplicables vigentes al momento de su inicio.
-
-**Transitorio DÉCIMO.**
-
-Los expedientes y archivos que a la entrada en vigor del presente Decreto estén a cargo del Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Puebla, para el ejercicio de sus facultades sustantivas, competencias o funciones, de conformidad con la Ley General de Archivos, la Ley de Archivos del Estado de Puebla y demás disposiciones jurídicas aplicables, serán transferidos a la Secretaría Anticorrupción y Buen Gobierno dentro de los treinta días hábiles siguientes a la entrada en vigor del presente Decreto.
+DÉCIMO. Los expedientes y archivos que a la entrada en vigor del presente Decreto estén a cargo del Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Puebla, para el ejercicio de sus facultades sustantivas, competencias o funciones, de conformidad con la Ley General de Archivos, la Ley de Archivos del Estado de Puebla y demás disposiciones jurídicas aplicables, serán transferidos a la Secretaría Anticorrupción y Buen Gobierno dentro de los treinta días hábiles siguientes a la entrada en vigor del presente Decreto.
 
 La defensa legal de los actos y resoluciones emitidos por el Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Puebla ante autoridades administrativas o judiciales que se encuentren en trámite con anterioridad a la entrada en vigor del presente Decreto, así como de aquellos que se encuentren en trámite, se llevará a cabo por el Órgano Administrativo Desconcentrado de la Secretaría Anticorrupción y Buen Gobierno del Estado de Puebla y demás autoridades garantes, según corresponda al ámbito de su competencia.
 
-**Transitorio DÉCIMO PRIMERO.**
+DÉCIMO PRIMERO. Dentro de los treinta días hábiles siguientes a la entrada en vigor del presente Decreto, la persona Titular del Poder Ejecutivo del Estado deberá expedir el Reglamento Interior del Órgano Administrativo Desconcentrado de la Secretaría Anticorrupción y Buen Gobierno del Estado de Puebla, de conformidad en lo establecido en la Constitución Política del Estado Libre y Soberano de Puebla, la Ley de Transparencia y Acceso a la Información Pública del Estado de Puebla, la Ley de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Puebla y demás disposiciones jurídicas aplicables.
 
-Dentro de los treinta días hábiles siguientes a la entrada en vigor del presente Decreto, la persona Titular del Poder Ejecutivo del Estado deberá expedir el Reglamento Interior del Órgano Administrativo Desconcentrado de la Secretaría Anticorrupción y Buen Gobierno del Estado de Puebla, de conformidad en lo establecido en la Constitución Política del Estado Libre y Soberano de Puebla, la Ley de Transparencia y Acceso a la Información Pública del Estado de Puebla, la Ley de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Puebla y demás disposiciones jurídicas aplicables.
+DÉCIMO SEGUNDO. Las personas servidoras públicas del Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales, que con motivo de la entrada en vigor del presente Decreto, y como consecuencia de la extinción del referido Instituto, deberán presentar su declaración patrimonial y en su caso hacer su respectiva entrega-recepción, de conformidad con los términos, plazos y supuestos establecidos en la Ley General de Responsabilidades Administrativas y la Ley que Establece los Procedimientos de Entrega- Recepción en los Poderes Públicos, Ayuntamientos, Órganos Constitucionalmente Autónomos y Públicos Paraestatales de la Administración Pública del Estado de Puebla.
 
-**Transitorio DÉCIMO SEGUNDO.**
+DÉCIMO TERCERO. La Secretaría Anticorrupción y Buen Gobierno deberá remitir a las autoridades garantes competentes, aquellos expedientes, archivos, procedimientos y asuntos que correspondan conforme al ámbito de sus atribuciones para su atención.
 
-Las personas servidoras públicas del Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales, que con motivo de la entrada en vigor del presente Decreto, y como consecuencia de la extinción del referido Instituto, deberán presentar su declaración patrimonial y en su caso hacer su respectiva entrega-recepción, de conformidad con los términos, plazos y supuestos establecidos en la Ley General de Responsabilidades Administrativas y la Ley que Establece los Procedimientos de Entrega-Recepción en los Poderes Públicos, Ayuntamientos, Órganos Constitucionalmente Autónomos y Públicos Paraestatales de la Administración Pública del Estado de Puebla.
-
-**Transitorio DÉCIMO TERCERO.**
-
-La Secretaría Anticorrupción y Buen Gobierno deberá remitir a las autoridades garantes competentes, aquellos expedientes, archivos, procedimientos y asuntos que correspondan conforme al ámbito de sus atribuciones para su atención.
-
-**Transitorio DÉCIMO CUARTO.**
-
-Los asuntos, procedimientos, así como los expedientes y archivos, que, a la entrada en vigor del presente Decreto, se encuentren a cargo del Órgano Interno de Control del Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Puebla, serán transferidos a las Unidades Administrativas correspondientes de la Secretaría Anticorrupción y Buen Gobierno dentro de los veinte días hábiles siguientes a su entrada en vigor y serán tramitados y resueltos por dichos unidades administrativas conforme a las disposiciones jurídicas vigentes al momento de su inicio.
+DÉCIMO CUARTO. Los asuntos, procedimientos, así como los expedientes y archivos, que, a la entrada en vigor del presente Decreto, se encuentren a cargo del Órgano Interno de Control del Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Puebla, serán transferidos a las Unidades Administrativas correspondientes de la Secretaría Anticorrupción y Buen Gobierno dentro de los veinte días hábiles siguientes a su entrada en vigor y serán tramitados y resueltos por dichos unidades administrativas conforme a las disposiciones jurídicas vigentes al momento de su inicio.
 
 Para ello, se suspenden los plazos y términos de los asuntos y procedimientos iniciados ante el Órgano Interno de Control en el Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Puebla hasta en tanto concluya la transferencia de expedientes y archivos de dicho Órgano a las Unidades Administrativas de la Secretaría Anticorrupción y Buen Gobierno.
 
 Para efectos del párrafo que antecede, la persona titular de la Secretaría Anticorrupción y Buen Gobierno deberá publicar en el Periódico Oficial del Estado, el aviso de inicio y término de la transferencia de expedientes y archivos y, consecuencia, de la suspensión.
 
-**Transitorio DÉCIMO QUINTO.**
+DÉCIMO QUINTO. Dentro de los treinta días hábiles posteriores a la entrada en vigor del presente Decreto, las autoridades garantes descritas en el artículo 8 fracción V de la Ley de Transparencia y Acceso a la Información Pública del Estado de Puebla, deberán realizar las modificaciones o adecuaciones correspondientes a su marco normativo, a efecto de dar cumplimiento a lo dispuesto en el presente Decreto.
 
-Dentro de los treinta días hábiles posteriores a la entrada en vigor del presente Decreto, las autoridades garantes descritas en el artículo 8 fracción V de la Ley de Transparencia y Acceso a la Información Pública del Estado de Puebla, deberán realizar las modificaciones o adecuaciones correspondientes a su marco normativo, a efecto de dar cumplimiento a lo dispuesto en el presente Decreto.
-
-**Transitorio DÉCIMO SEXTO.**
-
-Las personas servidoras públicas que laboraron para el Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Puebla, podrán ser consideradas para formar parte del Órgano Administrativo Desconcentrado de la Secretaría Anticorrupción y Buen Gobierno.
-
-**Transitorio DÉCIMO SÉPTIMO.**
-
-Quien haya fungido como persona titular de la Coordinación General Administrativa del Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Puebla, a la entrada en vigor del presente Decreto, será la persona encargada para los efectos legales y administrativos de la liquidación hasta la total extinción del Órgano Constitucionalmente Autónomo, así como del cumplimiento de lo previsto en los artículos Transitorios Quinto, Sexto, Séptimo, Octavo y Décimo del presente Decreto; por lo que deberá llevar a cabo las gestiones o trámites legales y administrativos del Órgano Constitucionalmente Autónomo que resulten necesarios ante las instancias correspondientes, hasta su total conclusión.
+DÉCIMO SEXTO. Las personas servidoras públicas que laboraron para el Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Puebla, podrán ser consideradas para formar parte del Órgano Administrativo Desconcentrado de la Secretaría Anticorrupción y Buen Gobierno. DÉCIMO SÉPTIMO. Quien haya fungido como persona titular de la Coordinación General Administrativa del Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Puebla, a la entrada en vigor del presente Decreto, será la persona encargada para los efectos legales y administrativos de la liquidación hasta la total extinción del Órgano Constitucionalmente Autónomo, así como del cumplimiento de lo previsto en los artículos Transitorios Quinto, Sexto, Séptimo, Octavo y Décimo del presente Decreto; por lo que deberá llevar a cabo las gestiones o trámites legales y administrativos del Órgano Constitucionalmente Autónomo que resulten necesarios ante las instancias correspondientes, hasta su total conclusión.
 
 La persona encargada de la liquidación tendrá la obligación de informar a la Secretaría Anticorrupción y Buen Gobierno, cada diez días hábiles, de las acciones realizadas ante las instancias competentes, derivadas del procedimiento de liquidación y extinción. Para cubrir las necesidades, podrá solicitar a la Secretaría de Planeación, Finanzas y Administración los recursos necesarios para cubrir los gastos que se requieran para concluir los trabajos de extinción del Órgano Constitucionalmente Autónomo. Concluido el plazo señalado y extinto el citado Órgano Constitucionalmente Autónomo se entenderá que dicha función ha cesado.
 
-**Transitorio DÉCIMO OCTAVO.**
+DÉCIMO OCTAVO. El Comité del Subsistema de Transparencia deberá instalarse a más tardar en noventa días naturales, a partir de la entrada en vigor del presente Decreto, previa convocatoria que al efecto emita el Órgano Administrativo Desconcentrado de la Secretaría Anticorrupción y Buen Gobierno.
 
-El Comité del Subsistema de Transparencia deberá instalarse a más tardar en noventa días naturales, a partir de la entrada en vigor del presente Decreto, previa convocatoria que al efecto emita el Órgano Administrativo Desconcentrado de la Secretaría Anticorrupción y Buen Gobierno.
+DÉCIMO NOVENO. El Subsistema de Transparencia propondrá las reglas de operación y funcionamiento del Comité, para que sean aprobadas en la instalación de dicho Comité.
 
-**Transitorio DÉCIMO NOVENO.**
-
-El Subsistema de Transparencia propondrá las reglas de operación y funcionamiento del Comité, para que sean aprobadas en la instalación de dicho Comité.
-
-**Transitorio VIGÉSIMO.**
-
-Se suspenden por un plazo de cuarenta y cinco días hábiles contados a partir de la entrada en vigor del presente Decreto, todos y cada uno de los trámites, procedimientos y los medios de impugnación establecidos en la Ley de Transparencia y Acceso a la Información Pública del Estado de Puebla, la Ley de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Puebla, y demás normativa aplicable, con excepción de la recepción y atención de las solicitudes de acceso a la información y solicitudes de acceso, rectificación, cancelación y oposición de datos personales, que se tramitan a través de la Plataforma Nacional de Transparencia o por el medio en que fue recepcionado.
+VIGÉSIMO. Se suspenden por un plazo de cuarenta y cinco días hábiles contados a partir de la entrada en vigor del presente Decreto, todos y cada uno de los trámites, procedimientos y los medios de impugnación establecidos en la Ley de Transparencia y Acceso a la Información Pública del Estado de Puebla, la Ley de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Puebla, y demás normativa aplicable, con excepción de la recepción y atención de las solicitudes de acceso a la información y solicitudes de acceso, rectificación, cancelación y oposición de datos personales, que se tramitan a través de la Plataforma Nacional de Transparencia o por el medio en que fue recepcionado.
 
 EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Palacio del Poder Legislativo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los diez días del mes de julio de dos mil veinticinco. Diputada Presidenta. LAURA GUADALUPE VARGAS VARGAS. Rúbrica. Diputado Vicepresidente. JULIO MIGUEL HUERTA GÓMEZ. Rúbrica. Diputado Vicepresidente. RAFAEL ALEJANDRO MICALCO MÉNDEZ. Rúbrica. Diputada Secretaria. MARÍA SOLEDAD AMIEVA ZAMORA. Rúbrica. Diputada Secretaria. ANGÉLICA PATRICIA ALVARADO JUÁREZ. Rúbrica.
 
-Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los diez días del mes de julio de dos mil veinticinco. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. CIUDADANO ALEJANDRO ARMENTA MIER. Rúbrica. El Secretario de Gobernación. CIUDADANO JOSÉ SAMUEL AGUILAR PALA. Rúbrica. El Secretario de Anticorrupción y Buen Gobierno. CIUDADANO ALEJANDRO ESPIDIO REYES. Rúbrica. La Secretaria de Planeación, Finanzas y Administración. CIUDADANA JOSEFINA MORALES GUERRERO. Rúbrica.
+Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los diez días del mes de julio de dos mil veinticinco. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. CIUDADANO ALEJANDRO ARMENTA MIER. Rúbrica. El Secretario de Gobernación. CIUDADANO JOSÉ SAMUEL AGUILAR PALA. Rúbrica. El Secretario Anticorrupción y Buen Gobierno. CIUDADANO ALEJANDRO ESPIDIO REYES. Rúbrica. La Secretaria de Planeación, Finanzas y Administración. CIUDADANA JOSEFINA MORALES GUERRERO. Rúbrica.
 
-*[N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.]*
+**TRANSITORIOS**
 
-P.O. 30 DE JUNIO DE 2026.
+DECRETO del Honorable Congreso del Estado, por el que se reforman la fracción I del artículo 2, las fracciones VI y IX del 3, el último párrafo del 4, el 7, las fracciones V y XXXVII del 8, la fracción IV del 22, el acápite del 175 y el 186, y se derogan la fracción VII del artículo 3, el 67, el 69; todos de la Ley de Transparencia y Acceso a la Información Pública del Estado de Puebla; asimismo se reforman la fracción IV del artículo 2, la fracción VI del 3, las fracciones II y XXXI del 5; y se derogan la fracción VII del artículo 3 y el penúltimo párrafo del artículo 194; todos de la Ley de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Puebla, publicado en el Periódico Oficial del Estado, el martes 30 de junio de 2026, Número 22, Segunda Edición Vespertina, Tomo DCXIV.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO DEL HONORABLE CONGRESO DEL ESTADO, POR EL QUE SE REFORMAN LA FRACCIÓN I DEL ARTÍCULO 2, LAS FRACCIONES VI Y IX DEL 3, EL ÚLTIMO PÁRRAFO DEL 4, EL 7, LAS FRACCIONES V Y XXXVII DEL 8, LA FRACCIÓN IV DEL 22, EL ACÁPITE DEL 175 Y EL 186, Y SE DEROGAN LA FRACCIÓN VII DEL ARTÍCULO 3, EL 67, EL 69; TODOS DE LA LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA DEL ESTADO DE PUEBLA; ASIMISMO SE REFORMAN LA FRACCIÓN IV DEL ARTÍCULO 2, LA FRACCIÓN VI DEL 3, LAS FRACCIONES II Y XXXI DEL 5; Y SE DEROGAN LA FRACCIÓN VII DEL ARTÍCULO 3 Y EL PENÚLTIMO PÁRRAFO DEL ARTÍCULO 194; TODOS DE LA LEY DE PROTECCIÓN DE DATOS PERSONALES EN POSESIÓN DE SUJETOS OBLIGADOS DEL ESTADO DE PUEBLA”.]*
+PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor al día siguiente de su publicación.
 
-**Transitorio PRIMERO.**
+SEGUNDO. Las autoridades garantes que dejarán de fungir como tales de acuerdo con el presente Decreto, deberán transferir los expedientes, archivos, procedimientos y asuntos que correspondan conforme al ámbito de sus atribuciones para su atención, a las autoridades garantes nacionales o locales, según corresponda, de acuerdo a las facultades que contemplan las leyes generales y locales en la materia, dentro del término de 30 días hábiles contados a partir de la entrada en vigor del presente Decreto. Para tales efectos, deberán realizarse las acciones jurídicas y administrativas pertinentes por parte de las autoridades o instancias correspondientes a efecto de dar cumplimiento al presente Decreto.
 
-El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor al día siguiente de su publicación.
+TERCERO. Para llevar a cabo la transferencia a la que refiere el artículo Transitorio que antecede, quedan suspendidos los plazos y términos, hasta en tanto concluya dicha transferencia, así como la transferencia electrónica que deberá realizarse en la Plataforma Nacional de Transparencia.
 
-**Transitorio SEGUNDO.**
+CUARTO. El Comité del Subsistema de Transparencia deberá ajustar su integración a más tardar en sesenta días naturales, a partir de la entrada en vigor del presente Decreto, previa convocatoria que al efecto emita el Órgano Administrativo Desconcentrado de la Secretaría Anticorrupción y Buen Gobierno.
 
-Las autoridades garantes que dejarán de fungir como tales de acuerdo con el presente Decreto, deberán transferir los expedientes, archivos, procedimientos y asuntos que correspondan conforme al ámbito de sus atribuciones para su atención, a las autoridades garantes nacionales o locales, según corresponda, de acuerdo a las facultades que contemplan las leyes generales y locales en la materia, dentro del término de 30 días hábiles contados a partir de la entrada en vigor del presente Decreto.
+QUINTO. El Comité del Subsistema de Transparencia deberá aprobar, en sesión extraordinaria, las reformas a sus reglas de operación y funcionamiento en términos del presente Decreto.
 
-Para tales efectos, deberán realizarse las acciones jurídicas y administrativas pertinentes por parte de las autoridades o instancias correspondientes a efecto de dar cumplimiento al presente Decreto.
+SEXTO. Se derogan todas las disposiciones que se opongan al contenido del presente Decreto.
 
-**Transitorio TERCERO.**
-
-Para llevar a cabo la transferencia a la que refiere el artículo Transitorio que antecede, quedan suspendidos los plazos y términos, hasta en tanto concluya dicha transferencia, así como la transferencia electrónica que deberá realizarse en la Plataforma Nacional de Transparencia.
-
-**Transitorio CUARTO.**
-
-El Comité del Subsistema de Transparencia deberá ajustar su integración a más tardar en sesenta días naturales, a partir de la entrada en vigor del presente Decreto, previa convocatoria que al efecto emita el Órgano Administrativo Desconcentrado de la Secretaría Anticorrupción y Buen Gobierno.
-
-**Transitorio QUINTO.**
-
-El Comité del Subsistema de Transparencia deberá aprobar, en sesión extraordinaria, las reformas a sus reglas de operación y funcionamiento en términos del presente Decreto.
-
-**Transitorio SEXTO.**
-
-Se derogan todas las disposiciones que se opongan al contenido del presente Decreto.
+EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Palacio del Poder Legislativo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veinticinco días del mes de junio de dos mil veintiséis. Diputado Presidente. MARCOS CASTRO MARTÍNEZ. Rúbrica. Diputada Vicepresidenta. ELISA LIMON BALDERRABANO. Rúbrica. Diputada Vicepresidenta. KATHYA SÁNCHEZ RODRÍGUEZ. Rúbrica. Diputada Secretaria. XEL ARIANNA HERNÁNDEZ GARCÍA. Rúbrica. Diputado Secretario. ROBERTO ZATARÁIN LEAL. Rúbrica. Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, para que se publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veinticinco días del mes de junio de dos mil veintiséis. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. CIUDADANO ALEJANDRO ARMENTA MIER. Rúbrica. El Secretario de Gobernación. CIUDADANO JOSÉ SAMUEL AGUILAR PALA. Rúbrica. El Secretario Anticorrupción y Buen Gobierno. C. ALEJANDRO ESPIDIO REYES. Rúbrica

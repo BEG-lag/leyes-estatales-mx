@@ -6,15 +6,12 @@ kind: ley
 jurisdiction: Guerrero
 published: '2017-12-01'
 last_reform: '2019-12-13'
-articles: 101
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=124753&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
+articles: 103
+source: https://congresogro.gob.mx/legislacion/ordinarias/ARCHI/LEY-DE-HACIENDA-MUNICIPAL-DEL-ESTADO-DE-GUERRERO-492-2021-03-10.pdf
+publisher: H. Congreso del Estado de Guerrero
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
-congress_source: https://congresogro.gob.mx/legislacion/ordinarias/ARCHI/LEY-DE-HACIENDA-MUNICIPAL-DEL-ESTADO-DE-GUERRERO-492-2021-03-10.pdf
-corrected_articles:
-- '86'
+audit_date: '2026-12-23'
 ---
 
 # Ley Número 492 de Hacienda Municipal del Estado de Guerrero
@@ -685,29 +682,49 @@ Los adquirientes de predios afectos al pago de derechos de cooperación que se e
 
 ##### Sección Tercera · Servicio de alumbrado público
 
-###### Artículo 77.
+*REFORMADO P.O. EDICIÓN No. 100, DE FECHA VIERNES 13 DE DICIEMBRE DE 2019*
 
-*REFORMADO, P.O. 13 DE DICIEMBRE DE 2019*
+###### Artículo 77.
 
 Es objeto de este derecho la prestación del servicio de alumbrado público para los habitantes de los municipios. Se entenderá por servicio de alumbrado público, la prestación por parte del Ayuntamiento de éste a la ciudadanía en las calles, plazas, jardines y lugares de uso común, a través de la instalación, mantenimiento y conservación, comprendiendo la ampliación, mejora, rehabilitación y reposición de líneas, luminarias, lámparas y accesorios.
 
-Para los efectos de la presente ley este derecho será identificado y reconocido como Derecho de Operación y Mantenimiento del Alumbrado Público
+Para los efectos de la presente ley, este derecho será identificado y reconocido como Derecho de Operación y Mantenimiento del Alumbrado Público.
 
 Se considerarán sujetos de este derecho los contribuyentes que se beneficien con su uso, sin importar que la fuente de alumbrado se encuentre o no frente a su predio, casa habitación o negocio.
 
+*REFORMADO P.O. EDICIÓN No. 100, DE FECHA VIERNES 13 DE DICIEMBRE DE 2019*
+
 ###### Artículo 78.
 
-*REFORMADO, P.O. 13 DE DICIEMBRE DE 2019*
-
-Servirá de base para cálculo del costo de este derecho, el importe total del gasto anual que calcule el Ayuntamiento y proponga al Congreso del Estado para su aprobación en su respectiva Ley de Ingresos, el cual comprenderá los siguientes componentes:
+Servirá de base para el cálculo del costo de este derecho, el importe total del gasto anual que calcule el Ayuntamiento y proponga al Congreso del Estado para su aprobación en su respectiva Ley de Ingresos, el cual comprenderá los siguientes componentes:
 
 I. Costo promedio anual del consumo de la energía eléctrica causada por el alumbrado público en el ejercicio fiscal anterior;
 
-II. Monto de los gastos erogados con motivo de las adquisición o contrataciones necesarias para la ampliación o extensión de la infraestructura del alumbrado público municipal: postes, lámparas, cableado y todo material o recurso humano que se utilice para la prestación del servicio por primera vez;
+II. Monto de los gastos erogados con motivo de las adquisiciones o contrataciones necesarias para la ampliación o extensión de la infraestructura del alumbrado público municipal: postes, lámparas, cableado y todo material o recurso humano que se utilice para la prestación del servicio por primera vez;
 
 III. Monto de los gastos de operación y mantenimiento en el correcto funcionamiento del alumbrado público existente, y
 
 IV. El monto que genere el gasto por la recaudación del Derecho, cuando se realice por un tercero.
+
+*ADICIONADO P.O. EDICIÓN No. 100, DE FECHA VIERNES 13 DE DICIEMBRE DE 2019*
+
+###### Artículo 78 Bis.
+
+Determinada la base en los términos establecidos en el artículo que antecede, la tarifa se obtendrá distribuyendo el monto total en forma justa, proporcional y equitativa, entre los contribuyentes que utilizan el servicio de alumbrado público, atendiendo a la clasificación que conforme a su división territorial catastral, en relación con los polos de desarrollo local definidos, así como a la zona y calle de su ubicación, establezca cada Ayuntamiento.
+
+Los cambios, actualizaciones o cualquier otro acto o hecho que modifique la base e incremente el monto a pagar, solo será aplicable para el año siguiente. A excepción que la modificación reduzca el monto del derecho del servicio de alumbrado público, ésta podrá aplicarse en el ejercicio fiscal que transcurra.
+
+*ADICIONADO P.O. EDICIÓN No. 100, DE FECHA VIERNES 13 DE DICIEMBRE DE 2019*
+
+###### Artículo 78 Ter.
+
+El pago deberá realizarse por el usuario de manera mensual a más tardar el 17 del mes siguiente.
+
+Podrá pagarse en forma anual y anticipada este derecho obteniendo los estímulos fiscales o descuentos que por pronto pago se establezcan en la Ley de Ingresos.
+
+El cobro por concepto de este derecho, lo llevará a cabo el Ayuntamiento en sus oficinas recaudadoras y a través de los recibos con el formato autorizado para ese efecto.
+
+Los Ayuntamientos, previo acuerdo de sus Cabildos, podrán realizar convenios con empresas particulares o para-estatales, para que se hagan cargo de la elaboración y distribución de los recibos, así como para recibir el pago de este derecho en sus cajas recaudadoras, bajo las determinaciones del entero de la recepción de pago y deducción del cobro por la prestación de este servicio.
 
 ##### Sección Cuarta · Comercio ambulante
 
@@ -799,7 +816,7 @@ Las bases, tarifas y cuotas para el cobro de estos derechos, serán fijadas en l
 
 #### Capítulo IV · Productos
 
-##### Sección Única · Sección Única
+##### Sección Única
 
 ###### Artículo 84.
 
@@ -849,6 +866,8 @@ Los convenios o contratos que signen las personas físicas o morales con el Ayun
 
 Contribuciones especiales son las prestaciones establecidas en la ley a cargo de las personas que obtengan un beneficio directo derivado de la ejecución de obras públicas o de otras actividades regulares, continúas y uniformes desarrolladas para satisfacción de las necesidades públicas municipales.
 
+*DEROGADO P.O. EDICIÓN No. 100, DE FECHA VIERNES 13 DE DICIEMBRE DE 2019*
+
 ###### Artículo 86.
 
 Derogado.
@@ -865,7 +884,7 @@ III. Pro-ecología.
 
 #### Capítulo VI · Aprovechamientos
 
-##### Sección Única · Sección Única
+##### Sección Única
 
 ###### Artículo 88.
 
@@ -983,21 +1002,13 @@ En el caso del artículo anterior, el impuesto se cubrirá sobre el número de l
 
 ## TRANSITORIOS
 
-**Transitorio PRIMERO.**
+PRIMERO.- La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guerrero.
 
-La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guerrero.
+SEGUNDO.- Se abroga la Ley de Hacienda Municipal número 677, publicada en el Periódico Oficial del Gobierno del Estado número 1 Alcance, de fecha 3 de enero de 1984.
 
-**Transitorio SEGUNDO.**
+TERCERO.- Remítase al Titular del Ejecutivo del Estado para los efectos legales procedentes.
 
-Se abroga la Ley de Hacienda Municipal número 677, publicada en el Periódico Oficial del Gobierno del Estado número 1 Alcance, de fecha 3 de enero de 1984.
-
-**Transitorio TERCERO.**
-
-Remítase al Titular del Ejecutivo del Estado para los efectos legales procedentes.
-
-**Transitorio CUARTO.**
-
-Publíquese la presente Ley en el Periódico Oficial del Gobierno del Estado de Guerrero.
+CUARTO.- Publíquese la presente Ley en el Periódico Oficial del Gobierno del Estado de Guerrero.
 
 Dada en el Salón de Sesiones del Honorable Poder Legislativo, a los siete días del mes de noviembre del año dos mil diecisiete.
 
@@ -1033,16 +1044,12 @@ LIC. FLORENCIO SALAZAR ADAME.
 
 Rúbrica
 
-*[N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.]*
+*N. DE E. A CONTINUACION SE TRANSCRIBEN LOS ARTICULOS TRANSITORIOS DEL DECRETO DE REFORMAS A LA PRESENTE LEY.*
 
-P.O. 13 DE DICIEMBRE DE 2019.
+DECRETO NÚMERO 276, QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA LEY NÚMERO 492 DE HACIENDA MUNICIPAL DEL ESTADO DE GUERRERO. (Se reforman los artículos 77 y 78, Se adicionan los artículos 78 Bis y 78 Ter y Se deroga el artículo 86).
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 276, QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA LEY NÚMERO 492 DE HACIENDA MUNICIPAL DEL ESTADO DE GUERRERO”.]*
+P.O. EDICIÓN No. 100, DE FECHA VIERNES 13 DE DICIEMBRE DE 2019.
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico oficial del Gobierno del Estado de Guerrero.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guerrero.
-
-**Artículo SEGUNDO.**
-
-Túrnese al Titular del Poder Ejecutivo para efectos de su promulgación, y demás efectos constitucionales y legales conducentes.
+ARTÍCULO SEGUNDO. Túrnese al Titular del Poder Ejecutivo para efectos de su promulgación, y demás efectos constitucionales y legales conducentes.

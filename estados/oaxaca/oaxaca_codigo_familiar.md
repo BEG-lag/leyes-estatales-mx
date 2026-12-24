@@ -7,15 +7,11 @@ jurisdiction: Oaxaca
 published: '2021-12-04'
 last_reform: '2026-09-26'
 articles: 1077
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=153298&tPub=1
-publisher: Suprema Corte de Justicia de la Nación y actualizado con el que publica el congreso del estado
-captured: '2026-12-19'
+source: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/Codigo_Familiar_para_el_Estado_de_Oaxaca_(ref_dto_1655_aprob_LXVI_Legis_18_agosto_2026_PO_39_9a_seccion_26_septiembre_2026).pdf
+publisher: H. Congreso del Estado de Oaxaca
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
-congress_source: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/Codigo_Familiar_para_el_Estado_de_Oaxaca_(ref_dto_1655_aprob_LXVI_Legis_18_agosto_2026_PO_39_9a_seccion_26_septiembre_2026).pdf
-updated_articles:
-- Artículo 155
-- Artículo 179
+audit_date: '2026-12-23'
 ---
 
 # Código Familiar para el Estado de Oaxaca
@@ -46,11 +42,11 @@ La familia es una institución social integrada por dos o más personas unidas e
 
 La Ley protegerá la organización y el desarrollo de las familias.
 
-## Libro PRIMERO · DE LA FAMILIA
+## LIBRO PRIMERO · DE LA FAMILIA
 
-### Título PRIMERO · DEL MATRIMONIO
+### TÍTULO PRIMERO · DEL MATRIMONIO
 
-#### Capítulo I · REQUISITOS NECESARIOS PARA CONTRAERLO
+#### CAPÍTULO I · REQUISITOS NECESARIOS PARA CONTRAERLO
 
 ###### Artículo 6.
 
@@ -142,7 +138,7 @@ Esta prohibición comprende también al curador y a los descendientes de éste y
 
 Si el matrimonio se celebrase en contravención con lo dispuesto en el artículo anterior, el juez nombrará inmediatamente un tutor interino que reciba los bienes y los administre, mientras se obtiene la dispensa.
 
-#### Capítulo II · DE LOS DERECHOS Y OBLIGACIONES QUE NACEN DEL MATRIMONIO
+#### CAPÍTULO II · DE LOS DERECHOS Y OBLIGACIONES QUE NACEN DEL MATRIMONIO
 
 ###### Artículo 18.
 
@@ -186,7 +182,7 @@ El contrato de compraventa sólo podrá celebrarse entre los cónyuges cuando el
 
 Los cónyuges, durante el matrimonio, podrán ejercer los derechos y acciones que tengan el uno en contra del otro, pero la prescripción entre ellos no corre mientras dure el matrimonio.
 
-#### Capítulo III · DEL MATRIMONIO CON RELACIÓN A LOS BIENES DISPOSICIONES GENERALES
+#### CAPÍTULO III · DEL MATRIMONIO CON RELACIÓN A LOS BIENES DISPOSICIONES GENERALES
 
 ###### Artículo 26.
 
@@ -282,7 +278,7 @@ Muerto uno de los cónyuges, continuará el que sobreviva en la posesión y admi
 
 Todo lo relativo a la formación de inventarios y solemnidades de la partición y adjudicación de los bienes, se regirá por lo que disponga el Código de Procedimientos Civiles.
 
-#### Capítulo IV · SOCIEDAD VOLUNTARIA
+#### CAPÍTULO IV · SOCIEDAD VOLUNTARIA
 
 ###### Artículo 48.
 
@@ -326,9 +322,9 @@ Todo pacto que importe cesión de una parte de los bienes propios de cada cónyu
 
 No pueden renunciarse anticipadamente las ganancias que resulten de la sociedad conyugal, pero disuelto el matrimonio o establecida la separación de bienes, pueden los cónyuges renunciar a las ganancias que les correspondan.
 
-#### Capítulo V · Capítulo V
+#### CAPÍTULO V
 
-##### Sección PRIMERA · DE LA SOCIEDAD LEGAL
+##### SECCIÓN PRIMERA · DE LA SOCIEDAD LEGAL
 
 ###### Artículo 54.
 
@@ -366,7 +362,7 @@ Todos los bienes que existan en poder de cualquiera de los cónyuges al hacerse 
 
 Ni la declaración de uno de los cónyuges que afirme ser suya una cosa, ni la confesión del otro, ni ambas, se estimarán pruebas suficientes, aunque sean judiciales.
 
-##### Sección SEGUNDA · ADMINISTRACIÓN DE LA SOCIEDAD LEGAL
+##### SECCIÓN SEGUNDA · ADMINISTRACIÓN DE LA SOCIEDAD LEGAL
 
 ###### Artículo 59.
 
@@ -422,13 +418,11 @@ III. La obligación de pagar alimentos a los acreedores alimentarios; y
 
 IV. Los gastos de inventario y los demás que se causen en la liquidación y entrega de los bienes que formaron el fondo social.
 
-#### Capítulo VI · DE LA SEPARACIÓN DE BIENES
+#### CAPÍTULO VI · DE LA SEPARACIÓN DE BIENES
 
 ###### Artículo 67.
 
-Puede haber separación de bienes en virtud de capitulaciones anteriores al matrimonio o durante éste por convenio de los consortes, o bien por sentencia judicial.
-
-La separación puede comprender no sólo los bienes de que sean dueños los consortes al celebrarse el matrimonio sino también los que adquieran después.
+Puede haber separación de bienes en virtud de capitulaciones anteriores al matrimonio o durante éste por convenio de los consortes, o bien por sentencia judicial. La separación puede comprender no sólo los bienes de que sean dueños los consortes al celebrarse el matrimonio sino también los que adquieran después.
 
 ###### Artículo 68.
 
@@ -478,7 +472,7 @@ Las sentencias dictadas contra uno de los cónyuges en el régimen de separació
 
 Todas las obligaciones que se contraigan para el sostenimiento y amparo de la familia en el régimen de separación de bienes, estarán a cargo solidaria y mancomunadamente de ambos cónyuges, en los términos del artículo 20.
 
-#### Capítulo VII · DE LAS DONACIONES ANTENUPCIALES
+#### CAPÍTULO VII · DE LAS DONACIONES ANTENUPCIALES
 
 ###### Artículo 80.
 
@@ -528,7 +522,7 @@ Las donaciones antenupciales quedarán sin efecto si el matrimonio dejare de efe
 
 Son aplicables a las donaciones antenupciales las reglas de las donaciones comunes, en todo lo que no fueren contrarias a este capítulo.
 
-#### Capítulo VIII · DE LAS DONACIONES ENTRE CONSORTES
+#### CAPÍTULO VIII · DE LAS DONACIONES ENTRE CONSORTES
 
 ###### Artículo 92.
 
@@ -542,7 +536,7 @@ Las donaciones entre consortes pueden ser revocadas libremente y en todo tiempo 
 
 Estas donaciones no se anularán por la superveniencia de hijos, pero se reducirán cuando sean inoficiosas, en los mismos términos que las comunes.
 
-#### Capítulo IX · DE LOS MATRIMONIOS NULOS E ILÍCITOS
+#### CAPÍTULO IX · DE LOS MATRIMONIOS NULOS E ILÍCITOS
 
 ###### Artículo 95.
 
@@ -660,7 +654,7 @@ II. Si no se ha otorgado la previa dispensa que requiere el artículo 16.
 
 Los que infrinjan el artículo anterior, así como los que siendo mayores de edad contraigan matrimonio con un menor sin autorización de los padres de éste, del tutor o del juez en sus respectivos casos, y los que autoricen esos matrimonios, incurrirán en las penas que señala el Código de la materia.
 
-#### Capítulo X · DEL DIVORCIO
+#### CAPÍTULO X · DEL DIVORCIO
 
 ###### Artículo 118.
 
@@ -752,9 +746,9 @@ III. La casa en donde vivirá cada uno de los cónyuges mientras dure el procedi
 
 IV. La cantidad que a título de alimentos el cónyuge debe pagar al otro durante el procedimiento, la forma de hacer el pago y la garantía que deba darse para asegurarlo; y
 
-*REFORMADA, P.O. 25 DE JULIO DE 2026*
+V. La manera de administrar los bienes de la sociedad conyugal durante el procedimiento y la de liquidar dicha sociedad después de ejecutoriado el divorcio, así como la designación de liquidadores, cuando se haya celebrado el matrimonio bajo el régimen de sociedad conyugal. A este efecto, los cónyuges acompañarán un inventario de los bienes adquiridos durante el matrimonio, acordando libremente el destino y disposición de los mismos, precisando en el convenio respectivo su distribución.
 
-V. La manera de administrar los bienes de la sociedad conyugal durante el procedimiento y la de liquidar dicha sociedad después de ejecutoriado el divorcio, así como la designación de liquidadores, cuando se haya celebrado el matrimonio bajo el régimen de sociedad conyugal. A este efecto los cónyuges acompañarán un inventario de los bienes adquiridos durante el matrimonio, acordando libremente el destino y disposición de los mismos, precisando en el convenio respectivo su distribución.
+*Artículo reformado mediante decreto número 1316, aprobado por la LXVI Legislatura del Estado el 10 de febrero del 2026 y publicado en el Periódico Oficial número 30 Décimo tercera sección, de fecha 25 de julio del 2026*
 
 ###### Artículo 127.
 
@@ -784,13 +778,13 @@ En la resolución se fijarán las bases para actualizar la pensión y las garant
 
 ###### Artículo 128 Bis.
 
-*ADICIONADO, P.O. 10 DE ENERO DE 2026*
-
-En caso de divorcio o al momento de dar por terminado el concubinato, la parte que hubiera quedado en desventaja económica tendrá derecho a una pensión compensatoria la cual deberá ser acorde a las posibilidades económicas del cónyuge o concubina que deberá brindarla.
+En caso de divorcio o al momento de dar por terminado el concubinato, la parte que hubiera quedado en desventaja económica tendrá derecho a una pensión compensatoria la cual deberá ser acorde a las posibilidades económicas del cónyuge o concubino que deberá brindarla.
 
 Para efectos del párrafo anterior, se entenderá por pensión compensatoria el deber asistencial y resarcitorio derivado del desequilibrio económico que pueda presentarse entre los cónyuges o concubinos al momento de disolverse el vínculo correspondiente, al no haber podido, durante el matrimonio o concubinato, dedicarse a una actividad remunerada o no haber podido desarrollarse en el ámbito laboral con igual tiempo, oportunidad y diligencia que el otro cónyuge o concubino.
 
 El derecho de recibir pensión compensatoria es irrenunciable, dicha obligación se extingue, cuando la o el acreedor logra un equilibrio económico o supere la necesidad de exigirla.
+
+*Artículo adicionado mediante decreto número 953, aprobado por la LXVI Legislatura del Estado el 23 de diciembre del 2025 y publicado en el Periódico Oficial número 2 Décimo tercera sección, de fecha 10 de enero del 2026*
 
 ###### Artículo 129.
 
@@ -888,9 +882,9 @@ Ejecutoriada la sentencia de divorcio o decretado el divorcio en términos del a
 
 En el divorcio por mutuo consentimiento, el cónyuge que estuviere imposibilitado para trabajar y careciere de bienes propios, tendrá derecho a percibir alimentos del otro. La obligación de éste, cesará en el mismo caso que tratándose del divorcio incausado.
 
-### Título SEGUNDO · DEL PARENTESCO, DE LOS ALIMENTOS Y DE LA VIOLENCIA FAMILIAR.
+### TÍTULO SEGUNDO · DEL PARENTESCO, DE LOS ALIMENTOS Y DE LA VIOLENCIA FAMILIAR.
 
-#### Capítulo I · DEL PARENTESCO
+#### CAPÍTULO I · DEL PARENTESCO
 
 ###### Artículo 139.
 
@@ -928,7 +922,7 @@ En la línea recta, los grados se cuentan por el número de generaciones, o por 
 
 En la línea transversal los grados se cuentan por el número de generaciones, subiendo por una de las líneas y descendiendo por la otra; o por el número de personas que hay de uno a otro de los extremos que se consideren, excluyendo la del progenitor o tronco común.
 
-#### Capítulo II · DE LOS ALIMENTOS
+#### CAPÍTULO II · DE LOS ALIMENTOS
 
 ###### Artículo 148.
 
@@ -1088,7 +1082,7 @@ Lo expuesto en este artículo es aplicable también a la obligación alimentaria
 
 Cuando alguna persona muera por motivo del desempeño de funciones o empleos públicos, sin dejar bienes propios que basten al sostenimiento de sus hijos niñas, niños o adolescentes o persona con discapacidad, el Estado y los Municipios tendrán obligación de proporcionar alimentos a dichos hijos en los mismos términos que si se tratare de hermanos.
 
-#### Capítulo III · DEL REGISTRO DE DEUDORES ALIMENTARIOS MOROSOS
+#### CAPÍTULO III · DEL REGISTRO DE DEUDORES ALIMENTARIOS MOROSOS
 
 ###### Artículo 173.
 
@@ -1110,23 +1104,17 @@ La Jueza o Juez ordenará al Instituto de la Función Registral del Estado de Oa
 
 La anotación marginal a la que hace referencia el párrafo anterior, quedará exenta de pago de derechos al estado.
 
-La Dirección del Registro Civil deberá celebrar convenios con las sociedades de información crediticia a que se refiere la ley de la materia, a fin de proporcionar la información de las personas que se encuentren inscritas en el Registro de Deudores Alimentarios Morosos.
-
-También deberá celebrar convenios con las entidades públicas y los municipios para que brinde información de aquellas personas físicas proveedoras de servicios y las morales representadas o asociadas por personas que se encuentren inscritas en el Registro de Deudores Morosos en términos de la Ley de la materia.
+La Dirección del Registro Civil deberá celebrar convenios con las sociedades de información crediticia a que se refiere la ley de la materia, a fin de proporcionar la información de las personas que se encuentren inscritas en el Registro de Deudores Alimentarios Morosos. También deberá celebrar convenios con las entidades públicas y los municipios para que brinde información de aquellas personas físicas proveedoras de servicios y las morales representadas o asociadas por personas que se encuentren inscritas en el Registro de Deudores Morosos en términos de la Ley de la materia.
 
 La jueza o juez deberá dar vista al Ministerio Público y a la Unidad de Inteligencia Financiera de la Secretaría de Hacienda y Crédito Público de las personas deudoras alimentarias morosas atendiendo al principio de interés superior de la niñez y al principio de máxima protección.
 
-*ADICIONADO, P.O. 1 DE ABRIL DE 2023*
-
 En caso que la persona deudora o deudor alimentario moroso sea un servidor público, de las categorías comprendidas en el artículo 21 de la Ley Orgánica del Poder Ejecutivo del Estado de Oaxaca, el juzgador en el plazo de 10 días hábiles, dará vista a la Secretaría de Honestidad, Transparencia y Función Pública sobre la inscripción de la persona en el Registro de Deudores Alimentarios Morosos.
-
-*ADICIONADO, P.O. 1 DE ABRIL DE 2023*
 
 De igual forma, deberá darse vista en los mismos términos a los órganos de control interno municipales, cuando la persona deudora alimentaria morosa sea un concejal municipal de algún Ayuntamiento del Estado de Oaxaca, o titular de alguna de las dependencias municipales.
 
-*ADICIONADO, P.O. 1 DE ABRIL DE 2023*
-
 La misma regla aplicará en el supuesto que la deudora o deudor alimentario moroso sea el integrante de alguno de los Órganos Autónomos del Estado comprendidos en el artículo 114 y 114 QUÁTER de la Constitución Política del Estado Libre y Soberano de Oaxaca. En dicho caso, la vista se le dará al órgano de control interno del órgano o su equivalente.
+
+*Artículo reformado mediante decreto número 1074, aprobado por la LXV Legislatura del Estado el 22 de marzo del 2023 y publicado en el Periódico Oficial número 13 Vigésimo Sexta sección, de fecha 1 de abril del 2023*
 
 ###### Artículo 176.
 
@@ -1176,13 +1164,11 @@ Hecha la cancelación se hará del conocimiento del Instituto de la Función Reg
 
 La inscripción en el Registro de Deudores Alimentarios Morosos tendrá los efectos siguientes:
 
-*REFORMADA, P.O. 1 DE ABRIL DE 2023*
-
 I. Constituirá prueba plena en los delitos que atentan contra la obligación alimentaria y en los procedimientos administrativos en contra de servidores públicos;
 
 II. Inscribir en el Instituto de la Función Registral del Estado de Oaxaca la cantidad adeudada en los bienes del deudor alimentario;
 
-III. Garantizar la preferencia en el pago de deudas alimentarias.
+III. Garantizar la preferencia en el pago de deudas alimentarias;
 
 IV. Impedir la expedición, renovación, reposición de licencias o permisos para conducir;
 
@@ -1204,7 +1190,7 @@ Queda exento el pago de derechos de inscripción a que refiere este artículo en
 
 *Artículo reformado mediante decreto número 1654, aprobado por la LXVI Legislatura del Estado el 18 de agosto del 2026 y publicado en el Periódico Oficial número 39 Novena sección, de fecha 26 de septiembre del 2026*
 
-#### Capítulo IV · DE LA VIOLENCIA FAMILIAR
+#### CAPÍTULO IV · DE LA VIOLENCIA FAMILIAR
 
 ###### Artículo 180.
 
@@ -1234,9 +1220,9 @@ Los integrantes de la familia tienen derecho a que los demás miembros les respe
 
 Los integrantes de la familia están obligados a evitar conductas que generen violencia familiar.
 
-### Título TERCERO · DE LA FILIACIÓN
+### TÍTULO TERCERO · DE LA FILIACIÓN
 
-#### Capítulo I · DE LOS HIJOS E HIJAS
+#### CAPÍTULO I · DE LOS HIJOS E HIJAS
 
 ###### Artículo 182.
 
@@ -1458,9 +1444,9 @@ Pueden reconocer a sus hijas e hijos naturales los que tengan la edad exigida pa
 
 El menor de edad no puede reconocer a una hija o hijo sin el consentimiento del que o de los que ejerzan sobre él la patria potestad, o a falta de éstos sin la autorización judicial.
 
-*ADICIONADO, P.O. 13 DE DICIEMBRE DE 2025*
-
 Para el cumplimiento de lo dispuesto en el presente artículo, el Oficial del Registro Civil podrá solicitar la colaboración de las instituciones competentes en materia de protección de los Derechos de Niñas, Niños y Adolescentes, con el fin de garantizar el interés superior de la niñez y brindar acompañamiento institucional al menor de edad que pretenda realizar el reconocimiento de una hija o hijo.
+
+*Artículo reformado mediante decreto número 874, aprobado por la LXVI Legislatura del Estado el 2 de diciembre del 2025 y publicado en el Periódico Oficial número 50 Décimo sexta sección de fecha 13 de diciembre del 2025*
 
 ###### Artículo 225.
 
@@ -1474,9 +1460,9 @@ Puede reconocerse a la hija o hijo que no ha nacido o al que ha muerto si ha dej
 
 Los padres pueden reconocer a su hija o hijo conjunta o separadamente.
 
-*ADICIONADO, P.O. 13 DE DICIEMBRE DE 2025*
-
 Tratándose de las personas mexicanas residentes en el extranjero podrán reconocer la filiación de sus hijos menores de edad, mediante instrumento notarial otorgado en Oficina Consular Mexicana con los requisitos previstos en la normativa aplicable, deberá presentarlo ante el Oficial del Registro Civil para los trámites correspondientes.
+
+*Artículo reformado mediante decreto número 874, aprobado por la LXVI Legislatura del Estado el 2 de diciembre del 2025 y publicado en el Periódico Oficial número 50 Décimo sexta sección de fecha 13 de diciembre del 2025*
 
 ###### Artículo 228.
 
@@ -1594,19 +1580,21 @@ II. A recibir alimentos;
 
 III. A percibir la porción hereditaria que fije la ley.
 
-#### Capítulo II · DE LA ADOPCIÓN
+#### CAPÍTULO II · DE LA ADOPCIÓN
+
+*Denominación del Capítulo reformada mediante decreto número 662, aprobado por la LXV Legislatura del Estado el 10 de agosto del 2022, publicado en el Periódico Oficial número 36 Octava Sección,*
+
+de fecha 3 de septiembre del 2022)
 
 ###### Artículo 250.
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE SEPTIEMBRE DE 2022*
 
 La adopción es el acto jurídico por el cual la niña, niño y adolescente, carente de cuidados parentales adquiere de manera plena e irrevocable el vínculo de filiación con quien no lo tiene de forma originaria, restituyéndole su derecho a vivir, crecer y desarrollarse de manera integral, en el seno de una familia. El vínculo de filiación entre el adoptado y el adoptante se constituye solo por sentencia judicial.
 
 El acto de adopción produce efectos legales entre los adoptantes y adoptados, así como entre éstos y la familia de los primeros, como si se tratara de un hijo consanguíneo, quedando extinguida la filiación entre el adoptado y sus progenitores; subsisten, sin embargo, los impedimentos para contraer matrimonio.
 
-###### Artículo 250 Bis.
+*Artículo reformado mediante decreto número 662, aprobado por la LXV Legislatura del Estado el 10 de agosto del 2022 y publicado en el Periódico Oficial número 36 Octava sección, de fecha 3 de septiembre del 2022*
 
-*ADICIONADO, P.O. 13 DE DICIEMBRE DE 2025*
+###### Artículo 250 Bis.
 
 Podrán ser adoptados:
 
@@ -1628,9 +1616,9 @@ IV. Simultáneamente por un solo matrimonio o una sola persona, gemelos, mellizo
 
 V. Cuando se trate de hermanos de diferentes edades, quedará a juicio del Juez decidir sobre la conveniencia de la separación o no de éstos para darlos en adopción.
 
-###### Artículo 251.
+*Artículo adicionado mediante decreto número 874, aprobado por la LXVI Legislatura del Estado el 2 de diciembre del 2025 y publicado en el Periódico Oficial número 50 Décimo sexta sección de fecha 13 de diciembre del 2025*
 
-*REFORMADO, P.O. 13 DE DICIEMBRE DE 2025*
+###### Artículo 251.
 
 Podrán adoptar:
 
@@ -1640,11 +1628,13 @@ II. Los cónyuges en forma conjunta, que al menos tengan dos años de casados;
 
 III. Los concubinos en forma conjunta, que demuestren una convivencia ininterrumpida de al menos dos años;
 
+*Artículo reformado mediante decreto número 874, aprobado por la LXVI Legislatura del Estado el 2 de diciembre del 2025 y publicado en el Periódico Oficial número 50 Décimo sexta sección de fecha 13 de diciembre del 2025*
+
 ###### Artículo 252.
 
-*REFORMADO, P.O. 13 DE DICIEMBRE DE 2025*
+Los cónyuges o concubinos podrán adoptar cuando los dos estén conformes en considerar a la persona adoptada o personas adoptadas como sus hijos. En este caso, bastará que cualquiera de los dos cónyuges, sea mayor de veinticinco años, pero deberá existir la diferencia de edad de diecinueve años entre adoptantes y adoptado.
 
-Los cónyuges o concubinos podrán adoptar cuando los dos estén conformes en considerar a la persona adoptada o personas adoptadas como sus hijos. En este caso, bastará que cualquiera de los dos cónyuges, sea mayor de veinticinco años, pero deberá existir la diferencia de edad de diecinueve años entre adoptantes y adoptado
+*Artículo reformado mediante decreto número 874, aprobado por la LXVI Legislatura del Estado el 2 de diciembre del 2025 y publicado en el Periódico Oficial número 50 Décimo sexta sección de fecha 13 de diciembre del 2025*
 
 ###### Artículo 253.
 
@@ -1712,7 +1702,9 @@ El procedimiento para hacer la adopción será fijado por el Código de Procedim
 
 ###### Artículo 262.
 
-El Juez que apruebe la adopción remitirá copia de las diligencias respectivas al Oficial del Registro Civil del lugar para que levante el acta correspondiente. El Registro Civil se abstendrá de proporcionar información sobre los antecedentes de la familia de origen del adoptado, excepto en los casos siguientes y contando con autorización judicial:
+El Juez que apruebe la adopción remitirá copia de las diligencias respectivas al Oficial del Registro Civil del lugar para que levante el acta correspondiente.
+
+El Registro Civil se abstendrá de proporcionar información sobre los antecedentes de la familia de origen del adoptado, excepto en los casos siguientes y contando con autorización judicial:
 
 I. Para efectos de impedimento para contraer matrimonio; y
 
@@ -1722,9 +1714,9 @@ II. Cuando el adoptado desee conocer sus antecedentes familiares, siempre y cuan
 
 La adopción producirá sus efectos, aunque sobrevengan hijos al adoptante.
 
-### Título CUARTO · DE LA PATRIA POTESTAD
+### TÍTULO CUARTO · DE LA PATRIA POTESTAD
 
-#### Capítulo I · DE LOS EFECTOS DE LA PATRIA POTESTAD RESPECTO DE LA PERSONA DE LOS HIJOS
+#### CAPÍTULO I · DE LOS EFECTOS DE LA PATRIA POTESTAD RESPECTO DE LA PERSONA DE LOS HIJOS
 
 ###### Artículo 264.
 
@@ -1752,7 +1744,7 @@ II. Por los abuelos que a juicio del Juez representen el mayor interés de las n
 
 Si el padre y la madre se separan o viven separados decidirán, de común acuerdo, quién atenderá la guarda y la custodia de los hijos.
 
-En caso de desacuerdo, o de advertirlo necesario, el Juez, con base en el interés superior de la niñez, a la opinión del Ministerio Público, y al resultado de las pruebas periciales en materia de trabajo social y de psicología familiar que oficiosamente habrán de practicárseles a los progenitores, a sus parejas con las que éstos cohabiten y de la (sic) demás pruebas que estimen pertinentes, resolverá lo conducente a la designación de la persona que deba tener la guarda y la custodia del menor, teniendo como objetivo primordial, el cuidar, educar y respetar al niño, niña o adolescente, sin infringir actos de fuerza que atenten contra su integridad física o psíquica.
+En caso de desacuerdo, o de advertirlo necesario, el Juez, con base en el interés superior de la niñez, a la opinión del Ministerio Público, y al resultado de las pruebas periciales en materia de trabajo social y de psicología familiar que oficiosamente habrán de practicárseles a los progenitores, a sus parejas con las que éstos cohabiten y de la demás pruebas que estimen pertinentes, resolverá lo conducente a la designación de la persona que deba tener la guarda y la custodia del menor, teniendo como objetivo primordial, el cuidar, educar y respetar al niño, niña o adolescente, sin infringir actos de fuerza que atenten contra su integridad física o psíquica.
 
 Los hijos habitarán en el domicilio del ascendiente al que se encargue la custodia. El otro progenitor estará obligado a colaborar en su alimentación y conservará los derechos de visita y convivencia con el menor, conforme a las modalidades previstas en el convenio o resolución judicial.
 
@@ -1770,13 +1762,11 @@ Dicho asistente será designado por el Sistema Estatal para el Desarrollo Integr
 
 Si en la escucha, la niña, niño o adolescente manifestaré la negativa de convivir con uno de sus progenitores, el órgano jurisdiccional suspenderá provisionalmente la convivencia y ordenará las medidas y el desahogo de pruebas que considere necesarias para asegurar la estabilidad y desarrollo integral del mismo, levantando dicha medida una vez asegurado que no exista una situación de riesgo o las condiciones sean favorables para la convivencia.
 
-*ADICIONADO, P.O. 1 DE AGOSTO DE 2026*
-
 Las audiencias de escucha a que se refiere el presente artículo serán videograbadas para evitar la repetición y revictimización en el proceso de niñas, niños y adolescentes.
 
-*ADICIONADO, P.O. 1 DE AGOSTO DE 2026*
-
 Las videograbaciones se realizarán con las medidas de seguridad que garanticen la protección de los datos personales sensibles y deben ser resguardadas con absoluta discrecionalidad, atendiendo a los principios de confidencialidad y privacidad.
+
+*Artículo reformado mediante decreto número 1571, aprobado por la LXVI Legislatura del Estado el 7 de julio del 2026 y publicado en el Periódico Oficial número 31 Décima sección, de fecha 1 de agosto del 2026*
 
 ###### Artículo 271.
 
@@ -1820,7 +1810,7 @@ En caso de irracional disenso, resolverá el juez.
 
 Si la resolución del juez es en el sentido de autorizar al menor para contraer obligaciones o comparecer en juicio; los actos jurídicos que sean consecuencia de esta autorización sólo tendrán efectos con relación a la misma niña, niño o adolescente y a sus bienes; pero de ninguna manera afectarán a la persona ni a los bienes de los que ejerzan la patria potestad sobre él.
 
-#### Capítulo II · DE LOS EFECTOS DE LA PATRIA POTESTAD RESPECTO DE LOS BIENES DEL HIJO
+#### CAPÍTULO II · DE LOS EFECTOS DE LA PATRIA POTESTAD RESPECTO DE LOS BIENES DEL HIJO
 
 ###### Artículo 279.
 
@@ -1922,7 +1912,7 @@ Estas medidas se tomarán a instancia de las personas interesadas, del menor cua
 
 Las personas que ejerzan la patria potestad deben entregar a los hijos, luego que éstos se emancipen o lleguen a la mayor edad, todos los bienes y frutos que les pertenezcan.
 
-#### Capítulo III · DE MODOS DE ACABARSE Y SUSPENDERSE LA PATRIA POTESTAD.
+#### CAPÍTULO III · DE MODOS DE ACABARSE Y SUSPENDERSE LA PATRIA POTESTAD.
 
 ###### Artículo 297.
 
@@ -1942,33 +1932,27 @@ La patria potestad se pierde:
 
 I. Cuando el que la ejerce es condenado expresamente a la pérdida de ese derecho, o cuando es condenado, dos o más veces, a pena privativa de libertad mayor de dos años;
 
-*REFORMADA, P.O. 8 DE MARZO DE 2024*
-
 II. Cuando por las costumbres depravadas de quienes la ejercen, malos tratamientos, abandono de sus deberes, violencia vicaria, pudiera comprometerse la salud, la seguridad, o la moralidad de los hijos, aun cuando esos hechos no cayeren bajo la sanción de la Ley penal. Se entiende por maltrato todo acto u omisión dirigido a dominar, someter, controlar o agredir física, psicoemocional o sexualmente al hijo o hija sujeto a la patria potestad;
 
 III. Por la exposición que el que, o los que, ejerzan la patria potestad hicieren de los sujetos a ella, o porque los dejen abandonados por más de seis meses.
-
-*REFORMADA, P.O. 10 DE ENERO DE 2026*
 
 IV. Por incumplimiento total o parcial de la obligación alimentaria por más de 60 días sin causa justificada.
 
 Para efectos de la fracción anterior, es necesario que exista una pensión alimenticia provisional, definitiva o convencional.
 
-*ADICIONADA, P.O. 6 DE ABRIL DE 2024*
-
 V. Cuando el Titular de ella sea condenado por el delito de feminicidio o de feminicidio en grado de tentativa en contra de la madre de las niñas, niños y adolescentes sujetos a la patria potestad.
-
-*ADICIONADA, P.O. 6 DE ABRIL DE 2024*
 
 VI. Por la negativa injustificada y reiterada de cumplir con la convivencia decretada por autoridad competente o en virtud de convenio aprobado judicialmente.
 
-*ADICIONADA, P.O. 6 DE ABRIL DE 2024*
-
 VII. La embriaguez habitual, el uso ilegal y persistente de drogas, estupefacientes o sustancias psicotrópicas sin prescripción médica.
 
-*ADICIONADA, P.O. 6 DE ABRIL DE 2024*
-
 VIII. Cuando el que la ejerza, sea condenado por la comisión de un delito doloso en el que la víctima sea el menor.
+
+*Artículo reformado mediante decreto número 1926, aprobado por la LXV Legislatura del Estado el 6 de marzo del 2024 y publicado en el Periódico Extra de fecha 8 de marzo del 2024*
+
+*Artículo reformado mediante decreto número 2073, aprobado por la LXV Legislatura del Estado el 20 de marzo del 2024 y publicado en el Periódico Oficial número 14 Décimo tercera sección de fecha 6 de abril del 2024*
+
+*Artículo reformado mediante decreto número 890, aprobado por la LXVI Legislatura del Estado el 9 de diciembre del 2025 y publicado en el Periódico Oficial número 2 Décimo primera sección, de fecha 10 de enero del 2026*
 
 ###### Artículo 299.
 
@@ -1986,21 +1970,19 @@ III. Por sentencia condenatoria que imponga como pena esta suspensión; o
 
 IV. Por no permitir que se lleven a cabo las convivencias decretadas por la autoridad judicial o por convenio aprobado judicialmente.
 
-*ADICIONADA, P.O. 6 DE ABRIL DE 2024*
-
 V. Por auto de vinculación a proceso dictado por delito de feminicidio o tentativa de feminicidio cometido por quien ejerza la patria potestad en contra de la madre de la niña o niño sujeto a patria potestad.
 
-*ADICIONADA, P.O. 6 DE ABRIL DE 2024*
-
 VI. Por auto de vinculación a proceso penal por actos que atenten contra la integridad física, la salud, la libertad y la libertad sexual de la mujer, cometido por quien ejerza la patria potestad en contra de la madre de la niña o niño sujeto a la patria potestad.
+
+*Artículo reformado mediante decreto número 2073, aprobado por la LXV Legislatura del Estado el 20 de marzo del 2024 y publicado en el Periódico Oficial número 14 Décimo tercera sección de fecha 6 de abril del 2024*
 
 ###### Artículo 301.
 
 La patria potestad no es renunciable.
 
-### Título QUINTO · DE LA TUTELA
+### TÍTULO QUINTO · DE LA TUTELA
 
-#### Capítulo I · DISPOSICIONES GENERALES
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 302.
 
@@ -2014,7 +1996,7 @@ Tienen incapacidad natural y legal:
 
 I. Los menores de edad; y
 
-II. Los mayores de edad disminuidos o perturbados en su inteligencia, aunque tengan intervalos lúcidos y aquéllos que padezcan alguna afección originada por enfermedad o deficiencia persistente de carácter físico; psicológico o sensorial o por la adicción a sustancias tóxicas como el alcohol, los psicotrópicos o los estupefacientes; siempre que debido a la limitación, o la alteración en la inteligencia que esto les provoque no puedan gobernarse y obligarse por sí mismos, o manifestar su voluntad por algún medio.
+II. Los mayores de edad disminuidos o perturbados en su inteligencia, aunque tengan intervalos lúcidos y aquéllos que padezcan alguna afección originada por enfermedad o deficiencia persistente de carácter físico, psicológico o sensorial o por la adicción a sustancias tóxicas como el alcohol, los psicotrópicos o los estupefacientes; siempre que debido a la limitación, o la alteración en la inteligencia que esto les provoque no puedan gobernarse y obligarse por sí mismos, o manifestar su voluntad por algún medio.
 
 ###### Artículo 304.
 
@@ -2098,7 +2080,7 @@ El Juez de Primera Instancia del domicilio de la persona con discapacidad cuidar
 
 El juez que no cumpla las prescripciones relativas a la tutela, además de las penas en que incurra conforme a las leyes, será responsable de los daños y perjuicios que sufran las personas con discapacidad.
 
-#### Capítulo II · DE LA TUTELA TESTAMENTARIA
+#### CAPÍTULO II · DE LA TUTELA TESTAMENTARIA
 
 ###### Artículo 324.
 
@@ -2144,7 +2126,7 @@ Si por algún nombramiento provisional de tutor o por algún otro motivo, faltar
 
 El adoptante que ejerza la patria potestad tiene derecho de nombrar tutor testamentario a su hijo adoptivo; aplicándose a esta tutela lo dispuesto en los artículos anteriores.
 
-#### Capítulo III · DE LA TUTELA LEGÍTIMA DE LAS NIÑAS, NIÑOS O ADOLESCENTES
+#### CAPITULO III · DE LA TUTELA LEGÍTIMA DE LAS NIÑAS, NIÑOS O ADOLESCENTES
 
 ###### Artículo 335.
 
@@ -2170,7 +2152,7 @@ Si hubiese varios hermanos de igual vínculo, y varios tíos de igual grado, el 
 
 La falta temporal del tutor legítimo se suplirá en los términos establecidos en los dos artículos anteriores.
 
-#### Capítulo IV · DE LA TUTELA LEGÍTIMA DE LOS MAYORES DE EDAD INCAPACES.
+#### CAPÍTULO IV · DE LA TUTELA LEGÍTIMA DE LOS MAYORES DE EDAD INCAPACES.
 
 ###### Artículo 339.
 
@@ -2196,7 +2178,7 @@ A falta de tutor testamentario y de persona que con arreglo a los artículos ant
 
 El tutor del incapacitado que tenga hijos menores bajo su patria potestad, será también tutor de ellos, si no hay otro ascendiente a quien la ley llame al ejercicio de aquel derecho.
 
-#### Capítulo V · DE LA TUTELA LEGÍTIMA DE LOS MENORES ABANDONADOS Y DE LOS ACOGIDOS POR ALGUNA PERSONA, O QUE SE ENCUENTREN EN ESTABLECIMIENTOS DE BENEFICENCIA
+#### CAPÍTULO V · DE LA TUTELA LEGÍTIMA DE LOS MENORES ABANDONADOS Y DE LOS ACOGIDOS POR ALGUNA PERSONA, O QUE SE ENCUENTREN EN ESTABLECIMIENTOS DE BENEFICENCIA
 
 ###### Artículo 345.
 
@@ -2214,7 +2196,7 @@ En el caso del artículo anterior, no es necesario el discernimiento del cargo.
 
 Los responsables de las casas de asistencia, ya sean públicas o privadas, donde se reciban niñas, niños o adolescentes que hayan sido objeto de la violencia familiar, tendrán la custodia de éstos en los términos que prevengan las leyes y los estatutos de la institución. En todo caso, darán aviso al Ministerio Público y a quien corresponda el ejercicio de la patria potestad y no se encuentre señalado como responsable de la violencia familiar.
 
-#### Capítulo VI · DE LA TUTELA DATIVA
+#### CAPÍTULO VI · DE LA TUTELA DATIVA
 
 ###### Artículo 349.
 
@@ -2254,7 +2236,7 @@ En el caso del artículo anterior el juez nombrará, de entre las personas que f
 
 Si la niña, niño o adolescente que se encuentra en el segundo caso previsto por el artículo 354 de este Código, adquiere bienes, el juez le nombrará tutor dativo, de acuerdo con lo que disponen las reglas generales para hacer esos nombramientos.
 
-#### Capítulo VII · DE LA TUTELA CAUTELAR
+#### CAPÍTULO VII · DE LA TUTELA CAUTELAR
 
 ###### Artículo 357.
 
@@ -2274,13 +2256,13 @@ I. Que el tutor tome decisiones convenientes sobre el tratamiento médico y el c
 
 II. Establecer que el tutor tendrá derecho a una retribución en los términos de este Código;
 
-El Juez de lo Familiar, a petición del tutor o del curador, y en caso de no existir éstos; los sustitutos nombrados por el juez tomando en cuenta la opinión del Consejo de Tutelas, podrá modificar las reglas establecidas si las circunstancias o condiciones originalmente tomadas en cuenta por la persona capaz en su designación, han variado al grado que perjudiquen la persona o patrimonio del tutelado.
+El Juez de lo Familiar, a petición del tutor o del curador, y en caso de no existir éstos, los sustitutos nombrados por el juez tomando en cuenta la opinión del Consejo de Tutelas, podrá modificar las reglas establecidas si las circunstancias o condiciones originalmente tomadas en cuenta por la persona capaz en su designación, han variado al grado que perjudiquen la persona o patrimonio del tutelado.
 
 ###### Artículo 360.
 
 El tutor cautelar que se excuse de ejercer la tutela, perderá todo derecho a lo que le hubiere dejado por testamento la persona que lo designó.
 
-#### Capítulo VIII · DE LAS PERSONAS INHÁBILES PARA EL DESEMPEÑO DE LA TUTELA Y DE LAS QUE DEBEN SER SEPARADAS DE ELLA
+#### CAPÍTULO VIII · DE LAS PERSONAS INHÁBILES PARA EL DESEMPEÑO DE LA TUTELA Y DE LAS QUE DEBEN SER SEPARADAS DE ELLA
 
 ###### Artículo 361.
 
@@ -2348,7 +2330,7 @@ En el caso de que trata el artículo anterior, se proveerá a la tutela conforme
 
 Absuelto el tutor, volverá al ejercicio de su encargo. Si es condenado a una pena que no lleve consigo la inhabilitación para desempeñar la tutela volverá a ésta al extinguir su condena, siempre que la pena impuesta no exceda de un año de prisión.
 
-#### Capítulo IX · DE LAS EXCUSAS PARA EL DESEMPEÑO DE LA TUTELA
+#### CAPÍTULO IX · DE LAS EXCUSAS PARA EL DESEMPEÑO DE LA TUTELA
 
 ###### Artículo 368.
 
@@ -2396,7 +2378,7 @@ El tutor, que sin excusa o desechada la que hubiere propuesto, no desempeñe la 
 
 Muerto el tutor que esté desempeñando la tutela, sus herederos o ejecutores testamentarios están obligados a dar aviso al juez, quien proveerá inmediatamente a la persona sujeta a tutela del tutor que corresponda según la ley.
 
-#### Capítulo X · DE LA GARANTÍA QUE DEBEN PRESTAR LOS TUTORES PARA ASEGURAR SU MANEJO
+#### CAPÍTULO X · DE LA GARANTÍA QUE DEBEN PRESTAR LOS TUTORES PARA ASEGURAR SU MANEJO
 
 ###### Artículo 376.
 
@@ -2486,7 +2468,7 @@ Al presentar el tutor su cuenta anual, el curador o el Consejo de Tutelas deben 
 
 Es también obligación del curador y del Consejo de Tutelas, vigilar el estado de las fincas hipotecadas por el tutor o de los bienes entregados en prenda, dando aviso al juez de los deterioros y menoscabo que en ellos hubiere, para que si es notable la disminución del precio, se exija al tutor que asegure con otros bienes los intereses que administra.
 
-#### Capítulo XI · DEL DESEMPEÑO DE LA TUTELA
+#### CAPÍTULO XI · DEL DESEMPEÑO DE LA TUTELA
 
 ###### Artículo 392.
 
@@ -2658,7 +2640,7 @@ El tutor no puede aceptar para sí, a título gratuito u oneroso, la cesión de 
 
 ###### Artículo 429.
 
-El tutor no puede dar en arrendamiento los bienes del incapacitado, por más de cinco años, sino en caso de necesidad o utilidad, previos (sic) el consentimiento del curador y la autorización judicial, observándose en su caso lo dispuesto en el artículo 421 de este Código.
+El tutor no puede dar en arrendamiento los bienes del incapacitado, por más de cinco años, sino en caso de necesidad o utilidad, previos el consentimiento del curador y la autorización judicial, observándose en su caso lo dispuesto en el artículo 421 de este Código.
 
 ###### Artículo 430.
 
@@ -2730,7 +2712,7 @@ Para que pueda hacerse en la retribución de los tutores el aumento extraordinar
 
 El tutor no tendrá derecho a remuneración alguna y restituirá lo que por este título hubiese recibido, si contraviniese lo dispuesto en el artículo 16 de este Código.
 
-#### Capítulo XII · DE LAS CUENTAS DE LA TUTELA
+#### CAPÍTULO XII · DE LAS CUENTAS DE LA TUTELA
 
 ###### Artículo 446.
 
@@ -2796,7 +2778,7 @@ La garantía dada por el tutor no se cancelará, sino cuando las cuentas hayan s
 
 Hasta pasado un mes de la rendición de cuentas, es nulo todo convenio entre el tutor y el pupilo, ya mayor o emancipado, relativo a la administración de la tutela o a las cuentas de la misma.
 
-#### Capítulo XIII · DE LA EXTINCIÓN DE LA TUTELA
+#### CAPITULO XIII · DE LA EXTINCIÓN DE LA TUTELA
 
 ###### Artículo 462.
 
@@ -2806,7 +2788,7 @@ I. Por la muerte del pupilo o porque desaparezca su incapacidad;
 
 II. Cuando la persona sujeta a tutela, entre a la patria potestad por reconocimiento o por adopción.
 
-#### Capítulo XIV · DE LA ENTREGA DE LOS BIENES
+#### CAPÍTULO XIV · DE LA ENTREGA DE LOS BIENES
 
 ###### Artículo 463.
 
@@ -2852,7 +2834,7 @@ Todas las acciones por hechos relativos a la administración de la tutela, que e
 
 Si la tutela hubiere fenecido durante la minoridad, el niño, niña o adolescente que estuvo sujeta a tutela podrá ejercer las acciones correspondientes contra el primer tutor y los que le hubieren sucedido en el cargo, computándose entonces los plazos desde el día en que llegó a la mayor edad. Tratándose de personas con discapacidad, los plazos se computarán desde que por sentencia ejecutoria se declare que cesa dicho estado.
 
-#### Capítulo XV · DEL CURADOR
+#### CAPÍTULO XV · DEL CURADOR
 
 ###### Artículo 474.
 
@@ -2918,7 +2900,7 @@ El curador tiene derecho a ser relevado de la curaduría, pasados diez años des
 
 En los casos en que conforme a este Código tenga que intervenir el curador, cobrará el honorario que señale el arancel a los procuradores, sin que por ningún otro motivo pueda recibir mayor retribución. Si hiciere algunos gastos en el desempeño de su cargo, se le pagarán.
 
-#### Capítulo XVI · DE LOS CONSEJOS DE TUTELA
+#### CAPÍTULO XVI · DE LOS CONSEJOS DE TUTELA
 
 ###### Artículo 487.
 
@@ -2938,7 +2920,7 @@ III. Avisar al juez cuando tenga conocimiento de que los bienes de la persona su
 
 IV. Investigar y poner en conocimiento del juez qué personas carecen de tutor, con el objeto de que se hagan los respectivos nombramientos;
 
-V. Cuidar con especialidad de que los tutores cumplan con la obligación que tienen de destinar preferentemente los recursos del incapacitado (sic) persona sujeta a tutela a la curación de sus enfermedades o a su regeneración, si se trata de ebrios consuetudinarios o de los que abusen habitualmente de las drogas enervantes;
+V. Cuidar con especialidad de que los tutores cumplan con la obligación que tienen de destinar preferentemente los recursos del incapacitado persona sujeta a tutela a la curación de sus enfermedades o a su regeneración, si se trata de ebrios consuetudinarios o de los que abusen habitualmente de las drogas enervantes;
 
 VI. Vigilar el registro de tutelas a fin de que sea llevado en debida forma.
 
@@ -2950,7 +2932,7 @@ El Presidente del Consejo de Tutelas será el ejecutor de las decisiones de ést
 
 Los jueces de Primera Instancia ejercerán una sobrevigilancia sobre el conjunto de los actos del tutor, para impedir, por medio de disposiciones apropiadas, la trasgresión de sus deberes.
 
-#### Capítulo XVII · DEL ESTADO DE INTERDICCIÓN
+#### CAPÍTULO XVII · DEL ESTADO DE INTERDICCIÓN
 
 ###### Artículo 491.
 
@@ -2976,9 +2958,9 @@ Los menores de edad no pueden alegar la nulidad de que hablan los artículos 491
 
 Tampoco pueden alegarla, si han presentado certificados falsos del Registro Civil para hacerse pasar como mayores o han manifestado dolosamente que lo eran.
 
-### Título SEXTO · DE LA EMANCIPACIÓN Y DE LA MAYOR EDAD
+### TÍTULO SEXTO · DE LA EMANCIPACIÓN Y DE LA MAYOR EDAD
 
-#### Capítulo I · DE LA EMANCIPACIÓN
+#### CAPÍTULO I · DE LA EMANCIPACIÓN
 
 ###### Artículo 497.
 
@@ -3002,15 +2984,15 @@ Hecha la emancipación, no puede ser revocada.
 
 La emancipación siempre será decretada por el juez, y la resolución correspondiente se remitirá al Oficial del Registro Civil para que levante el acta respectiva.
 
-#### Capítulo II · DE LA MAYOR EDAD
+#### CAPÍTULO II · DE LA MAYOR EDAD
 
 ###### Artículo 501.
 
 La mayor edad inicia a los 18 años.
 
-### Título SÉPTIMO · DE LOS AUSENTES E IGNORADOS
+### TITULO SÉPTIMO · DE LOS AUSENTES E IGNORADOS
 
-#### Capítulo I · DE LAS MEDIDAS PROVISIONALES EN CASO DE AUSENCIA
+#### CAPÍTULO I · DE LAS MEDIDAS PROVISIONALES EN CASO DE AUSENCIA
 
 ###### Artículo 502.
 
@@ -3114,7 +3096,7 @@ El representante está obligado a promover la publicación de los edictos. La fa
 
 Cuando una persona haya desaparecido y se ignora el lugar dónde se encuentre y quién la represente, el juez a petición de parte o de oficio nombrará un depositario de sus bienes; la citará por edictos publicados durante cinco veces consecutivas en el Periódico Oficial y en otro periódico del último de sus domicilios, si lo hubiere, u otro de mayor circulación en el Estado y en dos de los principales de la capital de la República, señalándole, para que se presente, un plazo que no bajará de tres meses ni pasará de seis y dictará las providencias necesarias para asegurar los bienes.
 
-#### Capítulo II · DE LA DECLARACIÓN DE AUSENCIA
+#### CAPÍTULO II · DE LA DECLARACIÓN DE AUSENCIA
 
 ###### Artículo 523.
 
@@ -3164,7 +3146,7 @@ La declaración de ausencia se publicará tres veces en los periódicos menciona
 
 El fallo que se pronuncie en el juicio de declaración de ausencia, tendrá los recursos que el Código de Procedimientos asigne para los negocios de mayor interés.
 
-#### Capítulo III · DE LOS EFECTOS DE LA DECLARACIÓN DE AUSENCIA
+#### CAPÍTULO III · DE LOS EFECTOS DE LA DECLARACIÓN DE AUSENCIA
 
 ###### Artículo 533.
 
@@ -3248,7 +3230,7 @@ Muerto el que haya obtenido la posesión provisional, le sucederán sus heredero
 
 Si el ausente se presenta o se prueba su existencia antes de que sea declarada la presunción de muerte, recobrará sus bienes. Los que hayan tenido la posesión provisional, hacen suyos todos los frutos industriales que hayan hecho producir a esos bienes y la mitad de los frutos naturales y civiles.
 
-#### Capítulo IV · DE LA ADMINISTRACIÓN DE LOS BIENES DEL AUSENTE CASADO
+#### CAPÍTULO IV · DE LA ADMINISTRACIÓN DE LOS BIENES DEL AUSENTE CASADO
 
 ###### Artículo 552.
 
@@ -3282,7 +3264,7 @@ Si el cónyuge ausente regresa o probare su existencia, quedará restaurada la s
 
 Si la ausencia de los cónyuges fuere simultánea se hará la separación de bienes conforme se previene en este capítulo; y se entregarán a los respectivos herederos los que les correspondan, conforme al capítulo anterior.
 
-#### Capítulo V · DE LA PRESUNCIÓN DE MUERTE DEL AUSENTE
+#### CAPÍTULO V · DE LA PRESUNCIÓN DE MUERTE DEL AUSENTE
 
 ###### Artículo 560.
 
@@ -3298,7 +3280,7 @@ La presunción de muerte por ausencia declarada en la vía de jurisdicción volu
 
 ###### Artículo 561.
 
-Declarada la presunción de muerte, se abrirá el testamento del ausente, si no estuviere ya publicado, conforme al artículo 534 de este Código; los poseedores provisionales darán cuenta de su administración en los términos prevenidos en el artículo 548 de este Código y los herederos y demás interesados entrarán en la posesión definitiva de los bienes sin garantía alguna; la que según la ley se hubiere dado, quedará cancelada.
+Declarada la presunción de muerte, se abrirá el testamento del ausente, si no estuviere ya publicado, conforme al artículo 534 de este Código; los poseedores provisionales darán cuenta de su administración en los términos prevenidos en el artículo 548 de este Código y los herederos y demás interesados entrarán en la posesión definitiva de los bienes sin garantía alguna: la que según la ley se hubiere dado, quedará cancelada.
 
 ###### Artículo 562.
 
@@ -3336,7 +3318,7 @@ En el caso segundo del artículo anterior, los poseedores definitivos serán con
 
 La sentencia que declare la presunción de muerte de una persona casada, pone término a la sociedad conyugal.
 
-#### Capítulo VI · DE LOS EFECTOS DE LA AUSENCIA RESPECTO DE LOS DERECHOS EVENTUALES DEL AUSENTE
+#### CAPÍTULO VI · DE LOS EFECTOS DE LA AUSENCIA RESPECTO DE LOS DERECHOS EVENTUALES DEL AUSENTE
 
 ###### Artículo 569.
 
@@ -3358,7 +3340,7 @@ Lo dispuesto en los dos artículos anteriores debe entenderse sin perjuicio de l
 
 Los que hayan entrado en la herencia harán suyos los frutos percibidos de buena fe, mientras el ausente no comparezca, sus acciones no sean ejercitadas por sus representantes, o por los que, por contrato o por cualquiera otra causa, tengan con él relaciones jurídicas.
 
-#### Capítulo VII · DISPOSICIONES GENERALES
+#### CAPÍTULO VII · DISPOSICIONES GENERALES
 
 ###### Artículo 574.
 
@@ -3372,9 +3354,9 @@ Por causa de ausencia no se suspenden los términos que fija la ley para la pres
 
 El Ministerio Público velará por los intereses del ausente, será oído en todos los juicios que tengan relación con él, y en las declaraciones de ausencia y presunción de muerte.
 
-### Título OCTAVO · DEL PATRIMONIO DE LA FAMILIA
+### TÍTULO OCTAVO · DEL PATRIMONIO DE LA FAMILIA
 
-#### Capítulo ÚNICO · Capítulo ÚNICO
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 577.
 
@@ -3516,9 +3498,9 @@ El Ministerio Público será oído en los procedimientos sobre extinción y redu
 
 Las anotaciones e inscripciones que hagan las oficinas del Instituto de la Función Registral del Estado de Oaxaca, con motivo del patrimonio de la familia, serán hechas sin costo alguno para los interesados.
 
-## Libro SEGUNDO · DE LAS SUCESIONES
+## LIBRO SEGUNDO · DE LAS SUCESIONES
 
-### Título PRIMERO · DISPOSICIONES PRELIMINARES
+### TÍTULO PRIMERO · DISPOSICIONES PRELIMINARES
 
 ###### Artículo 598.
 
@@ -3578,9 +3560,9 @@ Si dos o más coherederos quisieren hacer uso del derecho del tanto, se preferir
 
 El derecho concedido en el artículo 609 de este Código, cesa si la enajenación se hace a un coheredero.
 
-### Título SEGUNDO · DE LA SUCESIÓN POR TESTAMENTO
+### TÍTULO SEGUNDO · DE LA SUCESIÓN POR TESTAMENTO
 
-#### Capítulo I · DE LOS TESTAMENTOS EN GENERAL
+#### CAPITULO I · DE LOS TESTAMENTOS EN GENERAL
 
 ###### Artículo 612.
 
@@ -3600,7 +3582,7 @@ Cuando el testador deje como herederos o legatarios a determinadas clases formad
 
 ###### Artículo 616.
 
-El testador puede encomendar a un tercero que haga la elección de los actos de beneficencia o de los establecimientos públicos o privados a los cuales deban aplicarse los bienes que lega con ese objeto, así como la distribución de las cantidades que a cada uno corresponden
+El testador puede encomendar a un tercero que haga la elección de los actos de beneficencia o de los establecimientos públicos o privados a los cuales deban aplicarse los bienes que lega con ese objeto, así como la distribución de las cantidades que a cada uno corresponden.
 
 ###### Artículo 617.
 
@@ -3626,7 +3608,7 @@ La expresión de una causa contraria a derecho, aunque sea verdadera, se tendrá
 
 El juez que tuviere noticia de que alguno impide a otro testar, se presentará sin demora en la casa del segundo para asegurar el ejercicio de su derecho, y levantará acta en la que se haga constar el hecho que ha motivado su presencia, la persona o personas que causen la violencia y los medios que al efecto hayan empleado o intentado emplear, y si la persona cuya libertad ampara hizo uso de su derecho.
 
-#### Capítulo II · DE LA CAPACIDAD PARA TESTAR
+#### CAPÍTULO II · DE LA CAPACIDAD PARA TESTAR
 
 ###### Artículo 623.
 
@@ -3658,7 +3640,7 @@ Firmarán el acta, además del Notario y de los testigos, el juez y los médicos
 
 Para juzgar de la capacidad del testador, se atenderá especialmente el estado en que se halle al hacer el testamento.
 
-#### Capítulo III · DE LA CAPACIDAD PARA HEREDAR
+#### CAPÍTULO III · DE LA CAPACIDAD PARA HEREDAR
 
 ###### Artículo 630.
 
@@ -3830,7 +3812,7 @@ No puede deducirse acción para declarar la incapacidad, pasados tres años desd
 
 Si el que entró en posesión de la herencia y la pierde después por incapacidad para heredar, hubiere enajenado o gravado todo o parte de los bienes antes de ser emplazado en el juicio en que se discuta su incapacidad y aquel con quien contrató hubiere tenido buena fe, el contrato subsistirá; mas el heredero incapaz estará obligado a indemnizar al legítimo, de todos los daños y perjuicios.
 
-#### Capítulo IV · DE LAS CONDICIONES QUE PUEDEN PONERSE EN LOS TESTAMENTOS
+#### CAPÍTULO IV · DE LAS CONDICIONES QUE PUEDEN PONERSE EN LOS TESTAMENTOS
 
 ###### Artículo 663.
 
@@ -3878,7 +3860,7 @@ En el caso final del artículo que precede, corresponde al que debe pagar el leg
 
 ###### Artículo 674.
 
-La condición de no dar o de no hacer, se tendrá por no puesta. La condición de no impugnar el testamento o alguna de las disposiciones que contenga, so (sic) pena de perder el carácter de heredero o legatario, se tendrá por no puesta.
+La condición de no dar o de no hacer, se tendrá por no puesta. La condición de no impugnar el testamento o alguna de las disposiciones que contenga, so pena de perder el carácter de heredero o legatario, se tendrá por no puesta.
 
 ###### Artículo 675.
 
@@ -3928,7 +3910,7 @@ Cuando el legado deba concluir en un día que es seguro que ha de llegar, se ent
 
 Si el legado consistiere en prestación periódica, el legatario hará suyas todas las cantidades vencidas hasta el día señalado.
 
-#### Capítulo V · DE LOS BIENES DE QUE SE PUEDE DISPONER POR TESTAMENTO Y DE LOS TESTAMENTOS INOFICIOSOS
+#### CAPÍTULO V · DE LOS BIENES DE QUE SE PUEDE DISPONER POR TESTAMENTO Y DE LOS TESTAMENTOS INOFICIOSOS
 
 ###### Artículo 687.
 
@@ -3938,7 +3920,7 @@ Toda persona tiene derecho de disponer libremente de sus bienes por testamento, 
 
 El testador debe dejar alimentos a las personas que se mencionan en las fracciones siguientes:
 
-I. A las y los descendientes, menores de dieciocho años;
+I.- A las y los descendientes, menores de dieciocho años;
 
 II. A las y los descendientes varones que estén imposibilitados de trabajar, y a las hijas que no hayan contraído matrimonio y vivan honestamente; unos y otras aun cuando fueren mayores de dieciocho años;
 
@@ -3984,7 +3966,7 @@ La pensión alimenticia es carga de la masa hereditaria, excepto cuando el testa
 
 No obstante, lo dispuesto en el artículo 694 de este Código, el hijo póstumo tendrá derecho a percibir íntegra la porción que le correspondería como heredero legítimo si no hubiere testamento, a menos que el testador hubiere dispuesto expresamente otra cosa.
 
-#### Capítulo VI · DE LA INSTITUCIÓN DE HEREDERO
+#### CAPÍTULO VI · DE LA INSTITUCIÓN DE HEREDERO
 
 ###### Artículo 697.
 
@@ -4038,7 +4020,7 @@ Si entre varios individuos del mismo nombre y circunstancias no pudiere saberse 
 
 Toda disposición en favor de persona incierta o sobre cosa que no pueda identificarse, será nula, a menos que, por algún evento, puedan resultar ciertas.
 
-#### Capítulo VII · DE LOS LEGADOS
+#### CAPÍTULO VII · DE LOS LEGADOS
 
 ###### Artículo 710.
 
@@ -4370,7 +4352,7 @@ Sólo duran veinte años los legados de que trata el artículo anterior, si fuer
 
 Si la cosa legada estuviere sujeta a usufructo, uso o habitación, el legatario deberá prestarlo hasta que legalmente se extinga.
 
-#### Capítulo VIII · DE LAS SUBSTITUCIONES
+#### CAPÍTULO VIII · DE LAS SUBSTITUCIONES
 
 ###### Artículo 789.
 
@@ -4426,7 +4408,7 @@ Si la carga fuere perpetua, el heredero podrá capitalizarla e imponer el capita
 
 La capitalización e imposición del capital se hará interviniendo la autoridad correspondiente, y con audiencia de los interesados y del Ministerio Público.
 
-#### Capítulo IX · DE LA NULIDAD, REVOCACIÓN Y CADUCIDAD DE LOS TESTAMENTOS
+#### CAPÍTULO IX · DE LA NULIDAD, REVOCACIÓN Y CADUCIDAD DE LOS TESTAMENTOS
 
 ###### Artículo 801.
 
@@ -4490,9 +4472,9 @@ III. Si renuncia a su derecho.
 
 La disposición testamentaria que contenga condición de suceso pasado o presente desconocidos, no caduca aunque la noticia del hecho se adquiera después de la muerte del heredero o legatario, cuyos derechos se transmiten a sus respectivos herederos.
 
-### Título TERCERO · DE LA FORMA DE LOS TESTAMENTOS
+### TÍTULO TERCERO · DE LA FORMA DE LOS TESTAMENTOS
 
-#### Capítulo I · DISPOSICIONES GENERALES
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 815.
 
@@ -4542,7 +4524,7 @@ Lo dispuesto en el párrafo que precede, se observará también por cualquiera q
 
 Si los interesados están ausentes o son desconocidos, la noticia se dará al juez.
 
-#### Capítulo II · DEL TESTAMENTO PÚBLICO ABIERTO
+#### CAPÍTULO II · DEL TESTAMENTO PÚBLICO ABIERTO
 
 ###### Artículo 817.
 
@@ -4590,7 +4572,7 @@ Las formalidades se practicarán acto continuo y el Notario dará fe de haberse 
 
 Faltando alguna de las referidas solemnidades quedará el testamento sin efecto, y el Notario será responsable de los daños y perjuicios e incurrirá además, en la pena de pérdida de oficio.
 
-#### Capítulo III · DEL TESTAMENTO PÚBLICO CERRADO
+#### CAPÍTULO III · DEL TESTAMENTO PÚBLICO CERRADO
 
 ###### Artículo 827.
 
@@ -4638,7 +4620,7 @@ El sordomudo podrá hacer testamento cerrado con tal de que éste vaya escrito, 
 
 ###### Artículo 838.
 
-En el caso del artículo anterior, si el testador no puede firmar la cubierta, se observará lo dispuesto en los artículos 834 y 835 de este Código, dando fe el Notario de la elección que el testador haga de uno de los testigos para que firme por él.
+\- En el caso del artículo anterior, si el testador no puede firmar la cubierta, se observará lo dispuesto en los artículos 834 y 835 de este Código, dando fe el Notario de la elección que el testador haga de uno de los testigos para que firme por él.
 
 ###### Artículo 839.
 
@@ -4688,7 +4670,7 @@ El testamento cerrado quedará sin efecto siempre que se encuentre roto el plieg
 
 Toda persona que tuviere en su poder un testamento cerrado y no lo presente, como está prevenido en el penúltimo y último párrafo del artículo 816 de este Código, o lo sustraiga dolosamente de los bienes del finado, incurrirá en la pena, si fuere heredero por intestado, de pérdida del derecho que pudiere tener, sin perjuicio de la que le corresponda conforme al Código Penal para el Estado Libre y Soberano de Oaxaca.
 
-#### Capítulo IV · TESTAMENTO PÚBLICO SIMPLIFICADO
+#### CAPÍTULO IV · TESTAMENTO PÚBLICO SIMPLIFICADO
 
 ###### Artículo 851.
 
@@ -4706,11 +4688,11 @@ V. Los legatarios podrán reclamar directamente la entrega del inmueble y no les
 
 VI. Fallecido el autor de la sucesión, la adjudicación de bienes hereditarios a los legatarios, se hará en los términos del artículo 882-ter del Código de Procedimientos Civiles del Estado.
 
-#### Capítulo V · DEL TESTAMENTO PRIVADO
+#### CAPÍTULO V · DEL TESTAMENTO PRIVADO
 
 ###### Artículo 852.
 
-El testamento privado está permitido en los casos siguientes:
+\- El testamento privado está permitido en los casos siguientes:
 
 I. Cuando el testador es atacado de una enfermedad tan violenta y grave que no dé tiempo para que concurra Notario a hacer el testamento;
 
@@ -4772,7 +4754,7 @@ Lo dispuesto en el artículo anterior se observará también en el caso de ausen
 
 Sabiéndose el lugar donde se hallan los testigos, serán examinados por exhorto.
 
-#### Capítulo VI · DEL TESTAMENTO MILITAR
+#### CAPÍTULO VI · DEL TESTAMENTO MILITAR
 
 ###### Artículo 863.
 
@@ -4798,15 +4780,15 @@ Los testamentos de los militares del ejército nacional y sus asimilados, se rig
 
 Las disposiciones contenidas en los artículos 855 y 862 de este Código, se observarán también en el testamento militar.
 
-#### Capítulo VII · DEL TESTAMENTO HECHO EN PAÍS EXTRANJERO
+#### CAPÍTULO VII · DEL TESTAMENTO HECHO EN PAÍS EXTRANJERO
 
 ###### Artículo 869.
 
 El testamento público abierto hecho en el extranjero ante jefe de oficinas consulares en ejercicio de funciones notariales, celebrados dentro de su circunscripción y que estén destinados a surtir efectos en el Estado de Oaxaca, será equivalente al otorgado ante Notario del Estado de Oaxaca, en los términos de la Ley del Servicio Exterior Mexicano y su Reglamento, y el testimonio respectivo tendrá plena validez sin necesidad de legalización.
 
-### Título CUARTO · DE LA SUCESIÓN LEGÍTIMA
+### TÍTULO CUARTO · DE LA SUCESIÓN LEGÍTIMA
 
-#### Capítulo I · DISPOSICIONES GENERALES
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 870.
 
@@ -4848,7 +4830,7 @@ Los parientes que se hallaren en el mismo grado heredarán por partes iguales.
 
 Las líneas y grados de parentesco se arreglarán por las disposiciones contenidas en el Capítulo I, Título Segundo, Libro Primero de este Código.
 
-#### Capítulo II · DE LA SUCESIÓN DE LOS DESCENDIENTES.
+#### CAPÍTULO II · DE LA SUCESIÓN DE LOS DESCENDIENTES.
 
 ###### Artículo 877.
 
@@ -4882,7 +4864,7 @@ Concurriendo padres adoptantes y descendientes del adoptado, los primeros sólo 
 
 Si el intestado no fuere absoluto, se deducirá del total de la herencia la parte de que legalmente haya dispuesto el testador, y el resto se dividirá de la manera que disponen los artículos que preceden.
 
-#### Capítulo III · DE LA SUCESIÓN DE LOS ASCENDIENTES.ca
+#### CAPÍTULO III · DE LA SUCESIÓN DE LOS ASCENDIENTES.
 
 ###### Artículo 885.
 
@@ -4908,7 +4890,7 @@ Si concurre el cónyuge del adoptado con los adoptantes, se estará a lo dispues
 
 Los ascendientes, aun cuando sean ilegítimos tienen derecho de heredar a sus descendientes reconocidos.
 
-#### Capítulo IV · DE LA SUCESIÓN DEL CÓNYUGE
+#### CAPÍTULO IV · DE LA SUCESIÓN DEL CÓNYUGE
 
 ###### Artículo 891.
 
@@ -4934,7 +4916,7 @@ El cónyuge recibirá la porción que le corresponda conforme a los dos artícul
 
 A falta de descendientes, ascendientes y hermanos, el cónyuge sucederá en todos los bienes.
 
-#### Capítulo V · DE LA SUCESIÓN DE LOS COLATERALES
+#### CAPÍTULO V · DE LA SUCESIÓN DE LOS COLATERALES
 
 ###### Artículo 897.
 
@@ -4956,7 +4938,7 @@ A falta de hermanos, sucederán sus hijos, dividiéndose la herencia por estirpe
 
 A falta de los llamados en los artículos anteriores, sucederán los parientes más próximos dentro del sexto grado, sin distinción de línea ni consideración al doble vínculo, y heredarán por partes iguales.
 
-#### Capítulo VI · DE LA SUCESIÓN DE LOS CONCUBINOS
+#### CAPÍTULO VI · DE LA SUCESIÓN DE LOS CONCUBINOS
 
 ###### Artículo 902.
 
@@ -4978,7 +4960,7 @@ Si al morir el autor de la herencia, comparece más de una persona reclamando la
 
 El concubino en su caso y la concubina, por si y en representación del hijo habido con el autor de la sucesión, o la madre del menor con derecho a investigar su paternidad, pueden deducir las acciones respectivas dentro del juicio universal, sin necesidad de procedimiento judicial previo.
 
-#### Capítulo VII · DE LA SUCESIÓN DE LA BENEFICIENCIA PÚBLICA.
+#### CAPÍTULO VII · DE LA SUCESIÓN DE LA BENEFICIENCIA PÚBLICA.
 
 ###### Artículo 906.
 
@@ -4988,9 +4970,9 @@ A falta de todos los herederos llamados en los capítulos anteriores, sucederá 
 
 Cuando sea heredera la Beneficencia Pública del Estado y entre lo que corresponda existan bienes raíces que no pueda adquirir conforme al artículo 27 de la Constitución Federal, se venderán los bienes en pública subasta, antes de hacerse la adjudicación aplicándose a la beneficencia el precio que se obtuviere.
 
-### Título QUINTO · DISPOSICIONES COMUNES A LAS SUCESIONES TESTAMENTARIA Y LEGÍTIMAS
+### TÍTULO QUINTO · DISPOSICIONES COMUNES A LAS SUCESIONES TESTAMENTARIA Y LEGÍTIMAS
 
-#### Capítulo I · DE LAS PRECAUCIONES QUE DEBEN ADOPTARSE CUANDO LA VIUDA QUEDE EMBARAZADA
+#### CAPÍTULO I · DE LAS PRECAUCIONES QUE DEBEN ADOPTARSE CUANDO LA VIUDA QUEDE EMBARAZADA
 
 ###### Artículo 908.
 
@@ -5048,7 +5030,7 @@ Para cualquiera de las diligencias que se practiquen conforme a lo dispuesto en 
 
 La división de la herencia se suspenderá hasta que se verifique el parto; más los acreedores podrán ser pagados con mandato judicial.
 
-#### Capítulo II · DEL DERECHO DE ACRECER
+#### CAPÍTULO II · DEL DERECHO DE ACRECER
 
 ###### Artículo 922.
 
@@ -5098,7 +5080,7 @@ El testador puede prohibir o modificar como quiera el derecho de acrecer.
 
 En las herencias intestamentarias si hubiere varios parientes en un mismo grado y alguno o algunos no quisieren o no pudieren heredar, su parte acrecerá a los otros del mismo grado, salvo lo dispuesto en los artículos 879 y 899 de este Código.
 
-#### Capítulo III · DE LA APERTURA Y TRASMISIÓN DE LA HERENCIA
+#### CAPÍTULO III · DE LA APERTURA Y TRASMISIÓN DE LA HERENCIA
 
 ###### Artículo 933.
 
@@ -5116,7 +5098,7 @@ Habiendo albacea nombrado, él deberá promover la declaración a que se refiere
 
 El derecho de reclamar la herencia prescribe en diez años y es trasmisible a los herederos.
 
-#### Capítulo IV · DE LA ACEPTACIÓN Y REPUDIACIÓN DE LA HERENCIA
+#### CAPÍTULO IV · DE LA ACEPTACIÓN Y REPUDIACIÓN DE LA HERENCIA
 
 ###### Artículo 937.
 
@@ -5136,7 +5118,7 @@ La herencia dejada a las niñas, niños y adolescentes, será aceptada por quien
 
 ###### Artículo 941.
 
-Los cónyuges no necesitan la autorización uno del otro para aceptar o repudiar la herencia que les corresponda. La herencia común será aceptada o repudiada por los dos cónyuges, y en caso de discrepancia, resolverá el juez.
+\- Los cónyuges no necesitan la autorización uno del otro para aceptar o repudiar la herencia que les corresponda. La herencia común será aceptada o repudiada por los dos cónyuges, y en caso de discrepancia, resolverá el juez.
 
 ###### Artículo 942.
 
@@ -5226,7 +5208,7 @@ La aceptación en ningún caso produce confusión de los bienes del autor de la 
 
 Toda herencia se entiende aceptada a beneficio de inventario aun cuando no se exprese.
 
-#### Capítulo V · DE LOS ALBACEAS
+#### CAPÍTULO V · DE LOS ALBACEAS
 
 ###### Artículo 964.
 
@@ -5508,7 +5490,7 @@ Los interventores durarán mientras que no se revoque su nombramiento.
 
 ###### Artículo 1019.
 
-Los interventores tendrán la retribución que acuerden los herederos que los nombren y si los nombra el juez, cobrarán conforme a (sic) arancel, como si fueren apoderados.
+Los interventores tendrán la retribución que acuerden los herederos que los nombren y si los nombra el juez, cobrarán conforme a arancel, como si fueren apoderados.
 
 ###### Artículo 1020.
 
@@ -5574,7 +5556,7 @@ La revocación puede hacerse por los herederos, en cualquier tiempo, pero en el 
 
 ###### Artículo 1032.
 
-Cuando el albacea haya recibido del testador algún encargo especial además del de seguir el juicio sucesorio para hacer entrega de los bienes a los herederos, no quedará privado de aquel encargo, por la revocación del nombramiento de albacea que hagan los herederos. En tal caso, se considerará como ejecutor especial y se aplicará lo dispuesto en el artículo 986 de este código..(sic)
+Cuando el albacea haya recibido del testador algún encargo especial además del de seguir el juicio sucesorio para hacer entrega de los bienes a los herederos, no quedará privado de aquel encargo, por la revocación del nombramiento de albacea que hagan los herederos. En tal caso, se considerará como ejecutor especial y se aplicará lo dispuesto en el artículo 986 de este código.
 
 ###### Artículo 1033.
 
@@ -5584,7 +5566,7 @@ Si la revocación se hace sin causa justificada, el albacea removido tiene derec
 
 La remoción no tendrá lugar sino por sentencia pronunciada en el incidente respectivo promovido por parte legítima.
 
-#### Capítulo VI · DEL INVENTARIO Y DE LA LIQUIDACIÓN DE LA HERENCIA
+#### CAPÍTULO VI · DEL INVENTARIO Y DE LA LIQUIDACIÓN DE LA HERENCIA
 
 ###### Artículo 1035.
 
@@ -5654,7 +5636,7 @@ La venta de bienes hereditarios para el pago de deudas y legados, se hará en p�
 
 La mayoría de los interesados, o la autorización judicial en su caso, determinará la aplicación que haya de darse al precio de las cosas vendidas.
 
-#### Capítulo VII · DE LA PARTICIÓN
+#### CAPÍTULO VII · DE LA PARTICIÓN
 
 ###### Artículo 1052.
 
@@ -5708,7 +5690,7 @@ La partición constará en escritura pública, siempre que en la herencia haya b
 
 Los gastos de la partición se rebajarán del fondo común; los que se hagan por el interés particular de alguno de los herederos o legatarios, se imputarán a su haber.
 
-#### Capítulo VIII · DE LOS EFECTOS DE LA PARTICIÓN
+#### CAPÍTULO VIII · DE LOS EFECTOS DE LA PARTICIÓN
 
 ###### Artículo 1064.
 
@@ -5748,7 +5730,7 @@ Por los créditos incobrables no hay responsabilidad.
 
 El heredero cuyos bienes hereditarios fueren embargados o contra quien se pronunciare sentencia en juicio por causa de ellos, tiene derecho de pedir que sus coherederos caucionen la responsabilidad que pueda resultarles y, en caso contrario, que se les prohíba enajenar los bienes que recibieron.
 
-#### Capítulo IX · DE LA RESCISIÓN Y NULIDAD DE LAS PARTICIONES
+#### CAPÍTULO IX · DE LA RESCISIÓN Y NULIDAD DE LAS PARTICIONES
 
 ###### Artículo 1072.
 
@@ -5766,162 +5748,186 @@ La partición hecha con un heredero falso, es nula en cuanto tenga relación con
 
 Si hecha la partición aparecieren algunos bienes omitidos en ella, se hará una división suplementaria, en la cual se observarán las disposiciones contenidas en este título.
 
+ARTÍCULO SEGUNDO. Se derogan del Libro Primero, el Titulo Quinto Del matrimonio, el
+
+Capítulo I Requisitos necesarios para contraerlo y sus artículos 143, 143 Bis, 143 Ter, 143 Quáter, 144, 145, 146, 147, 156, 157, 159 y 160; el Capítulo II De los derechos y obligaciones que nacen del matrimonio y sus artículos 161, 162, 163, 164, 166, 171, 173, 176, y 176 Bis; el
+
+Capítulo III Del contrato de matrimonio con relación a los bienes. Disposiciones Generales y sus artículos 177, 178, 179, 180, 181, 182, 183, 184, 185, 186,187, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198 y 199; el Capítulo IV Sociedad voluntaria y sus artículos 200, 201, 202, 203, 204 y 205; el Capítulo V Sección Primera. De la sociedad legal y sus artículos 206, 207, 208, 209 y 210; la Sección Segunda. Administración de la Sociedad Legal y sus artículos 211, 212, 213, 214, 215, 216, 217 y 218; el Capítulo VI De la separación de bienes y sus artículos 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230 y 231; el Capítulo VII De las donaciones antenupciales y sus artículos 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243 y 244; el Capítulo VIII De las donaciones entre consortes y sus artículos 245, 246 y 247; el Capítulo IX De los matrimonios nulos e ilícitos y sus artículos 248, 253, 254, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 273, 274, 275, 276 y 277; el
+
+Capítulo X Del divorcio y sus artículos 278, 279, 280, 281, 282, 283, 284, 284 Bis, 285, 285 Bis, 285 Ter, 286, 287, 288, 289, 290, 291, 292, 293 y 294. El Titulo Sexto Del parentesco, de los alimentos y de la violencia familiar; el Capítulo I Del parentesco y sus artículos 304, 305, 306, 307, 308, 309, 310, 311 y 312; el Capítulo II De los alimentos y sus artículos 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 323 Bis, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334, 335 y 336; el Capítulo III Del registro de deudores alimentarios morosos y sus artículos 336 Bis I, 336 Bis II, 336 Bis III, 336 Bis IV, 336 Bis V, 336 Bis VI y 336 Bis VII; el Capítulo IV De la violencia familiar y sus artículos 336 Bis A y 336 Bis B. El Titulo Séptimo De la filiación, el Capítulo I De los hijos y sus artículos 336 Bis C, 337, 337 Bis, 339, 340, 341, 342, 343, 344, 345, 346, 347, 348, 348 Bis, 349, 350, 351, 352, 353, 354, 355, 356, 356 Bis, 357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373, 374, 375, 376, 377, 378, 379, 380, 381, 382, 383, 384, 385, 386, 387, 388, 389, 390, 391, 392, 393, 394, 395, 396, 397, 398, 400, 401 y 402; el Capítulo II De la adopción plena y sus artículos 403, 404, 405, 406, 407, 409, 410, 411, 411 Bis, 411 Bis A, 412, 413, 414, 415, 418 y 419. El Titulo Octavo De la patria potestad, el Capítulo I De los efectos de la patria potestad respecto de la persona de los hijos y sus artículos 425, 426, 427, 428, 429, 429 Bis A, 429 Bis B, 430, 432, 433, 434, 435, 436, 437, 438 y 439; el Capítulo II De los efectos de la patria potestad respecto de los bienes del hijo y sus artículos 440, 441, 442, 443, 444, 445, 446, 447, 448, 449, 450, 451, 452, 453, 454, 455, 456 y 457; el Capítulo III De modos de acabarse y suspenderse la patria potestad y sus artículos 458, 459, 460, 461, 462 y 463. El Título Noveno De la tutela, el Capítulo I Disposiciones generales y sus artículos 464, 465, 466, 467, 468, 469, 470, 471, 472, 473, 474, 475, 476, 477, 478, 479, 480, 481, 482, 483, 484, 485; el Capítulo II De la tutela testamentaria y sus artículos 486, 487, 488, 489, 490, 491, 492, 493, 494, 495 y 496; el
+
+Capítulo III De la tutela legítima de los menores y sus artículos 497, 498, 499 y 500; el Capítulo IV De la tutela legítima de los mayores de edad incapaces y sus artículos 501, 502, 503, 504, 505 y 506; el Capítulo V De la tutela legítima de los menores abandonados y de los acogidos por alguna persona, o depositados en establecimientos de beneficencia y sus artículos 507, 508, 509, 509 Bis; el Capítulo VI De la tutela dativa y sus artículos 510, 511, 512, 513, 514, 515, 516 y 517; el Capítulo VII De las personas inhábiles para el desempeño de la tutela y de las que deben ser separadas de ella y sus artículos 518, 519, 520, 522, 523, 524 y 525; el Capítulo VIII De las excusas para el desempeño de la tutela y sus artículos 526, 527, 528, 529, 530, 531, 532 y 533; el Capítulo IX De la garantía que deben prestar los tutores para asegurar su manejo y sus artículos 534, 535, 536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 547, 548 y 549; el Capítulo X Del desempeño de la tutela y sus artículos 550, 551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561, 562, 563, 564, 565, 566, 567, 568, 569, 570, 571, 572,573, 574, 575, 576, 577, 578,579, 580, 581, 582, 583, 584, 585, 586, 587, 588, 589, 590, 591, 592, 593, 594, 595, 596, 597, 598,599, 600, 601, 602 y 603; el Capítulo XI De las cuentas de la tutela y sus artículos 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615, 616, 617, 618 y 619; el Capítulo XII De la extinción de la tutela y su artículo 620; el Capítulo XIII De la entrega de los bienes y sus artículos 621, 622, 623, 624, 625, 626, 627, 628, 629, 630 y 631; el Capítulo XIV Del curador y sus artículos 632, 633, 634, 635, 636, 637, 638, 639, 640, 641, 642, 643 y 644; el Capítulo XV De los Consejos de Tutela y sus artículos 645, 646, 647 y 648; el Capítulo XVI Del estado de interdicción y sus artículos 649, 650, 651, 652, 653 y 654. El Título Décimo De la emancipación y de la mayor edad, el Capítulo I De la emancipación y sus artículos 656, 657, 658 y 659; el Capítulo II De la mayor edad y su artículo 660. El Título Undécimo De los ausentes e ignorados, el Capítulo I De las medidas provisionales en caso de ausencia y sus artículos 661, 662, 663, 664, 666, 667, 668, 669, 670, 671, 672, 673, 674, 675, 676, 677, 678, 679 y 680; el Capítulo II De la Declaración de ausencia y sus artículos 681, 682, 683, 684, 685, 686, 687, 688, 689 y 690; el Capítulo III De los efectos de la declaración de ausencia y sus artículos 691, 692, 693, 694, 695, 696, 697, 698, 699, 700, 701, 702, 703, 704, 705, 706, 707, 708 y 709; el Capítulo IV De la administración de los bienes del ausente casado y sus artículos 710, 711, 712, 713, 714, 715, 716 y 717; el Capítulo V De la presunción de muerte del ausente y sus artículos 718, 719, 720, 721, 722, 723, 724, 725, 726 y 727; el Capítulo VI De los efectos de la ausencia respecto de los derechos eventuales del ausente y sus artículos 728, 729, 730, 731 y 732; el Capítulo VII Disposiciones generales y sus artículos 733, 734 y 735. El Título Duodécimo Del patrimonio de la familia, el Capítulo único y sus artículos 736, 737, 738, 739, 740, 741, 742, 743, 744, 745, 746, 747, 748, 749, 750, 751, 752, 753, 754, 755 y 756. El Libro Tercero De las sucesiones, el Título Primero, Disposiciones preliminares y sus artículos 1184, 1185, 1186, 1187,1188, 1189, 1190, 1191, 1192, 1193, 1194, 1195, 1196 y 1197. El Título Segundo De la sucesión por testamento, el Capítulo I De los testamentos en general y sus artículos 1198, 1199, 1200, 1201, 1202, 1203, 1204, 1205, 1206, 1207 y 1208; el Capítulo II De la capacidad para testar y sus artículos 1209, 1210, 1211, 1212, 1213, 1214 y 1215; el Capítulo III De la capacidad para heredar y sus artículos 1216, 1217, 1218, 1219, 1220, 1221, 1222, 1223, 1224, 1225, 1226, 1227, 1228, 1229, 1230, 1231, 1232, 1233, 1234, 1235, 1236, 1237, 1238, 1239, 1240, 1241, 1242,1243, 1244, 1245, 1246, 1247 y 1248; el Capítulo IV De las condiciones que pueden ponerse en los testamentos y sus artículos 1249, 1250, 1251, 1252, 1253, 1254, 1255, 1256, 1257, 1258, 1259, 1260, 1261, 1262, 1263, 1264, 1265, 1266, 1267, 1268, 1269, 1270, 1271 y 1272; el Capítulo V De los bienes de que se puede disponer por testamento y de los testamentos inoficiosos y sus artículos 1273, 1274, 1275, 1276, 1277, 1278, 1279, 1280, 1281, 1282 y 1283; el Capítulo VI De la institución de heredero y sus artículos 1284, 1285, 1286, 1287, 1288, 1289, 1290, 1291, 1292, 1293, 1294, 1295 y 1296; el Capítulo VII De los Legados y sus artículos 1297, 1298, 1299, 1300, 1301, 1302, 1303, 1304, 1305, 1306, 1307, 1308, 1309, 1310, 1311, 1312, 1313, 1314, 1315, 1316, 1317, 1318, 1319, 1320, 1321, 1322, 1323, 1324, 1325, 1326, 1327, 1328, 1329, 1330, 1331, 1332, 1333, 1334, 1335, 1336, 1337, 1338, 1339, 1340, 1341, 1342, 1343, 1344, 1345, 1346, 1347, 1348, 1349, 1350, 1351, 1352, 1353, 1354, 1355, 1356, 1357, 1358, 1359, 1360, 1361, 1362, 1363, 1364, 1365, 1366, 1367, 1368, 1369, 1370, 1371, 1372, 1373, 1374, 1375 y 1376; el Capítulo VIII De las substituciones y sus artículos 1377, 1378, 1379, 1380, 1381, 1382, 1383, 1384, 1385, 1386, 1387 y 1388; el Capítulo IX De la nulidad, revocación y caducidad de los testamentos y sus artículos 1389, 1390, 1391, 1392, 1393, 1394, 1395, 1396, 1397, 1398, 1399, 1400, 1401 y 1402. El Título Tercero De la forma de los testamentos, el Capítulo I Disposiciones Generales y sus artículos 1403, 1404, 1405, 1406, 1407, 1408, 1409, 1410, 1411, 1412, 1413 y 1414; el Capítulo II Del testamento público abierto y sus artículos 1415, 1416, 1417, 1418, 1419, 1420, 1421, 1422, 1423 y 1424; el Capítulo III Testamento público cerrado y sus artículos 1425, 1426, 1427, 1428, 1429, 1430, 1431, 1432, 1433, 1434, 1435, 1436, 1437, 1438, 1439, 1440, 1441, 1442, 1443, 1444, 1445, 1446, 1447 y 1448; el Capítulo III Bis Testamento público simplificado y su artículo 1448 Bis; el Capítulo IV Del testamento privado y sus artículos 1449, 1450, 1451, 1452, 1453, 1454, 1455, 1456, 1457, 1458, 1459, 1460 y 1461; el Capítulo V Del Testamento militar y sus artículos 1462, 1463, 1464, 1465, 1466 y 1467; el Capítulo VI Del testamento marítimo y del hecho en país extranjero y sus artículos 1468 y 1468 BIS. El Título Cuarto De la sucesión legítima, el Capítulo I Disposiciones generales y sus artículos 1469, 1470, 1471, 1472, 1473, 1474, 1475 y 1476; el Capítulo II De la sucesión de los descendientes y sus artículos 1477, 1478, 1479, 1480, 1481, 1482,1483 y 1484; el Capítulo III De la sucesión de los ascendientes y sus artículos 1485, 1486, 1487, 1488, 1490, 1491; el Capítulo IV De la sucesión del cónyuge y sus artículos 1492, 1493, 1494, 1495, 1496 y 1497; el Capítulo V De la sucesión de los colaterales y sus artículos 1498, 1499, 1500, 1501 y 1502; el Capítulo V BIS De la sucesión de los concubinos y sus artículos 1502 Bis, 1502 Bis A, 1502 Bis B, 1502 Bis C; el Capítulo VI De la sucesión de la Beneficencia Pública y sus artículos 1503 y 1504. El
+
+Título Quinto Disposiciones comunes a las sucesiones testamentaria y legítimas, el Capítulo I De las precauciones que deben adoptarse cuando la viuda quede embarazada y sus artículos 1505, 1506, 1507, 1508, 1509, 1510,1511, 1512, 1513, 1514, 1515, 1516, 1517 y 1518; el Capítulo II Del derecho de acrecer y sus artículos 1519, 1520, 1521, 1522, 1523, 1524, 1525, 1526, 1527, 1528 y 1529; el Capítulo III De la apertura y trasmisión de la herencia y sus artículos 1530, 1531, 1532 y 1533; el Capítulo IV De la aceptación y repudiación de la herencia y sus artículos 1534, 1535, 1536, 1537, 1538, 1539, 1540, 1541, 1542, 1543, 1544, 1545,1546, 1547, 1548, 1549, 1550, 1551, 1552, 1553, 1554, 1555, 1556, 1557, 1558, 1559 y 1560; el Capítulo V De los Albaceas y sus artículos 1561, 1562, 1563, 1564, 1565, 1566, 1567, 1568, 1569, 1570, 1571, 1572, 1573, 1574, 1575, 1576, 1577, 1578, 1579, 1580, 1581, 1582, 1583, 1584, 1585, 1586, 1587, 1588, 1589, 1590, 1591, 1592, 1593, 1594, 1595, 1596, 1597, 1598, 1599, 1600, 1601, 1602, 1603, 1604, 1605, 1606, 1607, 1608, 1609, 1610, 1611, 1612, 1613, 1614, 1615, 1616, 1617, 1618, 1619, 1620, 1621, 1622, 1623, 1624, 1625, 1626, 1627, 1628, 1629, 1630 y 1631; el Capítulo VI Del inventario y de la liquidación de la herencia y sus artículos 1632, 1633, 1634, 1635, 1636, 1637, 1638, 1639, 1640, 1641, 1642, 1643, 1644, 1645, 1646, 1647 y 1648; el Capítulo VII De la partición y sus artículos 1649, 1650, 1651, 1652, 1653, 1654, 1655, 1656, 1657, 1658, 1659 y 1660; el Capítulo VIII De los efectos de la partición y sus artículos 1661, 1662, 1663, 1664, 1665, 1666, 1667 y 1668; el Capítulo IX De la rescisión y nulidad de las particiones y sus artículos 1669, 1670, 1671 y 1672, del Código Civil para el Estado de Oaxaca.
+
 ## TRANSITORIOS
 
-**Transitorio PRIMERO.**
+PRIMERO. - Publíquese el presente Decreto en el Periódico Oficial del Gobierno del Estado.
 
-Publíquese el presente Decreto en el Periódico Oficial del Gobierno del Estado.
+SEGUNDO. - El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Oaxaca.
 
-**Transitorio SEGUNDO.**
+TERCERO. - Se derogan todas las disposiciones legales y reglamentarias del marco jurídico estatal en lo que se opongan al presente Decreto.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Oaxaca.
+N. del E.
 
-**Transitorio TERCERO.**
+A continuación, se transcriben los decretos de reforma del Código Familiar para el Estado de Oaxaca:
 
-Se derogan todas las disposiciones legales y reglamentarias del marco jurídico estatal en lo que se opongan al presente Decreto.
+DECRETO NÚMERO 662
 
-“Dado en el Salón de Sesiones del H. Congreso del Estado, San Raymundo Jalpan, Centro, Oaxaca, a 22 de Octubre de 2021,- Dip. Arsenio Lorenzo Mejía García, Presidente.- Dip. Arcelia López Hernández, Vicepresidenta.- Dip. Rocío Machuca Rojas, Secretaria.- Dip. Maritza Escarlet Vásquez Guerra, Secretaria.- Rúbricas.”
+APROBADO POR LA LXV LEGISLATURA DEL ESTADO EL 10 DE AGOSTO DEL 2022 PUBLICADO EN EL PERIÓDICO OFICIAL NÚMERO 36 OCTAVA SECCIÓN DE FECHA 3 DE SEPTIEMBRE DEL 2022
 
-Por lo tanto, mando que se imprima, publique, circule y se le dé el debido cumplimiento Palacio de Gobierno, Centro, Oax., a 05 de Noviembre de 2021. EL GOBERNADOR CONSTITUCIONAL DEL ESTADO, Mtro. Alejandro Ismael Murat Hinojosa.- Rúbrica.- El Secretario General de Gobierno, Ing. Francisco Javier García López.- Rúbrica.
+ARTÍCULO ÚNICO.- Se REFORMA la denominación del CAPÍTULO II, del TÍTULO TERCERO “DE LA FILIACIÓN” del LIBRO PRIMERO “DE LA FAMILIA”, y el primer párrafo del artículo 250 del Código Familiar para el Estado de Oaxaca.
 
-*[N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.]*
+**TRANSITORIOS**
 
-P.O. 3 DE SEPTIEMBRE DE 2022.
+PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Oaxaca.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚM. 662.- MEDIANTE EL CUAL SE REFORMA LA DENOMINACIÓN DEL CAPÍTULO II, DEL TÍTULO TERCERO “DE LA FILIACIÓN” DEL LIBRO PRIMERO “DE LA FAMILIA”, Y EL PRIMER PÁRRAFO DEL ARTÍCULO 250 DEL CÓDIGO FAMILIAR PARA EL ESTADO DE OAXACA”.]*
+SEGUNDO.- Publíquese el presente Decreto en el Periódico Oficial del Gobierno del Estado de Oaxaca.
 
-**Transitorio PRIMERO.**
+DECRETO NÚMERO 1074 APROBADO POR LA LXV LEGISLATURA DEL ESTADO EL 22 DE MARZO DEL 2023
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Oaxaca.
+PUBLICADO EN EL PERIÓDICO OFICIAL NÚMERO 13 SECCIÓN VIGÉSIMA SEXTA SECCIÓN DE FECHA 1 DE ABRIL DEL 2023
 
-**Transitorio SEGUNDO.**
+ARTÍCULO PRIMERO.- Se ADICIONA la fracción VIII del artículo 21 de la Ley Orgánica del Poder Ejecutivo del Estado de Oaxaca.
 
-Publíquese el presente Decreto en el Periódico Oficial del Gobierno del Estado de Oaxaca.
+ARTÍCULO SEGUNDO.- Se ADICIONA la fracción VIII del artículo 91 y la fracción VI del artículo 126 QUINQUIES, ambos de la Ley Orgánica Municipal del Estado de Oaxaca.
 
-P.O. 1 DE ABRIL DE 2023.
+ARTÍCULO TERCERO.- Se ADICIONA la fracción X del artículo 38 y el numeral 6 del artículo 44, ambos de la Ley Orgánica del Poder Judicial del Estado de Oaxaca.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚM. 1074.- MEDIANTE EL CUAL SE ADICIONA LA FRACCIÓN VIII DEL ARTÍCULO 21 DE LA LEY ORGÁNICA DEL PODER EJECUTIVO DEL ESTADO DE OAXACA; ADICIONA LA FRACCIÓN VIII DEL ARTÍCULO 91 Y LA FRACCIÓN VI DEL ARTÍCULO 126 QUINQUIES, AMBOS DE LA LEY ORGÁNICA MUNICIPAL DEL ESTADO DE OAXACA; ADICIONA LA FRACCIÓN X DEL ARTÍCULO 38 Y EL NUMERAL 6 DEL ARTÍCULO 44, AMBOS DE LA LEY ORGÁNICA DEL PODER JUDICIAL DEL ESTADO DE OAXACA; ADICIONA LA FRACCIÓN IX DEL ARTÍCULO 91 DE LA LEY DE TRANSPARENCIA, ACCESO A LA INFORMACIÓN PÚBLICA Y BUEN GOBIERNO DEL ESTADO DE OAXACA; ADICIONA LA FRACCIÓN X DEL ARTÍCULO 23 DE LA LEY DE LA DEFENSORÍA DE LOS DERECHOS HUMANOS DEL PUEBLO DE OAXACA; REFORMA EL INCISO N. Y SE ADICIONA EL INCISO Ñ. DE LA FRACCIÓN I DEL ARTÍCULO 44; REFORMA EL INCISO M. Y SE ADICIONA EL INCISO N. DE LA FRACCIÓN I DEL ARTÍCULO 45; REFORMA EL INCISO L. Y SE ADICIONA EL INCISO M. DE LA FRACCIÓN I DEL ARTÍCULO 46; SE REFORMA EL INCISO K) Y SE ADICIONA EL INCISO L) DE LA FRACCIÓN I DEL ARTÍCULO 46 BIS, TODOS DE LA LEY ORGÁNICA DE LA FISCALÍA GENERAL DEL ESTADO DE OAXACA; REFORMA EL PRIMER PÁRRAFO Y SE ADICIONA EL PÁRRAFO SEGUNDO RECORRIÉNDOSE LOS SUBSECUENTES DEL ARTÍCULO 143 DE LA LEY DE PROCEDIMIENTO Y JUSTICIA ADMINISTRATIVA PARA EL ESTADO DE OAXACA; ADICIONAN LOS PÁRRAFOS SEXTO, SÉPTIMO Y OCTAVO DEL ARTÍCULO 175 Y SE REFORMA LA FRACCIÓN I DEL ARTÍCULO 179 TODOS DEL CÓDIGO FAMILIAR PARA EL ESTADO DE OAXACA".]*
+ARTÍCULO CUARTO.- Se ADICIONA la fracción IX del artículo 91 de la Ley de Transparencia, Acceso la Información Pública y Buen Gobierno del Estado de Oaxaca.
 
-**Transitorio PRIMERO.**
+ARTÍCULO QUINTO.- Se ADICIONA la fracción X del artículo 23 de la Ley de la Defensoría de los Derechos Humanos del Pueblo de Oaxaca.
 
-Publíquese el presente Decreto en el Periódico Oficial del Gobierno del Estado de Oaxaca.
+ARTÍCULO SEXTO.- Se REFORMA el inciso n y se ADICIONA el inciso ñ de la fracción I del artículo 44. Se REFORMA el inciso m y se ADICIONA el inciso n de la fracción I del artículo 45. Se REFORMA el inciso l y se ADICIONA el inciso m de la fracción I del artículo 46. Se REFORMA el inciso k) y se ADICIONA el inciso l) de la fracción I del artículo 46 Bis, todos de la Ley Orgánica de la Fiscalía General del Estado de Oaxaca.
 
-**Transitorio SEGUNDO.**
+ARTÍCULO SÉPTIMO.- Se REFORMA el primer párrafo y se ADICIONA el párrafo segundo, recorriéndose los subsecuentes del artículo 143 de la Ley de Procedimiento y Justicia Administrativa para el Estado de Oaxaca.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Oaxaca.
+ARTÍCULO OCTAVO.- Se ADICIONAN los párrafos sexto, séptimo y octavo del artículo 175 y se
 
-**Transitorio TERCERO.**
+*REFORMA la fracción I del artículo 179 todos del Código Familiar para el Estado de Oaxaca.*
 
-Se derogan las disposiciones de igual o menor jerarquía que se opongan a lo establecido en el presente Decreto.
+**TRANSITORIOS**
 
-P.O. 8 DE MARZO DE 2024.
+PRIMERO.- Publíquese el presente Decreto en el Periódico Oficial del Gobierno del Estado de Oaxaca.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚM. 1926.- MEDIANTE EL CUAL REFORMA EL ARTÍCULO 7 FRACCIÓN XI DE LA LEY ESTATAL DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DE GÉNERO; SE ADICIONA EL CAPÍTULO I BIS DENOMINADO "VIOLENCIA VICARIA" Y EL ARTÍCULO 404 TER Y 404 QUÁTER AL TÍTULO VIGÉSIMO DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE OAXACA; SE ADICIONA EL INCISO f) AL ARTÍCULO 3 DE LA LEY DE ASISTENCIA Y PREVENCIÓN DE LA VIOLENCIA FAMILIAR; SE REFORMA LA FRACCIÓN II DEL ARTÍCULO 298 DEL CÓDIGO FAMILIAR PARA EL ESTADO DE OAXACA; SE REFORMA EL SEGUNDO PÁRRAFO DEL ARTÍCULO 47 DE LA LEY DE RESPONSABILIDADES ADMINISTRATIVAS DEL ESTADO Y MUNICIPIOS DE OAXACA”.]*
+SEGUNDO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Oaxaca.
 
-**Transitorio PRIMERO.**
+TERCERO.- Se derogan las disposiciones de igual o menor jerarquía que se opongan a lo establecido en el presente Decreto.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Oaxaca.
+DECRETO NÚMERO 1926 APROBADO POR LA LXV LEGISLATURA EL 6 DE MARZO DEL 2024 PUBLICADO EN EL PERIÓDICO OFICIAL EXTRA DE FECHA 8 DE MARZO DEL 2024
 
-**Transitorio SEGUNDO.**
+ARTÍCULO PRIMERO.- Se REFORMA el artículo 7 fracción XI de la Ley Estatal de Acceso de las Mujeres a una Vida Libre de Violencia de Género.
 
-Publíquese el presente Decreto en el Periódico Oficial del Gobierno del Estado de Oaxaca.
+ARTÍCULO SEGUNDO.- Se ADICIONA el Capítulo I Bis. Denominado “Violencia Vicaria” y el artículo 404 Ter y 404 Quater al Título Vigésimo del Código Penal Para el Estado Libre y Soberano de Oaxaca.
 
-**Transitorio TERCERO.**
+ARTÍCULO TERCERO.- Se ADICIONA el inciso f) al artículo 3 de la Ley de Asistencia y Prevención de la Violencia Familiar.
 
-Quedan sin efecto las disposiciones que contravengan el contenido del presente Decreto.
+ARTÍCULO CUARTO.- Se REFORMA la fracción II del artículo 298 del Código Familiar para el Estado de Oaxaca.
 
-P.O. 6 DE ABRIL DE 2024.
+ARTÍCULO QUINTO.- Se REFORMA el segundo párrafo del artículo 47 de la Ley de Responsabilidades Administrativas del Estado y Municipios de Oaxaca.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚM. 2073.- MEDIANTE EL CUAL SE ADICIONAN LAS FRACCIONES V, VI, VII Y VIII AL ARTÍCULO 298, Y LAS FRACCIONES V Y VI AL ARTÍCULO 300 DEL CÓDIGO FAMILIAR PARA EL ESTADO DE OAXACA”.]*
+**TRANSITORIOS**
 
-**Transitorio PRIMERO.**
+PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Oaxaca.
 
-Publíquese el presente Decreto en el Periódico Oficial del Gobierno del Estado de Oaxaca.
+SEGUNDO.- Publíquese el presente Decreto en el Periódico Oficial del Gobierno del Estado de Oaxaca.
 
-**Transitorio SEGUNDO.**
+TERCERO.- Quedan sin efecto las disposiciones que contravengan el contenido del presente Decreto. DECRETO NÚMERO 2073 APROBADO POR LA LXV LEGISLATURA EL 20 DE MARZO DEL 2024 PUBLICADO EN EL PERIÓDICO OFICIAL NÚMERO 14 DÉCIMO TERCERA SECCIÓN DE FECHA 6 DE ABRIL DEL 2024
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Oaxaca.
+ARTÍCULO ÚNICO.- Se ADICIONAN las fracciones V, VI, VII y VIII al artículo 298, y las fracciones V y VI al artículo 300 del Código Familiar para el Estado de Oaxaca.
 
-P.O. 13 DE DICIEMBRE DE 2025.
+**TRANSITORIOS**
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚM. 874.- MEDIANTE EL CUAL REFORMAN LOS ARTÍCULOS 37, 38 Y 40, LA FRACCIÓN IV DEL ARTÍCULO 44, EL ARTÍCULO 45, EL SEGUNDO PÁRRAFO DEL ARTÍCULO 47, EL ARTÍCULO 49, EL SEGUNDO PÁRRAFO DEL ARTÍCULO 52, LOS ARTÍCULOS 54, 61, 65 Y 67, LA FRACCIÓN IX DEL ARTÍCULO 68, LOS ARTÍCULOS 77, 104, 122, 128 Y 131, EL PÁRRAFO SEGUNDO DEL ARTÍCULO 136, EL PÁRRAFO CUARTO DEL ARTÍCULO 137 BIS, LA FRACCIÓN III DEL ARTÍCULO 137 TER, Y EL ARTÍCULO 142; SE ADICIONA EL PÁRRAFO SEGUNDO AL ARTÍCULO 22, EL PÁRRAFO CUARTO AL ARTÍCULO 66 RECORRIÉNDOSE EL SUBSECUENTE, LOS PÁRRAFOS SEGUNDO Y TERCERO AL ARTÍCULO 84, Y EL PÁRRAFO SEXTO AL ARTÍCULO 137 BIS; SE DEROGA LA FRACCIÓN VI DEL ARTÍCULO 44, LAS FRACCIONES III Y IV DEL ARTÍCULO 100, LA FRACCIÓN VIII DEL ARTÍCULO 105, EL ARTÍCULO 115, LA FRACCIÓN III DEL ARTÍCULO 123, Y LA FRACCIÓN IV DEL ARTÍCULO 137 TER, TODOS DEL CÓDIGO CIVIL PARA EL ESTADO DE OAXACA".]*
+PRIMERO.- Publíquese el presente Decreto en el Periódico Oficial del Gobierno del Estado de Oaxaca.
 
-**Transitorio PRIMERO.**
+SEGUNDO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Oaxaca.
 
-Publíquese el presente Decreto en el Periódico Oficial del Gobierno del Estado de Oaxaca.
+DECRETO NÚMERO 874
 
-**Transitorio SEGUNDO.**
+APROBADO POR LA LXVI LEGISLATURA DEL ESTADO EL 2 DE DICIEMBRE DEL 2025 PUBLICADO EN EL PERIÓDICO OFICIAL NÚMERO 50 DÉCIMO SEXTA SECCIÓN DE FECHA 13 DE DICIEMBRE DEL 2025.
 
-El presente Decreto entrará en vigor al día siguiente de su Publicación en el Periódico Oficial del Gobierno del Estado de Oaxaca.
+ARTÍCULO PRIMERO.- Se REFORMAN los artículos 37, 38 y 40; la fracción IV del artículo 44, el artículo 45, el segundo párrafo del artículo 47, el artículo 49, el segundo párrafo del artículo 52, los artículos 54, 61, 65 y 67, la fracción IX del artículo 68, los artículos 77, 104, 122, 128 y 131, el párrafo segundo del artículo 136, el párrafo cuarto del artículo 137 Bis, la fracción III del artículo 137 Ter y el artículo 142; se ADICIONA el párrafo segundo al artículo 22, el párrafo cuarto al artículo 66, recorriéndose el subsecuente; los párrafos segundo y tercero al artículo 84, y el párrafo sexto al artículo 137 bis; se DEROGA la fracción VI del artículo 44, las fracciones III y IV del artículo 100, la fracción VIII del artículo 105, el artículo 115, la fracción III del artículo 123 y la fracción IV del artículo 137 Ter, todos del Código Civil para el Estado de Oaxaca;
 
-**Transitorio TERCERO.**
+ARTÍCULO SEGUNDO.- Se REFORMAN los artículos 251 y 252; y se ADICIONA el párrafo segundo al artículo 224, el párrafo segundo al artículo 227 y el artículo 250 bis; del Código Familiar para el Estado de Oaxaca.
 
-Se derogan las disposiciones de igual o menor jerarquía que se opongan al presente Decreto
+**TRANSITORIOS**
 
-P.O. 10 DE ENERO DE 2026.
+PRIMERO.- Publíquese el presente Decreto en el Periódico Oficial del Gobierno del Estado de Oaxaca.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚM. 890.- MEDIANTE EL CUAL REFORMA LA FRACCIÓN IV DEL ARTÍCULO 298 DEL CÓDIGO FAMILIAR PARA EL ESTADO DE OAXACA”.]*
+SEGUNDO.- El presente Decreto entrará en vigor al día siguiente de su Publicación en el Periódico Oficial del Gobierno del Estado de Oaxaca.
 
-**Transitorio PRIMERO.**
+TERCERO.- Se derogan las disposiciones de igual o menor jerarquía que se opongan al presente Decreto.
 
-Publíquese el presente Decreto en el Periódico Oficial del Gobierno del Estado de Oaxaca.
+DECRETO NÚMERO 890
 
-**Transitorio SEGUNDO.**
+APROBADO POR LA LXVI LEGISLATURA DEL ESTADO EL 9 DE DICIEMBRE DEL 2025 PUBLICADO EN EL PERIÓDICO OFICIAL NÚMERO 2 DÉCIMO PRIMERA SECCIÓN DE FECHA 10 DE ENERO DEL 2026
 
-El presente Decreto entrará en vigor al día siguiente de su publicación.
+ARTÍCULO ÚNICO.- Se REFORMA la fracción IV del artículo 298 del Código Familiar para el Estado de Oaxaca.
 
-**Transitorio TERCERO.**
+**TRANSITORIOS**
 
-Quedan sin efecto todas aquellas disposiciones contrarias al presente Decreto.
+PRIMERO.- Publíquese el presente Decreto en el Periódico Oficial del Gobierno del Estado de Oaxaca.
 
-P.O. 10 DE ENERO DE 2026.
+SEGUNDO.- El presente Decreto entrará en vigor al día siguiente de su publicación.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚM. 953.- MEDIANTE EL CUAL ADICIONA EL ARTÍCULO 128 BIS AL CÓDIGO FAMILIAR PARA EL ESTADO DE OAXACA".]*
+TERCERO.- Quedan sin efecto todas aquellas disposiciones contrarias al presente Decreto.
 
-**Transitorio PRIMERO.**
+DECRETO NÚMERO 953
 
-Publíquese el presente Decreto en el Periódico Oficial del Gobierno del Estado de Oaxaca.
+APROBADO POR LA LXVI LEGISLATURA DEL ESTADO EL 23 DE DICIEMBRE DEL 2025 PUBLICADO EN EL PERIÓDICO OFICIAL NÚMERO 2 DÉCIMO TERCERA SECCIÓN DE FECHA 10 DE ENERO EL 2026
 
-**Transitorio SEGUNDO.**
+ARTÍCULO ÚNICO.- Se ADICIONA el artículo 128 Bis al Código Familiar para el Estado de Oaxaca.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación.
+**TRANSITORIOS**
 
-P.O. 25 DE JULIO DE 2026.
+PRIMERO.- Publíquese el presente Decreto en el Periódico Oficial del Gobierno del Estado de Oaxaca.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚM. 1316.- MEDIANTE EL CUAL REFORMA LA FRACCIÓN V DEL ARTÍCULO 126 DEL CÓDIGO FAMILIAR PARA EL ESTADO DE OAXACA".]*
+SEGUNDO.- El presente Decreto entrará en vigor al día siguiente de su publicación.
 
-**Transitorio PRIMERO.**
+DECRETO NÚMERO 1316
 
-Publíquese el presente Decreto en el Periódico Oficial del Gobierno del Estado de Oaxaca.
+APROBADO POR LA LXVI LEGISLATURA DEL ESTADO EL 10 DE FEBRERO DEL 2026 PUBLICADO EN EL PERIÓDICO OFICIAL NÚMERO 30 DÉCIMO TERCERA SECCIÓN DE FECHA 25 DE JULIO DEL 2026
 
-**Transitorio SEGUNDO.**
+ARTÍCULO ÚNICO.- Se REFORMA la fracción V del artículo 126 del Código Familiar para el Estado de Oaxaca.
 
-El presente Decreto entrará en vigor al día siguiente de su Publicación.
+**TRANSITORIOS**
 
-**Transitorio TERCERO.**
+PRIMERO.- Publíquese el presente Decreto en el Periódico Oficial del Gobierno del Estado de Oaxaca.
 
-Quedan sin efecto todas aquellas disposiciones contrarias al presente Decreto.
+SEGUNDO.- El presente Decreto entrará en vigor al día siguiente de su Publicación.
 
-P.O. 1 DE AGOSTO DE 2026.
+TERCERO.- Quedan sin efecto todas aquellas disposiciones contrarias al presente Decreto.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚM. 1571.- MEDIANTE EL CUAL ADICIONAN LOS PÁRRAFOS CUARTO Y QUINTO AL ARTÍCULO 270 DEL CÓDIGO FAMILIAR PARA EL ESTADO DE OAXACA”.]*
+DECRETO NÚMERO 1571 APROBADO POR LA LXVI LEGISLATURA DEL ESTADO EL 7 DE JULIO DEL 2026 PUBLICADO EN EL PERIÓDICO OFICIAL NÚMERO 31 DÉCIMA SECCIÓN DE FECHA 1 DE AGOSTO DEL 2026
 
-**Transitorio PRIMERO.**
+ARTÍCULO ÚNICO.- Se ADICIONAN los párrafos cuarto y quinto al artículo 270 del Código Familiar para el Estado de Oaxaca.
 
-Publíquese el presente Decreto en el Periódico Oficial del Gobierno del Estado de Oaxaca y en la Gaceta Parlamentaria del Honorable Congreso del Estado Libre y Soberano de Oaxaca.
+**TRANSITORIOS**
 
-**Transitorio SEGUNDO.**
+PRIMERO.- Publíquese el presente Decreto en el Periódico Oficial del Gobierno del Estado de Oaxaca y en la Gaceta Parlamentaria del Honorable Congreso del Estado Libre y Soberano de Oaxaca.
 
-El presente Decreto entrará en vigor a partir del día siguiente a su publicación en el Periódico Oficial del Gobierno del Estado de Oaxaca.
+SEGUNDO.- El presente Decreto entrará en vigor a partir del día siguiente a su publicación en el Periódico Oficial del Gobierno del Estado de Oaxaca.
+
+DECRETO NÚMERO 1654
+
+APROBADO POR LA LXVI LEGISLATURA DEL ESTADO EL 18 DE AGOSTO DEL 2026 PUBLICADO EN EL PERIÓDICO OFICIAL NÚMERO 39 NOVENA SECCIÓN DE FECHA 18 DE AGOSTO DE 2026
+
+ARTÍCULO ÚNICO.- Se ADICIONAN las fracciones IV, V, VI, VII, VIII, XI y X al artículo 179 del Código Familiar para el Estado de Oaxaca.
+
+**TRANSITORIOS**
+
+PRIMERO.- Publíquese el presente Decreto en el Periódico Oficial del Gobierno del Estado de Oaxaca y en la Gaceta Parlamentaria del Honorable Congreso del Estado Libre y Soberano de Oaxaca.
+
+SEGUNDO.- El presente Decreto entrará en vigor a partir del día siguiente a su publicación en el Periódico Oficial del Gobierno del Estado de Oaxaca.
 
 DECRETO NÚMERO 1655
 
-APROBADO POR LA LXVI LEGISLATURA DEL ESTADO EL 18 DE AGOSTO DEL 2026 PUBLICADO EN EL PERIÓDICO OFICIAL NÚMERO 39 NOVENA SECCIÓN DE FECHA 26 DE SEPTIEMBRE DEL 2026 ARTÍCULO ÚNICO.- Se REFORMA el último párrafo del artículo 155 del Código Familiar para el Estado de Oaxaca.
+APROBADO POR LA LXVI LEGISLATURA DEL ESTADO EL 18 DE AGOSTO DEL 2026 PUBLICADO EN EL PERIÓDICO OFICIAL NÚMERO 39 NOVENA SECCIÓN DE FECHA 26 DE SEPTIEMBRE DEL 2026
 
-**Primero.**
+ARTÍCULO ÚNICO.- Se REFORMA el último párrafo del artículo 155 del Código Familiar para el Estado de Oaxaca.
 
-Publíquese el presente Decreto en el Periódico Oficial del Gobierno del Estado de Oaxaca y en la Gaceta Parlamentaria del Honorable Congreso del Estado Libre y Soberano de Oaxaca.
+**TRANSITORIOS**
 
-**Segundo.**
+PRIMERO.- Publíquese el presente Decreto en el Periódico Oficial del Gobierno del Estado de Oaxaca y en la Gaceta Parlamentaria del Honorable Congreso del Estado Libre y Soberano de Oaxaca.
 
-El presente Decreto entrará en vigor a partir del día siguiente a su publicación en el Periódico Oficial del Gobierno del Estado de Oaxaca.
+SEGUNDO.- El presente Decreto entrará en vigor a partir del día siguiente a su publicación en el Periódico Oficial del Gobierno del Estado de Oaxaca.

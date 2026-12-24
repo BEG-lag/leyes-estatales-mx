@@ -7,20 +7,19 @@ jurisdiction: Estado de México
 published: '2002-04-11'
 last_reform: '2024-04-29'
 articles: 64
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=24658&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-10'
+source: https://legislacion.edomex.gob.mx/sites/legislacion.edomex.gob.mx/files/files/pdf/ley/doc/leyvig088.doc
+publisher: Legislatura del Estado de México
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
+transitory_source: 'Suprema Corte de Justicia de la Nación: el congreso publica menos transitorios'
 ---
 
 # Ley que Regula el Régimen de Propiedad en Condominio en el Estado de México
 
-#### Capítulo PRIMERO · DISPOSICIONES GENERALES
+#### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
 
 ###### Artículo 1.
-
-*REFORMADO, G.G. 21 DE OCTUBRE DE 2010*
 
 La presente Ley es de interés público y tiene por objeto establecer las bases para regular la constitución, organización, funcionamiento, modificación, administración y extinción del régimen de propiedad en condominio, así como su convivencia social y solución de controversias entre condóminos y residentes, y entre éstos y su administrador o Comité de Administración.
 
@@ -32,7 +31,7 @@ I. Ley: la Ley que Regula el Régimen de Propiedad en Condominio en el Estado de
 
 II. Escritura constitutiva: documento público, mediante el cual se constituye un inmueble bajo el régimen de propiedad condominal;
 
-III. (DEROGADA, G.G. 21 DE OCTUBRE DE 2010)
+III. Derogado
 
 IV. Condominio: inmueble cuya propiedad pertenece proindiviso a varias personas, que reúne las condiciones y características establecidas en el Código Administrativo del Estado de México y su reglamentación;
 
@@ -50,15 +49,11 @@ X. Reglamento Interior del Condominio: conjunto de acuerdos de observancia oblig
 
 ###### Artículo 3.
 
-*REFORMADO, G.G. 4 DE ABRIL DE 2024*
-
 Son autoridades competentes para la aplicación de la presente Ley, los ayuntamientos, el Poder Judicial del Estado de México, la Consejería Jurídica y las demás que señale el presente ordenamiento.
 
-#### Capítulo SEGUNDO · DEL REGIMEN DE PROPIEDAD EN CONDOMINIO
+#### CAPITULO SEGUNDO · DEL REGIMEN DE PROPIEDAD EN CONDOMINIO
 
 ###### Artículo 4.
-
-*REFORMADO, G.G. 21 DE OCTUBRE DE 2010*
 
 Se considera régimen de propiedad en condominio, aquel que se constituye sobre bienes inmuebles que en razón de sus características físicas, permite a sus titulares tanto el aprovechamiento exclusivo de áreas o construcciones privativas, como el aprovechamiento común de las áreas o construcción que no admiten división, confiriendo a cada condómino un derecho de propiedad exclusivo sobre la unidad privativa, así como un derecho de copropiedad con los demás condóminos, respecto de las áreas o instalaciones comunes.
 
@@ -70,9 +65,7 @@ I. Cuando los diferentes pisos, departamentos, viviendas, locales, áreas o nave
 
 II. Cuando los diferentes pisos departamentos, viviendas, locales, áreas o naves que se construyan dentro de un inmueble, y que cuente éste con elementos comunes e indivisibles, cuya propiedad privada se reserve en los términos del artículo anterior, se destinen a la enajenación de personas distintas;
 
-*REFORMADA, G.G. 21 DE OCTUBRE DE 2010*
-
-III. Cuando el propietario o propietarios de un inmueble lo dividan en diferentes pisos, departamentos, viviendas, locales, áreas o naves, y que entre otros le de un uso habitacional, de abasto, comercio o servicios, industrial o agroindustrial o mixtos, para enajenarlos a distintas personas, siempre que exista un elemento común de propiedad privada indivisible;
+III. Cuando el propietario o propietarios de un inmueble lo dividan en diferentes pisos, departamentos, viviendas, locales, áreas o naves, y que entre otros le de un uso habitacional, de abasto, comercio o servicios, industrial o agroindustrial o mixtos, para enajenarlos a distintas personas, siempre que exista un elemento común de propiedad privada indivisible.
 
 IV. Por disposición testamentaria, siempre que se ajuste a las normas de desarrollo urbano aplicables;
 
@@ -92,8 +85,6 @@ Según la naturaleza de quien los constituya, los condominios serán: de orden p
 
 ###### Artículo 8.
 
-*REFORMADO, G.G. 4 DE SEPTIEMBRE DE 2003*
-
 Los condominios por su estructura podrán ser:
 
 I. Condominio vertical: la modalidad en la cual cada condómino es propietario exclusivo de un piso, departamento, vivienda o local de un edificio y además copropietario de sus elementos o partes comunes, así como del terreno e instalaciones de uso general;
@@ -104,7 +95,7 @@ III. Condominio mixto: La combinación en un mismo predio de las modalidades se�
 
 ###### Artículo 9.
 
-Para constituir el régimen de propiedad en condominio, el propietario o propietarios deberán declarar su voluntad en escritura pública, en la cual se hará constar:
+Para constituir el régimen de propiedad en condominio, el propietario o propietarios deberán declarar su voluntad en escritura publica, en la cual se hará constar:
 
 I. La ubicación, dimensiones y linderos de terreno que corresponda al condominio de que se trate, con la especificación precisa del resto de las áreas, si ésta ubicado dentro de un conjunto urbano. Cuando se trate de grupos de construcciones, los límites de los edificios o secciones que de por sí deban construir condominios independientes, en virtud de que la ubicación y número de copropiedades origine la separación de los condominios en grupos distintos.
 
@@ -118,11 +109,7 @@ V. El uso general del condominio y el particular de cada unidad de propiedad exc
 
 VI. Los bienes de propiedad común, sus medidas y colindancias, usos y datos que permitan su plena identificación;
 
-*REFORMADA, G.G. 4 DE SEPTIEMBRE DE 2003*
-
-VII. Los datos de identificación de la póliza de garantía, para responder de la ejecución de la construcción y de los vicios ocultos de ésta;
-
-*REFORMADA, G.G. 4 DE SEPTIEMBRE DE 2003*
+VII. Los datos de identificación de la pó1iza de garantía, para responder de la ejecución de la construcción y de los vicios ocultos de ésta;
 
 VIII. La obligación de los condóminos de aportar las cuotas que determine la Asamblea para el mantenimiento y administración del condominio, así como para la constitución del fondo de reserva correspondiente;
 
@@ -132,13 +119,9 @@ Al apéndice de la escritura, se agregarán debidamente certificados por fedatar
 
 ###### Artículo 10.
 
-*REFORMADO, G.G. 4 DE SEPTIEMBRE DE 2003*
-
-La escritura constitutiva del régimen de propiedad en condominio de inmuebles, así como los contratos de traslación de dominio y demás actos que afecten la propiedad o el dominio de estos inmuebles, además de cumplir con los requisitos y presupuestos de esta Ley, deberán inscribirse en el Registro Público de la Propiedad y ante el organismo correspondiente, según el caso.
+La escritura constitutiva del régimen de propiedad en condominio de inmuebles, así como los contratos de traslación de dominio y demás actos que afecten la propiedad o el dominio de estos inmuebles, además de cumplir con los requisitos y presupuestos de esta Ley, deberán inscribirse en el Registro Publico de la Propiedad y ante el organismo correspondiente, según el caso.
 
 ###### Artículo 11.
-
-*REFORMADO, G.G. 21 DE OCTUBRE DE 2010*
 
 En todo contrato de adquisición de derechos sobre un piso, departamento, vivienda, local, área o nave, sujeto al régimen de propiedad en condominio, se insertarán las declaraciones y cláusulas conducentes de la escritura constitutiva que prevé el artículo 9 de esta Ley, y se hará constar que se entrega al interesado una copia del Reglamento Interior del Condominio.
 
@@ -148,29 +131,25 @@ Será procedente la modificación del régimen de propiedad en condominio, únic
 
 Para la modificación se observará el mismo procedimiento que para su constitución.
 
-#### Capítulo TERCERO · DE LOS BIENES DE PROPIEDAD EXCLUSIVA Y DE LOS BIENES DE PROPIEDAD COMÚN
+#### CAPITULO TERCERO · DE LOS BIENES DE PROPIEDAD EXCLUSIVA Y
+
+DE LOS BIENES DE PROPIEDAD COMUN
 
 ###### Artículo 13.
 
-*REFORMADO PRIMER PÁRRAFO, G.G. 21 DE OCTUBRE DE 2010*
-
 En el régimen de propiedad en condominio, cada titular disfrutará de sus derechos en calidad de propietario, en los términos previstos en la Legislación Civil del Estado de México.
-
-*REFORMADO, G.G. 4 DE SEPTIEMBRE DE 2003*
 
 El derecho de copropiedad sobre los elementos comunes del inmueble es accesorio e indivisible del derecho de propiedad privativo sobre la unidad de propiedad exclusiva, por lo que no podrá ser enajenable, gravable o embargable separadamente de la misma Unidad.
 
 ###### Artículo 14.
 
-El condominio tendrá derecho exclusivo sobre la unidad de propiedad exclusiva y sus accesorios, así como a la copropiedad de los elementos comunes del condominio.
+El condominio tendrá derecho exclusivo sobre la unidad de propiedad exclusiva y sus accesorios, así como la copropiedad de los elementos comunes del condominio.
 
 Los condóminos y residentes del condominio usarán sus unidades exclusivas de propiedad de acuerdo a lo contenido expresamente en la escritura constitutiva del condominio.
 
 ###### Artículo 15.
 
-Cuando el condómino arrende, subarriende u otorgue en comodato su unidad de propiedad exclusiva, será solidariamente responsable junto con su arrendatario, subarrendatarios o comodatario de sus obligaciones respecto del condominio. El condómino y el residente convendrán entre sí el cumplimiento de las obligaciones ante los demás condóminos y los casos en que el residente podrá tener la representación del condómino en las asambleas que se celebren.
-
-*ADICIONADO, G.G. 4 DE SEPTIEMBRE DE 2003*
+Cuando el condómino arrende, subarriende u otorgue en comodato su unidad de propiedad exclusiva, será solidariamente responsable junto con su arrendatario, subarrendatarios o comoditario de sus obligaciones respecto al condominio. El condómino y el residente convendrán entre sí el cumplimiento de las obligaciones ante los demás condóminos y los casos en que el residente podrá tener la representación del condómino en las asambleas que se celebren.
 
 En la venta de una unidad de propiedad exclusiva que se encuentre en arrendamiento, el arrendatario tendrá el derecho de preferencia para su adquisición, quedando en segundo término el derecho de los copropietarios.
 
@@ -190,11 +169,7 @@ V. Solicitar a la administración y a la mesa directiva información respecto al
 
 VI. Acudir ante las mesas de arbitraje a efecto de excusarse del pago de cuotas, cuando éstas no sean fijadas en asamblea por mayoría de los condóminos o se demuestre que resultan excesivas para el fin que se pretenden destinar;
 
-*REFORMADA, G.G. 10 DE MARZO DE 2022*
-
 VII. Acudir a las mesas de arbitraje o a la mediación y conciliación, según sea el caso, para solicitar su intervención por violaciones a la presente Ley, o al Reglamento Interior del Condominio, por autoridades o particulares, y
-
-*ADICIONADA, G.G. 10 DE MARZO DE 2022*
 
 VIII. Recibir asesoría gratuita, orientación, información y asistencia inclusiva, considerando las condiciones sociales de los habitantes, por parte de las autoridades estatales y municipales en materia del régimen de propiedad en condominio, gestión social, atención condominal y lo relacionado con éstas en materia administrativa y de resolución de conflictos.
 
@@ -218,8 +193,6 @@ Serán copropiedad, sólo de los condóminos colindantes, los entrepisos, muros 
 
 ###### Artículo 19.
 
-*REFORMADO, G.G. 21 DE OCTUBRE DE 2010*
-
 La renuncia que haga un condómino respecto de los derechos de gozar o usar los bienes, servicios o instalaciones de uso común, no es causa excluyente para cumplir con las obligaciones que impone esta Ley, la escritura constitutiva, el Reglamento Interior del Condominio y demás disposiciones legales aplicables.
 
 ###### Artículo 20.
@@ -234,7 +207,7 @@ III. Aún en el interior de su propiedad, realizar todo acto que impida o haga m
 
 IV. Construir o delimitar las áreas de estacionamiento o de uso común con edificaciones o con algún otro tipo de material;
 
-V. (DEROGADA, G.G. 29 DE ABRIL DE 2024)
+V. Derogado.
 
 VI. En el caso de condominios para uso comercial o industrial, destinarlos a un giro distinto al establecido en la escritura constitutiva, siempre y cuando este sea de los permitidos por el respectivo Plan de Desarrollo Urbano;
 
@@ -256,7 +229,7 @@ Los condóminos y residentes de los departamentos ubicados en planta baja y prim
 
 Cada propietario podrá realizar las obras y reparaciones necesarias al interior de su unidad de propiedad exclusiva, quedando prohibida toda modificación o innovación que afecte la estructura, muros de carga u otros elementos esenciales del edificio o que puedan perjudicar su estabilidad, seguridad, salubridad o comodidad.
 
-Queda prohibido abrir claros o ventanas, pintar o decorar la fachada o las paredes exteriores o realizar remodelaciones que rompan con el diseño del conjunto o que perjudique la estética general del condominio.
+Queda prohibido abrir claros o ventanas, pintar, o decorar la fachada o las paredes exteriores o realizar remodelaciones que rompan con el diseño del conjunto o que perjudique la estética general del condominio.
 
 ###### Artículo 23.
 
@@ -272,11 +245,9 @@ I. Las obras necesarias para mantener la seguridad, estabilidad y conservación 
 
 II. Para realizar obras que se traduzcan en mejor aspecto o mayor comodidad, que no aumenten el valor del condominio u obras que sin ser necesarias si lo aumenten, se requerirá el voto aprobatorio de las dos terceras partes de los condóminos;
 
-*REFORMADA, G.G. 4 DE SEPTIEMBRE DE 2003*
+III. El enajenante es responsable de los vicios de construcción del condominio. El resto de los condóminos podrá proceder a la reparación de los mismos en la proporción que cada uno represente sobre el valor total del condominio, dejando a salvo sus derechos para repetir contra aquél o hacer efectiva la pó1iza de garantía que prevé el artículo 9 de esta Ley.
 
-III. El enajenante es responsable de los vicios de construcción del condominio. El resto de los condóminos podrá proceder a la reparación de los mismos en la proporción que cada uno represente sobre el valor total del condominio, dejando a salvo sus derechos para repetir contra aquél o hacer efectiva la póliza de garantía que prevé el artículo 9 de esta Ley.
-
-Se prohíben todos los actos y obras que pongan en peligro la seguridad, estabilidad y conservación de la construcción o afecten la comodidad del condómino; los que impidan permanentemente el uso de una parte o servicio común, aunque sea a uno sólo de los condóminos; y los que dañen o demeriten cualquiera de las unidades de propiedad exclusiva. En los dos últimos casos las obras podrán llevarse a cabo, si existe acuerdo unánime entre los condóminos y en el último, además, si se indemniza al afectado a su plena satisfacción.
+Se prohiben todos los actos y obras que pongan en peligro la seguridad, estabilidad y conservación de la construcción o afecten la comodidad del condómino; los que impidan permanentemente el uso de una parte o servicio común, aunque sea a uno sólo de los condóminos; y los que dañen o demeriten cualquiera de las unidades de propiedad exclusiva. En los dos últimos casos las obras podrán llevarse a cabo, si existe acuerdo unánime entre los condóminos y en el último, además, si se indemniza al afectado a su plena satisfacción.
 
 ###### Artículo 25.
 
@@ -294,7 +265,7 @@ Queda prohibido que una misma persona por sí o por medio de otra, adquiera más
 
 Iguales sanciones se les aplicarán a las personas que siendo propietarias de inmuebles en el centro de población correspondiente, por sí o por interpósita persona, adquieran una unidad de propiedad exclusiva en condominios construidos o financiados por organismos públicos.
 
-#### Capítulo CUARTO · DE LA ADMINISTRACION DE LOS CONDOMINIOS
+#### CAPITULO CUARTO · DE LA ADMINISTRACION DE LOS CONDOMINIOS
 
 ###### Artículo 28.
 
@@ -302,33 +273,23 @@ Las asambleas serán de dos tipos: generales y extraordinarias; para su celebrac
 
 I. Las generales se celebrarán por lo menos cada seis meses y tanto éstas como las extraordinarias, cuantas veces sean convocadas conforme a esta Ley y al reglamento interior del condominio;
 
-*REFORMADA, G.G. 4 DE SEPTIEMBRE DE 2003*
-
 II. Cada condómino gozará de un voto por unidad de propiedad exclusiva del total del bien condominal, tratándose de condominios comerciales e industriales. En los otros casos, de un solo voto no importando cuantas unidades de propiedad exclusivas posea;
 
 III. La votación será personal, nominal y directa, sin perjuicio de que el reglamento interior del condominio determine otros procedimientos;
 
-*REFORMADA, G.G. 21 DE OCTUBRE DE 2010*
-
-IV. Las resoluciones de la Asamblea, se tomarán por mayoría simple de los condóminos, cuando a ésta asistan el 50% más uno de los condóminos o de sus representantes, en términos de la presente ley, excepto en los casos en que la Ley y el Reglamento Interior del Condómino establezcan una mayoría especial;
+IV. Las resoluciones de la Asamblea, se tomarán por mayoría simple de los condóminos, cuando a ésta asistan el 50% más uno de los condóminos o de sus representantes, en términos de la presente ley, excepto en los casos en que la Ley y el Reglamento Interior del Condómino establezcan una mayoría especial.
 
 V. El secretario de la mesa directiva llevará un libro de actas, que deberá estar autorizado por el secretario del ayuntamiento. Las actas, por su parte, serán autorizadas por el contralor de la mesa directiva o quien haga sus veces;
 
 VI. La convocatoria deberá realizarse con diez días de anticipación para el caso de asambleas generales, y cinco para las asambleas extraordinarias, debiendo incluirse en ella el lugar, día y hora de celebración, así como el orden del día;
 
-*REFORMADA, G.G. 21 DE OCTUBRE DE 2010*
-
 VII. Para declarar válida una Asamblea celebrada en primera convocatoria, deberá contarse cuando menos con la asistencia de más del cincuenta por ciento de los condóminos o sus representantes en términos de la presente ley, en caso de una segunda convocatoria se declarará válida con los asistentes.
-
-*REFORMADO, G.G. 21 DE OCTUBRE DE 2010*
 
 Las determinaciones y acuerdos tomados por la Asamblea obligan a todos los condóminos, incluyendo a los ausentes y disidentes.
 
 ###### Artículo 29.
 
 Serán facultades de la asamblea, sin menoscabo de las demás que le otorgue el reglamento interior del condominio las siguientes:
-
-*REFORMADA, G.G. 29 DE ABRIL DE 2024*
 
 I. Nombrar y remover al administrador o al comité de administración, y sus suplentes correspondientes en los términos del reglamento interior del condominio, excepto al que funja el primer año, que será designado por quienes otorguen la escritura constitutiva del condominio;
 
@@ -338,9 +299,7 @@ III. Resolver sobre la clase y monto de la garantía que deba otorgar el adminis
 
 IV. Revisar y, en su caso, aprobar el estado de cuenta semestral que presente el administrador o el comité de administración;
 
-*REFORMADA, G.G. 21 DE OCTUBRE DE 2010*
-
-V. Discutir y en su caso, aprobar el presupuesto de gastos de cada año, debiendo acordar la contratación de seguros con empresas legalmente constituidas contra incendios o terremotos o cualquier otra contingencia de esta naturaleza, de conformidad con las disposiciones aplicables del Código Civil vigente en el Estado y de otros ordenamientos legales, lo cual se efectuará en cargo al fondo y de mantenimiento, y de administración;
+V. Discutir y en su caso, aprobar el presupuesto de gastos de cada año, debiendo acordar la contratación de seguros con empresas legalmente constituidas contra incendios o terremotos o cualquier otra contingencia de esta naturaleza, de conformidad con las disposiciones aplicables del Código Civil vigente en el Estado y de otros ordenamientos legales, lo cual se efectuará en cargo al fondo y de mantenimiento, y de administración.
 
 VI. Promover lo que proceda ante las autoridades competentes, cuando el administrador o comité de administración infrinja las disposiciones de esta Ley, del reglamento interior del condominio, la escritura constitutiva y cualesquiera disposiciones legales aplicables;
 
@@ -352,17 +311,11 @@ IX. Crear, aprobar, modificar y protocolizar el Reglamento Interior del Condomin
 
 X. Modificar la escritura constitutiva del condominio, en los casos y condiciones que prevean las disposiciones legales aplicables, siempre y cuando sea manifiesta la voluntad de todos los condóminos.
 
-*ADICIONADA, G.G. 21 DE OCTUBRE DE 2010*
-
 XI. Nombrar y remover un representante por manzana, lote, cerrada, privada, claustro o piso.
-
-*REFORMADO, G.G. 21 DE OCTUBRE DE 2010*
 
 Tratándose de unidades habitacionales de más de sesenta viviendas, las facultades establecidas en las fracciones I, V, VI y XI, corresponderán a las asambleas por manzana, lote, cerrada, privada, claustro o piso, sin perjuicio de las que indiquen el Reglamento Interior del Condominio.
 
 ###### Artículo 29 bis.
-
-*ADICIONADO, G.G. 21 DE OCTUBRE DE 2010*
 
 Tratándose de las asambleas de unidades habitacionales de más de 60 viviendas, las manzanas, lotes, cerradas, privadas, claustros o pisos podrán ser representadas conforme a lo dispuesto por la fracción XI del artículo anterior y a lo que indique el Reglamento Interior del Condominio.
 
@@ -370,15 +323,11 @@ En caso de asistir un representante por manzana, lote cerrada, privada, claustro
 
 ###### Artículo 30.
 
-*REFORMADO PRIMER PÁRRAFO, G.G. 4 DE SEPTIEMBRE DE 2003*
-
 Los condominios serán administrados por un Comité de Administración o por un administrador que designará la Asamblea General, por el tiempo que ésta determine, salvo cuando la designación recaiga en un condómino, en cuyo caso durará en el cargo de uno a tres años, según lo disponga la asamblea.
 
 En el caso de que se opte por un administrador, éste podrá ser o no alguno de los condóminos. Si lo es, quedará exceptuado por acuerdo de la asamblea de otorgar la garantía a que se refiere la fracción III del artículo anterior. Si la administración recae en un comité, éste tomará sus resoluciones por acuerdo de por lo menos las dos terceras partes de sus miembros, en caso de desacuerdo, someterá el asunto a la asamblea. El comité designara a la persona a cuyo cargo estará la ejecución material de los actos de administración.
 
 Cuando el condominio esté constituido por sesenta o más unidades de propiedad exclusiva, se podrá elegir por lote o por manzana un comité de administración o administrador quien establecerá las cuotas o aportaciones con base al valor comercial del inmueble tomado al día de la determinación y no podrán éstas exceder del 1% del valor del mismo.
-
-*ADICIONADO, G.G. 29 DE ABRIL DE 2024*
 
 En caso de ausencia temporal o definitiva por parte del administrador o cualquier integrante comité de administración entrarán en funciones sus suplentes. En caso de ausencia definitiva fungirán por el plazo máximo de seis meses, en tanto se convoque a asamblea de condóminos para designación de nuevo administrador o integrante del comité.
 
@@ -387,8 +336,6 @@ Cuando el pago de las cuotas o aportaciones se divida en mensualidades éstas ha
 Las primeras aportaciones para la constitución de ambos fondos, serán determinadas en la escritura constitutiva del condominio. El fondo de reserva en tanto no se use deberá invertirse en valores de renta fija redimibles a la vista. El fondo destinado al mantenimiento y administración será bastante para contar anticipadamente con el numerario que cubra los gastos de tres meses.
 
 Las decisiones respecto a asuntos de convivencia cotidiana, serán facultad de la asamblea, incluyendo las modificaciones a la propiedad condominal, excluyendo los cambios de uso del suelo, de densidad e intensidad de su aprovechamiento y de altura máxima permitida.
-
-*REFORMADO, G.G. 5 DE ABRIL DE 2024*
 
 La Consejería Jurídica, en el ámbito de su competencia, brindará asesoría jurídica sobre las decisiones facultad de la asamblea previstas en el párrafo anterior.
 
@@ -416,8 +363,6 @@ IX. Gestionar ante los ayuntamientos la prestación de los servicios públicos m
 
 X. Publicar en lugar visible del condominio o en el sitio destinado para ello, las convocatorias para asambleas, así como los acuerdos que se tomen en las mismas a efecto de enterar a los ausentes.
 
-*ADICIONADA, G.G. 10 DE AGOSTO DE 2016*
-
 XI. Informar al Consejo Municipal de Seguridad Pública sobre el estado que guarda el condominio respectivo, emitir y dar seguimiento a las sugerencias y observaciones realizadas en materia de prevención del delito, realizar denuncias o quejas sobre irregularidades en la prestación de la función de seguridad pública; así como difundir entre los condóminos representados los acuerdos tomados por el Consejo Municipal y el avance o cumplimiento de los mismos.
 
 ###### Artículo 32.
@@ -438,7 +383,7 @@ IV. Coadyuvar con el administrador o comité de administración del condominio a
 
 V. A través de su secretario, llevar un libro de actas en el que constarán los acuerdos tomados en las asambleas, que tendrá a la vista de los condóminos y de los acreedores registrados en el mismo, debiendo informarles por escrito a cada uno de los condóminos, las resoluciones que adopte la asamblea.
 
-#### Capítulo QUINTO · DE LOS GASTOS, GRAVAMENES Y CONTRIBUCIONES
+#### CAPITULO QUINTO · DE LOS GASTOS, GRAVAMENES Y CONTRIBUCIONES
 
 ###### Artículo 34.
 
@@ -452,11 +397,7 @@ Cuando un condominio conste de diferentes partes y comprenda diversas áreas de 
 
 Las cuotas para gastos comunes que los condóminos no cubran puntualmente, causarán intereses moratorios al tipo legal o al que fije el Reglamento Interior del Condominio, pudiendo hacerse efectivo a través del administrador o comité de administración por acuerdo de la asamblea o en su caso, por la mesa de arbitraje, siempre que la promoción sea suscrita por el administrador o por el presidente de la mesa directiva, acompañada de los recibos pendientes de pago, así como copia del acta de asamblea en que se hayan determinado las cuotas.
 
-*ADICIONADO, G.G. 4 DE SEPTIEMBRE DE 2003*
-
-Las cuotas o aportaciones fijadas por la asamblea, constituyen obligaciones de carácter civil por lo tanto, podrán ser exigibles por la vía judicial correspondiente.
-
-*ADICIONADO, G.G. 4 DE SEPTIEMBRE DE 2003*
+Las cuotas o aportaciones fijadas por la asamblea, constituyen obligaciones de carácter civil, por lo tanto, podrán ser exigibles por la vía judicial correspondiente.
 
 Se podrá solicitar el embargo precautorio de bienes para asegurar el pago de las obligaciones respectivas, en términos de la legislación civil aplicable.
 
@@ -478,7 +419,7 @@ I. La presente Ley;
 
 II. La escritura constitutiva del condominio;
 
-III. (DEROGADA, G.G. 21 DE OCTUBRE DE 2010)
+III. Derogado
 
 IV. El contrato de compraventa o promesa de venta respectivo;
 
@@ -488,7 +429,9 @@ VI. El Reglamento Interior del Condominio.
 
 La violación al cumplimiento de las obligaciones establecidas en el presente artículo, serán sancionadas, en términos del artículo 47 de la presente ley y como corresponda, por lo dispuesto en los ordenamientos legales aplicables.
 
-#### Capítulo SEXTO · DESTRUCCION, RUINA Y RECONSTRUCCION DE LOS BIENES EN CONDOMINIO
+#### CAPITULO SEXTO · DESTRUCCION, RUINA Y RECONSTRUCCION
+
+DE LOS BIENES EN CONDOMINIO
 
 ###### Artículo 40.
 
@@ -502,7 +445,7 @@ Si en los casos a que se refieren los párrafos anteriores el acuerdo es por la 
 
 En caso de ruina del condominio, por acuerdo de la mayoría del total de los condóminos, podrá acordarse, previo dictamen de las autoridades competentes, la reconstrucción o la demolición y división de los bienes comunes, o en su caso la venta, observando las prevenciones del artículo anterior.
 
-#### Capítulo SEPTIMO · DE LAS AUTORIDADES
+#### CAPITULO SEPTIMO · DE LAS AUTORIDADES
 
 ###### Artículo 42.
 
@@ -510,7 +453,7 @@ Las autoridades competentes del Gobierno del Estado y de los municipios, previa 
 
 ###### Artículo 43.
 
-(DEROGADO, G.G. 21 DE OCTUBRE DE 2010)
+Derogado
 
 ###### Artículo 44.
 
@@ -522,17 +465,13 @@ De manera semestral, los ayuntamientos por conducto de las dependencias competen
 
 ###### Artículo 46.
 
-*REFORMADO, G.G. 4 DE SEPTIEMBRE DE 2003*
-
 El Síndico Municipal, será competente para desahogar los procedimientos arbitrales para resolver controversias en materia de propiedad en condominio.
 
-#### Capítulo OCTAVO · DE LA RESOLUCION DE CONTROVERSIAS
+#### CAPITULO OCTAVO · DE LA RESOLUCION DE CONTROVERSIAS
 
-### Título PRIMERO · DE LAS SANCIONES
+### TITULO PRIMERO · DE LAS SANCIONES
 
 ###### Artículo 47.
-
-*REFORMADO, G.G. 20 DE DICIEMBRE DE 2016*
 
 Los condóminos o residentes que incumplan con las obligaciones que les son impuestas por la presente Ley, el Reglamento Interior del Condominio o el acta constitutiva del condominio, podrán ser multados con veces el valor diario de la Unidad de Medida y Actualización vigente donde se encuentre el condominio con:
 
@@ -550,13 +489,9 @@ VI. De 50 a 150 veces el valor diario de la Unidad de Medida y Actualización vi
 
 ###### Artículo 48.
 
-*REFORMADO, G.G. 4 DE SEPTIEMBRE DE 2003*
-
 Las sanciones señaladas en el artículo que antecede, serán impuestas y valoradas por el Síndico Municipal, las cuales por la vía administrativa correspondiente las harán valer a favor de la hacienda pública municipal.
 
 ###### Artículo 49.
-
-*REFORMADO, G.G. 4 DE SEPTIEMBRE DE 2003*
 
 Para hacer efectivas las multas impuestas por el Síndico Municipal, se seguirá el trámite administrativo de ejecución correspondiente.
 
@@ -564,13 +499,11 @@ Para hacer efectivas las multas impuestas por el Síndico Municipal, se seguirá
 
 Las controversias que se susciten con motivo del incumplimiento de las obligaciones por parte de los condóminos, de los administradores o del Comité de Administración; o por violaciones al Reglamento General del Condominio o al Acta Constitutiva del condominio, serán resueltas a través del procedimiento de arbitraje, en los términos de la presente ley.
 
-### Título SEGUNDO · DEL PROCEDIMIENTO DE ARBITRAJE
+### TITULO SEGUNDO · DEL PROCEDIMIENTO DE ARBITRAJE
 
 ###### Artículo 51.
 
-*REFORMADO, G.G. 4 DE SEPTIEMBRE DE 2003*
-
-El procedimiento de arbitraje se substanciará ante el Síndico Municipal, el cual contará con plena libertad y autonomía para emitir sus laudos e imponer las sanciones previstas en la presente Ley.
+El procedimiento de arbitraje se substanciará ante el Síndico Municipal, el cual contará con plena libertad y autonomía para emitir sus laudos e imponer las sanciones previstas en la presente ley.
 
 ###### Artículo 52.
 
@@ -578,11 +511,7 @@ El arbitraje tendrá como característica ser un procedimiento para la resoluci�
 
 ###### Artículo 53.
 
-*REFORMADO PRIMER PÁRRAFO, G.G. 21 DE OCTUBRE DE 2010*
-
 Podrán iniciar el procedimiento de arbitraje los condóminos o residentes de los condominios o los administradores en términos de la presente ley, así como las mesas directivas, previo acuerdo de la Asamblea, en los casos de incumplimiento de los administradores y por el manejo indebido de los recursos que integran los fondos de mantenimiento y administración y de reserva.
-
-*REFORMADO, G.G. 10 DE MARZO DE 2022*
 
 Para iniciar el procedimiento arbitral ya sea el administrador, la mesa directiva o cualquier persona, deberán presentar ante las mesas arbitrales de la demarcación territorial en que se ubique el condominio, un escrito, que será denominado demanda de arbitraje, en el que explique las causas de controversia, adjuntando copia simple de los documentos que acrediten su personalidad y la descripción de los hechos.
 
@@ -610,47 +539,33 @@ II. Laudo que resuelva la controversia;
 
 III. Acuerdo de las partes mediante convenio ajustado a la legislación civil vigente, el cual tendrá aparejada ejecución.
 
-*ADICIONADA, G.G. 10 DE DICIEMBRE DE 2002*
-
 IV. Convenio celebrado vía mediación Judicial, o ante las Mesas Calificadoras y Conciliadoras Municipales.
 
 ###### Artículo 58.
 
-*REFORMADO, G.G. 10 DE MARZO DE 2022*
-
 Terminada la instrucción del procedimiento, la Sindicatura Municipal dictará el laudo que resuelva la controversia en un plazo no mayor a quince días hábiles. En caso de que alguna de las partes o ambas consideren que el laudo no es claro en alguno de sus contenidos, solicitarán a la sindicatura, dentro de los tres días siguientes de la notificación, se aclare o corrija. La interpretación que emita la Sindicatura Municipal formará parte del laudo.
 
-### Título TERCERO · DE LA MEDIACION Y CONCILIACION
+### TITULO TERCERO · DE LA MEDIACIÓN Y CONCILIACION
 
 ###### Artículo 59.
-
-*REFORMADO, G.G. 5 DE ABRIL DE 2024*
 
 El Síndico Municipal, desde que tenga conocimiento de los hechos y hasta antes de emitir sus laudos, deberá informar a las partes la posibilidad de acceder a la solución de su controversia a través de los procesos de mediación y conciliación y, en caso de que éstas decidan someterse a dichos mecanismos las remitirán a la Consejería Jurídica o al Centro de Mediación, Conciliación y Justicia Restaurativa del Poder Judicial del Estado de México, previo el consentimiento de éstas que conste de manera fehaciente.
 
 ###### Artículo 60.
 
-*REFORMADO, G.G. 21 DE OCTUBRE DE 2010*
-
-La mediación o conciliación tienen el carácter de voluntaria y suspenden el procedimiento de arbitraje previsto en el título segundo de la presente Ley, hasta por sesenta días hábiles.
+La mediación o conciliación tienen el carácter de voluntarias y suspenden el procedimiento de arbitraje previsto en el título segundo de la presente Ley, hasta por sesenta días hábiles.
 
 ###### Artículo 61.
-
-*ADICIONADO, G.G. 10 DE DICIEMBRE DE 2002*
 
 Los convenios suscritos en vía de mediación o conciliación, gozarán de las características que la misma ley les envista.
 
 ###### Artículo 62.
 
-*REFORMADO, G.G. 5 DE ABRIL DE 2024*
-
 En los procedimientos de mediación y conciliación, en los que las partes acudan directamente a la Consejería Jurídica o el Centro de Mediación, Conciliación y Justicia Restaurativa del Poder Judicial del Estado de México y no llegaren a un acuerdo, la Consejería Jurídica o el Centro de Mediación, Conciliación y Justicia Restaurativa del Poder Judicial del Estado de México, dejará a salvo los derechos de los particulares para que acudan al procedimiento de arbitraje a que hace referencia la presente Ley, o bien, ante la instancia administrativa o jurisdiccional que convenga a sus intereses.
 
-#### Capítulo NOVENO · DEL REGLAMENTO INTERIOR DEL CONDOMINIO
+#### CAPÍTULO NOVENO · DEL REGLAMENTO INTERIOR DEL CONDOMINIO
 
 ###### Artículo 62 Bis.
-
-*ADICIONADO, G.G. 29 DE ABRIL DE 2024*
 
 El Reglamento Interior del Condominio deberá contener, por lo menos, lo siguiente:
 
@@ -666,7 +581,7 @@ V. La determinación de criterios para el uso de las áreas y bienes de uso com�
 
 VI. Determinar, en su caso, las medidas y limitaciones para poseer animales tanto en las unidades de propiedad exclusiva, como en las áreas y bienes de uso común, considerando el número de animales permitidos, horarios de estancia en áreas comunes, tipo, especie, tamaños, raza, y medidas de seguridad e higiene, entre otras.
 
-En las unidades de propiedad exclusiva no se podrá prohibir la tenencia o posesión de animales de compañía que por sus características físicas no representan un riesgo a la salud ni la integridad de las personas y se ajuste a lo establecido en la normatividad aplicable;
+En las unidades de propiedad exclusiva no se podrá prohibir la tenencia o posesión de animales de compañía que por sus características físicas no representan un riesgo a la salud ni la integridad de las personas; y se ajuste a lo establecido en la normatividad aplicable;
 
 VII. La determinación de criterios para asuntos que requieran para su aprobación un porcentaje mayor de respaldo en caso de votación;
 

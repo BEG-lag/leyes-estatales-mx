@@ -7,18 +7,18 @@ jurisdiction: Aguascalientes
 published: '2025-06-16'
 last_reform: '2026-01-12'
 articles: 104
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=180449&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
+source: https://congresoags.gob.mx/agenda_legislativa/leyes/descargarDoc/2486
+publisher: H. Congreso del Estado de Aguascalientes
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Ley de Transparencia y Acceso a la Información Pública del Estado de Aguascalientes
 
-### Título PRIMERO · DISPOSICIONES GENERALES
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 
-#### Capítulo I · Naturaleza y Objeto
+#### CAPÍTULO I · Naturaleza y Objeto
 
 ###### Artículo 1.
 
@@ -154,7 +154,7 @@ Para el caso de la interpretación, se podrán considerar los criterios, determi
 
 El lenguaje empleado en la presente Ley no busca generar discriminación alguna, por lo que las referencias o alusiones hechas en su contenido deberán entenderse en un sentido incluyente y con perspectiva de género.
 
-#### Capítulo II · Principios Generales
+#### CAPÍTULO II · Principios Generales
 
 ###### Artículo 8.
 
@@ -236,7 +236,7 @@ I. Sustanciarse de manera sencilla, clara y expedita, conforme a las disposicion
 
 II. Propiciar las condiciones necesarias para garantizar que este sea accesible a cualquier persona, de conformidad con el artículo 1 de la Constitución Política de los Estados Unidos Mexicanos, así como del artículo 2 de la Constitución Política del Estado de Aguascalientes.
 
-#### Capítulo III · Sujetos Obligados
+#### CAPÍTULO III · Sujetos Obligados
 
 ###### Artículo 18.
 
@@ -288,9 +288,9 @@ Los Sujetos obligados serán responsables del cumplimiento de las obligaciones, 
 
 Los fideicomisos y fondos públicos que no cuenten con estructura orgánica y, por lo tanto, no sean considerados una entidad paraestatal, así como de los mandatos públicos y demás contratos análogos, deberán cumplir con las obligaciones de esta Ley a través de la unidad administrativa responsable de coordinar su operación.
 
-### Título SEGUNDO · RESPONSABLES DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN
+### TÍTULO SEGUNDO · RESPONSABLES DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN
 
-#### Capítulo I · Subsistema de Transparencia
+#### CAPÍTULO I · Subsistema de Transparencia
 
 ###### Artículo 22.
 
@@ -332,7 +332,7 @@ Las decisiones del Comité del Subsistema de Transparencia se tomarán por mayor
 
 El Comité del Subsistema de Transparencia podrá invitar, por la naturaleza de los asuntos a tratar, a las personas, instituciones, representantes de los Sujetos obligados y de la sociedad para el desahogo de las reuniones del mismo. En todo caso, los Sujetos obligados tendrán la potestad de solicitar ser invitados a estas reuniones.
 
-#### Capítulo II · Autoridades Garantes
+#### CAPÍTULO II · Autoridades Garantes
 
 ###### Artículo 25.
 
@@ -406,7 +406,7 @@ VI. (DEROGADA, P.O. 12 DE ENERO DE 2026)
 
 Lo anterior, en los términos establecidos por la Ley General, el artículo 4o de la Constitución Política del Estado de Aguascalientes y la presente Ley.
 
-#### Capítulo III · Comités de Transparencia y Unidades de Transparencia
+#### CAPÍTULO III · Comités de Transparencia y Unidades de Transparencia
 
 ###### Artículo 29.
 
@@ -418,9 +418,9 @@ Para la integración de cada Comité de Transparencia de los Sujetos obligados, 
 
 Los Sujetos obligados designarán a la persona responsable de la Unidad de Transparencia, la cual actuará de conformidad con lo establecido en los artículos 41, 42 y 43 de la Ley General, y demás disposiciones aplicables.
 
-### Título TERCERO · CULTURA DE TRANSPARENCIA Y APERTURA INSTITUCIONAL
+### TÍTULO TERCERO · CULTURA DE TRANSPARENCIA Y APERTURA INSTITUCIONAL
 
-#### Capítulo ÚNICO · Disposiciones Generales
+#### CAPÍTULO ÚNICO · Disposiciones Generales
 
 ###### Artículo 31.
 
@@ -448,9 +448,9 @@ IV. Procurar la accesibilidad de la información.
 
 Las Autoridades garantes, en el ámbito de sus atribuciones, coadyuvarán con los Sujetos obligados y representantes de la sociedad civil en la construcción e implementación de mecanismos de colaboración para la promoción e implementación de políticas y mecanismos de apertura institucional.
 
-### Título CUARTO · OBLIGACIONES DE TRANSPARENCIA
+### TÍTULO CUARTO · OBLIGACIONES DE TRANSPARENCIA
 
-#### Capítulo I · Obligaciones Generales
+#### CAPÍTULO I · Obligaciones Generales
 
 ###### Artículo 34.
 
@@ -478,7 +478,7 @@ Los Sujetos obligados y las personas particulares serán responsables de los dat
 
 Los Sujetos obligados no podrán difundir, distribuir o comercializar los datos personales contenidos en los sistemas de información, desarrollados en el ejercicio de sus funciones, salvo que haya mediado el consentimiento expreso, por escrito o por un medio de autenticación similar, de las personas a que haga referencia la información de acuerdo a las disposiciones jurídicas aplicables. Lo anterior, sin perjuicio a lo establecido por el artículo 119 de la Ley General.
 
-#### Capítulo II · Obligaciones de Transparencia Comunes
+#### CAPÍTULO II · Obligaciones de Transparencia Comunes
 
 ###### Artículo 39.
 
@@ -666,7 +666,7 @@ Los Sujetos obligados deberán informar a las Autoridades garantes de forma fund
 
 Una vez que cuenten con la validación de referencia los Sujetos obligados procederán a publicarlas en la Plataforma Nacional.
 
-#### Capítulo III · Obligaciones Específicas
+#### CAPÍTULO III · Obligaciones Específicas
 
 ###### Artículo 40.
 
@@ -1016,7 +1016,7 @@ II. Revisar el listado que remitió el sujeto obligado con base en las funciones
 
 III. Determinar el catálogo de información que el sujeto obligado deberá publicar como obligación de transparencia.
 
-#### Capítulo IV · Obligaciones Específicas de las Personas Físicas o Morales que Reciben y Ejercen Recursos Públicos o Ejercen Actos de Autoridad
+#### CAPÍTULO IV · Obligaciones Específicas de las Personas Físicas o Morales que Reciben y Ejercen Recursos Públicos o Ejercen Actos de Autoridad
 
 ###### Artículo 51.
 
@@ -1030,7 +1030,7 @@ Para resolver sobre el cumplimento de lo señalado en el párrafo anterior, las 
 
 Para determinar la información que deberán hacer pública las personas físicas o morales que reciben y ejercen recursos públicos o realizan actos de autoridad, las Autoridades garantes deberán realizar el procedimiento establecido en el artículo 81 de la Ley General.
 
-#### Capítulo V · Verificación de las Obligaciones de Transparencia y Denuncias por su Incumplimiento
+#### CAPÍTULO V · Verificación de las Obligaciones de Transparencia y Denuncias por su Incumplimiento
 
 ###### Artículo 53.
 
@@ -1078,9 +1078,9 @@ IV. Ejecución de la resolución de la denuncia.
 
 El contenido, forma de presentación, así como el procedimiento que debe darse a las denuncias por incumplimiento, se ajustará a lo previsto en el Capítulo VII del Título Quinto de la Ley General.
 
-### Título QUINTO · INFORMACIÓN CLASIFICADA
+### TÍTULO QUINTO · INFORMACIÓN CLASIFICADA
 
-#### Capítulo I · Disposiciones Generales de la Clasificación y Desclasificación de la Información
+#### CAPÍTULO I · Disposiciones Generales de la Clasificación y Desclasificación de la Información
 
 ###### Artículo 59.
 
@@ -1206,9 +1206,9 @@ Cuando un documento o expediente contenga partes o secciones reservadas o confid
 
 En las versiones públicas no podrá omitirse la información que constituya obligaciones de transparencia previstas en la Ley Genera (sic) y la presente Ley.
 
-### Título SEXTO · PROCEDIMIENTOS DE ACCESO A LA INFORMACIÓN PÚBLICA
+### TÍTULO SEXTO · PROCEDIMIENTOS DE ACCESO A LA INFORMACIÓN PÚBLICA
 
-#### Capítulo ÚNICO · Disposiciones Generales
+#### CAPÍTULO ÚNICO · Disposiciones Generales
 
 ###### Artículo 67.
 
@@ -1270,9 +1270,9 @@ Los Sujetos obligados a los que no sean aplicables las leyes de ingresos a que s
 
 La Información deberá ser entregada sin costo, cuando implique la entrega de no más de veinte hojas simples. Las unidades de transparencia podrán exceptuar el pago de reproducción y envío atendiendo a las circunstancias socioeconómicas del solicitante.
 
-### Título SÉPTIMO · PROCEDIMIENTOS DE IMPUGNACIÓN
+### TÍTULO SÉPTIMO · PROCEDIMIENTOS DE IMPUGNACIÓN
 
-#### Capítulo I · Recurso de Revisión
+#### CAPÍTULO I · Recurso de Revisión
 
 ###### Artículo 74.
 
@@ -1362,7 +1362,7 @@ Las resoluciones de las Autoridades garantes son vinculatorias, definitivas e in
 
 Las personas particulares podrán impugnar las determinaciones o resoluciones de las Autoridades garantes por la vía del recurso de inconformidad, en los casos previstos en el Capítulo II del Título Octavo de la Ley General, o ante los jueces y tribunales especializados en materia de transparencia establecidos por el Poder Judicial de la Federación mediante el juicio de amparo.
 
-#### Capítulo II · Recurso de Inconformidad
+#### CAPÍTULO II · Recurso de Inconformidad
 
 ###### Artículo 81.
 
@@ -1428,7 +1428,9 @@ La resolución de la Autoridad garante federal será definitiva e inatacable par
 
 Las personas particulares podrán impugnar las resoluciones de la Autoridad garante federal ante los jueces y tribunales especializados en materia de transparencia establecidos por el Poder Judicial de la Federación.
 
-#### Capítulo V · (SIC)
+#### CAPÍTULO V · (SIC)
+
+Cumplimiento de las Resoluciones
 
 ###### Artículo 90.
 
@@ -1436,9 +1438,9 @@ Los Sujetos obligados deben, por medio de sus Unidades de Transparencia, dar est
 
 Excepcionalmente, considerando las circunstancias especiales del caso, los Sujetos obligados podrán solicitar a las Autoridades garantes, de manera fundada y motivada, una ampliación del plazo para el cumplimiento de la resolución, en los términos de lo previsto en el Capítulo V del Título Octavo de la Ley General.
 
-### Título OCTAVO · MEDIDAS DE APREMIO Y SANCIONES
+### TÍTULO OCTAVO · MEDIDAS DE APREMIO Y SANCIONES
 
-#### Capítulo I · Medidas de Apremio
+#### CAPÍTULO I · Medidas de Apremio
 
 ###### Artículo 91.
 
@@ -1472,7 +1474,7 @@ La amonestación pública será impuesta y ejecutada por las Autoridades garante
 
 Las multas que fijen las Autoridades garantes se harán efectivas por la Secretaría de Finanzas del Estado, a través de los procedimientos que las leyes establezcan.
 
-#### Capítulo II · Sanciones
+#### CAPÍTULO II · Sanciones
 
 ###### Artículo 95.
 
@@ -1580,35 +1582,29 @@ En caso de que el incumplimiento de las determinaciones de las Autoridades garan
 
 Las personas físicas o morales que reciban y ejerzan recursos públicos o ejerzan actos de autoridad deberán proporcionar la información que permita al sujeto obligado que corresponda, cumplir con sus obligaciones de transparencia y para atender las solicitudes de acceso correspondientes.
 
+ARTÍCULO SEGUNDO.- […]
+
+ARTÍCULO TERCERO.- […]
+
+ARTÍCULO CUARTO.- […]
+
 ## TRANSITORIOS
 
-**Transitorio PRIMERO.**
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+SEGUNDO. Con la entrada en vigor del presente Decreto se abrogan la Ley de Transparencia y Acceso a la Información Pública del Estado de Aguascalientes y sus Municipios y la Ley de Protección de Datos Personales en Posesión de los Sujetos Obligados del Estado de Aguascalientes y sus Municipios, publicadas 07 de noviembre de 2016 y 03 de julio de 2017, respectivamente, en el Periódico Oficial del Estado de Aguascalientes, así como las reformas subsecuentes a dicha Ley.
 
-**Transitorio SEGUNDO.**
+TERCERO. Las menciones, atribuciones o funciones contenidas en otras leyes, reglamentos y, en general, en cualquier disposición normativa, respecto al Instituto de Transparencia del Estado de Aguascalientes, se entenderán hechas o conferidas a los entes públicos que adquieren tales atribuciones o funciones en las Leyes que se expiden en el Artículo Primero y Artículo Segundo del presente Decreto, según corresponda.
 
-Con la entrada en vigor del presente Decreto se abrogan la Ley de Transparencia y Acceso a la Información Pública del Estado de Aguascalientes y sus Municipios y la Ley de Protección de Datos Personales en Posesión de los Sujetos Obligados del Estado de Aguascalientes y sus Municipios, publicadas 07 de noviembre de 2016 y 03 de julio de 2017, respectivamente, en el Periódico Oficial del Estado de Aguascalientes, así como las reformas subsecuentes a dicha Ley.
-
-**Transitorio TERCERO.**
-
-Las menciones, atribuciones o funciones contenidas en otras leyes, reglamentos y, en general, en cualquier disposición normativa, respecto al Instituto de Transparencia del Estado de Aguascalientes, se entenderán hechas o conferidas a los entes públicos que adquieren tales atribuciones o funciones en las Leyes que se expiden en el Artículo Primero y Artículo Segundo del presente Decreto, según corresponda.
-
-**Transitorio CUARTO.**
-
-Las autoridades garantes, descritas en la Ley de Transparencia y Acceso a la Información del Estado de Aguascalientes, y en la Ley de Protección de Datos Personales en Posesión de los Sujetos Obligados del Estado de Aguascalientes, que se expiden en los Artículos Primero y Segundo del presente Decreto, deberán llevar a cabo las actualizaciones que correspondan a su normatividad, dentro de los treinta días siguientes, a la entrada en vigor del presente Decreto.
+CUARTO. Las autoridades garantes, descritas en la Ley de Transparencia y Acceso a la Información del Estado de Aguascalientes, y en la Ley de Protección de Datos Personales en Posesión de los Sujetos Obligados del Estado de Aguascalientes, que se expiden en los Artículos Primero y Segundo del presente Decreto, deberán llevar a cabo las actualizaciones que correspondan a su normatividad, dentro de los treinta días siguientes, a la entrada en vigor del presente Decreto.
 
 Para efectos de lo previsto en este Transitorio, se suspenden por un plazo de treinta días naturales, a la entra (sic) en vigor del presente Decreto, todos y cada uno de los trámites, procedimientos y demás medios de impugnación establecidos en este instrumento y normativa aplicable, así como para el cumplimiento de las obligaciones en la Plataforma Nacional de Transparencia, con excepción de la recepción y atención a las solicitudes de información que se tramiten a través de la Plataforma Nacional de Transparencia.
 
 Los sujetos obligados que determinan la Ley de Transparencia y Acceso a la Información del Estado de Aguascalientes y Ley de Protección de Datos Personales en Posesión de los Sujetos Obligados del Estado de Aguascalientes, deberán llevar a cabo la instalación de los Comités de Transparencia y Unidades de Transparencia, según corresponda, en un término a (sic) treinta días naturales siguientes, a la entrada en vigor del presente Decreto.
 
-**Transitorio QUINTO.**
+QUINTO. Los procedimientos iniciados con anterioridad a la entrada en vigor de este Decreto ante el Instituto de Transparencia del Estado de Aguascalientes, en materia de transparencia, acceso a la información pública y datos personales o cualquier otra distinta a la mencionada en el Transitorio anterior, se sustanciarán conforme a las disposiciones vigentes al momento de su inicio, ante las autoridades garantes correspondientes.
 
-Los procedimientos iniciados con anterioridad a la entrada en vigor de este Decreto ante el Instituto de Transparencia del Estado de Aguascalientes, en materia de transparencia, acceso a la información pública y datos personales o cualquier otra distinta a la mencionada en el Transitorio anterior, se sustanciarán conforme a las disposiciones vigentes al momento de su inicio, ante las autoridades garantes correspondientes.
-
-**Transitorio SEXTO.**
-
-Con la entrada en vigor del presente Decreto, quedan sin efecto todas aquellas disposiciones que se opongan al mismo.
+SEXTO. Con la entrada en vigor del presente Decreto, quedan sin efecto todas aquellas disposiciones que se opongan al mismo.
 
 Al Ejecutivo para su promulgación y publicación.
 
@@ -1642,6 +1638,4 @@ P.O. 12 DE ENERO DE 2026.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 359.- SE REFORMA LA LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA DEL ESTADO DE AGUASCALIENTES".]*
 
-**Transitorio ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes, una vez se encuentren vigentes las reformas constitucionales en la materia
+ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes, una vez se encuentren vigentes las reformas constitucionales en la materia

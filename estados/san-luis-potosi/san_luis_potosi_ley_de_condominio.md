@@ -7,22 +7,23 @@ jurisdiction: San Luis Potosí
 published: '2015-04-09'
 last_reform: '2026-10-09'
 articles: 140
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=107552&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-10'
+source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2026/10/Ley%20sobre%20el%20Regimen%20de%20Propiedad%20en%20Condominio%20%28al%2009%20de%20octubre%20de%202026%29.pdf
+publisher: H. Congreso del Estado de San Luis Potosí
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
+transitory_source: 'Suprema Corte de Justicia de la Nación: el congreso publica menos transitorios'
 ---
 
 # Ley sobre el Régimen de Propiedad en Condominio para el Estado de San Luis Potosí
 
-#### Capítulo I · DISPOSICIONES PRELIMINARES
+#### CAPÍTULO I · DISPOSICIONES PRELIMINARES
 
-###### Artículo 1°.
+###### Artículo 1º.
 
 Las disposiciones de esta ley son de orden público e interés social; tienen por objeto regular la constitución, modificación, organización, funcionamiento, administración, y terminación del régimen de propiedad en condominio en inmuebles ubicados en el Estado de San Luis Potosí.
 
-###### Artículo 2°.
+###### Artículo 2º.
 
 Para los efectos de esta Ley se entiende por:
 
@@ -46,33 +47,33 @@ IX. Cultura condominal: todo aquello que contribuya a generar las acciones y act
 
 X. Estado: el Estado de San Luis Potosí;
 
-*ADICIONADA, P.O. 1 DE JULIO DE 2026*
+*ADICIONADA P.O. DEL 01 DE JULIO DE 2026*
 
 XI. Estancia Turística Eventual: Servicio de estancia temporal en inmuebles de uso habitacional a cambio de una contraprestación que puede promocionarse o contratarse a través de plataformas tecnológicas, digitales, aplicaciones informáticas, redes sociales o similares.
 
-*ADICIONADA, P.O. 31 DE MARZO DE 2026*
+*ADICIONADO EN EL P.O. DEL 31 DE MARZO DE 2026*
 
 XII. Prestador de servicios: Persona física o moral, pública o privada, legalmente constituida, que en virtud de contrato, nombramiento o disposición legal, proporcione, ejecute o administre servicios necesarios para la operación, conservación, mantenimiento, seguridad y adecuado funcionamiento del condominio, con sujeción a la normativa aplicable;
 
-*REFORMADA, P.O. 31 DE MARZO DE 2026*
+*REFORMADO EN EL P.O. 31 DE MARZO DE 2026*
 
 XIII. Reglamento del condominio: el ordenamiento que regula la administración de un inmueble sujeto al régimen de propiedad en condominio, así como los derechos y obligaciones de los condóminos;
 
-*REFORMADA, P.O. 31 DE MARZO DE 2026*
+*REFORMADO EN EL P.O. 31 DE MARZO DE 2026*
 
 XIV. Unidad de propiedad exclusiva o unidad particular: el departamento, casa, vivienda, local, nave o lote de terreno y los elementos anexos que le correspondan, sobre el cual el condómino tiene un derecho de dominio y uso exclusivos, y
 
-*ADICIONADA, P.O. 31 DE MARZO DE 2026*
+*ADICIONADO P.O. DEL 31 DE MARZO DE 2026*
 
-XV. Visitante: Persona física que, sin tener el carácter de condómino, poseedor o residente, ingresa de manera temporal al condominio con autorización de un condómino, residente o del órgano de administración, y que deberá sujetarse a la presente Ley, su reglamento y demás disposiciones aplicables.
+XIV. Visitante: Persona física que, sin tener el carácter de condómino, poseedor o residente, ingresa de manera temporal al condominio con autorización de un condómino, residente o del órgano de administración, y que deberá sujetarse a la presente Ley, su reglamento y demás disposiciones aplicables.
 
-###### Artículo 3°.
+###### Artículo 3º.
 
 Son autoridades competentes para la aplicación de esta Ley el Ejecutivo y los ayuntamientos de los municipios del Estado.
 
-#### Capítulo II · GENERALIDADES
+#### CAPÍTULO II · GENERALIDADES
 
-###### Artículo 4°.
+###### Artículo 4º.
 
 Todo condominio que se constituya con las formalidades previstas en esta Ley tendrá personalidad jurídica y patrimonio propio; se le identificará con la denominación con la que se registre ante la autoridad municipal correspondiente, y su domicilio será en el lugar en donde resida su administración.
 
@@ -80,19 +81,19 @@ El administrador tendrá la representación del condominio en todo lo referente 
 
 El patrimonio del condominio se integrará con los recursos de los fondos de administración, mantenimiento y reserva, tanto los aportados por los condóminos mediante cuotas ordinarias, como, en su caso, los recaudados por las rentas de locales, bodegas y otros espacios de propiedad común, y los obtenidos por las inversiones de los fondos de reserva, en los términos de esta Ley; así como con las aportaciones específicas de los condóminos destinadas a los gastos extraordinarios.
 
-###### Artículo 5°.
+###### Artículo 5º.
 
 Cualquier contrato, convenio y demás actos que afecten la propiedad o el dominio del inmueble sujeto al régimen de propiedad en condominio, deberá inscribirse en el Registro Público de la Propiedad del Estado.
 
-###### Artículo 6°.
+###### Artículo 6º.
 
 A la firma de las escrituras públicas en las que se formalicen traslados de dominio de inmuebles sujetos al régimen de propiedad en condominio, el notario público deberá hacer saber por escrito al adquirente, que el inmueble se encuentra bajo tal régimen, así como las obligaciones que contrae por tal motivo conforme a la presente Ley.
 
-###### Artículo 7°.
+###### Artículo 7º.
 
 En los condominios ningún condómino, independientemente de la ubicación de su unidad de propiedad exclusiva, tendrá más derecho que el resto de los demás condóminos, con las excepciones que al respecto prevengan la escritura pública y el reglamento interno.
 
-###### Artículo 8°.
+###### Artículo 8º.
 
 Por su estructura los condominios pueden ser:
 
@@ -102,7 +103,7 @@ II. Condominio horizontal: aquél en el que la unidad de propiedad exclusiva com
 
 III. Condominio mixto: el que combina ambas modalidades.
 
-###### Artículo 9°.
+###### Artículo 9º.
 
 Conforme al uso o destino de inmueble o inmuebles sujetos al régimen condominal, el condominio podrá ser habitacional, comercial o de servicios, industrial y mixto.
 
@@ -112,7 +113,7 @@ Se declara de orden público e interés social la constitución del régimen de 
 
 Los ayuntamientos adoptarán medidas administrativas que faciliten y estimulen la constitución en este régimen, de las unidades habitacionales de interés social y popular.
 
-#### Capítulo III · DE LA CONSTITUCIÓN, MODIFICACIÓN Y EXTINCIÓN DEL RÉGIMEN DE PROPIEDAD EN CONDOMINIO
+#### CAPÍTULO III · DE LA CONSTITUCIÓN, MODIFICACIÓN Y EXTINCIÓN DEL RÉGIMEN DE PROPIEDAD EN CONDOMINIO
 
 ##### Sección Primera · De su constitución
 
@@ -206,7 +207,7 @@ Los condóminos que no estén conformes con la reconstrucción, podrán enajenar
 
 Si alguna unidad de propiedad exclusiva se hubiere destruido totalmente, se podrá decidir la extinción parcial del régimen, si la naturaleza del condominio y la normatividad aplicable lo permiten, en cuyo caso, se deberá indemnizar al condómino en cuestión por la extinción de sus derechos de copropiedad. Dicha indemnización correrá a cargo de los demás condóminos.
 
-#### Capítulo IV · DE LAS UNIDADES DE PROPIEDAD EXCLUSIVA; Y DE LAS ÁREAS DE PROPIEDAD COMÚN
+#### CAPÍTULO IV · DE LAS UNIDADES DE PROPIEDAD EXCLUSIVA; Y DE LAS ÁREAS DE PROPIEDAD COMÚN
 
 ##### Sección Primera · Disposiciones comunes
 
@@ -346,7 +347,7 @@ Tratándose de los gastos que se originen por la prestación del servicio de ene
 
 Se podrán celebrar convenios con las autoridades competentes para establecer servicios de control y vigilancia en los jardines, parques, vialidades, plazas, estacionamientos y demás áreas y elementos de uso común, previo acuerdo de la asamblea general; o bien contratar directamente servicios profesionales para tales fines.
 
-#### Capítulo V · MARCO NORMATIVO DEL RÉGIMEN DE PROPIEDAD EN CONDOMINIO
+#### CAPÍTULO V · MARCO NORMATIVO DEL RÉGIMEN DE PROPIEDAD EN CONDOMINIO
 
 ###### Artículo 53.
 
@@ -400,21 +401,21 @@ XV. En su caso, las medidas y limitaciones para poseer animales en las unidades 
 
 XVI. El establecimiento de los requisitos y procedimientos para la elección y reelección del administrador, y de los miembros del comité de vigilancia, así como para su registro ante la autoridad municipal correspondiente;
 
-*REFORMADA, P.O. 9 DE OCTUBRE DE 2026*
+*REFORMADA P.O. 09 DE OCTUBRE DE 2026*
 
 XVII. Las bases para la integración del Programa Interno de Protección Civil; así como, en su caso, la conformación de comités de protección civil y de seguridad pública;
 
-*ADICIONADA, P.O. 9 DE OCTUBRE DE 2026*
+*ADICIONADA P.O. 09 DE OCTUBRE DE 2026*
 
 XVIII. Los derechos, obligaciones y limitaciones a que quedan sujetos los visitantes en el uso de bienes de propiedad exclusiva y áreas comunes, así como las reglas para su acceso, permanencia y responsabilidad dentro del condominio;
 
-*ADICIONADA, P.O. 9 DE OCTUBRE DE 2026*
+*ADICIONADA P.O. 09 DE OCTUBRE DE 2026*
 
 XIX. Las medidas para garantizar que el reglamento del condominio sea accesible y del conocimiento de visitantes y proveedores, mediante su colocación en lugares visibles de acceso, tales como casetas de vigilancia o áreas comunes, o a través de medios digitales o electrónicos, y
 
 XX. Las demás materias que le reserven esta Ley, y la escritura constitutiva.
 
-#### Capítulo VI · DE LA ORGANIZACIÓN Y ADMINISTRACIÓN DE LOS CONDOMINIOS
+#### CAPÍTULO VI · DE LA ORGANIZACIÓN Y ADMINISTRACIÓN DE LOS CONDOMINIOS
 
 ##### Sección Primera · Disposiciones generales
 
@@ -468,7 +469,7 @@ XII. Las demás que le confieren la presente Ley, su reglamento, la escritura co
 
 La convocatoria para la celebración de la asamblea general se hará de acuerdo a las siguientes disposiciones:
 
-I. Se deberá indicar el lugar, mes, día y hora en que se celebrará y quién convoca, así como incluir el orden del día;
+I. Se deber indicar el lugar, mes, día y hora en que se celebrará y quién convoca, así como incluir el orden del día;
 
 II. Será notificada por escrito a los condóminos en el lugar que para tal efecto éstos o sus representantes hayan señalado ante la administración;
 
@@ -730,7 +731,7 @@ X. Solicitar la presencia de un representante del área competente del municipio
 
 XI. Las demás que se deriven de esta Ley, de la escritura constitutiva y del reglamento interno.
 
-#### Capítulo VII · DE LOS CONJUNTOS CONDOMINALES
+#### CAPÍTULO VII · DE LOS CONJUNTOS CONDOMINALES
 
 ###### Artículo 95.
 
@@ -766,7 +767,7 @@ Las funciones del comité de vigilancia del conjunto condominal serán las que e
 
 El reglamento interno de los conjuntos condominales será aprobado por la asamblea general de cada uno de los condominios del conjunto, y formará parte del apéndice de la escritura constitutiva respectiva.
 
-#### Capítulo VIII · DE LOS GASTOS COMUNES
+#### CAPÍTULO VIII · DE LOS GASTOS COMUNES
 
 ##### Sección Primera · De los fondos para cubrir los gastos
 
@@ -886,7 +887,7 @@ Los créditos que se originen por obligaciones contenidas en las escrituras cons
 
 Todo interesado podrá obtener del administrador una liquidación de los adeudos pendientes, la que sólo surtirá efectos legales si va suscrita por el presidente del comité de vigilancia o quien lo sustituya.
 
-#### Capítulo IX · DE LOS CONDOMINIOS DESTINADOS A LA VIVIENDA DE INTERÉS SOCIAL Y POPULAR
+#### CAPÍTULO IX · DE LOS CONDOMINIOS DESTINADOS A LA VIVIENDA DE INTERÉS SOCIAL Y POPULAR
 
 ###### Artículo 122.
 
@@ -906,7 +907,7 @@ Estos condominios podrán celebrar convenios con la administración pública, de
 
 Para ser sujetos de los beneficios determinados en esta Ley, tales condominios, por medio de su administrador, deberán presentar copia de la escritura constitutiva del régimen de propiedad en cuestión, el reglamento interno, y el libro de actas de asamblea.
 
-#### Capítulo X · DE LA CULTURA CONDOMINAL
+#### CAPÍTULO X · DE LA CULTURA CONDOMINAL
 
 ###### Artículo 126.
 
@@ -944,7 +945,7 @@ En todo condominio se deberán promover las actividades físicas y deportivas en
 
 La autoridad municipal correspondiente y los administradores deberán promover y alentar la celebración de fiestas tradicionales y eventos culturales que coadyuven a formar identidad condominal.
 
-#### Capítulo XI · DE LAS CONTROVERSIAS Y EL MEDIO MUNICIPAL DE SOLUCIÓN
+#### CAPÍTULO XI · DE LAS CONTROVERSIAS Y EL MEDIO MUNICIPAL DE SOLUCIÓN
 
 ###### Artículo 134.
 
@@ -988,21 +989,21 @@ X. En caso de que no se llegue a ningún arreglo, se dará por concluida la medi
 
 XI. En lo no previsto en este capítulo, será aplicable supletoriamente, en lo que proceda, lo dispuesto en la Ley de Mediación y Conciliación para el Estado de San Luis Potosí.
 
-#### Capítulo XII · DE LAS SANCIONES
+#### CAPÍTULO XII · DE LAS SANCIONES
 
 ###### Artículo 137.
 
 Las violaciones a lo establecido por la presente Ley y demás disposiciones que de ella emanen, serán sancionadas con multa por el área respectiva del municipio, en el ámbito de su competencia, con los siguientes criterios:
 
-*REFORMADA, P.O. 1 DE OCTUBRE DE 2018*
+*REFORMADA, P.O. 01 DE OCTUBRE DE 2018*
 
 I. Por faltas que afecten la tranquilidad o la comodidad de la vida condominal, de cinco a treinta Unidades de Medida de Actualización;
 
-*REFORMADA, P.O. 1 DE OCTUBRE DE 2018*
+*REFORMADA, P.O. 01 DE OCTUBRE DE 2018*
 
 II. Por faltas que afecten el estado físico del inmueble, sin que esto signifique poner en riesgo la seguridad de los demás condóminos; que impida u obstaculice el uso adecuado de las instalaciones y áreas comunes; o que afecten el funcionamiento del condominio, se aplicará multa por el equivalente de treinta y una a sesenta Unidades de Medida de Actualización;
 
-*REFORMADA, P.O. 1 DE OCTUBRE DE 2018*
+*REFORMADA, P.O. 01 DE OCTUBRE DE 2018*
 
 III. Por aquellas faltas que provoquen un daño patrimonial o pongan en riesgo la seguridad del inmueble o las personas, se aplicará multa por el equivalente de sesenta y una a cien Unidades de Medida de Actualización, independientemente del deber de resarcir los daños que se hubieren ocasionado, o de responder por los delitos que se hubieren cometido en perjuicio de terceros, y
 
@@ -1010,7 +1011,7 @@ IV. Por el retraso en el pago de cualquiera de las cuotas establecidas, de trein
 
 En los casos de reincidencia se aplicará hasta el doble máximo de la sanción originalmente impuesta.
 
-*REFORMADO, P.O. 1 DE OCTUBRE DE 2018*
+*REFORMADO, P.O. 01 DE OCTUBRE DE 2018*
 
 Si el infractor fuese jornalero, obrero o trabajador no asalariado, la multa máxima será el equivalente a una Unidad de Medida de Actualización; y tratándose de personas desempleadas o sin ingresos, la multa máxima será el equivalente a una Unidad de Medida de Actualización.
 
@@ -1028,7 +1029,7 @@ Las sanciones establecidas en la presente Ley, se aplicarán independientemente 
 
 ###### Artículo 139.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE JULIO DE 2018*
+*REFORMADO, P.O. 26 DE JULIO DE 2018*
 
 Para la imposición de las sanciones y para emitir sus resoluciones, la autoridad municipal competente deberá seguir el procedimiento previsto al efecto en el Código Procesal Administrativo para el Estado de San Luis Potosí. En contra de esas resoluciones los afectados podrán intentar el juicio de nulidad, ante el Tribunal Estatal de Justicia Administrativa de San Luis Potosí.
 

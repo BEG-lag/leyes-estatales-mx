@@ -7,24 +7,25 @@ jurisdiction: Veracruz
 published: '2002-11-22'
 last_reform: '2026-09-18'
 articles: 499
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=26777&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
+source: https://www.legisver.gob.mx/leyes/LeyesPDF/CODIGOHACENDARIOMUNICIPALPARAELESTADODEVERACRUZ18092026.pdf
+publisher: H. Congreso del Estado de Veracruz
+captured: '2026-12-19'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
+transitory_source: 'Suprema Corte de Justicia de la Nación: el congreso publica menos transitorios'
 ---
 
 # Código Hacendario Municipal para el Estado de Veracruz de Ignacio de la Llave
 
-## Libro PRIMERO · DISPOSICIONES GENERALES
+## LIBRO PRIMERO · DISPOSICIONES GENERALES
 
-### Título ÚNICO · Título ÚNICO
+### TÍTULO ÚNICO
 
-#### Capítulo ÚNICO · Capítulo ÚNICO
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 1.
 
-*REFORMADO PRIMER PÁRRAFO, G.O. 9 DE ENERO DE 2007*
+*REFORMADO, PRIMER PARRAFO, G.O. 09 DE ENERO DE 2007*
 
 Este Código rige en el orden municipal del Estado de Veracruz de Ignacio de la Llave, y tiene por objeto reglamentar:
 
@@ -42,15 +43,15 @@ VI. La administración y contratación de su deuda pública; y
 
 VII. El dominio y la administración de sus bienes.
 
-*REFORMADO [N. DE E. ADICIONADO], G.O. 9 DE ENERO DE 2007*
+*ADICIONADO, G.O. 09 DE ENERO DE 2007*
 
 Las entidades paramunicipales creadas por dos o más ayuntamientos se sujetarán a las disposiciones de este Código, aun cuando los ayuntamientos participantes tengan su propio ordenamiento en las materias que este Código regula.
 
-*REFORMADO [N. DE E. ADICIONADO], G.O. 9 DE ENERO DE 2007*
+*ADICIONADO, G.O. 09 DE ENERO DE 2007*
 
 Quedan excluidos de la aplicación de este Código los municipios del estado a los cuales el Congreso les ha aprobado su propio ordenamiento en la materia.
 
-*REFORMADO [N. DE E. ADICIONADO], G.O. 9 DE ENERO DE 2007*
+*ADICIONADO, G.O. 09 DE ENERO DE 2007*
 
 Este Código fija las bases administrativas que observarán los ayuntamientos que opten por proponer al Congreso el que regirá en su municipio.
 
@@ -68,15 +69,11 @@ En los casos en que el órgano de gobierno sea un Concejo Municipal, le serán a
 
 IV. Cabildo: El órgano deliberativo del Ayuntamiento de cada uno de los Municipios del Estado, conformado por la reunión de Ediles y del Secretario que da fe, y que resuelve, de manera colegiada, los asuntos relativos al ejercicio de sus atribuciones de gobierno, políticas y administrativas;
 
-*REFORMADA POR ARTÍCULOS TERCERO Y CUARTO TRANSITORIOS DEL DECRETO CONSTITUCIONAL NÚMERO 547, G.O. 18 DE MARZO DE 2003*
-
-V. Código de Procedimientos Administrativos: El Código de Procedimientos Administrativos para el Estado de Veracruz de Ignacio de la Llave;
+V. Código de Procedimientos Administrativos: El Código de Procedimientos Administrativos para el Estado de Veracruz-Llave;
 
 VI. Comisión de Hacienda: La Comisión de Hacienda y Patrimonio Municipal del Ayuntamiento;
 
-*REFORMADA POR ARTÍCULOS TERCERO Y CUARTO TRANSITORIOS DEL DECRETO CONSTITUCIONAL NÚMERO 547, G.O. 18 DE MARZO DE 2003*
-
-VII. Congreso: El Congreso del Estado de Veracruz de Ignacio de la Llave;
+VII. Congreso: El Congreso del Estado de Veracruz-Llave;
 
 VIII. Contribuyente: Persona física o moral obligada al pago de las contribuciones municipales, al haber actualizado el supuesto previsto por las leyes fiscales;
 
@@ -88,23 +85,15 @@ XI. Erario: Conjunto de recursos monetarios y medios de pago que tiene el Munici
 
 XII. Fisco: La autoridad fiscal u organismo encargado de recaudar o realizar el cobro coactivo de los ingresos del Municipio;
 
-*REFORMADA POR ARTÍCULOS TERCERO Y CUARTO TRANSITORIOS DEL DECRETO CONSTITUCIONAL NÚMERO 547, G.O. 18 DE MARZO DE 2003*
+XIII. Gaceta Oficial: El órgano informativo oficial del Gobierno del Estado de Veracruz-Llave;
 
-XIII. Gaceta Oficial: El órgano informativo oficial del Gobierno del Estado de Veracruz de Ignacio de la Llave;
+XIV. Gobierno del Estado: El Gobierno del Estado de Veracruz-Llave;
 
-*REFORMADA POR ARTÍCULOS TERCERO Y CUARTO TRANSITORIOS DEL DECRETO CONSTITUCIONAL NÚMERO 547, G.O. 18 DE MARZO DE 2003*
-
-XIV. Gobierno del Estado: El Gobierno del Estado de Veracruz de Ignacio de la Llave;
-
-*REFORMADA POR ARTÍCULOS TERCERO Y CUARTO TRANSITORIOS DEL DECRETO CONSTITUCIONAL NÚMERO 547, G.O. 18 DE MARZO DE 2003*
-
-XV. Ley de Catastro: La Ley de Catastro del Estado de Veracruz de Ignacio de la Llave;
+XV. Ley de Catastro: La Ley de Catastro del Estado de Veracruz-Llave;
 
 XVI. Ley de Coordinación Fiscal: La Ley de Coordinación Fiscal en el ámbito federal;
 
-*REFORMADA POR ARTÍCULOS TERCERO Y CUARTO TRANSITORIOS DEL DECRETO CONSTITUCIONAL NÚMERO 547, G.O. 18 DE MARZO DE 2003*
-
-XVII. Municipio: Cualquiera de los Municipios del Estado de Veracruz de Ignacio de la Llave;
+XVII. Municipio: Cualquiera de los Municipios del Estado de Veracruz-Llave;
 
 XVIII. Oficina Ejecutora: La oficina de Ejecución Fiscal de la Tesorería o su equivalente, encargada del cobro coactivo de un crédito fiscal;
 
@@ -116,7 +105,7 @@ XXI. Síndico: El Síndico del Ayuntamiento;
 
 *REFORMADA, G.O. 15 DE MARZO DE 2017*
 
-XXII. Tesorería: La Tesorería del Ayuntamiento:
+XXII. Tesorería: La Tesorería del Ayuntamiento;
 
 *REFORMADA, G.O. 15 DE MARZO DE 2017*
 
@@ -140,9 +129,9 @@ La Tesorería ejercerá los recursos públicos de acuerdo con las disposiciones 
 
 ###### Artículo 5 Bis.
 
-*ADICIONADO, G.O. 9 DE ENERO DE 2007*
+*ADICIONADO, G.O. 09 DE ENERO DE 2007*
 
-Tratándose de entidades paramunicipales creadas por dos o más ayuntamientos, las atribuciones y competencia conferidas en este Código al Ayuntamiento, al cabildo, a la Comisión de Hacienda y Patrimonio Municipal y a la Tesorería, se entenderán conferidas a la entidad paramunicipal la primera de ellas, al órgano de gobierno las dos siguientes, y al área de finanzas de la respectiva entidad paramunicipal la última señalada.
+Tratándose de entidades paramunicipales creadas por dos o mas ayuntamientos, las atribuciones y competencia conferidas en este Código al Ayuntamiento, al cabildo, a la Comisión de Hacienda y Patrimonio Municipal y a la Tesorería, se entenderán conferidas a la entidad para municipal la primera de ellas, al órgano de gobierno las dos siguientes, y al área de fianzas de la respectiva entidad paramunicipal la ultima señalada.
 
 ###### Artículo 6.
 
@@ -158,11 +147,11 @@ El Ayuntamiento, para casos excepcionales, podrá recurrir al endeudamiento dire
 
 Para los efectos de este Código, los plazos se computarán por días hábiles, excepto los establecidos en los Libros Cuarto y Quinto, así como en disposiciones expresas en contrario.
 
-## Libro SEGUNDO · DE LAS RELACIONES JURÍDICAS TRIBUTARIAS
+## LIBRO SEGUNDO · DE LAS RELACIONES JURÍDICAS TRIBUTARIAS
 
-### Título PRIMERO · DISPOSICIONES GENERALES
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 
-#### Capítulo I · DE LAS LEYES Y AUTORIDADES FISCALES
+#### CAPÍTULO I · DE LAS LEYES Y AUTORIDADES FISCALES
 
 ###### Artículo 9.
 
@@ -208,9 +197,7 @@ IV. Los titulares de organismos públicos descentralizados o de empresas de part
 
 V. Los demás servidores públicos que auxilien a la Tesorería en el ejercicio de sus atribuciones, a los que las leyes y convenios confieren facultades específicas en materia de hacienda municipal o las reciban por delegación expresa de las autoridades señaladas en este artículo; y
 
-*REFORMADA POR ARTÍCULOS TERCERO Y CUARTO TRANSITORIOS DEL DECRETO CONSTITUCIONAL NÚMERO 547, G.O. 18 DE MARZO DE 2003*
-
-VI. Las que así considera el Código Financiero para el Estado de Veracruz de Ignacio de la Llave, cuando actúen en términos de los convenios que, al efecto, celebren el Gobierno del Estado y el Municipio.
+VI. Las que así considera el Código Financiero para el Estado de Veracruz-Llave, cuando actúen en términos de los convenios que, al efecto, celebren el Gobierno del Estado y el Municipio.
 
 Las autoridades fiscales ejercerán sus facultades en la forma y los términos señalados en las disposiciones legales y reglamentarias, decretos o acuerdos delegatorios específicos.
 
@@ -222,9 +209,9 @@ Sólo las autoridades fiscales, facultadas al efecto, podrán aplicar el procedi
 
 Las disposiciones tributarias que establezcan cargas fiscales y las que señalen excepciones a las mismas, así como las que fijen las infracciones, delitos y sanciones, son de aplicación estricta. Se considera que establecen cargas fiscales las normas que se refieren al sujeto, objeto, base, tasa, cuota o tarifa.
 
-A falta de norma fiscal expresa, se aplicará supletoriamente la legislación civil estatal, cuando sus disposiciones no sea (sic) contrarias a la naturaleza propia del derecho fiscal.
+A falta de norma fiscal expresa, se aplicará supletoriamente la legislación civil estatal, cuando sus disposiciones no sea contrarias a la naturaleza propia del derecho fiscal.
 
-#### Capítulo II · DE LOS INGRESOS
+#### CAPÍTULO II · DE LOS INGRESOS
 
 ###### Artículo 17.
 
@@ -274,7 +261,7 @@ También se consideran productos los ingresos provenientes de la venta de primer
 
 ###### Artículo 22 Bis.
 
-*ADICIONADO, G.O. 15 DE MARZO DE 2017*
+*ADICIONDAO, G.O. |5 DE MARZO DE 2017*
 
 Se exentará toda contribución, aprovechamiento o producto por el uso, goce o disfrute de los bienes que se encuentren dentro de las Zonas Económicas Especiales, así como por los servicios previstos en el Convenio de Coordinación.
 
@@ -340,9 +327,9 @@ IV. Procedimiento administrativo de ejecución; y
 
 V. Recurso de revocación y demás medios de impugnación.
 
-### Título SEGUNDO · DE LOS CRÉDITOS FISCALES
+### TÍTULO SEGUNDO · DE LOS CRÉDITOS FISCALES
 
-#### Capítulo I · DE LOS SUJETOS
+#### CAPÍTULO I · DE LOS SUJETOS
 
 ###### Artículo 31.
 
@@ -416,7 +403,7 @@ d) Cuando presten servicios personales independientes, el local que utilicen com
 
 e) A falta de domicilio en los términos indicados en los incisos anteriores, el lugar en que se hubiere realizado el hecho generador de la obligación fiscal.
 
-II Tratándose de personas morales:
+II. Tratándose de personas morales:
 
 a) El manifestado a la autoridad fiscal.
 
@@ -438,7 +425,7 @@ El aviso de cambio de domicilio fiscal se presentará a la Tesorería dentro de 
 
 En caso de cambio de nomenclatura o numeración oficial, la autoridad fiscal actualizará los datos correspondientes, sin que el contribuyente deba presentar el aviso de cambio de domicilio fiscal.
 
-#### Capítulo II · DEL NACIMIENTO Y EXTINCIÓN DE LAS OBLIGACIONES Y DE LOS CRÉDITOS FISCALES
+#### CAPÍTULO II · DEL NACIMIENTO Y EXTINCIÓN DE LAS OBLIGACIONES Y DE LOS CRÉDITOS FISCALES
 
 ###### Artículo 34.
 
@@ -484,11 +471,11 @@ La Tesorería podrá autorizar expresamente la aceptación de otros instrumentos
 
 Para determinar las contribuciones se considerarán las fracciones del peso; para efectuar su pago, el monto se ajustará para que las que contengan cantidades que incluyan de uno hasta cincuenta centavos se ajusten a la unidad del peso inmediata inferior, y las que contengan cantidades de cincuenta y uno a noventa y nueve centavos, se ajusten a la unidad del peso inmediata superior.
 
-*REFORMADO, G.O. 11 DE SEPTIEMBRE DE 2018*
+*REFORMADO, SEGUNDO PÁRRAFO; G.O. 11 DE SEPTIEMBRE DE 2018*
 
 Para los efectos de este Código, se entenderá por Unidad de Medida y Actualización a la unidad de cuenta, para determinar la cuantía del pago de las obligaciones y supuestos previstos en el presente ordenamiento.
 
-*REFORMADO, G.O. 11 DE SEPTIEMBRE DE 2018*
+*REFORMADO, TERCER PÁRRAFO; G.O. 11 DE SEPTIEMBRE DE 2018*
 
 Cuando no se cubra la contribución, producto o aprovechamiento en la fecha o época establecidas en este Código, el cobro se realizará conforme a la Unidad de Medida y Actualización vigente al momento del pago.
 
@@ -656,7 +643,7 @@ El término para que opere la prescripción se interrumpe con cada gestión de c
 
 Los obligados podrán solicitar a la autoridad fiscal, con las formalidades a que se refiere el Código de Procedimientos Administrativos, la declaratoria de que ha operado la prescripción de los créditos fiscales.
 
-#### Capítulo III · DE LA GARANTÍA DE LOS CRÉDITOS FISCALES
+#### CAPÍTULO III · DE LA GARANTÍA DE LOS CRÉDITOS FISCALES
 
 ###### Artículo 53.
 
@@ -704,7 +691,7 @@ Las pólizas de fianza que se otorguen ante la Tesorería para garantizar obliga
 
 I. El nombre completo de la persona física o moral afianzada, el importe de la póliza y su vigencia, la mención expresa de que se garantiza el debido cumplimiento de las obligaciones fiscales que correspondan al fiado, así como todos y cada uno de sus accesorios legales;
 
-II. La anuencia de la compañía afianzadora para pagar hasta el importe total de la suma afianzada, en caso de que se actualice el incumplimiento de su afianzado a las obligaciones fiscales adquiridas ante la Tesorería, sin reservarse los beneficios de orden y excusión; y
+II. La anuencia de la compañía afianzadora para pagar hasta el importe total de la suma afianzada, en caso de que se actualice el incumplimiento de su afianzado a las obligaciones fiscales adquiridas ante la Tesorería, sin reservarse los beneficios de orden y excusión, y
 
 III. La aceptación expresa de la afianzadora de someterse a los procedimientos de ejecución reservados para fianzas que garantizan obligaciones fiscales, así como la aceptación de la afianzadora para seguir garantizando las obligaciones adquiridas por su afianzado, aun cuando la Tesorería le otorgue prórrogas o esperas, sin necesidad de aviso por escrito.
 
@@ -740,9 +727,9 @@ Procederá la cancelación, por parte de la autoridad, aun cuando no medie solic
 
 Cuando con motivo de la garantía otorgada se haya procedido a su inscripción en el Registro Público de la Propiedad, una vez hecha la cancelación de la misma se comunicará ese acto a la oficina registral.
 
-### Título TERCERO · DE LOS DERECHOS Y OBLIGACIONES DE LOS CONTRIBUYENTES Y DE LAS ATRIBUCIONES DE LAS AUTORIDADES FISCALES MUNICIPALES
+### TÍTULO TERCERO · DE LOS DERECHOS Y OBLIGACIONES DE LOS CONTRIBUYENTES Y DE LAS ATRIBUCIONES DE LAS AUTORIDADES FISCALES MUNICIPALES
 
-#### Capítulo I · DE LOS DERECHOS Y OBLIGACIONES DE LOS CONTRIBUYENTES
+#### CAPÍTULO I · DE LOS DERECHOS Y OBLIGACIONES DE LOS CONTRIBUYENTES
 
 ###### Artículo 61.
 
@@ -816,7 +803,7 @@ V. En los casos de fusión o escisión.
 
 Los sujetos pasivos y los retenedores a que se refiere este artículo citarán el número de registro que les sea asignado por la Tesorería en las declaraciones, manifestaciones, promociones, solicitudes o gestión que realicen ante la autoridad fiscal competente. Cuando la autoridad fiscal ordene su verificación, exhibirán el documento que acredite su inscripción al citado registro.
 
-#### Capítulo II · DE LAS ATRIBUCIONES DE LAS AUTORIDADES FISCALES MUNICIPALES
+#### CAPÍTULO II · DE LAS ATRIBUCIONES DE LAS AUTORIDADES FISCALES MUNICIPALES
 
 ###### Artículo 66.
 
@@ -962,9 +949,9 @@ Los servidores públicos que intervengan en los diversos trámites relativos a l
 
 Los actos y resoluciones de las autoridades fiscales se presumirán legales. Sin embargo, dichas autoridades deberán probar los hechos que los motiven, cuando el afectado los niegue lisa y llanamente, excepto que la negativa implique la afirmación de otro hecho.
 
-### Título CUARTO · DE LAS INFRACCIONES Y SANCIONES FISCALES
+### TÍTULO CUARTO · DE LAS INFRACCIONES Y SANCIONES FISCALES
 
-#### Capítulo I · DE LAS INFRACCIONES
+#### CAPÍTULO I · DE LAS INFRACCIONES
 
 ###### Artículo 78.
 
@@ -1162,7 +1149,7 @@ XII. Traficar con los documentos o comprobantes de pago de prestaciones fiscales
 
 XIII. Infringir disposiciones fiscales en forma distinta de las previstas en las fracciones precedentes.
 
-#### Capítulo II · DE LAS SANCIONES
+#### CAPÍTULO II · DE LAS SANCIONES
 
 ###### Artículo 92.
 
@@ -1206,9 +1193,9 @@ Los ingresos que el Municipio obtenga por la aplicación de multas y sanciones e
 
 La infracción en cualquier forma a las disposiciones fiscales, diversa a las previstas en este Capítulo, se sancionará con multa de 5.483 a 109.627 UMA.
 
-### Título QUINTO · DE LOS DELITOS FISCALES
+### TÍTULO QUINTO · DE LOS DELITOS FISCALES
 
-#### Capítulo ÚNICO · Capítulo ÚNICO
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 94.
 
@@ -1332,7 +1319,7 @@ II. De nueve meses a cuatro años de prisión, al que imprima, grabe o troquele,
 
 III. De nueve meses a tres años de prisión, al que altere en sus características las cédulas, licencias o comprobantes de pago de prestaciones fiscales u objetos que se utilicen oficialmente como medio de control fiscal; y
 
-*REFORMADA [N. DE E. Y REUBICADA ANTES ÚLTIMO PÁRRAFO], G.O. 11 DE SEPTIEMBRE DE 2018*
+*REFORMADA, G.O. 11 DE SEPTIEMBRE DE 2018*
 
 IV. De seis meses a dos años de prisión y una multa de 32.888 a 548.135 UMA, a quien forme las cosas y objetos señalados en los incisos anteriores con los fragmentos de otros recortados o mutilados.
 
@@ -1362,9 +1349,7 @@ X. Utilizar sellos, documentación u otro medio de control fiscal falsificados o
 
 XI. Permitir el uso de su nombre para manifestar negociaciones ajenas.
 
-*[N. DE E. VÉASE LITERALIDAD DEL DECRETO 706 DE FECHA 11 DE SEPTIEMBRE DE 2018, PÁGINA 10.]*
-
-*REFORMADO, G.O. 11 DE SEPTIEMBRE DE 2018*
+*REFORMADO, TERECER PÁRRAFO; G.O. 11 DE SEPTIEMBRE DE 2018*
 
 El delito de defraudación fiscal se sancionará con pena de tres meses a cuatro años de prisión, si el monto de la prestación fiscal defraudada no excede de 1,096.277 UMA, y con prisión de un año a seis años, si dicho monto excede de esa cantidad.
 
@@ -1400,11 +1385,11 @@ Altere documentación oficial o expida una falsa en cualquier tipo de trámite d
 
 Se impondrá prisión de seis meses a tres años y se impondrá multa de 32.888 a 548.135 UMA, a quien entregue u ofrezca dinero o dádivas a los servidores públicos municipales, para incurrir en alguno de los delitos previstos por este Título.
 
-## Libro TERCERO · DE LOS INGRESOS MUNICIPALES
+## LIBRO TERCERO · DE LOS INGRESOS MUNICIPALES
 
-### Título PRIMERO · DE LOS IMPUESTOS
+### TÍTULO PRIMERO · DE LOS IMPUESTOS
 
-#### Capítulo I · DEL IMPUESTO PREDIAL
+#### CAPÍTULO I · DEL IMPUESTO PREDIAL
 
 ###### Artículo 113.
 
@@ -1478,7 +1463,7 @@ El Impuesto Predial se causará anualmente y se liquidará y pagará conforme a 
 
 El pago del Impuesto Predial será semestral y se realizará dentro de los meses de enero y julio de cada año, en la Tesorería u oficinas autorizadas.
 
-*REFORMADO, G.O. 15 DE FEBRERO DE 2012*
+*REFORMADO, SEGUNDO PÁRRAFO. G.O. 15 DE FEBRERO DE 2012*
 
 Los sujetos de este impuesto que opten por el pago anual podrán efectuarlo en el mes de enero, en una sola exhibición y, en este caso, obtendrán un descuento del veinte por ciento, incluidos quienes paguen la cuota mínima. Este plazo podrá prorrogarse hasta una fecha que no exceda del mes de marzo, por acuerdo del Cabildo, del que deberá informarse al Congreso.
 
@@ -1498,19 +1483,19 @@ Los contribuyentes del impuesto predial que sean pensionados o jubilados y, en c
 
 Las personas mayores de sesenta años, contribuyentes de este impuesto, que no se encuentren en los supuestos descritos, también tendrán derecho a obtener el descuento al que se refiere el párrafo anterior, previo cumplimiento de los requisitos señalados en el mismo, si el valor catastral del inmueble correspondiente no excediere de 6,577.667 UMA.
 
-*REFORMADO, G.O. 10 DE MARZO DE 2021*
+*ADICIONADO, G.O. 10 DE MARZO DE 2021*
 
 El Ayuntamiento, por acuerdo del Cabildo, podrá otorgar igualmente el descuento del cincuenta por ciento en el pago de esta contribución a madres solteras que sean jefas de familia, así como a las víctimas indirectas de los delitos de desaparición forzada de personas y desaparición cometida por particulares, siempre que reúnan los requisitos señalados en el párrafo anterior. En este caso, la tesorería municipal informará al Congreso del Estado y al Órgano de Fiscalización Superior sobre el acuerdo referido.
 
-*REFORMADO, G.O. 30 DE MAYO DE 2019*
+*ADICIONADO, G.O. 8 DE JULIO DE 2011*
 
-Las instituciones que se rijan por la Ley de Instituciones de Beneficencia Privada para el Estado de Veracruz de Ignacio de la Llave tendrán derecho a un descuento del cincuenta por ciento del importe anual a pagar, previa acreditación fehaciente de los supuestos respectivos y de encontrarse al corriente en el pago de este impuesto. Esta prerrogativa se aplicará únicamente a un inmueble, siempre que se trate de las instalaciones donde operen y el pago se realice durante los meses de enero o febrero del ejercicio correspondiente.
+Las instituciones que se rijan por la Ley de Instituciones de Beneficencia Privada para el Estado de Veracruz de Ignacio de la Llave, tendrán derecho a un descuento del cincuenta por ciento del importe anual a pagar, previa acreditación fehaciente de los supuestos respectivos y de encontrarse al corriente en el pago de este impuesto. Esta prerrogativa se aplicará únicamente a un inmueble, siempre que se trate de las instalaciones donde operen y el pago se realice durante los meses de enero o febrero del ejercicio correspondiente.
 
 A este descuento no se podrá adicionar el previsto en el artículo 118 de este Código.
 
 ###### Artículo 122.
 
-*REFORMADO PRIMER PÁRRAFO, G.O. 11 DE SEPTIEMBRE DE 2018*
+*REFORMADO, PRIMER PÁRRAFO; G.O. 11 DE SEPTIEMBRE DE 2018*
 
 El impuesto anual a pagar no podrá ser menor a 3.288 UMA, excepto lo dispuesto por el artículo 118 de este Código.
 
@@ -1546,7 +1531,7 @@ En consecuencia, el procedimiento administrativo de ejecución, que establece el
 
 Los Notarios Públicos, para autorizar la expedición del título en forma definitiva, en que se hagan constar contratos y resoluciones judiciales o administrativas, cuyo objeto sean predios ubicados en el Municipio, exigirán la constancia de no adeudo en el pago de este impuesto y la última boleta o recibo de pago, correspondiente al ejercicio fiscal en que se efectúe la operación.
 
-#### Capítulo II · DEL IMPUESTO SOBRE TRASLACIÓN DE DOMINIO DE BIENES INMUEBLES
+#### CAPÍTULO II · DEL IMPUESTO SOBRE TRASLACIÓN DE DOMINIO DE BIENES INMUEBLES
 
 ###### Artículo 130.
 
@@ -1634,9 +1619,9 @@ Las constancias de no adeudo que, en su caso, expida la Tesorería estarán vige
 
 Si existiere algún crédito por concepto de contribuciones por mejoras a favor del Estado o el Municipio, con fecha de vencimiento para el pago posterior a la fecha de la firma de la escritura, y el adquirente acepta o consiente dicho crédito los Notarios lo harán constar en el instrumento público.
 
-###### Artículo 136.
+*REFORMADO, G.O. 15 DE FEBERO DE 2012*
 
-*REFORMADO, G.O. 15 DE FEBRERO DE 2012*
+###### Artículo 136.
 
 El impuesto al que se refiere el presente Capítulo se causará, liquidará y pagará aplicando a la base gravable determinada la tasa que se establezca en la Ley de Ingresos del Municipio para el ejercicio fiscal de que se trate.
 
@@ -1704,7 +1689,7 @@ III. Insertar en las escrituras o documentos que otorguen, los datos relativos a
 
 IV. Abstenerse de autorizar escritura pública alguna, en la que hagan constar operaciones de traslado de dominio de bienes inmuebles, así como la constitución o transmisión de derechos reales sobre los mismos, si no han obtenido la constancia de no adeudo.
 
-#### Capítulo III · DEL IMPUESTO SOBRE ESPECTÁCULOS PÚBLICOS
+#### CAPÍTULO III · DEL IMPUESTO SOBRE ESPECTÁCULOS PÚBLICOS
 
 ###### Artículo 143.
 
@@ -1727,8 +1712,6 @@ Es base gravable del Impuesto Sobre Espectáculos Públicos, el monto total del 
 Cuando en un mismo local, se celebren diversos espectáculos explotados por una misma persona, que causen el impuesto a que se refiere este capítulo con tasas distintas, para determinar la base sobre la que deba pagarse, se aplicará la más alta.
 
 ###### Artículo 146.
-
-*REFORMADO, G.O. 15 DE FEBRERO DE 2012*
 
 El impuesto al que se refiere este Capítulo se causará, liquidará y pagará sobre la base que corresponda, por la celebración de los espectáculos públicos siguientes:
 
@@ -1806,9 +1789,9 @@ b) Cada boleto deberá estar numerado progresivamente y contener el nombre de la
 
 c) Entregar a la Tesorería por duplicado y dentro del término a que se refiere la fracción anterior, el programa de la diversión o espectáculo público, los precios y horarios correspondientes, los cuales una vez autorizados, no podrán ser modificados;
 
-d) Dar aviso del cambio en los datos proporcionados en la fracción I de este artículo;
+e) Dar aviso del cambio en los datos proporcionados en la fracción I de este artículo;
 
-e) Dar aviso de la terminación o clausura de los espectáculos, cuando éstos se celebren por un periodo indefinido, por lo menos tres días antes de la terminación, que en su momento deberá comprobar a la Tesorería;
+f) Dar aviso de la terminación o clausura de los espectáculos, cuando éstos se celebren por un periodo indefinido, por lo menos tres días antes de la terminación, que en su momento deberá comprobar a la Tesorería;
 
 f) Los sujetos al pago de este impuesto, deberán otorgar toda clase de facilidades a los inspectores o interventores comisionados por la Tesorería, para que desempeñen su cometido proporcionándoles los documentos, datos e informes que se requieran para la determinación de este impuesto, la cual se efectuará al terminar cada función, elaborándose el acta respectiva por duplicado, cuya copia conservará el contribuyente;
 
@@ -1832,7 +1815,7 @@ I. Los bienes inmuebles en los que se exploten o realicen diversiones o espectá
 
 II. El equipo y las instalaciones que se utilicen en la diversión o espectáculo público.
 
-#### Capítulo IV · DEL IMPUESTO SOBRE LOTERÍAS, RIFAS, SORTEOS Y CONCURSOS
+#### CAPÍTULO IV · DEL IMPUESTO SOBRE LOTERÍAS, RIFAS, SORTEOS Y CONCURSOS
 
 ###### Artículo 152.
 
@@ -1904,11 +1887,11 @@ No causarán este impuesto la Federación, los Estados, los Municipios, los Part
 
 El Cabildo podrá autorizar el pago de cuotas fijas como impuesto, cuando no sea posible su determinación y pago en la forma y términos establecidos en este Capítulo o cuando no se compense el sostenimiento de su interventor.
 
-#### Capítulo V · DEL IMPUESTO SOBRE JUEGOS PERMITIDOS
+#### CAPÍTULO V · DEL IMPUESTO SOBRE JUEGOS PERMITIDOS
 
 ###### Artículo 161.
 
-*REFORMADO, G.O. 14 DE FEBRERO DE 2003) (REPUBLICADO, G.O. 28 DE FEBRERO DE 2003*
+*REFORMADO, G.O. 28 DE FEBRERO DE 2003*
 
 Es objeto de este impuesto, la explotación comercial de los juegos siguientes: billar, dominó, dados, ajedrez, damas y juegos electrónicos, excepto cuando se trate de torneos gratuitos, lo cual se notificará y comprobará previamente ante la Tesorería Municipal.
 
@@ -1950,13 +1933,13 @@ La Tesorería podrá impedir la celebración de los juegos a que se refiere este
 
 La Tesorería podrá nombrar interventores para vigilar el cumplimiento de las obligaciones fiscales, a cargo de los sujetos del impuesto.
 
-#### Capítulo VI · DE LA CONTRIBUCIÓN ADICIONAL SOBRE INGRESOS MUNICIPALES
+#### CAPÍTULO VI · DE LA CONTRIBUCIÓN ADICIONAL SOBRE INGRESOS MUNICIPALES
 
 ###### Artículo 169.
 
-*REFORMADO, G.O. 5 DE DICIEMBRE DE 2007*
+*REFORMADO, G.O. 05 DE DICIEMBRE DE 2007*
 
-Es objeto de esta contribución la realización de pagos por concepto de impuestos, derechos y productos que establece este Código, excepto los relativos al impuesto sobre loterías, rifas, sorteos y concursos e impuesto sobre traslación de dominio de bienes inmuebles.
+Es objeto de esta contribución la realización de pagos por concepto de impuestos, derechos y productos que establece este Código, excepto los relativos al impuesto sobre loterías, rifas, sorteos y concursos e impuesto sobre traslación de dominio de bies inmuebles.
 
 ###### Artículo 170.
 
@@ -1968,7 +1951,7 @@ Es base de esta contribución el importe de los pagos por concepto de los impues
 
 ###### Artículo 172.
 
-*REFORMADO, G.O. 15 DE FEBRERO DE 2012*
+*REFORMADO, G.O. 15 DE FEBRERO DE 1012*
 
 Esta contribución se causará y pagará aplicando las tarifas o tasas establecidas en la Ley de Ingresos del Municipio del ejercicio fiscal respectivo, que consistirán en un porcentaje respecto de las bases gravables siguientes:
 
@@ -1982,7 +1965,7 @@ III. El importe del pago por concepto de los derechos y productos que establece 
 
 Esta contribución se liquidará y pagará junto con los impuestos, derechos o productos sobre los que recae y su pago se hará en el momento en que se haga el entero de estos últimos.
 
-#### Capítulo VII · DEL IMPUESTO SOBRE FRACCIONAMIENTOS
+#### CAPÍTULO VII · DEL IMPUESTO SOBRE FRACCIONAMIENTOS
 
 ###### Artículo 174.
 
@@ -2018,9 +2001,7 @@ Cuando un mismo contribuyente realice más de un fraccionamiento deberá registr
 
 ###### Artículo 181.
 
-*REFORMADO POR ARTÍCULOS TERCERO Y CUARTO TRANSITORIOS DEL DECRETO CONSTITUCIONAL NÚMERO 547, G.O. 18 DE MARZO DE 2003*
-
-Lo previsto en este Capitulo se aplicará sin perjuicio de las obligaciones que se deriven de la Ley de Catastro y de la Ley de Desarrollo Regional y Urbano del Estado de Veracruz de Ignacio de la Llave.
+Lo previsto en este Capitulo se aplicará sin perjuicio de las obligaciones que se deriven de la Ley de Catastro y de la Ley de Desarrollo Regional y Urbano del Estado de Veracruz- Llave.
 
 ###### Artículo 182.
 
@@ -2034,9 +2015,9 @@ III. Valor Catastral: valor de un bien inmueble, que se obtiene al aplicar las t
 
 IV. Enajenación: toda transmisión de propiedad, aun en la que el enajenante se reserve el dominio del bien enajenado.
 
-### Título SEGUNDO · DE LOS DERECHOS POR SERVICIOS PRESTADOS POR LAS DEPENDENCIAS Y ENTIDADES MUNICIPALES
+### TÍTULO SEGUNDO · DE LOS DERECHOS POR SERVICIOS PRESTADOS POR LAS DEPENDENCIAS Y ENTIDADES MUNICIPALES
 
-#### Capítulo I · DISPOSICIONES GENERALES
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 183.
 
@@ -2050,9 +2031,9 @@ Son sujetos del pago de derechos las personas físicas o morales que reciban ser
 
 Los derechos por la prestación de servicios deberán ser congruentes con el costo total del servicio, incluso el financiero, excepto cuando dichos costos tengan un carácter de administración del servicio.
 
-###### Artículo 186.
+*REFORMADO, G.O. 15 DE FEBREO DE 2012*
 
-*REFORMADO, G.O. 15 DE FEBRERO DE 2012*
+###### Artículo 186.
 
 Los derechos por los servicios prestados por la administración pública municipal, establecidos en el presente Código, se causarán y pagarán conforme a las tasas, cuotas o tarifas que, para cada caso, señale la Ley de Ingresos del Municipio, del ejercicio fiscal de que se trate.
 
@@ -2104,7 +2085,7 @@ La falta de pago, por sí misma, justifica la no prestación del servicio o la n
 
 Cuando la ley establezca la obligación de pago de un refrendo de permisos, licencias o autorizaciones, sin especificar el plazo dentro del que debe solicitarse, se estará a lo que mediante disposiciones generales dé a conocer el Cabildo.
 
-#### Capítulo II · DE LOS DERECHOS POR REGISTRO Y REFRENDO ANUAL DE TODA ACTIVIDAD ECONÓMICA
+#### CAPÍTULO II · DE LOS DERECHOS POR REGISTRO Y REFRENDO ANUAL DE TODA ACTIVIDAD ECONÓMICA
 
 ###### Artículo 195.
 
@@ -2126,13 +2107,13 @@ Son sujetos de este derecho las personas físicas o morales que soliciten del Ay
 
 El Municipio, en términos de lo dispuesto por la Ley de Coordinación Fiscal y demás normatividad aplicable, ejercerá facultades operativas de verificación al momento de expedir las licencias a que se refiere este Código y deberá solicitar a los interesados la exhibición de su cédula de inscripción al Registro Federal de Contribuyentes.
 
-*REFORMADO, G.O. 11 DE SEPTIEMBRE DE 2018*
+*REFORMADO, SEGUNDO PÁRRAFO; G.O. 11 DE SEPTIEMBRE DE 2018*
 
 En términos de la normatividad aludida en el párrafo anterior, la licencia, permiso o autorización de funcionamiento, o el registro o refrendo anual en su caso, no causarán cuota alguna, pero sus propietarios cumplirán los requisitos que para el otorgamiento de aquéllos señalen los reglamentos municipales y cubrirán, en su caso, el pago de las formas valoradas que correspondan, que no podrá exceder de una Unidad de Medida y Actualización.
 
 Se exceptúan de la no causación los giros comerciales que enajenen o expendan bebidas alcohólicas en forma total o parcial al público en general, en cuyo caso deberán cubrir la cuota o tarifa establecida en el presente Código por el otorgamiento o refrendo de cada licencia, pero la omisión a dicha obligación se sancionará con multa equivalente a la cuota o tarifa señalada para el refrendo, según el caso y, de persistir la omisión dentro del término de quince días, se procederá a la clausura.
 
-##### Sección I · DE LOS ESTABLECIMIENTOS CUYO GIRO SEA LA ENAJENACIÓN DE BEBIDAS ALCOHÓLICAS REALIZADA TOTAL O PARCIALMENTE AL PÚBLICO EN GENERAL
+##### SECCIÓN I · DE LOS ESTABLECIMIENTOS CUYO GIRO SEA LA ENAJENACIÓN DE BEBIDAS ALCOHÓLICAS REALIZADA TOTAL O PARCIALMENTE AL PÚBLICO EN GENERAL
 
 ###### Artículo 200.
 
@@ -2148,7 +2129,7 @@ Los permisos o autorizaciones de carácter temporal, para giros comerciales que 
 
 La expedición de licencias, permisos o autorizaciones para el funcionamiento de establecimientos o locales con giros comerciales que enajenen o expendan bebidas alcohólicas, estará sujeta a los requisitos que establezca la reglamentación municipal respectiva o, en su defecto, el Cabildo, mediante reglas o disposiciones de carácter general.
 
-*REFORMADO [N. DE E. Y REUBICADO, ANTES PARTE FINAL DEL PÁRRAFO PRIMERO], G.O. 11 DE SEPTIEMBRE DE 2018*
+*REFORMADO, SEGUNDO PÁRRAFO; G.O. 11 DE SEPTIEMBRE DE 2018*
 
 Las cuotas o tarifas por la expedición de esas licencias se fijarán en Unidades de Medida y Actualización, respecto de los giros siguientes:
 
@@ -2200,7 +2181,7 @@ XXIII. Supermercados.
 
 Los derechos por refrendos anuales se calcularán a razón de un porcentaje del costo de la licencia.
 
-##### Sección II · DE LOS DERECHOS POR ANUNCIOS COMERCIALES Y PUBLICIDAD
+##### SECCIÓN II · DE LOS DERECHOS POR ANUNCIOS COMERCIALES Y PUBLICIDAD
 
 ###### Artículo 203.
 
@@ -2222,7 +2203,7 @@ Las autoridades municipales establecerán en sus reglamentos respectivos, o medi
 
 ###### Artículo 205.
 
-*REFORMADO, G.O. 15 DE FEBRERO DE 2012*
+*REFORMADO, G.O. 15 DE FEBRERO DE 21012*
 
 Los derechos a que se refiere esta Sección se cobrarán por la autorización respectiva de los conceptos siguientes:
 
@@ -2236,7 +2217,7 @@ IV. Por la colocación de anuncios comerciales en el interior o exterior de veh�
 
 No causarán los derechos previstos en esta Sección la colocación de anuncios, o cualquier acto publicitario, realizado con fines de asistencia o beneficencia pública; la publicidad de partidos políticos y de asociaciones religiosas; la publicidad de la Federación, del Estado o del Municipio; y la publicidad que se realice con fines nominativos para la identificación de la negociación, siempre y cuando se realice en el propio establecimiento.
 
-#### Capítulo III · DE LOS DERECHOS POR OBRAS MATERIALES
+#### CAPÍTULO III · DE LOS DERECHOS POR OBRAS MATERIALES
 
 ###### Artículo 206.
 
@@ -2294,7 +2275,7 @@ Los servicios de deslinde de predios tendrán como base la superficie del predio
 
 ###### Artículo 212.
 
-*REFORMADO PRIMER PÁRRAFO, G.O. 11 DE SEPTIEMBRE DE 2018*
+*REFORMADO, PRIMER PÁRRAFO; G.O. 11 DE SEPTIEMBRE DE 2018*
 
 Los derechos por obras materiales se causarán y pagarán, en Unidades de Medida y Actualización, por los servicios siguientes:
 
@@ -2330,23 +2311,23 @@ IV. Por deslinde de predios, por metro cuadrado o fracción, conforme a los usos
 
 V. Por registro, estudio y aprobación de planos y proyectos de construcción, remodelación o ampliación, conforme a los usos de los terrenos: habitacional, con categorías residencial, media, interés social y popular; o comercial, industrial, agropecuario y de servicio. La modificación de proyectos también causará derechos, a razón de un porcentaje sobre las cuotas que correspondan.
 
-#### Capítulo IV · DE LOS DERECHOS POR EL SERVICIO PUBLICO DE SUMINISTRO DE AGUA POTABLE, DRENAJE Y ALCANTARILLADO
+#### CAPÍTULO IV · DE LOS DERECHOS POR LOS SERVICIOS DE AGUA POTABLE Y DRENAJE DEL MUNICIPIO
 
 ###### Artículo 213.
 
-*REFORMADO, G.O. 9 DE ENERO DE 2007*
+*REFORMADO, G.O. 09 DE ENERO DE 2007*
 
-Es objeto de los derechos a que se refiere este Capítulo la prestación del servicio público de suministro de agua potable, drenaje y alcantarillado, proporcionado conforme lo dispone la ley de la materia.
+Es objeto de los derechos a que se refiere este Capítulo la prestación del servicio público de suministro de agua potable, drenaje y alcantarillado, proporcionado conforme lo dispone la ley de la materia
 
 ###### Artículo 214.
 
-*REFORMADO, G.O. 9 DE ENERO DE 2007*
+*REFORMADO, G.O. 09 DE ENERO DE 2007*
 
-Es sujeto pasivo el propietario o poseedor del predio que solicite su conexión al sistema de distribución de agua potable, drenaje o alcantarillado, así como quien con un carácter distinto, haga uso de estos servicios.
+Es sujeto pasivo el propietario o poseedor del predio que solicite su conexión al sistema de distribución de agua potable, drenaje o alcantarillado, así como quien, con un carácter distinto, haga uso de estos servicios.
 
 ###### Artículo 215.
 
-*REFORMADO, G.O. 9 DE ENERO DE 2007*
+*REFORMADO, G.O. 09 DE ENERO DE 2007*
 
 Por la prestación del servicio público que refiere este capítulo se causarán los derechos correspondientes, conforme a las cuotas o tarifas aprobadas, en términos de la ley de la materia.
 
@@ -2376,7 +2357,7 @@ Los Notarios y demás fedatarios públicos, salvo mandamiento judicial, no autor
 
 Las autoridades municipales no autorizarán el traspaso o traslado de un giro mercantil o industrial o el cambio de giro, mientras no se les acredite estar al corriente en el pago de derechos previstos en este Capítulo.
 
-#### Capítulo V · DE LOS DERECHOS POR EXPEDICIÓN DE CERTIFICADOS Y CONSTANCIAS
+#### CAPÍTULO V · DE LOS DERECHOS POR EXPEDICIÓN DE CERTIFICADOS Y CONSTANCIAS
 
 ###### Artículo 222.
 
@@ -2384,11 +2365,11 @@ Son objeto de estos derechos:
 
 I. La expedición de certificados, constancias y copias certificadas de documentos que obren en los archivos municipales; y
 
-II. La evaluación de impacto ambiental;
+II. La evaluación de impacto ambiental.
 
-*ADICIONADA, G.O. 8 DE AGOSTO DE 2008*
+*ADICIONADA, G.O. 08 DE AGOSTO DE 2008*
 
-III. La expedición de copias simples o certificadas, o por hoja impresa por medio de dispositivo informático, disco de 3.5 pulgadas o disco compacto, por solicitudes de información conforme a la Ley de Transparencia y Acceso a la Información Pública para el Estado.
+III. La expedición de copias simples o certificadas, o por hoja impresa por medio de dispositivo informático, disco de 3.5 pulgadas o disco compacto, por solicitudes de información conforme a la Ley de Transparencia y Acceso a la información Pública para el Estado.
 
 ###### Artículo 223.
 
@@ -2398,15 +2379,11 @@ Son sujetos de este derecho, las personas físicas o morales que soliciten los s
 
 Los funcionarios facultados para prestar los servicios a que se refiere este Capítulo verificarán que previamente se hayan cubierto los derechos correspondientes.
 
-*REFORMADO, G.O. 15 DE FEBRERO DE 2012*
+*REFORMADO, SEGUNDO PARRAFO; G.O. 15 DE FEBRERO DE 2012*
 
 Los derechos a que se refiere este artículo se causarán y pagarán por la expedición de las certificaciones y los servicios siguientes:
 
-*REFORMADA, G.O. 15 DE FEBRERO DE 2012*
-
 I. Certificado o certificaciones expedidos por funcionarios o empleados municipales, incluyendo la búsqueda de datos para expedirlos, por cada certificado;
-
-*REFORMADA, G.O. 15 DE FEBRERO DE 2012*
 
 II. Copias de documentos que obren en los archivos de oficinas municipales:
 
@@ -2418,11 +2395,9 @@ c) En los casos a que se refieren los incisos anteriores, cuando se escriba por 
 
 Además de los derechos que establecen los incisos que anteceden, se cobrará por la búsqueda de los documentos de los que deba sacarse copia, cuando el interesado no proporcione los datos exactos para su localización, por cada año que comprenda la búsqueda;
 
-*REFORMADA, G.O. 15 DE FEBRERO DE 2012*
-
 III. Evaluación de impacto ambiental; y
 
-*ADICIONADA, G.O. 8 DE AGOSTO DE 2008*
+*ADICIONADA, G.O. 08 DE AGOSTO DE 2008*
 
 IV. Por solicitudes de información conforme a la Ley de Transparencia y Acceso a la Información Pública para el Estado:
 
@@ -2440,7 +2415,7 @@ c) Por información grabada en disco de 3.5 pulgadas o disco compacto, por copia
 
 El costo del envío de información corresponderá a las tarifas que apliquen las empresas de servicios de mensajería contratadas, así como a las determinadas por el Servicio Postal Mexicano, para el caso de envíos por correo certificado.
 
-#### Capítulo VI · DE LOS DERECHOS POR SERVICIOS DE RASTRO O LUGARES AUTORIZADOS
+#### CAPÍTULO VI · DE LOS DERECHOS POR SERVICIOS DE RASTRO O LUGARES AUTORIZADOS
 
 ###### Artículo 225.
 
@@ -2456,9 +2431,9 @@ Es base de este derecho, cada animal en pie considerado por cabeza y por tipo; e
 
 El Rastro Municipal no será responsable por la suspensión o el retraso de los servicios que presta, cuando obedezcan a fallas mecánicas, falta de energía eléctrica, captación de agua o circunstancias fortuitas no imputables al Rastro. Tampoco será responsable por mermas, utilidades o pérdidas comerciales supuestas, ni por las acciones que ejerza autoridad diferente en demérito de la prestación del servicio.
 
-###### Artículo 228.
+*REFORMADO, G.O. 15 DE FEBREO DE 2012*
 
-*REFORMADO, G.O. 15 DE FEBRERO DE 2012*
+###### Artículo 228.
 
 El pago de este derecho, con excepción de lo previsto en el último párrafo de este artículo, se efectuará previamente a la prestación del servicio, en la Tesorería o ante la oficina de ésta en el Rastro.
 
@@ -2474,15 +2449,13 @@ IV. Aves y otras especies menores.
 
 También causará derechos, conforme a un porcentaje de las cantidades que correspondan a lo señalado en las fracciones anteriores, el uso de corrales después de transcurridas cuarenta y ocho horas del ingreso del animal, y de frigoríficos, después de transcurridas veinticuatro horas del ingreso respectivo, en ambos casos por día o fracción.
 
-#### Capítulo VII · DE LOS DERECHOS POR SERVICIOS DE PANTEONES
+#### CAPÍTULO VII · DE LOS DERECHOS POR SERVICIOS DE PANTEONES
 
 ###### Artículo 229.
 
 Son objeto de estos derechos, los servicios de inhumación, cremación y exhumación de cadáveres o restos humanos, apertura y cierre de gavetas, depósito de restos en osario, construcción, reconstrucción y ampliación de monumentos, criptas o fosas.
 
 ###### Artículo 230.
-
-*REFORMADO, G.O. 15 DE FEBRERO DE 2012*
 
 Son sujetos de estos derechos las personas físicas o morales que soliciten la prestación de los servicios siguientes:
 
@@ -2504,11 +2477,11 @@ VIII. Reinhumaciones; y
 
 IX. Cremaciones.
 
-*ADICIONADO, G.O. 15 DE OCTUBRE DE 2019*
+*ADICIONADO, ÚLTIMO PÁRRAFO; G.O. 15 DE OCTUBRE DE 2019*
 
 El Ayuntamiento, por acuerdo del Cabildo, podrá exentar del pago del derecho por la prestación de los servicios de inhumaciones y refrendo de fosas a que se refiere este artículo, cuando se trate de los restos mortales de las víctimas directas e indirectas del delito de desaparición forzada de personas y la cometida por particulares, a efecto de garantizar el derecho previsto en la fracción IX del artículo 73 de la Ley en Materia de Desaparición de Personas para el Estado de Veracruz de Ignacio de la Llave.
 
-#### Capítulo VIII · DE LOS DERECHOS POR SERVICIOS DE RECOLECCIÓN, TRANSPORTE Y DISPOSICIÓN FINAL DE DESECHOS SÓLIDOS
+#### CAPÍTULO VIII · DE LOS DERECHOS POR SERVICIOS DE RECOLECCIÓN, TRANSPORTE Y DISPOSICIÓN FINAL DE DESECHOS SÓLIDOS
 
 ###### Artículo 231.
 
@@ -2560,7 +2533,11 @@ II. Por cada industria o comercio, así como empresas que presenten espectáculo
 
 Aquellos contribuyentes que opten por el pago anual recibirán un descuento del veinte por ciento.
 
-#### Capítulo IX · DE LOS DERECHOS POR LIMPIEZA Y SANEAMIENTO DE PREDIOS EDIFICADOS, NO EDIFICADOS O EN ESTADO RUINOSO
+#### CAPÍTULO IX
+
+*REFORMADA SU DENOMINACIÓN; G.O. 28 DE FEBRERO DE 2020*
+
+DE LOS DERECHOS POR LIMPIEZA Y SANEAMIENTO DE PREDIOS EDIFICADOS, NO EDIFICADOS O EN ESTADO RUINOSO
 
 ###### Artículo 236.
 
@@ -2606,7 +2583,7 @@ V. Mantenerlos en buen estado físico, con la finalidad de evitar deterioros al 
 
 *ADICIONADO, G.O. 28 DE FEBRERO DE 2020*
 
-Cualquier persona podrá presentar denuncia ciudadana ante el Ayuntamiento por algún predio o bien inmueble que no cumpla con las especificaciones que marca el presente Capítulo.
+Cualquier persona podrá presentar denuncia ciudadana ante el Ayuntamiento por algún predio o bien inmueble que no cumpla con las especificaciones que marca el presente &apítulo.
 
 ###### Artículo 238 Quater.
 
@@ -2636,7 +2613,7 @@ VIII. Las demás que les confieran otras disposiciones legales.
 
 Para el caso de que el infractor admita su responsabilidad respecto a la limpieza y conservación de sus bienes inmuebles y acepte tomar las medidas correctivas pertinentes, firmará un convenio para que, en un plazo que no exceda de treinta días naturales, haga la limpieza y saneamiento del predio.
 
-###### Artículo 238 Sexies.
+###### Artículo 238 Sexties.
 
 *ADICIONADO, G.O. 28 DE FEBRERO DE 2020*
 
@@ -2670,7 +2647,7 @@ Se aplicarán multas de 5.483 a 109.627 UMAS a quien incumpla las obligaciones p
 
 Los actos administrativos derivados de la aplicación de las disposiciones del presente Capítulo se regirán por lo establecido en el Código de Procedimientos Administrativos para el Estado de Veracruz de Ignacio de la Llave.
 
-#### Capítulo X · DE LOS DERECHOS POR LA PRESTACIÓN DE SERVICIOS DE SUPERVISIÓN TÉCNICA SOBRE LA EXPLOTACIÓN DE BANCOS DE MATERIAL
+#### CAPÍTULO X · DE LOS DERECHOS POR LA PRESTACIÓN DE SERVICIOS DE SUPERVISIÓN TÉCNICA SOBRE LA EXPLOTACIÓN DE BANCOS DE MATERIAL
 
 ###### Artículo 239.
 
@@ -2684,25 +2661,25 @@ Son sujetos de este derecho, las personas físicas o morales que sean propietari
 
 Es base gravable el volumen de material extraído cuantificado en metros cúbicos o, en su defecto, por el lapso de explotación del banco de material.
 
-*REFORMADO, G.O. 15 DE FEBRERO DE 2012*
+*REFORMADO, SEGUNDO PÁRRAFO, G.O. 15 DE FEBRERO DE 1012*
 
 Por los derechos a que se refiere este Capítulo se pagará por metro cúbico o fracción de material extraído.
 
-*REFORMADO, G.O. 15 DE FEBRERO DE 2012*
+*REFORMADO, TERCER PÁRRAFO, G.O. 15 DE FEBRERO DE 1012*
 
 En el caso de que no sea posible determinar el volumen de material extraído, este derecho se pagará mediante una cuota fija.
 
-#### Capítulo XI · DE LOS DERECHOS POR SERVICIOS PRESTADOS POR LA TESORERÍA
+#### CAPÍTULO XI · DE LOS DERECHOS POR SERVICIOS PRESTADOS POR LA TESORERÍA
 
 ###### Artículo 242.
 
-*REFORMADO, G.O. 15 DE FEBRERO DE 2012*
+*REFORMADO, G.O. 15 DE FEBRERO DE 1012*
 
 Son objeto de estos derechos los servicios siguientes, que se causarán y pagarán de conformidad con las cuotas que en cada caso se señalen:
 
 I. Rectificación o cancelación de los datos asentados en la declaración inicial de traslado de dominio, a solicitud del interesado;
 
-II. Expedición de una Cédula Catastral;
+II. Expedición de una Cédula Catastral
 
 III. Expedición de un Certificado de Valor Catastral o Catastral Provisional;
 
@@ -2716,9 +2693,9 @@ b. Copias en papel heliográfico o bond por plano general de localidad, en escal
 
 c. Copias en papel heliográfico o bond por plano manzanero de localidades catastradas, en escala 1:500 ó 1:1,000:
 
-1\. De 1 hasta 100 planos, por plano; y
+1.- De 1 hasta 100 planos, por plano; y
 
-2\. De 101 planos en adelante, por plano.
+2.- De 101 planos en adelante, por plano.
 
 d. Copias del plano de región catastral, sin escala, con nomenclatura y valores catastrales del suelo urbano, por hoja;
 
@@ -2726,21 +2703,21 @@ e. Copias del plano perimetral tamaño carta de un predio registrado en la carto
 
 f. Cartografía digital en escala 1:1,000 en formatos DXF., DWG. y ARC/INFO., por km2:
 
-1\. Cobertura de manzanas.
+1.- Cobertura de manzanas.
 
-2\. Cobertura de predios.
+2.- Cobertura de predios.
 
-3\. Cobertura de construcciones.
+3.- Cobertura de construcciones.
 
-4\. Cobertura de curvas de nivel a cada metro.
+4.- Cobertura de curvas de nivel a cada metro.
 
 g. Copias de contacto de fotografías aéreas, en escalas 1:4,500 1:10,000 y 1:20,000:
 
-1\. En papel bond, imagen blanco y negro, en formato 23 x 23 cm, por copia.
+1.- En papel bond, imagen blanco y negro, en formato 23 x 23 cm., por copia.
 
-2\. Grabada con escáner e impresión en papel bond, blanco y negro, en formato 23 x 23 cm, por copia.
+2.- Grabada con escáner e impresión en papel bond, blanco y negro, en formato 23 x 23 cm., por copia.
 
-3\. Grabada en disco compacto o en memoria USB que en su caso aporte el solicitante, por copia.
+3.- Grabada en disco compacto o en memoria USB que en su caso aporte el solicitante, por copia.
 
 Se exceptúan del pago de derechos por la expedición de cartografía catastral y copias de contacto de fotografías aéreas, las dependencias y organismos Federales, Estatales y Municipales, en los términos de los convenios de colaboración que se suscriban, previo cumplimiento de las disposiciones legales aplicables.
 
@@ -2752,7 +2729,7 @@ VII. La certificación de documentos públicos que obren en el archivo de la tes
 
 Son sujetos de estos derechos, las personas físicas o morales que soliciten los servicios a que se refiere este Capítulo.
 
-#### Capítulo XII · DE LOS DERECHOS POR LOS SERVICIOS DEL REGISTRO CIVIL
+#### CAPÍTULO XII · DE LOS DERECHOS POR LOS SERVICIOS DEL REGISTRO CIVIL
 
 ###### Artículo 244.
 
@@ -2764,7 +2741,7 @@ Son sujetos de estos derechos, las personas físicas o morales que soliciten los
 
 ###### Artículo 246.
 
-*REFORMADO PRIMER PÁRRAFO, G.O. 11 DE SEPTIEMBRE DE 2018*
+*REFORMADO, G.O. 11 DE SEPTIEMBRE DE 2018*
 
 Los derechos a que se refiere este Capítulo se causarán y pagarán, en Unidades de Medida y Actualización, por los servicios siguientes:
 
@@ -2790,7 +2767,7 @@ VII. Inscripción de sentencias; y
 
 VIII. Divorcios.
 
-#### Capítulo XIII · DE LOS DERECHOS POR OCUPACIÓN DE INMUEBLES DEL DOMINIO PÚBLICO
+#### CAPÍTULO XIII · DE LOS DERECHOS POR OCUPACIÓN DE INMUEBLES DEL DOMINIO PÚBLICO
 
 ###### Artículo 247.
 
@@ -2800,31 +2777,31 @@ Las personas que utilicen espacios en mercados, así como en tianguis, deberán 
 
 ###### Artículo 248.
 
-*REFORMADO PRIMER PÁRRAFO, G.O. 15 DE FEBRERO DE 2012*
+*REFORMADO, PRIMER PARRAFO; G.O. 15 DE FEBRERO DE 2012*
 
 Los derechos por la ocupación de espacios se calcularán y pagarán por los conceptos siguientes:
 
-*REFORMADO PÁRRAFO, G.O. 15 DE FEBRERO DE 2012*
+*REFORMADO, PRIMER PÁRRAFO; FRACCIÓN PRIMERA; G.O. 15 DE FEBRERO DE 2012*
 
 I. La ocupación de espacios en mercados municipales se pagará diariamente por metro cuadrado;
 
 Las altas, traspasos, cambios, ampliaciones de giro y arreglo o modificaciones de locales o áreas que ocupen, se efectuarán de conformidad con la normatividad aplicable, previa autorización del Ayuntamiento;
 
-*REFORMADA, G.O. 15 DE FEBRERO DE 2012*
+*REFORMADO, FRACCIÓN SEGUNDA; G.O. 15 DE FEBRERO DE 2012*
 
 II. La ocupación de espacios en vía pública o áreas municipales, exceptuando las áreas verdes, se pagará diariamente, por metro cuadrado o fracción, previa autorización correspondiente;
 
-*REFORMADA, G.O. 15 DE FEBRERO DE 2012*
+*REFORMADO, FRACCIÓN TERCERA; G.O. 15 DE FEBRERO DE 2012*
 
 III. La ocupación temporal de la vía pública o áreas municipales, exceptuando las áreas verdes, por vehículos, aparatos mecánicos o electromecánicos, por tianguis, ferias o similares, se pagará diariamente, por metro cuadrado o fracción; y
 
-*REFORMADA, G.O. 15 DE FEBRERO DE 2012*
+*REFORMADO, FRACCIÓN CUARTA; G.O. 15 DE FEBRERO DE 2012*
 
 IV. El estacionamiento en la vía pública se pagará, mediante utilización de parquímetros, por hora o fracción.
 
-### Título TERCERO · DE LAS CONTRIBUCIONES POR MEJORAS
+### TÍTULO TERCERO · DE LAS CONTRIBUCIONES POR MEJORAS
 
-#### Capítulo ÚNICO · Capítulo ÚNICO
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 249.
 
@@ -2886,11 +2863,11 @@ d) En los casos de alumbrado público los de ambas aceras, independientemente de
 
 e) En los casos de pavimentación de calles y avenidas:
 
-1.- Los de ambas aceras cuando la pavimentación cubra la totalidad del arroyo;
+1.-Los de ambas aceras cuando la pavimentación cubra la totalidad del arroyo;
 
-2.- Los de la acera más cercana a la faja pavimentada partiendo del eje del arroyo, si ésta cubre la mitad o menos de la mitad; y
+2.-Los de la acera más cercana a la faja pavimentada partiendo del eje del arroyo, si ésta cubre la mitad o menos de la mitad; y
 
-3.- Los de ambas aceras cuando la obra de pavimentación cubra ambos lados del eje del arroyo en función al número de metros cuadrados de pavimento que cubra cada mitad del arroyo.
+3.-Los de ambas aceras cuando la obra de pavimentación cubra ambos lados del eje del arroyo en función al número de metros cuadrados de pavimento que cubra cada mitad del arroyo.
 
 III. Tratándose de los casos comprendidos en las fracciones I y V del artículo 249 serán bienes inmuebles beneficiados los que se señalen en la relación a que se refiere la fracción VI del artículo 254.
 
@@ -2966,7 +2943,7 @@ Los notarios y funcionarios con fe pública no autorizarán contrato alguno de c
 
 Sólo los bienes del dominio público de la Federación, de los Estados o de los Municipios estarán exentos del pago de las contribuciones por mejoras.
 
-### Título CUARTO · DE LOS PRODUCTOS
+### TÍTULO CUARTO · DE LOS PRODUCTOS
 
 ###### Artículo 259.
 
@@ -3016,7 +2993,7 @@ Además de las cuotas que señala esta fracción, se cobrará el importe de la m
 
 Para el aseguramiento de las obligaciones respecto al uso o aprovechamiento de bienes de dominio privado municipales, el usuario deberá otorgar garantía que asegure el interés fiscal.
 
-### Título QUINTO · DE LOS APROVECHAMIENTOS
+### TÍTULO QUINTO · DE LOS APROVECHAMIENTOS
 
 ###### Artículo 264.
 
@@ -3040,31 +3017,31 @@ Los aprovechamientos se harán efectivos, según proceda en cada caso, atendiend
 
 ###### Artículo 266.
 
-Las cantidades en efectivo o los bienes que el Ayuntamiento reciba por concepto de herencia, legado, donación o indemnización, se harán efectivos de acuerdo con las leyes respectivas y con las disposiciones de los testadores o donantes, o con sujeción a las resoluciones en que se decreten las indemnizaciones o a los convenios que respecto a ellas se celebren
+Las cantidades en efectivo o los bienes que el Ayuntamiento reciba por concepto de herencia, legado, donación o indemnización, se harán efectivos de acuerdo con las leyes respectivas y con las disposiciones de los testadores o donantes, o con sujeción a las resoluciones en que se decreten las indemnizaciones o a los convenios que respecto a ellas se celebren.
 
-### Título SEXTO · DE LAS PARTICIPACIONES FEDERALES
+### TÍTULO SEXTO · DE LAS PARTICIPACIONES FEDERALES
 
 ###### Artículo 267.
 
 Las participaciones que correspondan al Municipio en materia de ingresos federales, se integrarán a la Hacienda Pública Municipal, con arreglo a la normatividad aplicable, para ser destinadas a los fines previstos en el Presupuesto de Egresos del Municipio y demás disposiciones.
 
-### Título SÉPTIMO · DE LAS APORTACIONES FEDERALES
+### TÍTULO SÉPTIMO · DE LAS APORTACIONES FEDERALES
 
 ###### Artículo 268.
 
 Las aportaciones federales ingresarán a la Hacienda Pública Municipal, en la forma y términos que prevén los ordenamientos que resulten aplicables, para ser destinadas a los fines que para cada fondo se establezcan en los mismos, los que se determinarán a través de los procedimientos e instancias previstos en la legislación aplicable.
 
-### Título OCTAVO · DE LOS INGRESOS EXTRAORDINARIOS
+### TÍTULO OCTAVO · DE LOS INGRESOS EXTRAORDINARIOS
 
 ###### Artículo 269.
 
 Los ingresos extraordinarios se causarán y recaudarán de conformidad con los ordenamientos, decretos, acuerdos o convenios que los establezcan y formarán parte de la Cuenta Pública.
 
-## Libro CUARTO · DE LA ADMINISTRACIÓN FINANCIERA MUNICIPAL
+## LIBRO CUARTO · DE LA ADMINISTRACIÓN FINANCIERA MUNICIPAL
 
-### Título PRIMERO · DE LOS SERVICIOS DE TESORERÍA
+### TÍTULO PRIMERO · DE LOS SERVICIOS DE TESORERÍA
 
-#### Capítulo I · DISPOSICIONES GENERALES DEL SERVICIO DE TESORERÍA
+#### CAPÍTULO I · DISPOSICIONES GENERALES DEL SERVICIO DE TESORERÍA
 
 ###### Artículo 270.
 
@@ -3114,7 +3091,7 @@ II. Abstenerse de asentar hechos falsos o alterar los libros y documentos a que 
 
 III. Abstenerse de faltar en cualquier otro caso a las obligaciones que le impongan este Código y las disposiciones reglamentarias; y
 
-*REFORMADA, G.O. 15 DE FEBRERO DE 2012*
+*REFORMADA, FRACCIÓN CUARTA; G.O. 15 DE FEBRERO DE 2012*
 
 IV. Garantizar el pago de las responsabilidades en que pudiere incurrir en el desempeño de su encargo. Para tal efecto, el Municipio cubrirá el pago de las primas relativas a las fianzas correspondientes.
 
@@ -3126,7 +3103,7 @@ El servicio de recaudación y concentración de fondos podrá efectuarse por con
 
 Las instituciones bancarias, crediticias o comerciales pagarán intereses, por concepto de indemnización, en caso de entrega o concentración extemporánea de fondos, conforme a la tasa que al respecto determine la Tesorería, misma que se establecerá en los contratos que con ellos se celebren.
 
-#### Capítulo II · DE LOS PAGOS Y MINISTRACIONES
+#### CAPÍTULO II · DE LOS PAGOS Y MINISTRACIONES
 
 ###### Artículo 275.
 
@@ -3146,25 +3123,25 @@ La Tesorería y las entidades solamente autorizarán el pago de anticipos que es
 
 Todo pago o salida de valores se registrará en la contabilidad de la Tesorería y de las correspondientes entidades.
 
-#### Capítulo III · DE LA PRESCRIPCIÓN DE FONDOS Y VALORES
+#### CAPÍTULO III · DE LA PRESCRIPCIÓN DE FONDOS Y CRÉDITOS
 
 ###### Artículo 278.
 
-*REFORMADO PRIMER PÁRRAFO, G.O. 9 DE ENERO DE 2007*
+*REFORMADO, PRIMER PARRAFO; G.O. 09 DE ENERO DE 2007*
 
-Los depósitos al cuidado o a disposición del Ayuntamiento o sus entidades, constituidos en dinero o en valores, prescribirán en los mismos términos del crédito fiscal, según dispone el presente Código.
+Los depósitos al cuidado o a disposición del Ayuntamiento, o a sus entidades, constituidos en dinero o en valores, prescribirán en los mismos términos del crédito fiscal, según dispone el presente Código.
 
-*REFORMADO, G.O. 9 DE ENERO DE 2007*
+*REFORMADO, SEGUNDO PARRAFO; G.O. 09 DE ENERO DE 2007*
 
-En los asuntos sobre los cuales se hayan constituido depósitos que no se hubieren exigido por determinación judicial a favor de beneficiario, la Tesorería o la entidad que corresponda tendrán en cuenta el plazo fijado en el párrafo anterior y declararán de oficio la prescripción, así como la disposición de los depósitos respectivos a beneficios (sic) del fisco municipal o del patrimonio de las entidades, en su caso.
+En los asuntos sobre los cuales se hayan constituido depósitos, que no se hubieren exigido por determinación judicial a favor de beneficiario, la Tesorería o entidad que corresponda tendrán en cuenta el plazo fijado en el párrafo anterior y declararán de oficio la prescripción, así como la disposición de los depósitos respectivos a beneficios del fisco municipal o del patrimonio de las entidades, en su caso.
 
 Cuando no sea posible determinar la fecha en que legalmente pudo exigirse la devolución del depósito, se tomará como base la de la constitución del mismo, para efectos de la prescripción.
 
-*REFORMADO, G.O. 9 DE ENERO DE 2007*
+*REFORMADO, CUARTO PARRAFO; G.O. 09 DE ENERO DE 2007*
 
 Los depósitos de los particulares en las cuentas del Ayuntamiento o de las entidades paramunicipales no generarán intereses a favor de quien los haya constituido o de sus beneficiarios.
 
-#### Capítulo IV · DE LAS GARANTÍAS A FAVOR O A CARGO DEL MUNICIPIO
+#### CAPÍTULO IV · DE LAS GARANTÍAS A FAVOR O A CARGO DEL MUNICIPIO
 
 ###### Artículo 279.
 
@@ -3196,11 +3173,11 @@ Las garantías a que alude el párrafo anterior se podrán hacer efectivas por l
 
 ###### Artículo 283 Bis.
 
-*ADICIONADO, G.O. 9 DE ENERO DE 2007*
+*ADICIONADO, G.O. 09 DE ENERO DE 2007*
 
 Tratándose de entidades paramunicipales creadas por dos o más ayuntamientos, las garantías se constituirán a favor de dichas entidades y se harán efectivas en términos de las disposiciones legales aplicables.
 
-#### Capítulo VI · (SIC)
+#### CAPÍTULO V · DE LA CUSTODIA Y VIGILANCIA DE FONDOS Y VALORES
 
 ###### Artículo 284.
 
@@ -3216,7 +3193,7 @@ Tratándose de empresas de participación municipal y de aquellas en que el Muni
 
 La Tesorería concentrará, revisará, integrará y custodiará la información contable del movimiento de los fondos y valores de la propiedad o al cuidado del Ayuntamiento y elaborará los estados contables, presupuestarios y programáticos para su integración en la cuenta pública municipal, excepto en las entidades paramunicipales, en cuyo caso se estará a lo dispuesto en el instrumento de su creación.
 
-En ambos casos, la contabilidad y la emisión de información financiera se sujetarán a lo dispuesto por la Ley General de Contabilidad Gubernamental, este Código y demás disposiciones aplicables.
+En ambos casos, la contabilidad y la emisión de información se sujetarán a lo dispuesto por la Ley General de Contabilidad Gubernamental, este Código y demás disposiciones aplicables.
 
 ###### Artículo 287.
 
@@ -3232,11 +3209,11 @@ IV. Aportar los elementos que permitan determinar la responsabilidad de los serv
 
 ###### Artículo 288.
 
-Los ingresos resultantes de la recaudación se reflejarán de inmediato en los registros de la oficina receptora, salvo que se trate de instituciones bancarias, crediticias o comerciales autorizadas, en cuyo caso éstas efectuarán el registro en los plazos establecidos en las autorizaciones relativas que emita la Tesorería.
+Los ingresos resultantes de la recaudación se reflejarán de inmediato en los registros de la oficina receptora, salvo que se trate de instituciones bancarias, crediticias o comerciales autorizadas, en cuyo caso estas efectuarán el registro en los plazos establecidos en las autorizaciones relativas que emita la Tesorería.
 
 ###### Artículo 289.
 
-*REFORMADO, G.O. 9 DE ENERO DE 2007*
+*REFORMADO, G.O. 09 DE ENERO DE 2007*
 
 Los bienes que excepcionalmente se reciban para el pago de adeudos a favor del Ayuntamiento, conforme a lo dispuesto en este Código, se registrarán en las cuentas de ingresos de la Tesorería. Tratándose de entidades paramunicipales creadas por dos o más ayuntamientos se registrarán en las cuentas de ingreso de su respectiva área financiera.
 
@@ -3246,7 +3223,7 @@ Los fondos que resulten del ejercicio de los derechos patrimoniales, inherentes 
 
 ###### Artículo 291.
 
-*REFORMADO, G.O. 9 DE ENERO DE 2007*
+*REFORMADO, G.O. 09 DE ENERO DE 2007*
 
 Los créditos no fiscales a cargo del municipio se registrarán en la contabilidad de las dependencias de la Administración Pública Municipal. La Tesorería comunicará a las dependencias y entidades la forma y plazos en que deban rendir cuenta del manejo de fondos, bienes y valores municipales.
 
@@ -3254,7 +3231,7 @@ En las entidades paramunicipales creadas por dos o más ayuntamientos los crédi
 
 ###### Artículo 292.
 
-En caso de que el Ayuntamiento cuente con varias cajas receptoras, la Tesorería vigilará y comprobará el funcionamiento adecuado de las oficinas que recauden, manejen, administren o custodien fondos o valores de la propiedad o al cuidado del Ayuntamiento y el cumplimiento de las obligaciones que, a este respecto, incumben a los servidores públicos, a efecto de que se ajusten a las disposiciones legales respectivas. Para ello, tendrá las facultades siguientes:
+En caso de que el Ayuntamiento cuente con varías cajas receptoras, la Tesorería vigilará y comprobará el funcionamiento adecuado de las oficinas que recauden, manejen, administren o custodien fondos o valores de la propiedad o al cuidado del Ayuntamiento y el cumplimiento de las obligaciones que, a este respecto, incumben a los servidores públicos, a efecto de que se ajusten a las disposiciones legales respectivas. Para ello, tendrá las facultades siguientes:
 
 I. Efectuar visitas, inspecciones y auditorías que tengan por objeto la revisión de operaciones de los ingresos y los egresos, examinando los aspectos contables y legales correspondientes;
 
@@ -3280,7 +3257,7 @@ I. Si es sobrante, ordenará su registro en la contabilidad, haciéndolo del con
 
 II. Cuando sea faltante, requerirá al responsable para que efectúe el reintegro en el acto; si el responsable justifica satisfactoriamente la razón del mismo, únicamente dará cuenta pormenorizada a la Tesorería. Si no lo justifica debidamente o no lo restituye, independientemente de cuidar que en el primer supuesto se dé entrada a las cantidades o valores faltantes, informará a la Contraloría o su equivalente, para los efectos que procedan conforme a la ley.
 
-#### Capítulo VI · DE LA COLABORACIÓN ADMINISTRATIVA
+#### CAPÍTULO VI · DE LA COLABORACIÓN ADMINISTRATIVA
 
 ###### Artículo 295.
 
@@ -3292,17 +3269,17 @@ El Ayuntamiento podrá suscribir con el Estado, con municipios, con organismos d
 
 En el caso de que la colaboración administrativa sea entre el Municipio y el Estado o sus organismos descentralizados, en materia de gasto o deuda, entero de cuotas y aportaciones de seguridad social o prestación de servicios públicos, los procedimientos y destinos del mismo serán los que se deriven de los convenios de colaboración, en los que también podrá determinarse la constitución de fondos para la ejecución de programas específicos.
 
-En los Convenios de Colaboración Administrativa que el Ayuntamiento suscriba con el Estado o sus organismos descentralizados para el entero de cuotas y aportaciones de seguridad social, o para la prestación de algún servicio público, podrá pactarse que el Ayuntamiento, previo acuerdo de Cabildo y del Congreso, solicite al Gobierno del Estado el descuento directo aplicable a sus participaciones federales para realizar el entero al organismo que brinde la seguridad social a los trabajadores del Municipio o para aquel que preste el servicio público de que se trate.
+En los Convenios de Colaboración Administrativa que el Ayuntamiento suscriba con el Estado o sus organismos descentralizados para el entero de cuotas y aportaciones de seguridad social, o para la prestación de algún servicio público, podrá pactarse que el Ayuntamiento, previo acuerdo de Cabildo y del Congreso, solicite al Gobierno del Estado el descuento directo aplicable a sus participaciones federales para realizar el entero al organismo que brinde la seguridad social a los trabajadores del Municipio o para aquel que preste el servicio público de que se trate
 
 ###### Artículo 297.
 
 Los Convenios de Colaboración Administrativa que comprometan al Municipio por un plazo mayor a la gestión del Ayuntamiento de que se trate, deberán ser aprobados por el Cabildo y por el Congreso, en la forma y términos que señale la legislación aplicable.
 
-### Título SEGUNDO · DEL PRESUPUESTO DE EGRESOS Y GASTO PÚBLICO
+### TÍTULO SEGUNDO · DEL PRESUPUESTO DE EGRESOS Y GASTO PÚBLICO
 
-#### Capítulo I · DEL PRESUPUESTO DE EGRESOS
+#### CAPÍTULO I · DEL PRESUPUESTO DE EGRESOS
 
-##### Sección I · DE LA INTEGRACIÓN Y ESTRUCTURA DEL PRESUPUESTO DE EGRESOS
+##### SECCIÓN I · DE LA INTEGRACIÓN Y ESTRUCTURA DEL PRESUPUESTO DE EGRESOS
 
 ###### Artículo 298.
 
@@ -3378,7 +3355,7 @@ Con objeto de lograr un mejor aprovechamiento y eficiencia en el ejercicio de lo
 
 *REFORMADO, G.O. 15 DE AGOSTO DE 2005*
 
-La Comisión de Hacienda presentará al cabildo, para su discusión y, en su caso, aprobación, los proyectos presupuestales de ingreso y de egresos del Municipio, durante la primera quincena del mes de septiembre del año anterior al de su vigencia, para su posterior remisión al Congreso.
+La Comisión de Hacienda presentará al Cabildo, para su discusión y, en su caso, aprobación, los proyectos presupuestales de Ingresos y de egresos del Municipio, durante la primera quincena del mes de septiembre del año anterior al de su vigencia, para su posterior remisión al Congreso.
 
 ###### Artículo 309.
 
@@ -3392,7 +3369,9 @@ La división de los capítulos en conceptos y partidas específicas se hará con
 
 El presupuesto se ejercerá con base en los calendarios financieros y de metas que se establezcan, conforme a los criterios, manuales y lineamientos que determine la Tesorería.
 
-##### Sección II · DE LA INICIATIVA, APROBACIÓN Y REFORMAS DEL PRESUPUESTO
+SECIÓN II
+
+DE LA INICIATIVA, APROBACIÓN Y REFORMAS DEL PRESUPUESTO
 
 ###### Artículo 311.
 
@@ -3414,9 +3393,9 @@ Cuando, con posterioridad a la aprobación del presupuesto, surjan situaciones e
 
 La formulación de los programas institucionales se sujetará a la estructura programática aprobada por la Tesorería, de conformidad con los lineamientos que para tales fines expida.
 
-#### Capítulo II · DEL GASTO PÚBLICO
+#### CAPÍTULO II · DEL GASTO PÚBLICO
 
-##### Sección ÚNICA · DEL EJERCICIO DEL GASTO PÚBLICO MUNICIPAL
+##### SECCIÓN ÚNICA · DEL EJERCICIO DEL GASTO PÚBLICO MUNICIPAL
 
 ###### Artículo 315.
 
@@ -3474,9 +3453,9 @@ El Cabildo determinará la forma en que deberán invertirse los subsidios que ot
 
 El Cabildo podrá autorizar la participación municipal en empresas, sociedades y asociaciones civiles y mercantiles, ya sea para su creación o para la adquisición de todo o parte de su capital social o su patrimonio, previa autorización del Congreso.
 
-#### Capítulo III · DE LA ADMINISTRACIÓN DE LOS RECURSOS
+#### CAPÍTULO III · DE LA ADMINISTRACIÓN DE LOS RECURSOS
 
-##### Sección I · DISPOSICIONES GENERALES EN MATERIA DE ADMINISTRACIÓN DE RECURSOS PÚBLICOS
+##### SECCIÓN I · DISPOSICIONES GENERALES EN MATERIA DE ADMINISTRACIÓN DE RECURSOS PÚBLICOS
 
 ###### Artículo 325.
 
@@ -3496,7 +3475,7 @@ Tratándose de fondos estatales y, en su caso, federales el Ayuntamiento y las e
 
 ###### Artículo 329.
 
-La Tesorería será responsable de llevar un padrón de sPervidores (sic) públicos autorizados para realizar y tramitar pagos con cargo a fondos públicos; para tal efecto se establecerán los criterios y los lineamientos procedentes.
+La Tesorería será responsable de llevar un padrón de servidores públicos autorizados para realizar y tramitar pagos con cargo a fondos públicos; para tal efecto se establecerán los criterios y los lineamientos procedentes.
 
 Los servidores públicos que administren fondos y valores del Municipio caucionarán debidamente su manejo.
 
@@ -3524,7 +3503,7 @@ Las entidades se sujetarán a las disposiciones legales referentes a la aprobaci
 
 Las entidades también reportarán en tiempo y forma a la Tesorería la información presupuestal y contable que le solicite para la integración del presupuesto y de la cuenta pública del Municipio.
 
-##### Sección II · DE LA ADMINISTRACIÓN DE LOS RECURSOS FINANCIEROS
+##### SECCIÓN II · DE LA ADMINISTRACIÓN DE LOS RECURSOS FINANCIEROS
 
 ###### Artículo 334.
 
@@ -3606,7 +3585,7 @@ De los movimientos que se efectúen en los términos de este artículo, el Ayunt
 
 Los recursos excedentes preferentemente se destinarán a gastos contingentes no previstos y a proyectos de inversión adicionales a realizarse durante el transcurso del ejercicio.
 
-##### Sección III · DE LA ADMINISTRACIÓN DE LOS RECURSOS HUMANOS
+##### SECCIÓN III · DE LA ADMINISTRACIÓN DE LOS RECURSOS HUMANOS
 
 ###### Artículo 346.
 
@@ -3658,9 +3637,9 @@ El Ayuntamiento y entidades no comprometerán los recursos del capítulo de serv
 
 Si existen contratos por honorarios, no incrementarán sus percepciones ni obtendrán percepciones adicionales a las establecidas en el contrato respectivo.
 
-#### Capítulo IV · DE LA CONTABILIDAD Y CUENTA PÚBLICA
+#### CAPÍTULO IV · DE LA CONTABILIDAD Y CUENTA PÚBLICA
 
-##### Sección I · DE LA CONTABILIDAD GUBERNAMENTAL
+##### SECCIÓN I · DE LA CONTABILIDAD GUBERNAMENTAL
 
 ###### Artículo 355.
 
@@ -3678,11 +3657,9 @@ Los sistemas de contabilidad que establezcan los manuales e instructivos que el 
 
 ###### Artículo 357.
 
-*REFORMADO PRIMER PÁRRAFO, G.O. 21 DE JULIO DE 2010*
+*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE JULIO DE 2010*
 
-Las dependencias y entidades suministrarán a la Tesorería, mensualmente, la información contable presupuestal, programática y de otra índole que requiera la propia Tesorería.
-
-Será responsabilidad de cada entidad la confiabilidad de las cifras consignadas en su contabilidad, así como de la representatividad de los saldos de las cuentas de balance, en función de los activos y pasivos reales de la misma, adoptando para ello las medidas de control y depuración correspondientes.
+Las dependencias y entidades suministrarán a la Tesorería, mensualmente, la información contable presupuestal, programática y de otra índole que requiera la propia Tesorería. Será responsabilidad de cada entidad la confiabilidad de las cifras consignadas en su contabilidad, así como de la representatividad de los saldos de las cuentas de balance, en función de los activos y pasivos reales de la misma, adoptando para ello las medidas de control y depuración correspondientes.
 
 A su vez, la Tesorería consolidará la información para que el Cabildo la apruebe y la remita al Congreso, a efectos de control legislativo del gasto.
 
@@ -3694,7 +3671,7 @@ Las entidades someterán a la consideración de la Tesorería las modificaciones
 
 ###### Artículo 359.
 
-*REFORMADO PRIMER PÁRRAFO, G.O. 21 DE JULIO DE 2010*
+*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE JULIO DE 2010*
 
 Los estados financieros y demás información contable, presupuestal y programática, serán consolidados por la Tesorería, la que será responsable de:
 
@@ -3724,11 +3701,11 @@ VIII. Las demás que le indique el Presidente y las que se deriven de otros orde
 
 El registro de las operaciones y la preparación de informes financieros de las dependencias y entidades deberá llevarse a cabo de acuerdo con los postulados básicos de contabilidad gubernamental, así como con las normas, reglas técnicas, criterios, lineamientos y demás disposiciones de observancia general que aprueben las autoridades o instancias competentes.
 
-##### Sección II · DE LOS CATÁLOGOS DE CUENTAS Y DEL REGISTRO DE LAS OPERACIONES
+##### SECCIÓN II · DE LOS CATÁLOGOS DE CUENTAS Y DEL REGISTRO DE LAS OPERACIONES
 
 ###### Artículo 361.
 
-*REFORMADO PRIMER PÁRRAFO, G.O. 21 DE JULIO DE 2010*
+*REFORMADO, G.O. 21 DE JULIO DE 2010*
 
 El Congreso, para efectos de la revisión de las cuentas públicas, emitirá los catálogos de cuentas y clasificadores por rubros de ingresos y por objeto del gasto a que se sujetarán las dependencias y entidades para el registro de sus operaciones financieras y presupuestales. Los catálogos y clasificadores se sujetarán a lo establecido en la Ley General de Contabilidad Gubernamental, este Código y demás disposiciones aplicables. Los catálogos contables se integran por los siguientes grupos de cuentas:
 
@@ -3800,7 +3777,7 @@ El Ayuntamiento y sus entidades registrarán anualmente, como asiento de apertur
 
 El registro contable de los pagos correspondientes al pasivo a corto plazo, por operaciones de ejercicios anteriores de las dependencias y entidades, se efectuará de acuerdo a lo dispuesto por la Ley General de Contabilidad Gubernamental, este Código, las normas, reglas técnicas, criterios, lineamientos y demás disposiciones de observancia general que aprueben las autoridades competentes.
 
-##### Sección III · DE LOS ESTADOS FINANCIEROS
+##### SECCIÓN III · DE LOS ESTADOS FINANCIEROS
 
 ###### Artículo 370.
 
@@ -3820,7 +3797,7 @@ Los beneficiarios de subsidios y transferencias con cargo al presupuesto del Mun
 
 La Tesorería, previo acuerdo del Cabildo, hará del conocimiento de las dependencias y entidades sus requerimientos de información adicional, para lo cual dictará las normas y lineamientos necesarios.
 
-##### Sección IV · DE LA INTEGRACIÓN DE LA CUENTA PÚBLICA
+##### SECCIÓN IV · DE LA INTEGRACIÓN DE LA CUENTA PÚBLICA
 
 ###### Artículo 374.
 
@@ -3840,11 +3817,11 @@ Para la integración de la cuenta pública anual del Municipio, las entidades, p
 
 Corresponde a las entidades consolidar la información contable, financiera, presupuestal, programática y económica de la dependencia o entidad, de acuerdo con sus necesidades y para cumplir los requerimientos de la Tesorería. Las entidades cuidarán que la información consolidada que proporcionen a la Tesorería cumpla con las normas y lineamientos establecidos.
 
-##### Sección V · DE LA PRESENTACIÓN DE LA CUENTA PÚBLICA AL CONGRESO
+##### SECCIÓN V · DE LA PRESENTACIÓN DE LA CUENTA PÚBLICA AL CONGRESO
 
 ###### Artículo 378.
 
-*REFORMADO, G.O. 14 DE FEBRERO DE 2003) (REPUBLICADO, G.O. 28 DE FEBRERO DE 2003*
+*REFORMADO, G.O 28 DE FEBRERO DE 2003*
 
 La Tesorería será responsable de integrar la cuenta pública del municipio, la cual será elaborada con la información que la misma genere y la que le remitan las entidades.
 
@@ -3854,7 +3831,7 @@ La Tesorería determinará la forma en que se presentarán los informes para la 
 
 ###### Artículo 380.
 
-*REFORMADO, G.O. 29 DE MAYO DE 2020*
+*REFORMADO, G.O. 26 DE MAYO DE 2020*
 
 La Comisión de Hacienda, en coordinación con la Tesorería, someterá a la consideración del Cabildo la Cuenta Pública Municipal del ejercicio inmediato anterior, a más tardar el último día hábil del mes de marzo y la presentará al Congreso del Estado a más tardar el día treinta de abril. Tratándose del último año de la administración municipal, deberán someterla a la consideración del Cabildo, durante el mes de diciembre, o bien, hasta el último día del mes de enero.
 
@@ -3862,13 +3839,13 @@ La Comisión de Hacienda, en coordinación con la Tesorería, someterá a la con
 
 El Ayuntamiento presentará al Congreso, para su estudio, dictamen y aprobación, la cuenta pública del ejercicio presupuestal inmediato anterior, en los plazos establecidos en la ley de la materia.
 
-*REFORMADO, G.O. 14 DE FEBRERO DE 2003) (REPUBLICADO, G.O. 28 DE FEBRERO DE 2003*
+*REFORMADO, G.O. 28 DE FEBRERO DE 2003*
 
 De no presentar en tiempo la cuenta pública al Congreso, el presidente, los integrantes de la Comisión de Hacienda y el tesorero serán penalmente responsables por el delito de abuso de autoridad o incumplimiento del deber legal. La Dirección de Servicios Jurídicos del Congreso presentará de oficio la denuncia ante el Ministerio Público.
 
-#### Capítulo V · DEL CONTROL Y EVALUACIÓN DEL GASTO PÚBLICO
+#### CAPÍTULO V · DEL CONTROL Y EVALUACIÓN DEL GASTO PÚBLICO SECCIÓN I
 
-##### Sección I · DEL CONTROL Y EVALUACIÓN
+DEL CONTROL Y EVALUACIÓN
 
 ###### Artículo 382.
 
@@ -3894,11 +3871,11 @@ II. Los análisis de las evaluaciones que en materia de presupuesto y gasto púb
 
 III. Las conclusiones y recomendaciones y, en general, los informes y resultados de las auditorías y visitas practicadas; y
 
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DE LA PRESENTE FRACCIÓN, VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
-*ADICIONADA, G.O. 21 DE JULIO DE 2010*
+*REFORMADA, G.O. 21 DE JULIO DE 2010*
 
 IV. Los indicadores de resultados; y
+
+*ADICIONADA, G.O. 21 DE JULIO DE 2010*
 
 V. Las demás fuentes y medios que se juzguen convenientes.
 
@@ -3922,9 +3899,9 @@ II. Adecuaciones presupuestarias;
 
 III. Fincamiento de las responsabilidades que procedan, y
 
-IV. Determinación de las previsiones que constituyan una de las bases para la programación - presupuestación del ejercicio siguiente.
+IV. Determinación de las previsiones que constituyan una de las bases para la programación- presupuestación del ejercicio siguiente.
 
-##### Sección II · DE LA CONTRALORÍA
+##### SECCIÓN II · DE LA CONTRALORÍA
 
 ###### Artículo 386.
 
@@ -4004,9 +3981,7 @@ La Contraloría mantendrá actualizados los manuales de normas, políticas, guí
 
 La Contraloría, por cada una de las auditorías que se practiquen, recibirá un informe sobre el resultado de las mismas; estos informes se darán a conocer a los titulares de las dependencias y entidades auditadas para que, en su caso, ejecuten medidas tendientes a mejorar su gestión y el control interno, así como a corregir las desviaciones y deficiencias que se hubieren encontrado.
 
-*REFORMADO POR ARTÍCULOS TERCERO Y CUARTO TRANSITORIOS DEL DECRETO CONSTITUCIONAL NÚMERO 547, G.O. 18 DE MARZO DE 2003*
-
-Si, como resultado de las auditorías, se advirtieren irregularidades que afecten a la Hacienda Pública Municipal, o contravengan el presente Código, se procederá en los términos de la Ley Orgánica del Municipio Libre, de la Ley de Fiscalización Superior para el Estado de Veracruz de Ignacio de la Llave, del Código de Procedimientos Administrativos, y las disposiciones civiles o penales aplicables, según sea el caso.
+Si, como resultado de las auditorías, se advirtieren irregularidades que afecten a la Hacienda Pública Municipal, o contravengan el presente Código, se procederá en los términos de la Ley Orgánica del Municipio Libre, de la Ley de Fiscalización Superior para el Estado de Veracruz-Llave, del Código de Procedimientos Administrativos, y las disposiciones civiles o penales aplicables, según sea el caso.
 
 ###### Artículo 396.
 
@@ -4026,11 +4001,11 @@ III. Informes sobre el seguimiento de las medidas correctivas aprobadas por el t
 
 Las dependencias y entidades proporcionarán los informes, documentos y, en general, todos aquellos datos que permitan la realización de las visitas y auditorías que determine efectuar la Contraloría.
 
-## Libro QUINTO · DE LA DEUDA PÚBLICA
+## LIBRO QUINTO · DE LA DEUDA PÚBLICA
 
-### Título ÚNICO · Título ÚNICO
+### TÍTULO ÚNICO
 
-#### Capítulo I · DISPOSICIONES PRELIMINARES
+#### CAPÍTULO I · DISPOSICIONES PRELIMINARES
 
 ###### Artículo 399.
 
@@ -4038,9 +4013,7 @@ El presente Libro tiene por objeto regular la planeación, contratación, ejerci
 
 Las operaciones de financiamiento serán pagaderas en moneda y territorio nacionales, en cumplimiento de los requisitos que en materia federal y estatal existan sobre el particular.
 
-*REFORMADO POR ARTÍCULOS TERCERO Y CUARTO TRANSITORIOS DEL DECRETO CONSTITUCIONAL NÚMERO 547, G.O. 18 DE MARZO DE 2003*
-
-Las operaciones de financiamiento que se otorguen con garantía del Estado, se regirán por el Código Financiero para el Estado de Veracruz de Ignacio de la Llave.
+Las operaciones de financiamiento que se otorguen con garantía del Estado, se regirán por el Código Financiero para el Estado de Veracruz-Llave.
 
 ###### Artículo 400.
 
@@ -4092,9 +4065,9 @@ Las entidades públicas a que se refieren las fracciones II a IV del artículo 4
 
 *ADICIONADO, G.O. 13 DE FEBRERO DE 2008*
 
-También se considera deuda extraordinaria la que autorice el H. Congreso del Estado mediante decretos posteriores al inicio del ejercicio para la contratación de financiamientos que se destinen a inversiones públicas productivas.
+También se considera deuda extraordinaria la que autorice el H. Congreso del Estado, mediante decretos posteriores al inicio del ejercicio para la contratación de financiamientos que se destinen a inversiones públicas productivas.
 
-#### Capítulo II · DE LAS FACULTADES DE LAS AUTORIDADES EN MATERIA DE DEUDA
+#### CAPÍTULO II · DE LAS FACULTADES DE LAS AUTORIDADES EN MATERIA DE DEUDA
 
 ###### Artículo 406.
 
@@ -4108,7 +4081,7 @@ III. Cuidar que los recursos procedentes de financiamientos constitutivos de la 
 
 *REFORMADA, G.O. 13 DE FEBRERO DE 2008*
 
-IV. Contratar y manejar la deuda pública del Municipio; afectar los ingresos, el derecho, o ambos, a las aportaciones federales que les correspondan, susceptibles de destinarse, como fuente de pago, garantía, o ambos, para el cumplimiento de sus obligaciones; o en su caso, otorgar la garantía del Municipio para la realización de operaciones crediticias;
+IV. Contratar y manejar la deuda pública del Municipio; afectar los ingresos, el derecho, o ambos, a las aportaciones federales que les correspondan, susceptibles de destinarse, como fuente de pago, garantía o ambos, para el cumplimiento de sus obligaciones; o en su caso, otorgar la garantía del Municipio para la realización de operaciones crediticias.
 
 V. Vigilar que la capacidad de pago del Municipio sea suficiente para cubrir puntualmente los compromisos que contraigan. Para tal efecto, deberá supervisar en forma permanente el desarrollo del programa de financiamiento aprobado, así como la adecuada estructura financiera del propio Municipio;
 
@@ -4134,7 +4107,7 @@ I. Aprobar anualmente en la Ley de Ingresos los programas anuales de financiamie
 
 *REFORMADA, G.O. 13 DE FEBRERO DE 2008*
 
-II. Autorizar a los Municipios la contratación de deuda pública extraordinaria, cuando a su juicio las circunstancias lo ameriten o éstos cuenten con recursos suficientes para pagar los financiamientos correspondientes;
+II. Autorizar a los Municipios la contratación de deuda pública extraordinaria, cuando a su juicio las circunstancias lo ameriten o éstos cuenten con recursos suficientes para pagar los financiamientos correspondientes.
 
 III. Autorizar de manera expresa la contratación de endeudamiento por los Ayuntamientos, cuando los plazos de amortización de los créditos rebasen el término del periodo constitucional para el que fueron elegidos;
 
@@ -4142,7 +4115,7 @@ IV. Autorizar a las entidades de la administración pública paramunicipal la co
 
 *REFORMADA, G.O. 13 DE FEBRERO DE 2008*
 
-V. Autorizar la afectación en garantía de las participaciones federales que le correspondan al Municipio, informando al Ejecutivo; así como autorizar la afectación de los ingresos, el derecho, o ambos, a las aportaciones federales que le correspondan y que sean susceptibles de destinarse, como fuente de pago, garantía, o ambas, para el cumplimiento de sus obligaciones, en los términos de la legislación vigente;
+V. Autorizar la afectación en garantía de las participaciones federales que le correspondan al Municipio, informando al Ejecutivo del Estado; así como autorizar la afectación de los ingresos, el derecho, o ambos, a las aportaciones federales que le correspondan y que sean susceptibles de destinarse, como fuente de pago, garantía, o ambas, para el cumplimiento de sus obligaciones, en los términos de la legislación vigente.
 
 VI. Verificar que todas las operaciones de deuda que realicen el Ayuntamiento y sus entidades, se apeguen a las disposiciones legales;
 
@@ -4172,7 +4145,7 @@ VI. Las demás que le confieran este Código y otras leyes.
 
 A fin de que las entidades a que refieren las fracciones II a IV del artículo 400 de este Código, puedan obtener autorización del Ayuntamiento para la contratación de financiamientos en el caso previsto en la fracción II del artículo 406, deberán proporcionar a la Tesorería sus programas financieros y la información que arroje su capacidad de pago, así como toda aquella que se les solicite, a fin de determinar sus necesidades de crédito y la viabilidad de su pago.
 
-#### Capítulo III · DE LA PROGRAMACIÓN DE LA DEUDA PÚBLICA
+#### CAPÍTULO III · DE LA PROGRAMACIÓN DE LA DEUDA PÚBLICA
 
 ###### Artículo 410.
 
@@ -4206,7 +4179,7 @@ XII. Los demás requisitos que fije el Congreso.
 
 El Ayuntamiento, al someter al Congreso el proyecto de Ley de Ingresos, propondrá los montos del endeudamiento neto necesario y acompañará su programa de financiamiento, mismo que contendrá los elementos de juicio suficientes para fundamentar su propuesta, entre los que se encontrará la indicación clara de los recursos que se utilizarán para el pago de los financiamientos.
 
-#### Capítulo IV · DE LA CONTRATACIÓN DE LOS FINANCIAMIENTOS
+#### CAPÍTULO IV · DE LA CONTRATACIÓN DE LOS FINANCIAMIENTOS
 
 ###### Artículo 412.
 
@@ -4268,27 +4241,31 @@ Las entidades mencionadas en las fracciones II a IV del artículo 400 de este C�
 
 Cuando el Municipio se coordine o asocie a otro o al Estado para la prestación de servicios municipales, se podrán contratar en forma consolidada las operaciones a que se refiere el presente ordenamiento, pero se establecerán por separado las obligaciones a cargo de cada participante y de esta forma se inscribirán en el Registro de Deuda Pública Municipal o Estatal, en su caso.
 
-#### Capítulo V · DE LAS GARANTÍAS Y FUENTES DE PAGO
+## LIBRO QUINTO · DE LA DEUDA PÚBLICA
+
+*REFORMADA SU DENOMINACIÓN; 13 DE FEBRERO DE 2008*
+
+### TITULO UNICO
+
+#### CAPÍTULO V · DE LAS GARANTÍAS Y FUENTES DE PAGO.
 
 ###### Artículo 422.
 
 Se podrá otorgar en garantía cualquier bien, derecho o ingreso que se encuentre dentro del patrimonio de quien contrate operaciones de financiamiento, directas o contingentes, si conforme a la ley no existe impedimento para que los mismos sean gravados.
 
-El Ayuntamiento podrá comprometer hasta el treinta por ciento de los ingresos municipales y de las participaciones federales, cuando no se afecten los programas de gasto corriente ni de inversión prioritaria
+El Ayuntamiento podrá comprometer hasta el treinta por ciento de los ingresos municipales y de las participaciones federales, cuando no se afecten los programas de gasto corriente ni de inversión prioritaria El Municipio y las entidades podrán otorgar en garantía ingresos hacendarios presentes y futuros, sin exceder el término de su administración, salvo autorización expresa del Congreso.
 
-El Municipio y las entidades podrán otorgar en garantía ingresos hacendarios presentes y futuros, sin exceder el término de su administración, salvo autorización expresa del Congreso.
-
-*ADICIONADO, G.O. 13 DE FEBRERO DE 2008*
+*ADICIONADO, CUARTO PÁRRAFO; G.O. 13 DE FEBRERO DE 2008*
 
 El Municipio podrá afectar como fuente de garantía, pago, o ambas, de sus obligaciones, el derecho, los ingresos, o ambos, a las aportaciones federales que le correspondan, que sean susceptibles de destinarse a dichos fines, en los términos de la normatividad de la materia. Los mecanismos de fuente de pago, garantía, o ambas, pueden instrumentarse a través de fideicomisos, mandatos irrevocables o cualquier otro que autorice el Congreso.
 
-*ADICIONADO, G.O. 13 DE FEBRERO DE 2008*
+*ADICIONADO, QUINTO PÁRRAFO, G.O. 13 DE FEBRERO DE 2008*
 
 Los fideicomisos que se constituyan como fuente de pago, garantía, o ambas, de las obligaciones a cargo del Municipio no serán considerados, en ningún caso, parte de la administración pública municipal, por lo que no les serán aplicables las disposiciones de las entidades paramunicipales. Dichos fideicomisos podrán prever que el fiduciario realice el pago a los acreedores conforme a las condiciones pactadas en los contratos respectivos y sólo podrán modificarse con el consentimiento de los acreedores fideicomisarios.
 
-*ADICIONADO, G.O. 13 DE FEBRERO DE 2008*
+*ADICIONADO, SEXTO PÁRRAFO, G.O. 13 DE FEBRERO DE 2008*
 
-El Congreso del Estado podrá autorizar a dos o más Municipios la constitución conjunta de mecanismos de fuentes de pago, garantía, o ambas, de sus obligaciones, sin que por ello los derechos o ingresos de un Municipio puedan afectarse para el pago de obligaciones de otro u otros. Para tales efectos, el Congreso del Estado podrá emitir autorizaciones extraordinarias de endeudamientos a los Municipios, autorizando también los ingresos, derechos, o ambos, que se puedan afectar como fuente de pago, garantía, o ambas, así como los mecanismos para tales efectos y los requisitos que, en su caso, los Municipios que pretendan adherirse deban cumplir. La aprobación de los Ayuntamientos para la contratación del financiamiento, la afectación de los ingresos, derechos, o ambos, como fuente de pago, garantía, o ambas, y la adhesión a los mecanismos correspondientes deberá sujetarse a los términos de la autorización emitida por el Congreso del Estado.
+El Congreso del Estado podrá autorizar a dos o más Municipios la constitución conjunta de mecanismos de fuentes de pago, garantía o ambas, de sus obligaciones, si que por ello los derechos o ingresos de un Municipio puedan afectarse para el pago de obligaciones de otro u otros. Para tales efectos, el Congreso del Estado podrá emitir autorizaciones extraordinarias de endeudamientos los Municipios, autorizando también los ingresos, derechos, o ambos, que se puedan afectar como fuente de pago, garantía, o ambas, así como los mecanismos para tales efectos y los requisitos que, en su caso, los Municipios que pretendan adherirse deban cumplir. La aprobación de los Ayuntamientos para la contratación del financiamiento, la afectación de los ingresos, derechos, o ambos, como fuente de pago, garantía, o ambas, y la adhesión a los mecanismos correspondientes deberá sujetarse a los términos de la autorización emitida por el Congreso del Estado.
 
 ###### Artículo 423.
 
@@ -4312,7 +4289,7 @@ VI. Que el Ayuntamiento esté al corriente en el cumplimiento de sus obligacione
 
 Todo esto sin perjuicio de los requisitos que para tal efecto señale el Código Financiero para el Estado.
 
-#### Capítulo VI · DE LA VIGILANCIA Y REGISTRO DE LAS OPERACIONES DE FINANCIAMIENTO
+#### CAPÍTULO VI · DE LA VIGILANCIA Y REGISTRO DE LAS OPERACIONES DE FINANCIAMIENTO
 
 ###### Artículo 425.
 
@@ -4376,9 +4353,7 @@ El número progresivo y la fecha de inscripción en el Registro de Deuda Públic
 
 ###### Artículo 432.
 
-*REFORMADO POR ARTÍCULOS TERCERO Y CUARTO TRANSITORIOS DEL DECRETO CONSTITUCIONAL NÚMERO 547, G.O. 18 DE MARZO DE 2003*
-
-El Congreso, por conducto de la dependencia encargada del Registro, expedirá a todos aquellos que acrediten su interés jurídico, las certificaciones que soliciten respecto de las obligaciones inscritas en el Registro de Deuda Pública Municipal del Estado de Veracruz de Ignacio de la Llave.
+El Congreso, por conducto de la dependencia encargada del Registro, expedirá a todos aquellos que acrediten su interés jurídico, las certificaciones que soliciten respecto de las obligaciones inscritas en el Registro de Deuda Pública Municipal del Estado de Veracruz-Llave.
 
 ###### Artículo 433.
 
@@ -4398,7 +4373,7 @@ La inscripción en el Registro de Deuda Pública Municipal de las obligaciones a
 
 Las operaciones de crédito autorizadas, sólo podrán modificarse con los mismos requisitos y formalidades relativos a su autorización.
 
-#### Capítulo VII · DE LA AFECTACIÓN DE PARTICIPACIONES FEDERALES
+#### CAPÍTULO VII · DE LA AFECTACIÓN DE PARTICIPACIONES FEDERALES
 
 ###### Artículo 436.
 
@@ -4410,15 +4385,13 @@ Las operaciones deberán estar debidamente inscritas en el registro de la Secret
 
 En todos los casos en que se afecten participaciones, el Ayuntamiento, previa autorización del Congreso, podrá solicitar a la Secretaría de Finanzas y Planeación del Gobierno del Estado, que en su nombre y representación realice los pagos de las amortizaciones de operaciones de endeudamiento convenidas, descontando dichos montos de las participaciones que en ingresos federales le correspondan al Municipio.
 
-*REFORMADO POR ARTÍCULOS TERCERO Y CUARTO TRANSITORIOS DEL DECRETO CONSTITUCIONAL NÚMERO 547, G.O. 18 DE MARZO DE 2003*
+Para todo lo no previsto en este Libro se estará a lo que señale el Código Financiero para el Estado de Veracruz-Llave.
 
-Para todo lo no previsto en este Libro se estará a lo que señale el Código Financiero para el Estado de Veracruz de Ignacio de la Llave.
+## LIBRO SEXTO · DE LOS BIENES MUNICIPALES
 
-## Libro SEXTO · DE LOS BIENES MUNICIPALES
+### TÍTULO PRIMERO · DE LOS BIENES EN GENERAL
 
-### Título PRIMERO · DE LOS BIENES EN GENERAL
-
-#### Capítulo I · DISPOSICIONES GENERALES
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 438.
 
@@ -4470,7 +4443,7 @@ V. La totalidad o la parcialidad de los bienes del dominio público, que sean de
 
 VI. Los bienes que adquiera el Municipio o que ingresen por vía de derecho público y tengan por objeto la constitución de reservas territoriales, el desarrollo urbano, ecológico y habitacional o la regularización de la tenencia de la tierra;
 
-*REFORMADA, G.O. 13 DE ABRIL DE 2011*
+*REFORMADA, G.O. 13 DE ABBRIL DE 2011*
 
 VII. Los materiales y suministros adquiridos por el Municipio no afectos a la prestación de servicios públicos; y
 
@@ -4480,15 +4453,15 @@ VIII. Los que el municipio adquiera legalmente, por vía de derecho común, a t�
 
 Los bienes de dominio público municipal son inalienables, imprescriptibles e inembargables. Los bienes de dominio privado serán de dominio público, cuando se apliquen o de hecho se utilicen a esos fines.
 
-*ADICIONADO, G.O. 13 DE ABRIL DE 2011*
+*ADICIONADO, SEGUNDO PÁRRAFO; G.O. 13 DE ABRIL DE 2011*
 
 En ningún caso se podrán embargar los bienes muebles e inmuebles afectos a un servicio público, así como los ingresos propios, ni los provenientes de participaciones o aportaciones federales. Tampoco podrán embargarse las cuentas bancarias aperturadas a nombre del Municipio.
 
-*ADICIONADO, G.O. 13 DE ABRIL DE 2011*
+*ADICIONADO, TERCER PÁRRAFO; G.O. 13 DE ABRIL DE 2011*
 
 Los magistrados, jueces, actuarios, secretarios y demás funcionarios judiciales que ordenen, tramiten o ejecuten diligencias o traben embargos en contravención a lo dispuesto en este artículo, incurrirán en la responsabilidad civil, administrativa o penal que establece la legislación estatal.
 
-*ADICIONADO, G.O. 13 DE ABRIL DE 2011*
+*ADICIONADO, CUARTO PÁRRAFO; G.O. 13 DE ABRIL DE 2011*
 
 Sólo podrán embargarse los bienes del dominio privado del Municipio a que se refiere el artículo 441 de este Código.
 
@@ -4506,7 +4479,7 @@ Los actos de adquisición, administración, uso, aprovechamiento, explotación o
 
 Los actos de planeación, programación, adquisición, almacenaje, control, destino, baja y arrendamiento; así como los procedimientos de rescisión administrativa y de enajenación de bienes muebles municipales se regirán por la ley de la materia.
 
-#### Capítulo II · DE LAS AUTORIDADES Y SUS ATRIBUCIONES
+#### CAPÍTULO II · DE LAS AUTORIDADES Y SUS ATRIBUCIONES
 
 ###### Artículo 446.
 
@@ -4536,7 +4509,7 @@ XI. Determinar el valor de los lotes de su propiedad susceptibles de enajenació
 
 XII. Las demás que les señalen la Constitución, el presente Código y demás leyes aplicables.
 
-#### Capítulo III · DEL INVENTARIO
+#### CAPÍTULO III · DEL INVENTARIO
 
 ###### Artículo 447.
 
@@ -4574,9 +4547,9 @@ Lo anterior, sin perjuicio de la integración y actualización de los propios ca
 
 La Comisión de Hacienda, de conformidad con lo establecido en la Ley Orgánica del Municipio Libre, ejercerá sus atribuciones para el establecimiento de los procedimientos de integración y recepción de la información para el funcionamiento y actualización del inventario; la comprobación del cumplimiento de las normas a que se refiere este capítulo, así como para verificar la existencia en almacenes de los documentos o bienes que constituyan el inventario y el destino o afectación final de éstos.
 
-### Título SEGUNDO · DEL DOMINIO Y ADMINISTRACIÓN DE LOS BIENES
+### TÍTULO SEGUNDO · DEL DOMINIO Y ADMINISTRACIÓN DE LOS BIENES
 
-#### Capítulo I · DE LOS BIENES MUEBLES
+#### CAPÍTULO I · DE LOS BIENES MUEBLES
 
 ###### Artículo 451.
 
@@ -4586,7 +4559,7 @@ El Ayuntamiento, con apoyo en la Comisión de Hacienda, expedirá las normas rel
 
 Las enajenaciones de los bienes muebles no podrán realizarse a favor de los servidores públicos municipales que, en cualquier forma, intervengan en los actos relativos, ni de sus cónyuges o parientes consanguíneos y por afinidad hasta el cuarto grado, o de terceros con los que dichos servidores tengan vínculos privados o de negocios. Las enajenaciones que se realicen en contravención a ello serán causa de responsabilidad y serán nulos de pleno derecho.
 
-#### Capítulo II · DE LOS BIENES INMUEBLES
+#### CAPITULO II · DE LOS BIENES INMUEBLES
 
 ###### Artículo 453.
 
@@ -4624,7 +4597,7 @@ I. Validar los avalúos de los inmuebles objeto de la operación de adquisición
 
 II. Validar la justipreciación de las rentas que el Municipio deba recaudar o pagar cuando tenga el carácter de arrendador o arrendatario.
 
-##### Sección PRIMERA · DEL DOMINIO DE LOS BIENES
+##### SECCIÓN PRIMERA · DEL DOMINIO DE LOS BIENES
 
 ###### Artículo 459.
 
@@ -4708,7 +4681,7 @@ El Ayuntamiento procederá a regularizar las demasías a que se refiere la fracc
 
 El valor de las superficies a que se refiere el párrafo anterior se fijará conforme a lo dispuesto por la fracción XI del artículo 446.
 
-##### Sección SEGUNDA · DE LA VENTA DE INMUEBLES DE INTERÉS SOCIAL
+##### SECCIÓN SEGUNDA · DE LA VENTA DE INMUEBLES DE INTERES SOCIAL
 
 ###### Artículo 472.
 
@@ -4716,7 +4689,7 @@ La enajenación de los bienes de dominio privado a los particulares, será para 
 
 *ADICIONADO, G.O. 4 DE NOVIEMBRE DE 2004*
 
-No podrán enajenarse los bienes de dominio privado a título gratuito u oneroso a las personas a que se refiere el artículo 452 de este Código.
+No podrán enajenarse los bienes de dominio privado a título gratuito u oneroso a las personas a que se refiere el artìcul9o 452 de este Código.
 
 ###### Artículo 473.
 
@@ -4738,7 +4711,7 @@ VI. Acompañar el plano del predio con la indicación de sus linderos, superfici
 
 Satisfechos los requisitos señalados en el artículo anterior, el Ayuntamiento, en sesión de Cabildo y en los términos dispuestos por la legislación aplicable, emitirá el Acuerdo correspondiente, en el cual de ser favorable al solicitante, deberán asentarse los datos del beneficiario y del bien a enajenar, así como el precio de venta y la forma de pago.
 
-*ADICIONADO, G.O. 12 DE JULIO DE 2018*
+*ADICIONADO, SEGUNDO PÁRRAFO; G.O. 12 DE JULIO DE 2018*
 
 Solo en caso de que se acredite fehacientemente que la posesión del inmueble la haya tenido diez años o más anteriores a la solicitud, y con excepción a lo dispuesto por el artículo 468 de este Código, el precio de venta se determinará con base en el dictamen que para tal efecto emita la autoridad catastral correspondiente, sobre la base del valor que el predio tenía al iniciarse la posesión respectiva.
 
@@ -4748,7 +4721,7 @@ Si la solicitud de enajenación fuere acordada favorablemente, el Ayuntamiento r
 
 ###### Artículo 476.
 
-*REFORMADO PRIMER PÁRRAFO, G.O. 4 DE NOVIEMBRE DE 2004*
+*REFORMADO, PRIMER PÁRRAFO; G.O. 4 DE NOVIEMBRE DE 2004*
 
 Autorizada por el Congreso o la Diputación Permanente la enajenación respectiva, se procederá a la elaboración del instrumento notarial, en el cual se insertarán el acuerdo emitido y las restricciones a que, de conformidad con lo dispuesto en esta Sección, estará sujeto el inmueble.
 
@@ -4780,23 +4753,19 @@ III. Si en el término de dos años, el adquirente no concluye el proceso de esc
 
 Los Notarios Públicos al otorgar las escrituras o instrumentos que contengan las enajenaciones de inmuebles, estipularán en las mismas las condiciones a que se refiere el artículo anterior. La infracción será sancionada conforme al procedimiento establecido en la Ley del Notariado y demás disposiciones legales aplicables, sin perjuicio de otras responsabilidades que pudieren resultarles. Para su ejercicio se otorga acción pública.
 
-##### Sección TERCERA · DE LOS INMUEBLES BALDÍOS
+##### SECCIÓN TERCERA · DE LOS INMUEBLES BALDÍOS
+
+*ADICIONADO G.O. 4 DE NOVIEMBRE DE 2004*
 
 ###### Artículo 479 Bis.
-
-*ADICIONADO, G.O. 4 DE NOVIEMBRE DE 2004*
 
 Son terrenos baldíos, aquellos que ubicados en las zonas urbanas y suburbanas de los municipios, carecen de propietario, edificación y posesión particular.
 
 ###### Artículo 479 Ter.
 
-*ADICIONADO, G.O. 4 DE NOVIEMBRE DE 2004*
-
 El Ayuntamiento, para preservar el interés general, podrá adjudicarse los terrenos baldíos mediante el procedimiento de ocupación, con el fin de destinarlos a un servicio público y requerimientos habitacionales de interés social. La autoridad catastral municipal elaborará un padrón actualizado de terrenos baldíos ubicados dentro de las zonas urbanas y suburbanas del municipio.
 
 ###### Artículo 479 Cuarter.
-
-*ADICIONADO, G.O. 4 DE NOVIEMBRE DE 2004*
 
 El Ayuntamiento, para efectuar la adjudicación de los terrenos baldíos, se sujetará al procedimiento siguiente:
 
@@ -4808,11 +4777,11 @@ III. Dicho acuerdo será notificado de manera personal a los colindantes;
 
 IV. Transcurrido el término señalado en la fracción II, y no existiendo oposición legítima de terceros, el Ayuntamiento emitirá el acuerdo declarando que el bien sujeto al procedimiento pasa a ser propiedad del Municipio; y
 
-V. El acuerdo declarativo será publicado por única vez en la tabla de avisos del Palacio Municipal y en la Gaceta Oficial del Estado, remitiéndose copia certificada del acuerdo de adquisición al Registro Público de la Propiedad y del Comercio que corresponda, para que se inscriba por primera vez como título de propiedad a favor del Municipio.
+V. El acuerdo declarativo será publicado por única vez en la tabla de avisos del palacio municipal y en la Gaceta Oficial del Estado, remitiéndose copia certificada del acuerdo de adquisición al Registro Público de la Propiedad y del Comercio que corresponda, para que se inscriba por primera vez como título de propiedad a favor del Municipio.
 
-### Título TERCERO · Título TERCERO
+### TÍTULO TERCERO
 
-#### Capítulo ÚNICO · DE LA RESCISIÓN ADMINISTRATIVA
+#### CAPÍTULO ÚNICO · DE LA RESCISIÓN ADMINISTRATIVA
 
 ###### Artículo 480.
 

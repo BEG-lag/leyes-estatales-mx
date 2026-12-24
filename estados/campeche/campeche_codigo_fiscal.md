@@ -7,18 +7,18 @@ jurisdiction: Campeche
 published: '2008-12-08'
 last_reform: '2025-12-29'
 articles: 248
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=65708&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-10-15'
+source: https://legislacion.congresocam.gob.mx/~documents/codigos/codigo-fiscal-del-estado/?layout=file
+publisher: H. Congreso del Estado de Campeche
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Código Fiscal del Estado de Campeche
 
-### Título PRIMERO · Disposiciones Preliminares
+### TÍTULO PRIMERO · DISPOSICIONES PRELIMINARES
 
-#### Capítulo I · De las Disposiciones Generales
+#### CAPÍTULO I · DE LAS DISPOSICIONES GENERALES
 
 ###### Artículo 1.
 
@@ -34,13 +34,13 @@ III. La Ley de Ingresos del Estado de Campeche; y
 
 IV. Las demás leyes que contengan disposiciones hacendarias.
 
-*REFORMADO, P.O. 15 DE JUNIO DE 2018*
-
 Se consideran unidades económicas las empresas, los fideicomisos, las asociaciones en participación a que se refiere la Ley General de Sociedades Mercantiles, las sucesiones, las copropiedades, las sociedades conyugales y todas aquellas entidades de hecho que realicen actos o actividades industriales o comerciales y, por ende, que sean titulares de derechos y obligaciones por las que deban pagar contribuciones o aprovechamientos establecidos en la Ley de Hacienda del Estado, o cualquiera otra forma de asociación, aun cuando no sean reconocidas como personas jurídicas conforme a otras disposiciones legales aplicables.
 
 La Federación, el Estado y los Municipios, los Organismos Descentralizados federales, estatales y municipales, las empresas de participación estatal mayoritaria de carácter federal y estatal, las empresas de participación municipal mayoritaria, los fideicomisos constituidos por dependencias y entidades de la Administración Pública Federal, por el Estado y por los municipios, así como las personas de derecho público con autonomía derivada de la Constitución Federal o del Estado, quedan obligados a pagar contribuciones salvo que las leyes estatales los eximan expresamente.
 
 Las personas que de conformidad con las leyes fiscales estatales no estén obligadas a pagar contribuciones, únicamente tendrán las otras obligaciones que en forma expresa establezcan las propias leyes.
+
+*Nota: Se reformó el párrafo tercero mediante decreto No. 279 de la LXII Legislatura publicado en el P.O. No. 0706 Segunda Sección de fecha 15 de junio de 2018.*
 
 ###### Artículo 2.
 
@@ -52,15 +52,11 @@ De igual forma, podrán realizar actos jurídicos con instituciones públicas o 
 
 ###### Artículo 3.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE DICIEMBRE DE 2016*
-
 La recaudación proveniente de todos los ingresos del Estado se hará por el Servicio de Administración Fiscal del Estado de Campeche, a través de sus oficinas recaudadoras o por las instituciones de crédito, módulos fijos o itinerantes, medios electrónicos o cualquier otra vía debidamente autorizada por el citado Servicio de Administración Fiscal del Estado de Campeche, debiendo concentrar todos los recursos en las cuentas que determine la Secretaría de Finanzas a más tardar al día hábil siguiente.
 
 El Ejecutivo Estatal mediante resoluciones de carácter general podrá:
 
-*REFORMADA, P.O. 15 DE JUNIO DE 2018*
-
-I. Condonar o eximir, total o parcialmente, el pago de contribuciones, sus aprovechamientos y accesorios correspondientes, autorizar su pago a plazo, diferido o en parcialidades, cuando se haya afectado o trate de impedir que se afecte la situación económica de algún lugar o región del Estado, una rama de actividad, la producción o venta de productos, o la realización de una actividad, así como en casos fortuitos o de fuerza mayor.
+I. Condonar o eximir, total o parcialmente, el pago de contribuciones, sus aprovechamientos y accesorios correspondientes, autorizar su pago a plazo, diferido o en parcialidades, cuando se haya afectado o trate de impedir que se afecte la situación de algún lugar o región del Estado, una rama de actividad, la producción o venta de productos, o la realización de una actividad, así como en casos fortuitos o de fuerza mayor.
 
 II. Dictar las medidas relacionadas con la administración, control, forma de pago y procedimientos señalados en las leyes fiscales, sin variar las disposiciones relacionadas con el sujeto, el objeto, la base, la cuota, la tasa o la tarifa de los gravámenes, las infracciones o las sanciones de las mismas, a fin de facilitar el cumplimiento de las obligaciones de los contribuyentes.
 
@@ -68,21 +64,21 @@ III. Conceder subsidios o estímulos fiscales.
 
 Las resoluciones que conforme a este artículo dicte el Ejecutivo Estatal, deberán señalar las contribuciones a que se refieren, salvo que se trate de estímulos fiscales, así como, el monto o proporción de los beneficios, plazos que se concedan y los requisitos que deban cumplirse por los beneficiados.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
-
 El Servicio de Administración Fiscal del Estado de Campeche podrá dictar disposiciones de carácter general, con objeto de simplificar las obligaciones de los contribuyentes, de facilitar la recaudación de los ingresos y de hacer más efectivos y prácticos los sistemas de control fiscal, sin contravenir las normas establecidas en las leyes fiscales.
 
-*ADICIONADO, P.O. 26 DE DICIEMBRE DE 2012*
-
 El Ejecutivo del Estado no deberá conceder los subsidios y estímulos fiscales a que se refiere la fracción III anterior cuando éstos afecten negativamente la recaudación de ingresos que hayan sido previamente afectados a medios de pago de obligaciones contraídas por el Estado o por fideicomisos constituidos por el Estado para contratar financiamiento conforme a las disposiciones legales aplicables.
+
+*Nota: Se adicionó último párrafo mediante decreto No. 261 de la LX Legislatura publicado en el P.O. No. 5148 de fecha 26 de diciembre de 2012.*
+
+*Nota: Se reformó el primer y cuarto párrafo mediante decreto No. 100 de la LXII Legislatura publicado en el P.O. No. 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
+
+*Nota: Se reformó la fracción I mediante decreto No. 279 de la LXII Legislatura publicado en el P.O. No. 0706 Segunda Sección de fecha 15 de junio de 2018.*
 
 ###### Artículo 4.
 
 Se aplicarán de manera estricta las normas fiscales que establecen cargas a los particulares y las que señalan excepciones a las mismas, así como las que determinen las infracciones y sanciones. Las normas que establecen cargas a los particulares son aquéllas que se refieren al sujeto, objeto, base, tasa o tarifa, así como la época de pago de las contribuciones.
 
-Para la aplicación de las demás disposiciones fiscales se utilizará cualquier método de interpretación jurídica.
-
-A falta de disposición expresa de la legislación fiscal, siempre que no contravenga a ésta, se aplicarán supletoriamente las normas del derecho común vigentes en el Estado.
+Para la aplicación de las demás disposiciones fiscales se utilizará cualquier método de interpretación jurídica. A falta de disposición expresa de la legislación fiscal, siempre que no contravenga a ésta, se aplicarán supletoriamente las normas del derecho común vigentes en el Estado.
 
 ###### Artículo 5.
 
@@ -91,8 +87,6 @@ Las leyes, sus reglamentos y demás disposiciones fiscales de carácter general,
 ###### Artículo 6.
 
 En los plazos establecidos en días que señalen las leyes fiscales sólo se computarán los días hábiles. Todos los días del año se consideran hábiles y solamente se considerarán días inhábiles los que se establecen en este Código.
-
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
 
 En los plazos fijados en días no se contarán por considerarse inhábiles los sábados, los domingos, ni el 1o. de enero; el primer lunes de febrero en conmemoración del 5 de febrero; el tercer lunes de marzo en conmemoración del 21 de marzo; el 1o. y 5 de mayo; el 7 de agosto; el 15 de septiembre de cada seis años, cuando corresponda a la transmisión del Poder Ejecutivo Estatal; el 16 de septiembre; el tercer lunes de noviembre en conmemoración del 20 de noviembre; el 1o. de octubre de cada 6 años, cuando corresponda a la transmisión del Poder Ejecutivo Federal y el 25 de diciembre, así como aquellos días que con ese carácter señale el Calendario Oficial de Labores que expida y publique el Servicio de Administración Fiscal del Estado de Campeche.
 
@@ -106,13 +100,15 @@ No obstante lo anterior, si el último día del plazo o en la fecha determinada,
 
 Las autoridades fiscales podrán habilitar los días y horas inhábiles para facilitar el cumplimiento de las obligaciones fiscales. Esta circunstancia deberá comunicarse a los particulares y no alterará el cálculo de plazos.
 
+*Nota: Se reformó el segundo párrafo mediante decreto No. 100 de la LXII Legislatura publicado en el P.O. No. 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
+
 ###### Artículo 7.
 
 Cuando las leyes fiscales establezcan que las contribuciones se calcularán por ejercicios fiscales, éstos coincidirán con el año calendario; cuando las personas físicas o morales inicien sus actividades con posterioridad al 1 de enero, en dicho año el ejercicio fiscal será irregular; debiendo iniciarse el día que comiencen actividades y terminarse el 31 de diciembre del año de que se trate.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2024*
-
 En el caso de que las leyes fiscales establezcan que las contribuciones se calculen por mes, se entenderá que corresponde al mes de calendario y que son pagos definitivos, salvo que la misma ley establezca que son pagos provisionales.
+
+*Nota: Se reformó el último párrafo mediante decreto No. 29 de la LXV Legislatura publicado en el P.O. No. 2320 Cuarta Sección de fecha 26 de diciembre de 2024.*
 
 ###### Artículo 8.
 
@@ -130,9 +126,9 @@ II. Que tengan una o más sucursales, agencias, oficinas, bodegas, instalaciones
 
 III. Que reciban ingresos o realicen actividades o actos que están gravados con alguna contribución o aprovechamiento, por las leyes fiscales del Estado. Salvo prueba en contrario, se presume que las personas físicas de origen campechano, son residentes en el Estado. Las personas físicas o morales que dejen de ser residentes en el Estado de Campeche de conformidad con este Código, deberán presentar un aviso ante las autoridades fiscales, a más tardar dentro de los quince días inmediatos posteriores a aquél en el que suceda el cambio de residencia fiscal.
 
-*ADICIONADO, P.O. 15 DE JUNIO DE 2018*
-
 Aún en el caso que las personas físicas, morales o unidades económicas no se consideren residentes en el Estado, éstas tendrán las obligaciones que para el cumplimiento de las disposiciones fiscales les sean aplicables.
+
+*Nota: Se adicionó un último párrafo mediante decreto No. 279 de la LXII Legislatura publicado en el P.O. No. 0706 Segunda Sección de fecha 15 de junio de 2018.*
 
 ###### Artículo 10.
 
@@ -162,9 +158,7 @@ b) En el acto en el que el fideicomitente ceda sus derechos si entre estos se in
 
 Cuando se emitan certificados de participación por los bienes afectos al fideicomiso y se coloquen entre el gran público inversionista, no se considerarán enajenados dichos bienes al enajenarse esos certificados, salvo que éstos les den a sus tenedores derechos de aprovechamiento directo de esos bienes, o se trate de acciones. La enajenación de los certificados de participación se considerará como una enajenación de títulos de crédito que no representan la propiedad de bienes y tendrán las consecuencias fiscales que establecen las leyes fiscales para la enajenación de tales títulos;
 
-VII. La transmisión de dominio de un bien tangible o del derecho para adquirirlo que se efectué a través de enajenación de títulos de crédito, o de la cesión de derechos que los representen;
-
-Lo dispuesto en esta fracción no es aplicable a las acciones o partes sociales.
+VII. La transmisión de dominio de un bien tangible o del derecho para adquirirlo que se efectué a través de enajenación de títulos de crédito, o de la cesión de derechos que los representen; Lo dispuesto en esta fracción no es aplicable a las acciones o partes sociales.
 
 VIII. La transmisión de derechos de crédito relacionados a proveeduría de bienes, de servicios o de ambos a través de un contrato de factoraje financiero en el momento de la celebración de dicho contrato, excepto cuando se transmitan a través de factoraje con mandato de cobranza o con cobranza delegada, supuestos en los cuales no se considera que existe enajenación de bienes. En el caso de transmisión de derechos de crédito a cargo de personas físicas, se considerará que existe enajenación hasta el momento en que se cobre los créditos correspondientes; y
 
@@ -180,9 +174,9 @@ Cuando de conformidad con este artículo se entienda que hay enajenación, el ad
 
 ###### Artículo 11.
 
-*REFORMADO, P.O. 27 DE DICIEMBRE DE 2012*
+Para los efectos de este Código, se considera previsión social, las erogaciones efectuadas por los patrones a favor de sus trabajadores que tengan por objeto satisfacer contingencias o necesidades presentes o futuras, así como otorgar beneficios a favor de dichos trabajadores, tendientes a su superación física, social, económica o cultural, que les permitan el mejoramiento en su calidad de vida y en la de su familia.
 
-Para los efectos de este Código y demás leyes fiscales del Estado, se considera previsión social las erogaciones efectuadas por los patrones a favor de sus trabajadores que tengan por objeto satisfacer contingencias o necesidades presentes o futuras, así como otorgar beneficios a favor de dichos trabajadores, tendientes a su superación física, social, económica o cultural, que les permitan el mejoramiento en su calidad de vida y en la de su familia.
+*Nota: Se reformó mediante decreto Núm. 32 de la LX Legislatura, publicado en el P.O. 5149 de fecha 27 de diciembre de 2012.*
 
 ###### Artículo 12.
 
@@ -228,8 +222,6 @@ La asociación en participación se identificará con una denominación o razón
 
 ###### Artículo 16.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
-
 Toda promoción que se presente ante las autoridades fiscales deberá estar firmada por el interesado o por quien esté legalmente autorizado para ello, a menos que el promovente no sepa o no pueda firmar, caso en el que imprimirá su huella digital.
 
 Las promociones deberán presentarse en las formas que al efecto apruebe el Servicio de Administración Fiscal del Estado de Campeche, en el número de ejemplares que establezca la forma oficial y acompañar los anexos que en su caso ésta requiera. Cuando no existan formas impresas aprobadas, el documento que se formule deberá presentarse en el número de ejemplares que señalen las autoridades fiscales y tener por lo menos los siguientes requisitos:
@@ -268,45 +260,37 @@ Si el promovente no se encuentra en los supuestos a que se refieren los incisos 
 
 Cuando no se cumplan los requisitos antes señalados se estará a lo dispuesto en el tercer párrafo de este artículo.
 
-Lo dispuesto en este artículo no es aplicable a las declaraciones, solicitudes de inscripción, avisos o informes al Registro Estatal de Contribuyentes o ante cualesquiera otras autoridades fiscales a los que les será aplicable el artículo siguiente.
+Lo dispuesto en este artículo no es aplicable a las declaraciones, solicitudes de inscripción, avisos o informes al Registro Estatal de Contribuyentes o ante cualesquiera otras autoridades fiscales a los que le será aplicable el artículo siguiente.
+
+*Nota: Se reformó mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. No. 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
 
 ###### Artículo 17.
 
-*[N. DE E. DE CONFORMIDAD CON EL ARTÍCULO TERCERO DEL DECRETO NÚMERO 100 PUBLICADO EN EL P.O. DE 22 DE DICIEMBRE DE 2016, SE MODIFICA LA ESTRUCTURA DEL PRESENTE ARTÍCULO, PASANDO DE ONCE A DIEZ PÁRRAFOS.]*
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 2023*
-
 Las personas que conforme a las disposiciones fiscales tengan obligación de presentar solicitudes en materia de Registro Estatal de Contribuyentes, declaraciones, solicitudes de inscripción, avisos o informes, ante autoridades fiscales, lo harán en las formas que al efecto apruebe el Servicio de Administración Fiscal del Estado de Campeche.
-
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
 
 Asimismo, cuando las disposiciones fiscales obliguen a presentar documentos éstos deberán ser digitales y contener una firma electrónica avanzada del autor, salvo los casos que establezcan una regla diferente, además de que las autoridades fiscales podrán autorizar el uso de otras firmas electrónicas, todo ello en los términos que establezca el Servicio de Administración Fiscal del Estado de Campeche mediante reglas de carácter general.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
-
-En los casos en que las formas para la presentación de las declaraciones, avisos e informes que prevengan las disposiciones fiscales, no hubieran sido aprobadas y publicadas en el Periódico Oficial del Estado por el Servicio de Administración Fiscal del Estado de Campeche a más tardar un mes antes de la fecha en que el contribuyente esté obligado a utilizarlas, los obligados a presentarlas deberán utilizar las últimas formas publicadas por la citada dependencia y, si no existiera forma publicada, las formularán en escrito que contenga su nombre, denominación o razón social, domicilio y clave del Registro Estatal de Contribuyentes, así como el periodo y los datos relativos a la obligación que pretendan cumplir; en el caso de que se trate de la obligación de pago deberá señalar además el monto del mismo.
+En los casos en que las formas para la presentación de las declaraciones, avisos e informes que prevengan las disposiciones fiscales, no hubieran sido aprobadas y publicadas en el Periódico Oficial del Estado por el Servicio de Administración Fiscal del Estado de Campeche a más tardar un mes antes de la fecha en que el contribuyente esté obligado a utilizarlas, los obligados a presentarlas deberán utilizar las últimas formas publicadas por la citada dependencia y, si no existiera forma publicada, las formularán en escrito que contenga su nombre, denominación o razón social, domicilio y clave del Registro Estatal de Contribuyentes, así como el periodo y los datos relativos a la obligación que pretendan cumplir; en el caso de que se trate de la obligación de pago deberá señalarse además el monto del mismo.
 
 Los contribuyentes que tengan obligación de presentar declaraciones periódicas de conformidad con las leyes fiscales respectivas, continuarán haciéndolo en tanto no presenten los avisos de suspensión, disminución o cancelación en el registro estatal de contribuyentes, según corresponda. Tratándose de las declaraciones de pago, los contribuyentes deberán presentar dichas declaraciones cuando haya cantidad a pagar o no.
 
 Los representantes, sea cual fuere el nombre con que se les designe, de personas no residentes en el Estado, con cuya intervención éstas efectúen actividades por las que deban pagarse contribuciones, están obligados a formular y presentar a nombre de sus representadas, las declaraciones, avisos y demás documentos que señalen las disposiciones fiscales, en los términos del párrafo primero de este artículo.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
-
-En las oficinas autorizadas se recibirán las declaraciones, avisos, solicitudes y demás documentos tal y como se exhiban, sin hacer observaciones ni objeciones. Únicamente se podrá rechazar la presentación cuando ésta deba hacerse a través de medios electrónicos o cuando no contengan el nombre, denominación o razón del contribuyente, su clave de Registro Estatal de Contribuyentes, su domicilio fiscal o contengan firma del contribuyente o de su representante legal o tratándose de declaraciones, éstas contengan errores aritméticos. En este último caso, las oficinas recaudadoras podrán cobrar las contribuciones que resulten de corregir los errores aritméticos y sus accesorios.
+En las oficinas autorizadas se recibirán las declaraciones, avisos, solicitudes y demás documentos tal y como se exhiban, sin hacer observaciones ni objeciones. Únicamente se podrá rechazar la presentación cuando ésta deba hacerse a través de medios electrónicos o cuando no contengan el nombre, denominación o razón del contribuyente, su clave del Registro Estatal de Contribuyentes, su domicilio fiscal o contengan firma del contribuyente o de su representante legal o tratándose de declaraciones, éstas contengan errores aritméticos. En este último caso, las oficinas recaudadoras podrán cobrar las contribuciones que resulten de corregir los errores aritméticos y sus accesorios.
 
 Cuando por diferentes contribuciones se deba presentar una misma declaración o aviso y se omita hacerlo por alguna de ellas, se tendrá por no presentada la declaración o aviso por la contribución omitida.
 
 Las personas obligadas a presentar solicitud de inscripción o avisos en los términos de las disposiciones fiscales, podrán presentar su solicitud o avisos complementarios, completando o sustituyendo los datos de la solicitud o aviso original, siempre que los mismos se presenten dentro de los plazos previstos en las disposiciones fiscales.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
-
 A petición del contribuyente, el Servicio de Administración Fiscal del Estado de Campeche emitirá una constancia en la que se señalen las declaraciones presentadas por el citado contribuyente en el año de que se trate y la fecha de presentación de las mismas. Dicha constancia únicamente tendrá carácter informativo y en ella no se prejuzgará sobre el correcto cumplimiento de las obligaciones a su cargo.
-
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
 
 Para efectos del párrafo anterior, el Servicio de Administración Fiscal del Estado de Campeche contará con un plazo de veinte días contados a partir de que se presente la solicitud correspondiente y siempre que se hubieran pagado los derechos que al efecto se establezcan en la Ley de Hacienda del Estado.
 
-#### Capítulo II · De los Ingresos del Estado
+*Nota: Se reformaron los párrafos primero, segundo, tercero, sexto, noveno y décimo mediante decreto No. 100 de la LXII Legislatura publicado en el P.O. No. 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
+
+*Nota: Se reformó el párrafo primero mediante decreto No. 328 de la LXIV Legislatura publicado en el P.O. No. 2079 Segunda Sección de fecha 29 de diciembre de 2023.*
+
+#### CAPÍTULO II · DE LOS INGRESOS DEL ESTADO
 
 ###### Artículo 18.
 
@@ -315,8 +299,6 @@ Para cubrir los gastos públicos y demás obligaciones a su cargo, el Estado de 
 No podrá exigirse pago alguno si no está previsto en la Ley de Ingresos correspondiente. Sólo podrá destinarse un ingreso a un fin específico, cuando así lo dispongan expresamente las leyes respectivas.
 
 ###### Artículo 19.
-
-*REFORMADO, P.O. 25 DE MARZO DE 2020*
 
 Las contribuciones se clasifican en impuestos, cuotas y aportaciones de seguridad social, contribuciones de mejoras y derechos, las que se definen de la siguiente manera:
 
@@ -329,6 +311,8 @@ III. Contribuciones de Mejoras: son las prestaciones previstas en Ley a cargo de
 IV. Derechos: son las contribuciones establecidas en Ley por el uso o aprovechamiento de los bienes del dominio público, así como por recibir servicios que presta el Estado en sus funciones de derecho público, excepto cuando se presten por organismos descentralizados u órganos desconcentrados cuando en este último caso, se trate de contraprestaciones que no se encuentren previstas en las leyes correspondientes. También son derechos las contribuciones a cargo de los organismos públicos descentralizados por prestar servicios exclusivos del Estado.
 
 Cuando sean organismos descentralizados los que proporcionen la seguridad social a que se hace mención en la fracción II, las contribuciones correspondientes tendrán la naturaleza de aportaciones de seguridad social.
+
+*Nota: Se reformó mediante decreto No.122 de la LXIII Legislatura, publicado en el P.O. del Estado No. 1145 Segunda Sección de fecha 25 de marzo de 2020.*
 
 ###### Artículo 20.
 
@@ -358,17 +342,19 @@ Son participaciones las cantidades que el Estado tiene derecho a percibir de los
 
 Son aportaciones federales las cantidades que corresponden al Estado con cargo al Presupuesto de Egresos de la Federación, de conformidad con las leyes respectivas y los convenios que al efecto se celebren.
 
-### Título SEGUNDO · De los Créditos Fiscales
+### TÍTULO SEGUNDO · DE LOS CRÉDITOS FISCALES
 
-#### Capítulo I · Del Nacimiento y Determinación de los Créditos Fiscales
+#### CAPÍTULO I · DEL NACIMIENTO Y DETERMINACIÓN DE LOS CRÉDITOS FISCALES
 
 ###### Artículo 25.
 
 Son créditos fiscales las obligaciones de contenido económico determinadas en cantidad líquida que tenga derecho a percibir el Estado que provengan de contribuciones, de sus accesorios o de aprovechamientos, incluyendo los que deriven de responsabilidades que el Estado tenga derecho a exigir de sus funcionarios, servidores públicos o de los particulares, así como aquéllos a los que las leyes les den ese carácter y el Estado tenga derecho a percibir por cuenta ajena.
 
-*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2016*
-
 Todos los montos establecidos en este Código bajo el concepto de Unidad de Medida y Actualización, al momento de ser cubiertos al Estado deberán determinarse en cantidad líquida.
+
+*Nota: Se adicionó un segundo párrafo mediante decreto No.100 de la LXII Legislatura, publicado en el P.O. del Estado No. 0344*
+
+Segunda Sección de fecha 22 de diciembre de 2016.
 
 ###### Artículo 26.
 
@@ -378,11 +364,7 @@ Las obligaciones fiscales se generan conforme se realizan las situaciones juríd
 
 El monto de las contribuciones, aprovechamientos, así como de las devoluciones a cargo del fisco estatal, se actualizará por el transcurso del tiempo y con motivo de los cambios de precios en el país, para lo cual se aplicará el factor de actualización a las cantidades que se deban actualizar. Dicho factor se obtendrá dividiendo el índice nacional de precios al consumidor del mes anterior al más reciente del periodo entre el citado índice correspondiente al mes anterior al más antiguo de dicho periodo. Las contribuciones, los aprovechamientos, así como las devoluciones a cargo del fisco estatal, no se actualizarán por fracciones de mes.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2011*
-
-El índice nacional de precios al consumidor será el que publique el Instituto Nacional de Estadística y Geografía en el Diario Oficial de la Federación y calculado en los términos del artículo 20 Bis del Código Fiscal de la Federación. En los casos en que el índice correspondiente al mes anterior al más reciente del (sic) periodo, no haya sido publicado, la actualización de que se trate se realizará aplicando el último índice mensual publicado.
-
-Los valores de bienes u operaciones se actualizarán de acuerdo con lo dispuesto por este artículo, cuando las leyes fiscales así lo establezcan. Las disposiciones señalarán en cada caso el período de que se trate.
+El índice nacional de precios al consumidor será el que publique el Instituto Nacional de Estadística y Geografía en el Diario Oficial de la Federación y calculado en los términos del artículo 20 Bis del Código Fiscal de la Federación. En los casos en que el índice correspondiente al mes anterior al más reciente del periodo, no haya sido publicado, la actualización de que se trate se realizará aplicando el último índice mensual publicado. Los valores de bienes u operaciones se actualizarán de acuerdo con lo dispuesto por este artículo, cuando las leyes fiscales así lo establezcan. Las disposiciones señalarán en cada caso el período de que se trate.
 
 Las cantidades actualizadas conservan la naturaleza jurídica que tenían antes de la actualización. El monto de ésta, determinado en los pagos mensuales definitivos, provisionales y del ejercicio no será deducible ni acreditable.
 
@@ -390,13 +372,13 @@ Cuando el resultado de la operación a que se refiere el primer párrafo de este
 
 Cuando de conformidad con las disposiciones fiscales se deban realizar operaciones aritméticas, con el fin de determinar factores, las mismas deberán calcularse hasta el diezmilésimo.
 
-#### Capítulo II · De los Medios de Extinción de los Créditos Fiscales
+*Nota: Se reformó el segundo párrafo mediante decreto No. 193 de la LX Legislatura, publicado en el P.O. No. 4904 de fecha 26 de diciembre de 2011.*
 
-##### Sección Primera · Del Pago
+#### CAPÍTULO II · DE LOS MEDIOS DE EXTINCIÓN DE LOS CRÉDITOS FISCALES
+
+##### SECCIÓN PRIMERA · DEL PAGO
 
 ###### Artículo 28.
-
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
 
 Las contribuciones se causan conforme se realizan las situaciones jurídicas o de hecho, previstas en las leyes fiscales vigentes durante el lapso en que ocurran.
 
@@ -406,7 +388,7 @@ Corresponde a los contribuyentes la determinación de las contribuciones a su ca
 
 Las contribuciones y aprovechamientos se pagan en la fecha o dentro del plazo señalado en las disposiciones respectivas. A falta de disposición expresa el pago deberá hacerse mediante declaración que se presentará ante las oficinas autorizadas, dentro del plazo que a continuación se indica:
 
-I. Si la contribución o el aprovechamiento se calcula por periodos establecidos en (sic) ley se enterará a más tardar el día 20 del mes de calendario inmediato posterior al de la terminación del periodo correspondiente;
+I. Si la contribución o el aprovechamiento se calcula por periodos establecidos en ley se enterará a más tardar el día 20 del mes de calendario inmediato posterior al de la terminación del periodo correspondiente;
 
 II. En los casos de retención o de recaudación de contribuciones, los retenedores o las personas a quienes las leyes impongan la obligación de recaudarlas, las enterarán a más tardar el día 20 del mes de calendario inmediato posterior al de la terminación del periodo de la retención o de la recaudación, respectivamente; y
 
@@ -420,11 +402,13 @@ Tratándose de los créditos fiscales determinados por las autoridades en el eje
 
 Los ingresos que perciba o recaude el Estado de Campeche se acreditarán mediante el recibo oficial, comprobante fiscal impreso por medios propios o a través de terceros, comprobante fiscal digital o cualquier otra documentación que impresa o digital expida el Servicio de Administración Fiscal del Estado de Campeche o las entidades de la Administración Pública Paraestatal, según el caso, y conforme a las disposiciones jurídicas aplicables.
 
+*Nota: Se reformó el último párrafo mediante decreto No. 32 de la LXI Legislatura, publicado en el P.O. No. 5149 de fecha 27 de diciembre de 2012.*
+
+*Nota: Se reformó mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. No. 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
+
 ###### Artículo 29.
 
 Las contribuciones, aprovechamientos y sus accesorios se causarán y pagarán en moneda nacional.
-
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2011*
 
 En los casos en que las leyes fiscales establezcan la aplicación del índice nacional de precios al consumidor, a fin de determinar las contribuciones y sus accesorios, se aplicará el citado índice calculado por el Instituto Nacional de Estadística y Geografía y que se publica en el Diario Oficial de la Federación dentro de los primeros diez días del mes siguiente al que corresponda. El índice mencionado es aquél que se refiere en el segundo párrafo del artículo 20 del Código Fiscal de la Federación y calculado en los términos del artículo 20 Bis de ese ordenamiento jurídico.
 
@@ -432,21 +416,25 @@ Para determinar las contribuciones y sus accesorios se considerará en su caso e
 
 Cuando las disposiciones fiscales permitan el acreditamiento de impuestos o de cantidades equivalentes a éstos, pagados en moneda extranjera, se considerará el tipo de cambio que corresponda conforme a lo señalado en el párrafo anterior, referido a la fecha en que se causó el impuesto que se traslada o en su defecto cuando se pague.
 
-*REFORMADO, P.O. 25 DE MARZO DE 2020*
-
-Se aceptarán como medio de pago de las contribuciones, aprovechamientos y sus accesorios los cheques certificados o de caja, salvo buen cobro, la transferencia electrónica de fondos a favor del Poder Ejecutivo del Estado de Campeche, el pago en efectivo y el pago por medio de tarjeta de crédito o débito. En caso (sic) que se pague con cheque en el anverso se anotará "cheque librado para el pago de contribuciones (nombre de la contribución) o aprovechamientos (nombre del aprovechamiento) estatales a cargo de (nombre del contribuyente) con Registro Estatal de Contribuyentes (clave de Registro Estatal de Contribuyentes) para abono en cuenta del Servicio de Administración Fiscal del Estado de Campeche".
+Se aceptarán como medio de pago de las contribuciones, aprovechamientos y sus accesorios los cheques certificados o de caja, salvo buen cobro, la transferencia electrónica de fondos a favor del Poder Ejecutivo del Estado de Campeche, el pago en efectivo y el pago por medio de tarjeta de crédito o débito. En caso que se pague con cheque en el anverso se anotará “cheque librado para el pago de contribuciones (nombre de la contribución) o aprovechamientos (nombre del aprovechamiento) estatales a cargo de (nombre del contribuyente) con Registro Estatal de Contribuyentes (clave de Registro Estatal de Contribuyentes) para abono en cuenta del Servicio de Administración Fiscal del Estado de Campeche”.
 
 Los cheques personales únicamente se aceptarán a juicio de la autoridad fiscal, en los casos y con las condiciones siguientes:
 
 I. Sólo podrá hacerse con cheques personales del contribuyente sin certificar, cuando sean expedidos por él mismo. Los notarios públicos que conforme a las disposiciones fiscales se encuentren obligados a determinar y enterar contribuciones a cargo de terceros, podrán hacerlo mediante cheques sin certificar de las cuentas personales de los contribuyentes, siempre que cumplan con los demás requisitos a que se refiere este artículo;
-
-*REFORMADA, P.O. 22 DE DICIEMBRE DE 2016*
 
 II. El cheque deberá librarse a cargo de instituciones de crédito que se encuentren dentro de la población donde esté establecida la autoridad recaudadora de que se trate. A juicio del Servicio de Administración Fiscal del Estado de Campeche se podrá autorizar que el cheque se libre a cargo de instituciones de crédito que se encuentren en poblaciones distintas a aquélla en donde esté establecida la autoridad recaudadora;
 
 III. Cuando las contribuciones se paguen con cheque, dicho cheque no será negociable; y
 
 IV. Podrá hacerse el pago de créditos fiscales con cheques personales del contribuyente que cumplan con los requisitos que este artículo señala, por conducto de los notificadores-ejecutores en el momento de realizarse cualquier diligencia del procedimiento administrativo de ejecución. En el acta respectiva se harán constar los datos de identificación y valor del cheque y el número del recibo oficial que se expida.
+
+*Nota: Se reformó el segundo párrafo mediante Decreto No. 193 de la LX Legislatura, publicado en el P.O. No. 4904 de fecha 26 de diciembre de 2011.*
+
+*Nota: Se reformó el párrafo quinto y la fracción II del párrafo sexto mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. No. 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
+
+*Nota: Se reformó el párrafo quinto mediante decreto No. 279 de la LXII Legislatura publicado en el P.O. No. 0706 Segunda Sección de fecha 15 de junio de 2018.*
+
+*Nota: Se reformó el párrafo quinto mediante decreto No. 122 de la LXIII Legislatura publicado en el P.O. No. 1145 Segunda Sección de fecha 25 de marzo de 2020.*
 
 ###### Artículo 30.
 
@@ -458,25 +446,21 @@ II. Recargos;
 
 III. Multas; y
 
-IV. La indemnización a que se refiere el párrafo séptimo del artículo 31 de este
-
-Código.
+IV. La indemnización a que se refiere el párrafo séptimo del artículo 31 de este Código.
 
 Cuando el contribuyente interponga algún medio de defensa legal impugnando alguno de los conceptos señalados en el párrafo anterior, el orden señalado en el mismo no será aplicable respecto del concepto impugnado y garantizado.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
-
 Para determinar las contribuciones se considerarán inclusive las fracciones de peso. No obstante lo anterior, para efectuar el pago el monto se ajustará para que las que contengan cantidades que incluyan de 1 a 50 centavos se ajusten a la unidad inmediata inferior y las que contengan cantidades de 51 a 99 centavos se ajusten a la inmediata superior.
-
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
 
 Cuando las leyes fiscales establezcan que las contribuciones se paguen mediante declaración, el Servicio de Administración Fiscal del Estado de Campeche podrá ordenar, por medio de disposiciones de carácter general y con el objeto de facilitar el cumplimiento de la obligación, así como para allegarse de la información necesaria en materia de estadística de ingresos que se proporcione en declaración distinta de aquélla con la cual se efectúe el pago.
 
+*Nota: Se reformaron los párrafos tercero y cuarto mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. No. 0344*
+
+Segunda Sección de fecha 22 de diciembre de 2016.
+
 ###### Artículo 31.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE DICIEMBRE DE 2012*
-
-Cuando no se cubran las contribuciones o los aprovechamientos en la fecha o dentro del plazo fijado por las disposiciones fiscales, su monto se actualizará desde el mes en que debió hacerse el pago y hasta que el mismo se efectúe: además, deberán pagarse recargos en concepto de indemnización al fisco estatal por la falta de pago oportuno. Dichos recargos se calcularán aplicando al monto de las contribuciones o de los aprovechamientos actualizados por el período a que se refiere este párrafo, la tasa que resulte de sumar las aplicables en cada año para cada uno de los meses transcurridos en el período de actualización de la contribución o aprovechamiento de que se trate. La tasa de recargos para cada uno de los meses de mora será la que resulte de incrementar en 50% a la que mediante Ley fije anualmente el Congreso de la Unión. Para tal efecto, la tasa se considerará hasta la centésima y, en su caso, se ajustará a la centésima inmediata superior cuando el dígito de la milésima sea igual o mayor a 5, y cuando la milésima sea menor a 5, se mantendrá la tasa a la centésima que haya resultado.
+Cuando no se cubran las contribuciones o los aprovechamientos en la fecha o dentro del plazo fijado por las disposiciones fiscales, su monto se actualizará desde el mes en que debió hacerse el pago y hasta que el mismo se efectúe; además, deberán pagarse recargos en concepto de indemnización al fisco estatal por la falta de pago oportuno. Dichos recargos se calcularán aplicando al monto de las contribuciones o de los aprovechamientos actualizados por el período a que se refiere este párrafo, la tasa que resulte de sumar las aplicables en cada año para cada uno de los meses transcurridos en el período de actualización de la contribución o aprovechamiento de que se trate. La tasa de recargos para cada uno de los meses de mora será la que resulte de incrementar en 50% a la que mediante Ley fije anualmente el Congreso de la Unión. Para tal efecto, la tasa se considerará hasta la centésima y, en su caso, se ajustará a la centésima inmediata superior cuando el dígito de la milésima sea igual o mayor a 5, y cuando la milésima sea menor a 5, se mantendrá la tasa a la centésima que haya resultado.
 
 Los recargos se causarán hasta por cinco años, salvo en los casos a que se refiere el artículo 74 de este Código, supuestos en los cuales los recargos se causarán hasta en tanto no se extingan las facultades de las autoridades fiscales para determinar las contribuciones o aprovechamientos omitidos y sus accesorios, y se calcularán sobre el total del crédito fiscal, excluyendo los propios recargos, la indemnización a que se refiere el párrafo séptimo de este artículo, los gastos de ejecución y las multas por infracción a disposiciones fiscales.
 
@@ -496,13 +480,13 @@ En el caso de aprovechamientos, los recargos se calcularán de conformidad con l
 
 En ningún caso las autoridades fiscales podrán liberar a los contribuyentes de la actualización de las contribuciones o condonar total o parcialmente los recargos correspondientes.
 
+*Nota: Se reformó el primer párrafo mediante decreto No. 32 de la LXI Legislatura, publicado en el P.O. No. 5149 de fecha 27 de diciembre de 2012.*
+
 ###### Artículo 32.
 
 Las autoridades fiscales, a petición de los contribuyentes:
 
 A.- Podrán autorizar el pago a plazos, ya sea en parcialidades o diferido, de las contribuciones omitidas y de sus accesorios sin que dicho plazo exceda de seis meses para pago diferido y de doce meses para pago en parcialidades, salvo que se trate de situaciones extraordinarias en las cuales el plazo puede ser hasta de veinticuatro meses, siempre y cuando los contribuyentes:
-
-*REFORMADA, P.O. 22 DE DICIEMBRE DE 2016*
 
 I. Presenten el formato que se establezca para tales efectos, por el Servicio de Administración Fiscal del Estado de Campeche, en el que se señalará que solicita el pago a plazo, precisando si se refiere a pago en parcialidades o pago diferido. La modalidad del pago a plazos elegida por el contribuyente en el formato de la solicitud de autorización de pago a plazos podrá modificarse para el crédito de que se trate por una sola ocasión, siempre y cuando el plazo en su conjunto no exceda del plazo máximo establecido en el presente artículo. Conjuntamente con el formato de solicitud se deberá de acompañar la documentación y requisitos que ésta establezca.
 
@@ -572,15 +556,11 @@ d) Monto de las contribuciones omitidas, a las que hace referencia el inciso a) 
 
 VI. No procederá la autorización a que se refiere este artículo tratándose de:
 
-a) Contribuciones que debieron pagarse en el año de calendario en curso o las que debieron pagarse en los seis meses anteriores al mes en el que se solicite la autorización; y
-
-b) Contribuciones retenidas, trasladadas o recaudadas.
+a) Contribuciones que debieron pagarse en el año de calendario en curso o las que debieron pagarse en los seis meses anteriores al mes en el que se solicite la autorización; y b) Contribuciones retenidas, trasladadas o recaudadas.
 
 La autoridad fiscal podrá determinar y cobrar el saldo de las diferencias que resulten por la presentación de declaraciones, en las cuales, sin tener derecho al pago a plazos, los contribuyentes hagan uso en forma indebida de dicho pago a plazos, entendiéndose como uso indebido cuando se solicite, contribuciones que debieron pagarse en el año de calendario en curso o las que debieron pagarse en los seis meses anteriores, al mes en el que se solicite la autorización, cuando se trate de contribuciones retenidas, trasladadas o recaudadas; y cuando dicha solicitud no se presente con todos los requisitos a que se refiere este artículo.
 
 Durante el período que el contribuyente se encuentre pagando a plazos en los términos de las fracciones I y II de este apartado del presente artículo, las cantidades determinadas, no serán objeto de actualización, debido a que la tasa de recargos por prórroga la incluye, salvo que el contribuyente se ubique en alguna causal de revocación, o cuando deje de pagar en tiempo y monto alguna de las parcialidades, supuestos en los cuales se causará ésta de conformidad con lo previsto por el artículo 27 de este Código, desde la fecha en que debió efectuar el último pago y hasta que éste se realice.
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE DICIEMBRE DE 2016*
 
 La autorización para pagar en parcialidades o de manera diferida, se solicitará ante el Servicio de Administración Fiscal del Estado de Campeche, dentro de los 15 días siguientes a aquel en que se efectuó el pago inicial del 20%, en el que manifiesten lo siguiente:
 
@@ -606,6 +586,8 @@ Las parcialidades vencerán por meses de calendario contados a partir del día e
 
 Para efectuar los pagos correspondientes a las parcialidades segundas y sucesivas, o el correspondiente al pago diferido, se utilizará el recibo oficial de pago que será entregado al contribuyente.
 
+*Nota: Se reformó la fracción I del apartado A) del primer párrafo y el párrafo cuarto mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. No. 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
+
 ###### Artículo 33.
 
 Las autoridades fiscales devolverán las cantidades pagadas indebidamente y las que procedan conforme a las leyes fiscales. En el caso de contribuciones que se hubieran retenido, la devolución se efectuará a los contribuyentes a quienes se les hubiera retenido la contribución de que se trate.
@@ -614,11 +596,7 @@ Si el pago de lo indebido se hubiera efectuado en cumplimiento de acto de autori
 
 Cuando en una solicitud de devolución existan errores en los datos contenidos en la misma, la autoridad requerirá al contribuyente para que mediante escrito en un plazo de diez días aclare dichos datos, apercibiéndolo que de no hacerlo dentro de dicho plazo, se le tendrá por desistido de la solicitud de devolución correspondiente. Cuando el contribuyente haya sido requerido para que aclare datos erróneos en su solicitud, no será necesario presentar una nueva solicitud cuando los datos erróneos sólo se hayan consignado en la solicitud o anexos. Cuando el requerimiento se atienda dentro del plazo antes señalado, se suspenderá el plazo previsto para efectuar la devolución, durante el período que transcurra entre el día hábil siguiente al en que surta efecto la notificación del requerimiento y la fecha en que se atienda el mismo.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
-
 Cuando se solicite la devolución, ésta deberá efectuarse dentro del plazo de cuarenta días siguientes a la fecha en que se presentó la solicitud ante la autoridad fiscal competente con todos los datos, incluyendo para el caso de depósito en cuenta, los datos de la institución financiera y el número de cuenta para transferencias electrónicas del contribuyente en dicha institución financiera debidamente integrado de conformidad con las disposiciones del Banco de México, así como los demás informes y documentos que señale el Servicio de Administración Fiscal del Estado de Campeche mediante reglas de carácter general. Las autoridades fiscales, para verificar la procedencia de la devolución, podrán requerir al contribuyente, en un plazo no mayor a veinte días posteriores a la presentación de la solicitud de devolución, los datos, informes o documentos adicionales que considere necesarios y que estén relacionados con la misma. Para tal efecto, las autoridades fiscales requerirán al promovente a fin de que en un plazo máximo de veinte días cumpla con lo solicitado, apercibido que, de no hacerlo dentro de dicho plazo, se le tendrá por desistido de la solicitud de devolución correspondiente. Las autoridades fiscales sólo podrán efectuar un nuevo requerimiento, dentro de los diez días siguientes a la fecha en la que se haya cumplido el primer requerimiento, cuando se refiera a datos, informes o documentos que hayan sido aportados por el contribuyente al atender dicho requerimiento. Para el cumplimiento del segundo requerimiento, el contribuyente contará con un plazo de diez días, contados a partir del día siguiente a que surta efectos la notificación de dicho requerimiento, y le será aplicable el apercibimiento a que se refiere este párrafo. Cuando la autoridad requiera al contribuyente los datos, informes o documentos antes señalados, el período transcurrido entre la fecha en que se hubiera notificado el requerimiento de los mismos y la fecha en que éstos sean proporcionados en su totalidad por el contribuyente no se computará en la determinación de los plazos para la devolución antes mencionados.
-
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
 
 La devolución también podrá realizarse mediante cheque nominativo, cuando el importe de ésta no sobrepase el equivalente a 525 veces el valor diario de la Unidad de Medida y Actualización.
 
@@ -635,6 +613,10 @@ El monto de la devolución de la actualización a que se refiere el párrafo ant
 Cuando las autoridades fiscales procedan a la devolución de cantidades señaladas como saldo a favor en las declaraciones presentadas por los contribuyentes, sin que medie más trámite que el requerimiento de datos, informes o documentos adicionales a que se refiere el cuarto párrafo de este artículo o la simple comprobación de que se efectuaron los pagos de contribuciones que el contribuyente declara haber hecho, la orden de devolución no implicará resolución favorable al contribuyente. Si la devolución se hubiera efectuado y no procediera, se causarán intereses en los términos del artículo 31 de este Código, sobre las cantidades actualizadas, tanto por las devueltas indebidamente como por las de los posibles intereses pagados por las autoridades fiscales, a partir de la fecha de la devolución.
 
 La obligación de devolver prescribe en los mismos términos y condiciones que el crédito fiscal. Para estos efectos, la solicitud de devolución que presente el particular, se considera como gestión de cobro que interrumpe la prescripción, excepto cuando el particular se desista de la solicitud. La devolución podrá hacerse de oficio o a petición del interesado.
+
+*Nota: Se reformaron los párrafos cuarto y quinto mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. No. 0344*
+
+Segunda Sección de fecha 22 de diciembre de 2016.
 
 ###### Artículo 34.
 
@@ -658,7 +640,7 @@ La devolución se aplicará primero a intereses y, posteriormente, a las cantida
 
 Las autoridades fiscales efectuarán la devolución mediante depósito en la cuenta del contribuyente, para lo cual, éste deberá proporcionar en la solicitud de devolución o en la declaración correspondiente el número de su cuenta en los términos señalados en el cuarto párrafo del artículo 33 de este Código. Para estos efectos, los estados de cuenta que expidan las instituciones financieras serán considerados como comprobante del pago de la devolución respectiva. En los casos en los que el día que venza el plazo a que se refiere el precepto citado no sea posible efectuar el depósito por causas imputables a la institución financiera designada por el contribuyente, dicho plazo se suspenderá hasta en tanto pueda efectuarse dicho depósito. También se suspenderá el plazo cuando no sea posible efectuar el depósito en la cuenta proporcionada por el contribuyente por ser dicha cuenta inexistente, contenga errores el número de la cuenta o ésta se haya cancelado, hasta en tanto el contribuyente proporcione el número de la cuenta correcta.
 
-##### Sección Segunda · De la Compensación
+##### SECCIÓN SEGUNDA · DE LA COMPENSACIÓN
 
 ###### Artículo 36.
 
@@ -678,39 +660,37 @@ Las autoridades fiscales podrán compensar de oficio las cantidades que los cont
 
 ###### Artículo 37 bis.
 
-*ADICIONADO, P.O. 15 DE JUNIO DE 2018*
-
 Los contribuyentes obligados a pagar mediante declaración periódica podrán acreditar el importe de los estímulos fiscales a que tengan derecho, contra las cantidades que están obligados a pagar, siempre que presenten aviso ante las autoridades competentes en materia de estímulos fiscales y, en su caso, cumplan con los demás requisitos formales que se establezcan en las disposiciones que otorguen los estímulos.
 
 Los contribuyentes podrán acreditar el importe de los estímulos a que tengan derecho, a más tardar en un plazo de cinco años contados a partir del último día en que venza el plazo para presentar la declaración del periodo en que nació el derecho a obtener el estímulo; si el contribuyente no tiene obligación de presentar declaración del periodo, el plazo contará a partir del día siguiente a aquél en que nazca el derecho a obtener el estímulo.
 
 En los casos en que las disposiciones que otorguen los estímulos establezcan la obligación de cumplir con requisitos formales adicionales al aviso a que se refiere el primer párrafo de este Artículo, se entenderá que nace el derecho para obtener el estímulo, a partir del día en que se obtenga la autorización o el documento respectivo.
 
-##### Sección Tercera · De la Prescripción
+*Nota: Se adicionó mediante decreto No. 279 de la LXII Legislatura, publicado en el P.O. No. 0706 Segunda Sección de fecha 15 de junio de 2018.*
+
+##### SECCIÓN TERCERA · DE LA PRESCRIPCIÓN
 
 ###### Artículo 38.
-
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
 
 El crédito fiscal se extingue por prescripción en término de cinco años.
 
 El término de la prescripción se inicia a partir de la fecha en que el pago pudo ser legalmente exigido y se podrá oponer como excepción en los recursos administrativos o a través del juicio contencioso administrativo. El término para que se consuma la prescripción se interrumpe con cada gestión de cobro que el acreedor notifique o haga saber al deudor o por el reconocimiento expreso o tácito de éste respecto de la existencia del crédito. Se considera gestión de cobro cualquier actuación de la autoridad dentro del procedimiento administrativo de ejecución, siempre que se notifique al deudor de conformidad con lo que establece el presente Código.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2025*
-
 Cuando se suspenda el procedimiento administrativo de ejecución en los términos del artículo 114 de este Código, también se suspenderá el plazo de la prescripción.
 
 Asimismo, se suspenderá el plazo a que se refiere este artículo cuando el contribuyente hubiera desocupado su domicilio fiscal sin haber presentado el aviso de cambio correspondiente o cuando hubiere señalado de manera incorrecta su domicilio fiscal.
 
-El plazo para que se configure la prescripción, en ningún caso, incluyendo cuando este se haya interrumpido, podrá exceder de diez años contados a partir de que el crédito fiscal pudo ser legalmente exigido. En dicho plazo no se computarán los periodos en los que se encontraba suspendido por las causas previstas en este artículo.
+El plazo para que se configure la prescripción, en ningún caso, incluyendo cuando éste se haya interrumpido, podrá exceder de diez años contados a partir de que el crédito fiscal pudo ser legalmente exigido. En dicho plazo no se computarán los periodos en los que se encontraba suspendido por las causas previstas en este artículo.
 
 La declaratoria de prescripción de los créditos fiscales podrá realizarse de oficio por el Servicio de Administración Fiscal del Estado de Campeche o a petición del contribuyente.
 
-##### Sección Cuarta · De la Cancelación
+*Nota: Se reformó mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. No. 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
+
+*Nota: Se reformó el párrafo tercero mediante decreto No. 186 de la LXV Legislatura, publicado en el P.O. No. 2565 Tercera Sección de fecha 29 de diciembre de 2025.*
+
+##### SECCIÓN CUARTA · DE LA CANCELACIÓN
 
 ###### Artículo 39.
-
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
 
 La Secretaría de Finanzas podrá cancelar créditos fiscales en las cuentas públicas, por incosteabilidad en el cobro o por insolvencia del deudor o de los representantes solidarios.
 
@@ -722,9 +702,11 @@ Cuando el deudor tenga dos o más créditos a su cargo, todos ellos se sumarán 
 
 El Servicio de Administración Fiscal del Estado de Campeche dará a conocer las reglas de carácter general para la aplicación de este artículo. La cancelación de los créditos a que se refiere este artículo no libera de su pago.
 
-### Título TERCERO · Contribuyentes y Responsables Solidarios
+*Nota: Se reformó mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. No. 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
 
-#### Capítulo I · De las Disposiciones Generales
+### TÍTULO TERCERO · CONTRIBUYENTES Y RESPONSABLES SOLIDARIOS
+
+#### CAPÍTULO I · DE LAS DISPOSICIONES GENERALES
 
 ###### Artículo 40.
 
@@ -762,11 +744,7 @@ XV. Los adquirentes de giros o negociaciones comerciales, industriales, agrícol
 
 XVI. Los representantes de los contribuyentes que hayan girado cheques para cubrir créditos fiscales sin tener fondos disponibles, o que teniéndolos dispongan de ellos antes de que transcurra el plazo de presentación, o que no estén autorizados para girar los cheques a cargo del librado; y
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 5 DE NOVIEMBRE DE 2021*
-
 XVII. La persona física o moral que subcontrate servicios especializados o la ejecución de obras especializadas con un contratista que incumpla sus obligaciones fiscales, respecto de las contribuciones que se hubieran causado en relación con los trabajadores utilizados para dichas contrataciones, y
-
-*REFORMADA [N. DE E. REUBICADA ANTES FRACCIÓN XVII], P.O. 5 DE NOVIEMBRE DE 2021*
 
 XVIII. Las demás personas que señalen las leyes fiscales.
 
@@ -774,11 +752,11 @@ En los casos de responsabilidad solidaria, los responsables quedan obligados a c
 
 La responsabilidad solidaria comprenderá los accesorios, con excepción de las multas. Lo dispuesto en este párrafo no impide que los responsables solidarios puedan ser sancionados por actos u omisiones propios.
 
-#### Capítulo II · Del Domicilio Fiscal
+*Nota: Se reformó la fracción XVII y se adicionó una fracción XVIII mediante decreto No. 7 de la LXIV Legislatura, publicado en el P.O. No. 1553 Segunda Sección de fecha 5 de noviembre de 2021.*
+
+#### CAPÍTULO II · DEL DOMICILIO FISCAL
 
 ###### Artículo 41.
-
-*REFORMADO, P.O. 15 DE JUNIO DE 2018*
 
 Se considera domicilio fiscal:
 
@@ -800,7 +778,7 @@ b) El local en que realicen sus actividades si la administración principal del 
 
 c) A falta de los anteriores, el lugar dentro del Estado en el que se hubiere realizado el hecho generador de la obligación fiscal.
 
-III. Cuando se trate de una o más de (sic) sucursales, agencias, oficinas, bodegas e instalaciones de las personas señaladas en las fracciones I y II, de este artículo, se considerará como domicilio fiscal las que se ubiquen en el Estado.
+III. Cuando se trate de una o más de sucursales, agencias, oficinas, bodegas e instalaciones de las personas señaladas en las fracciones I y II, de este artículo, se considerará como domicilio fiscal las que se ubiquen en el Estado.
 
 En caso de que no se disponga en el Estado de un local para el desarrollo de la actividad sujeta a contribución o aprovechamiento, el domicilio particular del asociante en las asociaciones en participación y de los cónyuges en la sociedad conyugal. Tratándose de fideicomiso el domicilio de la fiduciaria.
 
@@ -808,41 +786,35 @@ En los casos de las personas físicas, morales y unidades económicas que realic
 
 Cuando los contribuyentes no hayan designado un domicilio fiscal estando obligados a ello, o hubieran designado como domicilio fiscal un lugar distinto al que les corresponda de acuerdo con lo dispuesto en este mismo precepto o cuando hayan manifestado un domicilio ficticio, las autoridades fiscales podrán practicar diligencias en cualquier lugar en el que realicen sus actividades o en el lugar que conforme a este artículo se considere su domicilio, indistintamente.
 
-#### Capítulo III · De los Derechos y Obligaciones de los Contribuyentes y Responsables Solidarios
+*Nota: Se adicionó un segundo párrafo a la fracción I mediante decreto No.100 de la LXII Legislatura, publicado en el P.O. del Estado No. 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
+
+*Nota: Se reformó mediante decreto No.279 de la LXII Legislatura, publicado en el P.O. del Estado No. 0706 Segunda Sección de fecha 15 de junio de 2018.*
+
+#### CAPÍTULO III · DE LOS DERECHOS Y OBLIGACIONES DE LOS CONTRIBUYENTES Y RESPONSABLES SOLIDARIOS
 
 ###### Artículo 42.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE JUNIO DE 2018*
-
 La Administración Pública Estatal, Centralizada y Paraestatal, en ningún caso contratarán adquisiciones, arrendamientos, servicios u obra pública con los particulares que:
-
-*REFORMADA, P.O. 26 DE DICIEMBRE DE 2011*
 
 I. Tengan a su cargo créditos fiscales firmes.
 
-*REFORMADA, P.O. 26 DE DICIEMBRE DE 2011*
-
 II. Tengan a su cargo créditos fiscales determinados, firmes o no, que no se encuentren pagados o garantizados en alguna de las formas permitidas por este Código.
-
-*REFORMADA, P.O. 26 DE DICIEMBRE DE 2011*
 
 III. No se encuentren inscritos en el Registro Estatal de Contribuyentes.
 
-*REFORMADA, P.O. 26 DE DICIEMBRE DE 2011*
-
-IV. Habiendo vencido el plazo para presentar alguna declaración y con independencia de que en la misma resulte o no cantidad pagar (sic), ésta no haya sido presentada.
-
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2011*
+IV. Habiendo vencido el plazo para presentar alguna declaración y con independencia de que en la misma resulte o no cantidad pagar, ésta no haya sido presentada.
 
 La prohibición establecida en este artículo no será aplicable a los particulares que se encuentren en los supuestos de las fracciones I y II de este artículo, siempre que celebren convenio con las autoridades fiscales en los términos que este Código establece para cubrir a plazos, ya sea como pago diferido o en parcialidades, los adeudos fiscales que tengan a su cargo con los recursos que obtengan por enajenación, arrendamiento, servicios u obra pública que se pretendan contratar y que no se ubiquen en algún otro de los supuestos contenidos en este artículo.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2011*
-
 Para estos efectos, en el convenio se establecerá que las dependencias antes citadas retengan una parte de la contraprestación para ser enterada al fisco estatal para el pago de los adeudos correspondientes.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2011*
-
 Igual obligación tendrán los municipios cuando realicen dichas contrataciones con cargo total o parcial a fondos estatales.
+
+*Nota: Se reformó mediante decreto No. 193 de la LX Legislatura, publicado en el P.O. No. 4904 de fecha 26 de diciembre de 2011.*
+
+*Nota: Se reformó el párrafo primero mediante decreto No.279 de la LXII Legislatura, publicado en el P.O. del Estado No. 0706*
+
+Segunda Sección de fecha 15 de junio de 2018.
 
 ###### Artículo 43.
 
@@ -856,8 +828,6 @@ Los formularios a través de los cuales se deben de cumplir las obligaciones fis
 
 III. Señalar en forma precisa en los requerimientos mediante los cuales se exija a los contribuyentes la presentación de declaraciones, avisos y demás documentos a que estén obligados, cuál es el documento cuya presentación se exige;
 
-*REFORMADA, P.O. 15 DE JUNIO DE 2018*
-
 IV. Difundir entre los contribuyentes y responsables solidarios los derechos y medios de defensa que se pueden hacer valer contra las resoluciones de las autoridades fiscales, así como los plazos y las autoridades o tribunales competentes ante quienes deban ser interpuestos; y
 
 V. Expedir circulares para dar a conocer a las diversas dependencias o unidades administrativas el criterio que deberán seguir en cuanto a la aplicación de normas tributarias, de dichas circulares no nacen obligaciones ni derechos para particulares, únicamente se derivan derechos de las mismas cuando sean publicadas en el Periódico Oficial del Estado.
@@ -867,6 +837,8 @@ Cuando a juicio de las autoridades fiscales se considere pertinente, podrán dar
 Para los efectos de lo dispuesto en este artículo, la autoridad fiscal, en el ejercicio de sus facultades de asistencia al contribuyente, podrá realizar recorridos, invitaciones y censos para informar y asesorar a los contribuyentes acerca del exacto cumplimiento de sus obligaciones fiscales y promover su incorporación voluntaria o actualización de sus datos en el registro estatal de contribuyentes.
 
 No se considera que las autoridades fiscales inician el ejercicio de sus facultades de comprobación, cuando derivado de lo señalado en el párrafo que antecede, soliciten a los particulares los datos, informes y documentos necesarios para corregir o actualizar el registro estatal de contribuyentes.
+
+*Nota: Se reformó la fracción IV mediante decreto No.279 de la LXII Legislatura, publicado en el P.O. del Estado No. 0706 Segunda Sección de fecha 15 de junio de 2018.*
 
 ###### Artículo 44.
 
@@ -888,9 +860,9 @@ Las resoluciones administrativas de carácter individual favorables a un particu
 
 Las autoridades fiscales podrán, discrecionalmente, revisar las resoluciones administrativas de carácter individual no favorables a un particular emitidas por sus subordinados jerárquicamente y, en el supuesto de que se demuestre fehacientemente que las mismas se hubieran emitido en contravención a las disposiciones fiscales, podrán, por una sola vez, modificarlas o revocarlas en beneficio del contribuyente, siempre y cuando los contribuyentes no hubieren interpuesto medios de defensa y hubieren transcurrido los plazos para presentarlos, y sin que haya prescrito el crédito fiscal.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
+Lo señalado en el párrafo anterior, no constituirá instancia y las resoluciones que dicte el Servicio de Administración Fiscal del Estado de Campeche al respecto no podrán ser impugnadas por los contribuyentes.
 
-Lo señalado en el párrafo anterior no constituirá instancia y las resoluciones que dicte el Servicio de Administración Fiscal del Estado de Campeche al respecto no podrán ser impugnadas por los contribuyentes.
+*Nota: Se reformó el tercer párrafo mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. No. 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
 
 ###### Artículo 47.
 
@@ -898,13 +870,9 @@ Las personas morales, las unidades económicas, así como las personas físicas 
 
 Tratándose de establecimientos, sucursales, locales, puestos fijos o semifijos, lugares en donde se almacenen mercancías y en general cualquier local o establecimiento que se utilice para el desempeño de sus actividades, los contribuyentes deberán presentar aviso de apertura o cierre de dichos lugares y conservar en los lugares citados el aviso de apertura, debiendo exhibirlo a las autoridades fiscales cuando éstas lo soliciten.
 
-*REFORMADO, P.O. 15 DE JUNIO DE 2018*
-
 La solicitud o los avisos a que se refiere este artículo que se presenten en forma extemporánea, surtirán sus efectos a partir de la fecha en que sean presentados. Las autoridades fiscales podrán verificar la existencia y localización del domicilio fiscal manifestado por el contribuyente en el aviso de cambio de domicilio y, en el caso de que el lugar señalado no se considere domicilio fiscal en los términos del artículo 41 de este Código o los contribuyentes no sean localizados en dicho domicilio, el aviso de cambio de domicilio no surtirá sus efectos y ello deberá ser notificado a los contribuyentes. Las personas físicas que no se encuentren en los supuestos del párrafo primero de este artículo, podrán solicitar su inscripción al Registro Estatal de Contribuyentes, cumpliendo los requisitos establecidos mediante reglas de carácter general, que para tal efecto publique el Servicio de Administración Fiscal del Estado de Campeche.
 
 La solicitud de inscripción deberá presentarse dentro del mes siguiente al día en que se inicien actividades de las que derive el cumplimiento de obligaciones fiscales.
-
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
 
 El Servicio de Administración Fiscal del Estado de Campeche llevará el Registro Estatal de Contribuyentes basándose en los datos que las personas le proporcionen de conformidad con este artículo y asignará la clave que corresponda a cada persona inscrita, o bien podrá considerar la clave del registro federal de contribuyentes, la cual deberá citarse en todo documento que se presente ante las autoridades fiscales y jurisdiccionales, cuando en este último caso se trate de asuntos en que el Servicio de Administración Fiscal del Estado de Campeche sea parte.
 
@@ -926,19 +894,19 @@ V. Reanudación: cuando se esté nuevamente obligado a presentar alguna de las d
 
 VI. Traspaso de la negociación, liquidación o cancelación definitiva de actividades; y
 
-*REFORMADA, P.O. 22 DE DICIEMBRE DE 2016*
-
 VII. Cualquier otro que se traduzca en alguna modificación de los datos que se encuentren registrados en el Servicio de Administración Fiscal del Estado de Campeche, dentro de los quince días siguientes a aquél en que se actualice la situación jurídica o de hecho.
-
-*ADICIONADO, P.O. 15 DE JUNIO DE 2018*
 
 El Servicio de Administración Fiscal del Estado de Campeche podrá llevar a cabo verificaciones para constatar los datos proporcionados al registro estatal de contribuyentes, relacionados con la identidad, domicilio y demás datos que se hayan manifestado para los efectos de dicho registro, sin que por ello se considere que se han iniciado facultades de comprobación.
 
+*Nota: Se reformaron los párrafos tercero y quinto y la fracción VII del párrafo sexto mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. No. 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
+
+*Nota: Se reformó el párrafo tercero mediante decreto No.279 de la LXII Legislatura, publicado en el P.O. del Estado No. 0706 Segunda Sección de fecha 15 de junio de 2018.*
+
+*Nota: Se adicionó un último párrafo mediante decreto No. 279 de la LXII Legislatura, publicado en el P.O. No. 0706 Segunda Sección de fecha 15 de junio de 2018.*
+
 ###### Artículo 48.
 
-*REFORMADO, P.O. 15 DE JUNIO DE 2018*
-
-Las personas que, de acuerdo con las disposiciones fiscales, estén obligadas a llevar contabilidad, estarán a lo siguiente:
+Las personas que, de acuerdo con las disposiciones fiscales, estén obligadas a llevar contabilidad estarán a lo siguiente:
 
 I. La contabilidad, para los efectos fiscales, se integrará por los sistemas y registros contables que señale este Código, así como por los que establecen la Ley de Hacienda del Estado y las demás disposiciones legales aplicables, por los estados de cuenta bancarios, papeles de trabajo, libros y registros sociales a que legalmente estén obligados, discos y cintas o cualquier otro medio procesable de almacenamiento de datos, incluyendo archivos digitales, los equipos o sistemas electrónicos de registro fiscal y sus respectivos registros, por las máquinas registradoras de comprobación fiscal y sus registros cuando se esté obligado a llevar dichas máquinas de acuerdo con la legislación fiscal federal, la documentación comprobatoria de los asientos respectivos y los comprobantes de haber cumplido con las disposiciones fiscales, tanto federales como estatales, además de lo que se señale en reglas de carácter general que publique el Servicio de Administración Fiscal del Estado de Campeche;
 
@@ -954,9 +922,15 @@ Los contribuyentes podrán microfilmar o grabar en discos ópticos o en cualquie
 
 Cuando la información de los comprobantes fiscales o de los datos y documentación que integran la contabilidad esté en idioma distinto al español, o los valores se consignen en moneda extranjera, deberán acompañarse de la traducción correspondiente, por perito autorizado, y señalar el tipo de cambio utilizado por cada operación.
 
-###### Artículo 49.
+*Nota: Se reformó el párrafo cuarto y se adicionó un párrafo sexto mediante decreto No. 32 de la LXI Legislatura, publicado en el P.O. No.5149 de fecha 27 de diciembre de 2012.*
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+*Nota: Se reformaron los párrafos primero y segundo mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. No. 0344*
+
+Segunda Sección de fecha 22 de diciembre de 2016.
+
+*Nota: Se reformó mediante decreto No.279 de la LXII Legislatura, publicado en el P.O. del Estado No. 0706 Segunda Sección de fecha 15 de junio de 2018.*
+
+###### Artículo 49.
 
 Las declaraciones que presenten los contribuyentes serán definitivas y solo se podrán modificar por el propio contribuyente hasta en tres ocasiones, siempre que no se haya iniciado el ejercicio de las facultades de comprobación.
 
@@ -980,27 +954,27 @@ Si en la declaración complementaria se determina que el pago fue menor al que c
 
 En el caso de que en el dictamen a que se refiere la fracción II del párrafo segundo del presente artículo se determinen diferencias de impuestos a pagar, éstas deberán enterarse mediante declaración complementaria en las oficinas autorizadas, dentro de los diez días posteriores a la presentación del dictamen.
 
-###### Artículo 50.
+*Nota: Se reformó mediante decreto No. 328 de la LXIV Legislatura publicado en el P.O. No. 2079 Segunda Sección de fecha 29 de diciembre de 2023.*
 
-*REFORMADO, P.O. 15 DE JUNIO DE 2018*
+###### Artículo 50.
 
 Cuando las leyes fiscales establezcan la obligación de expedir comprobantes fiscales por las contraprestaciones e ingresos que se cobren, así como por las erogaciones o pagos que se realicen por concepto de remuneraciones al servicio personal subordinado y/o asimilado, los contribuyentes deberán emitirlos de conformidad con el Código Fiscal de la Federación, cumpliendo con los requisitos que en el referido Código se señalan. En el caso de los contribuyentes del impuesto sobre hospedaje y a las erogaciones en juegos y concursos, los comprobantes deberán de contener adicionalmente en forma expresa y por separado el monto de este impuesto.
 
+*Nota: Se reformó mediante decreto No. 32 de la LXI Legislatura, publicado en el P.O. No.5149 de fecha 27 de diciembre de 2012.*
+
+*Nota: Se reformó mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. No. 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
+
+*Nota: Se reformó mediante decreto No.279 de la LXII Legislatura, publicado en el P.O. del Estado No. 0706 Segunda Sección de fecha 15 de junio de 2018.*
+
 ###### Artículo 51.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 2025*
+Las personas físicas, las personas morales y las unidades económicas que en el año de calendario inmediato anterior de que se trate, estén obligados o que hayan optado por dictaminar el correcto cumplimiento de las disposiciones fiscales del Impuesto Sobre Nóminas, regulado en el Título Segundo,
 
-Las personas físicas, las personas morales y las unidades económicas que en el año de calendario inmediato anterior de que se trate, estén obligados o que hayan optado por dictaminar el correcto cumplimiento de las disposiciones fiscales del Impuesto Sobre Nóminas, regulado en el Título Segundo, Capítulo III, de la Ley de Hacienda del Estado de Campeche, deberán presentar el dictamen, a más tardar, el 31 de agosto del año de calendario siguiente a aquel que se dictamina, en términos de lo que establecen la Ley de Hacienda del Estado de Campeche, este Código y las reglas de carácter general que emita el Servicio de Administración Fiscal del Estado de Campeche.
-
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2024*
+Capítulo III, de la Ley de Hacienda del Estado de Campeche, deberán presentar el dictamen, a más tardar, el 31 de agosto del año de calendario siguiente a aquel que se dictamina, en términos de lo que establecen la Ley de Hacienda del Estado de Campeche, este Código y las reglas de carácter general que emita el Servicio de Administración Fiscal del Estado de Campeche.
 
 Cuando las personas físicas, las personas morales y las unidades económicas estén obligadas o hayan optado por dictaminar la determinación y pago del Impuesto sobre Nóminas, deberán presentar el aviso correspondiente, a través de los medios que establezca el Servicio de Administración Fiscal del Estado de Campeche.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2025*
-
 El aviso para dictaminarse se presentará, a más tardar, el 31 de marzo del año de calendario siguiente al que se opte por dictaminar.
-
-*ADICIONADO [N. DE E. CON SUS INCISOS], P.O. 29 DE DICIEMBRE DE 2023*
 
 El aviso a que se refiere este artículo no surtirá efectos cuando:
 
@@ -1008,21 +982,25 @@ a) No se presente en el formato publicado;
 
 b) La o el Contador Público propuesto no cuente con el registro correspondiente ante las autoridades fiscales del Estado de Campeche antes de la presentación del aviso y compruebe haber cumplido con lo dispuesto en el artículo 72-B, o su registro se encuentre suspendido o cancelado en los términos del artículo 90-A, de este Código;
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2024*
-
 c) Cuando se presente de manera extemporánea.
-
-*ADICIONADO, P.O. 29 DE DICIEMBRE DE 2023*
 
 El período del dictamen deberá abarcar el cumplimiento de las disposiciones fiscales del Impuesto Sobre Nóminas, reguladas en el Título Segundo, Capítulo III, de la Ley de Hacienda del Estado de Campeche, correspondiente al año calendario inmediato anterior.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2024*
-
 La presentación del dictamen se realizará ante el Servicio de Administración Fiscal del Estado de Campeche.
 
-###### Artículo 51-A.
+*Nota: Se reformó mediante Decreto No. 32 de la LXI Legislatura, publicado en el P.O. No.5149 de fecha 27 de diciembre de 2012.*
 
-*ADICIONADO, P.O. 29 DE DICIEMBRE DE 2023*
+*Nota: Se derogó mediante decreto No.279 de la LXII Legislatura, publicado en el P.O. del Estado No. 0706 Segunda Sección de fecha 15 de junio de 2018.*
+
+*Nota: Se repone con nuevo texto mediante decreto No. 328 de la LXIV Legislatura, publicado en el P.O. No. 2079 Segunda Sección de fecha 29 de diciembre de 2023.*
+
+*Nota: Se reformó el párrafo segundo, el inciso c) del párrafo cuarto y el último párrafo mediante decreto No. 29 de la LXV Legislatura publicado en el P.O. No. 2320 Cuarta Sección de fecha 26 de diciembre de 2024.*
+
+*Nota: Se reformaron los párrafos primero y tercero mediante decreto No. 186 de la LXV Legislatura, publicado en el P.O. No. 2565*
+
+Tercera Sección de fecha 29 de diciembre de 2025.
+
+###### Artículo 51-A.
 
 No surtirá efecto fiscal alguno el dictamen, cuando ocurra alguna de las siguientes situaciones:
 
@@ -1032,9 +1010,9 @@ II. Cuando el dictamen y la información relacionada con el mismo se presenten f
 
 III. Cuando se presente en forma incompleta o con formatos diferentes a los autorizados por el Servicio de Administración Fiscal del Estado de Campeche, mediante reglas de carácter general.
 
-###### Artículo 51-B.
+*Nota: Se adicionó mediante decreto No. 328 de la LXIV Legislatura, publicado en el P.O. No. 2079 Segunda Sección de fecha 29 de diciembre de 2023.*
 
-*ADICIONADO, P.O. 29 DE DICIEMBRE DE 2023*
+###### Artículo 51-B.
 
 El dictamen que se formule por la o el contador público registrado deberá contener lo siguiente:
 
@@ -1058,6 +1036,8 @@ Los contribuyentes que se dictaminen podrán sustituir en cualquier tiempo a la 
 
 Cuando derivado de la elaboración del dictamen la o el contador público registrado tenga conocimiento de que el contribuyente ha incumplido con las disposiciones fiscales estatales o que ha llevado a cabo alguna conducta que pueda constituir la comisión de un delito fiscal, deberá informarlo a la autoridad fiscal, por el medio establecido mediante reglas de carácter general, ante la Dirección de Auditoría Fiscal dependiente del Servicio de Administración Fiscal del Estado de Campeche.
 
+*Nota: Se adicionó mediante decreto No. 328 de la LXIV Legislatura, publicado en el P.O. No. 2079 Segunda Sección de fecha 29 de diciembre de 2023.*
+
 ###### Artículo 52.
 
 Cuando las autoridades fiscales ejerzan sus facultades para comprobar el cumplimiento de las obligaciones fiscales previstas en las fracciones II y III del artículo 61 de este Código, deberán informar al contribuyente con el primer acto que implique el inicio de esas facultades, el derecho que tiene para corregir su situación fiscal y los beneficios de ejercer el derecho mencionado.
@@ -1066,9 +1046,9 @@ Cuando las autoridades fiscales ejerzan sus facultades para comprobar el cumplim
 
 Los contribuyentes tendrán derecho a corregir su situación fiscal con motivo del ejercicio de las facultades de comprobación que lleven a cabo las autoridades fiscales, en las distintas contribuciones objeto de la revisión, mediante la presentación de la declaración normal o complementaria que, en su caso corresponda, de conformidad con lo dispuesto en este Código.
 
-*REFORMADO, P.O. 15 DE JUNIO DE 2018*
-
 Los contribuyentes podrán corregir su situación fiscal a partir del momento en el que se inicie el ejercicio de las facultades de comprobación y hasta antes de que se les notifique la resolución que determine el monto de las contribuciones omitidas. El ejercicio de este derecho no está sujeto a autorización de la autoridad fiscal.
+
+*Nota: Se reformó mediante decreto No.279 de la LXII Legislatura, publicado en el P.O. del Estado No. 0706 Segunda Sección de fecha 15 de junio de 2018.*
 
 ###### Artículo 54.
 
@@ -1088,17 +1068,15 @@ Si con motivo del ejercicio de las facultades de comprobación se conocen hechos
 
 Cuando el contribuyente, en los términos del párrafo anterior, no corrija totalmente su situación fiscal, las autoridades fiscales emitirán la resolución que determine las contribuciones omitidas, de conformidad con el procedimiento establecido en este Código.
 
-### Título CUARTO · Atribuciones de las Autoridades Fiscales
+### TÍTULO CUARTO · ATRIBUCIONES DE LAS AUTORIDADES FISCALES
 
-#### Capítulo ÚNICO · De las Atribuciones de las Autoridades Fiscales
+#### CAPÍTULO ÚNICO · DE LAS ATRIBUCIONES DE LAS AUTORIDADES FISCALES
 
 ###### Artículo 56.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
-
 El personal oficial que intervenga en los diversos trámites relativos a la aplicación de las disposiciones tributarias estará obligado a guardar absoluta reserva en lo concerniente a las declaraciones y datos suministrados por los contribuyentes o por terceros con ellos relacionados, así como los obtenidos en el ejercicio de las facultades de comprobación. Dicha reserva no comprenderá los casos que señalen las leyes fiscales y aquellos en que deban suministrarse datos a los funcionarios encargados de la administración y de la defensa de los intereses fiscales estatales, a las autoridades judiciales en procesos del orden penal o a los tribunales competentes que conozcan de pensiones alimenticias o en el supuesto previsto en el artículo 57 de este Código.
 
-Dicha reserva tampoco comprenderá la información relativa a los créditos fiscales firmes de los contribuyentes, que las autoridades fiscales proporcionen a las Sociedades de Información crediticia que obtengan autorización de la Secretaría de Hacienda y Crédito Público de conformidad con a (sic) la Ley para Regular las Sociedades de Información Crediticia ni a la que se proporcione para efectos de la notificación por terceros a que se refiere el último párrafo del artículo 103 de este Código.
+Dicha reserva tampoco comprenderá la información relativa a los créditos fiscales firmes de los contribuyentes, que las autoridades fiscales proporcionen a las Sociedades de Información crediticia que obtengan autorización de la Secretaria de Hacienda y Crédito Público de conformidad con la Ley para Regular las Sociedades de Información Crediticia ni a la que se proporcione para efectos de la notificación por terceros a que se refiere el último párrafo del artículo 103 de este Código.
 
 La reserva a que se refiere el primer párrafo de este artículo no resulta aplicable respecto del nombre, denominación o razón social y clave del Registro Estatal de Contribuyentes de aquéllos que se encuentren en los siguientes supuestos:
 
@@ -1108,7 +1086,7 @@ II. Que tengan a su cargo créditos fiscales determinados, que, siendo exigibles
 
 III. Que, estando inscritos ante el Registro Estatal de Contribuyentes, se encuentren como no localizados;
 
-IV. Que haya recaído sobre ellos sentencia condenatoria ejecutoria respecto a la comisión de un delito de carácter fiscal;
+IV. Que haya recaído sobre ellos sentencia condenatoria ejecutoriada respecto a la comisión de un delito de carácter fiscal;
 
 V. Que tengan a su cargo créditos fiscales que hayan sido afectados en los términos de lo dispuesto por el artículo 39 de este Código;
 
@@ -1116,9 +1094,9 @@ VI. Que se les hubiere condonado algún crédito fiscal.
 
 El Servicio de Administración Fiscal del Estado de Campeche publicará en su página de Internet el nombre, denominación o razón social y clave del Registro Estatal de Contribuyentes de aquéllos que se ubiquen en alguno de los supuestos a los que se refiere el párrafo anterior. Los contribuyentes que estuvieran inconformes con la publicación de sus datos, podrán llevar a cabo el procedimiento de aclaración que el Servicio de Administración Fiscal del Estado de Campeche determine mediante reglas de carácter general, en el cual podrán aportar las pruebas que a su derecho convenga. La autoridad fiscal deberá resolver el procedimiento en un plazo de tres días, contados a partir del día siguiente al que se reciba la solicitud correspondiente y, en caso de aclararse dicha situación, el Servicio de Administración Fiscal del Estado de Campeche procederá a eliminar la información publicada que corresponda.
 
-###### Artículo 57.
+*Nota: Se reformó mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. No. 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE DICIEMBRE DE 2016*
+###### Artículo 57.
 
 Los hechos que se conozcan con motivo del ejercicio de las facultades de comprobación previstas en este Código Fiscal, en el de la Federación, en las leyes fiscales estatales o federales, o bien que consten en los expedientes, documentos o bases de datos que lleven, tengan acceso o en su poder las autoridades fiscales, así como aquellos proporcionados por otras autoridades, podrán servir para motivar las resoluciones del Servicio de Administración Fiscal del Estado de Campeche y de cualquier otra autoridad u organismo descentralizado competente en materia de contribuciones estatales.
 
@@ -1128,13 +1106,15 @@ Las mencionadas autoridades estarán a lo dispuesto en el primer párrafo de est
 
 Las copias impresiones o reproducciones que deriven del microfilm, disco óptico, medios magnéticos, digitales, electrónicos o magneto óptico de documentos que tengan en su poder las autoridades, tienen el mismo valor probatorio que tendrían los originales, siempre que dichas copias, impresiones o reproducciones sean certificadas por funcionario competente para ello, sin necesidad de cotejo con los originales.
 
+*Nota: Se reformó el párrafo primero mediante decreto No. 32 de la LXI Legislatura, publicado en el P.O. No.5149 de fecha 27 de diciembre de 2012.*
+
+*Nota: Se reformó el párrafo primero mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. No. 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
+
 ###### Artículo 58.
 
 Los actos y resoluciones de las autoridades fiscales se presumirán legales. Sin embargo, dichas autoridades deberán probar los hechos que motiven los actos o resoluciones cuando el afectado los niegue lisa y llanamente, a menos que la negativa implique la afirmación de otro hecho.
 
 ###### Artículo 59.
-
-*REFORMADO, P.O. 15 DE JUNIO DE 2018*
 
 Las autoridades fiscales podrán emplear las medidas de apremio que se indican a continuación, cuando los contribuyentes, los responsables solidarios o terceros relacionados con ellos, impidan de cualquier forma o por cualquier medio el inicio o desarrollo de sus facultades, observando estrictamente el siguiente orden:
 
@@ -1156,13 +1136,13 @@ b) Cuando los contribuyentes, responsables solidarios o terceros relacionados co
 
 No se aplicarán medidas de apremio cuando los contribuyentes, responsables solidarios o terceros relacionados con ellos, manifiesten por escrito a la autoridad, que se encuentran impedidos de atender completa o parcialmente la solicitud realizada por causa de fuerza mayor o caso fortuito, y lo acrediten exhibiendo las pruebas correspondientes.
 
+*Nota: Se reformó mediante decreto No.279 de la LXII Legislatura, publicado en el P.O. del Estado No. 0706 Segunda Sección de fecha 15 de junio de 2018.*
+
 ###### Artículo 60.
 
 Cuando las personas obligadas a presentar declaraciones, avisos y demás documentos, no lo hagan dentro de los plazos señalados en las disposiciones fiscales, las autoridades fiscales exigirán la presentación del documento respectivo ante las oficinas correspondientes, procediendo en forma simultánea o sucesiva a realizar uno o varios de los actos siguientes:
 
-I. Tratándose de la omisión en la presentación de una declaración periódica para el pago de contribuciones mensuales definitivas, podrán hacer efectiva al contribuyente o responsable solidario que haya incurrido en la omisión, una cantidad igual a la contribución que hubiera determinado en la última o cualquiera de las seis últimas declaraciones de que se trate, o la que resulte para dichos períodos de la determinación formulada por la autoridad, según corresponda, cuando haya omitido presentar oportunamente alguna declaración subsecuente para el pago de contribuciones propias o retenidas.
-
-Esta cantidad a pagar tendrá el carácter de pago provisional y no libera a los obligados de presentar la declaración omitida.
+I. Tratándose de la omisión en la presentación de una declaración periódica para el pago de contribuciones mensuales definitivas, podrán hacer efectiva al contribuyente o responsable solidario que haya incurrido en la omisión, una cantidad igual a la contribución que hubiera determinado en la última o cualquiera de las seis últimas declaraciones de que se trate, o la que resulte para dichos períodos de la determinación formulada por la autoridad, según corresponda, cuando haya omitido presentar oportunamente alguna declaración subsecuente para el pago de contribuciones propias o retenidas. Esta cantidad a pagar tendrá el carácter de pago provisional y no libera a los obligados de presentar la declaración omitida.
 
 Si el contribuyente o responsable solidario presenta la declaración omitida antes de que se le haga efectiva la cantidad resultante conforme a lo previsto en esta fracción, queda liberado de hacer el pago determinado por la autoridad. Si la declaración se presenta después de haberse efectuado el pago determinado por la autoridad, éste se disminuirá del importe que se tenga que pagar con la declaración que se presente.
 
@@ -1180,8 +1160,6 @@ En el caso del párrafo anterior y agotado los actos señalados en el mismo, se 
 
 ###### Artículo 61.
 
-*REFORMADO, P.O. 15 DE JUNIO DE 2018*
-
 Las autoridades fiscales a fin de comprobar que los contribuyentes, los responsables solidarios o los terceros con ellos relacionados han cumplido con las disposiciones fiscales y, en su caso, determinar en cantidad líquida las contribuciones omitidas o los créditos fiscales, así como para comprobar la comisión de delitos fiscales y para proporcionar información a otras autoridades fiscales, estarán facultadas para:
 
 I. Rectificar los errores aritméticos, omisiones u otros que aparezcan en las declaraciones, solicitudes o avisos, para lo cual las autoridades fiscales podrán requerir al contribuyente la presentación de la documentación que proceda, para la rectificación del error u omisión de que se trate;
@@ -1196,21 +1174,29 @@ V. Practicar u ordenar se practique avalúo o verificación física de toda clas
 
 VI. Recabar de los funcionarios y empleados públicos y de los fedatarios, los informes y datos que posean con motivo de sus funciones; y
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 29 DE DICIEMBRE DE 2023*
-
 VII. Revisar los dictámenes formulados por las o los contadores públicos registrados respecto del cumplimiento de las disposiciones fiscales del Impuesto sobre Nóminas, reguladas en el Título Segundo, Capítulo III, de la Ley de Hacienda del Estado de Campeche, así como cualquier otro dictamen que tenga repercusión para efectos fiscales formulado por la o el contador público y su relación con el cumplimiento de disposiciones fiscales estatales.
 
 Las autoridades fiscales podrán ejercer estas facultades conjunta, indistinta o sucesivamente, entendiéndose que se inician con el primer acto que se notifique al contribuyente.
 
 Las autoridades del Servicio de Administración Fiscal del Estado de Campeche que estén ejerciendo las facultades de comprobación previstas en las fracciones II y III del presente artículo, y que detecten hechos u omisiones que puedan entrañar un incumplimiento en el pago de contribuciones, deberán informar al contribuyente, a su representante legal y en el caso de personas morales a sus órganos de dirección por conducto de aquél, en un plazo de al menos 10 días hábiles previos al del levantamiento de la última acta parcial o del oficio de observaciones, el derecho que tienen para acudir a las oficinas que estén llevando a cabo el procedimiento de que se trate, para conocer los hechos y omisiones que se hayan detectado, indicando el lugar, fecha y hora correspondientes, con el propósito de que los contribuyentes puedan corregir su situación fiscal.
 
-*ADICIONADO, P.O. 26 DE DICIEMBRE DE 2024*
-
 Transcurrido el plazo a que se refiere el párrafo anterior, la autoridad emitirá la última acta parcial o el oficio de observaciones, señalando en estas actuaciones, la asistencia o inasistencia de las personas interesadas para ejercer su derecho a conocer el estado del procedimiento a que están siendo sujetas; previamente a ello, deberá levantarse un acta circunstanciada en la que se haga constar esta situación.
 
-###### Artículo 62.
+*Nota: Se reformó la fracción VII del párrafo primero mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. No. 0344*
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2024*
+Segunda Sección de fecha 22 de diciembre de 2016.
+
+*Nota: Se reformó mediante decreto No.279 de la LXII Legislatura, publicado en el P.O. del Estado No. 0706 Segunda Sección de fecha 15 de junio de 2018.*
+
+*Nota: Se derogó la fracción VII mediante decreto No.73 de la LXIII Legislatura, publicado en el P.O. del Estado No. 0990 Segunda Sección de fecha 6 de agosto de 2019.*
+
+*Nota: Se repone con nuevo texto la fracción VII mediante decreto No. 328 de la LXIV Legislatura, publicado en el P.O. No. 2079*
+
+Segunda Sección de fecha 29 de diciembre de 2023.
+
+*Nota: Se adicionó el párrafo cuarto mediante decreto No. 29 de la LXV Legislatura publicado en el P.O. No. 2320 Cuarta Sección de fecha 26 de diciembre de 2024.*
+
+###### Artículo 62.
 
 En la comprobación del cumplimiento de las obligaciones fiscales de las y los contribuyentes se presumirá, salvo prueba en contrario:
 
@@ -1242,9 +1228,11 @@ b) El volumen de material que fue utilizado para elaborar productos que obren en
 
 c) El volumen de material enajenado en el periodo sujeto a revisión, incluyendo el utilizado para la elaboración de productos conforme a lo dispuesto en el inciso anterior.
 
-###### Artículo 63.
+*Nota: Se reformó la fracción IV mediante decreto No. 32 de la LXI Legislatura, publicado en el P.O. No.5149 de fecha 27 de diciembre de 2012.*
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2024*
+*Nota: Se reformó mediante decreto No. 29 de la LXV Legislatura publicado en el P.O. No. 2320 Cuarta Sección de fecha 26 de diciembre de 2024.*
+
+###### Artículo 63.
 
 Las autoridades fiscales podrán determinar presuntivamente la base gravable de las contribuciones a cargo de las y los contribuyentes, para efectos de establecer en cantidad líquida las cantidades que, teniendo derecho a percibir el fisco estatal, se consideren omitidas, en los siguientes casos:
 
@@ -1262,9 +1250,11 @@ VI. Omitan registrar o alteren el registro del material extraído, en el libro d
 
 La determinación presuntiva realizada por la autoridad fiscal de conformidad con las fracciones anteriores, procederá independientemente de las sanciones a que haya lugar.
 
-###### Artículo 63 bis.
+*Nota: Se reformó mediante decreto No.279 de la LXII Legislatura, publicado en el P.O. del Estado No. 0706 Segunda Sección de fecha 15 de junio de 2018.*
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2024*
+*Nota: Se reformó mediante decreto No. 29 de la LXV Legislatura publicado en el P.O. No. 2320 Cuarta Sección de fecha 26 de diciembre de 2024.*
+
+###### Artículo 63 bis.
 
 Para los efectos de la determinación presuntiva de la base gravable para el pago de las contribuciones a cargo de las y los contribuyentes, las autoridades fiscales podrán basarse en los elementos siguientes:
 
@@ -1280,9 +1270,19 @@ V. Los medios indirectos de investigación económica o de cualquier otra clase;
 
 VI. Tratándose del Impuesto sobre la Extracción de Materiales del Suelo y Subsuelo, el volumen de material extraído y localizado en las instalaciones de la o del contribuyente, que constituyan depósitos de igual naturaleza a los componentes de los terrenos, incluso el utilizado para la elaboración de productos que obren en su poder.
 
-###### Artículo 63 ter.
+*Nota: Se adicionó mediante decreto No. 32 de la LXI Legislatura, publicado en el P.O. No.5149 de fecha 27 de diciembre de 2012.*
 
-*ADICIONADO, P.O. 15 DE JUNIO DE 2018*
+*Nota: Se reformó el inciso g) del párrafo segundo mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. No. 0344*
+
+Segunda Sección de fecha 22 de diciembre de 2016.
+
+*Nota: Se reformó mediante decreto No.279 de la LXII Legislatura, publicado en el P.O. del Estado No. 0706 Segunda Sección de fecha 15 de junio de 2018.*
+
+*Nota: Se reformó mediante decreto No.73 de la LXIII Legislatura, publicado en el P.O. del Estado No. 0990 Segunda Sección de fecha 6 de agosto de 2019.*
+
+*Nota: Se reformó mediante decreto No. 29 de la LXV Legislatura publicado en el P.O. No. 2320 Cuarta Sección de fecha 26 de diciembre de 2024.*
+
+###### Artículo 63 ter.
 
 Siempre que los contribuyentes se coloquen en alguna de las causales de determinación presuntiva previstas en el artículo 63 de este Código, y no puedan comprobar sus ingresos o erogaciones, afectos a contribuciones estatales correspondientes al periodo objeto de revisión, se presumirá que dichos ingresos o erogaciones afectos a contribuciones estatales, son iguales a los declarados en cualquier declaración presentada para impuestos estatales o al resultado de alguna de las operaciones siguientes:
 
@@ -1292,9 +1292,9 @@ b. Si la contabilidad y documentación del contribuyente o información de terce
 
 Al valor de los ingresos o erogaciones estimados presuntivamente por alguno de los procedimientos anteriores se les aplicará la tasa o tarifa que corresponda, para el pago de las contribuciones a que estuvieren afectos.
 
-###### Artículo 63 quáter.
+*Nota: Se adicionó mediante decreto No. 279 de la LXII Legislatura publicado en el P.O. No. 0706 Segunda Sección de fecha 15 de junio de 2018.*
 
-*ADICIONADO, P.O. 15 DE JUNIO DE 2018*
+###### Artículo 63 quáter.
 
 Para la comprobación de las contraprestaciones e ingresos, así como de las erogaciones o pagos que se realicen por concepto de remuneraciones al servicio personal subordinado, por los cuales se deban de pagar contribuciones estatales, las autoridades fiscales presumirán, salvo prueba en contrario:
 
@@ -1311,6 +1311,8 @@ IV. Que son ingresos por los que se deben pagar contribuciones estatales, los de
 V. Que los cheques librados contra las cuentas del contribuyente a proveedores o prestadores de servicios del mismo, que no correspondan a operaciones registradas en su contabilidad, son pagos por contraprestaciones en virtud de las cuales el contribuyente obtuvo ingresos por los cuales debe pagar contribuciones estatales; y
 
 VI. Que los hechos que conozcan las autoridades fiscales con motivo del ejercicio de sus facultades de comprobación previstas en este Código, así como la información de los registros que obren en las bases de datos institucionales a las que tenga acceso o en su poder la autoridad fiscal, o bien, que consten en los expedientes o documentos que lleven o tengan en su poder, además de aquellos proporcionados por otras autoridades del nivel federal, estatal o municipal, corresponden a operaciones realizadas por el contribuyente.
+
+*Nota: Se adicionó mediante decreto No. 279 de la LXII Legislatura publicado en el P.O. No. 0706 Segunda Sección de fecha 15 de junio de 2018.*
 
 ###### Artículo 64.
 
@@ -1368,8 +1370,6 @@ Lo dispuesto en el párrafo anterior no es aplicable cuando los visitadores obte
 
 ###### Artículo 67.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2025*
-
 La visita en el domicilio fiscal se desarrollará conforme a las siguientes reglas:
 
 I. Se levantará acta en la que se hará constar en forma circunstanciada los hechos u omisiones que se hubieren conocido por los visitadores. Los hechos u omisiones consignados por los visitadores en las actas hacen prueba de la existencia de tales hechos o de las omisiones encontradas, para efectos de cualquiera de las contribuciones a cargo del visitado en el periodo revisado;
@@ -1404,6 +1404,8 @@ VIII. Cuando de la revisión de las actas de visita domiciliaria y demás docume
 
 Concluida la visita en el domicilio fiscal, para iniciar otra a la misma persona, se requerirá nueva orden. En el caso de que las facultades de comprobación se refieran a las mismas contribuciones, aprovechamientos y períodos, sólo se podrá efectuar la nueva revisión cuando se comprueben hechos diferentes a los ya revisados. La comprobación de hechos diferentes deberá estar sustentada en información, datos o documentos de terceros, en la revisión de conceptos específicos que no se hayan revisado con anterioridad, en los datos aportados por los particulares en las declaraciones complementarias que se presenten en la documentación aportada por los contribuyentes en los medios de defensa que promuevan y que no hubiera sido exhibida ante las autoridades fiscales durante el ejercicio de las facultades de comprobación previstas en las disposiciones fiscales; a menos que en este último supuesto la autoridad no haya objetado de falso el documento en el medio de defensa correspondiente pudiendo haberlo hecho o bien, habiéndolo objetado, el incidente respectivo haya sido declarado improcedente.
 
+*Nota: Se reformó mediante decreto No. 186 de la LXV Legislatura, publicado en el P.O. No. 2565 Tercera Sección de fecha 29 de diciembre de 2025.*
+
 ###### Artículo 68.
 
 Las autoridades fiscales deberán concluir la visita que se desarrolle en el domicilio fiscal o la revisión de la contabilidad de los contribuyentes que se efectúe en las oficinas de las propias autoridades, dentro de un plazo máximo de doce meses contados a partir de que al contribuyente se le notifique el inicio del ejercicio de las facultades de comprobación.
@@ -1424,11 +1426,13 @@ VI. Tratándose de la fracción VII del artículo anterior, el plazo se suspende
 
 Dicha suspensión no podrá exceder de un plazo de dos meses contados a partir de que la autoridad notifique al contribuyente la reposición del procedimiento; y
 
-*REFORMADA, P.O. 22 DE DICIEMBRE DE 2016*
-
 VII. Cuando la autoridad se vea impedida para continuar el ejercicio de sus facultades de comprobación por caso fortuito o fuerza mayor, hasta que la causa desaparezca, lo cual se deberá publicar en el Periódico Oficial del Estado y en la página de Internet del Servicio de Administración Fiscal del Estado de Campeche que destine para ello mediante reglas de carácter general.
 
 Cuando las autoridades no levanten el acta final de visita o no notifiquen el oficio de observaciones, o en su caso, el de conclusión de la revisión dentro del plazo mencionado, ésta se entenderá concluida en esa fecha, quedando sin efectos la orden y las actuaciones que de ella se derivaron durante dicha visita o revisión.
+
+*Nota: Se reformó la fracción VII del segundo párrafo mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. No. 0344*
+
+Segunda Sección de fecha 22 de diciembre de 2016.
 
 ###### Artículo 69.
 
@@ -1440,11 +1444,11 @@ Si durante el plazo para emitir la resolución de que se trate, los contribuyent
 
 Cuando las autoridades no emitan la resolución correspondiente dentro del plazo mencionado, quedará sin efectos la orden y las actuaciones que se derivaron durante la visita o revisión de que se trate.
 
-*REFORMADO, P.O. 15 DE JUNIO DE 2018*
-
 En dicha resolución, deberán señalarse los medios de defensa procedentes y el plazo para su interposición, así como la autoridad o tribunal competente ante el que deban de formularse. Cuando en la resolución se omita el señalamiento de referencia el contribuyente contará con el doble del plazo que establecen las disposiciones legales para interponer el recurso administrativo o el juicio contencioso administrativo.
 
-Siempre se podrá volver a determinar contribuciones o aprovechamientos omitidos correspondientes al mismo ejercicio, cuando se comprueben hechos diferentes. La comprobación de hechos diferentes deberá estar sustentada en información, datos o documentos de terceros, en la revisión de conceptos específicos que no se hayan revisado con anterioridad, en los datos aportados por los particulares en las declaraciones complementarias que se presenten o en la documentación aportada por los contribuyentes en los medios de defensa que promuevan y que no hubiera sido exhibida antes (sic) las autoridades fiscales durante el ejercicio de las facultades de comprobación previstas en las disposiciones fiscales, de conformidad con lo previsto por el último párrafo del artículo 67 de este Código.
+Siempre se podrá volver a determinar contribuciones o aprovechamientos omitidos correspondientes al mismo ejercicio, cuando se comprueben hechos diferentes. La comprobación de hechos diferentes deberá estar sustentada en información, datos o documentos de terceros, en la revisión de conceptos específicos que no se hayan revisado con anterioridad, en los datos aportados por los particulares en las declaraciones complementarias que se presenten o en la documentación aportada por los contribuyentes en los medios de defensa que promuevan y que no hubiera sido exhibida antes las autoridades fiscales durante el ejercicio de las facultades de comprobación previstas en las disposiciones fiscales, de conformidad con lo previsto por el último párrafo del artículo 67 de este Código.
+
+*Nota: Se reformó el párrafo quinto mediante decreto No.279 de la LXII Legislatura, publicado en el P.O. del Estado No. 0706 Segunda Sección de fecha 15 de junio de 2018.*
 
 ###### Artículo 70.
 
@@ -1496,8 +1500,6 @@ La resolución a que se refiere el párrafo anterior deberá emitirse en un plaz
 
 ###### Artículo 72-A.
 
-*ADICIONADO, P.O. 29 DE DICIEMBRE DE 2023*
-
 Se presumirán ciertos, salvo prueba en contrario, los hechos afirmados en los dictámenes formulados por las o los contadores públicos que tengan repercusiones para contribuciones estatales, siempre que reúnan los siguientes requisitos:
 
 I. Que la o el Contador Público que dictamine cuente con registro actualizado ante el Servicio de Administración Fiscal del Estado de Campeche para dictaminar contribuciones estatales;
@@ -1510,9 +1512,9 @@ El dictamen únicamente constituye una opinión técnica, emitida por la o el co
 
 En el caso de que en el dictamen se determinen diferencias de impuestos a pagar y estos no se enteren dentro de los diez días posteriores a la presentación del dictamen, se tendrá por no presentado.
 
-###### Artículo 72-B.
+*Nota: Se adicionó mediante decreto No. 328 de la LXIV Legislatura, publicado en el P.O. No. 2079 Segunda Sección de fecha 29 de diciembre de 2023.*
 
-*ADICIONADO, P.O. 29 DE DICIEMBRE DE 2023*
+###### Artículo 72-B.
 
 Las y los contadores públicos que tramiten y obtengan autorización para formular los dictámenes a que se refiere el artículo 51 de este Código, quedarán registrados ante el Servicio de Administración Fiscal del Estado de Campeche.
 
@@ -1522,15 +1524,11 @@ Para poder obtener autorización para formular los dictámenes y registrarse ant
 
 I. Presentar por escrito el trámite de registro ante el Servicio de Administración Fiscal del Estado de Campeche, cumpliendo con los requisitos establecidos en este código y en las reglas de carácter general que para los efectos emita dicha institución,
 
-*REFORMADA, P.O. 29 DE DICIEMBRE DE 2025*
-
 II. Presentar el título y cédula que le acredite como profesional en contaduría pública registrado ante la Secretaría de Educación Pública,
 
 III. Presentar la constancia con la que acredite ser miembro de un colegio profesional de contaduría pública reconocido por la misma Secretaría, cuando menos en los tres años previos a la presentación de la solicitud de registro correspondiente.
 
 Deberá mantenerse actualizado en los conocimientos profesionales y presentar, a más tardar, en el mes de junio de cada año, la constancia que acredite el cumplimiento de la norma de educación continua expedida por dicho colegio.
-
-*REFORMADA, P.O. 29 DE DICIEMBRE DE 2025*
 
 IV. Estar domiciliado o tener sucursales en donde preste los servicios profesionales en el territorio del Estado de Campeche.
 
@@ -1538,9 +1536,11 @@ Deberá presentar la información y documentación en relación con su domicilio
 
 V. Estar al corriente en el cumplimiento de sus obligaciones fiscales en los términos del artículo 32-D del Código Fiscal de la Federación, para lo cual deberán exhibir documento vigente expedido por el Servicio de Administración Tributaria, en el que se emita la opinión del cumplimiento de obligaciones fiscales.
 
-###### Artículo 72-C.
+*Nota: Se adicionó mediante decreto No. 328 de la LXIV Legislatura, publicado en el P.O. No. 2079 Segunda Sección de fecha 29 de diciembre de 2023.*
 
-*ADICIONADO, P.O. 29 DE DICIEMBRE DE 2023*
+*Nota: Se reformaron las fracciones II y IV mediante decreto No. 186 de la LXV Legislatura, publicado en el P.O. No. 2565 Tercera Sección de fecha 29 de diciembre de 2025.*
+
+###### Artículo 72-C.
 
 Cuando las autoridades fiscales, en el ejercicio de sus facultades de comprobación, revisen el dictamen y demás información a que se refiere este artículo y demás que señalen las reglas de carácter general que expida el Servicio de Administración Fiscal del Estado de Campeche, estarán a lo siguiente:
 
@@ -1551,8 +1551,6 @@ a) La exhibición de los papeles de trabajo elaborados con motivo de la auditor�
 b) La información que se considere pertinente para cerciorarse del cumplimiento de las obligaciones fiscales del contribuyente.
 
 La revisión a que se refiere esta fracción se llevará a cabo con la o el contador público que haya formulado el dictamen. Esta revisión no deberá exceder de un plazo de seis meses contados a partir de que se notifique a la o el contador público la solicitud de información.
-
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2024*
 
 Cuando la autoridad, dentro del plazo mencionado, no requiera directamente al contribuyente la información a que se refiere el inciso b) de esta fracción o no ejerza directamente con la o el contribuyente las facultades a que se refiere la fracción II del presente artículo, no podrá volver a revisar el mismo dictamen, salvo cuando se revisen hechos diferentes de los ya revisados.
 
@@ -1566,15 +1564,21 @@ La visita domiciliaria o el requerimiento de información que se realice a un co
 
 El plazo a que se refiere el segundo párrafo de la fracción I de este artículo es independiente del que se establece en el artículo 68 de este Código.
 
-###### Artículo 72-D.
+*Nota: Se adicionó mediante decreto No. 328 de la LXIV Legislatura, publicado en el P.O. No. 2079 Segunda Sección de fecha 29 de diciembre de 2023.*
 
-*ADICIONADO, P.O. 29 DE DICIEMBRE DE 2023*
+*Nota: Se reformó el párrafo tercero de la fracción I mediante decreto No. 29 de la LXV Legislatura publicado en el P.O. No. 2320*
+
+Cuarta Sección de fecha 26 de diciembre de 2024.
+
+###### Artículo 72-D.
 
 Cuando las autoridades fiscales revisen el dictamen y demás información a que se refiere el artículo 72-C de este Código, y soliciten a la o el contador público registrado que lo hubiera formulado, información o documentación, ésta se deberá presentar en los siguientes plazos:
 
 I. Seis días, tratándose de papeles de trabajo elaborados con motivo del dictamen realizado. Cuando la o el contador público registrado tenga su domicilio fuera del territorio del estado de Campeche, el plazo será de quince días; y
 
 II. Quince días, tratándose de otra documentación o información relacionada con el dictamen, que esté en poder del contribuyente.
+
+*Nota: Se adicionó mediante decreto No. 328 de la LXIV Legislatura, publicado en el P.O. No. 2079 Segunda Sección de fecha 29 de diciembre de 2023.*
 
 ###### Artículo 73.
 
@@ -1606,29 +1610,27 @@ El plazo señalado en este artículo no está sujeto a interrupción y sólo se 
 
 El plazo de caducidad que se suspende con motivo del ejercicio de las facultades de comprobación antes mencionadas, inicia con la notificación de su ejercicio y concluye cuando se notifique la resolución definitiva por parte de la autoridad fiscal.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
-
 En todo caso, el plazo de caducidad que se suspende con motivo del ejercicio de las facultades de comprobación, adicionado con el plazo por el que no se suspende dicha caducidad, no podrá exceder de diez años. Tratándose de visitas domiciliarias, de revisión de la contabilidad en las oficinas de las propias autoridades o de la revisión de dictámenes, el plazo de caducidad que se suspende con motivo del ejercicio de las facultades de comprobación, adicionado con el plazo por el que no se suspende dicha caducidad, no podrá exceder de seis años con seis meses, y en el caso de la revisión de dictámenes cuando se inicie con la o el contador público registrado y se continúe con el contribuyente, no podrá exceder de siete años.
 
 Las facultades de las autoridades fiscales para investigar hechos constitutivos de delitos en materia fiscal, no se extinguirán conforme a este artículo.
 
 La caducidad a que se refiere este artículo se podrá oponer como excepción en el recurso administrativo. Los particulares podrán solicitar a la autoridad la declaratoria de caducidad.
 
-### Título QUINTO · Infracciones y Sanciones
+*Nota: Se reformó el párrafo sexto mediante decreto No. 328 de la LXIV Legislatura, publicado en el P.O. No. 2079 Segunda Sección de fecha 29 de diciembre de 2023.*
 
-#### Capítulo I · De las Disposiciones Generales
+### TÍTULO QUINTO · INFRACCIONES Y SANCIONES
+
+#### CAPÍTULO I · DE LAS DISPOSICIONES GENERALES
 
 ###### Artículo 75.
 
-La imposición de las multas por infracciones a las disposiciones fiscales, se hará por las autoridades fiscales, sin perjuicio de que se exija el pago de las contribuciones respectivas y sus accesorios, así como de las penas que impongan las autoridades judiciales cuando se incurra en responsabilidad penal.
-
-Cuando las multas no se paguen en la fecha establecida en las disposiciones fiscales, el monto de las mismas se actualizará desde el mes en que debió hacerse el pago y hasta que el mismo se efectúe, en los términos del artículo 27 de este Código.
+La imposición de las multas por infracciones a las disposiciones fiscales, se hará por las autoridades fiscales, sin perjuicio de que se exija el pago de las contribuciones respectivas y sus accesorios, así como de las penas que impongan las autoridades judiciales cuando se incurra en responsabilidad penal. Cuando las multas no se paguen en la fecha establecida en las disposiciones fiscales, el monto de las mismas se actualizará desde el mes en que debió hacerse el pago y hasta que el mismo se efectúe, en los términos del artículo 27 de este Código.
 
 Para efectuar el pago de las cantidades que resulten en los términos de este artículo, las mismas se ajustarán de conformidad con el penúltimo párrafo del artículo 30 de este Código.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
-
 En el caso de las infracciones relacionadas con la obligación de presentar declaraciones para efecto del impuesto sobre nómina, cuando las contribuciones causadas u omitidas, adicionadas con sus demás accesorios no rebasen 7 veces el valor diario de la Unidad de Medida y Actualización, la multa será de 3 a 5 veces el valor diario de la Unidad de Medida y Actualización.
+
+*Nota: Se reformó el párrafo cuarto mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. No. 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
 
 ###### Artículo 76.
 
@@ -1654,19 +1656,17 @@ Se considera que el cumplimiento no es espontáneo en los siguientes casos:
 
 I. Cuando la omisión sea descubierta por las autoridades fiscales; y
 
-II. Cuando la omisión haya sido corregida por el contribuyente, después que las autoridades fiscales hubiesen notificado una orden de visita domiciliaria o haya mediado requerimiento o cualquier otra gestión notificada por las mismas, tendientes a la verificación del cumplimiento de la obligación fiscal de que se trate.
-
-*ADICIONADA, P.O. 29 DE DICIEMBRE DE 2023*
+II. Cuando la omisión haya sido corregida por el contribuyente, después que las autoridades fiscales hubiesen notificado una orden de visita domiciliaria o haya mediado requerimiento o cualquier otra gestión notificada por las mismas, tendientes a la verificación del cumplimiento de la obligación fiscal de que se trate;
 
 III. Que la omisión haya sido subsanada por el contribuyente con posterioridad a los diez días siguientes a la presentación del dictamen de dicho contribuyente formulado por la o el contador público ante el Servicio de Administración Fiscal del Estado de Campeche, respecto de aquellas contribuciones omitidas que hubieren sido observadas en el dictamen.
 
+*Nota: Se adicionó la fracción III al segundo párrafo mediante decreto No. 328 de la LXIV Legislatura, publicado en el P.O. No. 2079*
+
+Segunda Sección de fecha 29 de diciembre de 2023.
+
 ###### Artículo 79.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE DICIEMBRE DE 2016*
-
 El Servicio de Administración Fiscal del Estado de Campeche podrá condonar hasta el 100% las multas por infracción a las disposiciones fiscales, inclusive las determinadas por el propio contribuyente, para lo cual, mediante reglas de carácter general, se establecerán los requisitos y supuestos por los cuales procederá la condonación, así como la forma y plazos para el pago de la parte no condonada.
-
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
 
 La solicitud de condonación de multas en los términos de este artículo no constituirá instancia, y las resoluciones que dicte el Servicio de Administración Fiscal del Estado de Campeche al respecto no podrán ser impugnadas por el contribuyente.
 
@@ -1674,13 +1674,15 @@ La solicitud dará lugar a la suspensión del procedimiento administrativo de ej
 
 Sólo procederá la condonación de multas que hayan quedado firmes y siempre que un acto administrativo conexo no sea materia de impugnación.
 
-###### Artículo 80.
+*Nota: Se reformó el primer y segundo párrafo mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. No. 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
+###### Artículo 80.
 
 Las multas aplicables a las infracciones señaladas en este Código se determinarán, según corresponda, en porcentajes de las contribuciones omitidas o en montos determinables entre uno mínimo y otro máximo por su equivalencia al valor diario de la Unidad de Medida y Actualización, al momento de la comisión de la infracción.
 
 En caso de infracciones continuas o continuadas, la equivalencia será con el valor diario de la Unidad de Medida y Actualización al momento que la conducta sea descubierta por las autoridades fiscales o hayan cesado sus efectos.
+
+*Nota: Se reformó mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. No. 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
 
 ###### Artículo 81.
 
@@ -1697,8 +1699,6 @@ II. Las agravantes cometidas; y
 III. Cuando la infracción no haya tenido como consecuencia el incumplimiento del pago de créditos fiscales, se impondrá el mínimo de la sanción que corresponda, salvo en caso de reincidencia.
 
 ###### Artículo 83.
-
-*REFORMADO, P.O. 15 DE JUNIO DE 2018*
 
 Para los efectos del artículo anterior, se considerarán agravantes las siguientes:
 
@@ -1728,11 +1728,17 @@ IV. El que la comisión de la infracción sea en forma continua, entendiendo por
 
 V. Que se utilicen, sin derecho a ello, y obteniendo un beneficio documentos expedidos a nombre de un tercero al calcular las contribuciones estatales.
 
+*Nota: Se reformó la fracción II mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. No. 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
+
+*Nota: Se reformó mediante decreto No. 279 de la LXII Legislatura, publicado en el P.O. No. 0706 Segunda Sección de fecha 15 de junio de 2018.*
+
 ###### Artículo 84.
 
 Cuando la comisión de una o varias infracciones origine la omisión total o parcial en el pago de contribuciones y el contribuyente pague la omisión después de iniciado el ejercicio de las facultades de comprobación de la autoridad, se aplicarán las siguientes multas:
 
-I. El 20% de las contribuciones omitidas, cuando el infractor las pague junto con sus accesorios, hasta antes de que se le notifique el acta final de la visita domiciliaria o el oficio de observaciones a que se refiere la fracción VI del artículo 71 de este Código, según sea el caso;
+I. El 20% de las contribuciones omitidas, cuando el infractor las pague junto con sus accesorios, hasta antes de que se le notifique el acta final de la visita domiciliaria o el oficio de
+
+observaciones a que se refiere la fracción VI del artículo 71 de este Código, según sea el caso;
 
 II. El 30% de las contribuciones omitidas, cuando el infractor las pague junto con sus accesorios después de que se notifique el acta final de la visita domiciliaria o el oficio de observaciones, según sea el caso, pero antes de la notificación de la resolución que determine el monto de las contribuciones omitidas; y
 
@@ -1740,17 +1746,23 @@ III. Del 55% al 75% de las contribuciones omitidas, en los demás casos.
 
 Si las autoridades fiscales determinan contribuciones omitidas mayores que las consideradas por el contribuyente para calcular la multa en los términos de la fracción I de este artículo, aplicarán el porcentaje que corresponda en los términos de la fracción II sobre el remanente no pagado de las contribuciones.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
-
 El pago de las multas en los términos de la fracción I de este artículo se podrá efectuar en forma total o parcial por el infractor sin necesidad de que las autoridades dicten resolución al respecto, utilizando para ello las formas especiales que apruebe el Servicio de Administración Fiscal del Estado de Campeche.
-
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
 
 En el caso de que, al aplicar los porcentajes antes descritos, el resultado sea una cantidad menor a 2 veces el valor diario de la Unidad de Medida y Actualización, la sanción será la de 2 veces el valor diario de la Unidad de Medida y Actualización.
 
-*REFORMADO, P.O. 15 DE JUNIO DE 2018*
+Si dentro de los seis meses siguientes a la fecha en que se presentó la declaración por la cual se impuso la multa, el contribuyente presenta declaración complementaria de aquélla, declarando contribuciones
 
-Si dentro de los seis meses siguientes a la fecha en que se presentó la declaración por la cual se impuso la multa, el contribuyente presenta declaración complementaria de aquélla, declarando contribuciones adicionales, por dicha declaración también se aplicará la multa a que se refiere la fracción III de este artículo.
+*adicionales, por dicha declaración también se aplicará la multa a que se refiere la fracción III de este artículo.*
+
+*Nota: Se reformaron los párrafos tercero y cuarto mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. No. 0344*
+
+Segunda Sección de fecha 22 de diciembre de 2016
+
+*Nota: Se reformaron los párrafos tercero y cuarto mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. No. 0344*
+
+Segunda Sección de fecha 22 de diciembre de 2016.
+
+*Nota: Se reformó el último párrafo mediante decreto No. 279 de la LXII Legislatura, publicado en el P.O. No. 0706 Segunda Sección de fecha 15 de junio de 2018.*
 
 ###### Artículo 85.
 
@@ -1762,9 +1774,7 @@ De un 20% a un 30% del monto de las contribuciones omitidas o del beneficio inde
 
 De un 60% a un 90% del monto de las contribuciones omitidas o del beneficio indebido, cuando en la comisión de la infracción se dé alguna de las agravantes señaladas en las fracciones II y V del artículo 83 de este Código.
 
-De un 50% a un 75% del importe de las contribuciones retenidas o recaudadas y no enteradas, cuando se incurra en la agravante a que se refiere la fracción III del artículo 83 de este Código.
-
-Tratándose de los casos comprendidos en las fracciones I, II y III del artículo anterior, el aumento de multas, a que se refiere esta fracción, se determinará por la autoridad fiscal correspondiente, aun después de que el infractor hubiera pagado las multas en los términos del artículo precedente.
+De un 50% a un 75% del importe de las contribuciones retenidas o recaudadas y no enteradas, cuando se incurra en la agravante a que se refiere la fracción III del artículo 83 de este Código. Tratándose de los casos comprendidos en las fracciones I, II y III del artículo anterior, el aumento de multas, a que se refiere esta fracción, se determinará por la autoridad fiscal correspondiente, aun después de que el infractor hubiera pagado las multas en los términos del artículo precedente.
 
 II. Se disminuirán:
 
@@ -1794,9 +1804,7 @@ V. No estar sujeto al ejercicio de una o varias acciones penales por delitos fis
 
 VI. No haber solicitado en los últimos tres años el pago a plazos de contribuciones retenidas, recaudadas o trasladadas.
 
-Las autoridades fiscales para verificar lo anterior, podrán requerir al infractor en un plazo no mayor de veinte días posteriores a la fecha en que hubiera presentado la solicitud a que se refiere este artículo, los datos, informes o documentos que considere necesarios.
-
-Para tal efecto, se requerirá al infractor a fin de que en un plazo máximo de quince días cumpla con lo solicitado por las autoridades fiscales, apercibido que de no hacerlo dentro de dicho plazo, no será procedente la reducción a que se refiere este artículo. No se considerará que las autoridades fiscales inicien el ejercicio de sus facultades de comprobación, cuando soliciten los datos, informes y documentos a que se refiere este párrafo, pudiendo ejercerlas en cualquier momento.
+Las autoridades fiscales para verificar lo anterior, podrán requerir al infractor en un plazo no mayor de veinte días posteriores a la fecha en que hubiera presentado la solicitud a que se refiere este artículo, los datos, informes o documentos que considere necesarios. Para tal efecto, se requerirá al infractor a fin de que en un plazo máximo de quince días cumpla con lo solicitado por las autoridades fiscales, apercibido que de no hacerlo dentro de dicho plazo, no será procedente la reducción a que se refiere este artículo. No se considerará que las autoridades fiscales inicien el ejercicio de sus facultades de comprobación, cuando soliciten los datos, informes y documentos a que se refiere este párrafo, pudiendo ejercerlas en cualquier momento.
 
 Las autoridades fiscales, una vez que se cercioren que el infractor cumple con los requisitos a que se refiere este artículo, reducirán el monto de las multas por infracción a las disposiciones fiscales en 100% y aplicarán la tasa de recargos por prórroga determinada conforme a la Ley de Ingresos de la Federación por el plazo que corresponda.
 
@@ -1808,11 +1816,9 @@ Lo previsto en este artículo no constituye instancia y las resoluciones que se 
 
 ###### Artículo 88.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE DICIEMBRE DE 2016*
-
 Los servidores públicos que, en ejercicio de sus funciones, conozcan de hechos u omisiones que entrañen o puedan entrañar infracción a las disposiciones fiscales, lo deberán comunicar al Servicio de Administración Fiscal del Estado de Campeche para no incurrir en responsabilidad, dentro de los quince días siguientes a la fecha en que tengan conocimiento de tales hechos u omisiones.
 
-Tratándose de funcionarios y empleado fiscales, la comunicación a que se refiere el párrafo anterior la harán en los plazos y forma establecidos en los procedimientos a que están sujetas sus actuaciones.
+Tratándose de funcionarios y empleados fiscales, la comunicación a que se refiere el párrafo anterior la harán en los plazos y forma establecidos en los procedimientos a que están sujetas sus actuaciones.
 
 Se libera de la obligación establecida en este artículo a los siguientes funcionarios y empleados públicos:
 
@@ -1820,11 +1826,13 @@ I. Aquéllos que de conformidad con otras leyes tengan la obligación de guardar
 
 II. Los que participen en las tareas de asistencia al contribuyente previstas por las disposiciones fiscales.
 
-#### Capítulo II · De las Infracciones y Sanciones Relacionadas con el Registro Estatal de Contribuyentes
+*Nota: Se reformaron los párrafos primero y segundo mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. No. 0344*
+
+Segunda Sección de fecha 22 de diciembre de 2016.
+
+#### CAPÍTULO II · DE LAS INFRACCIONES Y SANCIONES RELACIONADAS CON EL REGISTRO ESTATAL DE CONTRIBUYENTES
 
 ###### Artículo 89.
-
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
 
 Son infracciones relacionadas con el Registro Estatal de Contribuyentes las que a continuación se indican, y les corresponderá la sanción que en cada caso se señala:
 
@@ -1840,15 +1848,15 @@ V. No citar la clave del registro o utilizar alguna no asignada por la autoridad
 
 VI. Señalar como domicilio fiscal para efectos del Registro Estatal de Contribuyentes, un lugar distinto del que corresponda conforme a este Código: multa de 25 hasta 250 veces el valor diario de la Unidad de Medida y Actualización;
 
-VII. No comparecer ante las autoridades fiscales o hacerlo fuera del plazo, a presentar, comprobar o aclarar los avisos, declaraciones, manifestaciones, solicitudes, datos, informes, libros o documentos que le hayan solicitado las autoridades fiscales: multa de 25 hasta 250 (sic) el valor diario de la Unidad de Medida y Actualización; y
+VII. No comparecer ante las autoridades fiscales o hacerlo fuera del plazo, a presentar, comprobar o aclarar los avisos, declaraciones, manifestaciones, solicitudes, datos, informes, libros o documentos que le hayan solicitado las autoridades fiscales: multa de 25 hasta 250 el valor diario de la Unidad de Medida y Actualización; y
 
-VIII. Destruir o remover sin estar facultado los sellos oficiales: multa de 25 hasta 250 (sic) el valor diario de la Unidad de Medida y Actualización.
+VIII. Destruir o remover sin estar facultado los sellos oficiales: multa de 25 hasta 250 el valor diario de la Unidad de Medida y Actualización.
 
-#### Capítulo III · De las Infracciones y Sanciones Relacionadas con la Obligación de Presentar Declaraciones, Solicitudes, Avisos, Informaciones o Expedir Constancias
+*Nota: Se reformó mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. No. 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
+
+#### CAPÍTULO III · DE LAS INFRACCIONES Y SANCIONES RELACIONADAS CON LA OBLIGACIÓN DE PRESENTAR DECLARACIONES, SOLICITUDES, AVISOS, INFORMACIONES O EXPEDIR CONSTANCIAS
 
 ###### Artículo 90.
-
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
 
 Son infracciones relacionadas con la presentación de declaraciones, solicitudes, avisos, informaciones o expedir constancias, las que a continuación se indican y les corresponderá la sanción que en cada caso se señala:
 
@@ -1862,7 +1870,7 @@ IV. Usar más de un número de clave del Registro Estatal de Contribuyentes para
 
 V. Presentar solicitudes de devolución o compensación con documentación falsa: multa de 25 hasta 250 veces el valor diario de la Unidad de Medida y Actualización;
 
-VI. (DEROGADA, P.O. 15 DE JUNIO DE 2018)
+VI. (Se deroga);
 
 VII. Omitir la presentación de anexos en las declaraciones y avisos fiscales: multa de 25 hasta 250 veces el valor diario de la Unidad de Medida y Actualización;
 
@@ -1870,83 +1878,81 @@ VIII. Declarar falsamente la información que se refiere en el artículo 116 de 
 
 IX. Declarar falsamente la información a que se refiere en el artículo 142 párrafo último de este Código: multa de 25 hasta 250 veces el valor diario de la Unidad de Medida y Actualización.
 
-###### Artículo 90-A.
+*Nota: Se reformó mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. No. 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
 
-*ADICIONADO, P.O. 29 DE DICIEMBRE DE 2023*
+*Nota: Se derogó la fracción VI mediante decreto No. 279 de la LXII Legislatura, publicado en el P.O. No. 0706 Segunda Sección de fecha 15 de junio de 2018.*
+
+###### Artículo 90-A.
 
 Cuando la o el contador público registrado que emita el dictamen de que se trate, no dé cumplimiento a las disposiciones referidas en el artículo 51-B de este código, la autoridad fiscal, previa audiencia, exhortará o amonestará a la o el contador público registrado, y en caso de que se acumulen dos amonestaciones, se suspenderá hasta por dos años los efectos de su registro.
 
 Si posterior a la suspensión anterior hubiera reincidencia o la o el contador hubiere participado en la comisión de un delito de carácter fiscal estatal, o no exhiba a requerimiento de autoridad los papeles de trabajo que elaboró con motivo de la auditoría practicada al contribuyente para efectos fiscales estatales, se procederá a la cancelación definitiva de dicho registro, quedando impedido para emitir dictámenes por cuenta propia o a través de terceros. En estos casos se dará inmediatamente aviso por escrito al colegio profesional y, en su caso, a la federación de colegios profesionales a que pertenezca la o el contador público en cuestión.
 
-###### Artículo 90-B.
+*Nota: Se adicionó mediante decreto No. 328 de la LXIV Legislatura, publicado en el P.O. No. 2079 Segunda Sección de fecha 29 de diciembre de 2023.*
 
-*ADICIONADO, P.O. 29 DE DICIEMBRE DE 2023*
+###### Artículo 90-B.
 
 Son infracciones relacionadas con la emisión de dictámenes, relativas al cumplimiento de las disposiciones fiscales estatales, que la o el contador público registrado que dictamina no observe la omisión del pago de contribuciones a que se encuentra obligado el contribuyente en términos de la ley de Hacienda del Estado de Campeche y siempre que la omisión de contribuciones sea determinada por las autoridades fiscales en ejercicio de sus facultades de comprobación mediante resolución que haya quedado firme.
 
 No se incurrirá en la infracción a que se refiere el párrafo anterior, cuando la omisión determinada no supere el 20% de las contribuciones estatales del contribuyente.
 
-###### Artículo 90-C.
+*Nota: Se adicionó mediante decreto No. 328 de la LXIV Legislatura, publicado en el P.O. No. 2079 Segunda Sección de fecha 29 de diciembre de 2023.*
 
-*ADICIONADO, P.O. 29 DE DICIEMBRE DE 2023*
+###### Artículo 90-C.
 
 A la o el contador público que cometa las infracciones a que se refiere el artículo 90-B de este Código se le aplicará una multa del 10% al 20% de las contribuciones omitidas a que se refiere el citado precepto, sin que dicha multa exceda del doble de los honorarios cobrados por la elaboración del dictamen.
 
-#### Capítulo IV · De las Infracciones y Sanciones Relacionadas con la Obligación del Pago de las Contribuciones
+*Nota: Se adicionó mediante decreto No. 328 de la LXIV Legislatura, publicado en el P.O. No. 2079 Segunda Sección de fecha 29 de diciembre de 2023.*
+
+#### CAPÍTULO IV · DE LAS INFRACCIONES Y SANCIONES RELACIONADAS CON LA OBLIGACIÓN DEL PAGO DE LAS CONTRIBUCIONES
 
 ###### Artículo 91.
-
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
 
 Son infracciones relacionadas con la obligación del pago de las contribuciones las que a continuación se indican, y les corresponderá la sanción que en cada caso se señala:
 
 I. No pagar en forma total o parcial las contribuciones en los plazos señalados por las leyes fiscales: multa de 25 hasta 250 veces el valor diario de la Unidad de Medida y Actualización;
 
-*REFORMADA, P.O. 15 DE JUNIO DE 2018*
-
 II. No efectuar en los términos de las disposiciones fiscales los pagos mensuales de una contribución: multa de 25 hasta 250 veces el valor diario de la Unidad de Medida y Actualización; y
 
 III. Incumplir el pago de las obligaciones fiscales, como consecuencia de inexactitudes, simulaciones, falsificaciones y otras maniobras o beneficiarse de un estímulo fiscal, sin tener derecho a ello: multa de 150 hasta 500 veces el valor diario de la Unidad de Medida y Actualización.
 
-#### Capítulo V · De las Infracciones y Sanciones Relacionadas con la Obligación de Llevar Contabilidad
+*Nota: Se reformó mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. No. 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
+
+*Nota: Se reformó la fracción II mediante decreto No. 279 de la LXII Legislatura, publicado en el P.O. No. 0706 Segunda Sección de fecha 15 de junio de 2018.*
+
+#### CAPÍTULO V · DE LAS INFRACCIONES Y SANCIONES RELACIONADAS CON LA OBLIGACIÓN DE LLEVAR CONTABILIDAD
 
 ###### Artículo 92.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE AGOSTO DE 2019*
-
 Son infracciones relacionadas con la obligación de llevar la contabilidad, las que a continuación se indican, y les corresponderá la sanción que en cada caso se señala:
-
-*REFORMADA, P.O. 15 DE JUNIO DE 2018*
 
 I. No llevar contabilidad en los términos que requieran las disposiciones fiscales, llevarla en forma distinta o en lugar distinto al señalado en dichas disposiciones: multa de 25 hasta 250 veces el valor diario de la Unidad de Medida y Actualización;
 
-*REFORMADA, P.O. 15 DE JUNIO DE 2018*
-
 II. No llevar algún libro a que obliguen las disposiciones fiscales estatales; no hacer los asientos correspondientes a las operaciones efectuadas o hacerlos incompletos, inexactos o fuera de los plazos respectivos: multa de 25 hasta 250 veces el valor diario de la Unidad de Medida y Actualización;
-
-*REFORMADA, P.O. 15 DE JUNIO DE 2018*
 
 III. Destruir, inutilizar o no conservar la contabilidad, por el plazo que establezcan las disposiciones fiscales: multa de 50 hasta 500 veces el valor diario de la Unidad de Medida y Actualización;
 
-*REFORMADA, P.O. 15 DE JUNIO DE 2018*
-
 IV. No realizar los registros correspondientes a las operaciones efectuadas, hacerlos incompletos, inexactos o fuera de los plazos respectivos: multa de 25 hasta 250 veces el valor diario de la Unidad de Medida y Actualización; y
 
-*REFORMADA, P.O. 15 DE JUNIO DE 2018*
-
-V. No expedir los comprobantes cuando las disposiciones fiscales lo establezcan: multa de 25 hasta 250 veces el valor diario de la Unidad de Medida y Actualización.
-
-*REFORMADA, P.O. 29 DE DICIEMBRE DE 2025*
+V. No expedir los comprobantes cuando las disposiciones fiscales lo establezcan: multa de 25 hasta 250 veces el valor diario de la Unidad de Medida y Actualización; y
 
 VI. No dictaminar el correcto cumplimiento de las disposiciones fiscales del Impuesto Sobre Nóminas cuando, de conformidad con lo previsto en el artículo 27 de la Ley de Hacienda del Estado de Campeche, esté obligado o hubiera optado por hacerlo. Así como en el caso de que no presente dicho dictamen dentro del término previsto por las leyes fiscales estatales. La multa para las conductas establecidas en esta fracción es de 25 hasta 250 veces el valor diario de la Unidad de Medida y Actualización.
 
-#### Capítulo VI · De las Infracciones y Sanciones Relacionadas con el Ejercicio de las Facultades de Comprobación
+*Nota: Se reformó mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. No. 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
+
+*Nota: Se reformó mediante decreto No. 279 de la LXII Legislatura, publicado en el P.O. No. 0706 Segunda Sección de fecha 15 de junio de 2018.*
+
+*Nota: Se reformó el párrafo primero mediante decreto No. 73 de la LXIII Legislatura, publicado en el P.O. No. 0990 Segunda Sección de fecha 6 de agosto de 2019.*
+
+*Nota: Se adicionó la fracción VI mediante decreto No. 328 de la LXIV Legislatura, publicado en el P.O. No. 2079 Segunda Sección de fecha 29 de diciembre de 2023.*
+
+*Nota: Se reformó la fracción VI mediante decreto No. 186 de la LXV Legislatura, publicado en el P.O. No. 2565 Tercera Sección de fecha 29 de diciembre de 2025.*
+
+#### CAPÍTULO VI · DE LAS INFRACCIONES Y SANCIONES RELACIONADAS CON EL EJERCICIO DE LAS FACULTADES DE COMPROBACIÓN
 
 ###### Artículo 93.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
-
-Son infracciones relacionadas con el ejercicio de la facultad de comprobación las que a continuación se indican, y les corresponderá la sanción que en cada caso se señala:
+Son infracciones relacionadas con el ejercicio de la facultad de comprobación, las que a continuación se indican, y les corresponderá la sanción que en cada caso se señala:
 
 I. Oponerse u obstaculizar la iniciación o desarrollo de las visitas domiciliarias para comprobar el cumplimiento de las obligaciones fiscales: multa de 50 hasta 500 veces el valor diario de la Unidad de Medida y Actualización;
 
@@ -1958,11 +1964,11 @@ IV. No conservar la contabilidad o parte de ella, así como la correspondencia q
 
 V. Declarar falsamente que cumplen los requisitos que se señalan en el artículo 87 de este Código: multa de 125 hasta 620 veces el valor diario de la Unidad de Medida y Actualización.
 
-#### Capítulo VII · De las Infracciones y Sanciones de las Responsabilidad que Recaen sobre Terceros
+*Nota: Se reformó mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. No. 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
+
+#### CAPÍTULO VII · DE LAS INFRACCIONES Y SANCIONES DE LAS RESPONSABILIDADES QUE RECAEN SOBRE TERCEROS
 
 ###### Artículo 94.
-
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
 
 Son infracciones cuya responsabilidad corresponde a terceros, las que a continuación se indican y a cada uno corresponderá la sanción que en cada caso se señala:
 
@@ -1980,15 +1986,15 @@ VI. Alterar o destruir sellos oficiales: multa de 50 hasta 500 veces el valor di
 
 VII. Oponerse u obstaculizar el inicio o desarrollo de las visitas domiciliarias: multa de 50 hasta 500 veces el valor diario de la Unidad de Medida y Actualización;
 
-VIII. Consentir o tolerar que se inscriban a su nombre en el Registro Estatal de Contribuyentes negociaciones ajenas; percibir a nombre propio ingresos gravables que correspondan a otra persona, cuando esto traiga como consecuencia la omisión de una obligación fiscal: multa de 125 hasta 620 veces el valor diario de la Unidad de Medida y Actualización;
+VIII. Consentir o tolerar que se inscriban a su nombre en el Registro Estatal de Contribuyentes negociaciones ajenas; percibir a nombre propio ingresos gravables que correspondan a otra persona, cuando esto traiga como consecuencia la omisión de una obligación fiscal: multa de 125 hasta 620 veces el valor diario de la Unidad de Medida y Actualización; y
 
 IX. Adquirir bienes en contravención de lo señalado en el artículo 186 de éste Código: multa de 125 hasta 620 veces el valor diario de la Unidad de Medida y Actualización; y
 
 X. Intervenir en cualquier forma en la alteración de documentos, inscripciones de cuentas, asientos o datos falsos en los libros o registros relativos a la contabilidad: multa de 25 hasta 250 veces el valor diario de la Unidad de Medida y Actualización.
 
-###### Artículo 95.
+*Nota: Se reformó mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. No. 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
+###### Artículo 95.
 
 Son infracciones cuya responsabilidad recae sobre los servidores públicos del Estado, así como sobre los encargados de servicio público y organismos oficiales, y a cada uno corresponde la sanción que en cada caso se señala:
 
@@ -2006,7 +2012,7 @@ VI. No ejecutar una orden de revisión del cumplimiento de las obligaciones fisc
 
 VII. Intervenir en la tramitación o resolución de algún asunto cuando tengan impedimento de acuerdo con las disposiciones fiscales: multa de 60 a 120 veces el valor diario de la Unidad de Medida y Actualización;
 
-VIII. Adquirir los bienes objeto de un remate fiscal por sí o por medio de interpósita persona: multa de 15 a 150 veces el salario valor diario de la Unidad de Medida y Actualización;
+VIII. Adquirir los bienes objeto de un remate fiscal por sí o por medio de interpósita persona: multa de 15 a 150 veces el valor diario de la Unidad de Medida y Actualización;
 
 IX. Faltar a la obligación de guardar secreto respecto de los asuntos que conozcan; revelar los datos declarados por los contribuyentes o aprovecharse de ellos: multa de 100 a 250 veces el valor diario de la Unidad de Medida y Actualización;
 
@@ -2018,7 +2024,9 @@ XII. Extender actas, expedir certificados, legalizar firmas, autorizar documento
 
 XIII. Infringir disposiciones fiscales en forma distinta de las previstas en las fracciones precedentes: multa de 40 a 90 veces el valor diario de la Unidad de Medida y Actualización.
 
-#### Capítulo VIII · De la Clausura
+*Nota: Se reformó mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. No. 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
+
+#### CAPÍTULO VIII · DE LA CLAUSURA
 
 ###### Artículo 96.
 
@@ -2028,8 +2036,6 @@ La clausura procederá:
 
 I. En el caso de que una persona física o moral o unidad económica, realice alguna actividad de cualquier índole sin las autorizaciones, licencias o permisos, que de conformidad con las leyes fiscales sean requisitos indispensables para su funcionamiento;
 
-*REFORMADA, P.O. 22 DE DICIEMBRE DE 2016*
-
 II. En los casos en que el interés del fisco del Estado, derivado de obligaciones a cargo de sujetos pasivos, pudiera quedar insoluto, porque el obligado pretenda trasladar, ocultar o enajenar a cualquier título los bienes de su propiedad o aquellos que constituyan garantía del interés fiscal, sin perjuicio de que en este caso el Servicio de Administración Fiscal del Estado de Campeche pueda embargar precautoriamente los bienes a que se refiere esta fracción en el mismo acto de la notificación; y
 
 III. Cuando el contribuyente omita el pago de sus contribuciones en tres ocasiones consecutivas.
@@ -2037,6 +2043,10 @@ III. Cuando el contribuyente omita el pago de sus contribuciones en tres ocasion
 Para efectuar las clausuras a que se refieren las fracciones I y III de este artículo, deberá requerirse previamente al contribuyente, concediéndosele un término de tres días, para que cumpla con las obligaciones fiscales que se le imputan, o bien, presente prueba suficiente, en la que demuestre que ha satisfecho los requisitos fiscales correspondientes.
 
 La clausura podrá ser temporal o definitiva y se efectuará independientemente de la aplicación de las sanciones que por las infracciones en que hayan incurrido les corresponda, o de la responsabilidad penal si la hubiere.
+
+*Nota: Se reformó la fracción II del segundo párrafo mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. No. 0344*
+
+Segunda Sección de fecha 22 de diciembre de 2016.
 
 ###### Artículo 97.
 
@@ -2052,13 +2062,13 @@ En el acto de clausura deberán observarse las mismas formalidades que establece
 
 ###### Artículo 98.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
-
 Una vez clausurado un local o establecimiento, el Servicio de Administración Fiscal del Estado de Campeche podrá levantar la clausura en los casos que correspondan, cuando hubiere cesado la causa por la que se ordenó y se hayan pagado las multas aplicadas y demás créditos fiscales o cuando exista resolución de autoridad judicial, laboral o administrativa competente.
 
-### Título SEXTO · Procedimientos Administrativos
+*Nota: Se reformó mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. No. 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
 
-#### Capítulo I · De las Disposiciones Generales
+### TÍTULO SEXTO · PROCEDIMIENTOS ADMINISTRATIVOS
+
+#### CAPÍTULO I · DE LAS DISPOSICIONES GENERALES
 
 ###### Artículo 99.
 
@@ -2072,15 +2082,17 @@ Quien promueva a nombre de otro deberá acreditar que la representación le fue 
 
 ###### Artículo 100.
 
-*REFORMADO, P.O. 15 DE JUNIO DE 2018*
-
 Toda promoción deberá presentarse acompañada de los anexos que se requieran, y contener los requisitos que prevé el artículo 16 de este Código.
+
+*Nota: Se reformó mediante decreto No. 279 de la LXII Legislatura, publicado en el P.O. No. 0706 Segunda Sección de fecha 15 de junio de 2018.*
 
 ###### Artículo 101.
 
-*REFORMADO, P.O. 15 DE JUNIO DE 2018*
-
 En toda promoción por escrito que se dirija a las autoridades fiscales del Estado, los promoventes evitarán hacer uso de palabras o frases que ofendan a las mismas o a los servidores públicos en el ejercicio de las facultades establecidas por la legislación fiscal.
+
+*Nota: Se reformó mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. No. 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
+
+*Nota: Se reformó mediante decreto No. 279 de la LXII Legislatura, publicado en el P.O. No. 0706 Segunda Sección de fecha 15 de junio de 2018.*
 
 ###### Artículo 102.
 
@@ -2092,21 +2104,17 @@ II. Señalar la autoridad que los emite, así como el lugar y fecha de emisión 
 
 III. Estar fundados y motivados y expresar la resolución, objeto o propósito de que se trate;
 
-*REFORMADA, P.O. 26 DE DICIEMBRE DE 2024*
-
 IV. Ostentar la firma autógrafa de la autoridad competente. En el caso de resoluciones administrativas y requerimientos para la presentación de declaraciones, manifestaciones y demás documentos a que obliguen las disposiciones fiscales, se podrá usar la firma electrónica avanzada de la o del funcionario competente, la que tendrá el mismo valor que la firma autógrafa; y
 
-V. En su caso, el nombre o nombres de las personas a las que vayan dirigidos.
-
-Cuando se ignore el nombre de la persona a la que van dirigidos, se señalarán los datos suficientes que permitan su identificación.
+V. En su caso, el nombre o nombres de las personas a las que vayan dirigidos. Cuando se ignore el nombre de la persona a la que van dirigidos, se señalarán los datos suficientes que permitan su identificación.
 
 Si se trata de resoluciones administrativas que determinen la responsabilidad solidaria se señalará, además, la causa legal de la responsabilidad.
 
-#### Capítulo II · De las Notificaciones
+*Nota: Se reformó la fracción IV mediante decreto No. 29 de la LXV Legislatura publicado en el P.O. No. 2320 Cuarta Sección de fecha 26 de diciembre de 2024*
+
+#### CAPÍTULO II · DE LAS NOTIFICACIONES
 
 ###### Artículo 103.
-
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2025*
 
 Las notificaciones de los actos administrativos se harán:
 
@@ -2128,9 +2136,11 @@ Las notificaciones que deban hacerse a las autoridades se harán siempre por ofi
 
 El Servicio de Administración Fiscal del Estado de Campeche podrá habilitar a terceros para que realicen las notificaciones previstas en la fracción I de este artículo, cumpliendo con las formalidades previstas en este Código y conforme a las reglas generales que para tal efecto establezca el Servicio de Administración Fiscal del Estado de Campeche.
 
-###### Artículo 104.
+*Nota: Se reformó mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. No. 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 15 DE JUNIO DE 2018*
+*Nota: Se reformó mediante decreto No. 186 de la LXV Legislatura, publicado en el P.O. No. 2565 Tercera Sección de fecha 29 de diciembre de 2025.*
+
+###### Artículo 104.
 
 Las notificaciones surtirán sus efectos para fines del cómputo de plazos, el día hábil siguiente a aquél en que fueron hechas y al practicarlas deberá proporcionarse al interesado copia del acto administrativo que se notifique. Cuando la notificación la hagan directamente las autoridades fiscales o por terceros habilitados, deberá señalarse la fecha y hora en que ésta se efectúe, recabando el nombre y la firma de la persona con quien se entienda la diligencia. Si ésta se niega a una u otra cosa, se hará constar en el acta de notificación.
 
@@ -2138,11 +2148,11 @@ La manifestación que haga el interesado o su representante legal de conocer el 
 
 Una vez realizada la notificación, se considera el destinatario de la misma para todos los efectos legales, como enterado del acto que se notifica.
 
+*Nota: Se reformó el párrafo primero mediante decreto No. 279 de la LXII Legislatura, publicado en el P.O. No. 0706 Segunda Sección de fecha 15 de junio de 2018.*
+
 ###### Artículo 105.
 
 Las notificaciones personales se podrán hacer en las oficinas de las autoridades fiscales, si las personas a quienes debe notificarse se presentan en las mismas.
-
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2025*
 
 Las notificaciones también se podrán efectuar en el domicilio fiscal de los contribuyentes, determinado de conformidad con el artículo 41 de este Código, o en el último domicilio que el interesado haya señalado para efectos del registro estatal de contribuyentes, salvo que hubiera designado otro para recibir notificaciones al iniciar alguna instancia o en el curso de un procedimiento administrativo, tratándose de las actuaciones relacionadas con el trámite o la resolución de los mismos.
 
@@ -2150,39 +2160,43 @@ Toda notificación personal, realizada con quien deba entenderse será legalment
 
 En los casos de sociedades en liquidación, cuando se hubieran nombrado varios liquidadores, las notificaciones o diligencias que deban efectuarse con las mismas podrán practicarse válidamente con cualquiera de ellos.
 
-###### Artículo 106.
+*Nota: Se reformó el párrafo segundo mediante decreto No. 186 de la LXV Legislatura, publicado en el P.O. No. 2565 Tercera Sección de fecha 29 de diciembre de 2025.*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 2025*
+###### Artículo 106.
 
 Cuando la notificación deba efectuarse personalmente y la o el notificador no encuentre a quien deba notificar o su representante legal, dejará citatorio con quien se encuentre en el domicilio, señalando el día y la hora en que se actúa, y que el objeto del mismo es para que el destinatario de la notificación espere en dicho lugar a una hora fija del día hábil que se señale en el mismo; en caso de que en el domicilio no se encuentre alguna persona con quien pueda llevarse a cabo la diligencia o quien se encuentre se niegue a recibir el citatorio, éste se fijará en el acceso principal de dicho lugar y, de ello, la o el notificador levantará una constancia.
 
-*REFORMADO, P.O. 16 DE DICIEMBRE DE 2021*
-
 El día y hora de la cita, la o el notificador deberá constituirse en el domicilio del interesado, y deberá requerir nuevamente la presencia del destinatario y notificarlo, pero si la persona citada o su representante legal no acudiera a la cita, se practicará la diligencia con quien se encuentre en el domicilio o, en su defecto, con una o un vecino.
-
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2025*
 
 En caso de que ésta o éste último se negase a recibir la notificación, ésta se hará por cualquiera de los otros medios previstos en el artículo 103 de este Código.
 
-*ADICIONADO, P.O. 16 DE DICIEMBRE DE 2022*
-
-Si las notificaciones se refieren a requerimientos para el cumplimiento de obligaciones no satisfechas dentro de los plazos legales, se causarán a cargo de quien incurrió en el incumplimiento (sic) los honorarios que establece este Código.
-
-*ADICIONADO, P.O. 16 DE DICIEMBRE DE 2022*
+Si las notificaciones se refieren a requerimientos para el cumplimiento de obligaciones no satisfechas dentro de los plazos legales, se causarán a cargo de quien incurrió en el incumplimiento los honorarios que establece este Código.
 
 Tratándose de los honorarios a que se refiere el párrafo que antecede, la autoridad fiscal los determinará conjuntamente con la notificación y se pagarán al cumplir con el requerimiento.
 
-###### Artículo 107.
+*Nota: Se reformó el segundo párrafo mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. No. 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
+*Nota: Se reformó mediante decreto No. 10 de la LXIV Legislatura, publicado en el P.O. No. 1581 Tercera Sección de fecha 16 de diciembre de 2021.*
+
+*Nota: Se adicionaron los párrafos cuarto y quinto mediante decreto 156 de la LXIV Legislatura, publicado en el P.O. del Estado No. 1827 Tercera Sección de fecha 16 de diciembre de 2022.*
+
+*Nota: Se reformaron los párrafos primero y tercero mediante decreto No. 186 de la LXV Legislatura, publicado en el P.O. No. 2565*
+
+Tercera Sección de fecha 29 de diciembre de 2025.
+
+###### Artículo 107.
 
 Cuando se deje sin efectos una notificación practicada ilegalmente se impondrá al notificador una multa de diez veces el valor diario de la Unidad de Medida y Actualización, sin perjuicio de las demás responsabilidades que en su caso resulten procedentes.
 
+*Nota: Se reformó mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. No. 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
+
 ###### Artículo 108.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2025*
-
 Las notificaciones por estrados se harán fijando durante diez días el documento que se pretenda notificar en un sitio abierto al público de las oficinas de la autoridad que efectúe la notificación o publicando el documento citado, durante el mismo plazo, en la página electrónica que al efecto establezcan las autoridades fiscales; dicho plazo se contará a partir del día siguiente a aquél en que el documento fue fijado o publicado según corresponda; la autoridad dejará constancia de ello en el expediente respectivo. En estos casos, se tendrá como fecha de notificación la del décimo primer día contado a partir del día siguiente a aquél en el que se hubiera fijado o publicado el documento.
+
+*Nota: Se reformó mediante decreto No. 10 de la LXIV Legislatura, publicado en el P.O. No. 1581 Tercera Sección de fecha 16 de diciembre de 2021.*
+
+*Nota: Se reformò mediante decreto No. 186 de la LXV Legislatura, publicado en el P.O. No. 2565 Tercera Sección de fecha 29 de diciembre de 2025.*
 
 ###### Artículo 109.
 
@@ -2198,11 +2212,9 @@ Las publicaciones a que se refiere este artículo contendrán un extracto de los
 
 Se tendrá como fecha de notificación la de la última publicación.
 
-#### Capítulo III · De la Garantía del Interés Fiscal
+#### CAPÍTULO III · DE LA GARANTÍA DEL INTERÉS FISCAL
 
 ###### Artículo 110.
-
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
 
 Los contribuyentes podrán garantizar el interés fiscal en alguna de las formas siguientes:
 
@@ -2213,8 +2225,6 @@ II. Prenda o hipoteca;
 III. Fianza otorgada por institución autorizada, la que no gozará de los beneficios de orden y excusión. Para los efectos fiscales, en el caso de que la póliza de fianza se exhiba en documento digital, deberá contener la firma electrónica avanzada o el sello digital de la afianzadora;
 
 IV. Obligación solidaria asumida por tercero que compruebe su idoneidad y solvencia;
-
-*REFORMADA, P.O. 16 DE DICIEMBRE DE 2021*
 
 V. Embargo en la vía administrativa de bienes muebles tangibles e inmuebles, excepto predios rústicos, así como negociaciones; y
 
@@ -2228,11 +2238,13 @@ En ningún caso las autoridades fiscales podrán dispensar el otorgamiento de la
 
 La garantía deberá constituirse dentro de los treinta días siguientes a aquél en que surta efectos la notificación efectuada por la autoridad fiscal correspondiente a la resolución sobre la cual se deba garantizar el interés fiscal conforme a lo establecido en el artículo 112 de este Código, salvo en los casos en que se indique un plazo diferente en otros preceptos de este Código.
 
+*Nota: Se reformó mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. No. 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
+
+*Nota: Se reformó la fracción V mediante decreto No. 10 de la LXIV Legislatura, publicado en el P.O. No. 1581 Tercera Sección de fecha 16 de diciembre de 2021.*
+
 ###### Artículo 111.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
-
-La garantía del interés fiscal relativa a los créditos fiscales a que se refieren los artículos 25 y 115 de este Código, se otorgará a favor del Estado de Campeche.
+La garantía del interés fiscal relativa a los créditos fiscales a que se refieren los artículos 25 y 115 de este Código se otorgará a favor del Estado de Campeche.
 
 Las garantías subsistirán hasta que proceda su cancelación en los términos de este Código.
 
@@ -2241,6 +2253,8 @@ Los gastos que se originen con motivo de la garantía serán por cuenta del inte
 En los casos que, conforme a otras leyes, los particulares estén obligados a otorgar garantía a favor del Estado de Campeche, la misma se hará efectiva a través del Servicio de Administración Fiscal del Estado de Campeche y se aplicará en lo conducente lo dispuesto por este artículo.
 
 Para los efectos de la fracción I del artículo 110 de este Código, el depósito de dinero generará intereses calculados conforme a las tasas que para este caso señale el Servicio de Administración Fiscal del Estado de Campeche, debiendo permanecer la cantidad original en depósito, mientras subsista la obligación de garantizar, pudiendo retirarse los intereses que se generen.
+
+*Nota: Se reformó mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. No. 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
 
 ###### Artículo 112.
 
@@ -2258,17 +2272,17 @@ No se otorgará garantía respecto de gastos de ejecución, salvo que el interé
 
 ###### Artículo 113.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
-
 Las garantías constituidas para asegurar el interés fiscal a que se refieren las fracciones II, IV y V del artículo 110 de este Código se harán efectivas a través del procedimiento administrativo de ejecución.
 
 Si la garantía consiste en depósito de dinero, en alguna entidad financiera o sociedad cooperativa de ahorro y préstamo, una vez que el crédito fiscal quede firme se ordenará su aplicación por el Servicio de Administración Fiscal del Estado de Campeche.
 
 Tratándose de fianza a favor del Estado de Campeche, otorgada para garantizar obligaciones fiscales a cargo de terceros, al hacerse exigible, se harán efectivas de conformidad con lo establecido en la Ley de Instituciones de Seguros y de Fianzas.
 
-###### Artículo 114.
+*Nota: Se reformaron los párrafos segundo y tercero mediante decreto No. 32 de la LXI Legislatura, publicado en el P.O. No.5149 de fecha 27 de diciembre de 2012.*
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
+*Nota: Se reformó mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. No. 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
+
+###### Artículo 114.
 
 No se ejecutarán los actos administrativos cuando se garantice el interés fiscal satisfaciendo todos los requisitos legales. Tampoco se ejecutará el acto que determine un crédito fiscal hasta que venza el plazo de treinta días siguientes a la fecha en que surta efectos la notificación.
 
@@ -2279,6 +2293,8 @@ Cuando el contribuyente hubiere interpuesto en tiempo y forma el recurso de revo
 Para efectos del párrafo anterior, el contribuyente contará con un plazo de diez días siguientes a aquél en que haya surtido efectos la notificación de la resolución que recaiga al recurso de revocación para pagar o garantizar los créditos fiscales en términos de lo dispuesto en este Código.
 
 Cuando en el medio de defensa se impugnen únicamente algunos de los créditos determinados por el acto administrativo cuya ejecución fue suspendida, se pagarán los créditos fiscales no impugnados con los recargos correspondientes.
+
+*Nota: Se reformó mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. No. 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
 
 ###### Artículo 115.
 
@@ -2304,15 +2320,13 @@ El Superior ordenará a la autoridad ejecutora que suspenda provisionalmente el 
 
 Para los efectos de la fracción II del artículo 110 de este Código, la prenda o hipoteca se constituirá sobre los siguientes bienes:
 
-*REFORMADA, P.O. 22 DE DICIEMBRE DE 2016*
-
 I. Bienes muebles, por el 75% de su valor siempre que estén libres de gravámenes hasta por ese porcentaje. El Servicio de Administración Fiscal del Estado de Campeche podrá autorizar a instituciones y a corredores públicos para valuar o mantener en depósito determinados bienes. Deberá inscribirse la prenda en el registro que corresponda cuando los bienes en que recaiga estén sujetos a esta formalidad. No serán admisibles como garantía los bienes que se encuentren en dominio fiscal o en el de acreedores. Los de procedencia extranjera, sólo se admitirán cuando se compruebe su legal estancia en el país; y
 
 II. Bienes inmuebles, por el 75% del valor de avalúo o valor catastral. Para estos efectos se deberá acompañar a la solicitud respectiva el certificado del Registro Público de la Propiedad y de Comercio en el que no aparezca anotado algún gravamen ni afectación urbanística o agraria, que hubiera sido expedido cuando más con cinco días de anticipación. En el supuesto de que el inmueble reporte gravámenes, la suma del monto total de éstos y el interés fiscal a garantizar, no podrá exceder del 75% del valor.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
-
 En la hipoteca, el otorgamiento de la garantía se hará en escritura pública que deberá inscribirse en el Registro Público de la Propiedad y de Comercio y contener los datos relacionados con el crédito fiscal. El otorgante podrá garantizar con la misma hipoteca los recargos futuros o ampliar la garantía cada año en los términos del artículo 122 de este Código. Las referidas escrituras deberán ser suscritas por la autoridad ejecutora del Servicio de Administración Fiscal del Estado de Campeche que tenga encomendado el cobro del crédito fiscal, y el otorgante de la garantía hipotecaria.
+
+*Nota: Se reformó la fracción I del párrafo primero y el segundo párrafo mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. No. 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
 
 ###### Artículo 119.
 
@@ -2324,13 +2338,15 @@ Para que un tercero asuma la obligación de garantizar por cuenta de otro, se ot
 
 Para los efectos de la fracción IV del artículo 110 de este Código, para que un tercero asuma la obligación de garantizar el interés fiscal, deberá sujetarse a lo siguiente:
 
-*REFORMADA, P.O. 22 DE DICIEMBRE DE 2016*
-
 I. Manifestar su aceptación por escrito, firmado ante notario público o ante la autoridad recaudadora que tenga encomendado el cobro del crédito fiscal, requiriéndose en este caso la presencia de dos testigos. Además, el escrito a que se refiere esta fracción deberá detallar los bienes sobre los cuales recaerá primeramente la obligación solidaria asumida;
 
 II. Cuando sea persona moral, la que garantice el interés fiscal, el monto de la garantía deberá ser menor al 10% de su capital social, siempre que dicha persona no haya tenido pérdida fiscal para efectos del impuesto sobre la renta en los dos últimos ejercicios de doce meses o que, aún teniéndola, ésta no haya excedido de un 10% de su capital social; y
 
 III. Cuando sea una persona física, la que garantice el interés fiscal, el monto de la garantía deberá ser menor al 10% de los ingresos declarados en el último ejercicio, sin incluir el 75% de los ingresos declarados como actividades empresariales o del 10% del capital afecto a su actividad empresarial, en su caso.
+
+*Nota: Se reformó la fracción I del segundo párrafo mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. No. 0344*
+
+Segunda Sección de fecha 22 de diciembre de 2016.
 
 ###### Artículo 121.
 
@@ -2350,9 +2366,9 @@ V. Deberán cubrirse, con anticipación a la práctica de la diligencia de embar
 
 La garantía del interés fiscal se ofrecerá por el interesado ante la autoridad fiscal competente, para que la califique, acepte si procede y le dé el trámite correspondiente.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
-
 La autoridad recaudadora para calificar la garantía ofrecida deberá verificar que se cumplan los requisitos que establece este Código en cuanto a la clase de la garantía ofrecida, el motivo por el cual se otorgó y que su importe cubre los conceptos que señala el artículo 110 de este Código; cuando no se cumplan, la autoridad requerirá al promovente, a fin de que en un plazo de quince días contados a partir del día siguiente a aquél en que se le notifique dicho requerimiento, cumpla con el requisito omitido; en caso contrario no se aceptará la garantía.
+
+*Nota: Se reformó el segundo párrafo mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. No. 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
 
 ###### Artículo 123.
 
@@ -2372,9 +2388,7 @@ II. Por el pago del crédito fiscal;
 
 III. Cuando en definitiva quede sin efectos la resolución que dio origen al otorgamiento de la garantía; y
 
-IV. En cualquier otro caso en que deba cancelarse de conformidad con las disposiciones fiscales.
-
-La garantía podrá disminuirse o substituirse por una menor en la misma proporción en que se reduzca el crédito fiscal por pago de una parte del mismo.
+IV. En cualquier otro caso en que deba cancelarse de conformidad con las disposiciones fiscales. La garantía podrá disminuirse o substituirse por una menor en la misma proporción en que se reduzca el crédito fiscal por pago de una parte del mismo.
 
 ###### Artículo 125.
 
@@ -2382,9 +2396,9 @@ Para los efectos del artículo anterior el contribuyente o el tercero que tenga 
 
 La cancelación de las garantías en las que con motivo de su otorgamiento se hubiera efectuado inscripción en registro público, se hará mediante oficio de la autoridad fiscal al registro público que corresponda.
 
-#### Capítulo IV · Del Procedimiento Administrativo de Ejecución
+#### CAPÍTULO IV · DEL PROCEDIMIENTO ADMINISTRATIVO DE EJECUCIÓN
 
-##### Sección Primera · De las Disposiciones Generales
+##### SECCIÓN PRIMERA · DE LAS DISPOSICIONES GENERALES
 
 ###### Artículo 126.
 
@@ -2400,8 +2414,6 @@ II. En los demás casos, la preferencia corresponderá al fisco que tenga el car
 
 ###### Artículo 128.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE DICIEMBRE DE 2016*
-
 Cuando en el procedimiento administrativo de ejecución concurran contra un mismo deudor el fisco estatal con los fiscos municipales, fungiendo éstos como autoridad estatal de conformidad con los convenios respectivos, el Servicio de Administración Fiscal del Estado de Campeche iniciará o continuará, según sea el caso, con el procedimiento administrativo de ejecución por todos los créditos fiscales omitidos.
 
 El producto obtenido en los términos de este artículo, se aplicará a cubrir los créditos fiscales en el orden siguiente:
@@ -2414,6 +2426,8 @@ III. Multas; y
 
 IV. Otros créditos fiscales.
 
+*Nota: Se reformó el primer párrafo mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. No. 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
+
 ###### Artículo 129.
 
 El fisco estatal tendrá preferencia para recibir el pago de créditos provenientes de ingresos que el Estado debió percibir, con excepción de adeudos garantizados con prenda o hipoteca, de alimentos, de salarios o sueldos devengados en el último año o de indemnizaciones a los trabajadores, de acuerdo con la legislación laboral aplicable.
@@ -2425,8 +2439,6 @@ La vigencia y exigibilidad del crédito cuya preferencia se invoque deberá comp
 Cuando se inicie juicio universal, de quiebra, suspensión de pagos o de concurso, el juez que conozca del asunto deberá dar aviso a las autoridades fiscales para que, en su caso, hagan exigibles los créditos fiscales a su favor a través del procedimiento administrativo de ejecución.
 
 ###### Artículo 130.
-
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
 
 Cuando sea necesario emplear el procedimiento administrativo de ejecución para hacer efectivo un crédito fiscal, los contribuyentes estarán obligados a pagar el 2% del crédito fiscal por concepto de gastos de ejecución, por cada una de las diligencias que a continuación se indican:
 
@@ -2456,6 +2468,8 @@ Cuando el requerimiento y el embargo se lleven a cabo en una misma diligencia, s
 
 Los honorarios a que se refiere el penúltimo párrafo del artículo 106 de éste Código serán por la cantidad de 5 veces el valor diario de la Unidad de Medida y Actualización.
 
+*Nota: Se reformó mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. No. 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
+
 ###### Artículo 131.
 
 Cuando las autoridades fiscales ordenen la práctica de un avalúo, y éste resulte superior en más de un 10% del valor declarado por el contribuyente, éste deberá cubrir el costo de dicho avalúo.
@@ -2464,11 +2478,9 @@ Cuando las autoridades fiscales ordenen la práctica de un avalúo, y éste resu
 
 Las autoridades fiscales, para la determinación del monto de los gastos de ejecución a que se refiere el artículo 130 del presente Código, considerarán como un solo crédito la totalidad de los adeudos que se determinen en una resolución, así como la totalidad de los adeudos por los que se solicite, en un mismo acto, el pago en parcialidades, aun cuando provengan de diferentes contribuciones o correspondan a años distintos.
 
-##### Sección Segunda · Del Embargo
+##### SECCIÓN SEGUNDA · DEL EMBARGO
 
 ###### Artículo 133.
-
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
 
 Las autoridades fiscales exigirán el pago de los créditos fiscales, que no hubieren sido cubiertos o garantizados dentro de los plazos señalados por la Ley, mediante procedimiento administrativo de ejecución.
 
@@ -2480,9 +2492,11 @@ La autoridad requerirá al obligado para que dentro del término de 10 días des
 
 El embargo precautorio practicado antes de la fecha en que el crédito fiscal sea exigible se convertirá en definitivo al momento de la exigibilidad de dicho crédito fiscal y se aplicará el procedimiento administrativo de ejecución.
 
-Si el particular garantiza el interés fiscal en los términos del artículo 110 de éste Código, se levantará el embargo.
+Si el particular garantiza el interés fiscal en los términos del artículo 110 de éste Código se levantará el embargo.
 
-Son aplicables al embargo precautorio a que se refiere este artículo y al previsto por el artículo 60 fracción II de este Código las disposiciones establecidas para el embargo y para la intervención en el procedimiento administrativo de ejecución que, conforme a su naturaleza, le sean aplicables.
+Son aplicables al embargo precautorio a que se refiere este artículo y al previsto por el artículo 60 fracción II de este Código las disposiciones establecidas para el embargo y para la intervención en el procedimiento administrativo de ejecución que, conforme a su naturaleza, le sean aplicables
+
+*Nota: Se reformó mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. No. 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
 
 ###### Artículo 134.
 
@@ -2530,8 +2544,6 @@ Si al estar practicando la diligencia de embargo, el deudor hiciera el ofrecimie
 
 ###### Artículo 139.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
-
 Los bienes o negociaciones embargados se dejarán bajo la guarda del o de los depositarios que se hicieren necesarios. Los jefes de las oficinas recaudadoras bajo su responsabilidad nombrarán y removerán libremente a los depositarios, quienes desempeñarán su cargo conforme a las disposiciones legales. Cuando se efectúe la remoción del depositario, éste deberá poner a disposición de la autoridad ejecutora los bienes que fueron objeto de la depositaría, pudiendo ésta realizar la sustracción de los bienes para depositarlos en almacenes bajo su resguardo o entregarlos al nuevo depositario.
 
 En los embargos de bienes inmuebles o de negociaciones, los depositarios tendrán el carácter de administradores o de interventores con cargo a la caja, según el caso, con las facultades y obligaciones señaladas en los artículos 155, 156 y 157 de este Código.
@@ -2542,6 +2554,8 @@ El ejecutor podrá colocar sellos o marcas oficiales con los que se identifiquen
 
 El depositario será designado por el ejecutor cuando no lo hubiere hecho el jefe de la oficina recaudadora, pudiendo recaer el nombramiento en el ejecutado.
 
+*Nota: Se reformó mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. No. 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
+
 ###### Artículo 140.
 
 El embargo podrá ampliarse en cualquier momento del procedimiento administrativo de ejecución, cuando la oficina recaudadora estime que los bienes embargados son insuficientes para cubrir los créditos fiscales.
@@ -2550,11 +2564,9 @@ El embargo podrá ampliarse en cualquier momento del procedimiento administrativ
 
 La persona con quien se entienda la diligencia de embargo, tendrá derecho a señalar los bienes en que éste se deba trabar, siempre que los mismos sean de fácil realización o venta, sujetándose al orden siguiente:
 
-*REFORMADA, P.O. 22 DE DICIEMBRE DE 2016*
-
 I. Dinero, metales preciosos, alhajas y depósitos bancarios; componentes de ahorro o inversión asociados a seguros de vida que no formen parte de la prima que haya de erogarse para el pago de dicho seguro, o cualquier otro depósito en moneda nacional o extranjera que se realicen en cualquier tipo de cuenta que tenga a su nombre el contribuyente en alguna de las entidades financieras o sociedades cooperativas de ahorro y préstamo, salvo los depósitos que una persona tenga en su cuenta individual de ahorro para el retiro.
 
-En el caso de que se embarguen depósitos bancarios, otros depósitos o seguros del contribuyente a que se refiere el párrafo anterior, el monto del embargo sólo podrá ser hasta por el importe del crédito fiscal actualizado y sus accesorios legales que correspondan hasta la fecha en que se practique, ya sea en una o más cuentas. Lo anterior, siempre y cuando, previo al embargo, la autoridad fiscal cuente con información de las cuentas y los saldos que existan en las mismas.
+En el caso de que se embarguen depósitos bancarios, otros depósitos o seguros del contribuyente a que se refiere el párrafo anterior, el monto del embargo sólo podrá ser hasta por el importe del crédito fiscal actualizado y sus accesorios legales que correspondan hasta la fecha en que se practique, ya sea en una o más cuentas. Lo anterior, siempre y cuando, previo al embargo, la autoridad fiscal cuente con información de las cuentas y los saldos que existan en las mismas;
 
 II. Acciones, bonos, cupones vencidos, valores mobiliarios y en general créditos de inmediato y fácil cobro a cargo de entidades o dependencias de la Federación y municipios, así como de instituciones o empresas particulares de reconocida solvencia;
 
@@ -2563,6 +2575,10 @@ III. Bienes muebles no comprendidos en las fracciones anteriores; y
 IV. Bienes inmuebles. En este caso, el deudor o la persona con quien se entienda la diligencia deberá manifestar, bajo protesta de decir verdad, si dichos bienes reportan cualquier gravamen real, embargo anterior, se encuentran en copropiedad o pertenecen a sociedad conyugal alguna.
 
 La persona con quién se entienda la diligencia de embargo podrá designar dos testigos, y si no lo hiciere o al terminar la diligencia los testigos designados se negaren a firmar, así lo hará constar el ejecutor en el acta, sin que tales circunstancias afecten la legalidad del embargo.
+
+*Nota: Se reformó la fracción I del párrafo primero mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. No. 0344*
+
+Segunda Sección de fecha 22 de diciembre de 2016.
 
 ###### Artículo 142.
 
@@ -2580,9 +2596,7 @@ c) Bienes de fácil descomposición o deterioro o materias inflamables.
 
 El ejecutor deberá señalar, invariablemente, bienes que sean de fácil realización o venta. En el caso de bienes inmuebles, el ejecutor solicitará al deudor o a la persona con quien se entienda la diligencia, que manifieste bajo protesta de decir verdad si dichos bienes reportan cualquier gravamen real, embargo anterior, se encuentran en copropiedad o pertenecen a sociedad conyugal alguna. Para estos efectos, el deudor o la persona con quien se entienda la diligencia deberá acreditar fehacientemente dichos hechos dentro de los quince días siguientes a aquél en que se inició la diligencia correspondiente, haciéndose constar esta situación en el acta que se levante o bien, su negativa.
 
-###### Artículo 142-Bis.
-
-*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2016*
+###### Artículo 142-BIS.
 
 La autoridad fiscal procederá a la inmovilización de depósitos bancarios, seguros o cualquier otro depósito en moneda nacional o extranjera que se realice en cualquier tipo de cuenta que tenga a su nombre el contribuyente en las entidades financieras o sociedades cooperativas de ahorro y préstamo, o de inversiones y valores, a excepción de los depósitos que una persona tenga en su cuenta individual de ahorro para el retiro, de acuerdo con lo siguiente:
 
@@ -2608,7 +2622,7 @@ En los casos en que el contribuyente, la entidad financiera, sociedades de ahorr
 
 En caso de que en las cuentas a que se refiere el primer párrafo del presente artículo, no existan recursos suficientes para garantizar el crédito fiscal y sus accesorios, la entidad financiera o la sociedad cooperativa de ahorro y préstamo de que se trate, deberá efectuar una búsqueda en su base de datos, a efecto de determinar si el contribuyente tiene otras cuentas con recursos suficientes para tal efecto. De ser el caso, la entidad o sociedad procederá a inmovilizar a más tardar dentro de los tres días siguientes a aquél en que se les solicite la inmovilización y conservar los recursos depositados hasta por el monto del crédito fiscal. En caso de que se actualice este supuesto, la entidad o sociedad correspondiente deberá notificarlo a la autoridad fiscal, dentro del plazo de tres días contados a partir de la fecha de inmovilización, a fin de que dicha autoridad realice la notificación que proceda conforme al párrafo anterior.
 
-La entidad financiera o la sociedad cooperativa de ahorro y préstamo deberá informar a la autoridad fiscal a que se refiere el primer párrafo de este artículo, el incremento de los depósitos por los intereses que se generen, en el mismo período y frecuencia con que lo haga al cuentahabiente
+La entidad financiera o la sociedad cooperativa de ahorro y préstamo deberá informar a la autoridad fiscal a que se refiere el primer párrafo de este artículo, el incremento de los depósitos por los intereses que se generen, en el mismo período y frecuencia con que lo haga al cuentahabiente.
 
 Los fondos de la cuenta del contribuyente únicamente podrán transferirse cuando el crédito fiscal relacionado, incluyendo sus accesorios, quede firme y hasta por el importe que resulte suficiente para cubrirlo a la fecha en que se realice la transferencia.
 
@@ -2616,9 +2630,9 @@ En los casos en que el crédito fiscal incluyendo sus accesorios, aún no quede 
 
 En ningún caso procederá la inmovilización de los depósitos o seguros, por un monto mayor al del crédito fiscal actualizado, junto con sus accesorios legales, ya sea que el embargo se trabe sobre una sola cuenta o en más de una. Lo anterior, siempre y cuando, previo al embargo, la autoridad fiscal cuente con información de las cuentas y los saldos que existan en las mismas.
 
-###### Artículo 142-Ter.
+*Nota: Se adicionó mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. del Estado No, 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
 
-*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2016*
+###### Artículo 142-TER.
 
 En los casos en que el crédito fiscal se encuentre firme, la autoridad fiscal procederá como sigue:
 
@@ -2626,7 +2640,7 @@ I. Si la autoridad fiscal tiene inmovilizadas cuentas en entidades financieras o
 
 II. Si el interés fiscal se encuentra garantizado en alguna forma distinta a las establecidas en las fracciones I y III, del artículo 110 de este Código, la autoridad fiscal procederá a requerir al contribuyente para que efectúe el pago del crédito fiscal en el plazo de cinco días siguientes a la notificación del requerimiento. En caso de no efectuarlo, la autoridad fiscal podrá, indistintamente, hacer efectiva la garantía ofrecida, o proceder en los términos de la fracción anterior, a la transferencia de los recursos respectivos. En este caso, una vez que la entidad financiera o la sociedad cooperativa de ahorro y préstamo, informe a la autoridad fiscal haber transferido los recursos suficientes para cubrir el crédito fiscal, la autoridad fiscal deberá proceder en un plazo máximo de tres días, a liberar la garantía otorgada por el contribuyente.
 
-III. Si el interés fiscal se encuentra garantizado en alguna de las formas establecidas en las fracciones I y III, del artículo 110 de este Código, la autoridad fiscal procederá a hacer efectiva la garantía, y
+III. Si el interés fiscal se encuentra garantizado en alguna de las formas establecidas en las fracciones I y III, del artículo 110 de este Código, la autoridad fiscal procederá a hacer efectiva la garantía.
 
 IV. Si el interés fiscal no se encuentra garantizado, la autoridad fiscal podrá proceder a la transferencia de recursos en los términos de la fracción I de este artículo.
 
@@ -2637,6 +2651,8 @@ Si al transferirse el importe el contribuyente considera que éste es superior a
 El fisco estatal será preferente para recibir la transferencia de fondos de las cuentas inmovilizadas de los contribuyentes para el pago de créditos provenientes de ingresos que la Federación debió percibir, en los mismos términos establecidos en el artículo 129 de este Código.
 
 En los casos en que el fisco Estatal y los fiscos municipales, concurrentemente ordenen en contra de un mismo deudor la inmovilización de fondos o seguros con base en lo previsto en el artículo anterior, la transferencia de fondos se sujetará al orden que establece el artículo 128 de este Código.
+
+*Nota: Se adicionó mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. del Estado No, 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
 
 ###### Artículo 143.
 
@@ -2678,37 +2694,31 @@ De la diligencia de embargo, el acta pormenorizada con todos los detalles y circ
 
 ###### Artículo 145.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE DICIEMBRE DE 2016*
-
 Cuando los bienes sobre los que deba trabarse un aseguramiento, en términos del artículo 134 de este Código, hubiesen sido previamente asegurados por una autoridad fiscal federal, el Servicio de Administración Fiscal del Estado de Campeche procederá en la forma siguiente:
-
-*REFORMADA, P.O. 22 DE DICIEMBRE DE 2016*
 
 I. Si el aseguramiento de la autoridad fiscal federal es anterior, se designará un representante de la Hacienda Pública del Estado, en términos del Reglamento Interior del Servicio de Administración Fiscal del Estado de Campeche que en defensa de los intereses del erario local, haga valer las acciones, excepciones y recursos procedentes para que el crédito fiscal y sus accesorios sean cubiertos de acuerdo con la preferencia que les otorguen las leyes; y
 
-*REFORMADA, P.O. 22 DE DICIEMBRE DE 2016*
+II. Si el aseguramiento de la autoridad federal es posterior, el depositario nombrado en el expediente administrativo, o quien lo sustituya, dará facilidades al representante del fisco federal para el cobro de los créditos fiscales que le correspondan, aplicando las reglas de preferencia a las que se refiere este Código.
 
-II. Si el aseguramiento de la autoridad federal es posterior, el depositario nombrado en el expediente administrativo, o quien lo sustituya, dará facilidades al representante del fisco federal para el cobro de los créditos fiscales que le correspondan, aplicando las reglas de preferencia a que se refiere este Código.
+*Nota: Se reformó mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. del Estado No, 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
 
 ###### Artículo 146.
 
-Cuando se acredite que los bienes señalados estuvieren ya embargados por otras autoridades no fiscales o sujetos a cédula hipotecaria, en el acta de embargo deberá asentarse dicha circunstancia y se dará aviso a la autoridad correspondiente a fin de que lo haga del conocimiento de los interesados para que estén en posibilidad de hacer valer sus derechos de prelación y preferencia en el cobro.
-
-Si los bienes señalados para la ejecución hubieran sido embargados por autoridades fiscales federales o municipales, se practicará la diligencia haciéndose constar dicha situación en el acta y se dará aviso a dichas autoridades, para que estén en posibilidad de hacer valer sus derechos de prelación y preferencia en el cobro.
-
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
+Cuando se acredite que los bienes señalados estuvieren ya embargados por otras autoridades no fiscales o sujetos a cédula hipotecaria, en el acta de embargo deberá asentarse dicha circunstancia y se dará aviso a la autoridad correspondiente a fin de que lo haga del conocimiento de los interesados para que estén en posibilidad de hacer valer sus derechos de prelación y preferencia en el cobro. Si los bienes señalados para la ejecución hubieran sido embargados por autoridades fiscales federales o municipales, se practicará la diligencia haciéndose constar dicha situación en el acta y se dará aviso a dichas autoridades, para que estén en posibilidad de hacer valer sus derechos de prelación y preferencia en el cobro.
 
 En tanto se resuelve el procedimiento respectivo no se hará aplicación del ingreso de la venta o remate del bien embargado, salvo que se garantice el interés fiscal a satisfacción del Servicio de Administración Fiscal del Estado de Campeche.
 
-###### Artículo 147.
+*Nota: Se reformó el párrafo tercero mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. del Estado No, 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE DICIEMBRE DE 2021*
+###### Artículo 147.
 
 El embargo de créditos será notificado directamente por la autoridad fiscal a las o los deudores del embargado, y se les requerirá con el objeto de que informen las características de la relación contractual con la o el contribuyente, apercibidos de que, en caso de no comparecer en el término de tres días, se les impondrá una multa de conformidad con el artículo 94 fracción I de éste Código. Asimismo, se les requerirá para que no hagan el pago de las cantidades respectivas a ésta o éste sino en la caja de la citada oficina, apercibidos de doble pago en caso de desobediencia.
 
 Si en cumplimiento de lo dispuesto en el primer párrafo de este artículo, se paga un crédito cuya cancelación deba anotarse en el Registro Público de la Propiedad y de Comercio que corresponda, la oficina recaudadora requerirá al titular de los créditos embargados para que, dentro de los cinco días siguientes al en que surta efectos la notificación, firme la escritura de pago y cancelación o el documento en que deba constar el finiquito.
 
 En caso de abstención del titular de los créditos embargados, transcurrido el plazo indicado, el jefe de la oficina recaudadora firmará la escritura o documentos relativos en rebeldía de aquél y lo hará del conocimiento del Registro Público de la Propiedad y de Comercio que corresponda, para los efectos procedentes.
+
+*Nota: Se reformó el primer párrafo mediante decreto No. 10 de la LXIV Legislatura, publicado en el P.O. No. 1581 Tercera Sección de fecha 16 de diciembre de 2021.*
 
 ###### Artículo 148.
 
@@ -2746,11 +2756,11 @@ Terminada la diligencia de embargo, el ejecutor devolverá el expediente al jefe
 
 ###### Artículo 153.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
-
 El procedimiento administrativo de ejecución será radicado en la oficina recaudadora que corresponda al domicilio del deudor, pero el Servicio de Administración Fiscal del Estado de Campeche podrá trasladarlo a cualquier otra demarcación para la práctica de una, algunas, o todas las diligencias respectivas.
 
-##### Sección Tercera · De la Intervención
+*Nota: Se reformó mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. del Estado No, 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
+
+##### SECCIÓN TERCERA · DE LA INTERVENCIÓN
 
 ###### Artículo 154.
 
@@ -2760,8 +2770,6 @@ En la intervención de negociaciones serán aplicables, en lo conducente, las se
 
 ###### Artículo 155.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
-
 El interventor encargado de la caja después de separar las cantidades que correspondan por concepto de salarios y demás créditos preferentes a que se refiere este Código, deberá retirar de la negociación intervenida el 10% de los ingresos en dinero y enterarlos en la caja de la oficina recaudadora diariamente o a medida que se efectúe la recaudación.
 
 Los movimientos de las cuentas bancarias y de inversiones de la negociación intervenida, por conceptos distintos a los señalados en el párrafo anterior, que impliquen retiros, traspasos, transferencias, pagos o reembolsos, deberán ser aprobados previamente por el interventor, quien además llevará un control de dichos movimientos.
@@ -2769,6 +2777,8 @@ Los movimientos de las cuentas bancarias y de inversiones de la negociación int
 Cuando el interventor tenga conocimiento de irregularidades en el manejo de la negociación o de operaciones que pongan en peligro los intereses del fisco estatal, dictará las medidas provisionales urgentes que estime necesarias para proteger dichos intereses y dará cuenta al jefe de la oficina recaudadora, el que podrá ratificarlas o modificarlas.
 
 Si las medidas urgentes a que se refiere el párrafo anterior no fueren acatadas por el deudor o el personal de la negociación, la oficina recaudadora ordenará que cese la intervención con cargo a la caja y se convierta en administración, o bien, se procederá a enajenar la negociación, conforme a este Código y las demás disposiciones legales aplicables.
+
+*Nota: Se reformó mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. del Estado No, 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
 
 ###### Artículo 156.
 
@@ -2810,7 +2820,7 @@ La intervención se levantará cuando el crédito fiscal se hubiera satisfecho o
 
 Las autoridades fiscales podrán proceder a la enajenación de la negociación intervenida cuando lo recaudado en tres meses no alcance a cubrir por lo menos el 24% del crédito fiscal, salvo que se trate de negociaciones que obtengan sus ingresos en un determinado periodo del año, en cuyo caso el porcentaje será el que corresponda al número de meses transcurridos a razón del 8% mensual y siempre que lo recaudado no alcance para cubrir el por ciento del crédito que resulte.
 
-##### Sección Cuarta · Del Remate
+##### SECCIÓN CUARTA · DEL REMATE
 
 ###### Artículo 163.
 
@@ -2818,11 +2828,11 @@ La enajenación de bienes embargados, procederá:
 
 I. A partir del día siguiente a aquél en que hubiese quedado firme la base en los términos del artículo 165 de este Código; y
 
-II. Al quedar firme la resolución confirmatoria del acto impugnado, recaído en los medios de defensa que se hubieren hecho valer.
-
-*ADICIONADA, P.O. 22 DE DICIEMBRE DE 2016*
+II. Al quedar firme la resolución confirmatoria del acto impugnado, recaído en los medios de defensa que se hubieren hecho valer;
 
 III. Cuando el embargado no proponga comprador dentro del plazo a que se refiere la fracción I del Artículo 189 de este Código.
+
+*Nota: Se adicionó una fracción III mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. del Estado No.0344 Segunda Sección de fecha 22 de diciembre de 2016.*
 
 ###### Artículo 164.
 
@@ -2832,17 +2842,15 @@ La autoridad con objeto de obtener un mayor rendimiento, podrá designar otro lu
 
 ###### Artículo 165.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
-
 La base para enajenación de los bienes inmuebles embargados es el avalúo y para negociaciones será el precio que arroje el avalúo pericial, ambos conforme a las reglas que establezca este Código, en los demás casos la autoridad practicará avalúo pericial. En todos los casos, la autoridad notificará personalmente al embargado el valor que se determinó como base para la enajenación de los bienes conforme el avalúo practicado.
 
 El embargado o terceros acreedores, que no estén conformes con la valuación hecha, podrán hacer valer el recurso de revocación a que se refiere la fracción II, inciso b) del artículo 197, en relación con el 200 de este Código, debiendo designar en el mismo como perito de su parte a cualquiera de los valuadores señalados en este Código o alguna empresa o institución dedicada a la compraventa y subasta de bienes.
 
 Cuando el embargado o terceros acreedores no interpongan el recurso dentro del plazo establecido en el artículo 200 de este Código, o haciéndolo no designen valuador, o habiéndose nombrado perito por dichas personas no se presente el dictamen dentro de los plazos a que se refiere el párrafo quinto de este artículo, se tendrá por aceptado el avalúo hecho por la autoridad.
 
-Cuando del dictamen rendido por el perito del embargado o terceros acreedores resulte un valor superior a un 10% al determinado conforme al primer párrafo de este artículo, el jefe de la oficina recaudadora designará dentro del término de seis días, un perito tercero valuador o alguna empresa o institución dedicada a la compraventa y subasta de bienes. El avalúo que se fije será la base para la enajenación de los bienes.
+Cuando del dictamen rendido por el perito del embargado o terceros acreedores resulte un valor superior a un 10% al determinado conforme al primer párrafo de este artículo, el jefe de la oficina recaudadora designará dentro del término de seis días, un perito tercero valuador o alguna empresa o institución dedicada a la compraventa y subasta de bienes. El avalúo que se fije será la base para la enajenación de los bienes. En todos los casos a que se refieren los párrafos que anteceden, los peritos deberán rendir su dictamen en un plazo de cinco días si se trata de bienes muebles, diez días si son inmuebles y quince días cuando sean negociaciones, a partir de la fecha de su aceptación.
 
-En todos los casos a que se refieren los párrafos que anteceden, los peritos deberán rendir su dictamen en un plazo de cinco días si se trata de bienes muebles, diez días si son inmuebles y quince días cuando sean negociaciones, a partir de la fecha de su aceptación.
+*Nota: Se reformó mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. del Estado No.0344 Segunda Sección de fecha 22 de diciembre de 2016.*
 
 ###### Artículo 166.
 
@@ -2856,9 +2864,9 @@ III. El que resultare del avalúo pericial.
 
 ###### Artículo 167.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2025*
-
 Los avalúos que se practiquen para efectos fiscales tendrán vigencia durante un año, contado a partir de la fecha en que se efectúen y deberán llevarse a cabo por las autoridades fiscales, instituciones de crédito, el Instituto de Administración y Avalúos de Bienes Nacionales o por corredor público, o persona con conocimientos en la materia; en el caso del mencionado Instituto de Administración y Avalúos de Bienes Nacionales la vigencia de los avalúos que éste emita tendrán la vigencia que al efecto establezca la Ley Federal que lo regula.
+
+*Nota: Se reformó mediante decreto No. 186 de la LXV Legislatura, publicado en el P.O. No. 2565 Tercera Sección de fecha 29 de diciembre de 2025.*
 
 ###### Artículo 168.
 
@@ -2870,11 +2878,13 @@ Cuando exista imposibilidad para la realización de un avalúo de un inmueble, y
 
 ###### Artículo 170.
 
-*REFORMADO, P.O. 16 DE DICIEMBRE DE 2021*
-
 El remate deberá ser convocado al día siguiente de haberse efectuado la notificación del avalúo, para que tenga verificativo dentro de los veinte días siguientes. La convocatoria se publicará en la página electrónica de la autoridad fiscal y en el sitio visible y usual de la oficina ejecutora y en los lugares públicos que se juzguen convenientes, cuando menos diez días antes del inicio del período señalado para el remate y la misma se mantendrá en los medios en que se haya fijado o dado a conocer hasta la conclusión de la subasta.
 
 En la convocatoria se darán a conocer los bienes objeto del remate, el valor que servirá de base para su enajenación, así como los requisitos que deberán cumplir las o los postores para concurrir a la subasta.
+
+*Nota: Se reformó el primer párrafo mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. del Estado No. 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
+
+*Nota: Se reformó mediante decreto No. 10 de la LXIV Legislatura, publicado en el P.O. del Estado No. 1581 Tercera Sección de fecha 16 de diciembre de 2021.*
 
 ###### Artículo 171.
 
@@ -2904,8 +2914,6 @@ Para los efectos del artículo anterior, la autoridad recaudadora podrá enajena
 
 ###### Artículo 176.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
-
 La postura deberá presentarse por escrito o a la dirección electrónica que se indique en la convocatoria de remate, mediante documento digital electrónico conforme a las reglas de carácter general que emita el Servicio de Administración Fiscal del Estado de Campeche, en estos se hará la postura y se acompañará necesariamente un certificado de depósito por el diez por ciento, cuando menos, del valor fijado a los bienes en la convocatoria, expedido por la propia oficina recaudadora.
 
 El importe de los depósitos que se constituyan de acuerdo con lo que establece el presente artículo, servirá de garantía para el cumplimiento de obligaciones que contraigan los postores por las adjudicaciones que se les hagan de los bienes rematados.
@@ -2914,9 +2922,9 @@ Inmediatamente después de fincado el remate, previa orden de la autoridad ejecu
 
 El Servicio de Administración Fiscal del Estado de Campeche, a través de reglas de carácter general, podrá establecer facilidades administrativas respecto al procedimiento de remate para la utilización de la firma electrónica avanzada u otros medios de identificación electrónica.
 
-###### Artículo 177.
+*Nota: Se reformó mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. del Estado No.0344 Segunda Sección de fecha 22 de diciembre de 2016.*
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
+###### Artículo 177.
 
 El escrito o documento digital electrónico en que se haga la postura, deberá contener los siguientes datos:
 
@@ -2930,23 +2938,23 @@ IV. El monto y certificado de depósito que haya realizado.
 
 Si las posturas no cumplen los requisitos a que se refieren las fracciones anteriores y los que se señalen en la convocatoria, el Servicio de Administración Fiscal del Estado de Campeche no las calificará como posturas legales, situación que se hará del conocimiento del interesado.
 
-###### Artículo 178.
+*Nota: Se reformó mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. del Estado No. 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
+###### Artículo 178.
 
 En la página electrónica del Servicio de Administración Fiscal del Estado de Campeche se especificará el período correspondiente a cada remate, el registro de los postores y las posturas que se reciban, así como la fecha y hora de su recepción.
 
 Cada subasta tendrá una duración de cinco días que empezará a partir de las 12:00 horas del primer día y concluirá a las 12:00 horas del quinto día. En dicho período los postores presentarán sus posturas y podrán mejorar las propuestas. Para los efectos de este párrafo se entenderá que las 12:00 horas corresponden a la zona horaria centro a la que pertenece Campeche.
 
-El Servicio de Administración Fiscal del Estado de Campeche, si dentro de los veinte minutos previos al vencimiento del plazo de remate recibe una postura que mejore las anteriores, determinará que el remate no se cierre conforme al término mencionado en el párrafo precedente, en este caso y a partir de las 12:00 horas del día de que se trate, se concederá (sic) plazos sucesivos, de 5 minutos cada uno, hasta que la última postura no sea mejorada. Una vez transcurrido el último plazo sin que se reciba una mejor postura se tendrá por concluido el remate.
+El Servicio de Administración Fiscal del Estado de Campeche, si dentro de los veinte minutos previos al vencimiento del plazo de remate recibe una postura que mejore las anteriores, determinará que el remate no se cierre conforme al término mencionado en el párrafo precedente, en este caso y a partir de las 12:00 horas del día de que se trate, se concederá plazos sucesivos, de 5 minutos cada uno, hasta que la última postura no sea mejorada. Una vez transcurrido el último plazo sin que se reciba una mejor postura se tendrá por concluido el remate.
 
 El remate se fincará en favor de quien haya hecho la mejor postura. Cuando existan varios postores que hayan ofrecido una suma igual y dicha suma sea la postura más alta, se aceptará la primera postura que se haya recibido.
 
 Una vez fincado el remate se comunicará por escrito o en la página electrónica el resultado del mismo a los postores que hubieren participado, remitiendo el acta que al efecto se levante al postor ganador.
 
-###### Artículo 179.
+*Nota: Se reformó mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. del Estado No.0344 Segunda Sección de fecha 22 de diciembre de 2016.*
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
+###### Artículo 179.
 
 Cuando el postor en cuyo favor se hubiere fincado un remate no cumpla con las obligaciones que contraiga y las que este Código señala, perderá el importe del depósito que hubiere constituido y se aplicará, por el Servicio de Administración Fiscal de Campeche, a favor del erario del Estado como compensación de los perjuicios ocasionados. En este caso se reanudarán las almonedas en la forma y plazos que señalan los artículos respectivos.
 
@@ -2954,19 +2962,19 @@ La autoridad podrá adjudicar el bien al postor que haya presentado la segunda p
 
 En caso de incumplimiento de los postores, se iniciará nuevamente la almoneda en la forma y plazos que señalan los artículos respectivos.
 
+*Nota: Se reformó mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. del Estado No.0344 Segunda Sección de fecha 22 de diciembre de 2016.*
+
 ###### Artículo 180.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
-
-Fincado el remate de bienes muebles se aplicará el depósito constituido. Dentro de los tres días siguientes a la fecha del remate, el postor enterará en la caja del Servicio de Administración Fiscal del Estado de Campeche, o en la forma que conforme a las reglas de carácter general que al efecto se expidan, el saldo de la cantidad ofrecida de contado en su postura o la que resulte de las mejoras.
+Fincado el remate de bienes muebles se aplicará el depósito constituido. Dentro de los tres días siguientes a la fecha del remate, el postor deberá enterar en la caja del Servicio de Administración Fiscal del Estado de Campeche, o en la forma que conforme a las reglas de carácter general que al efecto se expidan, el saldo de la cantidad ofrecida de contado en su postura o la que resulte de las mejoras.
 
 Tan pronto como el postor cumpla con el requisito a que se refiere el párrafo anterior, se citará al contribuyente para que, dentro de un plazo de tres días hábiles, entregue las facturas, comprobantes fiscales digitales o documentación comprobatoria de la enajenación de los mismos, apercibido de que si no lo hace la autoridad ejecutora emitirá el documento correspondiente en su rebeldía.
 
 Posteriormente, la autoridad deberá entregar al adquirente, conjuntamente con estos documentos, los bienes que le hubiere adjudicado. Una vez adjudicados los bienes muebles al adquirente, éste deberá retirarlos en el momento en que la autoridad los ponga a su disposición, en caso de no hacerlo se causarán gastos de almacenaje a partir del día siguiente. Cuando el monto del derecho por el almacenaje sea igual o superior al valor en que se adjudicarán los bienes, éstos se aplicarán a cubrir los adeudos que se generen por este concepto.
 
-###### Artículo 181.
+*Nota: Se reformó mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. del Estado No.0344 Segunda Sección de fecha 22 de diciembre de 2016.*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE DICIEMBRE DE 2016*
+###### Artículo 181.
 
 Fincado el remate de bienes inmuebles o negociaciones se aplicará el depósito constituido. Dentro del plazo de los diez días siguientes a la fecha del remate, el postor enterará en la caja del Servicio de Administración Fiscal del Estado de Campeche o en la forma que conforme a las reglas de carácter general que al efecto se expidan, el saldo de la cantidad ofrecida de contado en su postura o la que resulte de las mejoras.
 
@@ -2974,17 +2982,19 @@ Hecho el pago a que se refiere el párrafo anterior y designado en su caso el no
 
 El ejecutado, aún en el caso de rebeldía, responde por la evicción y los vicios ocultos.
 
+*Nota: Se reformó el primer párrafo mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. del Estado No.0344 Segunda Sección de fecha 22 de diciembre de 2016.*
+
 ###### Artículo 182.
 
 Los gastos de la escritura que deba otorgarse con arreglo al artículo 180 serán por cuenta de los compradores.
 
 ###### Artículo 183.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
-
 Los bienes inmuebles pasarán a ser propiedad de los adquirentes libres de gravámenes, y a fin de que éstos se cancelen el Servicio de Administración Fiscal del Estado de Campeche deberá comunicar al Registro Público de la Propiedad y de Comercio la transmisión de dominio de los inmuebles, en un plazo que no excederá de quince días.
 
 Los encargados del Registro Público de la Propiedad y de Comercio deberán inscribir las traslaciones de dominio de bienes inmuebles que resulten de los remates celebrados por el Servicio de Administración Fiscal del Estado de Campeche, y procederán a hacer las cancelaciones de gravámenes que sean procedentes como consecuencia de la traslación o adjudicación.
+
+*Nota: Se reformó mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. del Estado No.0344 Segunda Sección de fecha 22 de diciembre de 2016.*
 
 ###### Artículo 184.
 
@@ -3016,8 +3026,6 @@ La adjudicación se hará al valor que corresponda para la almoneda de que se tr
 
 ###### Artículo 188.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
-
 Cuando no hubiera postores o no se hubieran presentado posturas legales, la autoridad se adjudicará el bien. En este caso el valor de la adjudicación será el 60% del valor del avalúo.
 
 Los bienes que se adjudiquen a favor del fisco estatal, podrán ser donados para obras o servicios públicos, o a instituciones asistenciales o de beneficencia autorizadas conforme a las leyes de la materia.
@@ -3028,6 +3036,8 @@ Cuando la traslación de bienes se deba inscribir en el Registro Público de la 
 
 Los bienes adjudicados por las autoridades fiscales de conformidad con lo dispuesto en este artículo, serán considerados, para todos los efectos legales, como bienes no sujetos al régimen del dominio público del Estado, hasta en tanto sean destinados o donados para obras o servicios públicos en los términos de este artículo.
 
+*Nota: Se reformó mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. del Estado No.0344 Segunda Sección de fecha 22 de diciembre de 2016.*
+
 ###### Artículo 189.
 
 Los bienes embargados podrán enajenarse fuera de remate, cuando:
@@ -3036,17 +3046,19 @@ I. El embargado proponga comprador antes del día en que se finque el remate, se
 
 II. Se trate de bienes de fácil descomposición o deterioro, o materiales inflamables, siempre que en la localidad no se puedan guardar o depositar en lugares apropiados para su conservación;
 
-III. (DEROGADA, P.O. 22 DE DICIEMBRE DE 2016)
+III. DEROGADO
 
-IV. (DEROGADA, P.O. 22 DE DICIEMBRE DE 2016)
+IV. DEROGADO
+
+*Nota: Se derogaron las fracciones III y IV mediante decreto No. 100 de la LXII Legislatura, publicado en P.O 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
 
 ###### Artículo 190.
 
-(DEROGADO, P.O. 22 DE DICIEMBRE DE 2016)
+DEROGADO.
+
+*Nota: Se derogó mediante decreto No. 100 de la LXII Legislatura, publicado en P.O 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
 
 ###### Artículo 191.
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE DICIEMBRE DE 2016*
 
 El producto obtenido del remate, enajenación o adjudicación de los bienes al fisco, se aplicará a cubrir el crédito fiscal en el orden siguiente:
 
@@ -3066,6 +3078,8 @@ III. Las contribuciones y aprovechamientos que motivaron el embargo.
 
 Cuando hubiere varios créditos, la aplicación se hará por orden de antigüedad de los mismos.
 
+*Nota: Se reformó el primer párrafo mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. del Estado No. 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
+
 ###### Artículo 192.
 
 En tanto no se hubieran rematado, enajenado o adjudicado los bienes, el embargado podrá pagar el crédito total o parcialmente y recuperarlos inmediatamente en la proporción del pago, tomándose en cuenta el precio del avalúo.
@@ -3073,8 +3087,6 @@ En tanto no se hubieran rematado, enajenado o adjudicado los bienes, el embargad
 Una vez realizado el pago por el embargado o cuando obtenga resolución o sentencia favorable derivada de la interposición de algún medio de defensa antes de que se hubieran rematado, enajenado o adjudicado los bienes que obliguen a las autoridades a entregar los mismos, éste deberá retirar los bienes motivo del embargo en el momento en que la autoridad los ponga a su disposición y en caso de no hacerlo se causarán gastos por el almacenaje a partir del día siguiente.
 
 ###### Artículo 193.
-
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
 
 Cuando existan excedentes en la adjudicación a que se refiere el artículo 188, después de haberse cubierto el crédito, se entregarán al deudor hasta que se lleve a cabo la enajenación del bien de que se trate, salvo que medie orden de autoridad competente o que el propio deudor acepte por escrito que se haga entrega total o parcial del saldo a un tercero. En el caso de que la enajenación no se verifique dentro de los 24 meses siguientes a aquél en el que se firmó el acta de adjudicación correspondiente, los excedentes de los bienes, descontadas las erogaciones o gastos que se hubieren tenido que realizar por pasivos o cargas adquiridas con anterioridad a la adjudicación, se entregarán al deudor o al tercero que éste designe por escrito hasta el último mes del plazo antes citado. La entrega a que se refiere este artículo se realizará en los términos que establezca el Servicio de Administración Fiscal del Estado de Campeche mediante reglas de carácter general.
 
@@ -3084,9 +3096,9 @@ Una vez transcurridos dos años contados a partir de la fecha en que los exceden
 
 En caso de conflicto, el remanente se depositará en institución de crédito autorizada, en tanto resuelven las autoridades competentes.
 
-###### Artículo 194.
+*Nota: Se reformó mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. del Estado No.0344 Segunda Sección de fecha 22 de diciembre de 2016.*
 
-*REFORMADO, P.O. 14 DE SEPTIEMBRE DE 2015*
+###### Artículo 194.
 
 Causarán abandono en favor del fisco estatal los bienes, en los siguientes casos:
 
@@ -3100,8 +3112,6 @@ IV. Se trate de bienes que por cualquier circunstancia se encuentren en depósit
 
 Se entenderá que los bienes se encuentran a disposición del interesado, a partir del día siguiente a aquél en que se le notifique la resolución correspondiente.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
-
 Cuando los bienes hubieran causado abandono, las autoridades fiscales notificarán personalmente o por correo certificado con acuse de recibo a los propietarios de los mismos, que ha transcurrido el plazo de abandono y que como consecuencia pasan a propiedad del fisco estatal.
 
 En los casos en que no se hubiera señalado domicilio o el señalado no corresponda a la persona, la notificación se efectuará a través de estrados.
@@ -3109,6 +3119,10 @@ En los casos en que no se hubiera señalado domicilio o el señalado no correspo
 Los bienes que pasen a propiedad del fisco estatal conforme a este artículo, podrán ser enajenados en los términos del artículo 189 de este Código o donarse para obras o servicios públicos, o a instituciones asistenciales o de beneficencia autorizadas conforme a las leyes de la materia o a los municipios.
 
 El producto de la venta se destinará a pagar los cargos originados por el manejo, almacenaje, custodia y gastos de venta de los citados bienes, en el caso de aquellos que hayan sido depositados por una autoridad judicial o administrativa el saldo restante que resulte una vez aplicados los cargos se pondrá a disposición de esta.
+
+*Nota: Se reformó mediante decreto No. 286 de la LXI Legislatura, publicado en P.O 0028 de fecha 14 de septiembre de 2015.*
+
+*Nota: Se reformó el párrafo tercero mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. del Estado No.0344 Segunda Sección de fecha 22 de diciembre de 2016.*
 
 ###### Artículo 195.
 
@@ -3120,9 +3134,9 @@ II. El recurso o la demanda sólo interrumpirán los plazos de que se trata, cua
 
 III. Por consulta entre autoridades, si de dicha consulta depende la entrega de los bienes a los interesados.
 
-#### Capítulo V · Recurso Administrativo
+#### CAPÍTULO V · RECURSO ADMINISTRATIVO
 
-##### Sección Primera · Del Recurso de Revocación
+##### SECCIÓN PRIMERA · DEL RECURSO DE REVOCACIÓN
 
 ###### Artículo 196.
 
@@ -3140,19 +3154,15 @@ b) Nieguen la devolución de cantidades que procedan conforme a lo dispuesto por
 
 c) Cualquier resolución de carácter definitiva que cause agravio al particular en materia fiscal, salvo aquéllas a que se refieren los artículos 46, 79 y 87 de este Código.
 
-*REFORMADA, P.O. 22 DE DICIEMBRE DE 2016*
-
 II. Los actos de autoridades fiscales del Estado que:
 
 a) Exijan el pago de créditos fiscales, cuando se alegue que éstos se han extinguido o que su monto real es inferior al exigido, siempre que el cobro en exceso sea imputable a la autoridad ejecutora o se refiera a recargos, a gastos de ejecución o a la indemnización a que se refiere el artículo 31 de este Código;
 
-b) Se dicten en el procedimiento administrativo de ejecución, cuando se alegue que éste no se ha ajustado a la Ley o a este Código o determinen el valor de los bienes embargados;
+b) Se dicten en el procedimiento administrativo de ejecución, cuando se alegue que éste no se ha ajustado a la Ley o a este Código o determinen el valor de los bienes embargados; y c) Afecten el interés jurídico de terceros, en los casos a que se refiere el artículo 201 de este Código;
 
-c) Afecten el interés jurídico de terceros, en los casos a que se refiere el artículo 201 de este Código.
+*Nota: Se reformó la fracción II mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. del Estado No.0344 Segunda Sección de fecha 22 de diciembre de 2016.*
 
 ###### Artículo 198.
-
-*REFORMADO, P.O. 15 DE JUNIO DE 2018*
 
 El interesado podrá optar por impugnar resoluciones o actos administrativos a través del recurso de revocación o promover directamente contra dichas resoluciones o actos, juicio ante el Tribunal de Justicia Administrativa del Estado de Campeche. Deberá intentar la misma vía elegida si pretende impugnar un acto administrativo que sea antecedente o consecuente de otro, a excepción de resoluciones dictadas en cumplimiento de las emitidas en recursos administrativos.
 
@@ -3160,13 +3170,13 @@ Cuando un recurso se interponga ante autoridad fiscal incompetente, ésta lo tur
 
 Cuando la resolución dictada en el recurso de revocación se impugne ante el Tribunal de Justicia Administrativa del Estado de Campeche, la impugnación del acto conexo deberá igualmente hacerse valer ante dicho Tribunal.
 
+*Nota: Se reformó mediante decreto No. 279 de la LXII Legislatura, publicado en el P.O. No. 0706 Segunda Sección de fecha 15 de junio de 2018.*
+
 ###### Artículo 199.
 
 El escrito de interposición del recurso deberá presentarse ante la autoridad competente que deba resolverlo o ante la que emitió o ejecutó el acto impugnado, dentro de los quince días siguientes a aquél en que haya surtido efectos su notificación excepto lo dispuesto en los artículos 165 y 200 de este Código, en que el escrito del recurso deba presentarse dentro del plazo que en los mismos se señala.
 
 El escrito de interposición del recurso podrá enviarse a la autoridad competente para resolverlo o a la que emitió o ejecutó el acto, por correo certificado con acuse de recibo, siempre que el envío se efectúe desde el lugar en que resida el recurrente. En estos casos, se tendrá como fecha de presentación del escrito respectivo, la del día en que se entregue a la oficina recaudadora o se deposite en la oficina de correos.
-
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
 
 Para los efectos del párrafo anterior se entenderá como oficina de correos a las oficinas postales del Servicio Postal Mexicano y aquéllas que señale el Servicio de Administración Fiscal del Estado de Campeche, mediante reglas de carácter general.
 
@@ -3174,11 +3184,13 @@ Si el particular afectado por un acto o resolución administrativa fallece duran
 
 En los casos de incapacidad o declaración de ausencia, decretadas por autoridad judicial, cuando el particular se encuentre afectado por un acto o resolución administrativa, se suspenderá el plazo para interponer el recurso de revocación hasta por un año. La suspensión cesará cuando se acredite que se ha aceptado el cargo de tutor del incapaz o representante legal del ausente, siendo en perjuicio del particular si durante el plazo antes mencionado no se provee sobre su representación.
 
+*Nota: Se reformó el párrafo tercero mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. del Estado No.0344 Segunda Sección de fecha 22 de diciembre de 2016.*
+
 ###### Artículo 200.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
-
 Cuando el recurso de revocación se interponga porque el procedimiento administrativo de ejecución no se ajustó a la Ley, las violaciones cometidas antes del remate sólo podrán hacerse valer ante la autoridad recaudadora hasta el momento de la publicación de la convocatoria de remate, y dentro de los diez días siguientes a la fecha de publicación de la citada convocatoria, salvo que se trate de actos de ejecución sobre dinero en efectivo, depósitos en cuenta abierta en instituciones de crédito, organizaciones auxiliares de crédito o sociedades cooperativas de ahorro y préstamo, así como de bienes legalmente inembargables o actos de imposible reparación material, casos en que el plazo para interponer el recurso se computará a partir del día hábil siguiente al en que surta efectos la notificación del requerimiento de pago o del día hábil siguiente al de la diligencia de embargo.
+
+*Nota: Se reformó mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. del Estado No.0344 Segunda Sección de fecha 22 de diciembre de 2016.*
 
 ###### Artículo 201.
 
@@ -3218,9 +3230,9 @@ La autoridad fiscal, a petición del recurrente, recabará las pruebas que obren
 
 Cuando no se acompañe alguno de los documentos a que se refieren las fracciones anteriores, la autoridad fiscal requerirá al promovente para que los presente dentro del término de tres días. Si el promovente no los presentare dentro de dicho término y se trata de los documentos a que se refieren las fracciones I a III de este artículo, se tendrá por no interpuesto el recurso; si se trata de las pruebas a que se refiere la fracción IV, las mismas se tendrán por no ofrecidas.
 
-*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2016*
-
 Sin perjuicio de lo dispuesto en el párrafo anterior, en el escrito en que se interponga el recurso o dentro de los quince días posteriores, el recurrente podrá anunciar que exhibirá pruebas adicionales, en términos de lo previsto en el tercer párrafo del artículo 208 de este Código.
+
+*Nota: Se adicionó un párrafo sexto mediante decreto No. 100 de la LXII Legislatura, publicado en P.O 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
 
 ###### Artículo 204.
 
@@ -3236,13 +3248,15 @@ IV. Que se hayan consentido, entendiéndose por consentimiento el de aquéllos c
 
 V. Que sean conexos a otro que haya sido impugnado por medio de algún recurso o medio de defensa diferente;
 
-VI. (DEROGADA, P.O. 22 DE DICIEMBRE DE 2016)
+VI. DEROGADO;
 
 VII. Si son revocados los actos por la autoridad, siempre que se satisfaga la pretensión del recurrente;
 
 VIII. Que sean resoluciones dictadas por autoridades de otros Estados que determinen contribuciones y sus accesorios cuyo cobro o recaudación hayan sido solicitados a las autoridades fiscales de Campeche, de conformidad con los convenios de colaboración que sobre asistencia mutua hayan celebrado; y
 
 IX. Contra resoluciones emitidas por el Poder Judicial.
+
+*Nota: Se derogó la fracción VI mediante decreto No. 100 de la LXII Legislatura, publicado en P.O 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
 
 ###### Artículo 205.
 
@@ -3262,9 +3276,11 @@ El recurso de revocación no procederá contra actos que tengan por objeto hacer
 
 ###### Artículo 207.
 
-(DEROGADO, P.O. 22 DE DICIEMBRE DE 2016)
+DEROGADO.
 
-##### Sección Segunda · Del Trámite y Resolución del Recurso
+*Nota: Se derogó mediante decreto No. 100 de la LXII Legislatura, publicado en P.O 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
+
+##### SECCIÓN SEGUNDA · DEL TRÁMITE Y RESOLUCIÓN DEL RECURSO
 
 ###### Artículo 208.
 
@@ -3272,9 +3288,9 @@ En el recurso de revocación se admitirá toda clase de pruebas, excepto la test
 
 Las pruebas supervenientes podrán presentarse siempre que no se haya dictado la resolución del recurso.
 
-*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2016*
-
 Cuando el recurrente anuncie que exhibirá las pruebas en los términos de lo previsto por el último párrafo del artículo 203 de este Código, tendrá un plazo de quince días para presentarlas, contado a partir del día siguiente al de dicho anuncio.
+
+*Nota: Se adicionó un tercer párrafo mediante decreto No.100 de la LXII Legislatura, publicado en el P.O. 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
 
 ###### Artículo 209.
 
@@ -3304,8 +3320,6 @@ Transcurrido dicho plazo, el recurrente podrá decidir esperar la resolución ex
 
 ###### Artículo 213.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE DICIEMBRE DE 2016*
-
 La resolución del recurso se fundará en derecho y examinará todos y cada uno de los agravios hechos valer por el recurrente, teniendo la autoridad la facultad de invocar hechos notorios; pero cuando se trate de agravios que se refieran al fondo de la cuestión controvertida, a menos que uno de ellos resulte fundado, deberá examinarlos todos antes de entrar al análisis de los que se planteen sobre violación de requisitos formales o vicios del procedimiento.
 
 Cuando se hagan valer distintos agravios la autoridad deberá examinar primero aquéllos que puedan llevar a la revocación lisa y llana de la resolución recurrida.
@@ -3316,9 +3330,9 @@ No se podrán revocar o modificar los actos administrativos en la parte no impug
 
 La resolución expresará con claridad los actos que se modifiquen y si la modificación es parcial, se indicará el monto del crédito fiscal correspondiente.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
-
 Asimismo, en dicha resolución deberán señalarse los plazos en que la misma puede ser impugnada en el Juicio Contencioso Administrativo. Cuando en la resolución se omita el señalamiento de referencia, el contribuyente contará con el doble del plazo que establecen las disposiciones legales para interponer el juicio contencioso administrativo.
+
+*Nota: Se reformó el primer y sexto párrafo mediante decreto No.100 de la LXII Legislatura, publicado en el P.O. 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
 
 ###### Artículo 214.
 
@@ -3338,25 +3352,21 @@ Cuando se deje sin efectos el acto impugnado por la incompetencia de la autorida
 
 Si la resolución ordena realizar un determinado acto o iniciar la reposición del procedimiento, deberá cumplirse en un plazo de tres meses, contados a partir de la fecha en que dicha resolución se encuentre firme, aun cuando hayan transcurrido los plazos que señalan los artículos 68 y 74 de este Código.
 
-### Título SÉPTIMO · Título SÉPTIMO
+### TÍTULO SÉPTIMO
 
-#### Capítulo ÚNICO · De los Delitos Fiscales
+#### CAPÍTULO ÚNICO · DE LOS DELITOS FISCALES
 
 ###### Artículo 215.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
-
 Para proceder penalmente por los delitos fiscales previstos en este Capítulo será necesario que previamente el Servicio de Administración Fiscal del Estado de Campeche formule querella.
 
-*REFORMADO, P.O. 6 DE AGOSTO DE 2019*
-
-Los procesos por los delitos fiscales se sobreseerán a petición del Servicio de Administración Fiscal del Estado de Campeche, cuando los procesados paguen las contribuciones originadas por los hechos imputados, las sanciones y los recargos respectivos, o bien estos créditos fiscales queden garantizados a satisfacción del propio Servicio de Administración Fiscal del Estado de Campeche. La petición anterior se hará discrecionalmente antes de que el Ministerio Público formule alegatos de clausura y surtirá efectos respecto de las personas a que la misma se refiera. El Servicio de Administración Fiscal del Estado de Campeche, con el fin de formular ante el Ministerio Público el requisito de procedibilidad que corresponda, podrá allegarse de los datos necesarios para documentar hechos probablemente constitutivos de delitos fiscales.
+Los procesos por los delitos fiscales se sobreseerán a petición del Servicio de Administración Fiscal del Estado de Campeche, cuando los procesados paguen las contribuciones originadas por los hechos imputados, las sanciones y los recargos respectivos, o bien estos créditos fiscales queden garantizados a satisfacción del propio Servicio de Administración Fiscal del Estado de Campeche. La petición anterior se hará discrecionalmente antes de que el Ministerio Público formule alegatos de clausura y surtirá efectos respecto de las personas a que la misma se refiera. El Servicio de Administración Fiscal del Estado de Campeche, con el fin de formular ante el Ministerio Público el requisito de procedibilidad que corresponda, podrá allegarse de los datos necesarios para documentar hechos probablemente constitutivos de delitos fiscales
 
 En los delitos fiscales en que el daño o el perjuicio sea cuantificable, el Servicio de Administración Fiscal del Estado de Campeche, hará la cuantificación correspondiente en la propia denuncia o querella. La citada cuantificación sólo surtirá efectos en el procedimiento penal.
 
 El Servicio de Administración Fiscal del Estado de Campeche, en representación del Estado como víctima de los delitos a que se refiere este Código, intervendrá como coadyuvante del Ministerio Público en todos los procedimientos instaurados con motivo de la comisión de dichos delitos a través de los servidores públicos que designe, conforme a las disposiciones del Código Nacional de Procedimientos Penales.
 
-En tal carácter, el Servicio de Administración Fiscal del Estado de Campeche contará, además de los derechos procesales establecidos en el Código Nacional de Procedimientos Penales, la Ley General de Víctimas, la Ley que Establece el Sistema de Justicia para la víctimas del Estado de Campeche y demás legislación aplicable en materia penal, con los derechos de ser citado por el Juez para manifestar lo que en su derecho convenga; solicitar medidas cautelares o providencias precautorias; indicar a las autoridades judiciales el monto de la reparación del daño, que incluya la cuantificación del perjuicio fiscal con actualizaciones y recargos; intervenir en todos los actos audiencias y diligencias dentro y fuera de juicio, e interponer los recursos procedentes, así como, en su caso, el juicio de amparo.
+En tal carácter, el Servicio de Administración Fiscal del Estado de Campeche contará, además de los derechos procesales establecidos en el Código Nacional de Procedimientos Penales, la Ley General de Víctimas, la Ley que Establece el Sistema de Justicia para la Víctimas del Estado de Campeche y demás legislación aplicable en materia penal, con los derechos de ser citado por el Juez para manifestar lo que en su derecho convenga; solicitar medidas cautelares o providencias precautorias; indicar a las autoridades judiciales el monto de la reparación del daño, que incluya la cuantificación del perjuicio fiscal con actualizaciones y recargos; intervenir en todos los actos audiencias y diligencias dentro y fuera de juicio, e interponer los recursos procedentes, así como, en su caso, el juicio de amparo.
 
 Los tribunales garantizarán el amplio ejercicio de estos derechos y el Ministerio Público velará en todo momento por el exacto cumplimiento de lo dispuesto en este artículo.
 
@@ -3367,6 +3377,10 @@ I. La reincidencia atribuible al probable responsable con relación a la comisi�
 II. La cuantía del crédito fiscal que dio origen a la causa.
 
 Cuando el daño y perjuicio ocasionados exceda de diez veces la suma prevista en la fracción II del artículo 225 de éste Código, el Juez considerará la aplicación de una pena entre la media y la máxima que corresponda.
+
+*Nota: Se reformó mediante decreto No.100 de la LXII Legislatura, publicado en el P.O. 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
+
+*Nota: Se reformó el párrafo segundo mediante decreto No.73 de la LXIII Legislatura, publicado en el P.O. 0990 Segunda Sección de fecha 6 de agosto de 2019.*
 
 ###### Artículo 216.
 
@@ -3392,8 +3406,6 @@ VII. Auxilien a otro después de su ejecución, cumpliendo una promesa anterior.
 
 ###### Artículo 218.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
-
 Es responsable de encubrimiento en los delitos fiscales, quien, sin previo acuerdo y sin haber participado en él, después de la ejecución del delito:
 
 I. Con ánimo de lucro adquiera, reciba, traslade u oculte el objeto del delito a sabiendas de que provenía de éste, o si de acuerdo con las circunstancias debía presumir su ilegítima procedencia, o ayude a otro a los mismos fines;
@@ -3403,6 +3415,8 @@ II. Ayude en cualquier forma al inculpado a eludir las investigaciones de la aut
 III. Cuando derivado de la elaboración del dictamen de la determinación y pago del Impuesto sobre Nóminas, la o el contador público inscrito haya tenido conocimiento de un hecho probablemente constitutivo delito, sin haberlo informado en términos del artículo 51-B, último párrafo de este Código.
 
 El encubrimiento a que se refiere este artículo se sancionará con prisión de tres meses a seis años.
+
+*Nota: Se reformó mediante decreto No. 328 de la LXIV Legislatura, publicado en el P.O. No. 2079 Segunda Sección de fecha 29 de diciembre de 2023.*
 
 ###### Artículo 219.
 
@@ -3424,13 +3438,13 @@ Para los efectos de este Código, el delito es continuado cuando se ejecuta con 
 
 ###### Artículo 222.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
-
-La acción penal en los delitos fiscales previstos en éste Código prescribirá en tres años, contados a partir del día en que el Servicio de Administración Fiscal del Estado de Campeche tenga conocimiento del delito y del probable responsable; y si no tiene conocimiento, en cinco años que se computarán a partir de la fecha de la comisión del delito.
+La acción penal en los delitos fiscales previstos en este Código prescribirá en tres años, contados a partir del día en que el Servicio de Administración Fiscal del Estado de Campeche tenga conocimiento del delito y del probable responsable; y si no tiene conocimiento, en cinco años que se computarán a partir de la fecha de la comisión del delito.
 
 Se entiende que el Servicio de Administración Fiscal del Estado de Campeche tiene conocimiento del delito y, en su caso, del probable responsable, en la fecha que la autoridad fiscal emita el acto con el que se determinen las irregularidades o, cuando se hayan ejercido facultades de comprobación, en la fecha que se levante el acta final o se notifique el oficio de observaciones.
 
 Si previo a que venza el plazo de cinco años desde la comisión del delito, a que se refiere el primer párrafo de este artículo, el Servicio de Administración Fiscal del Estado de Campeche tiene conocimiento del delito y de su probable autor, éste tendrá derecho a solicitar el ejercicio de la acción penal, el cual prescribirá en tres años contados a partir de dicho conocimiento.
+
+*Nota: Se reformó mediante decreto No.100 de la LXII Legislatura, publicado en el P.O. 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
 
 ###### Artículo 223.
 
@@ -3438,9 +3452,9 @@ En los delitos fiscales la autoridad judicial no impondrá sanción pecuniaria; 
 
 ###### Artículo 224.
 
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
-
 Procede la sustitución de sanciones o cualquier otro beneficio a los sentenciados por delitos fiscales en los términos de la Ley Nacional de Ejecución Penal. Además de los requisitos señalados en dicho ordenamiento legal, para obtener los beneficios antes mencionados será necesario comprobar que los adeudos fiscales están cubiertos o garantizados a satisfacción del Servicio de Administración Fiscal del Estado de Campeche.
+
+*Nota: Se reformó mediante decreto No.100 de la LXII Legislatura, publicado en el P.O. 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
 
 ###### Artículo 225.
 
@@ -3448,11 +3462,7 @@ Comete el delito de defraudación fiscal quien con uso de engaños o aprovechami
 
 El delito de defraudación fiscal se sancionará con las penas siguientes:
 
-*REFORMADA, P.O. 22 DE DICIEMBRE DE 2016*
-
 I. Con pena privativa de libertad de tres meses a seis años, cuando el monto de lo defraudado no exceda de 2,700 veces el valor diario de la Unidad de Medida y Actualización; y
-
-*REFORMADA, P.O. 22 DE DICIEMBRE DE 2016*
 
 II. Con pena privativa de libertad de tres a nueve años cuando el monto de lo defraudado exceda de 2,700 veces el valor diario de la Unidad de Medida y Actualización.
 
@@ -3472,17 +3482,15 @@ d) No llevar los sistemas o registros contables a que se esté obligado conforme
 
 e) Omitir contribuciones retenidas o recaudadas;
 
-f) Manifestar datos falsos para realizar la compensación de contribuciones que no le correspondan; y
-
-*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
-
-g) Utilizar datos falsos para acreditar o disminuir contribuciones, incluyendo los manifestados en los formularios autorizados por el Servicio de Administración Fiscal del Estado de Campeche;
+f) Manifestar datos falsos para realizar la compensación de contribuciones que no le correspondan; y g) Utilizar datos falsos para acreditar o disminuir contribuciones, incluyendo los manifestados en los formularios autorizados por el Servicio de Administración Fiscal del Estado de Campeche.
 
 Cuando los delitos sean calificados, la pena que corresponda se aumentará en una mitad.
 
 No se formulará querella si quien hubiere omitido el pago total o parcial de alguna contribución u obtenido el beneficio indebido conforme a este artículo, lo entera espontáneamente con sus recargos y actualización antes de que la autoridad fiscal descubra la omisión o el perjuicio, o medie requerimiento, orden de visita o cualquier otra gestión notificada por la misma, tendiente a la comprobación del cumplimiento de las disposiciones fiscales.
 
 Para los fines de este artículo y del siguiente, se tomará en cuenta el monto de las contribuciones defraudadas en un mismo ejercicio fiscal o año calendario aun cuando se trate de contribuciones diferentes y de diversas acciones u omisiones. Lo anterior no será aplicable tratándose de pagos provisionales.
+
+*Nota: Se reformó las fracciones I y II del párrafo segundo y el inciso g) del párrafo quinto mediante decreto No.100 de la LXII Legislatura, publicado en el P.O. 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
 
 ###### Artículo 226.
 
@@ -3526,11 +3534,11 @@ No se formulará querella si, quien encontrándose en los supuestos anteriores s
 
 ###### Artículo 229.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE DICIEMBRE DE 2016*
-
 Se impondrá sanción de seis meses a tres años de prisión, al depositario o interventor designado por las autoridades fiscales que, con perjuicio del fisco estatal, disponga para sí o para otro del bien depositado, de sus productos o de las garantías que de cualquier crédito fiscal se hubieren constituido, si el valor de lo dispuesto no excede de 100 veces el valor diario de la Unidad de Medida y Actualización; cuando exceda la sanción será de uno a seis años de prisión.
 
 Igual sanción, de acuerdo al valor de dichos bienes, se aplicará al depositario que los oculte o no los ponga a disposición de la autoridad competente.
+
+*Nota: Se reformó el párrafo primero mediante decreto No. 100 de la LXII Legislatura, publicado en el P.O. 0344 Segunda Sección de fecha 22 de diciembre de 2016.*
 
 ###### Artículo 230.
 
@@ -3556,320 +3564,244 @@ Se impondrá sanción de uno a tres años de prisión, al servidor público que 
 
 ## TRANSITORIOS
 
-**Transitorio PRIMERO.**
+PRIMERO.- El presente Código entrará en vigor el día uno de enero del año dos mil nueve, previa su publicación en el Periódico Oficial del Estado.
 
-El presente Código entrará en vigor el día uno de enero del año dos mil nueve, previa su publicación en el Periódico Oficial del Estado.
+SEGUNDO.- El artículo 38 del presente Código, aplicará en relación a los créditos fiscales determinados a partir de la entrada en vigor del mismo.
 
-**Transitorio SEGUNDO.**
+TERCERO.- Los procedimientos de auditoría fiscal, de ejecución, los recursos administrativos y en general, las instancias administrativas, solicitudes o trámites iniciados con anterioridad a la entrada en vigor del presente Código, se resolverán con arreglo a las disposiciones fiscales vigentes al iniciarse los procedimientos o trámites respectivos.
 
-El artículo 38 del presente Código, aplicará en relación a los créditos fiscales determinados a partir de la entrada en vigor del mismo.
+CUARTO.- Se abroga el Código Fiscal del Estado de Campeche, publicado en el Periódico Oficial del Gobierno Constitucional del Estado de Campeche, el día 10 de diciembre de 1992.
 
-**Transitorio TERCERO.**
+QUINTO.- Para los efectos de lo dispuesto por el artículo 68 del Código Fiscal del Estado de Campeche, el plazo para la conclusión de las visitas o revisiones a que éste se refiere, se computará a partir de las que se inicien el día en que entre en vigor el presente Código.
 
-Los procedimientos de auditoria fiscal, de ejecución, los recursos administrativos y en general, las instancias administrativas, solicitudes o trámites iniciados con anterioridad a la entrada en vigor del presente Código, se resolverán con arreglo a las disposiciones fiscales vigentes al iniciarse los procedimientos o trámites respectivos.
-
-**Transitorio CUARTO.**
-
-Se abroga el Código Fiscal del Estado de Campeche, publicado en el Periódico Oficial del Gobierno Constitucional del Estado de Campeche, el día 10 de diciembre de 1992.
-
-**Transitorio QUINTO.**
-
-Para los efectos de lo dispuesto por el artículo 68 del Código Fiscal del Estado de Campeche, el plazo para la conclusión de las visitas o revisiones a que éste se refiere, se computará a partir de las que se inicien el día en que entre en vigor el presente Código.
-
-**Transitorio SEXTO.**
-
-Se derogan todas las disposiciones legales, reglamentarias y administrativas en lo que se opongan al presente decreto.
+SEXTO.- Se derogan todas las disposiciones legales, reglamentarias y administrativas en lo que se opongan al presente decreto.
 
 Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los cuatro días del mes de diciembre del año dos mil ocho.
 
-C. María del Carmen Pérez López, Diputada Presidenta.- C. Giacomina María Merino Capelline, Diputada Secretaría.- C. Elia Martínez Zamorano, Diputada Secretaría.- Rúbricas.
+C. María del Carmen Pérez López.- C. Giacomina María Merino Capelline, Diputada Secretaría.- C. María de los Ángeles López Paat, Diputada Secretaria.- Rúbricas.
 
 En cumplimiento de lo dispuesto por los artículos 48, 49 y 71 fracción XVIII de la Constitución Política del Estado, lo sanciono, mando se imprima, publique y circule para su debida observancia.
 
 Dado en el Palacio de Gobierno del Estado, en San Francisco de Campeche, Campeche, a los ocho días del mes de diciembre del año dos mil ocho.- EL GOBERNADOR CONSTITUCIONAL DEL ESTADO, C.P. JORGE CARLOS HURTADO VALDEZ.- EL SECRETARIO DE GOBIERNO, M. en D. RICARDO MEDINA FARFAN.- Rúbricas.
 
-*[N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.]*
+EXPEDIDO MEDIANTE DECRETO NUM. 183 DE LA LIX LEGISLATURA, PUBLICADO EN EL P.O. NO. 4177 DE FECHA 8 DE DICIEMBRE DE 2008.
 
-P.O. 26 DE DICIEMBRE DE 2011.
+DECRETO NO. 193, QUE REFORMÓ EL SEGUNDO PÁRRAFO AL ARTÍCULO 27; EL SEGUNDO PÁRRAFO AL ARTÍCULO 29 Y EL ARTÍCULO 42, EXPEDIDO POR LA LX LEGISLATURA, PUBLICADO EN EL P.O. NO. 4904 DE FECHA 26 DE DICIEMBRE DE 2011.
 
-**Transitorio Primero.**
+**TRANSITORIOS**
 
-El presente decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial del Estado.
+PRIMERO.- El presente decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial del Estado.
 
-**Transitorio Segundo.**
+SEGUNDO.- Se derogan todas las disposiciones legales y reglamentarias en lo que se opongan al contenido del presente decreto.
 
-Se derogan todas las disposiciones legales y reglamentarias en lo que se opongan al contenido del presente decreto.
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los quince días del mes de diciembre del año dos mil once. C. Ramón Cuauhtémoc Santini Cobos, Diputado Presidente.- C. Landy Margarita Berzunza Novelo, Diputada Secretaria.- C. José Benedicto Barony Blanquet, Diputado Secretario.- Rúbricas.- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
-P.O. 26 DE DICIEMBRE DE 2012.
+DECRETO NO. 261, QUE ADICIONÓ UN ÚLTIMO PÁRRAFO AL ARTÍCULO 3, EXPEDIDO POR LA LX LEGISLATURA, PUBLICADO EN P.O. NO. 5148 DE FECHA 26 DE DICIEMBRE 2012.
 
-**Transitorio Primero.**
+**TRANSITORIOS**
 
-El presente decreto entrará en vigor tres días después de su publicación en el Periódico Oficial del Estado, con excepción del Capítulo VI de la Ley de Control Presupuestal y Responsabilidad Hacendaria que comprende los artículos 57, 58 y 59 que entrará en vigor el 1 de enero de 2013.
+PRIMERO.- El presente decreto entrará en vigor tres días después de su publicación en el Periódico Oficial del Estado, con excepción del Capítulo VI de la Ley de Control Presupuestal y Responsabilidad Hacendaria que comprende los artículos 57, 58 y 59 que entrará en vigor el 1 de enero de 2013.
 
-**Transitorio Segundo.**
+SEGUNDO.- Se abroga la Ley de Deuda Pública del Estado de Campeche y sus Municipios de fecha 8 de septiembre de 2006, publicada en el Periódico Oficial del Estado, el día 19 de septiembre de 2006, así como todas las modificaciones que en su oportunidad se le hicieron.
 
-Se abroga la Ley de Deuda Pública del Estado de Campeche y sus Municipios de fecha 8 de septiembre de 2006, publicada en el Periódico Oficial del Estado, el día 19 de septiembre de 2006, así como todas las modificaciones que en su oportunidad se le hicieron.
+TERCERO.- Se abroga la Ley de Control Presupuestal y Gasto Público del Estado de Campeche, publicada en el Periódico Oficial del Estado el 13 de marzo de 1992, así como todas las modificaciones que en su oportunidad se le hicieron.
 
-**Transitorio Tercero.**
+CUARTO.- Se derogan todas aquellas disposiciones legales, reglamentarias y administrativas que se opongan o de cualquier forma contravengan lo previsto en el presente decreto.
 
-Se abroga la Ley de Control Presupuestal y Gasto Público del Estado de Campeche, publicada en el Periódico Oficial del Estado el 13 de marzo de 1992, así como todas las modificaciones que en su oportunidad se le hicieron.
+QUINTO.- Los entes públicos a que se refiere el Artículo 3 de la Ley de Deuda Pública del Estado de Campeche y sus Municipios aprobada mediante este decreto, deberán inscribir todos sus empréstitos, créditos o financiamientos vigentes, así como los demás actos registrables conforme a la nueva Ley de Deuda Pública del Estado de Campeche y sus Municipios, en el Registro Único de Obligaciones y Financiamientos, dentro de un plazo de ciento veinte días naturales siguientes a la entrada en vigor de este decreto.
 
-**Transitorio Cuarto.**
+SEXTO.- El Ejecutivo expedirá la reglamentación de las Leyes de Deuda Pública del Estado de Campeche y sus Municipios y, de Control Presupuestal y Responsabilidad Hacendaria del Estado de Campeche en lo que fuere necesario para su correcta observancia.
 
-Se derogan todas aquellas disposiciones legales, reglamentarias y administrativas que se opongan o de cualquier forma contravengan lo previsto en el presente decreto.
+SÉPTIMO.- La Comisión Intersecretarial a que se refiere el artículo 43 de la Ley de Control Presupuestal y Responsabilidad Hacendaria deberá quedar constituida dentro de los sesenta días siguientes a la entrada en vigor de este decreto.
 
-**Transitorio Quinto.**
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los catorce días del mes de septiembre del año dos mil doce.- C. Jorge Luis González Curi, Diputado Presidente.- C. Carlos Alberto Arjona Gutiérrez, Diputado Secretario.- C. Enrique Kú Herrera, Diputado Secretario.- Rúbricas.- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
-Los entes públicos a que se refiere el Artículo 3 de la Ley de Deuda Pública del Estado de Campeche y sus Municipios aprobada mediante este decreto, deberán inscribir todos sus empréstitos, créditos o financiamientos vigentes, así como los demás actos registrables conforme a la nueva Ley de Deuda Pública del Estado de Campeche y sus Municipios, en el Registro Único de Obligaciones y Financiamientos, dentro de un plazo de ciento veinte días naturales siguientes a la entrada en vigor de este decreto.
+DECRETO NUM. 32, QUE REFORMÓ EL ARTÍCULO 11; EL ÚLTIMO PÁRRAFO DEL ARTÍCULO 28; EL PÁRRAFO PRIMERO AL ARTÍCULO 31; EL PÁRRAFO CUARTO AL ARTÍCULO 48; LOS ARTÍCULOS 50 Y51; EL PÁRRAFO PRIMERO AL ARTÍCULO 57, LA FRACCIÓN IV AL ARTÍCULO 62; LOS PÁRRAFOS SEGUNDO Y TERCERO AL ARTÍCULO 113; SE ADICIONÓ UN PÁRRAFO SEXTO AL ARTÍCULO 48 Y UN ARTÍCULO 63 BIS, EXPEDIDO POR LA LXI LEGISLATURA, PUBLICADO EN P.O.5149 DE FECHA 27 DE DICIEMBRE DE 2012.
 
-**Transitorio Sexto.**
+**TRANSITORIOS**
 
-El Ejecutivo expedirá la reglamentación de las Leyes de Deuda Pública del Estado de Campeche y sus Municipios y, de Control Presupuestal y Responsabilidad Hacendaria del Estado de Campeche en lo que fuere necesario para su correcta observancia.
+PRIMERO.- El presente decreto entrará en vigor el día primero de enero del año dos mil trece, previa publicación en el Periódico Oficial del Estado.
 
-**Transitorio Séptimo.**
+SEGUNDO.- Se derogan todas las disposiciones legales y reglamentarias en lo que se opongan al contenido del presente decreto.
 
-La Comisión Intersecretarial a que se refiere el artículo 43 de la Ley de Control Presupuestal y Responsabilidad Hacendaria deberá quedar constituida dentro de los sesenta días siguientes a la entrada en vigor de este decreto.
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los diecinueve días del mes de diciembre del año dos mil doce. C. José Manuel Manrique Mendoza, Diputado Presidente.- C. Humberto Manuel Cauich Jesús, Diputado Secretario.- C. Teida García Córdova, Diputado Secretario.- Rúbricas.- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
-P.O. 27 DE DICIEMBRE DE 2012.
+DECRETO 286, QUE REFORMÓ EL ARTÍCULO 194, EXPEDIDO POR LA LXI LEGISLATURA, PUBLICADO EN P.O. No. 0028 SEGUNDA SECCIÓN DE FECHA 14 DE SEPTIEMBRE DE 2015.
 
-**Transitorio Primero.**
+**TRANSITORIOS**
 
-El presente decreto entrará en vigor el día primero de enero del año dos mil trece, previa publicación en el Periódico Oficial del Estado.
+PRIMERO.- El presente decreto entrará en vigor a los 10 días siguientes de su publicación en el Periódico Oficial del Estado.
 
-**Transitorio Segundo.**
+SEGUNDO.- Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
 
-Se derogan todas las disposiciones legales y reglamentarias en lo que se opongan al contenido del presente decreto.
+TERCERO.- Se abroga la Ley para el Funcionamiento, Expedición y Revalidación de Licencias y Permisos a Distribuidores y Comercializadores de Bebidas Alcohólicas del Estado de Campeche publicada en el Periódico Oficial del Estado de Campeche con fecha 30 de mayo de 1996.
 
-P.O. 14 DE SEPTIEMBRE DE 2015.
+CUARTO.-. Quedan sin efectos los Convenios de Colaboración Administrativa en Materia Hacendaria de Ingresos, relativo a la Coordinación de Acciones de Inspección y Vigilancia, y Delegación de Facultades del cumplimiento de la Ley para el Funcionamiento, Expedición y Revalidación de Licencias y Permisos a Distribuidores y Comercializadores de Bebidas Alcohólicas celebrados por el Gobierno del Estado de Campeche con los Ayuntamientos de los Municipios de Calakmul, Calkiní, Campeche, Candelaria, Carmen, Champotón, Escárcega, Hecelchakán, Hopelchén, Palizada y Tenabo suscritos bajo la vigencia de la Ley que se abroga.
 
-**Transitorio PRIMERO.**
+QUINTO.- Aquellas personas físicas o morales que al 31 de diciembre de 2015 ostenten la titularidad de licencia vigente que hubieren efectuado su renovación para el ejercicio fiscal 2015, estarán exentas, por única ocasión, en el pago de derechos por la obtención de la nueva licencia con vigencia de 15 años; concluida la vigencia de la primera licencia por 15 años, las subsecuentes sí causarán los derechos que por su expedición establece la Ley de Hacienda del Estado de Campeche. Esta excepción no será aplicable para aquellas personas físicas y morales que a partir de la vigencia de esta Ley soliciten licencia para nuevo establecimiento o, que habiendo tenido licencia, ésta no haya sido renovada dentro del plazo de la Ley que se abroga.
 
-El presente decreto entrará en vigor a los 10 días siguientes de su publicación en el Periódico Oficial del Estado.
+SEXTO.- El Titular del Poder Ejecutivo del Estado deberá expedir el Reglamento de la presente Ley en un término de noventa días naturales a partir de la entrada en vigor de la misma.
 
-**Transitorio SEGUNDO.**
+SÉPTIMO.- Los licenciatarios, permisionarios, franquiciatarios, administradores, responsables o encargados de los establecimientos contarán con sesenta días naturales contados a partir de la publicación de la presente Ley, para llevar a cabo la regularización de la situación de sus giros y establecimientos, de conformidad con lo establecido en esta Ley.
 
-Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
+OCTAVO.- Las licencias expedidas bajo la Ley que se abroga, mantendrán su vigencia solamente durante el ejercicio fiscal 2015, no obstante, les serán aplicables toda la regulación que esta nueva Ley establece. Para el ejercicio fiscal 2016 todas las licencias tendrán el tratamiento de esta nueva Ley y se regirán conforme a ésta.
 
-**Transitorio TERCERO.**
+NOVENO.- La Junta Reguladora deberá instalarse en los primeros 15 días hábiles siguientes a partir de la entrada en vigor de esta Ley. En el caso de cambio de gobierno la instalación será dentro de los 45 días naturales siguientes al cambio del mismo.
 
-Se abroga la Ley para el Funcionamiento, Expedición y Revalidación de Licencias y Permisos a Distribuidores y Comercializadores de Bebidas Alcohólicas del Estado de Campeche publicada en el Periódico Oficial del Estado de Campeche con fecha 30 de mayo de 1996
-
-**Transitorio CUARTO.**
-
-Quedan sin efectos los Convenios de Colaboración Administrativa en Materia Hacendaría de Ingresos, relativo a la Coordinación de Acciones de Inspección y Vigilancia, y Delegación de Facultades del cumplimiento de la Ley para el Funcionamiento, Expedición y Revalidación de Licencias y Permisos a Distribuidores y Comercializadores de Bebidas Alcohólicas celebrados por el Gobierno del Estado de Campeche con los Ayuntamientos de los Municipios de Calakmúl, Calkiní, Campeche, Candelaria, Carmen, Champotón, Escárcega, Hecelchakán, Hopelchén, Palizada y Tenabo suscritos bajo la vigencia de la Ley que se abroga.
-
-**Transitorio QUINTO.**
-
-Aquellas personas físicas o morales que al 31 de diciembre de 2015 ostenten la titularidad de licencia vigente que hubieren efectuado su renovación para el ejercicio fiscal 2015, estarán exentas, por única ocasión, en el pago de derechos por la obtención de la nueva licencia con vigencia de 15 años; concluida la vigencia de la primera licencia por 15 años, las subsecuentes sí causarán los derechos que por su expedición establece la Ley de Hacienda del Estado de Campeche. Esta excepción no será aplicable para aquellas personas físicas y morales que a partir de la vigencia de esta Ley soliciten licencia para nuevo establecimiento o, que habiendo tenido licencia, ésta no haya sido renovada dentro del plazo de la Ley que se abroga.
-
-**Transitorio SEXTO.**
-
-El Titular del Poder Ejecutivo del Estado deberá expedir el Reglamento de la presente Ley en un término de noventa días naturales a partir de la entrada en vigor de la misma.
-
-**Transitorio SÉPTIMO.**
-
-Los licenciatarios, permisionarios, franquiciatarios, administradores, responsables o encargados de los establecimientos contarán con sesenta días naturales contados a partir de la publicación de la presente Ley, para llevar a cabo la regularización de la situación de sus giros y establecimientos, de conformidad con lo establecido en esta Ley.
-
-**Transitorio OCTAVO.**
-
-Las licencias expedidas bajo la Ley que se abroga, mantendrán su vigencia solamente durante el ejercicio fiscal 2015, no obstante, les serán aplicables toda la regulación que esta nueva Ley establece. Para el ejercicio fiscal 2016 todas las licencias tendrán el tratamiento de esta nueva Ley y se regirán conforme a ésta.
-
-**Transitorio NOVENO.**
-
-La Junta Reguladora deberá instalarse en los primeros 15 días hábiles siguientes a partir de la entrada en vigor de esta Ley. En el caso de cambio de gobierno la instalación será dentro de los 45 días naturales siguientes al cambio del mismo.
-
-**Transitorio DECIMO.**
-
-Los recursos que se perciban por concepto de derechos por arrendamiento o comodato de las licencias, serán destinadas para constituir un Fondo para la Atención de Adicciones y Fomento al Deporte. Los recursos que obtenga el Estado por los conceptos restantes en la materia que esta Ley regula, serán destinados prioritariamente a la verificación, control, vigilancia, inspección de establecimientos del ramo, adecuación de instalaciones destinadas para las áreas de arresto administrativo, adquisición de mobiliario y equipo de alcoholimetría, así como para educación y prevención para un consumo responsable. Los remanentes ingresarán al gasto público en general.
+DÉCIMO.- Los recursos que se perciban por concepto de derechos por arrendamiento o comodato de las licencias, serán destinadas para constituir un Fondo para la Atención de Adicciones y Fomento al Deporte. Los recursos que obtenga el Estado por los conceptos restantes en la materia que esta Ley regula, serán destinados prioritariamente a la verificación, control, vigilancia, inspección de establecimientos del ramo, adecuación de instalaciones destinadas para las áreas de arresto administrativo, adquisición de mobiliario y equipo de alcoholimetría, así como para educación y prevención para un consumo responsable. Los remanentes ingresarán al gasto público en general.
 
 UNDÉCIMO.- Para el caso de la obligación contenida en la fracción XI del artículo 9 de esta Ley, se concede un plazo de hasta 2 años contados a partir de la vigencia de esta ley para su debido cumplimiento a cargo de los propietarios, franquiciatarios, representantes legales o encargados de los locales o establecimientos en que se expendan bebidas alcohólicas.
 
-P.O. 22 DE DICIEMBRE DE 2016.
+Dado en el Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los dos días del mes de septiembre del año dos mil quince. C. Ramón Gabriel Ochoa Peña, Diputado Presidente.- C. Jesús Antonio Quiñones Loeza, Diputado Secretario.- C. Adda Luz Ferrer González, Diputada Secretaria.- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -- - - - - - - - - - - - - - - -
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 100 POR EL QUE “SE REFORMAN LOS ARTÍCULOS 3, PRIMERO Y CUARTO PÁRRAFOS; 6, SEGUNDO PÁRRAFO; 16; 17, PRIMERO, SEGUNDO, TERCERO, SEXTO, NOVENO Y DECIMO PÁRRAFOS; 28; 29, QUINTO PÁRRAFO Y LA FRACCIÓN II DEL SEXTO PÁRRAFO; 30, TERCERO Y CUARTO PÁRRAFOS; 32, FRACCIÓN I DEL APARTADO A) DEL PRIMER PÁRRAFO Y CUARTO PÁRRAFO; 33, CUARTO Y QUINTO PÁRRAFOS; 38; 39; 46, TERCER PÁRRAFO; 47, TERCER Y QUINTO PÁRRAFOS, Y LA FRACCIÓN VII DEL PÁRRAFO SEXTO; 48, PRIMERO Y SEGUNDO PÁRRAFOS; 50; 56; 57, PRIMER PÁRRAFO; 61, FRACCIÓN VII DEL PRIMER PÁRRAFO; 63-BIS, EL INCISO G) DEL SEGUNDO PÁRRAFO; 68, LA FRACCIÓN VII DEL SEGUNDO PÁRRAFO; 75, CUARTO PÁRRAFO; 79, PRIMERO Y SEGUNDO PÁRRAFOS; 80; 83, FRACCIÓN II; 84, TERCERO Y CUARTO PÁRRAFOS; 88, PÁRRAFO PRIMERO; 89; 90; 91; 92; 93; 94; 95; 96, SEGUNDO PÁRRAFO DE LA FRACCIÓN II; 98; 101; 103; 106, SEGUNDO PÁRRAFO; 107; 110; 111; 113; 114; 118, FRACCIÓN I DEL PÁRRAFO PRIMERO Y SEGUNDO PÁRRAFO; 120, FRACCIÓN I DEL SEGUNDO PÁRRAFO; 122, SEGUNDO PÁRRAFO; 128, PÁRRAFO PRIMERO; 130; 133; 139; 141 FRACCIÓN I DEL PRIMER PÁRRAFO; 145, PRIMER PÁRRAFO Y SU FRACCIÓN I; 146, PÁRRAFO TERCERO; 153; 155; 165; 170, PÁRRAFO PRIMERO; 176; 177; 178; 179; 180; 181, PÁRRAFO PRIMERO; 183; 188; 191, PÁRRAFO PRIMERO; 193; 194, PÁRRAFO TERCERO; 197, FRACCIÓN II; 199, PÁRRAFO TERCERO; 200; 213, PRIMERO Y SEXTO PÁRRAFOS; 215; 222; 224; 225, FRACCIONES I Y II DEL SEGUNDO PÁRRAFO Y EL INCISO G) DEL QUINTO PÁRRAFO Y 229, PÁRRAFO; SE ADICIONAN, UN SEGUNDO PÁRRAFO AL ARTÍCULO 25; UN SEGUNDO PÁRRAFO A LA FRACCIÓN I DEL ARTÍCULO 41; LOS ARTÍCULOS 142-BIS Y 142-TER; UNA FRACCIÓN III AL ARTÍCULO 163; UN SEXTO PÁRRAFO AL ARTÍCULO 203; UN PÁRRAFO TERCERO AL ARTÍCULO 208; SE DEROGAN LAS FRACCIONES III Y IV DEL ARTÍCULO 189; EL ARTÍCULO 190; LA FRACCIÓN VI DEL ARTÍCULO 204 Y EL ARTÍCULO 207 TODOS DEL CÓDIGO FISCAL DEL ESTADO DE CAMPECHE”.]*
+DECRETO 100, QUE REFORMÓ LOS ARTÍCULOS 3, PRIMERO Y CUARTO PÁRRAFOS; 6, SEGUNDO PÁRRAFO; 16; 17, PRIMERO. , SEGUNDO, TERCERO, SEXTO, NOVENO Y DÉCIMO PÁRRAFOS; 28; 29, QUINTO PÁRRAFO Y LA FRACCIÓN II DEL SEXTO PÁRRAFO; 30, TERCERO Y CUARTO PÁRRAFOS; 32, FRACCIÓN I DEL APARTADO A) DEL PRIMER PÁRRAFO Y CUARTO PÁRRAFO ; 33, CUARTO Y QUINTO PÁRRAFOS; 38; 39; 46, TERCER PÁRRAFO; 47, TERCER Y QUINTO PÁRRAFOS, Y LA FRACCIÓN VII DEL PÁRRAFO SEXTO; 48, PRIMERO Y SEGUNDO PÁRRAFOS; 50; 56; 57, PRIMER PÁRRAFO; 61, FRACCIÓN VII DEL PRIMER PÁRRAFO; 63-BIS, EL INCISO G) DEL SEGUNDO PÁRRAFO; 68, LA FRACCIÓN VII DEL SEGUNDO PÁRRAFO; 75, CUARTO PÁRRAFO; 79, PRIMERO Y SEGUNDO PÁRRAFOS; 80; 83, FRACCIÓN II; 84, TERCERO Y CUARTO PÁRRAFOS; 88, PÁRRAFO PRIMERO; 89; 90; 91; 92; 93; 94; 95; 96, SEGUNDO PÁRRAFO DE LA FRACCIÓN II; 98; 101; 103; 106, SEGUNDO PÁRRAFO; 107; 110; 111; 113; 114; 118, FRACCIÓN I DEL PÁRRAFO PRIMERO Y SEGUNDO PÁRRAFO; 120, FRACCIÓN I DEL SEGUNDO PÁRRAFO; 122, SEGUNDO PÁRRAFO; 128, PÁRRAFO PRIMERO; 130; 133; 139; 141 FRACCIÓN I DEL PRIMER PÁRRAFO; 145, PRIMER PÁRRAFO Y SU FRACCIÓN I; 146, PÁRRAFO TERCERO; 153; 155; 165; 170, PÁRRAFO PRIMERO; 176;177; 178; 179; 180; 181, PÁRRAFO PRIMERO; 183; 188; 191, PÁRRAFO PRIMERO; 193; 194, PÁRRAFO TERCERO; 197, FRACCIÓN II; 199, PÁRRAFO TERCERO; 200; 213, PRIMERO Y SEXTO PÁRRAFOS; 215; 222; 224; 225, FRACCIONES I Y II DEL SEGUNDO PÁRRAFO Y EL INCISO G) DEL QUINTO PÁRRAFO Y 229; ADICIONÓ UN SEGUNDO PÁRRAFO AL ARTÍCULO 25; UN SEGUNDO PÁRRAFO A LA FRACCIÓN I DEL ARTÍCULO 41; LOS ARTÍCULOS 142- BIS Y 142-TER; UNA FRACCIÓN III AL ARTÍCULO 163; UN SEXTO PÁRRAFO AL ARTÍCULO 203; UN PÁRRAFO TERCERO AL ARTÍCULO 208; Y DEROGÓ LAS FRACCIONES III Y IV DEL ARTÍCULO 189; EL ARTÍCULO 190; LA FRACCIÓN VI DEL ARTÍCULO 204 Y EL ARTÍCULO 207, EXPEDIDO POR LA LXII LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL No. 0344 SEGUNDA SECCIÓN DE FECHA 22 DE DICIEMBRE DE 2016.
 
-**Transitorio PRIMERO.**
+**TRANSITORIOS**
 
-Las modificaciones a las disposiciones contenidas en la Ley Orgánica de la Administración Pública del Estado de Campeche entrarán en vigor al día siguiente de la publicación de este decreto en el Periódico Oficial del Estado de Campeche. El sistema de registros y control de las erogaciones personales deberá estar en operación a más tardar el 1 de enero de 2018.
+PRIMERO.- Las modificaciones a las disposiciones contenidas en la Ley Orgánica de la Administración Pública del Estado de Campeche entrarán en vigor al día siguiente de la publicación de este decreto en el Periódico Oficial del Estado de Campeche. El sistema de registros y control de las erogaciones personales deberá estar en operación a más tardar el 1 de enero de 2018.
 
-**Transitorio SEGUNDO.**
+SEGUNDO.- La Ley del Servicio de Administración Fiscal del Estado de Campeche, las modificaciones contenidas en la Ley de Hacienda del Estado de Campeche, el Código Fiscal del Estado de Campeche y la Ley de Firma Electrónica Avanzada y Uso de Medios Electrónicos del Estado de Campeche entrarán en vigor el día 1 de abril de 2017.
 
-La Ley del Servicio de Administración Fiscal del Estado de Campeche, las modificaciones contenidas en la Ley de Hacienda del Estado de Campeche, el Código Fiscal del Estado de Campeche y la Ley de Firma Electrónica Avanzada y Uso de Medios Electrónicos del Estado de Campeche entrarán en vigor el día 1 de abril de 2017.
+TERCERO.- Se derogan todas las disposiciones legales, reglamentarias y administrativas, de igual o menor jerarquía, del marco jurídico estatal que se opongan al presente decreto.
 
-**Transitorio TERCERO.**
+CUARTO.- El Ejecutivo del Estado expedirá el Reglamento Interior del Servicio de Administración Fiscal del Estado de Campeche, con la anticipación debida con la finalidad de que entre en vigor de manera simultánea con la Ley del Servicio de Administración Fiscal del Estado de Campeche el día 1 de abril de 2017.
 
-Se derogan todas las disposiciones legales, reglamentarias y administrativas, de igual o menor jerarquía, del marco jurídico estatal que se opongan al presente decreto.
+QUINTO.- La Secretaría establecerá los mecanismos para la readscripción de los trabajadores de base que vienen prestando sus servicios a la misma, y que deban incorporarse al Servicio de Administración Fiscal del Estado de Campeche. Los derechos de estos trabajadores serán respetados y en ningún caso serán afectados por la reorganización que implica el presente ordenamiento.
 
-**Transitorio CUARTO.**
+SEXTO. - Las referencias que se hacen y atribuciones que se otorgan en otras leyes, reglamentos y demás disposiciones a la Secretaría de Finanzas o a cualquiera de sus unidades administrativas, se entenderán hechas al Servicio de Administración Fiscal del Estado de Campeche, cuando se trate de atribuciones vinculadas con la materia objeto de la Ley del Servicio de Administración Fiscal del Estado de Campeche, el Reglamento Interior del Servicio de Administración Fiscal del Estado de Campeche o cualquier otra disposición jurídica que emane de ellos.
 
-El Ejecutivo del Estado expedirá el Reglamento Interior del Servicio de Administración Fiscal del Estado de Campeche, con la anticipación debida con la finalidad de que entre en vigor de manera simultánea con la Ley del Servicio de Administración Fiscal del Estado de Campeche el día 1 de abril de 2017.
+SÉPTIMO.- Los asuntos que a la fecha de entrada en vigor de la presente Ley se encuentren en trámite ante alguna de las unidades administrativas de la Subsecretaría de Ingresos, de la Procuraduría Fiscal y de la Dirección General de Auditoría Fiscal de la Secretaría y que pasen a formar parte del Servicio de Administración Fiscal del Estado de Campeche, o los recursos administrativos interpuestos en contra de actos o resoluciones de tales unidades administrativas, se seguirán tramitando ante el Servicio de Administración Fiscal del Estado de Campeche y serán resueltos por el mismo, cuando se encuentren vinculados con la materia objeto de la Ley del Servicio de Administración Fiscal del Estado de Campeche, el Reglamento Interior del Servicio de Administración Fiscal del Estado de Campeche y cualquier otra disposición jurídica que emane de ellos.
 
-**Transitorio QUINTO.**
+OCTAVO.- Los juicios en los que sea parte la Secretaría de Finanzas por actos de las unidades administrativas adscritas a la Subsecretaría de Ingresos, de la Procuraduría Fiscal y de la Dirección General de Auditoría Fiscal que pasen a formar parte del Servicio de Administración Fiscal del Estado de Campeche, que a la entrada en vigor de la presente Ley se encuentren en trámite ante los Tribunales del fuero federal, o cualquier otra instancia jurisdiccional, los continuará tramitando el Servicio de Administración Fiscal del Estado de Campeche a través de sus unidades administrativas competentes hasta su total conclusión, para lo cual ejercitarán las acciones, excepciones y defensas que correspondan a las autoridades señaladas en los juicios, ante dichos tribunales.
 
-La Secretaría establecerá los mecanismos para la readscripción de los trabajadores de base que vienen prestando sus servicios a la misma, y que deban incorporarse al Servicio de Administración Fiscal del Estado de Campeche. Los derechos de estos trabajadores serán respetados y en ningún caso serán afectados por la reorganización que implica el presente ordenamiento.
+NOVENO.- Los amparos contra actos de las unidades administrativas adscritas a la Subsecretaría de Ingresos, de la Procuraduría Fiscal y de la Dirección General de Auditoría Fiscal de la Secretaría de Finanzas que pasen a formar parte del Servicio de Administración Fiscal del Estado de Campeche, cuya interposición les sea notificado con el carácter de autoridades responsables o de terceros perjudicados con anterioridad a la entrada en vigor de la Ley del Servicio de Administración Fiscal del Estado de Campeche, continuarán siendo llevados en su tramitación hasta su total conclusión por el Servicio de Administración Fiscal del Estado de Campeche.
 
-**Transitorio SEXTO.**
+DÉCIMO. – La Secretaría de Finanzas dispondrá lo conducente a fin de que, a partir de la entrada en vigor de la Ley del Servicio de Administración Fiscal del Estado de Campeche, los bienes muebles e inmuebles, materiales y financieros, así como los archivos y expedientes con los que actualmente cuentan las unidades administrativas adscritas a la Subsecretaría de Ingresos de la Secretaría, de la Procuraduría Fiscal y de la Dirección General de Auditoría Fiscal pasen a formar parte del Servicio de Administración Fiscal del Estado de Campeche, para el ejercicio de las atribuciones vinculadas con la materia objeto de la mencionada Ley, su Reglamento y cualquier otra disposición jurídica que emane de ellos. Para tales efectos se deberán formalizar las actas de entrega- recepción correspondientes, en términos de las disposiciones jurídicas aplicables.
 
-Las referencias que se hacen y atribuciones que se otorgan en otras leyes, reglamentos y demás disposiciones a la Secretaría de Finanzas o a cualquiera de sus unidades administrativas, se entenderán hechas al Servicio de Administración Fiscal del Estado de Campeche, cuando se trate de atribuciones vinculadas con la materia objeto de la Ley del Servicio de Administración Fiscal del Estado de Campeche, el Reglamento Interior del Servicio de Administración Fiscal del Estado de Campeche o cualquier otra disposición jurídica que emane de ellos.
+UNDÉCIMO. – Los ajustes en materia de programación, presupuesto, estructuras y contabilidad que genere la creación del Servicio de Administración Fiscal del Estado de Campeche, podrán hacerse paulatinamente durante el ejercicio fiscal 2017.
 
-**Transitorio SÉPTIMO.**
+DÉCIMO SEGUNDO. – El Servicio de Administración Fiscal del Estado de Campeche podrá continuar utilizando el sistema informático actual o implementar un sistema informático propio. En el caso de la firma electrónica avanzada podrá implementarla a través de medios propios o a través de convenios con terceros.
 
-Los asuntos que a la fecha de entrada en vigor de la presente Ley se encuentren en trámite ante alguna de las unidades administrativas de la Subsecretaria de Ingresos, de la Procuraduría Fiscal y de la Dirección General de Auditoría Fiscal de la Secretaría y que pasen a formar parte del Servicio de Administración Fiscal del Estado de Campeche, o los recursos administrativos interpuestos en contra de actos o resoluciones de tales unidades administrativas, se seguirán tramitando ante el Servicio de Administración Fiscal del Estado de Campeche y serán resueltos por el mismo, cuando se encuentren vinculados con la materia objeto de la Ley del Servicio de Administración Fiscal del Estado de Campeche, el Reglamento Interior del Servicio de Administración Fiscal del Estado de Campeche y cualquier otra disposición jurídica que emane de ellos.
+DÉCIMO TERCERO.– Las referencias que se hacen y atribuciones que se otorgan en el Código Fiscal del Estado de Campeche y en otras leyes, reglamentos, acuerdos y demás disposiciones jurídicas del marco jurídico del Estado, a la Secretaría de Finanzas de la Administración Pública del Estado de Campeche o a cualquiera de sus unidades administrativas, se entenderán hechas al Servicio de Administración Fiscal del Estado de Campeche cuando se trate de atribuciones vinculadas con la materia objeto de la Ley que crea y regula dicho órgano o cualquier otra disposición jurídica que emane de ellos.
 
-**Transitorio OCTAVO.**
+DÉCIMO CUARTO.- Las facultades conferidas al Estado de Campeche en el o los convenios de Colaboración Administrativa en materia Fiscal Federal y sus anexos, celebrados entre el Gobierno Federal, por conducto de la Secretaria de Hacienda y Crédito Público, y el Gobierno del Estado de Campeche, así como todos los Convenios de Colaboración Administrativa en materia Hacendaria de Ingresos celebrados entre el Estado de Campeche y sus municipios, se entenderán también conferidas todas esas facultades al Órgano Administrativo Desconcentrado denominado “Servicio de Administración Fiscal del Estado de Campeche”.
 
-Los juicios en los que sea parte la Secretaría de Finanzas por actos de las unidades administrativas adscritas a la Subsecretaria de Ingresos, de la Procuraduría Fiscal y de la Dirección General de Auditoría Fiscal que pasen a formar parte del Servicio de Administración Fiscal del Estado de Campeche, que a la entrada en vigor de la presente Ley se encuentren en trámite ante los Tribunales del fuero federal, o cualquier otra instancia jurisdiccional, los continuará tramitando el Servicio de Administración Fiscal del Estado de Campeche a través de sus unidades administrativas competentes hasta su total conclusión, para lo cual ejercitarán las acciones, excepciones y defensas que correspondan a las autoridades señaladas en los juicios, ante dichos tribunales.
+DÉCIMO QUINTO.- Los asuntos pendientes de resolver por la Secretaría de Finanzas de la Administración Pública del Estado de Campeche a la entrada en vigor de este decreto, cuyas facultades se sustenten en el Código Fiscal del Estado, los resolverá el Servicio de Administración Fiscal del Estado de Campeche, salvo disposición específica en contrario.
 
-**Transitorio NOVENO.**
+DÉCIMO SEXTO.- El plazo para el cómputo de la prescripción a que se refiere el párrafo quinto del artículo 39 del Código Fiscal del Estado, será aplicable para los créditos fiscales que hayan sido exigidos a partir del 1 de enero de 2008. Tratándose de los créditos fiscales exigibles con anterioridad al 1 de enero de 2008, el Servicio de Administración Fiscal del Estado de Campeche tendrá un plazo máximo de dos años para hacer efectivo el cobro de dichos créditos contados a partir de la entrada en vigor del presente decreto, siempre que se trate de créditos que no se encuentren controvertidos en dicho periodo; de controvertirse, el plazo máximo de dos años será suspendido. La aplicación de la presente disposición no configurará responsabilidad administrativa para servidores públicos encargados de la ejecución y cobro de créditos fiscales, siempre y cuando realicen las gestiones de cobro correspondientes.
 
-Los amparos contra actos de las unidades administrativas adscritas a la Subsecretaría de Ingresos, de la Procuraduría Fiscal y de la Dirección General de Auditoría Fiscal de la Secretaría de Finanzas que pasen a formar parte del Servicio de Administración Fiscal del Estado de Campeche, cuya interposición les sea notificado con el carácter de autoridades responsables o de terceros perjudicados con anterioridad a la entrada en vigor de la Ley del Servicio de Administración Fiscal del Estado de Campeche, continuarán siendo llevados en su tramitación hasta su total conclusión por el Servicio de Administración Fiscal del Estado de Campeche.
+DÉCIMO SÉPTIMO.– La conversión de las tarifas, cuotas, derechos, multas y demás valores expresados en salarios mínimos generales diarios vigentes a Unidades de Medida y Actualización, se realizan en cumplimiento del artículo tercero transitorio del decreto por el que se declaran reformadas y adicionadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de desindexación del salario mínimo, publicado en el Diario Oficial de la Federación el veintisiete de enero de dos mil dieciséis.
 
-**Transitorio DÉCIMO.**
+DÉCIMO OCTAVO.- Las referencias al Registro Único de Obligaciones y Financiamientos se entenderán hechas al Registro de Empréstitos y Obligaciones.
 
-La Secretaría de Finanzas dispondrá lo conducente a fin de que, a partir de la entrada en vigor de la Ley del Servicio de Administración Fiscal del Estado de Campeche, los bienes muebles e inmuebles, materiales y financieros, así como los archivos y expedientes con los que actualmente cuentan las unidades administrativas adscritas a la Subsecretaría de Ingresos de la Secretaría, de la Procuraduría Fiscal y de la Dirección General de Auditoría Fiscal pasen a formar parte del Servicio de Administración Fiscal del Estado de Campeche, para el ejercicio de las atribuciones vinculadas con la materia objeto de la mencionada Ley, su Reglamento y cualquier otra disposición jurídica que emane de ellos. Para tales efectos se deberán formalizar las actas de entrega- recepción correspondientes, en términos de las disposiciones jurídicas aplicables.
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los seis días del mes de diciembre del año dos mil dieciséis.
 
-UNDÉCIMO.- Los ajustes en materia de programación, presupuesto, estructuras y contabilidad que genere la creación del Servicio de Administración Fiscal del Estado de Campeche, podrán hacerse paulatinamente durante el ejercicio fiscal 2017.
+C. Juan Carlos Damián Vera, Diputado Presidente.- C. Leticia del Rosario Enríquez Cachón, Diputada Secretaria.- C. Sandra Guadalupe Sánchez Díaz, Diputada Secretaria.-- - - - - - - - - - - - - - - - - - - - - - - -
 
-**Transitorio DÉCIMO SEGUNDO.**
+DECRETO 279, QUE REFORMÓ LOS ARTÍCULOS 1, PÁRRAFO TERCERO; 3, FRACCIÓN I; 29, PÁRRAFO QUINTO; 41; 42, PÁRRAFO PRIMERO; 43, FRACCIÓN IV; 47, PÁRRAFO TERCERO; 48; 50; 53, PÁRRAFO SEGUNDO; 59; 61; 63; 63 BIS; 69, PÁRRAFO QUINTO; 83; 84, ÚLTIMO PÁRRAFO; 91, FRACCIÓN II; 92; 100; 101; 104, PÁRRAFO PRIMERO; Y 198; ADICIONÓ UN ÚLTIMO PÁRRAFO AL ARTÍCULO 9; EL ARTÍCULO 37 BIS; UN ÚLTIMO PÁRRAFO AL ARTÍCULO 47; ASÍ COMO LOS ARTÍCULOS 63 TER Y 63 QUÁTER Y DEROGÓ EL ARTÍCULO 51 Y LA FRACCIÓN VI DEL ARTÍCULO 90, EXPEDIDO POR LA LXII LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 0706 SEGUNDA SECCIÓN DE FECHA 15 DE JUNIO DE 2018.
 
-El Servicio de Administración Fiscal del Estado de Campeche podrá continuar utilizando el sistema informático actual o implementar un sistema informático propio. En el caso de la firma electrónica avanzada podrá implementarla a través de medios propios o a través de convenios con terceros.
+**TRANSITORIOS**
 
-**Transitorio DÉCIMO TERCERO.**
+PRIMERO. - El presente decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Estado de Campeche.
 
-Las referencias que se hacen y atribuciones que se otorgan en el Código Fiscal del Estado de Campeche y en otras leyes, reglamentos, acuerdos y demás disposiciones jurídicas del marco jurídico del Estado, a la Secretaría de Finanzas de la Administración Pública del Estado de Campeche o a cualquiera de sus unidades administrativas, se entenderán hechas al Servicio de Administración Fiscal del Estado de Campeche cuando se trate de atribuciones vinculadas con la materia objeto de la Ley que crea y regula dicho órgano o cualquier otra disposición jurídica que emane de ellos.
+SEGUNDO. - En un plazo no mayor a 90 días posteriores a la entrada en vigor del presente decreto, deberá adecuarse la Ley para el Fomento de las Actividades Económicas y Empresariales en el Estado de Campeche y la demás legislación estatal que corresponda.
 
-**Transitorio DÉCIMO CUARTO.**
+TERCERO. - Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente Decreto.
 
-Las facultades conferidas al Estado de Campeche en el o los convenios de Colaboración Administrativa en materia Fiscal Federal y sus anexos, celebrados entre el Gobierno Federal, por conducto de la Secretaría de Hacienda y Crédito Público, y el Gobierno del Estado de Campeche, así como todos los Convenios de Colaboración Administrativa en materia Hacendaria de Ingresos celebrados entre el Estado de Campeche y sus municipios, se entenderán también conferidas todas esas facultades al Órgano Administrativo Desconcentrado denominado "Servicio de Administración Fiscal del Estado de Campeche".
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los catorce días del mes de junio del año dos mil dieciocho.
 
-**Transitorio DÉCIMO QUINTO.**
+C. Leticia del Rosario Enríquez Cachón, Diputada Presidenta.- C. Silverio Baudelio Cruz Quevedo, Diputado Secretario.- C. Guadalupe Tejocote González, Diputada Secretaria.- - - - - - - - - - - - - - - - - - - -
 
-Los asuntos pendientes de resolver por la Secretaría de Finanzas de la Administración Pública del Estado de Campeche a la entrada en vigor de este decreto, cuyas facultades se sustenten en el Código Fiscal del Estado, los resolverá el Servicio de Administración Fiscal del Estado de Campeche, salvo disposición especifica en contrario.
+DECRETO 73, QUE DEROGÓ LA FRACCIÓN VII DEL ARTÍCULO 61 Y SE REFORMÓ LOS ARTÍCULOS 63 BIS; EL PÁRRAFO PRIMERO DEL ARTÍCULO 92 Y EL PÁRRAFO SEGUNDO DEL ARTÍCULO 215 DEL CÓDIGO FISCAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXIII LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL No. 0990 SEGUNDA SECCIÓN DE FECHA 6 DE AGOSTO DE 2019.
 
-**Transitorio DÉCIMO SEXTO.**
+**TRANSITORIOS**
 
-El plazo para el cómputo de la prescripción a que se refiere el párrafo quinto del artículo 39 del Código Fiscal del Estado, será aplicable para los créditos fiscales que hayan sido exigidos a partir del 1 de enero de 2008. Tratándose de los créditos fiscales exigibles con anterioridad al 1 de enero de 2008, el Servicio de Administración Fiscal del Estado de Campeche tendrá un plazo máximo de dos años para hacer efectivo el cobro de dichos créditos contados a partir de la entrada en vigor del presente decreto, siempre que se trate de créditos que no se encuentren controvertidos en dicho periodo; de controvertirse, el plazo máximo de dos años será suspendido. La aplicación de la presente disposición no configurará responsabilidad administrativa para servidores públicos encargados de la ejecución y cobro de créditos fiscales, siempre y cuando realicen las gestiones de cobro correspondientes.
+Primero. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Campeche.
 
-**Transitorio DÉCIMO SÉPTIMO.**
+Segundo. Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
 
-La conversión de las tarifas, cuotas, derechos, multas y demás valores expresados en salarios mínimos generales diarios vigentes a Unidades de Medida y Actualización, se realizan en cumplimiento del artículo tercero transitorio del decreto por el que se declaran reformadas y adicionadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de desindexación del salario mínimo, publicado en el Diario Oficial de la Federación el veintisiete de enero de dos mil dieciséis.
+Tercero. Se autoriza a la Secretaría de Finanzas con el propósito de que lleve a cabo las adecuaciones al presupuesto del Poder Ejecutivo a efecto de que cubra los montos que correspondan al ejercicio fiscal 2019 de los contratos plurianuales a que hacen referencia los párrafos segundo y tercero del artículo 25 de la Ley de Presupuesto de Egresos del Estado de Campeche para el ejercicio fiscal 2019.
 
-**Transitorio DÉCIMO OCTAVO.**
+Dado en el Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los veinticinco días del mes de julio del año dos mil diecinueve.
 
-Las referencias al Registro Único de Obligaciones y Financiamientos se entenderán hechas al Registro de Empréstitos y Obligaciones.
+C. María de los Dolores Oviedo Rodríguez, Diputada Presidenta.- C. Rigoberto Figueroa Ortiz, Diputado Secretario.- C. Jorge Jesús Ortega Pérez, Diputado Secretario.- Rúbricas. - - - - - - - - - - - - - -
 
-P.O. 15 DE JUNIO DE 2018.
+DECRETO 122, QUE REFORMÓ EL ARTÍCULO 19 Y EL PÁRRAFO QUINTO DEL ARTÍCULO 29 DEL CÓDIGO FISCAL DEL ESTADO, EXPEDIDO POR LA LXIII LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 1145 SEGUNDA SECCIÓN DE FECHA 25 DE MARZO DE 2020.
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 279 POR EL QUE SE REFORMAN LOS ARTÍCULOS 1, PÁRRAFO TERCERO; 3, FRACCIÓN I; 29, PÁRRAFO QUINTO; 41; 42, PÁRRAFO PRIMERO; 43, FRACCIÓN IV; 47, PÁRRAFO TERCERO; 48; 50; 53, PÁRRAFO SEGUNDO; 59; 61; 63; 63 BIS; 69, PÁRRAFO QUINTO; 83; 84, ÚLTIMO PÁRRAFO; 91, FRACCIÓN II; 92; 100; 101; 104, PÁRRAFO PRIMERO; Y 198; SE ADICIONA UN ÚLTIMO PÁRRAFO AL ARTÍCULO 9; EL ARTÍCULO 37 BIS; UN ÚLTIMO PÁRRAFO AL ARTÍCULO 47; ASÍ COMO LOS ARTÍCULOS 63 TER Y 63 QUÁTER; Y SE DEROGAN EL ARTÍCULO 51 Y LA FRACCIÓN VI DEL ARTÍCULO 90, TODOS DEL CÓDIGO FISCAL DEL ESTADO DE CAMPECHE.]*
+**TRANSITORIOS**
 
-**Transitorio PRIMERO.**
+Primero. El presente decreto entrará en vigor a los tres días después de su publicación en el Periódico Oficial del Estado.
 
-El presente decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Estado de Campeche.
+Segundo. Se derogan todas las disposiciones legales y reglamentarias del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
 
-**Transitorio SEGUNDO.**
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los once días del mes de marzo del año dos mil veinte.
 
-En un plazo no mayor a 90 días posteriores a la entrada en vigor del presente decreto, deberá adecuarse la Ley para el Fomento de las Actividades Económicas y Empresariales en el Estado de Campeche y la demás legislación estatal que corresponda.
+C. Merck Lenin Estrada Mendoza, Diputado Presidente.- C. María del C. Guadalupe Torres Arango, Diputada Secretaria.- C. María Sierra Damián, Diputada Secretaria.- Rúbricas. - - - - - - - - - - - - - -
 
-**Transitorio TERCERO.**
+DECRETO 7, QUE REFORMÓ LA FRACCIÓN XVII Y ADICIONÓ UNA FRACCIÓN XVIII AL ARTÍCULO 40 DEL CÓDIGO FISCAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXIV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 1553 SEGUNDA SECCIÓN DE FECHA 5 DE NOVIEMBRE DE 2021.
 
-Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente Decreto.
+**TRANSITORIOS**
 
-P.O. 6 DE AGOSTO DE 2019.
+PRIMERO. - El presente decreto entrará en vigor a partir del 1° de enero de 2022, previa publicación en el Periódico Oficial del Estado de Campeche.
 
-*[N. DE E. TRANSITORIOS DEL DECRETO POR EL QUE “SE DEROGA LA FRACCIÓN VII DEL ARTÍCULO 61 Y SE REFORMAN LOS ARTÍCULOS 63 BIS; EL PÁRRAFO PRIMERO DEL ARTÍCULO 92 Y EL PÁRRAFO SEGUNDO DEL ARTÍCULO 215 TODOS DEL CÓDIGO FISCAL DEL ESTADO DE CAMPECHE”.]*
+SEGUNDO. - Se derogan las disposiciones legales y reglamentarias en lo que se opongan al presente decreto. Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los veintiocho días del mes de octubre del año dos mil veintiuno.
 
-**Transitorio Primero.**
+C. Balbina Alejandra Hidalgo Zavala, Diputada Presidenta.- C. Irayde del C. Avilez Kantún, Diputada Secretaria.- C. Karla Guadalupe Toledo Zamora, Diputada Secretaria.- Rúbricas. - - - - - - - - - - - - - - - - -
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Campeche.
+DECRETO 10, QUE REFORMÓ LOS ARTÍCULOS 106, 108, LA FRACCIÓN V DEL ARTÍCULO 110, EL PÁRRAFO PRIMERO DEL ARTÍCULO 147 Y EL ARTÍCULO 170, DEL CÓDIGO FISCAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXIV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No.1581 TERCERA SECCIÓN DE FECHA 16 DE DICIEMBRE DE 2021.
 
-**Transitorio Segundo.**
+**TRANSITORIOS**
 
-Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
+PRIMERO.- El presente decreto entrará en vigor el día 1 de enero de 2022, previa su publicación en el Periódico Oficial del Estado.
 
-**Transitorio Tercero.**
+SEGUNDO.- Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal en lo que se opongan al presente Decreto.
 
-Se autoriza a la Secretaría de Finanzas con el propósito de que lleve a cabo las adecuaciones al presupuesto del Poder Ejecutivo a efecto de que cubra los montos que correspondan al ejercicio fiscal 2019 de los contratos plurianuales a que hacen referencia los párrafos segundo y tercero del artículo 25 de la Ley de Presupuesto de Egresos del Estado de Campeche para el ejercicio fiscal 2019.
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los catorce días del mes de diciembre del año dos mil veintiuno.
 
-P.O. 25 DE MARZO DE 2020.
+C. Balbina Alejandra Hidalgo Zavala, Diputada Presidenta.- C. Irayde del C. Avilez Kantún, Diputada Secretaria.- C. Karla Guadalupe Toledo Zamora, Diputada Secretaria.- Rúbricas. - - - - - - - - - - -- - - - - -
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 122 POR EL QUE "SE REFORMA EL ARTÍCULO 19 Y EL PÁRRAFO QUINTO DEL ARTÍCULO 29 DEL CÓDIGO FISCAL DEL ESTADO DE CAMPECHE".]*
+DECRETO 156, QUE ADICIONÓ LOS PÁRRAFOS CUARTO Y QUINTO AL ARTÍCULO 106, DEL CÓDIGO FISCAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXIV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 1827 TERCERA SECCIÓN DE FECHA 16 DE DICIEMBRE DE 2022.
 
-**Transitorio Primero.**
+**TRANSITORIOS**
 
-El presente decreto entrará en vigor a los tres días después de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO PRIMERO.- El presente decreto entrará en vigor el 1° de enero de 2023, previa publicación en el Periódico Oficial del Estado.
 
-**Transitorio Segundo.**
+ARTÍCULO SEGUNDO.- Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
 
-Se derogan todas las disposiciones legales y reglamentarias del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los catorce días del mes de diciembre del año dos mil veintidós.
 
-P.O. 5 DE NOVIEMBRE DE 2021.
+C. José Héctor Hernán Malavé Gamboa, Diputado Presidente.- C. Landy María Velásquez May, Diputada Secretaria.- C. Diana Consuelo Campos, Diputada Secretaria.- Rúbricas.- - - - - - - - - - - - - - - - DECRETO 328, QUE REFORMÓ EL PÁRRAFO PRIMERO DEL ARTÍCULO 17; EL ARTÍCULO 49; EL PÁRRAFO SEXTO DEL ARTÍCULO 74 Y EL ARTÍCULO 218, REPONE CON NUEVO TEXTO EL ARTÍCULO 51; LA FRACCIÓN VII DEL ARTÍCULO 61, Y ADICIONÓ LOS ARTÍCULOS 51-A; 51-B; 72-A; 72-B; 72-C; 72-D; UNA FRACCIÓN III AL SEGUNDO PÁRRAFO DEL ARTÍCULO 78; LOS ARTÍCULOS 90-A, 90-B, 90- C Y UNA FRACCIÓN VI AL ARTÍCULO 92; TODOS DEL CÓDIGO FISCAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXIV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 2079 SEGUNDA SECCIÓN DE FECHA 29 DE DICIEMBRE DE 2023.
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 7 POR EL QUE “SE REFORMA LA FRACCIÓN XVII Y SE ADICIONA UNA FRACCIÓN XVIII AL ARTÍCULO 40 DEL CÓDIGO FISCAL DEL ESTADO DE CAMPECHE”.]*
+**TRANSITORIOS**
 
-**Transitorio PRIMERO.**
+PRIMERO.- El presente decreto entrará en vigor el día 1° de enero de 2024, previa publicación en el Periódico Oficial del Estado.
 
-El presente decreto entrará en vigor a partir del 1° de enero de 2022, previa publicación en el Periódico Oficial del Estado de Campeche.
+SEGUNDO.- Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
 
-**Transitorio SEGUNDO.**
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los veinte días del mes de diciembre del año dos mil veintitrés.
 
-Se derogan las disposiciones legales y reglamentarias en lo que se opongan al presente decreto.
+C. Irayde del Carmen Avilez Kantún, Diputada Presidenta. Rúbrica.- C. Genoveva Morales Fuentes, Diputada Secretaria. Rúbrica.- C. Abigail Gutiérrez Morales, Diputada Secretaria.- Rúbrica.- - - - - - -
 
-P.O. 16 DE DICIEMBRE DE 2021.
+DECRETO 29, QUE REFORMÓ EL ÚLTIMO PÁRRAFO DEL ARTÍCULO 7; EL PÁRRAFO SEGUNDO, EL INCISO C) DEL PÁRRAFO CUARTO Y EL ÚLTIMO PÁRRAFO, TODOS DEL ARTÍCULO 51; LOS ARTÍCULOS 62; 63; 63-BIS; EL PÁRRAFO TERCERO DE LA FRACCIÓN I DEL ARTÍCULO 72-C Y LA FRACCIÓN IV DEL ARTÍCULO 102 Y ADICIONÓ UN PÁRRAFO CUARTO AL ARTÍCULO 61 TODOS DEL CÓDIGO FISCAL DEL ESTADO DE CAMPECHE, EXPEDIDIO POR LA LXV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 2320 CUARTA SECCIÓN DE FECHA 26 DE DICIEMBRE DE 2024.
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 10 POR EL QUE “SE REFORMAN LOS ARTÍCULOS 106, 108, LA FRACCIÓN V DEL ARTÍCULO 110, EL PÁRRAFO PRIMERO DEL ARTÍCULO 147 Y EL ARTÍCULO 170, TODOS DEL CÓDIGO FISCAL DEL ESTADO DE CAMPECHE”.]*
+**TRANSITORIOS**
 
-**Transitorio PRIMERO.**
+ARTÍCULO PRIMERO.- El presente decreto entrará en vigor el día 1° de enero de 2025, previa publicación en el Periódico Oficial del Estado.
 
-El presente decreto entrará en vigor el día 1 de enero de 2022, previa su publicación en el Periódico Oficial del Estado.
+ARTÍCULO SEGUNDO.- Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
 
-**Transitorio SEGUNDO.**
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los dieciséis días del mes de diciembre del año dos mil veinticuatro.
 
-Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal en lo que se opongan al presente Decreto.
+C. Maricela Flores Moo, Diputada Presidenta. Rúbrica.- C. Ena América García García, Diputada Secretaria. Rúbrica.- C. Tania Domínguez Fernández, Diputada Secretaria.- Rúbrica.
 
-P.O. 16 DE DICIEMBRE DE 2022.
+DECRETO 186, QUE REFORMÓ EL PÁRRAFO TERCERO DEL ARTÍCULO 38; LOS PÁRRAFOS PRIMERO Y TERCERO DEL ARTÍCULO 51; EL ARTÍCULO 67; LAS FRACCIONES II Y IV DEL ARTÍCULO 72-B; LA FRACCIÓN VI DEL ARTÍCULO 92; EL ARTÍCULO 103; EL PÁRRAFO SEGUNDO DEL ARTÍCULO 105; LOS PÁRRAFOS PRIMERO Y TERCERO DEL ARTÍCULO 106; LOS ARTÍCULOS 108 Y 167, TODOS DEL CÓDIGO FISCAL DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 2565 TERCERA SECCIÓN DE FECHA 29 DE DICIEMBRE DE 2025.
 
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 156 POR EL QUE "SE ADICIONAN LOS PÁRRAFOS CUARTO Y QUINTO AL ARTÍCULO 106 DEL CÓDIGO FISCAL DEL ESTADO DE CAMPECHE".]*
+**TRANSITORIOS**
 
-**Artículo PRIMERO.**
+PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-El presente decreto entrará en vigor el 1° de enero de 2023, previa publicación en el Periódico Oficial del Estado.
+SEGUNDO.- Se derogan todas las disposiciones de igual o menor jerarquía del marco jurídico estatal en todo lo que se opongan al contenido del presente decreto.
 
-**Artículo SEGUNDO.**
+Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los dieciocho días del mes de diciembre del año dos mil veinticinco.
 
-Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
-
-P.O. 29 DE DICIEMBRE DE 2023.
-
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 328 POR EL QUE "SE REFORMA EL PÁRRAFO PRIMERO DEL ARTÍCULO 17; EL ARTÍCULO 49; EL PÁRRAFO SEXTO DEL ARTÍCULO 74 Y EL ARTÍCULO 218" Y "SE REPONE CON NUEVO TEXTO EL ARTÍCULO 51; LA FRACCIÓN VII DEL ARTÍCULO 61 Y SE ADICIONAN LOS ARTÍCULOS 51-A; 51-B; 72-A; 72-B; 72-C; 72-D; UNA FRACCIÓN III AL SEGUNDO PÁRRAFO DEL ARTÍCULO 78; LOS ARTÍCULOS 90-A, 90-B, 90-C Y UNA FRACCIÓN VI AL ARTÍCULO 92; TODOS DEL CÓDIGO FISCAL DEL ESTADO DE CAMPECHE".]*
-
-**Transitorio PRIMERO.**
-
-El presente decreto entrará en vigor el día 1° de enero de 2024, previa publicación en el Periódico Oficial del Estado.
-
-**Transitorio SEGUNDO.**
-
-Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
-
-P.O. 26 DE DICIEMBRE DE 2024.
-
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 29 POR EL QUE “SE REFORMAN EL ÚLTIMO PÁRRAFO DEL ARTÍCULO 7; EL PÁRRAFO SEGUNDO, EL INCISO C) DEL PÁRRAFO CUARTO Y EL ÚLTIMO PÁRRAFO, TODOS DEL ARTÍCULO 51; LOS ARTÍCULOS 62; 63; 63-BIS; EL PÁRRAFO TERCERO DE LA FRACCIÓN I DEL ARTÍCULO 72-C Y LA FRACCIÓN IV DEL ARTÍCULO 102, TODOS DEL CÓDIGO FISCAL DEL ESTADO DE CAMPECHE”.]*
-
-**Artículo PRIMERO.**
-
-El presente decreto entrará en vigor el día 1° de enero de 2025, previa publicación en el Periódico Oficial del Estado.
-
-**Artículo SEGUNDO.**
-
-Se derogan todas las disposiciones legales y reglamentarias de igual o menor jerarquía del marco jurídico estatal, en lo que se opongan al contenido del presente decreto.
-
-P.O. 29 DE DICIEMBRE DE 2025.
-
-*[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 186 POR EL QUE "SE REFORMAN EL PÁRRAFO TERCERO DEL ARTÍCULO 38; LOS PÁRRAFOS PRIMERO Y TERCERO DEL ARTÍCULO 51; EL ARTÍCULO 67; LAS FRACCIONES II Y IV DEL ARTÍCULO 72-B; LA FRACCIÓN VI DEL ARTÍCULO 92; EL ARTÍCULO 103; EL PÁRRAFO SEGUNDO DEL ARTÍCULO 105; LOS PÁRRAFOS PRIMERO Y TERCERO DEL ARTÍCULO 106; LOS ARTÍCULOS 108 Y 167, TODOS DEL CÓDIGO FISCAL DEL ESTADO DE CAMPECHE".]*
-
-**Transitorio PRIMERO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
-
-**Transitorio SEGUNDO.**
-
-Se derogan todas las disposiciones de igual o menor jerarquía del marco jurídico estatal en todo lo que se opongan al contenido del presente decreto.
+C. Balbina Alejandra Hidalgo Zavala, Diputada Presidenta. Rúbrica.- C. María del Carmen Ávalos Trujillo, Diputada Secretaria. Rúbrica.- C. Ignacio José Muñoz Hernández, Diputado Secretario.- Rúbrica.

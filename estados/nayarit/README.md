@@ -64,7 +64,7 @@
 | [Ley de los Derechos de las Personas Adultas Mayores para el Estado de Nayarit](nayarit_ley_de_los_derechos_de_las_personas_adultas_mayores_para_el_estado_de_nayarit.md) | 2025-09-15 | 71 | Publicada por el congreso |
 | [Ley de los Derechos de Niñas, Niños y Adolescentes para el Estado de Nayarit](nayarit_ley_de_los_derechos_de_ninas_ninos_y_adolescentes_para_el_estado_de_nayarit.md) | 2026-03-19 | 166 | Publicada por el congreso |
 | [Ley de Mecanismos Alternativos de Solución de Controversias del Estado de Nayarit](nayarit_ley_de_mecanismos_alternativos_de_solucion_de_controversias_del_estado_de_nayarit.md) | 2026-10-22 | 153 | Publicada por el congreso |
-| [Ley de Movilidad del Estado de Nayarit](nayarit_ley_de_movilidad.md) | 2026-07-20 | 467 | Coincide |
+| [Ley de Movilidad del Estado de Nayarit](nayarit_ley_de_movilidad.md) | 2026-07-20 | 467 | **Atrasado** (2026-12-14) |
 | [Ley de Obra Pública del Estado de Nayarit](nayarit_ley_de_obra_publica_del_estado_de_nayarit.md) | 2026-01-16 | 116 | **Atrasado** (2026-03-18) |
 | [Ley de Pesca y Acuacultura Sustentables para el Estado de Nayarit](nayarit_ley_de_pesca_y_acuacultura_sustentables_para_el_estado_de_nayarit.md) | 2026-03-31 | 166 | Publicada por el congreso |
 | [Ley de Planeación del Estado de Nayarit](nayarit_ley_de_planeacion_del_estado_de_nayarit.md) | 2024-04-08 | 77 | Publicada por el congreso |

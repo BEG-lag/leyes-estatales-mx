@@ -7,18 +7,18 @@ jurisdiction: Tlaxcala
 published: '2026-03-12'
 last_reform: '2026-03-12'
 articles: 188
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=186485&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
+source: https://congresodetlaxcala.gob.mx/archivo/leyes2020/doc/82_Ley_de_transpar.docx
+publisher: H. Congreso del Estado de Tlaxcala
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Ley de Transparencia y Acceso a la Información Pública del Estado de Tlaxcala
 
-### Título PRIMERO · DISPOSICIONES GENERALES
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 
-#### Capítulo I · DISPOSICIONES PRELIMINARES
+#### CAPÍTULO I · DISPOSICIONES PRELIMINARES
 
 ###### Artículo 1.
 
@@ -86,7 +86,7 @@ g) Primarios: Provienen directamente de la fuente de origen con el mayor nivel d
 
 h) Legibles por máquinas: Deberán estar estructurados, total o parcialmente, para ser procesados e interpretados por equipos electrónicos de manera automática;
 
-i) En Formatos Abiertos: Estarán disponibles con el conjunto de características técnicas y de presentación que corresponden a la estructura lógica usada para almacenar datos en un archivo digital, cuyas especificaciones técnicas están disponibles públicamente, que no suponen una dificultad de acceso y que su aplicación y reproducción no estén condicionadas a contraprestación alguna, e (sic)
+i) En Formatos Abiertos: Estarán disponibles con el conjunto de características técnicas y de presentación que corresponden a la estructura lógica usada para almacenar datos en un archivo digital, cuyas especificaciones técnicas están disponibles públicamente, que no suponen una dificultad de acceso y que su aplicación y reproducción no estén condicionadas a contraprestación alguna, e
 
 j) De libre uso: Requieren la cita de la fuente de origen como único requisito para su uso;
 
@@ -174,9 +174,9 @@ Para el caso de la interpretación, se podrán considerar los criterios, determi
 
 En todo lo no previsto en esta Ley, se aplicará lo dispuesto en la Ley General, Tratados Internacionales en los que el Estado mexicano sea parte, Ley General de Responsabilidades Administrativas, Código Nacional de Procedimientos Civiles y Familiares, la jurisprudencia, los principios generales del derecho y demás disposiciones jurídicas aplicables.
 
-#### Capítulo II · DE LOS PRINCIPIOS GENERALES
+#### CAPÍTULO II · DE LOS PRINCIPIOS GENERALES
 
-##### Sección PRIMERA · DE LOS PRINCIPIOS RECTORES DE LAS AUTORIDADES GARANTES
+##### SECCIÓN PRIMERA · DE LOS PRINCIPIOS RECTORES DE LAS AUTORIDADES GARANTES
 
 ###### Artículo 9.
 
@@ -198,7 +198,9 @@ VII. Imparcialidad: Deben, en sus actuaciones, ser ajenos o extraños a los inte
 
 VIII. Independencia: Deben actuar sin influencias que puedan afectar la imparcialidad o la eficacia del derecho de acceso a la información;
 
-IX. Legalidad: Ajustar su actuación a las disposiciones jurídicas aplicables, fundamentando y motivando sus resoluciones y actos;
+IX. Legalidad: Ajustar su actuación a las disposiciones jurídicas aplicables, fundamentando y motivando sus
+
+resoluciones y actos;
 
 X. Máxima publicidad: Promover que toda la información en posesión de los Sujetos Obligados documentada sea pública y accesible, salvo en los casos expresamente establecidos en esta Ley o en otras disposiciones jurídicas aplicables, en los que podrá ser clasificada como reservada o confidencial por razones de interés público o seguridad pública;
 
@@ -208,7 +210,7 @@ XII. Profesionalismo: Deben sujetar su actuación a conocimientos técnicos, te�
 
 XIII. Transparencia: Dar publicidad a los actos relacionados con sus atribuciones, así como dar acceso a la información que tengan la obligación de documentar.
 
-##### Sección SEGUNDA · DE LOS PRINCIPIOS EN MATERIA DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA
+##### SECCIÓN SEGUNDA · DE LOS PRINCIPIOS EN MATERIA DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA
 
 ###### Artículo 10.
 
@@ -272,7 +274,7 @@ I. Sustanciarse de manera sencilla, clara y expedita, conforme a las disposicion
 
 II. Propiciar las condiciones necesarias para garantizar que éste sea accesible a cualquier persona, de conformidad con el artículo 1o. de la Constitución Federal.
 
-#### Capítulo III · DE LOS SUJETOS OBLIGADOS
+#### CAPÍTULO III · DE LOS SUJETOS OBLIGADOS
 
 ###### Artículo 20.
 
@@ -326,9 +328,9 @@ Los Sujetos Obligados serán responsables del cumplimiento de las obligaciones, 
 
 Los fideicomisos y fondos públicos que no cuenten con estructura orgánica y, por lo tanto, no sean considerados una entidad paraestatal, así como de los mandatos públicos y demás contratos análogos, deberán cumplir con las obligaciones de esta Ley, a través de la unidad administrativa responsable de coordinar su operación.
 
-### Título SEGUNDO · DE LOS RESPONSABLES EN MATERIA DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN
+### TÍTULO SEGUNDO · DE LOS RESPONSABLES EN MATERIA DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN
 
-#### Capítulo I · DEL SUBSISTEMA ESTATAL DE TRANSPARENCIA
+#### CAPÍTULO I · DEL SUBSISTEMA ESTATAL DE TRANSPARENCIA
 
 ###### Artículo 24.
 
@@ -378,7 +380,7 @@ El Comité Estatal sesionará válidamente con la asistencia del cincuenta por c
 
 El Comité Estatal podrá invitar, por la naturaleza de los asuntos a tratar, a las personas, servidores públicos y representantes de los Sujetos Obligados para el desahogo de las reuniones del mismo. En todo caso, los Sujetos Obligados tendrán la potestad de solicitar ser invitados a estas reuniones.
 
-#### Capítulo II · DE LAS AUTORIDADES GARANTES
+#### CAPÍTULO II · DE LAS AUTORIDADES GARANTES
 
 ###### Artículo 28.
 
@@ -430,7 +432,7 @@ XIX. Las demás atribuciones que les confiera esta Ley, la Ley General y demás 
 
 Las Autoridades Garantes para el ejercicio y desempeño de las atribuciones que les otorga la presente Ley, tendrán la naturaleza jurídica, adscripción y estructura administrativa que se establezca en sus respectivos reglamentos interiores o análogos o acuerdos de carácter general, en el ámbito de sus respectivas competencias.
 
-#### Capítulo III · DE TRANSPARENCIA PARA EL PUEBLO DEL ESTADO DE TLAXCALA
+#### CAPÍTULO III · DE TRANSPARENCIA PARA EL PUEBLO DEL ESTADO DE TLAXCALA
 
 ###### Artículo 31.
 
@@ -448,7 +450,9 @@ I. Representar a Transparencia para el Pueblo del Estado de Tlaxcala ante cualqu
 
 II. Coordinar con las Autoridades Garantes, los asuntos en materia de transparencia y acceso a la Información Pública;
 
-III. Fungir como enlace con las demás Autoridades Garantes, en los asuntos vinculados con la materia de transparencia y de acceso a la Información Pública;
+III. Fungir como enlace con las demás Autoridades Garantes, en los asuntos vinculados con la materia de transparencia y de acceso a la
+
+Información Pública;
 
 IV. Expedir disposiciones, reglas y bases de carácter general, lineamientos, criterios de interpretación y demás ordenamientos, aplicables en el ámbito de su competencia;
 
@@ -456,7 +460,7 @@ V. Mantener actualizado los manuales de organización y demás instrumentos de a
 
 VI. Las demás que le confiera esta Ley y demás disposiciones aplicables.
 
-#### Capítulo IV · DE LOS COMITÉS DE TRANSPARENCIA
+#### CAPÍTULO IV · DE LOS COMITÉS DE TRANSPARENCIA
 
 ###### Artículo 34.
 
@@ -506,7 +510,7 @@ XI. Solicitar y autorizar la ampliación del plazo de reserva de la información
 
 XII. Las demás que se desprendan de las disposiciones jurídicas aplicables.
 
-#### Capítulo V · DE LAS UNIDADES DE TRANSPARENCIA
+#### CAPÍTULO V · DE LAS UNIDADES DE TRANSPARENCIA
 
 ###### Artículo 36.
 
@@ -554,17 +558,17 @@ Las unidades de transparencia deben contar con las condiciones mínimas de opera
 
 Los Sujetos Obligados deberán capacitar al personal que integran las unidades de transparencia, de conformidad con los lineamientos que para dicho efecto emita el Sistema Nacional.
 
-### Título TERCERO · PLATAFORMA NACIONAL DE TRANSPARENCIA
+### TÍTULO TERCERO · PLATAFORMA NACIONAL DE TRANSPARENCIA
 
-#### Capítulo ÚNICO · DE LA PLATAFORMA NACIONAL DE TRANSPARENCIA
+#### CAPÍTULO ÚNICO · DE LA PLATAFORMA NACIONAL DE TRANSPARENCIA
 
 ###### Artículo 40.
 
 El Sistema Nacional establecerá las medidas necesarias para garantizar la estabilidad y seguridad de la Plataforma Nacional, promoviendo la homologación de procesos y la simplicidad del uso de los sistemas por parte de las personas usuarias.
 
-### Título CUARTO · CULTURA DE TRANSPARENCIA Y APERTURA INSTITUCIONAL
+### TÍTULO CUARTO · CULTURA DE TRANSPARENCIA Y APERTURA INSTITUCIONAL
 
-#### Capítulo I · DE LA PROMOCIÓN DE LA TRANSPARENCIA Y EL DERECHO DE ACCESO A LA INFORMACIÓN
+#### CAPÍTULO I · DE LA PROMOCIÓN DE LA TRANSPARENCIA Y EL DERECHO DE ACCESO A LA INFORMACIÓN
 
 ###### Artículo 41.
 
@@ -608,7 +612,7 @@ III. Facilitar el ejercicio del derecho de acceso a la información a las person
 
 IV. Procurar la accesibilidad de la información.
 
-#### Capítulo II · DE LA TRANSPARENCIA CON SENTIDO SOCIAL
+#### CAPÍTULO II · DE LA TRANSPARENCIA CON SENTIDO SOCIAL
 
 ###### Artículo 44.
 
@@ -624,7 +628,7 @@ Las Autoridades Garantes deberán acatar los criterios para evaluar la efectivid
 
 La información que se publique, como resultado de las políticas de transparencia, deberá permitir la generación de conocimiento público útil, para disminuir asimetrías de la información, mejorar los accesos a trámites y servicios, optimizar la toma de decisiones de autoridades o cualquier persona y deberá tener un objeto claro enfocado en las necesidades de sectores de la sociedad determinados o determinables.
 
-#### Capítulo III · DE LA APERTURA INSTITUCIONAL
+#### CAPÍTULO III · DE LA APERTURA INSTITUCIONAL
 
 ###### Artículo 47.
 
@@ -644,9 +648,9 @@ III. Procurar mecanismos que fortalezcan la participación y la colaboración de
 
 Las dependencias y entidades de la Administración Pública Estatal deberán realizar acciones en materia de datos abiertos y gobierno abierto conforme a las disposiciones jurídicas y normativa aplicables.
 
-### Título QUINTO · OBLIGACIONES DE TRANSPARENCIA
+### TÍTULO QUINTO · OBLIGACIONES DE TRANSPARENCIA
 
-#### Capítulo I · DE LAS OBLIGACIONES GENERALES
+#### CAPÍTULO I · DE LAS OBLIGACIONES GENERALES
 
 ###### Artículo 50.
 
@@ -692,7 +696,7 @@ Los Sujetos Obligados serán responsables de los datos personales en su posesió
 
 Los Sujetos Obligados no podrán difundir o distribuir los datos personales contenidos en los sistemas de información, desarrollados en el ejercicio de sus funciones, salvo que haya mediado el consentimiento expreso, por escrito o por un medio de autenticación similar, de las personas a que haga referencia la información de acuerdo a las disposiciones jurídicas aplicables. Lo anterior, sin perjuicio a lo establecido por el artículo 108 de esta Ley.
 
-#### Capítulo II · DE LAS OBLIGACIONES DE TRANSPARENCIA COMUNES
+#### CAPÍTULO II · DE LAS OBLIGACIONES DE TRANSPARENCIA COMUNES
 
 ###### Artículo 57.
 
@@ -756,7 +760,7 @@ n) Articulación con otros programas sociales;
 
 o) Vínculo a las reglas de operación o documento equivalente;
 
-p) Informes periódicos sobre la ejecución y los resultados de las evaluaciones realizadas, e (sic)
+p) Informes periódicos sobre la ejecución y los resultados de las evaluaciones realizadas, e
 
 q) Padrón de personas beneficiarias, mismo que deberá contener los datos siguientes: nombre de la persona física o denominación social de las personas morales beneficiarias, el monto, recurso, beneficio o apoyo otorgado para cada una de ellas, unidad territorial, en su caso, edad y sexo;
 
@@ -812,7 +816,7 @@ a) De licitaciones públicas o procedimientos de invitación restringida:
 
 13\. El convenio de terminación, y
 
-14\. El finiquito, e (sic)
+14\. El finiquito, e
 
 b) De las adjudicaciones directas:
 
@@ -882,7 +886,7 @@ Los Sujetos Obligados deberán informar a las Autoridades Garantes, de forma fun
 
 Una vez que cuenten con la validación de referencia los Sujetos Obligados procederán a publicarlas en la Plataforma Nacional.
 
-#### Capítulo III · DE LAS OBLIGACIONES ESPECÍFICAS
+#### CAPÍTULO III · DE LAS OBLIGACIONES ESPECÍFICAS
 
 ###### Artículo 58.
 
@@ -912,7 +916,7 @@ I. En materia hacendaria:
 
 a) La cartera de programas y proyectos de inversión;
 
-b) Para efectos estadísticos, la lista de estímulos fiscales establecidos en las leyes fiscales, identificados por acreditamientos, devoluciones, disminuciones y deducciones, tanto de personas físicas como morales, así como su porcentaje, e (sic)
+b) Para efectos estadísticos, la lista de estímulos fiscales establecidos en las leyes fiscales, identificados por acreditamientos, devoluciones, disminuciones y deducciones, tanto de personas físicas como morales, así como su porcentaje, e
 
 c) El nombre, denominación o razón social y clave del Registro Federal de Contribuyentes a quienes se les hubiera cancelado o condonado algún crédito fiscal, ya determinado y exigible, así como los montos respectivos; debiendo vincular tales actos con los datos de identificación de contribuyentes señalados en este inciso. Asimismo, la información estadística sobre las exenciones previstas en las disposiciones fiscales;
 
@@ -926,7 +930,7 @@ a) La estadística de los procesos de control de confianza desagregada;
 
 b) La incidencia delictiva del fuero estatal, desagregada por tipo de delito, así como el número de víctimas desagregado por sexo y rango de edad;
 
-c) La estadística desagregada de procesos, denuncias e investigaciones relacionadas a las conductas consideradas como delitos en materia de justicia para adolescentes, e (sic)
+c) La estadística desagregada de procesos, denuncias e investigaciones relacionadas a las conductas consideradas como delitos en materia de justicia para adolescentes, e
 
 d) La estadística relativa a la solución de controversias realizadas a través de los mecanismos alternativos de solución de controversias en materia penal, desagregada por medios de mediación, conciliación y junta restaurativa;
 
@@ -956,13 +960,13 @@ k) Las manifestaciones y resoluciones en materia de impacto ambiental;
 
 l) Información estadística sobre los árboles históricos y notables del Estado;
 
-m) Información estadística sobre infracciones, identificando la causa que haya motivado la infracción, el precepto legal infringido y la descripción de la infracción, e (sic)
+m) Información estadística sobre infracciones, identificando la causa que haya motivado la infracción, el precepto legal infringido y la descripción de la infracción, e
 
 n) El índice de participación ciudadana, que contenga la categoría, ponderación, unidad de medida y año;
 
 V. En materia de agricultura, ganadería, desarrollo rural, pesca y alimentación:
 
-a) El listado de apoyos otorgados en materia de agricultura, ganadería, pesca o alimentación, que contenga municipio, población o localidad, descripción o monto del apoyo, y el número de beneficiarios distinguidos por género, e (sic)
+a) El listado de apoyos otorgados en materia de agricultura, ganadería, pesca o alimentación, que contenga municipio, población o localidad, descripción o monto del apoyo, y el número de beneficiarios distinguidos por género, e
 
 b) El listado de agronegocios, empresas rurales y productores que reciben incentivos de riesgo compartido, que contenga objetivo y tipo de incentivo;
 
@@ -974,19 +978,19 @@ VII. En materia del sector educación y cultura:
 
 a) El catálogo de los centros de trabajo de carácter educativo en la educación básica, media superior, superior, especial, inicial y formación para el trabajo incluyendo la información relativa a su situación geográfica, tipo de servicio que proporciona y estatus de operación;
 
-b) El listado del personal que presta sus servicios en los sistemas de educación pública básica, tecnológica y de adultos, cuyas remuneraciones se cubren con cargo a recursos públicos estatales, e (sic)
+b) El listado del personal que presta sus servicios en los sistemas de educación pública básica, tecnológica y de adultos, cuyas remuneraciones se cubren con cargo a recursos públicos estatales, e
 
 c) El catálogo de museos, que contenga el nombre, ubicación, horarios, temática tratada, servicios disponibles y cuota de acceso;
 
 VIII. En materia de salud:
 
-a) El listado de los institutos o centros de salud, desagregados por nombre, especialidad, dirección y teléfono, e (sic)
+a) El listado de los institutos o centros de salud, desagregados por nombre, especialidad, dirección y teléfono, e
 
 b) El listado de las instituciones de beneficencia privada, que tengan por objeto la asistencia pública, desagregada por nombre, ubicación, datos de contacto y tipo;
 
 IX. En materia del trabajo y previsión social:
 
-a) El nombre y objeto de las asociaciones obreras y patronales, e (sic)
+a) El nombre y objeto de las asociaciones obreras y patronales, e
 
 b) El número de personas beneficiadas por las actividades de capacitación, promoción al empleo, colocación de trabajadores y vinculación laboral del Servicio Nacional de Empleo, por año, entidad federativa, oficio o profesión, género, rango de edad, ramo o industria y mecanismo de vinculación, y
 
@@ -996,7 +1000,7 @@ a) Información estadística sobre las actividades económicas vinculadas al tur
 
 b) Información correspondiente a destinos turísticos con estadísticas sobre actividades turísticas;
 
-c) Información estadística sobre ocupación hotelera, e (sic)
+c) Información estadística sobre ocupación hotelera, e
 
 d) El listado de prestadores de servicios turísticos.
 
@@ -1118,7 +1122,7 @@ j) Los resultados y declaraciones de validez de las elecciones;
 
 k) Las franquicias postales y telegráficas asignadas al partido político para el cumplimiento de sus funciones;
 
-l) Los dictámenes, informes y resoluciones sobre pérdida de registro y liquidación del patrimonio de los partidos políticos locales, e (sic)
+l) Los dictámenes, informes y resoluciones sobre pérdida de registro y liquidación del patrimonio de los partidos políticos locales, e
 
 m) El monitoreo de medios;
 
@@ -1146,7 +1150,7 @@ j) El estado que guardan los derechos humanos en el sistema penitenciario y de r
 
 k) El seguimiento, evaluación y monitoreo, en materia de igualdad entre mujeres y hombres;
 
-l) Los programas y las acciones de coordinación con las dependencias competentes para impulsar el cumplimiento de tratados de los que el Estado mexicano sea parte, en materia de derechos humanos, e (sic)
+l) Los programas y las acciones de coordinación con las dependencias competentes para impulsar el cumplimiento de tratados de los que el Estado mexicano sea parte, en materia de derechos humanos, e
 
 m) Los lineamientos generales de la actuación de la Comisión Estatal de los Derechos Humanos y recomendaciones emitidas por el Consejo Consultivo;
 
@@ -1154,7 +1158,7 @@ III. La Fiscalía General de Justicia del Estado de Tlaxcala deberá informar lo
 
 a) Incidencia delictiva;
 
-b) Indicadores de la procuración de justicia. En materia de carpetas de investigación y averiguaciones previas, deberá publicarse el número de aquellas en las que se ejerció acción penal; en cuántas se decretó el no ejercicio de la acción penal; cuántas se archivaron; en cuántas se ejerció la facultad de atracción en materia de delitos cometidos contra la libertad de expresión; en cuántas se ejerció el criterio de oportunidad, y en cuántas ejerció la facultad de no investigar los hechos de su conocimiento. Dicha información deberá incluir el número de denuncias o querellas que le fueron interpuestas, e (sic)
+b) Indicadores de la procuración de justicia. En materia de carpetas de investigación y averiguaciones previas, deberá publicarse el número de aquellas en las que se ejerció acción penal; en cuántas se decretó el no ejercicio de la acción penal; cuántas se archivaron; en cuántas se ejerció la facultad de atracción en materia de delitos cometidos contra la libertad de expresión; en cuántas se ejerció el criterio de oportunidad, y en cuántas ejerció la facultad de no investigar los hechos de su conocimiento. Dicha información deberá incluir el número de denuncias o querellas que le fueron interpuestas, e
 
 c) Número de órdenes de presentación, aprehensión y de cateo emitidas, y
 
@@ -1172,7 +1176,7 @@ e) Los plazos jurisdiccionales;
 
 f) Indicadores de la actividad jurisdiccional y administrativa;
 
-g) Sesiones públicas del Pleno, e (sic)
+g) Sesiones públicas del Pleno, e
 
 h) Boletines, revistas y libros publicados.
 
@@ -1254,7 +1258,7 @@ e) Fecha de vigencia del comité ejecutivo;
 
 f) Número de socios o agremiados, según el caso;
 
-g) Centro de trabajo al que pertenezcan sus agremiados, e (sic)
+g) Centro de trabajo al que pertenezcan sus agremiados, e
 
 h) Central a la que pertenezcan, en su caso;
 
@@ -1290,7 +1294,7 @@ III. Determinar el catálogo de información que el sujeto obligado deberá publ
 
 La información mínima de oficio a que se refiere este Capítulo, no restringe ni limita otro tipo de Información Pública que deban proporcionar los Sujetos Obligados, previa solicitud de la persona interesada en los términos previstos en la presente Ley.
 
-#### Capítulo IV · DE LAS OBLIGACIONES ESPECÍFICAS DE LAS PERSONAS FÍSICAS O MORALES QUE RECIBEN Y EJERCEN RECURSOS PÚBLICOS O EJERCEN ACTOS DE AUTORIDAD
+#### CAPÍTULO IV · DE LAS OBLIGACIONES ESPECÍFICAS DE LAS PERSONAS FÍSICAS O MORALES QUE RECIBEN Y EJERCEN RECURSOS PÚBLICOS O EJERCEN ACTOS DE AUTORIDAD
 
 ###### Artículo 70.
 
@@ -1310,7 +1314,7 @@ II. Revisar el listado que remitió la persona física o moral en la medida en q
 
 III. Determinar las obligaciones de transparencia que deben cumplir y los plazos para ello.
 
-#### Capítulo V · DE LA VERIFICACIÓN DE LAS OBLIGACIONES DE TRANSPARENCIA
+#### CAPÍTULO V · DE LA VERIFICACIÓN DE LAS OBLIGACIONES DE TRANSPARENCIA
 
 ###### Artículo 72.
 
@@ -1330,7 +1334,7 @@ Las acciones de vigilancia a que se refiere este Capítulo se realizarán de man
 
 ###### Artículo 76.
 
-La verificación que realice (sic) las Autoridades Garantes se sujetará a lo siguiente:
+La verificación que realice las Autoridades Garantes se sujetará a lo siguiente:
 
 I. Constatar que la información esté completa, publicada y actualizada en tiempo y forma;
 
@@ -1346,7 +1350,7 @@ En caso de que las Autoridades Garantes consideren que subsiste el incumplimient
 
 Adicionalmente, las Autoridades Garantes podrán emitir recomendaciones a los Sujetos Obligados, a fin de procurar que los formatos en que se publique la información, sea de mayor utilidad.
 
-#### Capítulo VI · DE LA DENUNCIA POR INCUMPLIMIENTO A LAS OBLIGACIONES DE TRANSPARENCIA
+#### CAPÍTULO VI · DE LA DENUNCIA POR INCUMPLIMIENTO A LAS OBLIGACIONES DE TRANSPARENCIA
 
 ###### Artículo 77.
 
@@ -1376,7 +1380,7 @@ III. La persona denunciante podrá adjuntar los medios de prueba que estime nece
 
 IV. En caso de que la denuncia se presente:
 
-a) Por escrito, la persona denunciante deberá señalar el domicilio en la jurisdicción que corresponda o la dirección de correo electrónico para recibir notificaciones, e (sic)
+a) Por escrito, la persona denunciante deberá señalar el domicilio en la jurisdicción que corresponda o la dirección de correo electrónico para recibir notificaciones, e
 
 b) Por medios electrónicos, se entenderá que se acepta que las notificaciones se efectúen por el mismo medio en el que la presento. En caso de que no se señale domicilio o dirección de correo electrónico o se señale un domicilio fuera de la jurisdicción respectiva, las notificaciones, aún las de carácter personal, se practicarán a través de los estrados físicos de la Autoridad Garante competente, y
 
@@ -1388,9 +1392,9 @@ La denuncia podrá presentarse de la forma siguiente:
 
 I. Por medio electrónico:
 
-a) A través de la Plataforma Nacional, o (sic)
+a) A través de la Plataforma Nacional, o
 
-b) Por correo electrónico, dirigido a la dirección electrónica que al efecto se establezca, o (sic)
+b) Por correo electrónico, dirigido a la dirección electrónica que al efecto se establezca, o
 
 II. Por escrito libre, presentado físicamente ante la Unidad de Transparencia de los Sujetos Obligados, según corresponda.
 
@@ -1460,9 +1464,9 @@ Cuando las Autoridades Garantes consideren que existe un incumplimiento total o 
 
 En caso de que las Autoridades Garantes consideren que subsiste el incumplimiento total o parcial de la resolución, en un plazo no mayor a cinco días hábiles posteriores al aviso de incumplimiento al superior jerárquico de la persona servidora pública responsable del mismo, se emitirá un acuerdo de incumplimiento y, se impondrán las medidas de apremio o determinaciones que resulten procedentes.
 
-### Título SEXTO · INFORMACIÓN CLASIFICADA
+### TÍTULO SEXTO · INFORMACIÓN CLASIFICADA
 
-#### Capítulo I · DE LAS DISPOSICIONES GENERALES DE LA CLASIFICACIÓN Y DESCLASIFICACIÓN DE LA INFORMACIÓN
+#### CAPÍTULO I · DE LAS DISPOSICIONES GENERALES DE LA CLASIFICACIÓN Y DESCLASIFICACIÓN DE LA INFORMACIÓN
 
 ###### Artículo 91.
 
@@ -1552,7 +1556,7 @@ Los lineamientos generales que emita el Sistema Nacional en materia de clasifica
 
 Los documentos clasificados serán debidamente custodiados y conservados, conforme a las disposiciones aplicables y, en su caso, a los lineamientos que expida el Sistema Nacional.
 
-#### Capítulo II · DE LA INFORMACIÓN RESERVADA
+#### CAPÍTULO II · DE LA INFORMACIÓN RESERVADA
 
 ###### Artículo 101.
 
@@ -1596,7 +1600,7 @@ I. Se trate de violaciones graves de derechos humanos o delitos de lesa humanida
 
 II. Se trate de información relacionada con actos de corrupción acreditados de acuerdo con las leyes aplicables.
 
-#### Capítulo III · DE LA INFORMACIÓN CONFIDENCIAL
+#### CAPÍTULO III · DE LA INFORMACIÓN CONFIDENCIAL
 
 ###### Artículo 104.
 
@@ -1640,7 +1644,7 @@ V. Cuando se transmita entre Sujetos Obligados y entre éstos y los sujetos de d
 
 Para efectos de la fracción IV del presente artículo, la Autoridad Garante deberá aplicar la prueba de interés público, debidamente fundada y motivada. Además, se deberá corroborar una conexión patente entre la Información Confidencial y un tema de interés público y la proporcionalidad entre la invasión a la intimidad ocasionada por la divulgación de la Información Confidencial y el interés público de la información.
 
-#### Capítulo IV · DE LAS VERSIONES PÚBLICAS
+#### CAPÍTULO IV · DE LAS VERSIONES PÚBLICAS
 
 ###### Artículo 109.
 
@@ -1654,9 +1658,9 @@ Los Sujetos Obligados deberán procurar que los sistemas o medios empleados para
 
 En las versiones públicas no podrá omitirse la información que constituya obligaciones de transparencia previstas en la presente Ley.
 
-### Título SÉPTIMO · PROCEDIMIENTOS DE ACCESO A LA INFORMACIÓN PÚBLICA
+### TÍTULO SÉPTIMO · PROCEDIMIENTOS DE ACCESO A LA INFORMACIÓN PÚBLICA
 
-#### Capítulo I · DEL PROCEDIMIENTO DE ACCESO A LA INFORMACIÓN
+#### CAPÍTULO I · DEL PROCEDIMIENTO DE ACCESO A LA INFORMACIÓN
 
 ###### Artículo 112.
 
@@ -1776,7 +1780,9 @@ Cuando la información no se encuentre en los archivos del sujeto obligado, el C
 
 I. Analizará el caso y tomará las medidas necesarias para localizar la información;
 
-II. Expedirá una resolución que confirme la inexistencia del Documento;
+II.
+
+Expedirá una resolución que confirme la inexistencia del Documento;
 
 III. Ordenará al área respectiva, siempre que sea materialmente posible, que se genere o se reponga la información en caso de que ésta tuviera que existir en la medida que deriva del ejercicio de sus facultades, competencias o funciones, o justifique la imposibilidad de su generación, o exponga de forma fundada y motivada las razones por las cuales en el caso particular no ejerció dichas facultades, competencias o funciones, lo cual notificará al solicitante a través de la Unidad de Transparencia, y
 
@@ -1794,7 +1800,7 @@ Cuando se requiera un dato estadístico o numérico, y el resultado de la búsqu
 
 Las personas físicas y morales que reciban y ejerzan recursos públicos o realicen actos de autoridad, serán responsables del cumplimiento de los plazos y términos para otorgar acceso a la información.
 
-#### Capítulo II · DE LAS CUOTAS DE ACCESO
+#### CAPÍTULO II · DE LAS CUOTAS DE ACCESO
 
 ###### Artículo 132.
 
@@ -1812,9 +1818,9 @@ Los Sujetos Obligados a los que no les sean aplicables las leyes mencionadas en 
 
 La información deberá ser entregada sin costo, cuando implique la entrega de no más de veinte hojas simples. Las Unidades de Transparencia podrán exceptuar el pago de reproducción y envío atendiendo a las circunstancias socioeconómicas de la persona solicitante.
 
-### Título OCTAVO · DE LOS PROCEDIMIENTOS DE IMPUGNACIÓN
+### TÍTULO OCTAVO · DE LOS PROCEDIMIENTOS DE IMPUGNACIÓN
 
-#### Capítulo I · DEL RECURSO DE REVISIÓN
+#### CAPÍTULO I · DEL RECURSO DE REVISIÓN
 
 ###### Artículo 133.
 
@@ -1962,7 +1968,7 @@ Las Autoridades Garantes deben notificar a las partes y publicar las resolucione
 
 ###### Artículo 146.
 
-Cuando las Autoridades Garantes determinen durante la sustanciación del recurso de revisión que pudo haberse incurrido en una probable responsabilidad por el incumplimiento a las obligaciones previstas en esta Ley y las demás disposiciones aplicables en la materia, debe (sic) hacerlo del conocimiento del órgano interno de control o de la instancia competente para que esta inicie, en su caso, el procedimiento de responsabilidad respectivo.
+Cuando las Autoridades Garantes determinen durante la sustanciación del recurso de revisión que pudo haberse incurrido en una probable responsabilidad por el incumplimiento a las obligaciones previstas en esta Ley y las demás disposiciones aplicables en la materia, debe hacerlo del conocimiento del órgano interno de control o de la instancia competente para que esta inicie, en su caso, el procedimiento de responsabilidad respectivo.
 
 ###### Artículo 147.
 
@@ -2004,7 +2010,7 @@ Los jueces y tribunales especializados en materia de transparencia tendrán acce
 
 Las personas particulares podrán impugnar las determinaciones o resoluciones de las Autoridades Garantes por la vía del recurso de inconformidad, en los casos previstos en la presente Ley, o ante los jueces y tribunales especializados en materia de transparencia establecidos por el Poder Judicial de la Federación mediante el juicio de amparo.
 
-#### Capítulo II · DEL RECURSO DE INCONFORMIDAD
+#### CAPÍTULO II · DEL RECURSO DE INCONFORMIDAD
 
 ###### Artículo 151.
 
@@ -2086,7 +2092,7 @@ La resolución de la Autoridad Garante Federal será definitiva e inatacable par
 
 Las personas particulares podrán impugnar las resoluciones de la Autoridad Garante Federal ante los jueces y tribunales especializados en materia de transparencia establecidos por el Poder Judicial de la Federación.
 
-#### Capítulo III · DEL CUMPLIMIENTO DE LAS RESOLUCIONES
+#### CAPÍTULO III · DEL CUMPLIMIENTO DE LAS RESOLUCIONES
 
 ###### Artículo 163.
 
@@ -2112,7 +2118,7 @@ II. Notificará al superior jerárquico del responsable de dar cumplimiento, par
 
 III. Determinarán las medidas de apremio o sanciones, según corresponda, que deberán imponerse o las acciones procedentes que deberán aplicarse, de conformidad con lo señalado en el siguiente Título.
 
-#### Capítulo IV · DE LOS CRITERIOS DE INTERPRETACIÓN
+#### CAPÍTULO IV · DE LOS CRITERIOS DE INTERPRETACIÓN
 
 ###### Artículo 166.
 
@@ -2126,9 +2132,9 @@ Los criterios se compondrán de un rubro, un texto y el precedente o precedentes
 
 Todo criterio que emita Transparencia para el Pueblo del Estado de Tlaxcala debe contener una clave de control para su debida identificación.
 
-### Título NOVENO · MEDIDAS DE APREMIO Y SANCIONES
+### TÍTULO NOVENO · MEDIDAS DE APREMIO Y SANCIONES
 
-#### Capítulo I · DE LAS MEDIDAS DE APREMIO
+#### CAPÍTULO I · DE LAS MEDIDAS DE APREMIO
 
 ###### Artículo 168.
 
@@ -2184,7 +2190,7 @@ Las multas que fijen las Autoridades Garantes se harán efectivas ante la Secret
 
 Será supletorio a los mecanismos de notificación y ejecución de medidas de apremio, lo dispuesto en la Ley del Procedimiento Administrativo del Estado de Tlaxcala y sus Municipios.
 
-#### Capítulo II · DE LAS SANCIONES
+#### CAPÍTULO II · DE LAS SANCIONES
 
 ###### Artículo 176.
 
@@ -2304,21 +2310,13 @@ Las personas físicas o morales que reciban y ejerzan recursos públicos o ejerz
 
 ## TRANSITORIOS
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO. La presente Ley entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
 
-La presente Ley entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
+ARTÍCULO SEGUNDO. Se abroga la Ley de Transparencia y Acceso a la Información Pública del Estado de Tlaxcala expedida mediante Decreto número 221, publicada en el Periódico Oficial del Gobierno del Estado, Tomo XCV, Segunda Época, Número Extraordinario, de fecha cuatro de mayo de dos mil dieciséis.
 
-**Artículo SEGUNDO.**
+ARTÍCULO TERCERO. Las menciones, atribuciones o funciones contenidas en otras leyes, reglamentos y, en general, en cualquier disposición normativa, respecto al Instituto de Acceso a la Información Pública y Protección de Datos Personales del Estado de Tlaxcala se entenderán hechas o conferidas a los entes públicos que adquieren tales atribuciones o funciones, según corresponda.
 
-Se abroga la Ley de Transparencia y Acceso a la Información Pública del Estado de Tlaxcala expedida mediante Decreto número 221, publicada en el Periódico Oficial del Gobierno del Estado, Tomo XCV, Segunda Época, Número Extraordinario, de fecha cuatro de mayo de dos mil dieciséis.
-
-**Artículo TERCERO.**
-
-Las menciones, atribuciones o funciones contenidas en otras leyes, reglamentos y, en general, en cualquier disposición normativa, respecto al Instituto de Acceso a la Información Pública y Protección de Datos Personales del Estado de Tlaxcala se entenderán hechas o conferidas a los entes públicos que adquieren tales atribuciones o funciones, según corresponda.
-
-**Artículo CUARTO.**
-
-Los procedimientos iniciados con anterioridad a la entrada en vigor de esta Ley ante el Instituto de Acceso a la Información Pública y Protección de Datos Personales del Estado de Tlaxcala, en materia de acceso a la información pública y protección de datos personales se sustanciarán ante Transparencia para el Pueblo del Estado de Tlaxcala conforme a las disposiciones aplicables vigentes al momento de su inicio.
+ARTÍCULO CUARTO. Los procedimientos iniciados con anterioridad a la entrada en vigor de esta Ley ante el Instituto de Acceso a la Información Pública y Protección de Datos Personales del Estado de Tlaxcala, en materia de acceso a la información pública y protección de datos personales se sustanciarán ante Transparencia para el Pueblo del Estado de Tlaxcala conforme a las disposiciones aplicables vigentes al momento de su inicio.
 
 La reanudación de todos los plazos y procedimientos tendrán verificativo dentro de los quince días hábiles siguientes a la entrada en vigor de la presente Ley.
 
@@ -2326,27 +2324,17 @@ La defensa legal ante autoridades administrativas o judiciales de los actos admi
 
 Transparencia para el Pueblo del Estado de Tlaxcala podrá remitir a la Autoridad Garante competente aquellos asuntos que se mencionan en los párrafos anteriores que le corresponda conforme al ámbito de sus atribuciones para su atención.
 
-**Artículo QUINTO.**
+ARTÍCULO QUINTO. El Comité del Subsistema Estatal de Transparencia deberá instalarse dentro de los sesenta días naturales siguientes a la entrada en vigor de la presente Ley, previa convocatoria que al efecto emita la Secretaría Anticorrupción y Buen Gobierno del Estado de Tlaxcala.
 
-El Comité del Subsistema Estatal de Transparencia deberá instalarse dentro de los sesenta días naturales siguientes a la entrada en vigor de la presente Ley, previa convocatoria que al efecto emita la Secretaría Anticorrupción y Buen Gobierno del Estado de Tlaxcala.
-
-**Artículo SEXTO.**
-
-Los poderes Legislativo y Judicial, los órganos constitucionales autónomos, así como los municipios deberán realizar las adecuaciones necesarias a su normativa reglamentaria interna para dar cumplimiento a lo dispuesto en esta Ley en un plazo máximo de sesenta días hábiles, contados a partir de la entrada en vigor de la misma.
+ARTÍCULO SEXTO. Los poderes Legislativo y Judicial, los órganos constitucionales autónomos, así como los municipios deberán realizar las adecuaciones necesarias a su normativa reglamentaria interna para dar cumplimiento a lo dispuesto en esta Ley en un plazo máximo de sesenta días hábiles, contados a partir de la entrada en vigor de la misma.
 
 Para los efectos de lo previsto en este transitorio, se suspenden por un plazo de sesenta días naturales contados a partir de la entrada en vigor de esta Ley todos y cada uno de los trámites, procedimientos y demás medios de impugnación, establecidos en este instrumento y demás normativa aplicable, con excepción de la recepción y atención de las solicitudes de información que se tramitan a través de la Plataforma Nacional de Transparencia por las autoridades que se mencionan en el párrafo anterior.
 
-**Artículo SÉPTIMO.**
+ARTÍCULO SÉPTIMO. La Secretaría de Finanzas y la Secretaría Anticorrupción y Buen Gobierno ambas del Estado de Tlaxcala, dictarán los lineamientos y disposiciones de carácter general en el ámbito de sus respectivas competencias que se estimen necesarios para el cumplimiento de esta Ley
 
-La Secretaría de Finanzas y la Secretaría Anticorrupción y Buen Gobierno ambas del Estado de Tlaxcala, dictarán los lineamientos y disposiciones de carácter general en el ámbito de sus respectivas competencias que se estimen necesarios para el cumplimiento de esta Ley.
+ARTÍCULO OCTAVO. Hasta en tanto se declare la aplicación del Código Nacional de Procedimientos Civiles y Familiares en el Estado de Tlaxcala, será aplicable el Código de Procedimientos Civiles para el Estado Libre y Soberano de Tlaxcala, en lo que respecta a la presente Ley.
 
-**Artículo OCTAVO.**
-
-Hasta en tanto se declare la aplicación del Código Nacional de Procedimientos Civiles y Familiares en el Estado de Tlaxcala, será aplicable el Código de Procedimientos Civiles para el Estado Libre y Soberano de Tlaxcala, en lo que respecta a la presente Ley.
-
-**Artículo NOVENO.**
-
-Se derogan todas aquellas disposiciones que se opongan a la presente Ley.
+ARTÍCULO NOVENO. Se derogan todas aquellas disposiciones que se opongan a la presente Ley.
 
 AL EJECUTIVO PARA QUE LA SANCIONE Y MANDE PUBLICAR
 

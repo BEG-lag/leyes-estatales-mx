@@ -7,16 +7,16 @@ jurisdiction: Baja California
 published: '2025-09-16'
 last_reform: '2025-09-16'
 articles: 168
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=181644&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
+source: https://www.congresobc.gob.mx/Documentos/ProcesoParlamentario/Leyes/TOMO_I/20250916_LEYDETRANSPARENCIA-2.DOC
+publisher: H. Congreso del Estado de Baja California
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Ley de Transparencia, Acceso a la Información Pública y Apertura Institucional para el Estado de Baja California
 
-### Título PRIMERO · DISPOSICIONES GENERALES
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 
 #### Capítulo I · Disposiciones Preliminares
 
@@ -124,9 +124,13 @@ El derecho humano de acceso a la información comprende solicitar, investigar, d
 
 Toda información generada, obtenida, adquirida, transformada o en posesión de los sujetos obligados es pública y accesible a cualquier persona, en los términos y condiciones que se establezcan en la Constitución Política del Estado Libre y Soberano de Baja California, la Constitución Política de los Estados Unidos Mexicanos, los tratados internacionales de los que el Estado Mexicano sea parte, la Ley General, y la presente Ley.
 
-*NOTA: EL 9 DE JUNIO DE 2026, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 255/2025, DECLARÓ LA INVALIDEZ DE LA PORCIÓN NORMATIVA DEL ÚLTIMO PÁRRAFO DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 18 DE JUNIO DE 2026, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
+La información podrá ser clasificada como reservada temporalmente por razones de interés público o seguridad nacional [conforme a los términos establecidos por la Ley General y la presente Ley].
 
-La información podrá ser clasificada como reservada temporalmente por razones de interés público o seguridad nacional CONFORME A LOS TÉRMINOS ESTABLECIDOS POR LA LEY GENERAL Y LA PRESENTE LEY.
+Sentencia dictada en la Controversia Constitucional 255/2025
+
+Artículo Modificado
+
+*NOTA: EL 9 DE JUNIO DE 2026, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 255/2025, DECLARÓ LA INVALIDEZ DE LA PORCIÓN NORMATIVA DEL ÚLTIMO PÁRRAFO DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 18 DE JUNIO DE 2026, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
 
 ###### Artículo 5.
 
@@ -172,9 +176,9 @@ VIII. Independencia: Deben actuar sin influencias que puedan afectar la imparcia
 
 IX. Legalidad: Ajustar su actuación a las disposiciones jurídicas aplicables, fundamentando y motivando sus resoluciones y actos;
 
-*NOTA: EL 9 DE JUNIO DE 2026, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 255/2025, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DE LA PORCIÓN NORMATIVA DE LA FRACCIÓN X DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 18 DE JUNIO DE 2026, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
+X. Máxima Publicidad: Promover que toda la información en posesión de los sujetos obligados documentada sea pública y accesible, salvo en los casos expresamente establecidos en esta Ley o en otras disposiciones jurídicas aplicables, en los que podrá ser clasificada como reservada o confidencial por razones de interés público [o seguridad nacional];
 
-X. Máxima Publicidad: Promover que toda la información en posesión de los sujetos obligados documentada sea pública y accesible, salvo en los casos expresamente establecidos en esta Ley o en otras disposiciones jurídicas aplicables, en los que podrá ser clasificada como reservada o confidencial por razones de interés público O SEGURIDAD NACIONAL;
+Sentencia dictada en la Controversia Constitucional 255/2025
 
 XI. Objetividad: Ajustar su actuación a los supuestos de ley que deben ser aplicados al analizar el caso en concreto para resolver, sin considerar juicios personales;
 
@@ -182,7 +186,13 @@ XII. Profesionalismo: Deben sujetar su actuación a conocimientos técnicos teó
 
 XIII. Transparencia: Dar publicidad a los actos relacionados con sus atribuciones, así como dar acceso a la información que tengan obligación de documentar.
 
-##### Sección Segunda · De los Principios en Materia de Transparencia y Acceso a la Información Pública.
+Artículo Modificado
+
+*NOTA: EL 9 DE JUNIO DE 2026, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 255/2025, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DE LA PORCIÓN NORMATIVA DE LA FRACCIÓN X DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 18 DE JUNIO DE 2026, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
+
+##### Sección Segunda · De los Principios en Materia de Transparencia y
+
+Acceso a la Información Pública.
 
 ###### Artículo 9.
 
@@ -276,7 +286,7 @@ I. Constituir el Comité de Transparencia y las Unidades de Transparencia, así 
 
 II. Designar a las personas titulares de las Unidades de Transparencia, quienes deberán depender directamente de la persona titular del sujeto obligado y, preferentemente, contar con experiencia en la materia;
 
-III. Proporcionar capacitación continua y especializada al personal que forme parte de los Comités y la (sic) Unidades de Transparencia;
+III. Proporcionar capacitación continua y especializada al personal que forme parte de los Comités y la Unidades de Transparencia;
 
 IV. Constituir y mantener actualizados sus sistemas de archivo y gestión documental, conforme a la normatividad aplicable;
 
@@ -314,7 +324,7 @@ Los sujetos obligados serán responsables del cumplimiento de las obligaciones, 
 
 Los fideicomisos y fondos públicos en el ámbito estatal y municipal que no cuenten con estructura orgánica y, por tanto, no sean considerados una entidad paraestatal, así como de los mandatos públicos y demás contratos análogos, deben cumplir con las obligaciones de esta Ley a través de la unidad administrativa responsable de coordinar su operación.
 
-### Título SEGUNDO · RESPONSABLES EN MATERIA DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN
+### TÍTULO SEGUNDO · RESPONSABLES EN MATERIA DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN
 
 #### Capítulo I · Del Subsistema de Transparencia del Estado
 
@@ -472,7 +482,7 @@ IV. Realizar los trámites internos necesarios para la atención de las solicitu
 
 V. Efectuar las notificaciones a las personas solicitantes, conforme las disposiciones jurídicas aplicables;
 
-VI. Proponer a (sic) Comité de Transparencia los procedimientos internos que aseguren la mayor eficiencia en la gestión de las solicitudes de acceso a la información, conforme a las disposiciones jurídicas aplicables;
+VI. Proponer a Comité de Transparencia los procedimientos internos que aseguren la mayor eficiencia en la gestión de las solicitudes de acceso a la información, conforme a las disposiciones jurídicas aplicables;
 
 VII. Proponer personal habilitado que sea necesario para recibir y dar trámite a las solicitudes de acceso a la información;
 
@@ -504,7 +514,7 @@ Las Unidades de Transparencia deben contar con las condiciones mínimas de opera
 
 Los sujetos obligados deberán capacitar al personal que integra las Unidades de Transparencia, de conformidad con los lineamientos que para dicho efecto emita el Sistema Nacional.
 
-### Título TERCERO · CULTURA DE TRANSPARENCIA Y APERTURA INSTITUCIONAL
+### TÍTULO TERCERO · CULTURA DE TRANSPARENCIA Y APERTURA INSTITUCIONAL
 
 #### Capítulo I · De la Promoción de la Transparencia y el Derecho de Acceso a la Información
 
@@ -562,7 +572,7 @@ La información publicada por los sujetos obligados, en el marco de la política
 
 El Sistema Nacional emitirá los criterios para evaluar la efectividad de la política de la transparencia con sentido social, considerando como base, la reutilización y aprovechamiento que la sociedad haga a la información.
 
-La información que se publique, como resultado de las políticas de transparencia, deberá permitir la generación de conocimiento público útil para disminuir las asimetrías de la información, mejorar los accesos a trámites y servicios optimizar la toma de decisiones de autoridades cualquier persona, y deberá tener un objeto claro enfocado en las necesidades de sectores de la sociedad determinados determinables (sic).
+La información que se publique, como resultado de las políticas de transparencia, deberá permitir la generación de conocimiento público útil para disminuir las asimetrías de la información, mejorar los accesos a trámites y servicios optimizar la toma de decisiones de autoridades cualquier persona, y deberá tener un objeto claro enfocado en las necesidades de sectores de la sociedad determinados determinables.
 
 #### Capítulo III · De la Apertura Institucional
 
@@ -584,7 +594,7 @@ III. Procurar mecanismos que fortalezcan la participación y la colaboración de
 
 Las dependencias y entidades de la Administración Pública Estatal deberán realizar acciones en materia de datos abiertos y gobierno abierto conforme a los lineamientos que al efecto emita la Agencia Digital del Estado de Baja California.
 
-### Título CUARTO · OBLIGACIONES DE TRANSPARENCIA
+### TÍTULO CUARTO · OBLIGACIONES DE TRANSPARENCIA
 
 #### Capítulo I · Obligaciones Generales
 
@@ -666,7 +676,7 @@ X. Las contrataciones de servicios profesionales por honorarios, señalando los 
 
 XI. La versión pública de las declaraciones patrimoniales de las personas servidoras públicas en términos de las disposiciones jurídicas aplicables, en los sistemas habilitados para ello;
 
-XII. EI domicilio de la Unidad de Transparencia, además de la dirección electrónica donde podrán recibirse las solicitudes para obtener la información;
+XII. El domicilio de la Unidad de Transparencia, además de la dirección electrónica donde podrán recibirse las solicitudes para obtener la información;
 
 XIII. Las convocatorias a concursos para ocupar cargos públicos y los resultados de los mismos, en los sistemas habilitados para ello, de conformidad con las disposiciones jurídicas aplicables;
 
@@ -722,7 +732,7 @@ XXI. Los montos destinados a gastos relativos a comunicación social y publicida
 
 XXII. Los informes de resultados de las auditorías al ejercicio presupuestal de cada sujeto obligado que se realicen y, en su caso, las aclaraciones que correspondan;
 
-XXIII. EI resultado de la dictaminación de los estados financieros;
+XXIII. El resultado de la dictaminación de los estados financieros;
 
 XXIV. Los montos, criterios, convocatorias y listado de personas físicas o morales a quienes, por cualquier motivo, se les asigne o permita usar recursos públicos o, en los términos de las disposiciones aplicables, realicen actos de autoridad. Asimismo, los informes que dichas personas les entreguen sobre el uso y destino de dichos recursos;
 
@@ -864,7 +874,7 @@ I. En materia hacendaria:
 
 a) La cartera de programas y proyectos de inversión;
 
-b) Para efectos estadísticos, la lista de estímulos fiscales establecidos en las leyes fiscales, identificados por acreditamiento, devoluciones, diminuciones (sic), y deducciones, tanto de personas físicas como morales, así como su porcentaje; y,
+b) Para efectos estadísticos, la lista de estímulos fiscales establecidos en las leyes fiscales, identificados por acreditamiento, devoluciones, diminuciones, y deducciones, tanto de personas físicas como morales, así como su porcentaje; y,
 
 c) El nombre, denominación o razón social y clave del registro federal de contribuyentes a quienes se les hubiera cancelado o condonado algún crédito fiscal, ya determinado y exigible, así como los montos respectivos; debiendo vincular tales actos con los datos de identificación de contribuyentes señalados en este párrafo. Asimismo, la información estadística sobre las exenciones previstas en las disposiciones fiscales.
 
@@ -982,7 +992,7 @@ XI. Las versiones públicas de la información entregada en las audiencias públ
 
 XII. Las contrataciones de servicios personales señalando el nombre de la persona prestadora del servicio, objeto, monto y vigencia del contrato;
 
-XIII. EI informe semestral del ejercicio presupuestal del uso y destino de los recursos financieros del área administrativa que lo ejerza; y,
+XIII. El informe semestral del ejercicio presupuestal del uso y destino de los recursos financieros del área administrativa que lo ejerza; y,
 
 XIV. Los resultados de los estudios o investigaciones de naturaleza económica, política y social que realice el Poder Legislativo del Estado.
 
@@ -1142,7 +1152,7 @@ IX. El listado de instituciones incorporadas y requisitos de incorporación;
 
 X. El número de personas estudiantes inscritas, desglosado por área de conocimiento, tipo de sistema de estudios, modalidad de estudio, grado académico y denominación o título del grado; y,
 
-XI. EI número de personas egresadas y tituladas, desglosado por área de conocimiento, tipo de sistema de estudios, modalidad de estudio, grado académico y denominación o título del grado.
+XI. El número de personas egresadas y tituladas, desglosado por área de conocimiento, tipo de sistema de estudios, modalidad de estudio, grado académico y denominación o título del grado.
 
 ###### Artículo 63.
 
@@ -1344,9 +1354,11 @@ Cuando las Autoridades Garantes consideren que existe un incumplimiento total o 
 
 En caso de que las Autoridades Garantes consideren que subsiste el incumplimiento total o parcial de la resolución, en un plazo no mayor a cinco días posteriores al aviso de incumplimiento al superior jerárquico del servidor público responsable del mismo, se emitirá un acuerdo de incumplimiento y, en su caso, se impondrán las medidas de apremio o determinaciones que resulten procedentes.
 
-### Título QUINTO · INFORMACIÓN CLASIFICADA
+### TÍTULO QUINTO · INFORMACIÓN CLASIFICADA
 
-#### Capítulo I · De las Disposiciones Generales de la Clasificación y Desclasificación de la Información
+#### Capítulo I · De las Disposiciones Generales de la Clasificación y
+
+Desclasificación de la Información
 
 ###### Artículo 86.
 
@@ -1388,7 +1400,7 @@ La información clasificada como reservada de conformidad con el artículo 96 de
 
 Excepcionalmente, los sujetos obligados, con la aprobación de su Comité de Transparencia, podrán ampliar el periodo de reserva hasta por un plazo de cinco años adicionales, siempre y cuando justifiquen que subsisten las causas que dieron origen a su clasificación, mediante la aplicación de una prueba de daño.
 
-Para los casos previstos por la fracción II de este artículo, cuando se trate de información cuya publicación pueda ocasionar la destrucción o inhabilitación de la infraestructura de carácter estratégico para la provisión de bienes o servicios públicos, o bien se refiera a las circunstancias expuestas en la fracción IV del artículo 96 de esta Ley y que a juicio de un sujeto obligado sea necesario ampliar nuevamente el periodo de reserva de la información, el Comité de Transparencia respectivo deberá hacer la solicitud correspondiente a la Autoridad Garante, debidamente fundada y motivada, aplicando la prueba de daño y señalando el plazo de reserva, por lo menos con tres meses de anticipación al vencimiento del periodo.
+Para los casos previstos por la fracción II de este artículo, cuando se trate de información cuya publicación pueda ocasionar Ia destrucción o inhabilitación de la infraestructura de carácter estratégico para la provisión de bienes o servicios públicos, o bien se refiera a las circunstancias expuestas en la fracción IV del artículo 96 de esta Ley y que a juicio de un sujeto obligado sea necesario ampliar nuevamente el periodo de reserva de la información, el Comité de Transparencia respectivo deberá hacer la solicitud correspondiente a la Autoridad Garante, debidamente fundada y motivada, aplicando la prueba de daño y señalando el plazo de reserva, por lo menos con tres meses de anticipación al vencimiento del periodo.
 
 ###### Artículo 89.
 
@@ -1538,7 +1550,7 @@ Los sujetos obligados deberán procurar que los sistemas o medios empleados para
 
 En las versiones públicas no podrá omitirse la información que constituya obligaciones de transparencia previstas en la presente Ley.
 
-### Título SEXTO · PROCEDIMIENTOS DE ACCESO A LA INFORMACIÓN PÚBLICA
+### TÍTULO SEXTO · PROCEDIMIENTOS DE ACCESO A LA INFORMACIÓN PÚBLICA
 
 #### Capítulo I · Del Procedimiento de Acceso a la Información
 
@@ -1696,7 +1708,7 @@ Las cuotas correspondientes deberán establecerse en la Ley de Ingresos del Esta
 
 La información deberá ser entregada sin costo, cuando implique la entrega de no más de veinte hojas simples. Las Unidades de Transparencia podrán exceptuar el pago de reproducción y envío atendiendo a las circunstancias socioeconómicas de la persona solicitante.
 
-### Título SÉPTIMO · DE LOS PROCEDIMIENTOS DE IMPUGNACIÓN
+### TÍTULO SÉPTIMO · DE LOS PROCEDIMIENTOS DE IMPUGNACIÓN
 
 #### Capítulo I · Del Recurso de Revisión
 
@@ -1908,7 +1920,7 @@ Dicha solicitud debe presentarse, a más tardar, dentro de los primeros tres dí
 
 Transcurrido el plazo señalado en el artículo anterior, el sujeto obligado deberá informar a la Autoridad Garante sobre el cumplimiento de la resolución y publicar en la Plataforma Nacional la información con la que se atendió a la misma.
 
-a (sic) Autoridad Garante verificará de oficio la calidad de la información y, a más tardar al día siguiente de recibir el informe, dará vista al recurrente para que, dentro de los cinco días siguientes, manifieste lo que a su derecho convenga. Si dentro del plazo señalado el recurrente manifiesta que el cumplimiento no corresponde a lo ordenado por la Autoridad Garante, deberá expresar las causas específicas por las cuales así lo considera.
+a Autoridad Garante verificará de oficio la calidad de la información y, a más tardar al día siguiente de recibir el informe, dará vista al recurrente para que, dentro de los cinco días siguientes, manifieste lo que a su derecho convenga. Si dentro del plazo señalado el recurrente manifiesta que el cumplimiento no corresponde a lo ordenado por la Autoridad Garante, deberá expresar las causas específicas por las cuales así lo considera.
 
 ###### Artículo 149.
 
@@ -1920,7 +1932,7 @@ II. Notificará al superior jerárquico del responsable de dar cumplimiento, par
 
 III. Determinará las medidas de apremio o sanciones, según corresponda, que deberán imponerse o las acciones procedentes que deberán aplicarse, de conformidad con lo señalado en el siguiente Título.
 
-### Título OCTAVO · MEDIDAS DE APREMIO Y SANCIONES
+### TÍTULO OCTAVO · MEDIDAS DE APREMIO Y SANCIONES
 
 #### Capítulo I · De las Medidas de Apremio
 
@@ -2088,84 +2100,104 @@ Las personas físicas o morales que reciban y ejerzan recursos públicos o ejerz
 
 ## TRANSITORIOS
 
-**Transitorio PRIMERO.**
+PRIMERO.- El presente Decreto entrará en vigor a los quince días de su publicación en el Periódico Oficial del Estado.
 
-El presente Decreto entrará en vigor a los quince días de su publicación en el Periódico Oficial del Estado.
+SEGUNDO.- Se abroga la Ley de Transparencia y Acceso a la Información Pública para el Estado de Baja California, publicada en el Periódico Oficial del Estado No. 21, de fecha 29 de abril de 2016, Sección II, Tomo CXXIII, así como la Ley de Transparencia y Acceso a la Información Pública para el Estado de Baja California, publicada en el Periódico Oficial No. 42, de fecha 01 de octubre de 2010, Tomo CXVII, Sección II.
 
-**Transitorio SEGUNDO.**
+TERCERO.- Las menciones, atribuciones o funciones contenidas en otras leyes, reglamentos y, en general, en cualquier disposición normativa, respecto al Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Baja California se entenderán hechas o conferidas a los entes públicos que adquieren tales atribuciones o funciones, según corresponda.
 
-Se abroga la Ley de Transparencia y Acceso a la Información Pública para el Estado de Baja California, publicada en el Periódico Oficial del Estado No. 21, de fecha 29 de abril de 2016, Sección II, Tomo CXXIII, así como la Ley de Transparencia y Acceso a la Información Pública para el Estado de Baja California, publicada en el Periódico Oficial No. 42, de fecha 01 de octubre de 2010, Tomo CXVII, Sección II.
-
-**Transitorio TERCERO.**
-
-Las menciones, atribuciones o funciones contenidas en otras leyes, reglamentos y, en general, en cualquier disposición normativa, respecto al Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Baja California se entenderán hechas o conferidas a los entes públicos que adquieren tales atribuciones o funciones, según corresponda.
-
-**Transitorio CUARTO.**
-
-A partir de la publicación del presente Decreto, el Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Baja California deberá iniciar el proceso de transferencia de los recursos financieros y materiales, tanto a la Secretaría de Hacienda, como a la Oficialía Mayor de Gobierno, respectivamente, con base en las disposiciones normativas vigentes. El proceso de transferencia deberá concluir a más tardar antes de la entrada en vigor del presente Decreto, a fin de que las dependencias del Poder Ejecutivo realicen las asignaciones correspondientes en favor de las Autoridades Garantes que, conforme al presente Decreto, asuman las funciones en la materia.
+CUARTO.- A partir de la publicación del presente Decreto, el Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Baja California deberá iniciar el proceso de transferencia de los recursos financieros y materiales, tanto a la Secretaría de Hacienda, como a la Oficialía Mayor de Gobierno, respectivamente, con base en las disposiciones normativas vigentes. El proceso de transferencia deberá concluir a más tardar antes de la entrada en vigor del presente Decreto, a fin de que las dependencias del Poder Ejecutivo realicen las asignaciones correspondientes en favor de las Autoridades Garantes que, conforme al presente Decreto, asuman las funciones en la materia.
 
 La Secretaría de Hacienda, y la Oficialía Mayor de Gobierno, en coordinación con la Secretaría Anticorrupción y Buen Gobierno, en el ámbito de sus respectivas competencias, resolverán de conformidad con la normatividad aplicable, sobre los aspectos administrativos no contemplados en el presente Decreto, para la asignación de los recursos financieros, de los programas y partidas presupuestales, así como de los recursos humanos y materiales, según correspondan, para la debida ejecución del presente Decreto.
 
 Asimismo, dicho Instituto deberá remitir a la Secretaría de Hacienda la información y formatos necesarios para la integración de la Cuenta Pública y de los demás informes correspondientes al trimestre fiscal en curso, en términos de las disposiciones jurídicas aplicables, a la entrada en vigor del presente Decreto.
 
-**Transitorio QUINTO.**
-
-Las personas que, a la entrada en vigor del presente Decreto, sean o hayan sido servidoras públicas del Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Baja California y que tengan pendiente la presentación de la declaración patrimonial y de intereses en cualquiera de sus modalidades, deberán cumplir con esta obligación en los sistemas habilitados por la Secretaría Anticorrupción y Buen Gobierno del Estado o en los medios que esta determine, conforme a la normativa aplicable a la Administración Pública Estatal.
+QUINTO.- Las personas que, a la entrada en vigor del presente Decreto, sean o hayan sido servidoras públicas del Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Baja California y que tengan pendiente la presentación de la declaración patrimonial y de intereses en cualquiera de sus modalidades, deberán cumplir con esta obligación en los sistemas habilitados por la Secretaría Anticorrupción y Buen Gobierno del Estado o en los medios que esta determine, conforme a la normativa aplicable a la Administración Pública Estatal.
 
 Las personas que dentro de los diez días previos a la entrada en vigor del presente Decreto se hayan desempeñado como personas servidoras públicas del Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Baja California, incluyendo a las personas Comisionadas, deben presentar acta administrativa de entrega-recepción institucional e individual, según corresponda, a la persona servidora pública que la Secretaría Anticorrupción y Buen Gobierno del Estado designe y conforme a la normativa aplicable a la Administración Pública Estatal, en los sistemas de la referida dependencia habilitados para tales efectos o en los medios que ésta determine, en el entendido de que la entrega que se realice no implica liberación alguna de responsabilidades que pudieran llegarse a determinar por la autoridad competente con posterioridad.
 
-**Transitorio SEXTO.**
+SEXTO.- Con motivo de las presentes reformas, se respetarán en todo momento los derechos laborales de las personas servidoras públicas del Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Baja California, conforme a las disposiciones jurídicas aplicables.
 
-Con motivo de las presentes reformas, se respetarán en todo momento los derechos laborales de las personas servidoras públicas del Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Baja California, conforme a las disposiciones jurídicas aplicables.
+SÉPTIMO.- Los contratos cuya naturaleza no sea laboral o burocrática, convenios y demás instrumentos celebrados por el Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Baja California que a la fecha de publicación del Decreto se encuentren vigentes, dejarán de surtir sus efectos de conformidad con la entrada en vigor de las presentes reformas.
 
-**Transitorio SÉPTIMO.**
+OCTAVO.- Los registros, padrones y sistemas informáticos, con los que cuenta el Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Baja California, incluso los que ya no se utilicen, pero contengan registros históricos, incluida su documentación y titularidad, serán transferidos a la Secretaría Anticorrupción y Buen Gobierno del Estado.
 
-Los contratos cuya naturaleza no sea laboral o burocrática, convenios y demás instrumentos celebrados por el Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Baja California que a la fecha de publicación del Decreto se encuentren vigentes, dejarán de surtir sus efectos de conformidad con la entrada en vigor de las presentes reformas.
-
-**Transitorio OCTAVO.**
-
-Los registros, padrones y sistemas informáticos, con los que cuenta el Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Baja California, incluso los que ya no se utilicen, pero contengan registros históricos, incluida su documentación y titularidad, serán transferidos a la Secretaría Anticorrupción y Buen Gobierno del Estado.
-
-**Transitorio NOVENO.**
-
-Los procedimientos iniciados con anterioridad a la entrada en vigor de este Decreto ante el Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Baja California, en materia de acceso a la información pública, se sustanciarán ante Transparencia para el Pueblo conforme a las disposiciones aplicables vigentes al momento de su inicio.
+NOVENO.- Los procedimientos iniciados con anterioridad a la entrada en vigor de este Decreto ante el Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Baja California, en materia de acceso a la información pública, se sustanciarán ante Transparencia para el Pueblo conforme a las disposiciones aplicables vigentes al momento de su inicio.
 
 La defensa legal ante autoridades administrativas, jurisdiccionales y judiciales de los actos administrativos y jurídicos emitidos por el Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Baja California, en materia de acceso a la información pública, se llevará a cabo por Transparencia para el Pueblo, la cual podrá remitir a la Autoridad Garante competente aquellos asuntos que se mencionan en los párrafos anteriores que le corresponda conforme al ámbito de sus atribuciones para su atención.
 
-**Transitorio DÉCIMO.**
+DÉCIMO.- La persona titular del Poder Ejecutivo del Estado deberá expedir el Reglamento Interno de Transparencia para el Pueblo dentro de los noventa días naturales siguientes a la entrada en vigor del presente Decreto. Para tal efecto, deberá emplear los recursos humanos con los que cuente el área competente, así como aquellos que le sean asignados en razón de las funciones que asuma como Autoridad Garante, conforme a las necesidades de mejora y modernización de la gestión pública.
 
-La persona titular del Poder Ejecutivo del Estado deberá expedir el Reglamento Interno de Transparencia para el Pueblo dentro de los noventa días naturales siguientes a la entrada en vigor del presente Decreto. Para tal efecto, deberá emplear los recursos humanos con los que cuente el área competente, así como aquellos que le sean asignados en razón de las funciones que asuma como Autoridad Garante, conforme a las necesidades de mejora y modernización de la gestión pública.
-
-**Transitorio DÉCIMO PRIMERO.**
-
-Los expedientes y archivos que a la publicación del presente Decreto estén a cargo del Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Baja California para el ejercicio de sus facultades sustantivas, competencias o funciones, de conformidad con la Ley General de Archivos y demás disposiciones jurídicas aplicables, serán transferidos a la Secretaría Anticorrupción y Buen Gobierno del Estado dentro de los diez días siguientes a la publicación del presente Decreto.
+DÉCIMO PRIMERO.- Los expedientes y archivos que a la publicación del presente Decreto estén a cargo del Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Baja California para el ejercicio de sus facultades sustantivas, competencias o funciones, de conformidad con la Ley General de Archivos y demás disposiciones jurídicas aplicables, serán transferidos a la Secretaría Anticorrupción y Buen Gobierno del Estado dentro de los diez días siguientes a la publicación del presente Decreto.
 
 La Secretaría Anticorrupción y Buen Gobierno del Estado, dentro de los treinta días naturales siguientes contados a partir de que se reciban los expedientes y archivos que se mencionan en el párrafo anterior, podrá transferirlos a la Autoridad Garante correspondiente.
 
-**Transitorio DÉCIMO SEGUNDO.**
+DÉCIMO SEGUNDO.- El Órgano Interno de Control del Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Baja California queda extinto y sus asuntos y procedimientos que a la publicación del presente Decreto estén a su cargo, así como los expedientes y archivos, serán transferidos a la Secretaría Anticorrupción y Buen Gobierno del Estado dentro de los diez días hábiles siguientes a su publicación, y serán tramitados y resueltos por dicho órgano conforme a las disposiciones jurídicas vigentes al momento de su inicio.
 
-El Órgano Interno de Control del Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Baja California queda extinto y sus asuntos y procedimientos que a la publicación del presente Decreto estén a su cargo, así como los expedientes y archivos, serán transferidos a la Secretaría Anticorrupción y Buen Gobierno del Estado dentro de los diez días hábiles siguientes a su publicación, y serán tramitados y resueltos por dicho órgano conforme a las disposiciones jurídicas vigentes al momento de su inicio.
+DÉCIMO TERCERO.- El Órgano de Control y Disciplina del Poder Judicial; los Órganos Internos de Control de los Órganos Constitucionales Autónomos y la Contraloría Interna del Poder Legislativo del Estado; en un plazo máximo de sesenta días naturales contados a partir de la entrada en vigor del presente Decreto deberán realizar las adecuaciones necesarias a su normativa interna para dar cumplimiento a lo dispuesto en este instrumento.
 
-**Transitorio DÉCIMO TERCERO.**
+DÉCIMO CUARTO.- Se suspenden por un plazo de noventa días naturales contados a partir de la publicación de este Decreto todos y cada uno de los trámites, procedimientos y demás medios de impugnación, establecidos en este instrumento y demás normativa aplicable, con excepción de la recepción y atención de las solicitudes de información que se tramitan a través de la Plataforma Nacional de Transparencia.
 
-El Órgano de Control y Disciplina del Poder Judicial; los Órganos Internos de Control de los Órganos Constitucionales Autónomos y la Contraloría Interna del Poder Legislativo del Estado; en un plazo máximo de sesenta días naturales contados a partir de la entrada en vigor del presente Decreto deberán realizar las adecuaciones necesarias a su normativa interna para dar cumplimiento a lo dispuesto en este instrumento.
+DADO en Sesión Ordinaria de la XXV Legislatura en la Ciudad de Mexicali, B.C., a los once días del mes de septiembre del año dos mil veinticinco.
 
-**Transitorio DÉCIMO CUARTO.**
+DIP. JAIME EDUARDO CANTÓN ROCHA
 
-Se suspenden por un plazo de noventa días naturales contados a partir de la publicación de este Decreto todos y cada uno de los trámites, procedimientos y demás medios de impugnación, establecidos en este instrumento y demás normativa aplicable, con excepción de la recepción y atención de las solicitudes de información que se tramitan a través de la Plataforma Nacional de Transparencia.
+PRESIDENTE
 
-**Transitorio SEGUNDO.**
+(RÚBICA)
 
-[…]
+DIP. MICHELLE ALEJANDRA TEJEDA MEDINA
+
+SECRETARIA
+
+(RÚBICA)
 
 DE CONFORMIDAD CON LO DISPUESTO POR LA FRACCIÓN I DEL ARTÍCULO 49 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA, IMPRÍMASE Y PUBLÍQUESE.
 
-MEXICALI, BAJA CALIFORNIA A LOS 12 DÍAS DEL MES DE SEPTIEMBRE DEL AÑO DOS MIL VEINTICINCO.
+MEXICALI, BAJA CALIFORNIA, A LOS 12 DÍAS DEL MES DE SEPTIEMBRE DEL AÑO DOS MIL VEINTICINCO.
 
-MARINA DEL PILAR AVILA OLMEDA
+MARINA DEL PILAR ÁVILA OLMEDA
 
-GOBERNADORA DEL ESTADO DE BAJA CALIFORNIA
+GOBERNADORA DEL ESTADO
+
+DE BAJA CALIFORNIA
+
+(RÚBRICA)
 
 ALFREDO ÁLVAREZ CÁRDENAS
 
-SECRETARIO GENERAL DE GOBIERNO DEL ESTADO DE BAJA CALIFORNIA
+SECRETARIO GENERAL DE GOBIERNO
+
+DEL ESTADO DE BAJA CALIFORNIA
+
+(RÚBRICA)
+
+ARTÍCULO 4.- Sentencia dictada en la Controversia Constitucional 255/2025; notificada al Congreso del Estado de Baja California en fecha 18 de junio de 2026;
+
+ARTÍCULO 8.- Sentencia dictada en la Controversia Constitucional 255/2025; notificada al Congreso del Estado de Baja California en fecha 18 de junio de 2026;
+
+SENTENCIA DICTADA EN LA CONTROVERSIA CONSTITUCIONAL 255/2025; NOTIFICADA AL CONGRESO DEL ESTADO DE BAJA CALIFORNIA EN FECHA 18 DE JUNIO DE 2026.
+
+El Tribunal Pleno, en sesión ordinaria celebrada el nueve de junio de dos mil veintiséis, resolvió la controversia constitucional 255/2025, promovida por el Poder Ejecutivo Federal en los términos siguientes:
+
+“PRIMERO. Es procedente y fundada la presente controversia constitucional.
+
+SEGUNDO. Se declara la invalidez del artículo 4, último párrafo, en su porción normativa “conforme a los términos establecidos por la Ley General y la presente Ley”, de la Ley de Transparencia, Acceso a la Información Pública y Apertura Institucional para el Estado de Baja California, expedida mediante el Decreto No. 146, publicado en el Periódico Oficial de esa entidad federativa el dieciséis de septiembre de dos mil veinticinco.
+
+TERCERO. Se declara la invalidez por extensión del artículo 8, fracción X, en su porción normativa “o seguridad nacional”, de la referida ley de Transparencia y Acceso a la Información Pública y Apertura Institucional para el Estado de Baja California.
+
+CUARTO. Las declaratorias de invalidez surtirán sus efectos a partir de la notificación de estos puntos resolutivos al Congreso del Estado de Baja California, en los términos precisados en el considerando VIII de esta sentencia.
+
+QUINTO. Publíquese esta resolución en el Diario Oficial de la Federación, en el Periódico Oficial del Estado de Baja California, así como en el Semanario Judicial de la Federación y su Gaceta.”
+
+…
+
+…
+
+Atentamente
+
+Ciudad de México; 10 de junio de 2026
+
+DANIEL ÁLVAREZ TOLEDO
+
+(RÚBRICA)

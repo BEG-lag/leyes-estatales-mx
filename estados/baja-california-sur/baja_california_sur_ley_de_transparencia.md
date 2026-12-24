@@ -7,16 +7,16 @@ jurisdiction: Baja California Sur
 published: '2025-11-21'
 last_reform: '2025-11-21'
 articles: 208
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=182466&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
+source: https://www.cbcs.gob.mx/LEYES-BCS/LTransparenciaAccesoBCS-.doc
+publisher: H. Congreso del Estado de Baja California Sur
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Ley de Transparencia y Acceso a la Información Pública del Estado de Baja California Sur
 
-### Título PRIMERO · Disposiciones Generales
+### TÍTULO PRIMERO · Disposiciones Generales
 
 #### Capítulo PRIMERO · Disposiciones Preliminares
 
@@ -144,7 +144,7 @@ En la aplicación e interpretación de esta Ley deberá prevalecer el principio 
 
 Para efectos de interpretación, se podrán considerar los criterios, determinaciones y opiniones de las autoridades garantes, tanto local como nacional, así como los emitidos por organismos internacionales especializados en la materia.
 
-##### Sección PRIMERA · De los Principios Rectores de las Autoridades garantes
+##### SECCIÓN PRIMERA · De los Principios Rectores de las Autoridades garantes
 
 ###### Artículo 8.
 
@@ -176,7 +176,7 @@ XII. Profesionalismo: Su actuación debe sustentarse en conocimientos técnicos,
 
 XIII. Transparencia: Promover la apertura institucional mediante la publicidad de sus actos y el acceso a la información pública que estén obligados a documentar.
 
-##### Sección SEGUNDA · De los Principios en Materia de Transparencia y Acceso a la Información Pública
+##### SECCIÓN SEGUNDA · De los Principios en Materia de Transparencia y Acceso a la Información Pública
 
 ###### Artículo 9.
 
@@ -230,9 +230,9 @@ Todo procedimiento relacionado con el derecho de acceso, entrega y publicación 
 
 I. Sustanciarse de manera sencilla, clara y expedita, conforme a lo establecido en esta Ley; y
 
-II. Propiciar condiciones de accesibilidad para cualquier persona, conforme al principio de igualdad y no discriminación consagrada en el artículo 1° de la Constitución Política de los Estados Unidos Mexicanos.
+II. Propiciar condiciones de accesibilidad para cualquier persona, conforme al principio de igualdad y no discriminación consagrada en el artículo 1º de la Constitución Política de los Estados Unidos Mexicanos.
 
-#### Capítulo SEGUNDO · De los Sujetos Obligados
+#### CAPÍTULO SEGUNDO · De los Sujetos Obligados
 
 ###### Artículo 19.
 
@@ -284,9 +284,9 @@ Los sujetos obligados serán responsables del cumplimiento de las obligaciones, 
 
 Los fideicomisos y fondos públicos que no cuenten con estructura orgánica, y por tanto no sean considerados entidades paraestatales, así como los mandatos públicos y contratos análogos, deberán cumplir con las obligaciones de esta Ley a través de la unidad administrativa que tenga a su cargo su operación o administración.
 
-### Título SEGUNDO · De los Responsables en Materia de Transparencia y Acceso a la Información
+### TÍTULO SEGUNDO · De los Responsables en Materia de Transparencia y Acceso a la Información
 
-#### Capítulo PRIMERO · Del Sistema Nacional de Acceso a la Información Pública
+#### CAPÍTULO PRIMERO · Del Sistema Nacional de Acceso a la Información Pública
 
 ###### Artículo 23.
 
@@ -336,7 +336,7 @@ XV. Establecer las reglas de operación del Sistema Nacional; y
 
 XVI. Las demás que le confieran esta Ley, la Ley General y otras disposiciones jurídicas aplicables.
 
-#### Capítulo SEGUNDO · Del Consejo Nacional
+#### CAPÍTULO SEGUNDO · Del Consejo Nacional
 
 ###### Artículo 26.
 
@@ -350,9 +350,7 @@ La Autoridad garante local podrá participar, en los términos de la Ley General
 
 ###### Artículo 28.
 
-El Consejo Nacional establecerá los lineamientos, políticas y criterios para la operación del Sistema Nacional.
-
-La Autoridad garante local colaborará en su desarrollo y aplicación, conforme a las atribuciones que le confiere esta Ley y las disposiciones generales emitidas por el propio Consejo.
+El Consejo Nacional establecerá los lineamientos, políticas y criterios para la operación del Sistema Nacional. La Autoridad garante local colaborará en su desarrollo y aplicación, conforme a las atribuciones que le confiere esta Ley y las disposiciones generales emitidas por el propio Consejo.
 
 ###### Artículo 29.
 
@@ -362,7 +360,7 @@ La Autoridad garante local promoverá la armonización de criterios en materia d
 
 La Secretaría Ejecutiva del Consejo Nacional, conforme a lo dispuesto en la Ley General, será la instancia responsable de dar seguimiento a los acuerdos, estrategias y acciones del Sistema Nacional. La Autoridad garante local brindará la información que le sea requerida en el ámbito de su competencia.
 
-#### Capítulo TERCERO · Del Subsistema Estatal
+#### CAPÍTULO TERCERO · Del Subsistema Estatal
 
 ###### Artículo 31.
 
@@ -426,7 +424,7 @@ El Comité Estatal podrá invitar, en función de la naturaleza de los asuntos a
 
 En todo caso, los sujetos obligados del ámbito estatal y municipal tendrán la facultad de solicitar ser invitados a las sesiones del Comité, a efecto de presentar propuestas, informes o participar en la deliberación de temas relacionados con la transparencia y el acceso a la información pública.
 
-#### Capítulo CUARTO · De las Autoridades garantes
+#### CAPÍTULO CUARTO · De las Autoridades garantes
 
 ###### Artículo 34.
 
@@ -478,7 +476,7 @@ XIX. Las demás que les confieran esta Ley y otras disposiciones jurídicas apli
 
 Las Autoridades Garantes, para el ejercicio y desempeño de las atribuciones que les otorga la presente Ley, tendrán la naturaleza jurídica, adscripción y estructura administrativa que se establezca en sus respectivos reglamentos interiores, lineamientos, análogos o acuerdos de carácter general, en el ámbito de sus respectivas competencias.
 
-#### Capítulo QUINTO · Del Instituto de Transparencia para el Pueblo de Baja California Sur
+#### CAPÍTULO QUINTO · Del Instituto de Transparencia para el Pueblo de Baja California Sur
 
 ###### Artículo 37.
 
@@ -508,7 +506,7 @@ VII. Las demás que le confiera esta Ley y las disposiciones jurídicas aplicabl
 
 Para el despacho de los asuntos de su competencia, el Instituto de Transparencia para el Pueblo de Baja California Sur contará con la estructura administrativa que le señale su reglamento interior.
 
-#### Capítulo SEXTO · De los Comités de Transparencia
+#### CAPÍTULO SEXTO · De los Comités de Transparencia
 
 ###### Artículo 40.
 
@@ -526,7 +524,7 @@ I. La persona responsable del área coordinadora de archivos o su equivalente;
 
 II. La persona responsable de la Unidad de Transparencia, y
 
-III. la persona titular del Órgano Interno de Control o su homólogo.
+III. La persona titular del Órgano Interno de Control o su homólogo.
 
 Las personas integrantes del Comité de Transparencia tendrán acceso a la información necesaria para determinar su clasificación, conforme a las disposiciones jurídicas aplicables para el resguardo y salvaguarda de la información en posesión del sujeto obligado.
 
@@ -552,7 +550,7 @@ VII. Solicitar y autorizar, en su caso, la ampliación del plazo de reserva de i
 
 VIII. Las demás que establezcan esta Ley y demás disposiciones jurídicas aplicables.
 
-#### Capítulo SÉPTIMO · De las Unidades de Transparencia
+#### CAPÍTULO SÉPTIMO · De las Unidades de Transparencia
 
 ###### Artículo 42.
 
@@ -596,9 +594,9 @@ Las Unidades de Transparencia deberán contar con los recursos humanos, material
 
 Los sujetos obligados deberán capacitar de forma continua al personal adscrito a las Unidades de Transparencia, conforme a los lineamientos que para tal efecto emita el Sistema Nacional y la Autoridad Garante del Estado.
 
-### Título TERCERO · PLATAFORMA NACIONAL DE TRANSPARENCIA
+### TÍTULO TERCERO · PLATAFORMA NACIONAL DE TRANSPARENCIA
 
-#### Capítulo ÚNICO · De la Plataforma Nacional de Transparencia
+#### CAPÍTULO ÚNICO · De la Plataforma Nacional de Transparencia
 
 ###### Artículo 45.
 
@@ -622,9 +620,9 @@ V. Cualquier otro módulo que determine el Sistema Nacional y resulte aplicable 
 
 El Sistema Nacional establecerá las medidas necesarias para garantizar la estabilidad y seguridad de la Plataforma Nacional, promoviendo la homologación de procesos y la simplicidad del uso de los sistemas por parte de las personas usuarias.
 
-### Título CUARTO · CULTURA DE TRANSPARENCIA Y APERTURA INSTITUCIONAL
+### TÍTULO CUARTO · CULTURA DE TRANSPARENCIA Y APERTURA INSTITUCIONAL
 
-#### Capítulo PRIMERO · De la Promoción de la Transparencia y el Derecho de Acceso a la Información
+#### CAPÍTULO PRIMERO · De la Promoción de la Transparencia y el Derecho de Acceso a la Información
 
 ###### Artículo 48.
 
@@ -666,7 +664,7 @@ III. Fortalecer el ejercicio efectivo del derecho de acceso a la información p�
 
 IV. Procurar la accesibilidad de la información en formatos y lenguajes adecuados, especialmente para personas en situación de vulnerabilidad.
 
-#### Capítulo SEGUNDO · De la Transparencia con Sentido Social
+#### CAPÍTULO SEGUNDO · De la Transparencia con Sentido Social
 
 ###### Artículo 51.
 
@@ -692,7 +690,7 @@ III. Optimizar la toma de decisiones por parte de las autoridades y de la poblac
 
 IV. Atender de forma específica las necesidades informativas de sectores sociales determinados o determinables.
 
-#### Capítulo TERCERO · De la Apertura Institucional
+#### CAPÍTULO TERCERO · De la Apertura Institucional
 
 ###### Artículo 54.
 
@@ -712,9 +710,9 @@ III. Desarrollar mecanismos que fortalezcan la participación activa y la colabo
 
 Las dependencias y entidades de la Administración Pública Estatal deberán realizar acciones en materia de gobierno abierto y datos abiertos, conforme a las disposiciones jurídicas y normativas aplicables.
 
-### Título QUINTO · Obligaciones de Transparencia
+### TÍTULO QUINTO · Obligaciones de Transparencia
 
-#### Capítulo PRIMERO · De las Obligaciones Generales
+#### CAPÍTULO PRIMERO · De las Obligaciones Generales
 
 ###### Artículo 57.
 
@@ -776,7 +774,7 @@ Los sujetos obligados y las personas particulares serán responsables del tratam
 
 Queda prohibido a los sujetos obligados difundir, distribuir o comercializar datos personales contenidos en sus sistemas de información, salvo consentimiento expreso, por escrito o mediante medio de autenticación equivalente, de la persona titular de los datos, conforme a lo previsto en esta Ley y en las demás normas aplicables, sin perjuicio de lo dispuesto por el artículo 117 de esta Ley.
 
-#### Capítulo SEGUNDO · De las Obligaciones de Transparencia Comunes
+#### CAPÍTULO SEGUNDO · De las Obligaciones de Transparencia Comunes
 
 ###### Artículo 66.
 
@@ -794,7 +792,7 @@ V. Los indicadores relacionados con temas de interés público o trascendencia s
 
 VI. El directorio de todas las personas servidoras públicas, a partir del nivel de jefe de departamento o su equivalente, o de menor nivel, cuando se brinde atención al público; manejen o apliquen recursos públicos; realicen actos de autoridad o presten servicios profesionales bajo el régimen de confianza u honorarios y personal de base. El directorio deberá incluir, al menos el nombre, cargo o nombramiento asignado, nivel del puesto en la estructura orgánica, fecha de alta en el cargo, número telefónico, domicilio para recibir correspondencia y dirección de correo electrónico oficiales;
 
-VII. La remuneración bruta y neta de todos los puestos y categorías de los servidores públicas (sic) de base o de confianza, de todas las percepciones, incluyendo sueldos, prestaciones, gratificaciones, primas, comisiones, dietas, bonos, estímulos, ingresos y sistemas de compensación, señalando la periodicidad de dicha remuneración;
+VII. La remuneración bruta y neta de todos los puestos y categorías de los servidores públicas de base o de confianza, de todas las percepciones, incluyendo sueldos, prestaciones, gratificaciones, primas, comisiones, dietas, bonos, estímulos, ingresos y sistemas de compensación, señalando la periodicidad de dicha remuneración;
 
 VIII. Los gastos de representación y viáticos, así como el objeto e informe de comisión correspondiente;
 
@@ -964,7 +962,7 @@ XLVI. Cualquier otra información que sea de utilidad o se considere relevante, 
 
 Los sujetos obligados deberán informar a las Autoridades Garantes de forma fundada y motivada cuáles son las fracciones de este artículo que les resultan aplicables, para efecto de que las Autoridades las validen. Una vez que cuenten con la validación de referencia, los sujetos obligados procederán a publicarlas en la Plataforma Nacional.
 
-#### Capítulo TERCERO · De las Obligaciones Específicas
+#### CAPÍTULO TERCERO · De las Obligaciones Específicas
 
 ###### Artículo 67.
 
@@ -1014,7 +1012,7 @@ c) La incidencia delictiva del fuero estatal, desagregada por tipo de delito, as
 
 d) La estadística desagregada de procesos, denuncias e investigaciones relacionadas a las conductas consideradas como delitos en materia de justicia para adolescentes; y
 
-e) la estadística relativa a la solución de controversias realizadas a través de los mecanismos alternativos de solución de controversias en materia penal, desagregada por medios de mediación, conciliación y junta restaurativa.
+e) La estadística relativa a la solución de controversias realizadas a través de los mecanismos alternativos de solución de controversias en materia penal, desagregada por medios de mediación, conciliación y junta restaurativa.
 
 IV. En materia del medio ambiente y recursos naturales:
 
@@ -1032,7 +1030,7 @@ f) El inventario estatal de plantas municipales de potabilización y tratamiento
 
 g) El listado de zonas contaminadas, por tipo de contaminante y localización;
 
-h) los tipos de vegetación forestal y de suelos, su localización, formaciones y clases, con tendencias y proyecciones que permitan clasificar y delimitar el estado actual de la deforestación y degradación, así como las zonas de conservación, protección, restauración y producción forestal;
+h) Los tipos de vegetación forestal y de suelos, su localización, formaciones y clases, con tendencias y proyecciones que permitan clasificar y delimitar el estado actual de la deforestación y degradación, así como las zonas de conservación, protección, restauración y producción forestal;
 
 i) La dinámica de cambio de la vegetación forestal del Estado, que permita conocer y evaluar las tasas de deforestación y de degradación o disturbio, registrando sus causas principales;
 
@@ -1066,7 +1064,7 @@ a) El listado de regiones carreteras que contemple la zona, el tipo de red carre
 
 b) Información estadística portuaria de movimiento de carga por mes, tipo de contenedor, puerto, tipo de carga, peso, importación, exportación, tipo de tráfico, origen y destino; y
 
-c) La información financiera y tarifaría de las redes de telecomunicaciones alámbricas e inalámbricas que cuenten con participación gubernamental en el Estado.
+c) La información financiera y tarifaria de las redes de telecomunicaciones alámbricas e inalámbricas que cuenten con participación gubernamental en el Estado.
 
 VII. En materia del sector educación y cultura:
 
@@ -1458,7 +1456,7 @@ II. Analizar y revisar el listado remitido por cada sujeto obligado, con base en
 
 III. Determinar el catálogo de información que el sujeto obligado deberá publicar como obligación de transparencia, mismo que tendrá carácter obligatorio.
 
-#### Capítulo CUARTO · De las Obligaciones Específicas de las Personas Físicas o Morales que Reciben y Ejercen Recursos Públicos o Ejercen Actos de Autoridad
+#### CAPÍTULO CUARTO · De las Obligaciones Específicas de las Personas Físicas o Morales que Reciben y Ejercen Recursos Públicos o Ejercen Actos de Autoridad
 
 ###### Artículo 79.
 
@@ -1478,7 +1476,7 @@ II. Revisar el listado remitido, considerando la proporción de recursos públic
 
 III. Determinar las obligaciones de transparencia que deberán cumplir, así como los plazos correspondientes para su publicación y actualización.
 
-#### Capítulo QUINTO · De la Verificación de las Obligaciones de Transparencia
+#### CAPÍTULO QUINTO · De la Verificación de las Obligaciones de Transparencia
 
 ###### Artículo 81.
 
@@ -1512,7 +1510,7 @@ De subsistir el incumplimiento una vez vencido dicho plazo, la Autoridad Garante
 
 Adicionalmente, las Autoridades Garantes podrán emitir recomendaciones para mejorar la utilidad, accesibilidad y comprensión de la información publicada por los sujetos obligados, así como para optimizar los formatos de difusión.
 
-#### Capítulo SEXTO · De la Denuncia por Incumplimiento a las Obligaciones de Transparencia
+#### CAPÍTULO SEXTO · De la Denuncia por Incumplimiento a las Obligaciones de Transparencia
 
 ###### Artículo 86.
 
@@ -1628,9 +1626,9 @@ Cuando se considere que subsiste el incumplimiento total o parcial, se notificar
 
 En caso de persistir el incumplimiento total o parcial, en un plazo no mayor a cinco días posteriores al aviso al superior jerárquico, se emitirá un acuerdo de incumplimiento y, en su caso, se impondrán las medidas de apremio o determinaciones que resulten procedentes.
 
-### Título SEXTO · Información Clasificada
+### TÍTULO SEXTO · Información Clasificada
 
-#### Capítulo PRIMERO · De las Disposiciones Generales de la Clasificación y Desclasificación de la Información
+#### CAPÍTULO PRIMERO · De las Disposiciones Generales de la Clasificación y Desclasificación de la Información
 
 ###### Artículo 100.
 
@@ -1718,7 +1716,7 @@ Los lineamientos generales que emita el Sistema Nacional en materia de clasifica
 
 Los documentos clasificados deberán ser debidamente custodiados y conservados conforme a las disposiciones legales aplicables y los lineamientos que emita el Sistema Nacional.
 
-#### Capítulo SEGUNDO · De la Información Reservada
+#### CAPÍTULO SEGUNDO · De la Información Reservada
 
 ###### Artículo 110.
 
@@ -1764,7 +1762,7 @@ I. Se trate de violaciones graves de derechos humanos o delitos de lesa humanida
 
 II. Se trate de información relacionada con actos de corrupción acreditados conforme a las leyes aplicables.
 
-#### Capítulo TERCERO · De la Información Confidencial
+#### CAPÍTULO TERCERO · De la Información Confidencial
 
 ###### Artículo 113.
 
@@ -1806,9 +1804,9 @@ IV. Por razones de seguridad pública y salubridad general, o para proteger los 
 
 V. Cuando se transmita entre sujetos obligados y entre estos y los sujetos de derecho internacional, en términos de los tratados y los acuerdos interinstitucionales, siempre y cuando la información se utilice para el ejercicio de facultades propias de los mismos.
 
-Para efectos de la fracción IV del presente artículo, la Autoridades garantes (sic) de manera debidamente fundada y motivada, deberá aplicar la prueba de interés público. Además, se deberá corroborar una conexión patente entre la información confidencial y un tema de interés público y la proporcionalidad entre la invasión a la intimidad ocasionada por la divulgación de la información confidencial y el interés público de la información.
+Para efectos de la fracción IV del presente artículo, la Autoridades garantes de manera debidamente fundada y motivada, deberá aplicar la prueba de interés público. Además, se deberá corroborar una conexión patente entre la información confidencial y un tema de interés público y la proporcionalidad entre la invasión a la intimidad ocasionada por la divulgación de la información confidencial y el interés público de la información.
 
-#### Capítulo CUARTO · De las Versiones Públicas
+#### CAPÍTULO CUARTO · De las Versiones Públicas
 
 ###### Artículo 118.
 
@@ -1822,9 +1820,9 @@ Los sujetos obligados deberán procurar que los sistemas o medios empleados para
 
 En las versiones públicas no podrá omitirse la información que constituya obligaciones de transparencia previstas en la presente Ley.
 
-### Título SÉPTIMO · Procedimientos de Acceso a la Información Pública
+### TÍTULO SÉPTIMO · Procedimientos de Acceso a la Información Pública
 
-#### Capítulo PRIMERO · Del Procedimiento de Acceso a la Información
+#### CAPÍTULO PRIMERO · Del Procedimiento de Acceso a la Información
 
 ###### Artículo 121.
 
@@ -1922,19 +1920,19 @@ La resolución del Comité de Transparencia deberá emitirse y ser notificada de
 
 ###### Artículo 138.
 
-Cuando la información no se encuentre en los archivos del sujeto obligado, el Comité de Transparencia: (sic)
+Cuando la información no se encuentre en los archivos del sujeto obligado, el Comité de Transparencia:
 
 ###### Artículo 139.
 
 La resolución que confirme la inexistencia deberá justificar la búsqueda exhaustiva y señalar las razones que sustentan esa conclusión. Si no hay obligación legal de contar con la información, no se requerirá resolución del Comité.
 
-Cuando el resultado sea "cero", se entenderá como un dato válido y no como inexistencia.
+Cuando el resultado sea “cero”, se entenderá como un dato válido y no como inexistencia.
 
 ###### Artículo 140.
 
 Las personas físicas o morales que ejerzan recursos públicos o realicen actos de autoridad deberán cumplir con los plazos y términos de acceso a la información establecidos en esta Ley.
 
-#### Capítulo SEGUNDO · De las Cuotas de Acceso
+#### CAPÍTULO SEGUNDO · De las Cuotas de Acceso
 
 ###### Artículo 141.
 
@@ -1956,13 +1954,11 @@ Los sujetos obligados a los que no les sea aplicable la Ley de Derechos y Produc
 
 ###### Artículo 144.
 
-La información deberá ser entregada sin costo, cuando implique la entrega de no más de veinte hojas simples.
+La información deberá ser entregada sin costo, cuando implique la entrega de no más de veinte hojas simples. Las Unidades de Transparencia podrán exceptuar el pago de reproducción y envío atendiendo a las circunstancias socioeconómicas de la persona solicitante.
 
-Las Unidades de Transparencia podrán exceptuar el pago de reproducción y envío atendiendo a las circunstancias socioeconómicas de la persona solicitante.
+### TÍTULO OCTAVO · De los Procedimientos de Impugnación
 
-### Título OCTAVO · De los Procedimientos de Impugnación
-
-#### Capítulo PRIMERO · Del Recurso de Revisión
+#### CAPÍTULO PRIMERO · Del Recurso de Revisión
 
 ###### Artículo 145.
 
@@ -1980,7 +1976,7 @@ El recurso de revisión procede en contra de:
 
 I. La clasificación de la información;
 
-II. la declaración de inexistencia de información;
+II. La declaración de inexistencia de información;
 
 III. La declaración de incompetencia por el sujeto obligado;
 
@@ -1994,7 +1990,7 @@ VII. La notificación, entrega o puesta a disposición de información en una mo
 
 VIII. La entrega o puesta a disposición de información en un formato incomprensible y/o no accesible para la persona solicitante;
 
-IX. los costos o tiempos de entrega de la información;
+IX. Los costos o tiempos de entrega de la información;
 
 X. La falta de trámite a una solicitud;
 
@@ -2058,7 +2054,7 @@ La información reservada o confidencial que, en su caso, sea consultada por las
 
 ###### Artículo 153.
 
-Las Autoridades garantes al resolver el recurso de revisión, debe (sic) aplicar una prueba de interés público con base en elementos de idoneidad, necesidad y proporcionalidad, cuando exista una colisión de derechos.
+Las Autoridades garantes al resolver el recurso de revisión, debe aplicar una prueba de interés público con base en elementos de idoneidad, necesidad y proporcionalidad, cuando exista una colisión de derechos.
 
 Para estos efectos, se entiende por:
 
@@ -2106,7 +2102,7 @@ Las resoluciones establecerán, en su caso, los plazos y términos para su cumpl
 
 ###### Artículo 156.
 
-En las resoluciones las Autoridades garantes podrán señalarles a los sujetos obligados que la información que deben proporcionar sea considerada como obligación de transparencia de conformidad con el Capítulo II del Título Quinto, denominado "De las Obligaciones de Transparencia Comunes" de la presente Ley, atendiendo a la relevancia de la información, la incidencia de las solicitudes sobre la misma y el sentido reiterativo de las resoluciones.
+En las resoluciones las Autoridades garantes podrán señalarles a los sujetos obligados que la información que deben proporcionar sea considerada como obligación de transparencia de conformidad con el Capítulo II del Título Quinto, denominado “De las Obligaciones de Transparencia Comunes” de la presente Ley, atendiendo a la relevancia de la información, la incidencia de las solicitudes sobre la misma y el sentido reiterativo de las resoluciones.
 
 ###### Artículo 157.
 
@@ -2160,7 +2156,7 @@ Las personas particulares podrán impugnar las determinaciones o resoluciones de
 
 Los juicios de amparo serán sustanciados por jueces y tribunales especializados en los términos del artículo 94 de la Constitución Política de los Estados Unidos Mexicanos.
 
-#### Capítulo SEGUNDO · Del Recurso de Inconformidad
+#### CAPÍTULO SEGUNDO · Del Recurso de Inconformidad
 
 ###### Artículo 163.
 
@@ -2326,7 +2322,7 @@ La resolución de la Autoridad garante federal será definitiva e inatacable par
 
 Las personas particulares podrán impugnar las resoluciones de la Autoridad garante federal ante los jueces y tribunales especializados en materia de transparencia establecidos por el Poder Judicial de la Federación.
 
-#### Capítulo TERCERO · Del Cumplimiento de las Resoluciones
+#### CAPÍTULO TERCERO · Del Cumplimiento de las Resoluciones
 
 ###### Artículo 185.
 
@@ -2354,9 +2350,9 @@ II. Notificará al superior jerárquico del responsable de dar cumplimiento, par
 
 III. Determinarán las medidas de apremio o sanciones, según corresponda, que deberán imponerse o las acciones procedentes que deberán aplicarse, de conformidad con lo señalado en el siguiente Título.
 
-### Título NOVENO · Medidas de Apremio y Sanciones
+### TÍTULO NOVENO · Medidas de Apremio y Sanciones
 
-#### Capítulo PRIMERO · De las Medidas de Apremio
+#### CAPÍTULO PRIMERO · De las Medidas de Apremio
 
 ###### Artículo 188.
 
@@ -2412,7 +2408,7 @@ Las multas que fijen las Autoridades garantes se harán efectivas ante la Secret
 
 Será supletorio a los mecanismos de notificación y ejecución de medidas de apremio, lo dispuesto en la Ley de Procedimiento Contencioso Administrativo para el Estado de Baja California Sur.
 
-#### Capítulo SEGUNDO · De las Sanciones
+#### CAPÍTULO SEGUNDO · De las Sanciones
 
 ###### Artículo 196.
 
@@ -2530,23 +2526,15 @@ Las personas físicas o morales que reciban y ejerzan recursos públicos o ejerz
 
 ## TRANSITORIOS
 
-**Transitorio PRIMERO.**
-
-El presente Decreto entrará en vigor el día 01 de enero de 2026, previa su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+PRIMERO. El presente Decreto entrará en vigor el día 01 de enero de 2026, previa su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
 Lo anterior, sin perjuicio de las obligaciones que se establecen en los diversos artículos de este régimen transitorio y que deberán ejecutarse antes de la entrada en vigor del presente decreto.
 
-**Transitorio SEGUNDO.**
+SEGUNDO. Se abroga la Ley de Transparencia y Acceso a la Información Pública del Estado de Baja California Sur expedida por el Congreso del Estado mediante decreto número 2347 y publicada en el Boletín Oficial del Gobierno del Estado de Baja California Sur, número 18, de fecha 04 de mayo de 2016, así como sus subsecuentes reformas, adiciones y derogaciones contenidas en los decretos 2352, 2430, 2573, 2579, 2640, 2642, 2694, 2695 y 2720.
 
-Se abroga la Ley de Transparencia y Acceso a la Información Pública del Estado de Baja California Sur expedida por el Congreso del Estado mediante decreto número 2347 y publicada en el Boletín Oficial del Gobierno del Estado de Baja California Sur, número 18, de fecha 04 de mayo de 2016, así como sus subsecuentes reformas, adiciones y derogaciones contenidas en los decretos 2352, 2430, 2573, 2579, 2640, 2642, 2694, 2695 y 2720.
+TERCERO. Las menciones, atribuciones o funciones contenidas en otras leyes, reglamentos y, en general, en cualquier disposición normativa, respecto al Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Baja California Sur, se entenderán hechas a la Secretaría de la Contraloría y Transparencia Gubernamental del Gobierno del Estado de Baja California Sur a través de su órgano administrativo desconcentrado el Instituto de Transparencia para el Pueblo de Baja California Sur, según corresponda.
 
-**Transitorio TERCERO.**
-
-Las menciones, atribuciones o funciones contenidas en otras leyes, reglamentos y, en general, en cualquier disposición normativa, respecto al Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Baja California Sur, se entenderán hechas a la Secretaría de la Contraloría y Transparencia Gubernamental del Gobierno del Estado de Baja California Sur a través de su órgano administrativo desconcentrado el Instituto de Transparencia para el Pueblo de Baja California Sur, según corresponda.
-
-**Transitorio CUARTO.**
-
-Dentro de los quince días naturales posteriores a la publicación del presente Decreto, la persona titular del Poder Ejecutivo del Estado expedirá el acuerdo de creación del Comité de Transición el cual tendrá la responsabilidad de llevar a cabo todas las acciones que resulten necesarias para dar paso a la transformación que implica la extinción del Instituto de Transparencia y Acceso a la Información Pública del Estado de Baja California Sur y la creación del Instituto de Transparencia y Protección de Datos Personales para el pueblo de Baja California Sur.
+CUARTO. Dentro de los quince días naturales posteriores a la publicación del presente Decreto, la persona titular del Poder Ejecutivo del Estado expedirá el acuerdo de creación del Comité de Transición el cual tendrá la responsabilidad de llevar a cabo todas las acciones que resulten necesarias para dar paso a la transformación que implica la extinción del Instituto de Transparencia y Acceso a la Información Pública del Estado de Baja California Sur y la creación del Instituto de Transparencia y Protección de Datos Personales para el pueblo de Baja California Sur.
 
 Los derechos laborales de las personas servidoras públicas del Instituto que se extingue serán respetados en los términos de la legislación aplicable, garantizando el cumplimiento de todas las obligaciones laborales y de seguridad social que correspondan, conforme a la normatividad vigente. Los Recursos Humanos con que cuente el Instituto podrán formar parte de la Contraloría General del Estado de Baja California Sur.
 
@@ -2564,68 +2552,28 @@ El Comité de Transición deberá entregar a la Secretaría de Finanzas y Admini
 
 Los elementos de seguridad, credenciales, claves, accesos y cualquier infraestructura tecnológica relacionada con la Plataforma Nacional de Transparencia y los sistemas institucionales deberán ser entregados a la Secretaría de la Contraloría y Transparencia Gubernamental.
 
-**Transitorio QUINTO.**
+QUINTO. Los procedimientos iniciados con anterioridad a la entrada en vigor del presente Decreto se sustanciarán ante el nuevo Instituto de Transparencia para el Pueblo de Baja California Sur, conforme a la legislación vigente al momento de su inicio.
 
-Los procedimientos iniciados con anterioridad a la entrada en vigor del presente Decreto se sustanciarán ante el nuevo Instituto de Transparencia para el Pueblo de Baja California Sur, conforme a la legislación vigente al momento de su inicio.
+SEXTO. La persona titular del Poder Ejecutivo del Estado de Baja California Sur deberá expedir, las adecuaciones normativas y presupuestales necesarias para establecer la estructura orgánica y emitir el Reglamento Interior del órgano desconcentrado denominado Instituto de Transparencia para el Pueblo de Baja California Sur, a fin de dar cumplimiento a lo dispuesto en esta Ley, a más tardar el día 31 de enero de 2026.
 
-**Transitorio SEXTO.**
-
-La persona titular del Poder Ejecutivo del Estado de Baja California Sur deberá expedir, las adecuaciones normativas y presupuestales necesarias para establecer la estructura orgánica y emitir el Reglamento Interior del órgano desconcentrado denominado Instituto de Transparencia para el Pueblo de Baja California Sur, a fin de dar cumplimiento a lo dispuesto en esta Ley, a más tardar el día 31 de enero de 2026.
-
-**Transitorio SÉPTIMO.**
-
-Los expedientes y archivos que, a la entrada en vigor del presente Decreto, se encuentren bajo resguardo del órgano que haya ejercido las funciones en materia de transparencia y acceso a la información pública en el Estado, deberán ser transferidos a la Secretaría de la Contraloría y Transparencia Gubernamental.
+SÉPTIMO. Los expedientes y archivos que, a la entrada en vigor del presente Decreto, se encuentren bajo resguardo del órgano que haya ejercido las funciones en materia de transparencia y acceso a la información pública en el Estado, deberán ser transferidos a la Secretaría de la Contraloría y Transparencia Gubernamental.
 
 Una vez recibidos, la Secretaría de la Contraloría y Transparencia Gubernamental deberá entregarlos al Instituto de Transparencia para el Pueblo del Estado de Baja California Sur, al momento en que este entre en funcionamiento.
 
 El Instituto deberá, a su vez, en un plazo no mayor a treinta días naturales contado a partir de la recepción, transferir los archivos a las autoridades competentes cuando corresponda.
 
-**Transitorio OCTAVO.**
+OCTAVO. La Secretaría de Finanzas y Administración del Gobierno del Estado de Baja California Sur, deberá proveer los recursos suficientes y necesarios para el cumplimiento de este Decreto, así como una vez entrando en funciones y operación el Instituto de Transparencia para el Pueblo de Baja California Sur, deberá ministrar de acuerdo a la programación presupuestaria los recursos necesarios para su operación.
 
-La Secretaría de Finanzas y Administración del Gobierno del Estado de Baja California Sur, deberá proveer los recursos suficientes y necesarios para el cumplimiento de este Decreto, así como una vez entrando en funciones y operación el Instituto de Transparencia para el Pueblo de Baja California Sur, deberá ministrar de acuerdo a la programación presupuestaria los recursos necesarios para su operación.
+NOVENO. Las personas comisionadas y titulares de las unidades administrativas del Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Baja California Sur deberán coadyuvar con el Comité de Transición en la entrega-recepción de los asuntos señalados en los transitorios anteriores, así como realizar las acciones necesarias para su debida transferencia.
 
-**Transitorio NOVENO.**
+DÉCIMO. El Comité del Subsistema Estatal deberá instalarse en un plazo no mayor a treinta días hábiles contados a partir de la entrada en vigor del presente Decreto, previa convocatoria que para tal efecto emita la Secretaría de la Contraloría y Transparencia Gubernamental.
 
-Las personas comisionadas y titulares de las unidades administrativas del Instituto de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Baja California Sur deberán coadyuvar con el Comité de Transición en la entrega-recepción de los asuntos señalados en los transitorios anteriores, así como realizar las acciones necesarias para su debida transferencia.
+DÉCIMO PRIMERO. Los poderes Ejecutivo, Legislativo y Judicial, así como los órganos constitucionales autónomos del Estado y los Ayuntamientos, deberán realizar las adecuaciones necesarias a su normatividad interna para dar cumplimiento a lo dispuesto en el presente Decreto a más tardar el 31 de diciembre de 2025.
 
-**Transitorio DÉCIMO.**
+DÉCIMO SEGUNDO. En tanto entre en funciones el Instituto de Transparencia para el Pueblo de Baja California Sur, la Secretaría de la Contraloría y Transparencia Gubernamental atenderá las consultas sobre la gestión de solicitudes a través de la Plataforma Nacional de Transparencia.
 
-El Comité del Subsistema Estatal deberá instalarse en un plazo no mayor a treinta días hábiles contados a partir de la entrada en vigor del presente Decreto, previa convocatoria que para tal efecto emita la Secretaría de la Contraloría y Transparencia Gubernamental.
+DÉCIMO TERCERO. Se derogan todas las disposiciones legales, reglamentarias y administrativas que se opongan a lo establecido en el presente decreto.
 
-**Transitorio DÉCIMO PRIMERO.**
+DÉCIMO CUARTO. A partir de la entrada en vigor del presente Decreto, toda mención realizada a la Contraloría General, contenidas en cualquier disposición normativa, reglamentaria, administrativa, así como en convenios, acuerdos, programas, lineamientos y cualquier otro documento con carácter legal vigente, se entenderá referida a la Secretaría de la Contraloría y Transparencia Gubernamental del Gobierno del Estado de Baja California Sur.
 
-Los poderes Ejecutivo, Legislativo y Judicial, así como los órganos constitucionales autónomos del Estado y los Ayuntamientos, deberán realizar las adecuaciones necesarias a su normatividad interna para dar cumplimiento a lo dispuesto en el presente Decreto a más tardar el 31 de diciembre de 2025.
-
-**Transitorio DÉCIMO SEGUNDO.**
-
-En tanto entre en funciones el Instituto de Transparencia para el Pueblo de Baja California Sur, la Secretaría de la Contraloría y Transparencia Gubernamental atenderá las consultas sobre la gestión de solicitudes a través de la Plataforma Nacional de Transparencia.
-
-**Transitorio DÉCIMO TERCERO.**
-
-Se derogan todas las disposiciones legales, reglamentarias y administrativas que se opongan a lo establecido en el presente decreto.
-
-**Transitorio DÉCIMO CUARTO.**
-
-A partir de la entrada en vigor del presente Decreto, toda mención realizada a la Contraloría General, contenidas en cualquier disposición normativa, reglamentaria, administrativa, así como en convenios, acuerdos, programas, lineamientos y cualquier otro documento con carácter legal vigente, se entenderá referida a la Secretaría de la Contraloría y Transparencia Gubernamental del Gobierno del Estado de Baja California Sur.
-
-DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS 11 DÍAS DEL MES DE NOVIEMBRE DEL AÑO 2025.
-
-DIP. MARÍA CRISTINA CONTRERAS REBOLLO
-
-P R E S I D E N T A
-
-DIP. KARINA OLIVAS PARRA
-
-S E C R E T A R I A
-
-EN CUMPLIMIENTO A LO DISPUESTO POR LOS ARTÍCULOS 63, 79 FRACCIÓN II Y 81 SEGUNDO PÁRRAFO DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA SUR, EN LA RESIDENCIA DEL PODER EJECUTIVO, A LOS DIECINUEVE DÍAS DEL MES DE NOVIEMBRE DEL AÑO DOS MIL VEINTICINCO.
-
-A T E N T A M E N T E
-
-GOBERNADOR DEL ESTADO DE BAJA CALIFORNIA SUR
-
-VÍCTOR MANUEL CASTRO COSÍO
-
-SECRETARIO GENERAL DE GOBIERNO
-
-JOSÉ SAÚL GONZÁLEZ NÚÑEZ
+DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS 11 DÍAS DEL MES DE NOVIEMBRE DEL AÑO 2025. Presidenta.- Dip. María Cristina Contreras Rebollo.- Rúbrica. Secretaria.- Dip. Karina Olivas Parra.- Rúbrica.

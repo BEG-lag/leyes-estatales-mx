@@ -7,23 +7,23 @@ jurisdiction: Sinaloa
 published: '2016-05-04'
 last_reform: '2022-09-23'
 articles: 217
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=114491&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
+source: https://gaceta.congresosinaloa.gob.mx:3001/pdfs/leyes/Leyword_83.doc
+publisher: H. Congreso del Estado de Sinaloa
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 audit_note: 'El congreso aprobó el 17-12-2026 el decreto 652, que expide otra Ley de Transparencia. No se pudo confirmar si ya se publicó: revisa el periódico oficial.'
 ---
 
 # Ley de Transparencia y Acceso a la Información Pública del Estado de Sinaloa
 
-### Título PRIMERO · DISPOSICIONES GENERALES
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 
 #### Capítulo I · Objeto de la Ley
 
 ###### Artículo 1.
 
-La presente Ley es de orden público y de observancia general en todo el Estado, además es reglamentaria de los artículos 4° Bis A, fracción VI, y 109 Bis B de la Constitución Política del Estado, y tiene por objeto establecer los principios, bases generales y procedimientos para garantizar el derecho de acceso a la información en posesión de cualquier autoridad, entidad, órgano y organismo de los poderes Legislativo, Ejecutivo y Judicial, órganos autónomos, partidos políticos, fideicomisos y fondos públicos, así como de cualquier persona física, moral o sindicato que reciba y ejerza recursos públicos o realice actos de autoridad del Estado y los Municipios.
+La presente Ley es de orden público y de observancia general en todo el Estado, además es reglamentaria de los artículos 4º Bis A, fracción VI, y 109 Bis B de la Constitución Política del Estado, y tiene por objeto establecer los principios, bases generales y procedimientos para garantizar el derecho de acceso a la información en posesión de cualquier autoridad, entidad, órgano y organismo de los poderes Legislativo, Ejecutivo y Judicial, órganos autónomos, partidos políticos, fideicomisos y fondos públicos, así como de cualquier persona física, moral o sindicato que reciba y ejerza recursos públicos o realice actos de autoridad del Estado y los Municipios.
 
 ###### Artículo 2.
 
@@ -117,9 +117,7 @@ XX. Plataforma Nacional: La Plataforma Nacional de Transparencia a que hace refe
 
 XXI. Pleno: Órgano supremo de decisión de la Comisión, integrado por las o los Comisionados;
 
-*ADICIONADA, P.O. 27 DE DICIEMBRE DE 2019*
-
-XXI Bis. Portal web accesible: El sitio de internet que se presenta con elementos que facilitan a todas las personas, el acceso y el uso de información, bienes y servicios disponibles, independientemente de las limitaciones que tengan quienes accedan a éstas, o de las limitaciones derivadas de su entorno, sean físicas, educativas o socioeconómicas;
+XXI Bis. Portal web accesible: El sitio de internet que se presenta con elementos que facilitan a todas las personas, el acceso y el uso de información, bienes y servicios disponibles, independientemente de las limitaciones que tengan quienes accedan a éstas, o de las limitaciones derivadas de su entorno, sean físicas, educativas o socioeconómicas; (Adic. Por Decreto No. 313, publicado en el P.O. No. 157 de fecha 27 de diciembre de 2019).
 
 XXII. Servidores públicos: Los mencionados en el artículo 130 de la Constitución Política del Estado de Sinaloa;
 
@@ -189,7 +187,9 @@ IX. Profesionalismo: Los servidores públicos que laboren en la Comisión deber�
 
 X. Transparencia: Obligación de la Comisión de dar publicidad a las deliberaciones y actos relacionados con sus atribuciones, así como dar acceso a la información que generen.
 
-##### Sección Segunda · De los Principios en Materia de Transparencia y Acceso a la Información Pública
+##### Sección Segunda · De los Principios en Materia de Transparencia
+
+y Acceso a la Información Pública
 
 ###### Artículo 9.
 
@@ -255,7 +255,7 @@ La información se proporcionará en el estado en que se encuentre en poder de l
 
 ###### Artículo 20.
 
-En el procedimiento de acceso, entrega y publicación de la información se propiciarán las condiciones necesarias para que ésta sea accesible a cualquier persona, de conformidad con el artículo 1° de la Constitución Política de los Estados Unidos Mexicanos.
+En el procedimiento de acceso, entrega y publicación de la información se propiciarán las condiciones necesarias para que ésta sea accesible a cualquier persona, de conformidad con el artículo 1º de la Constitución Política de los Estados Unidos Mexicanos.
 
 #### Capítulo III · De los Sujetos Obligados
 
@@ -289,9 +289,7 @@ X. Cumplir con las resoluciones emitidas por la Comisión;
 
 XI. Publicar y mantener actualizada la información relativa a las obligaciones de transparencia;
 
-*ADICIONADA, P.O. 27 DE DICIEMBRE DE 2019*
-
-XI Bis. Realizar adaptaciones para contar con un portal web accesible;
+XI Bis. Realizar adaptaciones para contar con un portal web accesible; (Adic. Por Decreto No. 313, publicado en el P.O. No. 157 de fecha 27 de diciembre de 2019).
 
 XII. Responder sustancialmente a las solicitudes de información que les sean formuladas;
 
@@ -331,7 +329,9 @@ VII. Número de servidores públicos involucrados en la tarea; y,
 
 VIII. Número de resoluciones tomadas por dicha entidad denegando las solicitudes de información presentadas al mismo y los fundamentos de cada una de dichas resoluciones.
 
-### Título SEGUNDO · RESPONSABLES EN MATERIA DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN
+### TÍTULO SEGUNDO · RESPONSABLES EN MATERIA DE TRANSPARENCIA
+
+Y ACCESO A LA INFORMACIÓN
 
 #### Capítulo I · De la Comisión
 
@@ -349,9 +349,7 @@ La Comisión desarrollará, administrará, implementará y pondrá en funcionami
 
 ###### Artículo 29.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE SEPTIEMBRE DE 2020*
-
-La Comisión funcionará en Pleno, que será su órgano supremo, y estará integrado por tres Comisionadas y Comisionados, quienes no podrán ser del mismo género, y durarán en su encargo siete años sin derecho a reelección.
+La Comisión funcionará en Pleno, que será su órgano supremo, y estará integrado por tres Comisionadas y Comisionados, quienes no podrán ser del mismo género, y durarán en su encargo siete años sin derecho a reelección. (Ref. Según Dec. No. 487, publicado en el P.O. No. 110, Primera Sección del 11 de Septiembre de 2020).
 
 No podrán tener otro empleo, cargo o comisión, con excepción de los no remunerados en instituciones docentes, científicas o de beneficencia, y sólo podrán ser removidos de su cargo en los términos del Título Sexto de la Constitución Política del Estado y serán sujetos de juicio político.
 
@@ -429,9 +427,7 @@ XXVIII. Emitir recomendaciones a los sujetos obligados para diseñar, implementa
 
 XXIX. Establecer su estructura orgánica y su jerarquización, así como los mecanismos de selección y contratación de personal, en los términos de su reglamentación;
 
-*REFORMADA, P.O. 23 DE SEPTIEMBRE DE 2022*
-
-XXX. Designar al personal que deba formar parte de su estructura orgánica, observando el principio de paridad de género, en el entendido de que si las y los servidores públicos correspondientes incumplen con lo estipulado en esta disposición incurrirán en la falta administrativa establecida en la fracción I Bis del artículo 49 de la Ley de Responsabilidades Administrativas del Estado de Sinaloa;
+XXX. Designar al personal que deba formar parte de su estructura orgánica, observando el principio de paridad de género, en el entendido de que si las y los servidores públicos correspondientes incumplen con lo estipulado en esta disposición incurrirán en la falta administrativa establecida en la fracción 1 Bis del artículo 49 de la Ley de Responsabilidades Administrativas del Estado de Sinaloa; (Ref. Según Dec. No. 257, publicado en el P.O. No. 115, del 23 de Septiembre de 2022).
 
 XXXI. Expedir su reglamento y demás normas internas de funcionamiento, así como toda aquella que por disposición expresa de una Ley deba emitir;
 
@@ -629,11 +625,11 @@ El servidor público de la Comisión que ejerza funciones en ausencia definitiva
 
 En los casos de excusa o impedimento, percibirá el importe de un día de salario que corresponda a un Comisionado, por la resolución definitiva o ponencia que emita en el asunto respectivo.
 
-#### Capítulo I Bis · Del Órgano Interno de Control
+#### Capítulo I BIS · Del Órgano Interno de Control
+
+(Adic. Por Decreto No. 158, publicado en el P.O. No. 081 del 26 de junio de 2017).
 
 ###### Artículo 60 Bis.
-
-*ADICIONADO, P.O. 26 DE JUNIO DE 2017*
 
 La Comisión contará con un órgano interno de control, con autonomía técnica y de gestión para decidir sobre su funcionamiento y resoluciones. Tendrá a su cargo prevenir, corregir, investigar y calificar actos u omisiones que pudieran constituir responsabilidades administrativas de servidores públicos de la Comisión y de particulares vinculados con faltas graves; para sancionar aquéllas distintas a las que son competencia del Tribunal de Justicia Administrativa; revisar el ingreso, egreso, manejo, custodia, aplicación de recursos públicos; así como presentar las denuncias por hechos u omisiones que pudieran ser constitutivos de delito ante la Fiscalía Especializada en Combate a la Corrupción.
 
@@ -641,9 +637,9 @@ El órgano interno de control tendrá un titular que lo representará y contará
 
 En el desempeño de su cargo, el titular del órgano interno de control se sujetará a los principios previstos en la Ley General de Responsabilidades Administrativas y la Ley de Responsabilidades Administrativas del Estado.
 
-###### Artículo 60 Bis A.
+(Adic. Por Decreto No. 158, publicado en el P.O. No. 081 del 26 de junio de 2017).
 
-*ADICIONADO, P.O. 26 DE JUNIO DE 2017*
+###### Artículo 60 Bis A.
 
 El titular del órgano interno de control deberá reunir los siguientes requisitos:
 
@@ -663,9 +659,9 @@ VII. No pertenecer o haber pertenecido en los cuatro años anteriores a su desig
 
 VIII. No estar inhabilitado para desempeñar un empleo, cargo o comisión en el servicio público.
 
-###### Artículo 60 Bis B.
+(Adic. Por Decreto No. 158, publicado en el P.O. No. 081 del 26 de junio de 2017).
 
-*ADICIONADO, P.O. 26 DE JUNIO DE 2017*
+###### Artículo 60 Bis B.
 
 El Titular del órgano interno de control será designado por el pleno del Congreso del Estado con el voto de las dos terceras partes de sus miembros presentes, conforme al procedimiento establecido en la Ley Orgánica del Congreso del Estado.
 
@@ -675,9 +671,9 @@ Tendrá un nivel jerárquico igual al de un Director General o su equivalente en
 
 El titular del órgano interno de control deberá rendir informe semestral y anual de actividades a la Comisión, del cual remitirá copia al Congreso del Estado.
 
-###### Artículo 60 Bis C.
+(Adic. Por Decreto No. 158, publicado en el P.O. No. 081 del 26 de junio de 2017).
 
-*ADICIONADO, P.O. 26 DE JUNIO DE 2017*
+###### Artículo 60 Bis C.
 
 El órgano interno de control tendrá las siguientes atribuciones:
 
@@ -691,7 +687,7 @@ IV. Revisar que las operaciones presupuestales que realice la Comisión, se haga
 
 V. Promover ante las instancias correspondientes, las acciones administrativas y legales que se deriven de los resultados de las auditorías;
 
-VI. Investigar, en el ámbito de su competencia, los actos u omisiones que impliquen alguna irregularidad o conducta ilícita en el ingreso, egreso, manejo, custodia y aplicación de fondos y recursos (sic) la Comisión;
+VI. Investigar, en el ámbito de su competencia, los actos u omisiones que impliquen alguna irregularidad o conducta ilícita en el ingreso, egreso, manejo, custodia y aplicación de fondos y recursos la Comisión;
 
 VII. Evaluar los informes de avance de la gestión financiera respecto de los programas autorizados y los relativos a procesos concluidos, empleando la metodología que determine el mismo;
 
@@ -721,35 +717,33 @@ XIX. Las demás que le confieran otros ordenamientos.
 
 El titular del órgano interno de control se abstendrá de desempeñar cualquier otro empleo, trabajo o comisión públicos y privados, con excepción de los cargos docentes.
 
-###### Artículo 60 Bis D.
+(Adic. Por Decreto No. 158, publicado en el P.O. No. 081 del 26 de junio de 2017).
 
-*ADICIONADO, P.O. 26 DE JUNIO DE 2017*
+###### Artículo 60 Bis D.
 
 El titular del órgano interno de control será sujeto de responsabilidad en términos de la Ley General de Responsabilidades Administrativas y la Ley de Responsabilidades Administrativas del Estado; y podrá ser sancionado de conformidad con el procedimiento previsto en la normatividad aplicable.
 
 Tratándose de los demás servidores públicos adscritos al Órgano Interno de Control de la Comisión serán sancionados por su titular o el servidor público en quien delegue la facultad, en términos de la Ley General de Responsabilidades Administrativas y la Ley de Responsabilidades Administrativas del Estado.
 
-###### Artículo 60 Bis E.
+(Adic. Por Decreto No. 158, publicado en el P.O. No. 081 del 26 de junio de 2017).
 
-*ADICIONADO, P.O. 26 DE JUNIO DE 2017*
+###### Artículo 60 Bis E.
 
 El órgano interno de control deberá inscribir y mantener actualizada la información correspondiente del Sistema de evolución patrimonial, de declaración de intereses y constancia de presentación de declaración fiscal; de todos los servidores públicos de la Comisión, de conformidad con la Ley del Sistema Anticorrupción y la Ley de Responsabilidades Administrativas, ambas del Estado de Sinaloa y Ley General de Responsabilidades Administrativas.
 
 El titular del órgano interno de control se abstendrá de desempeñar cualquier otro empleo, trabajo o comisión públicos o privados, con excepción de los cargos docentes.
 
+(Adic. Por Decreto No. 158, publicado en el P.O. No. 081 del 26 de junio de 2017).
+
 ###### Artículo 60 Bis F.
 
-*ADICIONADO, P.O. 26 DE JUNIO DE 2017*
-
-Los servidores públicos adscritos al órgano interno de control de la Comisión y, en su caso, los profesionales contratados para la práctica de auditorías, deberán guardar estricta reserva sobre la información y documentos que conozcan con motivo del desempeño de sus facultades así como de sus actuaciones y observaciones.
+Los servidores públicos adscritos al órgano interno de control de la Comisión y, en su caso, los profesionales contratados para la práctica de auditorías, deberán guardar estricta reserva sobre la información y documentos que conozcan con motivo del desempeño de sus facultades así como de sus actuaciones y observaciones. (Adic. Por Decreto No. 158, publicado en el P.O. No. 081 del 26 de junio de 2017).
 
 #### Capítulo II · De los Comités de Transparencia
 
 ###### Artículo 61.
 
-*REFORMADO, P.O. 23 DE SEPTIEMBRE DE 2022*
-
-Cada sujeto obligado constituirá un Comité de Transparencia que deberá estar integrado por un número impar de servidores públicos y, en su caso, de personas designadas por su titular, para su composición deberá de observar el principio de paridad de género, en el entendido de que si las y los servidores públicos correspondientes incumplen con lo estipulado en esta disposición incurrirán en la falta administrativa establecida en la fracción I Bis del artículo 49 de la Ley de Responsabilidades Administrativas del Estado de Sinaloa. Este acto deberá formalizarse mediante elaboración del acta respectiva.
+Cada sujeto obligado constituirá un Comité de Transparencia que deberá estar integrado por un número impar de servidores públicos y, en su caso, de personas designadas por su titular, para su composición deberá de observar el principio de paridad de género, en el entendido de que si las y los servidores públicos correspondientes incumplen con lo estipulado en esta disposición incurrirán en la falta administrativa establecida en la fracción 1 Bis del artículo 49 de la Ley de Responsabilidades Administrativas del Estado de Sinaloa. Este acto deberá formalizarse mediante elaboración del acta respectiva. (Ref. Según Dec. No. 257, publicado en el P.O. No. 115, del 23 de Septiembre de 2022).
 
 ###### Artículo 62.
 
@@ -847,9 +841,7 @@ El Consejo Consultivo deberá expedir su reglamento interior en el que se establ
 
 ###### Artículo 71.
 
-*REFORMADO, P.O. 23 DE SEPTIEMBRE DE 2022*
-
-En la integración del Consejo Consultivo se procurará garantizar los principios de igualdad y paridad de género, en el entendido de que si las y los servidores públicos correspondientes incumplen con lo estipulado en esta disposición incurrirán en la falta administrativa establecida en la fracción I Bis del artículo 49 de la Ley de Responsabilidades Administrativas del Estado de Sinaloa. Procurando también garantizar la inclusión de personas con experiencia en la materia de esta Ley y en derechos humanos, provenientes de organizaciones de la sociedad civil y la academia.
+En la integración del Consejo Consultivo se procurará garantizar los principios de igualdad y paridad de género, en el entendido de que si las y los servidores públicos correspondientes incumplen con lo estipulado en esta disposición incurrirán en la falta administrativa establecida en la fracción 1 Bis del artículo 49 de la Ley de Responsabilidades Administrativas del Estado de Sinaloa. Procurando también garantizar la inclusión de personas con experiencia en la materia de esta Ley y en derechos humanos, provenientes de organizaciones de la sociedad civil y la academia. (Ref. Según Dec. No. 257, publicado en el P.O. No. 115, del 23 de Septiembre de 2022).
 
 ###### Artículo 72.
 
@@ -913,7 +905,7 @@ X. Proponer al Consejo la obtención de informes y opinar sobre aquellos que pre
 
 XI. Desempeñar las actividades que el Consejo le asigne.
 
-### Título TERCERO · CULTURA DE TRANSPARENCIA Y APERTURA GUBERNAMENTAL
+### TÍTULO TERCERO · CULTURA DE TRANSPARENCIA Y APERTURA GUBERNAMENTAL
 
 #### Capítulo I · De la Promoción de la Transparencia y el Derecho de Acceso a la Información
 
@@ -979,7 +971,7 @@ La información que se publique como resultado de las políticas de transparenci
 
 La Comisión coadyuvará con el Instituto, los sujetos obligados y representantes de la sociedad civil en la implementación de mecanismos de colaboración para la promoción e implementación de políticas y mecanismos de apertura gubernamental.
 
-### Título CUARTO · OBLIGACIONES DE TRANSPARENCIA
+### TÍTULO CUARTO · OBLIGACIONES DE TRANSPARENCIA
 
 #### Capítulo I · De las Disposiciones Generales
 
@@ -1301,7 +1293,7 @@ h) Las cuotas y tarifas aplicables a impuestos, derechos, contribuciones de mejo
 
 i) Los indicadores de los servicios públicos que presten;
 
-j) Ei calendario con las actividades culturales, deportivas y recreativas a realizar; y,
+j) El calendario con las actividades culturales, deportivas y recreativas a realizar; y,
 
 k) El atlas municipal de riesgos.
 
@@ -1321,7 +1313,7 @@ V. Las versiones estenográficas de las sesiones de Pleno, Diputación Permanent
 
 VI. Las iniciativas de Ley o decretos, puntos de acuerdo, la fecha en que se recibió, las Comisiones a las que se turnaron, y los dictámenes que, en su caso, recaigan sobre las mismas;
 
-VII. Las leyes, decretos y acuerdos aprobados por el órgano legislativo. El marco normativo que sea reformado, deberá actualizarse en el sitio electrónico, dentro de los tres días siguientes en que se publique en el Periódico Oficial "El Estado de Sinaloa";
+VII. Las leyes, decretos y acuerdos aprobados por el órgano legislativo. El marco normativo que sea reformado, deberá actualizarse en el sitio electrónico, dentro de los tres días siguientes en que se publique en el Periódico Oficial “El Estado de Sinaloa”;
 
 VIII. Las convocatorias, actas, acuerdos, listas de asistencia y votación de las Comisiones y Comités y de las Sesiones del Pleno, Diputación Permanente, Junta de Coordinación Política, identificando el sentido del voto, en votación económica, y por cada legislador, en la votación nominal y el resultado de la votación por cédula, así como votos particulares y reservas de los dictámenes y acuerdos sometidos a consideración;
 
@@ -1343,9 +1335,7 @@ Además de lo señalado en el artículo 95 de la presente Ley, los sujetos oblig
 
 I. La publicación de criterios jurisdiccionales;
 
-*REFORMADA, P.O. 30 DE SEPTIEMBRE DE 2020*
-
-II. Las versiones públicas de todas las sentencias emitidas; con los respectivos votos particulares si los hubiera;
+II. Las versiones públicas de todas las sentencias emitidas; con los respectivos votos particulares si los hubiera; (Ref. Según Decreto No. 508, publicado en el P.O. No. 118, Primera Sección del 30 de septiembre de 2020).
 
 III. Las versiones estenográficas de las sesiones públicas;
 
@@ -1769,7 +1759,7 @@ Si el Pleno de la Comisión considera que existe un incumplimiento total o parci
 
 Transcurrido el plazo anterior, si la Comisión considera que subsiste el incumplimiento total o parcial de la resolución, en un plazo no mayor a cinco días, emitirá el acuerdo de incumplimiento e impondrá las medidas de apremio o determinaciones que resulten procedentes.
 
-### Título QUINTO · PROCEDIMIENTOS DE ACCESO A LA INFORMACIÓN PÚBLICA
+### TÍTULO QUINTO · PROCEDIMIENTOS DE ACCESO A LA INFORMACIÓN PÚBLICA
 
 #### Capítulo I · Del Procedimiento de Acceso a la Información
 
@@ -1971,7 +1961,7 @@ IX. La mención de que se entregará versión pública en caso de contener datos
 
 X. El fundamento y motivación legales que establecen todo lo anterior.
 
-### Título SEXTO · INFORMACIÓN CLASIFICADA
+### TÍTULO SEXTO · INFORMACIÓN CLASIFICADA
 
 #### Capítulo I · De las Disposiciones Generales de la Clasificación y Desclasificación de la Información
 
@@ -2139,7 +2129,7 @@ Los sujetos obligados que se constituyan como usuarios o como institución banca
 
 Los sujetos obligados que se constituyan como contribuyentes o como autoridades en materia tributaria, no podrán clasificar la información relativa al ejercicio de recursos públicos como secreto fiscal.
 
-### Título SÉPTIMO · DE LOS PROCEDIMIENTOS DE IMPUGNACIÓN
+### TÍTULO SÉPTIMO · DE LOS PROCEDIMIENTOS DE IMPUGNACIÓN
 
 #### Capítulo I · Del Recurso de Revisión ante la Comisión
 
@@ -2365,7 +2355,7 @@ Los criterios se compondrán de un rubro, un texto y el precedente o precedentes
 
 Todo criterio que emita la Comisión deberá contener una clave de control para su debida identificación.
 
-### Título OCTAVO · MEDIDAS DE APREMIO Y SANCIONES
+### TÍTULO OCTAVO · MEDIDAS DE APREMIO Y SANCIONES
 
 #### Capítulo I · De las Medidas de Apremio
 
@@ -2389,7 +2379,9 @@ III. El nivel jerárquico y los antecedentes del infractor;
 
 IV. Las condiciones exteriores y los medios de ejecución; y,
 
-V. La reincidencia en el incumplimiento de sus deberes. Para los efectos de esta Ley se considerará reincidente al infractor que habiendo quedado firme la resolución en la que fue declarado responsable del incumplimiento a alguna de las obligaciones a que se refiere la Ley General y esta Ley, incurra nuevamente en una o varias conductas infractoras a dichas disposiciones legales, en un plazo de dos años.
+V. La reincidencia en el incumplimiento de sus deberes.
+
+Para los efectos de esta Ley se considerará reincidente al infractor que habiendo quedado firme la resolución en la que fue declarado responsable del incumplimiento a alguna de las obligaciones a que se refiere la Ley General y esta Ley, incurra nuevamente en una o varias conductas infractoras a dichas disposiciones legales, en un plazo de dos años.
 
 ###### Artículo 195.
 
@@ -2525,39 +2517,23 @@ Se aplicará multa adicional de hasta cincuenta veces el valor diario de la unid
 
 ## TRANSITORIOS
 
-**Transitorio PRIMERO.**
+PRIMERO. La presente Ley entrará en vigor el día siguiente de su publicación en el Periódico Oficial “El Estado de Sinaloa”.
 
-La presente Ley entrará en vigor el día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
-
-**Transitorio SEGUNDO.**
-
-Se derogan los Capítulos Primero, Segundo, Tercero, Cuarto, Quinto, Séptimo, Octavo y Noveno, así como los artículos que los integran, de la Ley de Acceso a la Información Pública del Estado de Sinaloa publicada en el Periódico Oficial "El Estado de Sinaloa" No. 051 de 26 de abril de 2002.
+SEGUNDO. Se derogan los Capítulos Primero, Segundo, Tercero, Cuarto, Quinto, Séptimo, Octavo y Noveno, así como los artículos que los integran, de la Ley de Acceso a la Información Pública del Estado de Sinaloa publicada en el Periódico Oficial “El Estado de Sinaloa” No. 051 de 26 de abril de 2002.
 
 El Capítulo Sexto y los artículos que lo integran estarán vigentes hasta en tanto el Congreso de la Unión expida la Ley General en Materia de Protección de Datos Personales, y este Congreso del Estado realice la armonización correspondiente.
 
-**Transitorio TERCERO.**
+TERCERO. La Comisión deberá expedir en un plazo de 90 días contados a partir de la entrada en vigor de la presente Ley, su Reglamento Interior, así como los lineamientos en materia de Obligaciones de Transparencia para aquellos supuestos distintos a los referidos en la Ley General.
 
-La Comisión deberá expedir en un plazo de 90 días contados a partir de la entrada en vigor de la presente Ley, su Reglamento Interior, así como los lineamientos en materia de Obligaciones de Transparencia para aquellos supuestos distintos a los referidos en la Ley General.
+CUARTO. A la entrada en vigor del presente Decreto, los sujetos obligados deberán realizar las adecuaciones administrativas necesarias para su debido cumplimiento.
 
-**Transitorio CUARTO.**
+QUINTO. Los asuntos que se encuentren en trámite o pendientes de resolver a la entrada en vigor del presente Decreto, se concluirán de conformidad con las disposiciones vigentes en el momento en que iniciaron.
 
-A la entrada en vigor del presente Decreto, los sujetos obligados deberán realizar las adecuaciones administrativas necesarias para su debido cumplimiento.
+SEXTO. Se deroga la fracción X del artículo 13 de la Ley de Justicia Administrativa del Estado, así como todas las disposiciones que se opongan a esta Ley, en cuanto a los procedimientos de impugnación previstos en el artículo 186 del presente Decreto.
 
-**Transitorio QUINTO.**
+SÉPTIMO. El valor inicial diario de la Unidad de Medida y Actualización, a la fecha de entrada en vigor del presente Decreto será el equivalente al que tenga el salario mínimo general vigente diario para todo el país, conforme a lo previsto en el artículo segundo transitorio del Decreto que reforma la Constitución Política de los Estados Unidos Mexicanos en materia de desindexación del salario mínimo, publicada en el Diario Oficial de la Federación el 27 de enero del presente año, hasta en tanto se actualice dicho valor de acuerdo al procedimiento establecido en el artículo quinto transitorio del citado Decreto.
 
-Los asuntos que se encuentren en trámite o pendientes de resolver a la entrada en vigor del presente Decreto, se concluirán de conformidad con las disposiciones vigentes en el momento en que iniciaron.
-
-**Transitorio SEXTO.**
-
-Se deroga la fracción X del artículo 13 de la Ley de Justicia Administrativa del Estado, así como todas las disposiciones que se opongan a esta Ley, en cuanto a los procedimientos de impugnación previstos en el artículo 186 del presente Decreto.
-
-**Transitorio SÉPTIMO.**
-
-El valor inicial diario de la Unidad de Medida y Actualización, a la fecha de entrada en vigor del presente Decreto será el equivalente al que tenga el salario mínimo general vigente diario para todo el país, conforme a lo previsto en el artículo segundo transitorio del Decreto que reforma la Constitución Política de los Estados Unidos Mexicanos en materia de desindexación del salario mínimo, publicada en el Diario Oficial de la Federación el 27 de enero del presente año, hasta en tanto se actualice dicho valor de acuerdo al procedimiento establecido en el artículo quinto transitorio del citado Decreto.
-
-**Transitorio OCTAVO.**
-
-La designación de los cinco consejeros que integrarán el Consejo Consultivo, por única ocasión, con el objeto de asegurar una renovación escalonada, y así lograr la sustitución cada dos años de los Consejeros de mayor antigüedad en el cargo de conformidad con lo siguiente:
+OCTAVO. La designación de los cinco consejeros que integrarán el Consejo Consultivo, por única ocasión, con el objeto de asegurar una renovación escalonada, y así lograr la sustitución cada dos años de los Consejeros de mayor antigüedad en el cargo de conformidad con lo siguiente:
 
 A. Dos Consejeros serán electos para un periodo de dos años;
 
@@ -2565,19 +2541,15 @@ B. Tres Consejeros serán electos para un periodo de tres años.
 
 Pudiendo ser ratificados para un segundo periodo en los términos del artículo 73 de la presente Ley.
 
-Es dado en el Palacio del Poder Legislativo del Estado, en la ciudad de Culiacán Rosales, Sinaloa a los tres días del mes del (sic) mayo de año dos mil dieciséis.
+Es dado en el Palacio del Poder Legislativo del Estado, en la ciudad de Culiacán Rosales, Sinaloa a los tres días del mes de mayo de año dos mil dieciséis.
 
 C. FRANCISCO SOLANO URÍAS
 
 DIPUTADO PRESIDENTE
 
-C. NORMA LORENA RENDÓN CISNEROS
+C. NORMA LORENA RENDÓN CISNEROS C. RAMÓN LUCAS LIZÁRRAGA
 
-DIPUTADA SECRETARIA
-
-C. RAMÓN LUCAS LIZÁRRAGA
-
-DIPUTADO SECRETARIO
+DIPUTADA SECRETARIA DIPUTADO SECRETARIO
 
 Por lo tanto mando se imprima, publique, circule y se le dé el debido cumplimiento.
 
@@ -2585,104 +2557,64 @@ Es dado en el Palacio del Poder Ejecutivo del Estado en la ciudad de Culiacán R
 
 El Gobernador Constitucional del Estado
 
-LIC. MARIO LÓPEZ VALDEZ
+Lic. Mario López Valdez.
 
 El Secretario General de Gobierno
 
-C. GERARDO C. VARGAS LANDEROS
+C. Gerardo O. Vargas Landeros
 
 El Secretario de la Unidad de Transparencia y Rendición de Cuentas
 
-C. HUMBERTO ALEJANDO VILLASANA FALCÓN
+C. Humberto Alejandro Villasana Falcón
 
-*[N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.]*
+**TRANSITORIOS DE LAS REFORMAS:**
 
-P.O. 26 DE JUNIO DE 2017.
+(Del Decreto No. 158, publicado en el P.O. No. 081 del 26 de junio de 2017).
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO: 158 QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DE LA LEY DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES, LA LEY DEL SISTEMA DE MEDIOS DE IMPUGNACIÓN EN MATERIA ELECTORAL Y DE PARTICIPACIÓN CIUDADANA, LA LEY ORGÁNICA DE LA COMISIÓN ESTATAL DE LOS DERECHOS HUMANOS, LA LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA, LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA Y LA LEY DE GOBIERNO MUNICIPAL, TODAS DEL ESTADO DE SINALOA".]*
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Sinaloa”.
 
-**Transitorio Primero.**
+Segundo. El Congreso del Estado, dentro de los 180 días siguientes a la publicación de este Decreto, iniciará los procesos de designación de los titulares de los órganos internos de control de los organismos a los que la Constitución Política del Estado de Sinaloa les otorga autonomía y que ejerzan recursos públicos del Presupuesto de Egresos de la Federación previstos en este Decreto.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
+Lo anterior, con excepción de aquellos titulares de los órganos internos de control de los organismos a los que la Constitución Política del Estado de Sinaloa les otorga autonomía y que ejercen recursos públicos que se encontraban en funciones a la entrada en vigor del Decreto por el que se reforman, adicionan, y derogan diversas disposiciones de la Constitución Política del Estado de Sinaloa, en materia de combate a la corrupción, publicado en el Periódico Oficial “El Estado de Sinaloa” el 17 de marzo de 2017, los cuales continuarán en su encargo en los términos en los que fueron nombrados.
 
-**Transitorio Segundo.**
+Tercero. Los órganos de gobierno de los organismos a los que la Constitución Política del Estado de Sinaloa les otorga autonomía y que ejercen recursos públicos, tendrán un plazo de ciento ochenta días, a partir de la publicación del presente Decreto, para armonizar su normatividad interna en los términos del presente Decreto.
 
-El Congreso del Estado, dentro de los 180 días siguientes a la publicación de este Decreto, iniciará los procesos de designación de los titulares de los órganos internos de control de los organismos a los que la Constitución Política del Estado de Sinaloa les otorga autonomía y que ejerzan recursos públicos del Presupuesto de Egresos de la Federación previstos en este Decreto.
+Cuarto. Los recursos humanos, financieros y materiales que actualmente se encuentran asignados a las Contralorías, se entenderán asignados a los órganos internos de control a que se refiere el presente Decreto.
 
-Lo anterior, con excepción de aquellos titulares de los órganos internos de control de los organismos a los que la Constitución Política del Estado de Sinaloa les otorga autonomía y que ejercen recursos públicos que se encontraban en funciones a la entrada en vigor del Decreto por el que se reforman, adicionan, y derogan diversas disposiciones de la Constitución Política del Estado de Sinaloa, en materia de combate a la corrupción, publicado en el Periódico Oficial "El Estado de Sinaloa" el 17 de marzo de 2017, los cuales continuarán en su encargo en los términos en los que fueron nombrados.
+Quinto. Las referencias relativas a la Ley General de Responsabilidades Administrativas se entenderán a la Ley Federal de Responsabilidades Administrativas de los Servidores Públicos hasta que este ordenamiento legal se abrogue el 17 de julio de 2017.
 
-**Transitorio Tercero.**
+Sexto. Los Ayuntamientos, dentro de los 180 días siguientes a la publicación de este Decreto, iniciarán los procesos de designación de los titulares de los órganos internos de control que ejerzan recursos públicos, previstos en este Decreto.
 
-Los órganos de gobierno de los organismos a los que la Constitución Política del Estado de Sinaloa les otorga autonomía y que ejercen recursos públicos, tendrán un plazo de ciento ochenta días, a partir de la publicación del presente Decreto, para armonizar su normatividad interna en los términos del presente Decreto.
+Lo anterior, con excepción de aquellos titulares de los órganos internos de control de los organismos que ejercen recursos públicos que se encontraban en funciones a la entrada en vigor del Decreto por el que se reforman, adicionan, y derogan diversas disposiciones de la Constitución Política del Estado de Sinaloa, en materia de combate a la corrupción, publicado en el Periódico Oficial “El Estado de Sinaloa” el 17 de marzo de 2017, los cuales continuarán en su encargo en los términos en los que fueron nombrados.
 
-**Transitorio Cuarto.**
+(Del Decreto No. 313, publicado en el P.O. No. 157 del 27 de diciembre de 2019).
 
-Los recursos humanos, financieros y materiales que actualmente se encuentran asignados a las Contralorías, se entenderán asignados a los órganos internos de control a que se refiere el presente Decreto.
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
 
-**Transitorio Quinto.**
+SEGUNDO. Los sujetos obligados tendrán un plazo de ciento ochenta días a partir de la entrada en vigor del presente Decreto, para implementar las acciones necesarias para instaurar su portal web accesible, en los términos del mismo.
 
-Las referencias relativas a la Ley General de Responsabilidades Administrativas se entenderán a la Ley Federal de Responsabilidades Administrativas de los Servidores Públicos hasta que este ordenamiento legal se abrogue el 17 de julio de 2017.
+(Del Decreto No. 487, publicado en el P.O. No. 110, Primera Sección del 11 de Septiembre de 2020). NOTA: Las reformas inherentes a la presente Ley se encuentran contenidas en el Artículo Noveno de contenido.
 
-**Transitorio Sexto.**
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
 
-Los Ayuntamientos, dentro de los 180 días siguientes a la publicación de este Decreto, iniciarán los procesos de designación de los titulares de los órganos internos de control que ejerzan recursos públicos, previstos en este Decreto.
-
-Lo anterior, con excepción de aquellos titulares de los órganos internos de control de los organismos que ejercen recursos públicos que se encontraban en funciones a la entrada en vigor del Decreto por el que se reforman, adicionan, y derogan diversas disposiciones de la Constitución Política del Estado de Sinaloa, en materia de combate a la corrupción, publicado en el Periódico Oficial "El Estado de Sinaloa" el 17 de marzo de 2017, los cuales continuarán en su encargo en los términos en los que fueron nombrados.
-
-P.O. 27 DE DICIEMBRE DE 2019.
-
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 313 DEL H. CONGRESO DEL ESTADO.- SE ADICIONAN LAS FRACCIONES XXI BIS AL ARTÍCULO 3, Y LA XI BIS AL ARTÍCULO 22 DE LA LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA DEL ESTADO DE SINALOA”.]*
-
-**Transitorio PRIMERO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
-
-**Transitorio SEGUNDO.**
-
-Los sujetos obligados tendrán un plazo de ciento ochenta días a partir de la entrada en vigor del presente Decreto, para implementar las acciones necesarias para instaurar su portal web accesible, en los términos del mismo.
-
-P.O. 11 DE SEPTIEMBRE DE 2020.
-
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO: 487 QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA, LEY DE GOBIERNO MUNICIPAL, LEY ORGÁNICA DEL PODER JUDICIAL, LEY ORGÁNICA DEL TRIBUNAL DE JUSTICIA ADMINISTRATIVA, LEY ORGÁNICA DE LA FISCALÍA GENERAL, LEY ORGÁNICA DE LA COMISIÓN ESTATAL DE LOS DERECHOS HUMANOS, LEY DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES, LEY DEL SISTEMA DE MEDIOS DE IMPUGNACIÓN EN MATERIA ELECTORAL Y DE PARTICIPACIÓN CIUDADANA, LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA, LEY DEL SISTEMA ANTICORRUPCIÓN, LEY DE SEGURIDAD PÚBLICA Y LEY ORGÁNICA DEL CONGRESO, TODAS DEL ESTADO DE SINALOA".]*
-
-**Transitorio PRIMERO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
-
-**Transitorio SEGUNDO.**
-
-No obstante lo establecido en el artículo anterior, las disposiciones relativas a las reformas de la Ley Orgánica del Congreso del Estado de Sinaloa, entrarán en vigor a partir del momento de que sean aprobadas por el Pleno, toda vez que no requieren de promulgación por parte del Ejecutivo Estatal ni pueden ser objeto de veto en los términos del artículo 8 de dicha Ley.
+SEGUNDO. No obstante lo establecido en el artículo anterior, las disposiciones relativas a las reformas de la Ley Orgánica del Congreso del Estado de Sinaloa, entrarán en vigor a partir del momento de que sean aprobadas por el Pleno, toda vez que no requieren de promulgación por parte del Ejecutivo Estatal ni pueden ser objeto de veto en los términos del artículo 8 de dicha Ley.
 
 En caso de que se hagan observaciones por parte del Ejecutivo Estatal a las otras disposiciones contenidas en el presente Decreto, el Gobernador del Estado deberá publicar en lo inmediato, para conocimiento de la generalidad, la parte relativa a las modificaciones de la Ley Orgánica del Congreso.
 
-**Transitorio TERCERO.**
+TERCERO. Las disposiciones del presente Decreto relativas a las candidaturas de elección popular por las fórmulas de mayoría relativa y de representación proporcional, serán aplicables a partir del proceso electoral del año 2021 atento también a las disposiciones electorales contenidas en la demás legislación de la materia que sea aplicable.
 
-Las disposiciones del presente Decreto relativas a las candidaturas de elección popular por las fórmulas de mayoría relativa y de representación proporcional, serán aplicables a partir del proceso electoral del año 2021 atento también a las disposiciones electorales contenidas en la demás legislación de la materia que sea aplicable.
+(Del Decreto No. 508, publicado en el P.O. No. 118, Primera Sección, del 30 de septiembre de 2020).
 
-P.O. 30 DE SEPTIEMBRE DE 2020.
+PRIMERO. El presente Decreto entrará en vigor el día 9 de febrero de 2021, previa publicación en el Periódico Oficial "El Estado de Sinaloa".
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 508 DEL H. CONGRESO DEL ESTADO.- QUE REFORMA LA FRACCIÓN II DEL ARTÍCULO 98 DE LA LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA DEL ESTADO DE SINALOA”.]*
+SEGUNDO. El Poder Judicial del Estado, los Órganos Jurisdiccionales Administrativos, Laborales y Electorales, contarán con un plazo de 180 días para iniciar la publicación de las versiones públicas del texto íntegro de las sentencias emitidas, a partir de la entrada en vigor del presente Decreto.
 
-**Transitorio PRIMERO.**
+(Decreto No. 257, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 115, del 23 de septiembre del 2022). NOTA: Las adiciones inherentes a la presente Ley se encuentran contenidas en el artículo décimo de contenido).
 
-El presente Decreto entrará en vigor el día 9 de febrero de 2021, previa publicación en el Periódico Oficial "El Estado de Sinaloa".
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
 
-**Transitorio SEGUNDO.**
+ARTÍCULO SEGUNDO. A partir de la entrada en vigor del presente Decreto, los Ayuntamientos de los Municipios del Estado así como los Órganos Constitucionales Autónomos y demás entidades cuyos ordenamientos sufren modificaciones, contarán con un plazo de 60 días para realizar las adecuaciones pertinentes a su normatividad interna para establecer la observancia obligatoria del principio de paridad de género.
 
-El Poder Judicial del Estado, los Órganos Jurisdiccionales Administrativos, Laborales y Electorales, contarán con un plazo de 180 días para iniciar la publicación de las versiones públicas del texto íntegro de las sentencias emitidas, a partir de la entrada en vigor del presente Decreto.
+ARTÍCULO TERCERO. Se derogan todas las disposiciones que se opongan al presente decreto.
 
-P.O. 23 DE SEPTIEMBRE DE 2022.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 257 DEL H. CONGRESO DEL ESTADO.- QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DE LA LEY DE RESPONSABILIDADES ADMINISTRATIVAS, LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA, LEY DE GOBIERNO MUNICIPAL, LEY ORGÁNICA DEL PODER JUDICIAL, LEY ORGÁNICA DEL TRIBUNAL DE JUSTICIA ADMINISTRATIVA, LEY ORGÁNICA DE LA FISCALÍA GENERAL, LEY ORGÁNICA DE LA COMISIÓN ESTATAL DE LOS DERECHOS HUMANOS, LEY DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES, LEY DEL SISTEMA DE MEDIOS DE IMPUGNACIÓN EN MATERIA ELECTORAL Y DE PARTICIPACIÓN CIUDADANA, LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA, LEY DE SISTEMA ANTICORRUPCIÓN, LEY DE SEGURIDAD PÚBLICA, LEY ORGÁNICA DEL CONGRESO, LEY ORGÁNICA DE LA UNIVERSIDAD DE LA POLICÍA, LEY ORGÁNICA DEL CENTRO DE CONCILIACIÓN LABORAL, LEY DE LA AUDITORÍA SUPERIOR, LEY DEL NOTARIADO, LEY DE CIENCIA, TECNOLOGÍA E INNOVACIÓN Y LEY DE ENTIDADES PARAESTATALES, TODAS DEL ESTADO DE SINALOA”.]*
-
-**Artículo PRIMERO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
-
-**Artículo SEGUNDO.**
-
-A partir de la entrada en vigor del presente Decreto, los Ayuntamientos de los Municipios del Estado así como los Órganos Constitucionales Autónomos y demás entidades cuyos ordenamientos sufren modificaciones, contarán con un plazo de 60 días para realizar las adecuaciones pertinentes a su normatividad interna para establecer la observancia obligatoria del principio de paridad de género.
-
-**Artículo TERCERO.**
-
-Se derogan todas las disposiciones que se opongan al presente decreto.
+\---0o0o0o0o0o---

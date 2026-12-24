@@ -7,186 +7,122 @@ jurisdiction: Querétaro
 published: '1917-09-22'
 last_reform: '2026-07-15'
 articles: 46
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=31893&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
-audit: coincide
-audit_date: '2026-12-19'
+source: http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Leyes/CON-ID-001.pdf
+publisher: Legislatura del Estado de Querétaro
+captured: '2026-12-23'
+audit: atrasado
+audit_date: '2026-12-23'
+transitory_source: 'Suprema Corte de Justicia de la Nación: el congreso publica menos transitorios'
+audit_note: La reforma publicada el 18-12-2026 cambia también los transitorios Segundo a Sexto de la reforma judicial publicada el 30-04-2026.
+pending_reforms:
+- published: '2026-12-18'
+  gazette: La Sombra de Arteaga, Periódico Oficial del Estado de Querétaro
+  in_force: '2026-12-19'
+  articles:
+  - '27'
+  - '28'
+  - '30'
 ---
 
 # Constitución Política del Estado Libre y Soberano de Querétaro
 
-### Título Primero · Título Primero
+### Título Primero
 
-#### Capítulo Único · De los Derechos Humanos
+#### Capítulo Único · De los Derechos Humanos (Ref. P. O. No. 47, 27-IX-13)
 
 ###### Artículo 1.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE AGOSTO DE 2019*
-
-El Estado Libre y Soberano de Querétaro es parte integrante de la Federación Mexicana, es libre y autónomo en lo que se refiere a su régimen interno y sólo delega sus facultades en los Poderes Federales, en todo aquello que fije expresamente la Constitución Política de los Estados Unidos Mexicanos.
+El Estado Libre y Soberano de Querétaro es parte integrante de la Federación Mexicana, es libre y autónomo en lo que se refiere a su régimen interno y sólo delega sus facultades en los Poderes Federales, en todo aquello que fije expresamente la Constitución Política de los Estados Unidos Mexicanos. (Ref. P. O. No. 64, 23-VIII-19)
 
 Son ley suprema en la entidad, las disposiciones que establezcan la Constitución Política de los Estados Unidos Mexicanos y los tratados internacionales.
 
 ###### Artículo 2.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 23 DE FEBRERO DE 2018*
+En el Estado de Querétaro, toda persona gozará de los Derechos Humanos reconocidos por la Constitución Política de los Estados Unidos Mexicanos y los tratados internacionales de los que el Estado Mexicano sea parte, las leyes federales, esta Constitución y las leyes que de ella emanen, así como de las garantías para su protección. Las normas relativas a los Derechos Humanos se interpretarán de conformidad con los ordenamientos antes citados, favoreciendo en todo tiempo a las personas la protección más amplia. (Ref. P. O. No. 15, 23-II-18)
 
-En el Estado de Querétaro, toda persona gozará de los Derechos Humanos reconocidos por la Constitución Política de los Estados Unidos Mexicanos y los tratados internacionales de los que el Estado Mexicano sea parte, las leyes federales, esta Constitución y las leyes que de ella emanen, así como de las garantías para su protección. Las normas relativas a los Derechos Humanos se interpretarán de conformidad con los ordenamientos antes citados, favoreciendo en todo tiempo a las personas la protección más amplia.
+La mujer y el hombre son iguales ante la Ley y gozan de los mismos derechos. En consecuencia, queda prohibida todo tipo de discriminación por origen étnico, lugar de nacimiento, género, edad, identidad cultural, condición social, discapacidad, religión, opiniones, preferencias políticas o sexuales, estado civil, estado de gravidez o cualquier otra que atente contra la dignidad humana y tenga por objeto anular o menoscabar los derechos y las libertades de las personas. El Estado promoverá normas, políticas y acciones para alcanzar la igualdad entre hombre y mujer, en todos los ámbitos; además, incorporará la perspectiva de género y derechos humanos en planes y programas, y capacitará a los servidores públicos para su obligatoria aplicación en todas las instancias gubernamentales. Las leyes y las autoridades locales deben disponer las medidas necesarias para prevenir, atender, erradicar y sancionar en el ámbito administrativo y penal, los hechos, las conductas y las omisiones de cualquier persona o ente del orden público o privado, que tengan por finalidad o consecuencia limitar, condicionar, obstaculizar o anular el ejercicio de derechos políticos-electorales de las mujeres en razón de género, así como de las atribuciones y prerrogativas inherentes a sus cargos en el poder público. (Ref. P. O. No. 64, 23-VIII-19)
 
-*REFORMADO, P.O. 23 DE AGOSTO DE 2019*
+El Estado garantizará el respeto y protección a la persona y a los derechos humanos, promoverá su defensa y proveerá las condiciones necesarias para su ejercicio de conformidad con los principios de universalidad, interdependencia, indivisibilidad y progresividad. En consecuencia, deberá prevenir, investigar, sancionar y reparar las violaciones a los derechos humanos y generar acciones afirmativas a favor de las personas en situación de vulnerabilidad, en los términos que establezca la ley. (Ref. P. O. No. 27, 13-V-16)
 
-La mujer y el hombre son iguales ante la Ley y gozan de los mismos derechos. En consecuencia, queda prohibida todo tipo de discriminación por origen étnico, lugar de nacimiento, género, edad, identidad cultural, condición social, discapacidad, religión, opiniones, preferencias políticas o sexuales, estado civil, estado de gravidez o cualquier otra que atente contra la dignidad humana y tenga por objeto anular o menoscabar los derechos y las libertades de las personas. El Estado promoverá normas, políticas y acciones para alcanzar la igualdad entre hombre y mujer, en todos los ámbitos; además, incorporará la perspectiva de género y derechos humanos en planes y programas, y capacitará a los servidores públicos para su obligatoria aplicación en todas las instancias gubernamentales. Las leyes y las autoridades locales deben disponer las medidas necesarias para prevenir, atender, erradicar y sancionar en el ámbito administrativo y penal, los hechos, las conductas y las omisiones de cualquier persona o ente del orden público o privado, que tengan por finalidad o consecuencia limitar, condicionar, obstaculizar o anular el ejercicio de derechos políticos-electorales de las mujeres en razón de género, así como de las atribuciones y prerrogativas inherentes a sus cargos en el poder público.
+Toda persona tiene derecho a la identidad y a ser registrada de manera inmediata a su nacimiento. El Estado garantizará el cumplimiento de estos derechos. La autoridad competente expedirá gratuitamente la primera copia certificada del acta de registro de nacimiento. (Adición P.
 
-*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2013*
-
-El Estado garantizará el respeto y protección a la persona y a los derechos humanos, promoverá su defensa y proveerá las condiciones necesarias para su ejercicio de conformidad con los principios de universalidad, interdependencia, indivisibilidad y progresividad. En consecuencia, deberá prevenir, investigar, sancionar y reparar las violaciones a los derechos humanos y generar acciones afirmativas a favor de las personas en situación de vulnerabilidad, en los términos que establezca la ley.
-
-*ADICIONADO, P.O. 23 DE FEBRERO DE 2018*
-
-Toda persona tiene derecho a la identidad y a ser registrada de manera inmediata a su nacimiento. El Estado garantizará el cumplimiento de estos derechos. La autoridad competente expedirá gratuitamente la primera copia certificada del acta de registro de nacimiento.
-
-*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2013*
+O. No. 15, 23-II-18)
 
 Toda persona tiene derecho a estar informada y a manifestar libremente sus ideas, sin más límites que los señalados por la Constitución Política de los Estados Unidos Mexicanos; el derecho de réplica será ejercido en los términos dispuestos por la ley.
 
-*REFORMADO, P.O. 13 DE MAYO DE 2016*
-
 El derecho a la seguridad, a la protección de los bienes y a vivir en un entorno de tranquilidad social, libertad, paz y orden públicos, son derechos fundamentales que esta Constitución reconoce a favor de todas las personas.
 
-*ADICIONADO, P.O. 13 DE MAYO DE 2016*
-
-Autoridades y ciudadanos deben contribuir al establecimiento de las condiciones que permitan a los habitantes del Estado vivir en un ambiente seguro para su desarrollo humano integral. La prevención social de la violencia y la delincuencia, es una obligación a cargo del Estado y los municipios, con la participación de la población, en forma individual o colectiva.
-
-*ADICIONADO, P.O. 13 DE MAYO DE 2016*
-
-Las autoridades competentes en materia de prevención social de la violencia y la delincuencia; procuración de justicia penal, reinserción social del individuo, orientación, protección y tratamiento de los adolescentes en conflicto con la Ley; protección a las víctimas de la violencia y la delincuencia; mecanismos alternativos de solución de controversias y conflictos; sanción de infracciones administrativas, se coordinarán para integrar el Sistema Estatal de Seguridad.
-
-*ADICIONADO, P.O. 13 DE MAYO DE 2016*
+Autoridades y ciudadanos deben contribuir al establecimiento de las condiciones que permitan a los habitantes del Estado vivir en un ambiente seguro para su desarrollo humano integral. La prevención social de la violencia y la delincuencia, es una obligación a cargo del Estado y los municipios, con la participación de la población, en forma individual o colectiva. Las autoridades competentes en materia de prevención social de la violencia y la delincuencia; procuración de justicia penal, reinserción social del individuo, orientación, protección y tratamiento de los adolescentes en conflicto con la Ley; protección a las víctimas de la violencia y la delincuencia; mecanismos alternativos de solución de controversias y conflictos; sanción de infracciones administrativas, se coordinarán para integrar el Sistema Estatal de Seguridad.
 
 El uso de las tecnologías de la información en materia de seguridad se ejecutará respetando los derechos fundamentales de las personas y en los términos que dispongan las leyes.
 
-*REFORMADO, P.O. 30 DE ABRIL DE 2026*
-
-Es derecho de todos acceder a la solución de sus conflictos, a través de mecanismos alternativos de solución de controversias. Estos serán el medio primordial que el Estado implementará para buscar solucionar todas las controversias con perspectiva de género, así como propiciar una cultura de paz, garantizar la sana convivencia y armonía en la sociedad. El Estado promoverá el uso de estos mecanismos sin perjuicio de contar con tribunales que estarán expeditos para impartir justicia, privilegiando la solución del conflicto sobre los formalismos procedimentales en los términos del artículo 17 de la Constitución Política de los Estados Unidos Mexicanos.
-
-*ADICIONADO, P.O. 13 DE MAYO DE 2016*
+Es derecho de todos acceder a la solución de sus conflictos, a través de mecanismos alternativos de solución de controversias. Estos serán el medio primordial que el Estado implementará para buscar solucionar todas las controversias con perspectiva de género, así como propiciar una cultura de paz, garantizar la sana convivencia y armonía en la sociedad. El Estado promoverá el uso de estos mecanismos sin perjuicio de contar con tribunales que estarán expeditos para impartir justicia, privilegiando la solución del conflicto sobre los formalismos procedimentales en los términos del artículo 17 de la Constitución Política de los Estados Unidos Mexicanos. (Ref. P.O. No. 35, 30-IV-26)
 
 Para favorecer la profesionalización de los agentes del Ministerio Público, peritos, policías, custodios penitenciarios, defensores públicos y jueces, las leyes promoverán el servicio de carrera en las instituciones a los que pertenezcan dichos servidores públicos.
 
-*ADICIONADO, P.O. 3 DE JULIO DE 2017*
-
 El sistema penitenciario se organizará sobre la base del respeto a los Derechos Humanos, del trabajo, la capacitación para el mismo, la educación, la salud, la cultura y el deporte como medios para lograr la reinserción del sentenciado a la sociedad y procurar que no vuelva a delinquir, observando los beneficios previstos en las leyes. Los Poderes Judicial y Ejecutivo se organizarán, en el ámbito de sus respectivas competencias, garantizando la cooperación con las autoridades penitenciarias e instituciones que intervienen en la ejecución de la prisión preventiva, de las sanciones penales y de las medidas de seguridad impuestas.
-
-*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2013*
 
 El Estado respeta, reconoce, protege y garantiza el derecho a la vida de todo ser humano, desde el momento de la fecundación, como un bien jurídico tutelado y se le reputa como nacido para todos los efectos legales correspondientes, hasta la muerte. Esta disposición no deroga las excusas absolutorias ya contempladas en la legislación penal.
 
-*REFORMADO, P.O. 9 DE DICIEMBRE DE 2016*
-
 Las autoridades del Estado salvaguardarán el régimen de los derechos y libertades de todas las personas, por el sólo hecho de encontrarse en el territorio estatal. Los Derechos humanos no podrán ser limitados o restringidos; en su interpretación se resolverá siempre a favor del gobernado, además garantizarán el ejercicio de la Justicia Cotidiana, entendiéndose ésta como las instituciones, procedimientos e instrumentos, orientados a dar solución a los conflictos que genera la convivencia diaria en una sociedad democrática.
 
-*ADICIONADO, P.O. 16 DE ABRIL DE 2021*
+A efecto de consolidar el desarrollo económico y social del Estado de Querétaro de manera integral y sustentable, las autoridades estatales y municipales, en el ámbito de sus respectivas competencias, implementarán de manera continua, coordinada y permanente, la política de mejora regulatoria para la simplificación de regulaciones, trámites y servicios, así como los demás objetivos que establezcan los ordenamientos en la materia. (Adición P. O. No. 31, 16-IV-21)
 
-A efecto de consolidar el desarrollo económico y social del Estado de Querétaro de manera integral y sustentable, las autoridades estatales y municipales, en el ámbito de sus respectivas competencias, implementarán de manera continua, coordinada y permanente, la política de mejora regulatoria para la simplificación de regulaciones, trámites y servicios, así como los demás objetivos que establezcan los ordenamientos en la materia.
+La ley establecerá los términos y condiciones de la justicia cívica, así como los requisitos que se requieren para el ejercicio de esta función, con base en los principios de idoneidad, profesionalismo e imparcialidad. (Adición P. O. No. 35, 30-IV-26)
 
-*ADICIONADO, P.O. 30 DE ABRIL DE 2026*
-
-La ley establecerá los términos y condiciones de la justicia cívica, así como los requisitos que se requieren para el ejercicio de esta función, con base en los principios de idoneidad, profesionalismo e imparcialidad.
-
-*ADICIONADO, P.O. 30 DE ABRIL DE 2026*
-
-En materia penal, el Estado privilegiará la justicia restaurativa para contribuir a la prevención social de la violencia y la delincuencia, al aseguramiento de la reparación del daño y a la recomposición del orden social.
+En materia penal, el Estado privilegiará la justicia restaurativa para contribuir a la prevención social de la violencia y la delincuencia, al aseguramiento de la reparación del daño y a la recomposición del orden social. (Adición P. O. No. 35, 30-IV-26)
 
 ###### Artículo 3.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2008*
-
 Las autoridades estatales y las municipales promoverán la integración, el desarrollo y el fortalecimiento de la familia; sus fines de unidad, convivencia armónica, ayuda mutua y la preservación de los valores de la comunidad. La ley impondrá derechos y obligaciones recíprocos entre sus integrantes.
 
-*REFORMADO, P.O. 23 DE FEBRERO DE 2018*
+El Estado adoptará medidas que garanticen la no discriminación del individuo y propicien el desarrollo físico, emocional y mental de las niñas, niños y adolescentes y de todos aquellos que por circunstancias particulares lo requieran. Establecerá un sistema permanente de tutela, apoyo e integración social de los adultos mayores y de las personas discapacitadas que se encuentren en condiciones de desventaja física, mental, social o económica, para facilitarles una vida de mayor calidad, digna, decorosa y su pleno desarrollo. (Ref. P. O. No. 15, 23-II-18)
 
-El Estado adoptará medidas que garanticen la no discriminación del individuo y propicien el desarrollo físico, emocional y mental de las niñas, niños y adolescentes y de todos aquellos que por circunstancias particulares lo requieran. Establecerá un sistema permanente de tutela, apoyo e integración social de los adultos mayores y de las personas discapacitadas que se encuentren en condiciones de desventaja física, mental, social o económica, para facilitarles una vida de mayor calidad, digna, decorosa y su pleno desarrollo.
+En todas las decisiones y actuaciones del Estado se velará y cumplirá con el principio del interés superior de la niñez, garantizando de manera plena sus derechos. Las niñas, niños y adolescentes tienen derecho a la satisfacción de sus necesidades de alimentación, salud, educación y sano esparcimiento para su desarrollo integral. Este principio deberá guiar el diseño, ejecución, seguimiento y evaluación de las políticas públicas dirigidas a la niñez. Los ascendientes, tutores y custodios tienen la obligación de preservar y exigir el cumplimiento de estos derechos y principios. El Estado otorgará facilidades a los particulares para que coadyuven al cumplimiento. Promoverá el desarrollo integral de las personas jóvenes, a través de políticas públicas con enfoque multidisciplinario, garantizando sus derechos y su inclusión en el ámbito político, social, económico y cultural. (Ref. P. O. No. 57, 14-VII-21)
 
-*REFORMADO, P.O. 14 DE JULIO DE 2021*
+Toda persona tiene derecho a una alimentación suficiente, nutricionalmente adecuada, inocua y culturalmente aceptable para llevar una vida activa y saludable. A fin de evitar las enfermedades de origen alimentario, el Estado deberá implementar las medidas que propicien la adquisición de buenos hábitos alimenticios entre la población, fomentará la producción y el consumo de alimentos con alto valor nutricional y apoyará en esta materia a los sectores más vulnerables de la población. (Adición P. O. No. 15, 23-II-18)
 
-En todas las decisiones y actuaciones del Estado se velará y cumplirá con el principio del interés superior de la niñez, garantizando de manera plena sus derechos. Las niñas, niños y adolescentes tienen derecho a la satisfacción de sus necesidades de alimentación, salud, educación y sano esparcimiento para su desarrollo integral. Este principio deberá guiar el diseño, ejecución, seguimiento y evaluación de las políticas públicas dirigidas a la niñez. Los ascendientes, tutores y custodios tienen la obligación de preservar y exigir el cumplimiento de estos derechos y principios. El Estado otorgará facilidades a los particulares para que coadyuven al cumplimiento. Promoverá el desarrollo integral de las personas jóvenes, a través de políticas públicas con enfoque multidisciplinario, garantizando sus derechos y su inclusión en el ámbito político, social, económico y cultural.
+Se reconoce el derecho a la práctica del deporte para alcanzar una mejor calidad de vida y desarrollo físico. El Estado y los Municipios impulsarán el fomento, la organización y la promoción de las actividades formativas, recreativas y competitivas del deporte en la Entidad. (Ref. P. O. No. 15, 23-II-18)
 
-*ADICIONADO, P.O. 21 DE OCTUBRE DE 2011*
+En el Estado se reconoce la presencia de sus pueblos y comunidades indígenas, admitiendo que fueron la base para su conformación política y territorial; garantizará que la riqueza de sus costumbres y tradiciones; territorio, lengua y patrimonio cultural, medicina tradicional y acceso a recursos naturales, así como su autonomía, libre determinación, sistemas normativos y el acceso a la consulta, sean preservados y reconocidos a través de la ley respectiva. (Ref. P. O. No. 15, 23-II- 18)
 
-Toda persona tiene derecho a una alimentación suficiente, nutricionalmente adecuada, inocua y culturalmente aceptable para llevar una vida activa y saludable. A fin de evitar las enfermedades de origen alimentario, el Estado deberá implementar las medidas que propicien la adquisición de buenos hábitos alimenticios entre la población, fomentará la producción y el consumo de alimentos con alto valor nutricional y apoyará en esta materia a los sectores más vulnerables de la población.
+El Estado garantizará y promoverá los derechos político electorales de los pueblos y comunidades indígenas en el Estado, prevaleciendo en todo momento sus prácticas, usos y costumbres en materia electoral, sin que estos vayan en detrimento de los principios rectores de la igualdad y de los derechos fundamentales. La Ley Electoral del Estado de Querétaro, regulará lo relativo al tema. (Adición P. O. No. 46, 1-VI-20)
 
-Se reconoce el derecho a la práctica del deporte para alcanzar una mejor calidad de vida y desarrollo físico. El Estado y los Municipios impulsarán el fomento, la organización y la promoción de las actividades formativas, recreativas y competitivas del deporte en la Entidad.
+En el Estado de Querétaro el Gobierno se sustenta en el valor de la ética, por lo que todos los entes Públicos cuentan con un Código de Ética, mediante el establecimiento de una adecuada política, la creación de un comité de ética formalmente constituida y de la realización de la capacitación y difusión en dicho valor. (Adición P. O. No. 21, 04-IV-14) El Estado garantizará que la rectoría del desarrollo económico sea integral y sustentable, mediante la generación de condiciones necesarias que fortalezcan e incentiven el crecimiento económico. (Adición P. O. No. 57, 14-VII-21)
 
-En el Estado se reconoce la presencia de sus pueblos y comunidades indígenas, admitiendo que fueron la base para su conformación política y territorial; garantizará que la riqueza de sus costumbres y tradiciones; territorio, lengua y patrimonio cultural, medicina tradicional y acceso a recursos naturales, así como su autonomía, libre determinación, sistemas normativos y el acceso a la consulta, sean preservados y reconocidos a través de la ley respectiva.
+En el Estado de Querétaro, toda persona tiene derecho a la movilidad en condiciones de seguridad vial, accesibilidad, eficiencia, sostenibilidad, calidad, inclusión, igualdad y equidad. (Adición P. O. No. 25, 14-IV-23)
 
-*ADICIONADO, P.O. 1 DE JUNIO DE 2020*
+El Estado promoverá la planeación del desarrollo de la entidad considerando la participación de la ciudadanía, a través de las instituciones y figuras jurídicas que establezcan las leyes. (Adición P. O. No. 89, 13-IX-24, ver artículos transitorios)
 
-El Estado garantizará y promoverá los derechos político electorales de los pueblos y comunidades indígenas en el Estado, prevaleciendo en todo momento sus prácticas, usos y costumbres en materia electoral, sin que estos vayan en detrimento de los principios rectores de la igualdad y de los derechos fundamentales. La Ley Electoral del Estado de Querétaro, regulará lo relativo al tema.
+El Plan Estratégico de Largo Plazo es el documento que contendrá la visión participativa para el desarrollo del Estado con un horizonte de hasta treinta años, y será el instrumento rector de la planeación del Estado. Se actualizará y revisará durante el ejercicio del quinto año de cada administración del Poder Ejecutivo. Para la Planeación Estratégica del Estado de Querétaro se creará un órgano auxiliar, denominado Consejo Querétaro para la Planeación Estratégica, encargado de su elaboración conforme a lo que establezca la ley en la materia. (Adición P. O. No. 89, 13-IX-24, ver artículos transitorios)
 
-*ADICIONADO, P.O. 4 DE ABRIL DE 2014*
-
-En el Estado de Querétaro el Gobierno se sustenta en el valor de la ética, por lo que todos los entes Públicos cuentan con un Código de Ética, mediante el establecimiento de una adecuada política, la creación de un comité de ética formalmente constituida y de la realización de la capacitación y difusión en dicho valor.
-
-*ADICIONADO, P.O. 14 DE JULIO DE 2021*
-
-El Estado garantizará que la rectoría del desarrollo económico sea integral y sustentable, mediante la generación de condiciones necesarias que fortalezcan e incentiven el crecimiento económico.
-
-*ADICIONADO, P.O. 14 DE ABRIL DE 2023*
-
-En el Estado de Querétaro, toda persona tiene derecho a la movilidad en condiciones de seguridad vial, accesibilidad, eficiencia, sostenibilidad, calidad, inclusión, igualdad y equidad.
-
-*ADICIONADO, P.O. 13 DE SEPTIEMBRE DE 2024*
-
-El Estado promoverá la planeación del desarrollo de la entidad considerando la participación de la ciudadanía, a través de las instituciones y figuras jurídicas que establezcan las leyes.
-
-*ADICIONADO, P.O. 13 DE SEPTIEMBRE DE 2024*
-
-El Plan Estratégico de Largo Plazo es el documento que contendrá la visión participativa para el desarrollo del Estado con un horizonte de hasta treinta años, y será el instrumento rector de la planeación del Estado. Se actualizará y revisará durante el ejercicio del quinto año de cada administración del Poder Ejecutivo. Para la Planeación Estratégica del Estado de Querétaro se creará un órgano auxiliar, denominado Consejo Querétaro para la Planeación Estratégica, encargado de su elaboración conforme a lo que establezca la ley en la materia.
-
-*ADICIONADO, P.O. 13 DE SEPTIEMBRE DE 2024*
-
-El Plan Estatal de Desarrollo y los Planes Municipales de Desarrollo son los documentos que, alineados al Plan Estratégico de Largo Plazo, contemplan los procesos de planeación, ejecución, control, evaluación, retroalimentación y las acciones en general que ejecutarán el Poder Ejecutivo y los Municipios durante el período constitucional que les corresponda.
+El Plan Estatal de Desarrollo y los Planes Municipales de Desarrollo son los documentos que, alineados al Plan Estratégico de Largo Plazo, contemplan los procesos de planeación, ejecución, control, evaluación, retroalimentación y las acciones en general que ejecutarán el Poder Ejecutivo y los Municipios durante el período constitucional que les corresponda. (Adición P. O. No. 89, 13-IX-24, ver artículos transitorios)
 
 ###### Artículo 4.
 
-*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2013*
+La educación que se imparta en el Estado, promoverá el conocimiento de su geografía, cultura, derechos humanos, características sociales y económicas, valores arqueológicos, históricos y artísticos, tradiciones, lenguas y creencias de los grupos indígenas y el papel de estos en la historia e identidad de los queretanos y de la Nación Mexicana. (Ref. P. O. No. 47, 27-IX-13)
 
-La educación que se imparta en el Estado, promoverá el conocimiento de su geografía, cultura, derechos humanos, características sociales y económicas, valores arqueológicos, históricos y artísticos, tradiciones, lenguas y creencias de los grupos indígenas y el papel de estos en la historia e identidad de los queretanos y de la Nación Mexicana.
+El Sistema Educativo Estatal estará orientado a exaltar los valores universales cívicos y democráticos del hombre; a propiciar el conocimiento, la defensa y respeto a los derechos humanos; a fomentar la cultura de la legalidad, el trabajo productivo para una convivencia social armónica y promover el desarrollo de la ciencia, la tecnología y la innovación. Se reconoce la autonomía de la universidad pública en los términos que la Ley establezca. Se promoverá y se atenderá la educación superior necesaria para el desarrollo del Estado, destinando el subsidio suficiente y oportuno para el cumplimiento eficaz de sus fines. (Ref. P. O. No. 71, 21-XII-16)
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
+La cultura de los queretanos constituye un bien irrenunciable y un derecho fundamental. Las leyes protegerán el patrimonio y las manifestaciones culturales; las autoridades, con la participación responsable de la sociedad, promoverán el rescate, la preservación, el fortalecimiento, la protección, la restauración y la difusión del patrimonio cultural que define al pueblo queretano, mismo que es inalienable e imprescriptible. (Ref. P. O. No. 47, 27-IX-13)
 
-El Sistema Educativo Estatal estará orientado a exaltar los valores universales cívicos y democráticos del hombre; a propiciar el conocimiento, la defensa y respeto a los derechos humanos; a fomentar la cultura de la legalidad, el trabajo productivo para una convivencia social armónica y promover el desarrollo de la ciencia, la tecnología y la innovación. Se reconoce la autonomía de la universidad pública en los términos que la Ley establezca. Se promoverá y se atenderá la educación superior necesaria para el desarrollo del Estado, destinando el subsidio suficiente y oportuno para el cumplimiento eficaz de sus fines.
+El Sistema Educativo Estatal deberá sustentarse y promover la Cultura de Paz. (Adición P.
 
-La cultura de los queretanos constituye un bien irrenunciable y un derecho fundamental. Las leyes protegerán el patrimonio y las manifestaciones culturales; las autoridades, con la participación responsable de la sociedad, promoverán el rescate, la preservación, el fortalecimiento, la protección, la restauración y la difusión del patrimonio cultural que define al pueblo queretano, mismo que es inalienable e imprescriptible.
+O. No. 89, 13-IX-24, ver artículos transitorios)
 
-*ADICIONADO, P.O. 13 DE SEPTIEMBRE DE 2024*
-
-El Sistema Educativo Estatal deberá sustentarse y promover la Cultura de Paz.
-
-*ADICIONADO, P.O. 13 DE SEPTIEMBRE DE 2024*
-
-El Estado deberá garantizar que la educación sea inclusiva y que todos los niños, niñas y jóvenes que estudien en las mismas escuelas, no sean por ningún motivo excluidos, con la finalidad de eliminar las barreras que limiten el aprendizaje y la participación de los alumnos.
+El Estado deberá garantizar que la educación sea inclusiva y que todos los niños, niñas y jóvenes que estudien en las mismas escuelas, no sean por ningún motivo excluidos, con la finalidad de eliminar las barreras que limiten el aprendizaje y la participación de los alumnos. (Adición P. O. No. 89, 13-IX-24, ver artículos transitorios)
 
 ###### Artículo 5.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2008*
+Toda persona tiene derecho a un medio ambiente adecuado para su desarrollo y bienestar integral; es obligación de las autoridades y de los habitantes protegerlo. La protección, la conservación, la restauración y la sustentabilidad de los recursos naturales serán tareas prioritarias del Estado.
 
-Toda persona tiene derecho a un medio ambiente adecuado para su desarrollo y bienestar integral; es obligación de las autoridades y de los habitantes protegerlo.
-
-La protección, la conservación, la restauración y la sustentabilidad de los recursos naturales serán tareas prioritarias del Estado.
-
-*ADICIONADO, P.O. 4 DE ABRIL DE 2014*
-
-El Estado de Querétaro tiene el deber principal de desarrollar la estructura e implementar políticas y estrategias tendientes a fortalecer y garantizar la protección y asistencia de las poblaciones, así como salvaguardar la propiedad y el medio ambiente frente a los desastres naturales o antropogénicas y en condiciones de vulnerabilidad. Por lo tanto es un Derecho Humano de todas las personas el acceso a la protección civil del Estado y los Municipios al presentarse una catástrofe, teniendo los habitantes, a su vez, el deber de participar activamente, cumpliendo con las medidas necesarias y colaborando con las autoridades en la prevención de los desastres.
+El Estado de Querétaro tiene el deber principal de desarrollar la estructura e implementar políticas y estrategias tendientes a fortalecer y garantizar la protección y asistencia de las poblaciones, así como salvaguardar la propiedad y el medio ambiente frente a los desastres naturales o antropogénicas y en condiciones de vulnerabilidad. Por lo tanto es un Derecho Humano de todas las personas el acceso a la protección civil del Estado y los Municipios al presentarse una catástrofe, teniendo los habitantes, a su vez, el deber de participar activamente, cumpliendo con las medidas necesarias y colaborando con las autoridades en la prevención de los desastres. (Adición P. O. No. 21, 4-IV-14)
 
 ###### Artículo 6.
 
-*REFORMADO, P. O. 19 DE JULIO DE 2013*
+Toda persona tiene derecho a acceder de forma libre y universal a Internet y a las tecnologías de la información y la comunicación. (Ref. P. O. No. 35, 19-VII-13)
 
-Toda persona tiene derecho a acceder de forma libre y universal a Internet y a las tecnologías de la información y la comunicación.
-
-El Estado está obligado a implementar las políticas necesarias para hacer efectivo este derecho, en los términos establecidos por la Ley.
+El Estado está obligado a implementar las políticas necesarias para hacer efectivo este derecho, en los términos establecidos por la Ley. (Ref. P. O. No. 35, 19-VII-13)
 
 ### Título Segundo · El Estado
 
@@ -194,85 +130,47 @@ El Estado está obligado a implementar las políticas necesarias para hacer efec
 
 ###### Artículo 7.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2008*
-
 La soberanía del Estado reside esencial y originariamente en el pueblo, de éste emana el Poder Público que se instituye exclusivamente para su beneficio; adopta para su régimen interior la forma de gobierno republicano, representativo, democrático y popular, teniendo como base de su organización política y administrativa el Municipio Libre.
 
-*REFORMADO, P.O. 1 DE JUNIO DE 2020*
+Los partidos políticos son entidades de interés público, cuyo fin es promover la participación ciudadana en la vida democrática del Estado. Están obligados a establecer las reglas político electorales para garantizar la paridad de género en candidaturas a diputados y fórmulas de Ayuntamientos, así como garantizar la integración de los pueblos y comunidades indígenas en donde tengan presencia poblacionalmente mayoritaria, como en la Legislatura del Estado de Querétaro, en los términos que establezca la Ley. Los partidos políticos podrán formar coaliciones electorales y postular candidatos en común con otros partidos, pero en ninguno de estos casos podrá producirse entre ellos transferencia de votos. El cómputo de votos que los partidos coaligados obtengan en cada proceso electoral, se sujetará exclusivamente a las reglas que al efecto establezcan las leyes generales en materia electoral expedidas por el Congreso de la Unión. (Ref. P. O. No. 46, 1-VI-20)
 
-Los partidos políticos son entidades de interés público, cuyo fin es promover la participación ciudadana en la vida democrática del Estado. Están obligados a establecer las reglas político electorales para garantizar la paridad de género en candidaturas a diputados y fórmulas de Ayuntamientos, así como garantizar la integración de los pueblos y comunidades indígenas en donde tengan presencia poblacionalmente mayoritaria, como en la Legislatura del Estado de Querétaro, en los términos que establezca la Ley. Los partidos políticos podrán formar coaliciones electorales y postular candidatos en común con otros partidos, pero en ninguno de estos casos podrá producirse entre ellos transferencia de votos. El cómputo de votos que los partidos coaligados obtengan en cada proceso electoral, se sujetará exclusivamente a las reglas que al efecto establezcan las leyes generales en materia electoral expedidas por el Congreso de la Unión.
+La ciudadanía podrá ejercer sus derechos políticos electorales a través de los partidos políticos o por sí misma y mediante los procesos electorales, en condiciones de igualdad. (Ref. P.
 
-*REFORMADO, P.O. 1 DE JUNIO DE 2020*
+O. No. 46, 1-VI-20)
 
-La ciudadanía podrá ejercer sus derechos políticos electorales a través de los partidos políticos o por sí misma y mediante los procesos electorales, en condiciones de igualdad.
+El voto de la ciudadanía residente en el extranjero será para la elección de la gubernatura del Estado y se sujetará a lo previsto en la normatividad aplicable. (Adición P. O. No. 46, 1-VI-20) (entrará en vigor a partir del año 2021)
 
-*ADICIONADO, P.O. 1 DE JUNIO DE 2020*
+El derecho de solicitar el registro de candidatos ante la autoridad electoral para todos los cargos de elección popular, con excepción de los cargos del Poder Judicial, corresponde a los partidos políticos, así como a los ciudadanos que de manera independiente cumplan con los requisitos, condiciones y términos que determine la legislación. (Ref. P. O. No. 35, 30-IV-26) La ley regulará las figuras de participación ciudadana.
 
-El voto de la ciudadanía residente en el extranjero será para la elección de la gubernatura del Estado y se sujetará a lo previsto en la normatividad aplicable.
-
-*REFORMADO, P.O. 30 DE ABRIL DE 2026*
-
-El derecho de solicitar el registro de candidatos ante la autoridad electoral para todos los cargos de elección popular, con excepción de los cargos del Poder Judicial, corresponde a los partidos políticos, así como a los ciudadanos que de manera independiente cumplan con los requisitos, condiciones y términos que determine la legislación.
-
-La ley regulará las figuras de participación ciudadana.
-
-*ADICIONADO, P.O. 13 DE SEPTIEMBRE DE 2024*
-
-En la renovación de la Gubernatura se deberá respetar el principio de paridad de género, para lo cual los partidos políticos deberán postular en la candidatura a una persona del género distinto a la registrada en la elección anterior.
+En la renovación de la Gubernatura se deberá respetar el principio de paridad de género, para lo cual los partidos políticos deberán postular en la candidatura a una persona del género distinto a la registrada en la elección anterior. (Adición P. O. No. 89, 13-IX-24, ver artículos transitorios)
 
 ###### Artículo 8.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 13 DE SEPTIEMBRE DE 2024*
-
-El Gobernador del Estado, los Diputados de la Legislatura y los miembros de los Ayuntamientos, serán electos mediante elección popular. Para ser electo y permanecer en los cargos de elección popular se requiere:
-
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2008*
+El Gobernador del Estado, los Diputados de la Legislatura y los miembros de los Ayuntamientos, serán electos mediante elección popular. Para ser electo y permanecer en los cargos de elección popular se requiere: (Ref. P. O. No. 89, 13-IX-24, ver artículos transitorios)
 
 I. Ser ciudadano mexicano y estar en pleno ejercicio de sus derechos políticos;
 
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2008*
-
 II. Estar inscrito en el padrón electoral;
-
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2008*
 
 III. Tener residencia efectiva en el Estado para el caso de diputados, de cuando menos tres años anteriores a la fecha de la elección. y para el caso de Gobernador del Estado de cinco años. Para el caso de miembros del Ayuntamiento, tener una residencia efectiva en el municipio mínima de 3 años;
 
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2008*
-
 IV. No ser militar en servicio activo o tener un mando en los cuerpos policíacos;
 
-*REFORMADA, P.O. 26 DE JUNIO DE 2014*
+V. No ser Presidente Municipal, ni ser titular de ninguno de los organismos a los que esta Constitución otorga autonomía, ni ser Secretario o Subsecretario de Estado, ni titular de alguno de los organismos descentralizados o desconcentrados de la Administración Pública Federal, Estatal o Municipal, a menos que se separe de sus funciones, mediante licencia o renuncia en los términos de ley, por lo menos noventa días naturales antes del día de la elección; (Ref. P. O. No. 34, 26-VI-14)
 
-V. No ser Presidente Municipal, ni ser titular de ninguno de los organismos a los que esta Constitución otorga autonomía, ni ser Secretario o Subsecretario de Estado, ni titular de alguno de los organismos descentralizados o desconcentrados de la Administración Pública Federal, Estatal o Municipal, a menos que se separe de sus funciones, mediante licencia o renuncia en los términos de ley, por lo menos noventa días naturales antes del día de la elección;
+VI. No desempeñarse como Magistrado del Órgano Jurisdiccional Especializado en Materia Electoral del Estado, como Consejero, Secretario Ejecutivo o Director Ejecutivo del Instituto Electoral del Estado de Querétaro, ni pertenecer al Servicio Profesional Electoral Nacional, salvo que, en cualquier caso, se separe del cargo tres años antes de la fecha de inicio del proceso electoral de que se trate; (Ref. P. O. No. 89, 13-IX-24, ver artículos transitorios)
 
-*REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2024*
+VII. No ser ministro de algún culto; (Ref. P. O. No. 89, 13-IX-24, ver artículos transitorios)
 
-VI. No desempeñarse como Magistrado del Órgano Jurisdiccional Especializado en Materia Electoral del Estado, como Consejero, Secretario Ejecutivo o Director Ejecutivo del Instituto Electoral del Estado de Querétaro, ni pertenecer al Servicio Profesional Electoral Nacional, salvo que, en cualquier caso, se separe del cargo tres años antes de la fecha de inicio del proceso electoral de que se trate;
+VIII. No ser declarado deudor alimentario moroso; (Adición P. O. No. 89, 13-IX-24, ver artículos transitorios)
 
-*REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2024*
+IX. No haber sido condenado como persona agresora por delitos sexuales y/o violencia familiar; y (Adición P. O. No. 89, 13-IX-24, ver artículos transitorios)
 
-VII. No ser ministro de algún culto;
-
-*ADICIONADA, P.O. 13 DE SEPTIEMBRE DE 2024*
-
-VIII. No ser declarado deudor alimentario moroso;
-
-*ADICIONADA, P.O. 13 DE SEPTIEMBRE DE 2024*
-
-IX. No haber sido condenado como persona agresora por delitos sexuales y/o violencia familiar; y
-
-*ADICIONADA, P.O. 13 DE SEPTIEMBRE DE 2024*
-
-X. No estar condenada o condenado por el delito de violencia política contra las mujeres en razón de género.
-
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2008*
+X. No estar condenada o condenado por el delito de violencia política contra las mujeres en razón de género. (Adición P. O. No. 89, 13-IX-24, ver artículos transitorios)
 
 Se pierde el derecho a ser votado para cargos de elección popular en el Estado, por residir más de tres años consecutivos fuera del mismo, salvo en los casos de estudios y de empleo fuera de Querétaro, cargo o comisión gubernamental, así como en el caso de queretanos migrantes al extranjero que se hubieren reintegrado a su domicilio, por lo menos seis meses antes del día de la elección y se acredite que su familia haya permanecido en el Estado durante su ausencia.
 
 ###### Artículo 9.
-
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2008*
 
 Los diputados bajo ninguna circunstancia podrán ser reconvenidos, ni enjuiciados por las opiniones que manifiesten en el ejercicio de sus funciones.
 
@@ -280,15 +178,11 @@ Los diputados bajo ninguna circunstancia podrán ser reconvenidos, ni enjuiciado
 
 ###### Artículo 10.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2008*
-
 El Estado de Querétaro es parte integrante de la Federación Mexicana, libre y autónomo en su administración y gobierno interiores. Su territorio tiene la extensión y límites que histórica y legalmente le corresponden.
 
 La ciudad de Santiago de Querétaro, será la capital del Estado y el Municipio de Querétaro la residencia oficial de los Poderes del Estado.
 
 ###### Artículo 11.
-
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2008*
 
 La división política y administrativa del territorio de la Entidad, comprende los siguientes municipios:
 
@@ -300,8 +194,6 @@ Los municipios tendrán la denominación, cabecera municipal, límites y extensi
 
 ###### Artículo 12.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2008*
-
 Son queretanos los nacidos y los avecindados en el territorio del Estado.
 
 #### Capítulo Cuarto · Poder Público
@@ -310,19 +202,13 @@ Son queretanos los nacidos y los avecindados en el territorio del Estado.
 
 ###### Artículo 13.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2008*
-
 El Poder Público del Estado se divide para su ejercicio en las funciones: Legislativa, Ejecutiva y Judicial.
 
 No podrá ejercerse más de una de estas funciones por una persona o grupo de personas, ni depositarse la legislativa o la Judicial en un solo individuo.
 
-*REFORMADO, P.O. 18 DE OCTUBRE DE 2019*
-
-Los Poderes reconocidos por esta Constitución, en su conjunto, conforman al Gobierno del Estado, el Poder Legislativo se regirá bajo los principios de Parlamento Abierto en los términos de la legislación respectiva vigente.
+Los Poderes reconocidos por esta Constitución, en su conjunto, conforman al Gobierno del Estado, el Poder Legislativo se regirá bajo los principios de Parlamento Abierto en los términos de la legislación respectiva vigente. (Ref. P. O. No. 76, 18-X-19)
 
 ###### Artículo 14.
-
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2008*
 
 La Hacienda Pública del Estado y las de los Municipios, estará constituida por los bienes muebles e inmuebles comprendidos en su patrimonio y por los ingresos que establezcan en su favor las leyes.
 
@@ -330,73 +216,51 @@ Toda contribución se destinará al gasto público y estará prevista en la Ley 
 
 Al inicio de cada año y en tanto no se aprueben y entren en vigor las leyes de Ingresos o Presupuestos de Egresos que correspondan, se aplicarán de manera provisional para dicho ejercicio fiscal, las leyes de ingresos y presupuestos de egresos en iguales términos al ejercicio fiscal anterior.
 
-*REFORMADO, P.O. 1 DE FEBRERO DE 2013*
+Las entidades públicas no podrán contraer directa o indirectamente obligaciones o deuda pública con gobiernos de otras naciones, con sociedades o particulares extranjeros o cuando deban pagarse en moneda extranjera o fuera del territorio nacional. (Ref. P. O. No. 7, 1-II-13)
 
-Las entidades públicas no podrán contraer directa o indirectamente obligaciones o deuda pública con gobiernos de otras naciones, con sociedades o particulares extranjeros o cuando deban pagarse en moneda extranjera o fuera del territorio nacional.
+El gobierno del estado y los municipios no podrán contraer deuda pública sino cuando se destine a inversiones públicas productivas, incluyendo operaciones de refinanciamiento y reestructura, y excluyendo cualesquier destino a gasto corriente, inclusive los que contraigan organismos descentralizados estatales o municipales, entidades y empresas de participación estatal o municipal mayoritarias y fideicomisos públicos paraestatales o paramunicipales, conforme a las bases que establezca la ley, por los conceptos y hasta por los montos que las mismas fijen anualmente en los respectivos presupuestos y cuando se satisfagan las siguientes condiciones: (Adición P. O. No. 7, 1-II-13)
 
-*ADICIONADO, P.O. 1 DE FEBRERO DE 2013*
+a) Que salvo el caso de emergencias legalmente declaradas, los recursos se destinen a inversión física de beneficio para la comunidad, cuya vida útil sea igual o mayor al plazo de la deuda y no exceda de doce años. (Adición P. O. No. 7, 1-II-13)
 
-El gobierno del estado y los municipios no podrán contraer deuda pública sino cuando se destine a inversiones públicas productivas, incluyendo operaciones de refinanciamiento y reestructura, y excluyendo cualesquier destino a gasto corriente, inclusive los que contraigan organismos descentralizados estatales o municipales, entidades y empresas de participación estatal o municipal mayoritarias y fideicomisos públicos paraestatales o paramunicipales, conforme a las bases que establezca la ley, por los conceptos y hasta por los montos que las mismas fijen anualmente en los respectivos presupuestos y cuando se satisfagan las siguientes condiciones:
+b) Que haya sido previamente autorizada por la legislatura en cuanto a su monto y destino específicos, por el voto afirmativo de dos tercios de sus miembros. (Adición P. O. No. 7, 1-II-13)
 
-a) Que salvo el caso de emergencias legalmente declaradas, los recursos se destinen a inversión física de beneficio para la comunidad, cuya vida útil sea igual o mayor al plazo de la deuda y no exceda de doce años.
+c) Que, conforme a las proyecciones que realicen peritos calificados, el servicio del conjunto de deudas ciertas y contingentes contraídas, no exceda en ningún ejercicio de una cuarta parte de los recursos que el Estado o Municipio tendría disponibles para inversión en ausencia de endeudamiento. (Adición P. O. No. 7, 1-
 
-b) Que haya sido previamente autorizada por la legislatura en cuanto a su monto y destino específicos, por el voto afirmativo de dos tercios de sus miembros.
+II-13)
 
-c) Que, conforme a las proyecciones que realicen peritos calificados, el servicio del conjunto de deudas ciertas y contingentes contraídas, no exceda en ningún ejercicio de una cuarta parte de los recursos que el Estado o Municipio tendría disponibles para inversión en ausencia de endeudamiento.
+d) Que en el caso de deuda contratada para hacer frente a una emergencia legalmente declarada, se dedique a pagarla cuando menos una cantidad igual a la que se destine a inversión en los siguientes ejercicios hasta su liquidación. (Adición P. O. No. 7, 1-II-13)
 
-d) Que en el caso de deuda contratada para hacer frente a una emergencia legalmente declarada, se dedique a pagarla cuando menos una cantidad igual a la que se destine a inversión en los siguientes ejercicios hasta su liquidación.
+El Poder Ejecutivo y los Municipios deberán informar de su ejercicio al rendir la cuenta pública y serán responsables del cumplimiento de estas normas. (Adición P. O. No. 7, 1-II-13)
 
-*ADICIONADO, P.O. 1 DE FEBRERO DE 2013*
+Por deuda pública se entiende toda operación constitutiva de un pasivo, directo, indirecto o contingente, de corto, mediano o largo plazo, que contraigan los estados y los municipios, inclusive los organismos descentralizados estatales o municipales, empresas de participación estatal o municipal mayoritarias y los fideicomisos públicos paraestatales o paramunicipales, derivada de un financiamiento, crédito, empréstito o préstamo, independientemente de la forma mediante la que se les instrumente, excluyendo las obligaciones de pago multianuales que se deriven de contratos de obra pública, prestación de servicios, arrendamientos o adquisiciones. (Adición P. O. No. 7, 1-II-13)
 
-El Poder Ejecutivo y los Municipios deberán informar de su ejercicio al rendir la cuenta pública y serán responsables del cumplimiento de estas normas.
+El estado y los municipios, inclusive los organismos descentralizados estatales o municipales, las empresas de participación estatal o municipal mayoritarias y los fideicomisos públicos paraestatales o paramunicipales, requieren de la aprobación de las dos terceras partes de los integrantes de la Legislatura para afectar, como fuente de pago o garantía, cualesquiera de sus ingresos y derechos, presentes o futuros, en el entendido de que no podrán enajenar, gravar o afectar dichos ingresos o derechos en operaciones financieras sin que medie una operación constitutiva de deuda pública. (Adición P. O. No. 7, 1-II-13)
 
-*ADICIONADO, P.O. 1 DE FEBRERO DE 2013*
+El Gobierno del Estado no podrá contraer e inscribir deuda durante el último año de su gestión, salvo casos de emergencia, en cuyo caso deberá ser aprobada por la Legislatura en los términos del párrafo anterior. En el caso de los municipios la regla dispuesta en el párrafo anterior aplicará durante los últimos seis meses de su gestión, con la aprobación de las dos terceras partes del Ayuntamiento respectivo. (Adición P. O. No. 7, 1-II-13)
 
-Por deuda pública se entiende toda operación constitutiva de un pasivo, directo, indirecto o contingente, de corto, mediano o largo plazo, que contraigan los estados y los municipios, inclusive los organismos descentralizados estatales o municipales, empresas de participación estatal o municipal mayoritarias y los fideicomisos públicos paraestatales o paramunicipales, derivada de un financiamiento, crédito, empréstito o préstamo, independientemente de la forma mediante la que se les instrumente, excluyendo las obligaciones de pago multianuales que se deriven de contratos de obra pública, prestación de servicios, arrendamientos o adquisiciones.
+Al menos el treinta por ciento de la contratación de deuda pública debe respaldarse con contribuciones propias del estado o municipios. (Adición P. O. No. 7, 1-II-13)
 
-*ADICIONADO, P.O. 1 DE FEBRERO DE 2013*
+El estado constituirá un registro público con criterios homologados y comunes de acuerdo con los estándares internacionales vigentes, en el que se registrarán todas las operaciones de deuda pública que contraigan el estado y los municipios, inclusive la que contraten los organismos descentralizados estatales o municipales, las empresas de participación estatal o municipal mayoritarias y los fideicomisos públicos paraestatales o paramunicipales; el destino de los recursos provenientes de dichas operaciones; así como la transmisión, gravamen o afectación de sus ingresos y derechos que sirvan como fuente de pago o garantía. (Adición P. O. No. 7, 1-II-13)
 
-El estado y los municipios, inclusive los organismos descentralizados estatales o municipales, las empresas de participación estatal o municipal mayoritarias y los fideicomisos públicos paraestatales o paramunicipales, requieren de la aprobación de las dos terceras partes de los integrantes de la Legislatura para afectar, como fuente de pago o garantía, cualesquiera de sus ingresos y derechos, presentes o futuros, en el entendido de que no podrán enajenar, gravar o afectar dichos ingresos o derechos en operaciones financieras sin que medie una operación constitutiva de deuda pública.
+La responsabilidad del Estado por los daños que, con motivo de su actividad administrativa, error judicial, funcionamiento irregular o por la ilegal privación de su libertad, se causen en los bienes o derechos de los particulares, será objetiva y directa. Los particulares tendrán derecho a una indemnización conforme a las bases, límites y procedimientos que establezcan las leyes. (Ref.
 
-*ADICIONADO, P.O. 1 DE FEBRERO DE 2013*
-
-El Gobierno del Estado no podrá contraer e inscribir deuda durante el último año de su gestión, salvo casos de emergencia, en cuyo caso deberá ser aprobada por la Legislatura en los términos del párrafo anterior. En el caso de los municipios la regla dispuesta en el párrafo anterior aplicará durante los últimos seis meses de su gestión, con la aprobación de las dos terceras partes del Ayuntamiento respectivo.
-
-*ADICIONADO, P.O. 1 DE FEBRERO DE 2013*
-
-Al menos el treinta por ciento de la contratación de deuda pública debe respaldarse con contribuciones propias del estado o municipios.
-
-*ADICIONADO, P.O. 1 DE FEBRERO DE 2013*
-
-El estado constituirá un registro público con criterios homologados y comunes de acuerdo con los estándares internacionales vigentes, en el que se registrarán todas las operaciones de deuda pública que contraigan el estado y los municipios, inclusive la que contraten los organismos descentralizados estatales o municipales, las empresas de participación estatal o municipal mayoritarias y los fideicomisos públicos paraestatales o paramunicipales; el destino de los recursos provenientes de dichas operaciones; así como la transmisión, gravamen o afectación de sus ingresos y derechos que sirvan como fuente de pago o garantía.
-
-La responsabilidad del Estado por los daños que, con motivo de su actividad administrativa, error judicial, funcionamiento irregular o por la ilegal privación de su libertad, se causen en los bienes o derechos de los particulares, será objetiva y directa. Los particulares tendrán derecho a una indemnización conforme a las bases, límites y procedimientos que establezcan las leyes.
+P. O. No. 7, 1-II-13)
 
 ###### Artículo 15.
 
-*REFORMADO, P.O. 26 DE JUNIO DE 2014*
-
-Cuando se declaren desaparecidos los Poderes, será Gobernador provisional, por ministerio de ley, el último Presidente de la Legislatura anterior a la desaparecida, a falta de éste, en orden regresivo y de prelación, los Presidentes anteriores. El Instituto Electoral del Estado de Querétaro emitirá convocatoria a elecciones para Gobernador del Estado y diputados a la Legislatura, en un plazo no mayor a quince días naturales; de no ocurrir así, la convocatoria será expedida por el Gobernador provisional en un plazo igual, tomando las provisiones necesarias para realizarlas.
+Cuando se declaren desaparecidos los Poderes, será Gobernador provisional, por ministerio de ley, el último Presidente de la Legislatura anterior a la desaparecida, a falta de éste, en orden regresivo y de prelación, los Presidentes anteriores. El Instituto Electoral del Estado de Querétaro emitirá convocatoria a elecciones para Gobernador del Estado y diputados a la Legislatura, en un plazo no mayor a quince días naturales; de no ocurrir así, la convocatoria será expedida por el Gobernador provisional en un plazo igual, tomando las provisiones necesarias para realizarlas. (Ref. P. O. No. 34, 26-VI-14)
 
 ##### Sección Segunda · Poder Legislativo
 
 ###### Artículo 16.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE JUNIO DE 2014*
-
-El Poder Legislativo se deposita en una asamblea que se nombrará Legislatura del Estado, integrada por representantes populares denominados diputados, los que serán electos cada tres años y podrán ser electos consecutivamente hasta por cuatro periodos, en los términos de la ley de la materia. Habrá quince según el principio de mayoría relativa y diez según el principio de representación proporcional. Por cada diputado propietario se elegirá un suplente.
-
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2008*
+El Poder Legislativo se deposita en una asamblea que se nombrará Legislatura del Estado, integrada por representantes populares denominados diputados, los que serán electos cada tres años y podrán ser electos consecutivamente hasta por cuatro periodos, en los términos de la ley de la materia. Habrá quince según el principio de mayoría relativa y diez según el principio de representación proporcional. Por cada diputado propietario se elegirá un suplente. (Ref. P. O. No. 34, 26-VI-14)
 
 Los diputados tienen la misma categoría e iguales derechos y obligaciones.
-
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2008*
 
 La Legislatura del Estado se instalará el 26 de septiembre del año que corresponda, con la concurrencia de los diputados electos que se presenten; el funcionamiento y demás disposiciones necesarias para el ejercicio de la función legislativa se establecerán en la ley.
 
 ###### Artículo 17.
-
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2008*
 
 Son facultades de la Legislatura:
 
@@ -406,29 +270,17 @@ II. Aprobar las leyes en todas las materias, con excepción de las expresamente 
 
 III. Elegir, con el voto de las dos terceras partes de sus integrantes, al ciudadano que deba asumir el cargo de Gobernador con el carácter de provisional, interino o sustituto, en los casos y términos que esta Constitución prescribe;
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE ABRIL DE 2026*
+IV. Elegir, con el voto de cuando menos las dos terceras partes de los integrantes de la Legislatura, al Presidente de la Defensoría de los Derechos Humanos de Querétaro, a los Comisionados de la Comisión de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Querétaro, al Auditor Superior del Estado, al Fiscal General del Estado, a los integrantes del Órgano de Administración del Poder Judicial que le competen, así como a los integrantes del Comité de Evaluación para la elección del Poder Judicial que le correspondan, así como a los demás servidores públicos que determine la Ley; debiendo mantener un equilibrio entre mujeres y hombres cuando se trate de órganos colegiados. (Ref. P. O. No. 35, 30-IV-26)
 
-IV. Elegir, con el voto de cuando menos las dos terceras partes de los integrantes de la Legislatura, al Presidente de la Defensoría de los Derechos Humanos de Querétaro, a los Comisionados de la Comisión de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Querétaro, al Auditor Superior del Estado, al Fiscal General del Estado, a los integrantes del Órgano de Administración del Poder Judicial que le competen, así como a los integrantes del Comité de Evaluación para la elección del Poder Judicial que le correspondan, así como a los demás servidores públicos que determine la Ley; debiendo mantener un equilibrio entre mujeres y hombres cuando se trate de órganos colegiados.
+Ratificar por las dos terceras partes de sus miembros presentes de la Legislatura del Estado, el nombramiento que el Gobernador del Estado de Querétaro, haga del Secretario responsable del control interno del Poder Ejecutivo del Estado. (Ref. P. O. No. 71, 21-XII-16)
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
+Asimismo, la Legislatura del Estado designará por las dos terceras partes de sus miembros presentes, a los titulares de los órganos internos de control de los organismos que esta Constitución les reconoce autonomía; (Ref. P. O. No. 71, 21-XII- 16)
 
-Ratificar por las dos terceras partes de sus miembros presentes de la Legislatura del Estado, el nombramiento que el Gobernador del Estado de Querétaro, haga del Secretario responsable del control interno del Poder Ejecutivo del Estado.
+No podrán elegirse o ratificarse por la Legislatura del Estado, personas que sean declaradas deudoras alimentarias morosas. (Adición P. O. No. 89, 13-IX-24, ver artículos transitorios)
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
+V. Conceder licencia a los diputados, al gobernador, y a los demás funcionarios cuya designación competa a la propia Legislatura; (Ref. P. O. No. 35, 30-IV-26)
 
-Asimismo, la Legislatura del Estado designará por las dos terceras partes de sus miembros presentes, a los titulares de los órganos internos de control de los organismos que esta Constitución les reconoce autonomía;
-
-*ADICIONADO, P.O. 13 DE SEPTIEMBRE DE 2024*
-
-No podrán elegirse o ratificarse por la Legislatura del Estado, personas que sean declaradas deudoras alimentarias morosas.
-
-*REFORMADA, P.O. 30 DE ABRIL DE 2026*
-
-V. Conceder licencia a los diputados, al gobernador, y a los demás funcionarios cuya designación competa a la propia Legislatura;
-
-*REFORMADA, P.O. 16 DE DICIEMBRE DE 2016*
-
-VI. Resolver si ha lugar o no, proceder en juicio político, en contra de los servidores públicos;
+VI. Resolver si ha lugar o no, proceder en juicio político, en contra de los servidores públicos; (Ref. P. O. No. 69, 16-XII-16)
 
 VII. Por acuerdo de las dos terceras partes de sus integrantes, suspender o declarar la desaparición de algún Ayuntamiento y revocar el mandato de alguno de sus miembros, suspenderlos o inhabilitarlos por alguna de las causas que la ley señale;
 
@@ -436,9 +288,7 @@ VIII. Por acuerdo de las dos terceras partes de sus integrantes, crear nuevos Mu
 
 IX. Decretar la traslación provisional de los Poderes de la entidad fuera del Municipio de su residencia;
 
-*REFORMADA, P.O. 4 DE ABRIL DE 2014*
-
-X. Aprobar anualmente la Ley de Ingresos y el Presupuesto de Egresos del Estado, las Leyes de Ingresos de los Municipios, así como revisar y fiscalizar sus cuentas públicas. Para este efecto la Entidad Superior de Fiscalización del Estado de Querétaro, actuara como órgano técnico de asesoría;
+X. Aprobar anualmente la Ley de Ingresos y el Presupuesto de Egresos del Estado, las Leyes de Ingresos de los Municipios, así como revisar y fiscalizar sus cuentas públicas. Para este efecto la Entidad Superior de Fiscalización del Estado de Querétaro, actuara como órgano técnico de asesoría; (Ref. P. O. No. 21, 4-IV-14)
 
 XI. Autorizar al titular del Poder Ejecutivo para que contrate empréstitos y otorgue avales para garantizar obligaciones legalmente contraídas;
 
@@ -454,19 +304,13 @@ XVI. Citar a comparecer a los servidores públicos o funcionarios de las depende
 
 XVII. Por acuerdo de las dos terceras partes de sus miembros, ratificar los arreglos o convenios de límites territoriales concertados entre los ayuntamientos o los que el titular del Ejecutivo celebre con los de otros Estados, y en su caso, someterlos a la ratificación en los términos de lo dispuesto por la Constitución Política de los Estados Unidos Mexicanos;
 
-*REFORMADA, P.O. 30 DE ABRIL DE 2026*
+XVIII. Rendir, en el mes de agosto, el informe anual de actividades del Poder Legislativo; (Ref. P. O. No. 35, 30-IV-26)
 
-XVIII. Rendir, en el mes de agosto, el informe anual de actividades del Poder Legislativo;
-
-*ADICIONADA, P.O. 30 DE ABRIL DE 2026*
-
-XIX. Tomar protesta a las Magistradas y Magistrados del Poder Judicial, incluyendo a las y los del Tribunal de Disciplina Judicial electos popularmente, y recibir las renuncias que éstos presenten al cargo; y
+XIX. Tomar protesta a las Magistradas y Magistrados del Poder Judicial, incluyendo a las y los del Tribunal de Disciplina Judicial electos popularmente, y recibir las renuncias que éstos presenten al cargo; y (Adición. P. O. No. 35, 30-IV-26)
 
 XX. Todas las demás que la Constitución Política de los Estados Unidos Mexicanos, esta Constitución y las leyes le otorguen.
 
 ###### Artículo 18.
-
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2008*
 
 La iniciativa de leyes o decretos corresponde:
 
@@ -485,8 +329,6 @@ VI. A los ciudadanos en los términos previstos en la Ley.
 Las iniciativas de Ley de Ingresos y de Presupuesto de Egresos del Estado sólo podrán ser presentadas por el Gobernador del Estado.
 
 ###### Artículo 19.
-
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2008*
 
 La Legislatura del Estado, para la interpretación, creación, reforma, derogación o abrogación de leyes y decretos, deberá observar la ley y reglamentos correspondientes, los cuales se sujetarán a lo siguiente:
 
@@ -520,21 +362,13 @@ IX. Si la ley, decreto o acuerdo no señala el día en el que deba comenzar a ob
 
 ###### Artículo 20.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 14 DE JULIO DE 2021*
+El Poder Ejecutivo se deposita en un ciudadano que se denominará Gobernador del Estado quien será el representante legal de esta Entidad Federativa y entrará a ejercer su cargo el día primero de octubre del año de su elección y su ejercicio durará seis años, su mandato podrá ser revocado de acuerdo a la presente Constitución y demás disposiciones legales vigentes. (Ref. P. O. No. 57, 14-VII-21)
 
-El Poder Ejecutivo se deposita en un ciudadano que se denominará Gobernador del Estado quien será el representante legal de esta Entidad Federativa y entrará a ejercer su cargo el día primero de octubre del año de su elección y su ejercicio durará seis años, su mandato podrá ser revocado de acuerdo a la presente Constitución y demás disposiciones legales vigentes.
-
-*REFORMADO, P.O. 26 DE JUNIO DE 2014*
-
-La declaración del Gobernador electo se hará por el Instituto Electoral del Estado de Querétaro o por la autoridad jurisdiccional competente y por decreto de la Legislatura, para el caso de Gobernador interino o sustituto.
-
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2008*
+La declaración del Gobernador electo se hará por el Instituto Electoral del Estado de Querétaro o por la autoridad jurisdiccional competente y por decreto de la Legislatura, para el caso de Gobernador interino o sustituto. (Ref. P. O. No. 34, 26-VI-14)
 
 El Gobernador del Estado se auxiliará de las Dependencias y Entidades que señale la ley. Nombrará un Secretario de Gobierno que será además responsable de las relaciones con el Poder Legislativo, para lo cual podrá estar presente en las sesiones de la Legislatura del Estado; asistirá a éstas, comparecerá cuando sea requerido y rendirá los informes que la propia Legislatura le solicite.
 
 ###### Artículo 21.
-
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2008*
 
 En las ausencias o faltas del Gobernador del Estado, se observarán las siguientes reglas:
 
@@ -552,181 +386,131 @@ VI. Si al iniciar el período constitucional no se presentara el Gobernador elec
 
 ###### Artículo 22.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE ENERO DE 2010*
-
-Son facultades y obligaciones del gobernador del Estado las siguientes:
-
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2008*
+Son facultades y obligaciones del gobernador del Estado las siguientes: (Ref. P. O. No. 7, 30-I-10)
 
 I. Promulgar, publicar y ejecutar las leyes;
 
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2008*
-
 II. Reglamentar las leyes, proveyendo en la esfera administrativa a su exacta observancia, con excepción de las leyes orgánicas de los Poderes y de los órganos autónomos;
 
-*REFORMADA, P.O. 13 DE MAYO DE 2016*
+III. Preservar las libertades, el orden y la paz públicos, así como la tranquilidad y la seguridad social en el Estado, asumiendo el mando en aquellos casos que éste juzgue como de fuerza mayor o alteración grave del orden público; (Ref. P. O. No. 27, 13-V-16)
 
-III. Preservar las libertades, el orden y la paz públicos, así como la tranquilidad y la seguridad social en el Estado, asumiendo el mando en aquellos casos que éste juzgue como de fuerza mayor o alteración grave del orden público;
+IV. Nombrar y remover libremente a los servidores públicos del Poder Ejecutivo, cuyo nombramiento o remoción no estén determinados en esta Constitución o en las Leyes; procurando mantener un equilibrio entre mujeres y hombres cuando se trate de órganos colegiados; (Ref. P. O. No. 50, 31-VIII-12)
 
-*REFORMADA, P.O. 31 DE AGOSTO DE 2012*
-
-IV. Nombrar y remover libremente a los servidores públicos del Poder Ejecutivo, cuyo nombramiento o remoción no estén determinados en esta Constitución o en las Leyes; procurando mantener un equilibrio entre mujeres y hombres cuando se trate de órganos colegiados;
-
-*ADICIONADO, P.O. 13 DE SEPTIEMBRE DE 2024*
-
-El nombramiento de los titulares de las dependencias del Poder Ejecutivo del Estado de Querétaro, deberá realizarse observando el principio de paridad de género.
-
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2008*
+El nombramiento de los titulares de las dependencias del Poder Ejecutivo del Estado de Querétaro, deberá realizarse observando el principio de paridad de género. (Adición P. O. No. 89, 13-IX-24, ver artículos transitorios)
 
 V. Hacer cumplir los fallos y resoluciones de la autoridad judicial; conceder a las autoridades judiciales de la entidad los apoyos necesarios para el desempeño de sus funciones;
 
-VI. (DEROGADA, P.O. 13 DE ABRIL DE 2021)
-
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2008*
+VI. Derogada; (P. O. No. 30, 13-IV-21)
 
 VII. Contratar empréstitos y garantizar las obligaciones que de ellos se deriven en los términos de la ley respectiva y, en su caso, con la autorización previa de la Legislatura;
 
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2008*
-
 VIII. Expedir decretos y acuerdos de carácter administrativo para la eficaz prestación de los servicios públicos y otorgar concesiones a los particulares para este mismo efecto;
-
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2008*
 
 IX. Celebrar convenios con la Federación, con otros Estados, con los Municipios y con particulares para el mejor cumplimiento de sus atribuciones y cuando el desarrollo económico y social lo haga necesario;
 
-*REFORMADA, P. O. 14 DE JULIO DE 2021*
-
-X. Rendir ante la Legislatura durante el mes de septiembre de cada año, por escrito, un informe del estado general que guarda la administración pública en los términos que establezca la Ley, salvo el último año de ejercicio constitucional, en el cual el informe a que se refiere el presente artículo se rendirá en el mes de agosto;
-
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2008*
+X. Rendir ante la Legislatura durante el mes de septiembre de cada año, por escrito, un informe del estado general que guarda la administración pública en los términos que establezca la Ley, salvo el último año de ejercicio constitucional, en el cual el informe a que se refiere el presente artículo se rendirá en el mes de agosto; (Ref. P. O. No. 57, 14-VII-21)
 
 XI. Promover el desarrollo equilibrado y armónico del Estado en materia económica, social y cultural;
 
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2008*
-
 XII. Planear, participar, conducir, coordinar y orientar el desarrollo integral y sustentable de la Entidad, fomentando el crecimiento económico, el empleo y velando por una justa distribución del ingreso y la riqueza, que permita el pleno ejercicio de la libertad y la dignidad de individuos y grupos sociales;
 
-*REFORMADA, P.O. 30 DE ABRIL DE 2026*
+XIII. Designar a los fedatarios públicos en los términos de la ley de la materia; Ref. P. O. No. 35, 30-IV-26)
 
-XIII. Designar a los fedatarios públicos en los términos de la ley de la materia;
-
-*ADICIONADA, P.O. 30 DE ABRIL DE 2026*
-
-XIV. Designar al integrante del Órgano de Administración del Poder Judicial que le compete; así como a los integrantes del Comité de Evaluación para la elección del Poder Judicial que le corresponda; y
-
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2008*
+XIV. Designar al integrante del Órgano de Administración del Poder Judicial que le compete; así como a los integrantes del Comité de Evaluación para la elección del Poder Judicial que le corresponda; y (Adición P. O. No. 35, 30-IV-26)
 
 XV. Las que le otorga la Constitución Política de los Estados Unidos Mexicanos, esta Constitución y las leyes y ordenamientos que de ambas se deriven.
 
 ###### Artículo 23.
 
-*REFORMADO, P.O. 13 DE MAYO DE 2016*
+Los reglamentos, decretos, acuerdos y disposiciones de carácter general que expida el Gobernador, requerirán para su validez la firma del Secretario de Gobierno. (Ref. P.
 
-Los reglamentos, decretos, acuerdos y disposiciones de carácter general que expida el Gobernador, requerirán para su validez la firma del Secretario de Gobierno.
+O. No. 27, 13-V-16)
 
 ###### Artículo 24.
 
-*REFORMADO, P.O. 13 DE MAYO DE 2016*
-
-El Poder Ejecutivo del Estado en la esfera administrativa de su competencia, proveerá lo necesario para que la defensoría pública en materia penal, cuente con plena independencia técnica y de gestión, bajo los principios de objetividad, eficiencia, profesionalismo, legalidad, lealtad y gratuidad.
+El Poder Ejecutivo del Estado en la esfera administrativa de su competencia, proveerá lo necesario para que la defensoría pública en materia penal, cuente con plena independencia técnica y de gestión, bajo los principios de objetividad, eficiencia, profesionalismo, legalidad, lealtad y gratuidad. (Ref. P. O. No. 27, 13-V-16)
 
 ###### Artículo 24 bis.
 
-*ADICIONADO, P.O. 13 DE ABRIL DE 2021*
+El Poder Ejecutivo contará con un Centro de Conciliación Laboral del Estado de Querétaro, que será el organismo público descentralizado que tiene por objeto ofrecer el servicio público de conciliación para la solución de los conflictos laborales entre trabajadores y empleadores, individuales o colectivos, en asuntos del orden local. (Adición P. O. No. 30, 13-IV-21) El Centro de Conciliación Laboral del Estado de Querétaro tendrá personalidad jurídica y patrimonio propios y contará con plena autonomía técnica, operativa, presupuestaria, de decisión y de gestión. Se regirá por los principios de certeza, independencia, legalidad, imparcialidad, confiabilidad, eficacia, objetividad, profesionalismo, transparencia y publicidad. Su integración y funcionamiento se determinará en las disposiciones legales aplicables. (Adición P. O. No. 30, 13-
 
-El Poder Ejecutivo contará con un Centro de Conciliación Laboral del Estado de Querétaro, que será el organismo público descentralizado que tiene por objeto ofrecer el servicio público de conciliación para la solución de los conflictos laborales entre trabajadores y empleadores, individuales o colectivos, en asuntos del orden local.
+IV-21)
 
-El Centro de Conciliación Laboral del Estado de Querétaro tendrá personalidad jurídica y patrimonio propios y contará con plena autonomía técnica, operativa, presupuestaria, de decisión y de gestión. Se regirá por los principios de certeza, independencia, legalidad, imparcialidad, confiabilidad, eficacia, objetividad, profesionalismo, transparencia y publicidad. Su integración y funcionamiento se determinará en las disposiciones legales aplicables.
-
-Los trabajadores y patrones deberán asistir al Centro de Conciliación Laboral del Estado de Querétaro previamente a acudir a los juzgados o tribunales laborales.
+Los trabajadores y patrones deberán asistir al Centro de Conciliación Laboral del Estado de Querétaro previamente a acudir a los juzgados o tribunales laborales. (Adición P. O. No. 30, 13-IV- 21)
 
 ##### Sección Cuarta · Poder Judicial
 
 ###### Artículo 25.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE ABRIL DE 2026*
-
-Se deposita el ejercicio de la función judicial en el Poder Judicial integrado por un Tribunal Superior de Justicia, el Tribunal Laboral y los juzgados, quienes se auxiliarán de los órganos que establezca su Ley Orgánica.
-
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2008*
+Se deposita el ejercicio de la función judicial en el Poder Judicial integrado por un Tribunal Superior de Justicia, el Tribunal Laboral y los juzgados, quienes se auxiliarán de los órganos que establezca su Ley Orgánica. (Ref. P. O. No. 35, 30-IV-26)
 
 La administración de justicia en el Estado será expedita, aplicando los principios y normas conducentes en los plazos y términos que fijen las leyes, emitiendo sus resoluciones de manera pronta, completa, imparcial y gratuita. Deberá garantizarse la absoluta independencia de los órganos encargados de la función jurisdiccional para la conducción de los procesos a su cargo, así como para el dictado de las resoluciones respectivas y la plena ejecución de sus resoluciones.
-
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2008*
 
 El Estado instituirá un sistema integral de justicia aplicable a quienes, teniendo entre doce años cumplidos y menos de dieciocho años de edad, se les atribuya la realización de una conducta tipificada como delito por las leyes penales. Los menores de doce años de edad, sólo serán sujetos a rehabilitación y asistencia social.
 
 ###### Artículo 26.
 
-*REFORMADO, P.O. 13 DE ABRIL DE 2021*
+Compete al Poder Judicial la facultad de resolver controversias puestas a su consideración, conforme a las leyes y procedimientos judiciales vigentes en el Estado, en asuntos del fuero común, en materia civil, familiar, penal, laboral, justicia de menores y materias federales cuando así lo faculten las leyes. (Ref. P. O. No. 30, 13-IV-21)
 
-Compete al Poder Judicial la facultad de resolver controversias puestas a su consideración, conforme a las leyes y procedimientos judiciales vigentes en el Estado, en asuntos del fuero común, en materia civil, familiar, penal, laboral, justicia de menores y materias federales cuando así lo faculten las leyes.
+Sus sentencias y resoluciones deberán observar los principios de legalidad, imparcialidad, transparencia, autonomía e independencia. (Ref. P. O. No. 30, 13-IV-21)
 
-Sus sentencias y resoluciones deberán observar los principios de legalidad, imparcialidad, transparencia, autonomía e independencia.
-
-*REFORMADO, P.O. 30 DE ABRIL DE 2026*
-
-La resolución de las controversias o de los conflictos entre trabajadores y patrones estará a cargo del Poder Judicial, a través del Tribunal Laboral, cuyos integrantes deberán contar con capacidad y experiencia en materia laboral.
+La resolución de las controversias o de los conflictos entre trabajadores y patrones estará a cargo del Poder Judicial, a través del Tribunal Laboral, cuyos integrantes deberán contar con capacidad y experiencia en materia laboral. (Ref. P. O. No. 35, 30-IV-26)
 
 ###### Artículo 27.
 
-*REFORMADO, P.O. 30 DE ABRIL DE 2026*
+El Tribunal Superior de Justicia se compondrá de trece Magistradas y Magistrados, en términos de esta Constitución y la Ley. (Ref. P. O. No. 35, 30-IV-26)
 
-El Tribunal Superior de Justicia se compondrá de trece Magistradas y Magistrados, en términos de esta Constitución y la Ley.
+Las y los Magistrados del Tribunal Superior de Justicia, las y los Jueces, serán electos por voto directo y secreto de la ciudadanía, durarán en el ejercicio de su encargo nueve años y podrán ser reelectos. Si fueren reelectos, sólo podrán ser privados de sus puestos en los términos que determinen esta Constitución y las disposiciones aplicables en materia de responsabilidades administrativas. (Ref. P. O. No. 35, 30-IV-26)
 
-Las y los Magistrados del Tribunal Superior de Justicia, las y los Jueces, serán electos por voto directo y secreto de la ciudadanía, durarán en el ejercicio de su encargo nueve años y podrán ser reelectos. Si fueren reelectos, sólo podrán ser privados de sus puestos en los términos que determinen esta Constitución y las disposiciones aplicables en materia de responsabilidades administrativas.
+Las y los Magistrados del Tribunal Superior de Justicia podrán ser reelectos por una sola ocasión. (Ref. P. O. No. 35, 30-IV-26)
 
-Las y los Magistrados del Tribunal Superior de Justicia podrán ser reelectos por una sola ocasión.
+En caso de ausencia definitiva de una Magistrada o Magistrado, Jueza o Juez, ocupara la vacante la persona del mismo género que haya obtenido el mayor número de votos en la elección respectiva. En caso de declinación o imposibilidad de ésta, se estará a lo dispuesto por la Ley. (Ref. P. O. No. 35, 30-IV-26)
 
-En caso de ausencia definitiva de una Magistrada o Magistrado, Jueza o Juez, ocupara la vacante la persona del mismo género que haya obtenido el mayor número de votos en la elección respectiva. En caso de declinación o imposibilidad de ésta, se estará a lo dispuesto por la Ley.
-
-El Tribunal Superior de Justicia tendrá un Presidente, que será el representante legal del Poder Judicial.
+El Tribunal Superior de Justicia tendrá un Presidente, que será el representante legal del Poder Judicial. (Ref. P. O. No. 35, 30-IV-26)
 
 ###### Artículo 28.
 
-*REFORMADO, P.O. 30 DE ABRIL DE 2026*
+Para efectos de las elecciones del Poder Judicial se observará lo siguiente: (Ref. P. O. No. 35, 30-IV-26)
 
-Para efectos de las elecciones del Poder Judicial se observará lo siguiente:
+A. Para ser Magistrada, Magistrado, Jueza o Juez del Poder Judicial del Estado de Querétaro, y permanecer en el cargo, se requiere: (Ref. P. O. No. 35, 30-IV-26)
 
-A. Para ser Magistrada, Magistrado, Jueza o Juez del Poder Judicial del Estado de Querétaro, y permanecer en el cargo, se requiere:
+I. Cumplir con los requisitos fijados en las fracciones I a IV del artículo 97 de la Constitución Política de los Estados Unidos Mexicanos, así como los que se establezcan, en esta Constitución y en la Ley Orgánica del Poder Judicial del Estado de Querétaro; (Ref. P. O. No. 35, 30-IV-26)
 
-I. Cumplir con los requisitos fijados en las fracciones I a IV del artículo 97 de la Constitución Política de los Estados Unidos Mexicanos, así como los que se establezcan, en esta Constitución y en la Ley Orgánica del Poder Judicial del Estado de Querétaro;
+II. Haber residido en el Estado de Querétaro, los tres años anteriores inmediatos al día de la publicación de la convocatoria que al efecto emita el Congreso del Estado; (Ref. P. O. No. 35, 30-IV-26)
 
-II. Haber residido en el Estado de Querétaro, los tres años anteriores inmediatos al día de la publicación de la convocatoria que al efecto emita el Congreso del Estado;
+III. No haber sido titular de una Secretaría o su equivalente del Poder Ejecutivo; Fiscal General del Estado; Senadora o Senador, Diputada o Diputado federal o local; integrante de alguno de los Ayuntamientos; Fiscal Anticorrupción; Secretario Ejecutivo y Consejero Electoral del Instituto Electoral local; durante el año previo a la emisión de la convocatoria que al efecto emita el Congreso del Estado, así como no pertenecer al estado eclesiástico ni ser ministro de culto alguno; (Ref. P. O. No. 35, 30-IV-26)
 
-III. No haber sido titular de una Secretaría o su equivalente del Poder Ejecutivo; Fiscal General del Estado; Senadora o Senador, Diputada o Diputado federal o local; integrante de alguno de los Ayuntamientos; Fiscal Anticorrupción; Secretario Ejecutivo y Consejero Electoral del Instituto Electoral local; durante el año previo a la emisión de la convocatoria que al efecto emita el Congreso del Estado, así como no pertenecer al estado eclesiástico ni ser ministro de culto alguno;
+IV. No estar inscrito en el Registro Nacional de Obligaciones Alimentarias como deudor alimentario moroso. (Ref. P. O. No. 35, 30-IV-26)
 
-IV. No estar inscrito en el Registro Nacional de Obligaciones Alimentarias como deudor alimentario moroso.
+V. No tener sentencia firme por la comisión intencional de delitos contra la vida y la integridad corporal; contra la libertad y seguridad sexuales, el normal desarrollo psicosexual; por violencia familiar equiparada o doméstica, violación a la intimidad sexual; por violencia política contra las mujeres en razón de género, en cualquiera de sus modalidades y tipos. (Ref. P. O. No. 35, 30-IV-26)
 
-V. No tener sentencia firme por la comisión intencional de delitos contra la vida y la integridad corporal; contra la libertad y seguridad sexuales, el normal desarrollo psicosexual; por violencia familiar equiparada o doméstica, violación a la intimidad sexual; por violencia política contra las mujeres en razón de género, en cualquiera de sus modalidades y tipos.
+B. Para la elección de las Magistradas y los Magistrados, incluyendo a las y los del Tribunal de Disciplina Judicial, Juezas y Jueces del Poder Judicial, los Poderes Ejecutivo, Legislativo y Judicial del Estado postularán candidaturas conforme al siguiente procedimiento: (Ref. P. O. No. 35, 30-IV-26)
 
-B. Para la elección de las Magistradas y los Magistrados, incluyendo a las y los del Tribunal de Disciplina Judicial, Juezas y Jueces del Poder Judicial, los Poderes Ejecutivo, Legislativo y Judicial del Estado postularán candidaturas conforme al siguiente procedimiento:
+I. La Legislatura del Estado publicará la convocatoria en el mes de octubre del año anterior a la elección, previo informe del Órgano de Administración Judicial especificando los cargos a elegir, y las especializaciones por materia. (Ref. P. O. No. 35, 30-IV-26)
 
-I. La Legislatura del Estado publicará la convocatoria en el mes de octubre del año anterior a la elección, previo informe del Órgano de Administración Judicial especificando los cargos a elegir, y las especializaciones por materia.
+II. Cada Poder integrará un Comité de Evaluación conformado por tres personas de reconocido prestigio en la actividad jurídica, cuya designación deberá observar el principio de paridad de género. Los Comités de Evaluación, en colaboración con la Escuela de Formación Judicial establecerán mecanismos públicos, abiertos, transparentes, inclusivos y accesibles para recibir y evaluar los expedientes de las personas aspirantes. (Ref. P. O. No. 35, 30-IV-26)
 
-II. Cada Poder integrará un Comité de Evaluación conformado por tres personas de reconocido prestigio en la actividad jurídica, cuya designación deberá observar el principio de paridad de género. Los Comités de Evaluación, en colaboración con la Escuela de Formación Judicial establecerán mecanismos públicos, abiertos, transparentes, inclusivos y accesibles para recibir y evaluar los expedientes de las personas aspirantes.
+III. Los Comités de Evaluación verificarán el cumplimiento de los requisitos constitucionales y legales, e identificarán a las personas mejor evaluadas que cuenten con los conocimientos jurídicos necesarios y se hayan distinguido por su honestidad, buena fama pública, competencia, antecedentes académicos y profesionales. Además, estarán encargados de dar trámite a las impugnaciones que en su caso se presenten. (Ref. P. O. No. 35, 30-IV-26)
 
-III. Los Comités de Evaluación verificarán el cumplimiento de los requisitos constitucionales y legales, e identificarán a las personas mejor evaluadas que cuenten con los conocimientos jurídicos necesarios y se hayan distinguido por su honestidad, buena fama pública, competencia, antecedentes académicos y profesionales. Además, estarán encargados de dar trámite a las impugnaciones que en su caso se presenten.
+IV. Para los cargos de Magistradas y los Magistrados, incluyendo a las y los del Tribunal de Disciplina Judicial, cada Comité de Evaluación integrará un listado de hasta diez personas mejor evaluadas para cada cargo. Para los cargos de Juezas y Jueces, el listado será de hasta seis personas mejor evaluadas para cada cargo por distrito judicial y materia. (Ref. P. O. No. 35, 30-IV-26)
 
-IV. Para los cargos de Magistradas y los Magistrados, incluyendo a las y los del Tribunal de Disciplina Judicial, cada Comité de Evaluación integrará un listado de hasta diez personas mejor evaluadas para cada cargo. Para los cargos de Juezas y Jueces, el listado será de hasta seis personas mejor evaluadas para cada cargo por distrito judicial y materia.
+Para determinar el número de candidaturas que los Poderes postularán, cada Comité de Evaluación, podrá realizar una sola insaculación pública para depurar los listados e integrar tres candidaturas para Magistraturas por cada cargo vacante, así como dos candidaturas para juezas y jueces por cada cargo vacante. (Ref. P.
 
-Para determinar el número de candidaturas que los Poderes postularán, cada Comité de Evaluación, podrá realizar una sola insaculación pública para depurar los listados e integrar tres candidaturas para Magistraturas por cada cargo vacante, así como dos candidaturas para juezas y jueces por cada cargo vacante.
+O. No. 35, 30-IV-26)
 
-V. En el caso del Poder Legislativo, la aprobación de sus postulaciones requerirá el voto de las dos terceras partes de sus integrantes.
+V. En el caso del Poder Legislativo, la aprobación de sus postulaciones requerirá el voto de las dos terceras partes de sus integrantes. (Ref. P. O. No. 35, 30-IV-26)
 
-VI. Las personas candidatas podrán ser postuladas simultáneamente por uno o varios Poderes del Estado, siempre que aspiren al mismo cargo. Los Poderes que no remitan sus postulaciones al término del plazo previsto en la convocatoria no podrán hacerlo posteriormente.
+VI. Las personas candidatas podrán ser postuladas simultáneamente por uno o varios Poderes del Estado, siempre que aspiren al mismo cargo. Los Poderes que no remitan sus postulaciones al término del plazo previsto en la convocatoria no podrán hacerlo posteriormente. (Ref. P. O. No. 35, 30-IV-26)
 
-VII. Ajustados los listados, cada Comité los remitirá al Poder que represente para su envío a la Legislatura del Estado, para que esta a su vez los remita al Instituto Electoral del Estado a efecto de que organice el proceso electivo.
+VII. Ajustados los listados, cada Comité los remitirá al Poder que represente para su envío a la Legislatura del Estado, para que esta a su vez los remita al Instituto Electoral del Estado a efecto de que organice el proceso electivo. (Ref. P. O. No. 35, 30-IV-26)
 
-VIII. El Instituto Electoral del Estado de Querétaro organizará el proceso electivo en términos de la presente Constitución y demás disposiciones legales aplicables.
+VIII. El Instituto Electoral del Estado de Querétaro organizará el proceso electivo en términos de la presente Constitución y demás disposiciones legales aplicables. (Ref. P. O. No. 35, 30-IV-26)
 
-El Poder Judicial incorporará de manera directa a los listados de candidaturas que se remitan a la Legislatura, a las personas que se encuentren en funciones en los cargos judiciales a elegir o reelegir, excepto cuando manifiesten la declinación de su candidatura, renuncien, retiren o sean postuladas para un cargo diverso, en los términos que establezca la Ley.
+El Poder Judicial incorporará de manera directa a los listados de candidaturas que se remitan a la Legislatura, a las personas que se encuentren en funciones en los cargos judiciales a elegir o reelegir, excepto cuando manifiesten la declinación de su candidatura, renuncien, retiren o sean postuladas para un cargo diverso, en los términos que establezca la Ley. (Ref. P. O. No. 35, 30-IV-26)
 
-El retiro de las Magistradas y los Magistrados, así como de las Juezas y Jueces, se producirá por imposibilidad permanente o temporal que impida el adecuado desempeño del cargo.
+El retiro de las Magistradas y los Magistrados, así como de las Juezas y Jueces, se producirá por imposibilidad permanente o temporal que impida el adecuado desempeño del cargo. (Ref. P. O. No. 35, 30-IV-26)
 
 ###### Artículo 29.
-
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2008*
 
 Es competencia del Pleno del Tribunal Superior de Justicia y de las Salas, en los términos que señale la Ley:
 
@@ -738,31 +522,23 @@ III. Garantizar la supremacía y control de esta Constitución, mediante la inte
 
 IV. Declarar sobre los casos de omisión en la expedición de leyes, cuando la misma afecte el funcionamiento o aplicación de la presente Constitución;
 
-*REFORMADA, P.O. 30 DE ABRIL DE 2026*
-
-V. Designar y remover a las personas funcionarias de segunda instancia, conforme a los procedimientos previstos en la Ley secundaria;
+V. Designar y remover a las personas funcionarias de segunda instancia, conforme a los procedimientos previstos en la Ley secundaria; (Ref. P. O. No. 35, 30-IV-26)
 
 VI. Procesar y sentenciar los litigios que no sean competencia de la Suprema Corte de Justicia de la Nación o del Senado de la República y, que surjan entre: Poder Ejecutivo, Legislatura del Estado, Organismos constitucionales autónomos o los Municipios del Estado;
 
-*REFORMADA, P.O. 15 DE AGOSTO DE 2018*
-
-VII. Presentar, en el mes de septiembre de cada año, a la Legislatura, un informe por escrito sobre el estado que guarde la impartición de justicia en la Entidad, en los términos que establezca la Ley;
+VII. Presentar, en el mes de septiembre de cada año, a la Legislatura, un informe por escrito sobre el estado que guarde la impartición de justicia en la Entidad, en los términos que establezca la Ley; (Ref. P. O. No. 70, 15-VIII-18)
 
 VIII. Elegir a su Presidente;
 
-*REFORMADA, P.O. 30 DE ABRIL DE 2026*
+IX. Designar a las y los miembros del Órgano de Administración Judicial que le correspondan al Poder Judicial del Estado así como a las personas integrantes del Comité de Evaluación para la elección del Poder Judicial que les competa; y (Ref. P.
 
-IX. Designar a las y los miembros del Órgano de Administración Judicial que le correspondan al Poder Judicial del Estado así como a las personas integrantes del Comité de Evaluación para la elección del Poder Judicial que les competa; y
+O. No. 35, 30-IV-26)
 
 X. Las demás que establezca esta Constitución y las demás leyes.
 
-*REFORMADO, P.O. 26 DE JUNIO DE 2014) (F. DE E., P.O. 10 DE ABRIL DE 2015*
-
-Se exceptúan de la competencia del Pleno y de las Salas previstas en las fracciones II, III y IV del presente artículo, las leyes en materia hacendaria, fiscal, presupuestal y electoral.
+Se exceptúan de la competencia del Pleno y de las Salas previstas en las fracciones II, III y IV del presente artículo, las leyes en materia hacendaria, fiscal, presupuestal y electoral. (Modificación según oficio DALJ/2589/15/LVII publicado en el P. O. No. 17, 10-IV-15)
 
 ###### Artículo 30.
-
-*REFORMADO, P.O. 30 DE ABRIL DE 2026*
 
 La administración del Poder Judicial del Estado estará a cargo de un Órgano de Administración Judicial, mientras que la disciplina de su personal estará a cargo del Tribunal de Disciplina Judicial.
 
@@ -806,245 +582,161 @@ X. Regularán los impedimentos para las Magistradas, los Magistrados, las Juezas
 
 #### Capítulo Quinto · Organismos Autónomos
 
-###### Artículo 30 BIS.
+###### Artículo 30 bis.
 
-*ADICIONADO, P.O. 13 DE MAYO DE 2016*
+El Ministerio Público es la institución que tiene por objeto investigar y perseguir los delitos; promover la solución de controversias a través de mecanismos alternativos, sin perjuicio de la competencia que en este ámbito corresponda a otras autoridades. (Adición P. O. No. 27, 13-V-16)
 
-El Ministerio Público es la institución que tiene por objeto investigar y perseguir los delitos; promover la solución de controversias a través de mecanismos alternativos, sin perjuicio de la competencia que en este ámbito corresponda a otras autoridades.
+El Ministerio Público se organizará en una Fiscalía General del Estado, como organismo constitucional autónomo dotado de personalidad jurídica y patrimonio propios que se regirá por su Ley. (Adición P. O. No. 27, 13-V-16)
 
-El Ministerio Público se organizará en una Fiscalía General del Estado, como organismo constitucional autónomo dotado de personalidad jurídica y patrimonio propios que se regirá por su Ley.
+Dicho organismo constitucional autónomo contará con un Consejo, en el que se garantice la participación ciudadana; con un cuerpo de policía de investigación que actuará bajo la conducción y mando del Ministerio Público, con una Unidad Especializada en Delitos Electorales, una Fiscalía Especializada en el Combate a la Corrupción y las demás que establezca su Ley. (Ref. P. O. No. 71, 21-XII-16)
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
+Para ser Fiscal General del Estado se requiere ser ciudadano mexicano por nacimiento; tener cuando menos 35 años cumplidos al día de la designación; contar con una residencia en el Estado de Querétaro de cuando menos tres años inmediatamente anteriores a la fecha de la designación; contar con título profesional de Licenciado en Derecho con una antigüedad mínima de cinco años; tener cuando menos cinco años de experiencia en la procuración de justicia o bien cinco años de reconocida trayectoria en materia de derecho penal, no haber sido condenado por delito doloso y gozar de buena reputación. (Adición P. O. No. 27, 13-V-16)
 
-Dicho organismo constitucional autónomo contará con un Consejo, en el que se garantice la participación ciudadana; con un cuerpo de policía de investigación que actuará bajo la conducción y mando del Ministerio Público, con una Unidad Especializada en Delitos Electorales, una Fiscalía Especializada en el Combate a la Corrupción y las demás que establezca su Ley.
+El Fiscal General del Estado durará en su encargo nueve años; será designado y removido en los términos siguientes: (Adición P. O. No. 27, 13-V-16)
 
-Para ser Fiscal General del Estado se requiere ser ciudadano mexicano por nacimiento; tener cuando menos 35 años cumplidos al día de la designación; contar con una residencia en el Estado de Querétaro de cuando menos tres años inmediatamente anteriores a la fecha de la designación; contar con título profesional de Licenciado en Derecho con una antigüedad mínima de cinco años; tener cuando menos cinco años de experiencia en la procuración de justicia o bien cinco años de reconocida trayectoria en materia de derecho penal, no haber sido condenado por delito doloso y gozar de buena reputación.
+I. El titular del Poder Ejecutivo someterá a consideración de la Legislatura del Estado una terna de candidatos; (Adición P. O. No. 27, 13-V-16)
 
-El Fiscal General del Estado durará en su encargo nueve años; será designado y removido en los términos siguientes:
+II. La Legislatura designará a quien deba ocupar el cargo, previa comparecencia de las personas propuestas; (Adición P. O. No. 27, 13-V-16)
 
-I. El titular del Poder Ejecutivo someterá a consideración de la Legislatura del Estado una terna de candidatos;
+III. Si enviada la terna, la Legislatura no procediere al nombramiento respectivo dentro de los treinta días naturales siguientes, la designación corresponderá al titular del Poder Ejecutivo. (Adición P. O. No. 27, 13-V-16)
 
-II. La Legislatura designará a quien deba ocupar el cargo, previa comparecencia de las personas propuestas;
+Solamente podrá ser removido por la Legislatura, por las causas que expresamente establezca la Ley, mediante la misma votación requerida para su nombramiento. (Adición P. O. No. 27, 13-V-16) Las ausencias del Fiscal General del Estado serán suplidas en los términos que determine la Ley. (Adición P. O. No. 27, 13-V-16)
 
-III. Si enviada la terna, la Legislatura no procediere al nombramiento respectivo dentro de los treinta días naturales siguientes, la designación corresponderá al titular del Poder Ejecutivo.
+El Fiscal General del Estado presentará un informe anual mediante comparecencia ante la Legislatura del Estado. (Adición P. O. No. 27, 13-V-16)
 
-Solamente podrá ser removido por la Legislatura, por las causas que expresamente establezca la Ley, mediante la misma votación requerida para su nombramiento.
-
-Las ausencias del Fiscal General del Estado serán suplidas en los términos que determine la Ley.
-
-El Fiscal General del Estado presentará un informe anual mediante comparecencia ante la Legislatura del Estado.
-
-*ADICIONADO, P.O. 13 DE SEPTIEMBRE DE 2024*
-
-La persona que sea declarada deudora alimentaria morosa no podrá ocupar el cargo de Fiscal General del Estado.
+La persona que sea declarada deudora alimentaria morosa no podrá ocupar el cargo de Fiscal General del Estado. (Adición P. O. No. 89, 13-IX-24, ver artículos transitorios)
 
 ###### Artículo 30 ter.
 
-*ADICIONADO, P.O. 21 DE DICIEMBRE DE 2016*
+El titular de la Fiscalía Especializada en el Combate a la Corrupción, será designado por las dos terceras partes de los miembros presentes de la Legislatura del Estado y deberá cubrir los mismos requisitos descritos en el párrafo cuarto, del artículo 30 bis, de la presente Constitución. Durará en su encargo nueve años y únicamente podrá ser removido por las causas graves que establezca la Ley, mediante la misma votación requerida para su designación. (Adición P. O. No. 71, 21-XII-16)
 
-El titular de la Fiscalía Especializada en el Combate a la Corrupción, será designado por las dos terceras partes de los miembros presentes de la Legislatura del Estado y deberá cubrir los mismos requisitos descritos en el párrafo cuarto, del artículo 30 bis, de la presente Constitución. Durará en su encargo nueve años y únicamente podrá ser removido por las causas graves que establezca la Ley, mediante la misma votación requerida para su designación.
+El titular de la Fiscalía Especializada en el Combate a la Corrupción presentará un informe anual ante la Legislatura del Estado. (Adición P. O. No. 71, 21-XII-16)
 
-El titular de la Fiscalía Especializada en el Combate a la Corrupción presentará un informe anual ante la Legislatura del Estado.
-
-*ADICIONADO, P.O. 13 DE SEPTIEMBRE DE 2024*
-
-La designación del titular de la Fiscalía Especializada en el Combate a la Corrupción debe sujetarse al procedimiento previsto para el titular de la Fiscalía General del Estado, contemplado en las fracciones I, II y III, del quinto párrafo, del artículo 30 bis de la Constitución Política del Estado Libre y Soberano de Querétaro
+La designación del titular de la Fiscalía Especializada en el Combate a la Corrupción debe sujetarse al procedimiento previsto para el titular de la Fiscalía General del Estado, contemplado en las fracciones I, II y III, del quinto párrafo, del artículo 30 bis de la Constitución Política del Estado Libre y Soberano de Querétaro (Adición P. O. No. 89, 13-IX-24, ver artículos transitorios)
 
 ###### Artículo 31.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE DICIEMBRE DE 2016*
+La Entidad Superior de Fiscalización del Estado de Querétaro, es el organismo público autónomo, mediante el cual se ejercerá la función de fiscalización, en los términos que establece la Ley y conforme a los principios de legalidad, definitividad, imparcialidad y confiabilidad. Tendrá a su cargo: (Ref. P. O. No. 71, 21-XII-16)
 
-La Entidad Superior de Fiscalización del Estado de Querétaro, es el organismo público autónomo, mediante el cual se ejercerá la función de fiscalización, en los términos que establece la Ley y conforme a los principios de legalidad, definitividad, imparcialidad y confiabilidad. Tendrá a su cargo:
+I. Fiscalizar en forma posterior los ingresos y egresos, el manejo, la custodia y la aplicación de los recursos de los Poderes del Estado, de los entes públicos, cualquiera que sea su naturaleza jurídica, y, en general, de cualquier persona física o moral que recaude, administre, utilice, maneje o ejerza recursos públicos, así como el cumplimiento de los objetivos contenidos en los programas gubernamentales. (Ref. P.
 
-*REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
+O. No. 71, 21-XII-16)
 
-I. Fiscalizar en forma posterior los ingresos y egresos, el manejo, la custodia y la aplicación de los recursos de los Poderes del Estado, de los entes públicos, cualquiera que sea su naturaleza jurídica, y, en general, de cualquier persona física o moral que recaude, administre, utilice, maneje o ejerza recursos públicos, así como el cumplimiento de los objetivos contenidos en los programas gubernamentales.
+Además, fiscalizará las acciones del Estado y los municipios, en materia de fondos, recursos locales y deuda pública; (Ref. P. O. No. 71, 21-XII-16)
 
-*[N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE TRANSITORIO QUINTO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.]*
+II. Realizar revisiones durante el ejercicio fiscal en curso o respecto de ejercicios anteriores, en las situaciones que determine la Ley; (Ref. P. O. No. 71, 21-XII-16)
 
-Además, fiscalizará las acciones del Estado y los municipios, en materia de fondos, recursos locales y deuda pública;
+III. Investigar, en el ámbito de su competencia, los actos y omisiones que impliquen irregularidades o conductas ilícitas o la comisión de faltas administrativas, en términos de las disposiciones aplicables; (Ref. P. O. No. 71, 21-XII-16)
 
-*REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
+IV. Determinar la existencia de daños y perjuicios que afecten a la Hacienda Pública estatal o municipal, promoviendo ante las autoridades competentes la imposición de las sanciones correspondientes; (Ref. P. O. No. 71, 21-XII-16)
 
-II. Realizar revisiones durante el ejercicio fiscal en curso o respecto de ejercicios anteriores, en las situaciones que determine la Ley;
+V. Entregar el Informe General del Resultado de la Fiscalización Superior de la Cuenta Pública, al Poder Legislativo del Estado, debiendo guardar reserva de sus actuaciones y observaciones hasta la entrega de dicho informe; (Ref. P. O. No. 71, 21-XII-16)
 
-*REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
+VI. Actuar como órgano técnico de la Legislatura para la revisión y fiscalización de las cuentas públicas de los municipios, en los términos que establezca la Ley; y (Adición P. O. No. 71, 21-XII-16)
 
-III. Investigar, en el ámbito de su competencia, los actos y omisiones que impliquen irregularidades o conductas ilícitas o la comisión de faltas administrativas, en términos de las disposiciones aplicables;
+VII. Derivado de sus investigaciones, promover las responsabilidades que sean procedentes ante el Tribunal de Justicia Administrativa del Estado de Querétaro y la Fiscalía Especializada en el Combate a la Corrupción, para la imposición de sanciones a los servidores públicos estatales y municipales y a los particulares. (Adición P. O. No. 71, 21-XII-16)
 
-*REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
-
-IV. Determinar la existencia de daños y perjuicios que afecten a la Hacienda Pública estatal o municipal, promoviendo ante las autoridades competentes la imposición de las sanciones correspondientes;
-
-*[N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DE LA PRESENTE FRACCIÓN, VÉASE TRANSITORIO QUINTO DEL DECRETO QUE MODIFICA EL ORDENAMIENTO.]*
-
-*REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
-
-V. Entregar el Informe General del Resultado de la Fiscalización Superior de la Cuenta Pública, al Poder Legislativo del Estado, debiendo guardar reserva de sus actuaciones y observaciones hasta la entrega de dicho informe;
-
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2016*
-
-VI. Actuar como órgano técnico de la Legislatura para la revisión y fiscalización de las cuentas públicas de los municipios, en los términos que establezca la Ley; y
-
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2016*
-
-VII. Derivado de sus investigaciones, promover las responsabilidades que sean procedentes ante el Tribunal de Justicia Administrativa del Estado de Querétaro y la Fiscalía Especializada en el Combate a la Corrupción, para la imposición de sanciones a los servidores públicos estatales y municipales y a los particulares.
-
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
-
-Los Poderes del Estado y demás entes públicos, independientemente de su naturaleza, son sujetos de fiscalización y estarán obligados en los términos que establezca la Ley, a rendir cuentas del ejercicio presupuestal que les corresponda ante la Entidad Superior de Fiscalización del Estado, así como a facilitar los auxilios que requiera la misma para el ejercicio de sus funciones, con excepción de los Municipios, que lo harán ante la Legislatura.
-
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2008*
+Los Poderes del Estado y demás entes públicos, independientemente de su naturaleza, son sujetos de fiscalización y estarán obligados en los términos que establezca la Ley, a rendir cuentas del ejercicio presupuestal que les corresponda ante la Entidad Superior de Fiscalización del Estado, así como a facilitar los auxilios que requiera la misma para el ejercicio de sus funciones, con excepción de los Municipios, que lo harán ante la Legislatura. (Ref. P. O. No. 71, 21-XII-16)
 
 El Auditor Superior del Estado durará en su encargo siete años y podrá ser ratificado por una sola vez por un periodo igual. Solo podrá ser removido por las causas graves que la ley señale y con la misma votación requerida para su nombramiento.
 
 ###### Artículo 32.
 
-*REFORMADO, P.O. 26 DE JUNIO DE 2014*
+El Instituto Electoral del Estado de Querétaro, es el organismo público local en materia electoral en la Entidad, en los términos previstos en la Constitución Política de los Estados Unidos Mexicanos, esta Constitución y las leyes que de ambas emanan. Gozará de autonomía en su funcionamiento e independencia en sus decisiones y contará con un órgano de dirección superior integrado conforme a las leyes. (Ref. P. O. No. 34, 26-VI-14)
 
-El Instituto Electoral del Estado de Querétaro, es el organismo público local en materia electoral en la Entidad, en los términos previstos en la Constitución Política de los Estados Unidos Mexicanos, esta Constitución y las leyes que de ambas emanan. Gozará de autonomía en su funcionamiento e independencia en sus decisiones y contará con un órgano de dirección superior integrado conforme a las leyes.
+El Tribunal Electoral del Estado de Querétaro es la autoridad jurisdiccional local especializada en materia electoral del Estado. Dicho órgano gozará de autonomía técnica y de gestión en su funcionamiento e independencia en sus decisiones. El Pleno del Tribunal se conformará por tres magistrados. (Ref. P. O. No. 64, 23-VIII-19)
 
-*REFORMADO, P.O. 23 DE AGOSTO DE 2019*
-
-El Tribunal Electoral del Estado de Querétaro es la autoridad jurisdiccional local especializada en materia electoral del Estado. Dicho órgano gozará de autonomía técnica y de gestión en su funcionamiento e independencia en sus decisiones. El Pleno del Tribunal se conformará por tres magistrados.
-
-El Instituto y el Tribunal previstos en este artículo, cumplirán sus funciones bajo los principios de certeza, imparcialidad, independencia, máxima publicidad, objetividad, legalidad y probidad.
+El Instituto y el Tribunal previstos en este artículo, cumplirán sus funciones bajo los principios de certeza, imparcialidad, independencia, máxima publicidad, objetividad, legalidad y probidad. (Ref. P. O. No. 34, 26-VI-14)
 
 ###### Artículo 33.
 
-*REFORMADO PRIMER PÁRRAFO, P. O. 14 DE JULIO DE 2021*
-
-El funcionamiento de la Defensoría de los Derechos Humanos de Querétaro y la Comisión de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Querétaro, se sujetará a lo siguiente:
-
-*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2013*
+El funcionamiento de la Defensoría de los Derechos Humanos de Querétaro y la Comisión de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Querétaro, se sujetará a lo siguiente: (Ref. P. O. No. 57, 14-VII-21)
 
 Apartado A
 
-La Defensoría de los Derechos Humanos de Querétaro, es un organismo público, con autonomía de gestión y presupuestaria, personalidad jurídica y patrimonio propios, mediante el que el Estado garantizará el respeto a los derechos humanos; promoverá su defensa y proveerá las condiciones necesarias para el cabal ejercicio de los mismos.
+La Defensoría de los Derechos Humanos de Querétaro, es un organismo público, con autonomía de gestión y presupuestaria, personalidad jurídica y patrimonio propios, mediante el que el Estado garantizará el respeto a los derechos humanos; promoverá su defensa y proveerá las condiciones necesarias para el cabal ejercicio de los mismos. (Ref. P. O. No. 47, 27-IX-13)
 
-El Presidente de la Defensoría de los Derechos Humanos de Querétaro, durará en su encargo cinco años, pudiendo ser reelecto por un periodo igual y sólo podrá ser removido por las causas graves que la ley señale y con la misma votación requerida para su nombramiento.
+El Presidente de la Defensoría de los Derechos Humanos de Querétaro, durará en su encargo cinco años, pudiendo ser reelecto por un periodo igual y sólo podrá ser removido por las causas graves que la ley señale y con la misma votación requerida para su nombramiento. (Ref. P.
 
-*REFORMADO, P.O. 2 DE OCTUBRE DE 2015*
+O. No. 47, 27-IX-13)
 
 Apartado B
 
-*REFORMADO, P. O. 14 DE JULIO DE 2021*
+La Comisión de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Querétaro, es un organismo autónomo colegiado, especializado e imparcial, con autonomía operativa, de gestión y de decisión, que se encargará de garantizar el ejercicio, disfrute, promoción, difusión e investigación del derecho de los gobernados para acceder a la información pública y protección de los datos personales, en los términos de la Constitución Política de los Estados Unidos Mexicanos y demás leyes aplicables. (Ref. P. O. No. 57, 14-VII-21)
 
-La Comisión de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Querétaro, es un organismo autónomo colegiado, especializado e imparcial, con autonomía operativa, de gestión y de decisión, que se encargará de garantizar el ejercicio, disfrute, promoción, difusión e investigación del derecho de los gobernados para acceder a la información pública y protección de los datos personales, en los términos de la Constitución Política de los Estados Unidos Mexicanos y demás leyes aplicables.
+La Comisión se integrará por tres Comisionados electos por las dos terceras partes de los integrantes de la Legislatura del Estado, durarán siete años en el ejercicio del cargo y sólo podrán ser removidos en los términos del Título Cuarto de la Constitución Política de los Estados Unidos Mexicanos y serán sujetos de juicio político. (Ref. P. O. No. 75, 2-X-15)
 
-La Comisión se integrará por tres Comisionados electos por las dos terceras partes de los integrantes de la Legislatura del Estado, durarán siete años en el ejercicio del cargo y sólo podrán ser removidos en los términos del Título Cuarto de la Constitución Política de los Estados Unidos Mexicanos y serán sujetos de juicio político.
+En su funcionamiento, la Comisión se regirá por los principios de certeza, legalidad, independencia, imparcialidad, eficacia, objetividad, profesionalismo, transparencia y máxima publicidad. (Ref. P. O. No. 75, 2-X-15)
 
-En su funcionamiento, la Comisión se regirá por los principios de certeza, legalidad, independencia, imparcialidad, eficacia, objetividad, profesionalismo, transparencia y máxima publicidad.
+Las resoluciones del organismo garante son vinculatorias, definitivas e inatacables para los sujetos obligados. (Ref. P. O. No. 75, 2-X-15)
 
-Las resoluciones del organismo garante son vinculatorias, definitivas e inatacables para los sujetos obligados.
+El organismo garante tendrá un Consejo Consultivo, integrado por tres consejeros, que serán electos en los términos que establezca la Ley de la materia. (Ref. P. O. No. 75, 2-X-15)
 
-El organismo garante tendrá un Consejo Consultivo, integrado por tres consejeros, que serán electos en los términos que establezca la Ley de la materia.
+Toda autoridad y servidor público estará obligado a coadyuvar con el organismo garante y sus integrantes para el buen desempeño de sus funciones. (Ref. P. O. No. 75, 2-X-15)
 
-Toda autoridad y servidor público estará obligado a coadyuvar con el organismo garante y sus integrantes para el buen desempeño de sus funciones.
-
-#### Capítulo Sexto · De los Tribunales Administrativos
+Capítulo Sexto de los Tribunales Administrativos
 
 ###### Artículo 34.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE DICIEMBRE DE 2016*
+El funcionamiento del Tribunal de Justicia Administrativa del Estado de Querétaro y del Tribunal de Conciliación y Arbitraje del Estado de Querétaro, se sujetará a lo siguiente: (Ref. P. O. No. 71, 21-XII-16)
 
-El funcionamiento del Tribunal de Justicia Administrativa del Estado de Querétaro y del Tribunal de Conciliación y Arbitraje del Estado de Querétaro, se sujetará a lo siguiente:
+Apartado A
 
-Apartado A.
+El Tribunal de Justicia Administrativa del Estado de Querétaro estará dotado de plena autonomía, será independiente de cualquier autoridad administrativa y tendrá su residencia en la ciudad de Santiago de Querétaro, Qro. La Ley establecerá su organización, funcionamiento, procedimientos y, en su caso, los recursos contra sus resoluciones. (Ref. P. O. No. 71, 21-XII-16)
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
+Asimismo, tendrá a su cargo dirimir las controversias de carácter administrativo y fiscal que se susciten entre la administración pública estatal y municipal con los particulares y será el órgano competente para imponer, en los términos que disponga la Ley, las sanciones a los servidores públicos estatales y municipales por responsabilidad administrativa grave y a los particulares que incurran en actos vinculados con faltas administrativas graves; así como para fincar a los responsables el pago de las indemnizaciones y sanciones pecuniarias que deriven de los daños y perjuicios que afecten a la Hacienda Pública Estatal o Municipal o al patrimonio de los entes públicos estatales o municipales. (Ref. P. O. No. 71, 21-XII-16)
 
-El Tribunal de Justicia Administrativa del Estado de Querétaro estará dotado de plena autonomía, será independiente de cualquier autoridad administrativa y tendrá su residencia en la ciudad de Santiago de Querétaro, Qro. La Ley establecerá su organización, funcionamiento, procedimientos y, en su caso, los recursos contra sus resoluciones.
+El Tribunal de Justicia Administrativa del Estado de Querétaro, se compondrá de tres Magistrados propietarios, los cuales serán propuestos por el Titular del Ejecutivo del Estado y electos por cuando menos las dos terceras partes de los miembros presentes de la Legislatura del Estado. (Adición P. O. No. 71, 21-XII-16)
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2016*
+Para ser Magistrado se deberá contar con experiencia en materia de derecho administrativo de al menos cinco años previos a la designación, satisfacer los requisitos que se señalan en el artículo 28 de la presente Constitución y su designación será para un periodo de doce años. No se podrá ocupar el cargo como propietario en forma consecutiva, ni discontinua, por más de dicho periodo; a su vencimiento, o antes si el Magistrado llega a la edad de setenta años, cesará en sus funciones, tendrá derecho a un haber por retiro y podrá ser considerado Magistrado supernumerario o para otros cargos. (Adición P. O. No. 71, 21-XII-16)
 
-Asimismo, tendrá a su cargo dirimir las controversias de carácter administrativo y fiscal que se susciten entre la administración pública estatal y municipal con los particulares y será el órgano competente para imponer, en los términos que disponga la Ley, las sanciones a los servidores públicos estatales y municipales por responsabilidad administrativa grave y a los particulares que incurran en actos vinculados con faltas administrativas graves; así como para fincar a los responsables el pago de las indemnizaciones y sanciones pecuniarias que deriven de los daños y perjuicios que afecten a la Hacienda Pública Estatal o Municipal o al patrimonio de los entes públicos estatales o municipales.
+Los Magistrados sólo podrán ser removidos de sus cargos por las causas graves que establezca la Ley y con la misma votación requerida para su designación. (Adición P. O. No. 71, 21-XII-16)
 
-*ADICIONADO, P.O. 21 DE DICIEMBRE DE 2016*
-
-El Tribunal de Justicia Administrativa del Estado de Querétaro, se compondrá de tres Magistrados propietarios, los cuales serán propuestos por el Titular del Ejecutivo del Estado y electos por cuando menos las dos terceras partes de los miembros presentes de la Legislatura del Estado.
-
-*ADICIONADO, P.O. 21 DE DICIEMBRE DE 2016*
-
-Para ser Magistrado se deberá contar con experiencia en materia de derecho administrativo de al menos cinco años previos a la designación, satisfacer los requisitos que se señalan en el artículo 28 de la presente Constitución y su designación será para un periodo de doce años. No se podrá ocupar el cargo como propietario en forma consecutiva, ni discontinua, por más de dicho periodo; a su vencimiento, o antes si el Magistrado llega a la edad de setenta años, cesará en sus funciones, tendrá derecho a un haber por retiro y podrá ser considerado Magistrado supernumerario o para otros cargos.
-
-*ADICIONADO, P.O. 21 DE DICIEMBRE DE 2016*
-
-Los Magistrados sólo podrán ser removidos de sus cargos por las causas graves que establezca la Ley y con la misma votación requerida para su designación.
-
-Apartado B.
-
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2008*
+Apartado B
 
 El Tribunal de Conciliación y Arbitraje del Estado, es un órgano autónomo que tiene a su cargo conocer y resolver los conflictos que se susciten entre las entidades públicas del Estado y de los Municipios con sus trabajadores y sobre los conflictos de los Sindicatos de los Trabajadores al Servicio del Estado y al Servicio de los Municipios.
-
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2008*
 
 Residirá en la ciudad de Santiago de Querétaro y tendrá la estructura, la organización, la competencia y la jurisdicción que determine la ley.
 
 ### Título Tercero · Municipio
 
-#### Capítulo Único · Capítulo Único
+#### Capítulo Único
 
 ###### Artículo 35.
-
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2008*
 
 El Municipio Libre constituye la base de la división territorial y de la organización política y administrativa del Estado de Querétaro.
 
 Los Municipios serán gobernados por un Ayuntamiento de elección popular directa, el cual se compondrá:
 
-*REFORMADA, P.O. 15 DE JULIO DE 2026*
+I. De un Presidente o Presidenta Municipal que, política y administrativamente, será la persona representante del Municipio; (Ref. P.O. No. 58, 15-VII-26)
 
-I. De un Presidente o Presidenta Municipal que, política y administrativamente, será la persona representante del Municipio;
+II. Del número determinado de Regidurías que, basado en factores geográficos, demográficos y socioeconómicos de cada Municipio, determine la ley, el cual no podrá exceder de quince; y (Ref. P.O. No. 58, 15-VII-26)
 
-*REFORMADA, P.O. 15 DE JULIO DE 2026*
+III. De una Sindicatura. (Ref. P.O. No. 58, 15-VII-26)
 
-II. Del número determinado de Regidurías que, basado en factores geográficos, demográficos y socioeconómicos de cada Municipio, determine la ley, el cual no podrá exceder de quince; y
+Los ayuntamientos se regirán por los principios de Gobierno Abierto, así como los previstos en la Constitución Política de los Estados Unidos Mexicanos y demás disposiciones legales aplicables, debiendo renovarse cada tres años. Los miembros que los integran protestarán el cargo al entrar en funciones el primero de octubre del año de su elección. (Ref. P.O. No. 58, 15-VII-26)
 
-*REFORMADA, P.O. 15 DE JULIO DE 2026*
-
-III. De una Sindicatura.
-
-*REFORMADO, P.O. 15 DE JULIO DE 2026*
-
-Los ayuntamientos se regirán por los principios de Gobierno Abierto, así como los previstos en la Constitución Política de los Estados Unidos Mexicanos y demás disposiciones legales aplicables, debiendo renovarse cada tres años. Los miembros que los integran protestarán el cargo al entrar en funciones el primero de octubre del año de su elección.
-
-*ADICIONADO, P.O. 26 DE JUNIO DE 2014*
-
-Los Presidentes Municipales, los Regidores y los Síndicos, podrán ser electos consecutivamente, por un período adicional, en términos de la ley de la materia.
+Los Presidentes Municipales, los Regidores y los Síndicos, podrán ser electos consecutivamente, por un período adicional, en términos de la ley de la materia. (Adición P. O. No. 34, 26-VI-14)
 
 ###### Artículo 36.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE JUNIO DE 2014*
+Las faltas temporales y absolutas del Presidente Municipal, serán suplidas por el Regidor o Síndico propietarios que nombre el Ayuntamiento. (Ref. P. O. No. 34, 26-VI-14)
 
-Las faltas temporales y absolutas del Presidente Municipal, serán suplidas por el Regidor o Síndico propietarios que nombre el Ayuntamiento.
+Los cargos de los integrantes del Ayuntamiento son renunciables por causa grave y justificada que calificará y resolverá el mismo Ayuntamiento. (Ref. P. O. No. 34, 26-VI-14)
 
-*REFORMADO, P.O. 26 DE JUNIO DE 2014*
+Cuando el Ayuntamiento haya desaparecido o por falta absoluta de la mayoría de sus integrantes originada por cualquier causa, la Legislatura del Estado nombrará un Concejo Municipal que fungirá hasta terminar el periodo municipal o hasta que la Legislatura así lo determine, lo que suceda primero. (Ref. P. O. No. 64, 23-VIII-19)
 
-Los cargos de los integrantes del Ayuntamiento son renunciables por causa grave y justificada que calificará y resolverá el mismo Ayuntamiento.
-
-*REFORMADO, P.O. 23 DE AGOSTO DE 2019*
-
-Cuando el Ayuntamiento haya desaparecido o por falta absoluta de la mayoría de sus integrantes originada por cualquier causa, la Legislatura del Estado nombrará un Concejo Municipal que fungirá hasta terminar el periodo municipal o hasta que la Legislatura así lo determine, lo que suceda primero.
-
-*ADICIONADO, P.O. 23 DE AGOSTO DE 2019*
-
-El Concejo Municipal deberá integrarse de forma paritaria, cumpliendo además con los requisitos que la Ley determine para el caso concreto.
+El Concejo Municipal deberá integrarse de forma paritaria, cumpliendo además con los requisitos que la Ley determine para el caso concreto. (Adición P. O. No. 64, 23-VIII-19)
 
 ###### Artículo 37.
 
-*REFORMADO, P. O. 14 DE JULIO DE 2021*
-
-El Presidente Municipal, en el mes de septiembre de cada año, rendirá ante el Ayuntamiento, un informe por escrito de la situación general que guarde la administración municipal, en los términos que establezca la Ley, salvo el último año de ejercicio constitucional, en el cual el informe a que se refiere el presente artículo se rendirá en el mes de agosto.
+El Presidente Municipal, en el mes de septiembre de cada año, rendirá ante el Ayuntamiento, un informe por escrito de la situación general que guarde la administración municipal, en los términos que establezca la Ley, salvo el último año de ejercicio constitucional, en el cual el informe a que se refiere el presente artículo se rendirá en el mes de agosto. (Ref. P. O. No. 57, 14-VII-21)
 
 ###### Artículo 37 bis.
 
-*ADICIONADO, P.O. 3 DE JULIO DE 2017*
+Son servidores públicos las personas que desempeñan un empleo, cargo o comisión de cualquier naturaleza, sea cual fuere la forma de su elección o nombramiento, en los Poderes Legislativo y Judicial, los órganos constitucionales autónomos, las dependencias y entidades de la Administración Pública Estatal, los municipios del Estado y sus dependencias y entidades; así como cualquier otro ente sobre el que tenga control cualquiera de los poderes y órganos públicos citados, quienes serán responsables por los actos u omisiones en que incurran en el desempeño de sus respectivas funciones. (Adición P. O. No. 41, 3-VII-17)
 
-Son servidores públicos las personas que desempeñan un empleo, cargo o comisión de cualquier naturaleza, sea cual fuere la forma de su elección o nombramiento, en los Poderes Legislativo y Judicial, los órganos constitucionales autónomos, las dependencias y entidades de la Administración Pública Estatal, los municipios del Estado y sus dependencias y entidades; así como cualquier otro ente sobre el que tenga control cualquiera de los poderes y órganos públicos citados, quienes serán responsables por los actos u omisiones en que incurran en el desempeño de sus respectivas funciones.
-
-Los servidores públicos de elección popular por el tiempo en el cual ejercen su función, no generan antigüedad laboral por la naturaleza de su encargo.
+Los servidores públicos de elección popular por el tiempo en el cual ejercen su función, no generan antigüedad laboral por la naturaleza de su encargo. (Adición P. O. No. 41, 3-VII-17)
 
 ### Título Cuarto · De la responsabilidad de los Servidores Públicos
 
@@ -1052,99 +744,81 @@ Los servidores públicos de elección popular por el tiempo en el cual ejercen s
 
 ###### Artículo 38.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE DICIEMBRE DE 2016*
+Los servidores públicos y particulares que incurran en responsabilidad frente al Estado, serán sancionados conforme a lo siguiente: (Ref. P. O. No. 71, 21-XII-16)
 
-Los servidores públicos y particulares que incurran en responsabilidad frente al Estado, serán sancionados conforme a lo siguiente:
+I. Se impondrán, mediante juicio político, cuando los servidores públicos en el ejercicio de sus funciones incurran en actos u omisiones que redunden en perjuicio de los intereses públicos fundamentales o de su buen despacho. Podrán ser sujetos a juicio político, los Magistrados de los Tribunales del Estado, los Magistrados del Tribunal de Disciplina Judicial, los integrantes del Pleno del Órgano de Administración Judicial, los Jueces del Poder Judicial, los Secretarios, Sub-secretarios, Oficial Mayor y Directores de la Administración Pública Estatal, el Fiscal General del Estado y los Ministerios Públicos; el Auditor Superior del Estado, los Comisionados integrantes de la Comisión de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Querétaro, los miembros de los Ayuntamientos y los Directores Generales o sus equivalentes en las entidades paraestatales y paramunicipales. (Ref.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE ABRIL DE 2026*
+P. O. No. 35, 30-IV-26)
 
-I. Se impondrán, mediante juicio político, cuando los servidores públicos en el ejercicio de sus funciones incurran en actos u omisiones que redunden en perjuicio de los intereses públicos fundamentales o de su buen despacho. Podrán ser sujetos a juicio político, los Magistrados de los Tribunales del Estado, los Magistrados del Tribunal de Disciplina Judicial, los integrantes del Pleno del Órgano de Administración Judicial, los Jueces del Poder Judicial, los Secretarios, Sub-secretarios, Oficial Mayor y Directores de la Administración Pública Estatal, el Fiscal General del Estado y los Ministerios Públicos; el Auditor Superior del Estado, los Comisionados integrantes de la Comisión de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Querétaro, los miembros de los Ayuntamientos y los Directores Generales o sus equivalentes en las entidades paraestatales y paramunicipales.
+La resolución relativa a lo previsto en la presente fracción será inatacable. (Adición P.
 
-*ADICIONADO, P.O. 21 DE DICIEMBRE DE 2016*
+O. No. 71, 21-XII-16)
 
-La resolución relativa a lo previsto en la presente fracción será inatacable.
+II. La comisión de delitos por parte de cualquier servidor público o particulares que incurran en hechos de corrupción, será perseguida y sancionada en los términos de la legislación penal aplicable. (Ref. P. O. No. 71, 21-XII-16)
 
-*REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
+Las leyes determinarán los casos y circunstancias en los que se deba sancionar penalmente por causa de enriquecimiento ilícito a los servidores públicos que durante el tiempo de su encargo, o por motivos del mismo, por sí o por interpósita persona, aumenten su patrimonio, adquieran bienes o se conduzcan como dueños sobre ellos, cuya procedencia lícita no pudiesen justificar. Las leyes penales sancionarán con decomiso y con la privación de la propiedad de dichos bienes, además de las otras penas que correspondan. (Ref. P. O. No. 71, 21-XII-16)
 
-II. La comisión de delitos por parte de cualquier servidor público o particulares que incurran en hechos de corrupción, será perseguida y sancionada en los términos de la legislación penal aplicable.
+III. Se aplicarán sanciones administrativas a los servidores públicos por los actos u omisiones que afecten la legalidad, la honradez, la lealtad, la imparcialidad y la eficiencia que deban observar en el desempeño de sus empleos, cargos o comisiones. Dichas sanciones consistirán en amonestación, suspensión, destitución e inhabilitación, así como en sanciones económicas, y deberán establecerse de acuerdo con los beneficios económicos que, en su caso, haya obtenido el responsable y con los daños y perjuicios patrimoniales causados por los actos u omisiones. La Ley establecerá los procedimientos para la investigación y sanción de dichos actos u omisiones. La sanción se ejecutará hasta que la resolución sea firme. (Ref. P. O. No. 71, 21-XII-16)
 
-Las leyes determinarán los casos y circunstancias en los que se deba sancionar penalmente por causa de enriquecimiento ilícito a los servidores públicos que durante el tiempo de su encargo, o por motivos del mismo, por sí o por interpósita persona, aumenten su patrimonio, adquieran bienes o se conduzcan como dueños sobre ellos, cuya procedencia lícita no pudiesen justificar. Las leyes penales sancionarán con decomiso y con la privación de la propiedad de dichos bienes, además de las otras penas que correspondan.
+Las faltas administrativas graves serán investigadas y substanciadas por la Entidad Superior de Fiscalización del Estado de Querétaro, la Secretaría de la Contraloría del Poder Ejecutivo y los órganos internos de control, según corresponda y serán resueltas por el Tribunal de Justicia Administrativa del Estado de Querétaro. Las demás faltas y sanciones administrativas, serán conocidas y resueltas por la citada dependencia y los órganos internos de control. (Ref. P. O. No. 71, 21-XII-16)
 
-*REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
+Los entes públicos del Estado y los municipios, contarán con órganos internos de control con las facultades que determine la Ley para prevenir, corregir e investigar actos u omisiones que pudieran constituir responsabilidades administrativas; para sancionar aquéllas distintas de las que son competencia del Tribunal de Justicia Administrativa del Estado de Querétaro; para realizar actos de vigilancia, así como para presentar denuncias por hechos u omisiones que pudieran ser constitutivos de delitos ante la Fiscalía Especializada en el Combate a la Corrupción; y (Ref. P. O. No. 71, 21-XII-16)
 
-III. Se aplicarán sanciones administrativas a los servidores públicos por los actos u omisiones que afecten la legalidad, la honradez, la lealtad, la imparcialidad y la eficiencia que deban observar en el desempeño de sus empleos, cargos o comisiones. Dichas sanciones consistirán en amonestación, suspensión, destitución e inhabilitación, así como en sanciones económicas, y deberán establecerse de acuerdo con los beneficios económicos que, en su caso, haya obtenido el responsable y con los daños y perjuicios patrimoniales causados por los actos u omisiones. La Ley establecerá los procedimientos para la investigación y sanción de dichos actos u omisiones. La sanción se ejecutará hasta que la resolución sea firme.
+IV. El Tribunal de Justicia Administrativa del Estado de Querétaro impondrá a los particulares que intervengan en actos vinculados con faltas administrativas graves, con independencia de otro tipo de responsabilidades, las sanciones económicas; inhabilitación para participar en adquisiciones, arrendamientos, servicios u obras públicas; así como el resarcimiento de los daños y perjuicios ocasionados a la Hacienda Pública o a los entes públicos estatales o municipales. Las personas morales serán sancionadas en los términos de esta fracción cuando los actos vinculados con faltas administrativas graves sean realizados por personas físicas que actúen a nombre o representación de la persona moral y en beneficio de ella. (Ref. P.
 
-Las faltas administrativas graves serán investigadas y substanciadas por la Entidad Superior de Fiscalización del Estado de Querétaro, la Secretaría de la Contraloría del Poder Ejecutivo y los órganos internos de control, según corresponda y serán resueltas por el Tribunal de Justicia Administrativa del Estado de Querétaro. Las demás faltas y sanciones administrativas, serán conocidas y resueltas por la citada dependencia y los órganos internos de control.
+O. No. 71, 21-XII-16)
 
-Los entes públicos del Estado y los municipios, contarán con órganos internos de control con las facultades que determine la Ley para prevenir, corregir e investigar actos u omisiones que pudieran constituir responsabilidades administrativas; para sancionar aquéllas distintas de las que son competencia del Tribunal de Justicia Administrativa del Estado de Querétaro; para realizar actos de vigilancia, así como para presentar denuncias por hechos u omisiones que pudieran ser constitutivos de delitos ante la Fiscalía Especializada en el Combate a la Corrupción; y
+También podrá ordenarse la suspensión de actividades, disolución o intervención de la sociedad respectiva cuando se trate de faltas administrativas graves que causen perjuicio a la Hacienda Pública o a los entes públicos estatales o municipales, siempre que la sociedad obtenga un beneficio económico y se acredite participación de sus órganos de administración, de vigilancia o de sus socios, o en aquellos casos que se advierta que la sociedad es utilizada de manera sistemática para vincularse con faltas administrativas graves; en estos supuestos la sanción se ejecutará hasta que la resolución sea firme. Las leyes establecerán los procedimientos para la investigación e imposición de las sanciones aplicables de dichos actos u omisiones; (Ref. P. O. No. 71, 21-XII-16)
 
-*REFORMADA, P.O. 21 DE DICIEMBRE DE 2016*
+V. Derogada. (P. O. No. 71, 21-XII-16)
 
-IV. El Tribunal de Justicia Administrativa del Estado de Querétaro impondrá a los particulares que intervengan en actos vinculados con faltas administrativas graves, con independencia de otro tipo de responsabilidades, las sanciones económicas; inhabilitación para participar en adquisiciones, arrendamientos, servicios u obras públicas; así como el resarcimiento de los daños y perjuicios ocasionados a la Hacienda Pública o a los entes públicos estatales o municipales. Las personas morales serán sancionadas en los términos de esta fracción cuando los actos vinculados con faltas administrativas graves sean realizados por personas físicas que actúen a nombre o representación de la persona moral y en beneficio de ella.
+Los procedimientos para la aplicación de las sanciones mencionadas en las fracciones anteriores, se desarrollarán autónomamente. No podrán imponerse dos veces por una sola conducta, sanciones de la misma naturaleza. (Adición P. O. No. 71, 21-XII-16)
 
-También podrá ordenarse la suspensión de actividades, disolución o intervención de la sociedad respectiva cuando se trate de faltas administrativas graves que causen perjuicio a la Hacienda Pública o a los entes públicos estatales o municipales, siempre que la sociedad obtenga un beneficio económico y se acredite participación de sus órganos de administración, de vigilancia o de sus socios, o en aquellos casos que se advierta que la sociedad es utilizada de manera sistemática para vincularse con faltas administrativas graves; en estos supuestos la sanción se ejecutará hasta que la resolución sea firme. Las leyes establecerán los procedimientos para la investigación e imposición de las sanciones aplicables de dichos actos u omisiones;
+Para la investigación, substanciación y sanción de las responsabilidades administrativas de los miembros del Poder Judicial del Estado, se observará lo previsto en el artículo 30 de esta Constitución, sin perjuicio de las atribuciones de la Entidad Superior de Fiscalización del Estado de Querétaro sobre el manejo, la custodia y aplicación de recursos públicos. (Ref. P. O. No. 35, 30-IV- 26)
 
-V. (DEROGADA, P.O. 21 DE DICIEMBRE DE 2016)
-
-*ADICIONADO, P.O. 21 DE DICIEMBRE DE 2016*
-
-Los procedimientos para la aplicación de las sanciones mencionadas en las fracciones anteriores, se desarrollarán autónomamente. No podrán imponerse dos veces por una sola conducta, sanciones de la misma naturaleza.
-
-*REFORMADO, P.O. 30 DE ABRIL DE 2026*
-
-Para la investigación, substanciación y sanción de las responsabilidades administrativas de los miembros del Poder Judicial del Estado, se observará lo previsto en el artículo 30 de esta Constitución, sin perjuicio de las atribuciones de la Entidad Superior de Fiscalización del Estado de Querétaro sobre el manejo, la custodia y aplicación de recursos públicos.
-
-*ADICIONADO, P.O. 21 DE DICIEMBRE DE 2016*
-
-En todos los procesos derivados o relativos al presente artículo, las autoridades garantizarán a los involucrados los Derechos Humanos reconocidos en la Constitución Política de los Estados Unidos Mexicanos, en la propia del Estado y en los tratados internacionales de los que el Estado Mexicano sea parte, así como de las garantías para su protección. Las normas relativas a los Derechos Humanos se interpretarán de conformidad con la Constitución Federal, este ordenamiento y con los tratados internacionales de la materia, favoreciendo en todo tiempo a las personas la protección más amplia.
+En todos los procesos derivados o relativos al presente artículo, las autoridades garantizarán a los involucrados los Derechos Humanos reconocidos en la Constitución Política de los Estados Unidos Mexicanos, en la propia del Estado y en los tratados internacionales de los que el Estado Mexicano sea parte, así como de las garantías para su protección. Las normas relativas a los Derechos Humanos se interpretarán de conformidad con la Constitución Federal, este ordenamiento y con los tratados internacionales de la materia, favoreciendo en todo tiempo a las personas la protección más amplia. (Adición P. O. No. 71, 21-XII-16)
 
 ###### Artículo 38 bis.
 
-*REFORMADO, P.O. 30 DE ABRIL DE 2026*
+El titular del Poder Ejecutivo del Estado, los Diputados de la Legislatura del Estado, los Magistrados del Tribunal Superior de Justicia del Estado, los Magistrados del Tribunal de Disciplina Judicial, los integrantes del Pleno del Órgano de Administración Judicial, los Jueces del Poder Judicial del Estado, los integrantes de los ayuntamientos de los municipios del Estado, los servidores públicos de los organismos constitucionales autónomos, así como los demás servidores públicos estatales y municipales, estarán obligados a presentar, bajo protesta de decir verdad, su declaración patrimonial y de intereses, en los términos que determine la Ley. (Ref.
 
-El titular del Poder Ejecutivo del Estado, los Diputados de la Legislatura del Estado, los Magistrados del Tribunal Superior de Justicia del Estado, los Magistrados del Tribunal de Disciplina Judicial, los integrantes del Pleno del Órgano de Administración Judicial, los Jueces del Poder Judicial del Estado, los integrantes de los ayuntamientos de los municipios del Estado, los servidores públicos de los organismos constitucionales autónomos, así como los demás servidores públicos estatales y municipales, estarán obligados a presentar, bajo protesta de decir verdad, su declaración patrimonial y de intereses, en los términos que determine la Ley.
+P. O. No. 35, 30-IV-26)
 
-#### Capítulo Segundo · Del Sistema Estatal Anticorrupción de Querétaro
+#### Capítulo Segundo · Del Sistema Estatal Anticorrupción de Querétaro (Ref. P. O. No. 71, 21-XII-16)
 
 ###### Artículo 38 ter.
 
-*ADICIONADO, P.O. 21 DE DICIEMBRE DE 2016*
+El Sistema Estatal Anticorrupción de Querétaro es la instancia de coordinación entre las autoridades estatales competentes en la prevención, detección y sanción de responsabilidades administrativas y hechos de corrupción, así como en la fiscalización y control de recursos públicos. La integración, atribuciones y funcionamiento del Sistema, se regirán por lo que dispongan las leyes, atendiendo a las bases siguientes: (Adición P. O. No. 71, 21-XII-16)
 
-El Sistema Estatal Anticorrupción de Querétaro es la instancia de coordinación entre las autoridades estatales competentes en la prevención, detección y sanción de responsabilidades administrativas y hechos de corrupción, así como en la fiscalización y control de recursos públicos. La integración, atribuciones y funcionamiento del Sistema, se regirán por lo que dispongan las leyes, atendiendo a las bases siguientes:
+I. El Sistema contará con: (Adición P. O. No. 71, 21-XII-16)
 
-I. El Sistema contará con:
+a) Un Comité Coordinador que será la instancia responsable de establecer mecanismos de coordinación entre los integrantes del Sistema y tendrá a su cargo el diseño, promoción y evaluación de políticas públicas de combate a la corrupción en la Entidad. (Adición P. O. No. 71, 21-XII-16)
 
-a) Un Comité Coordinador que será la instancia responsable de establecer mecanismos de coordinación entre los integrantes del Sistema y tendrá a su cargo el diseño, promoción y evaluación de políticas públicas de combate a la corrupción en la Entidad.
+El Comité estará integrado por los titulares de la Entidad Superior de Fiscalización del Estado de Querétaro, de la Secretaría de la Contraloría del Poder Ejecutivo del Estado, de la Fiscalía Especializada en el Combate a la Corrupción, por el Presidente del Tribunal de Justicia Administrativa del Estado de Querétaro; el Presidente de la Comisión de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Querétaro, así como por un representante del Tribunal de Disciplina Judicial y otro del Comité de Participación Ciudadana, quien lo presidirá; (Ref. P. O. No. 35, 30-IV-26)
 
-*REFORMADO, P.O. 30 DE ABRIL DE 2026*
+b) Un Comité de Participación Ciudadana, cuyo propósito será el de coadyuvar al cumplimiento de los objetivos del Comité Coordinador, en los términos que establezcan las leyes, así como ser la instancia de vinculación entre las organizaciones sociales y académicas relacionadas con las materias del Sistema Estatal Anticorrupción de Querétaro. (Adición P. O. No. 71, 21-XII-16)
 
-El Comité estará integrado por los titulares de la Entidad Superior de Fiscalización del Estado de Querétaro, de la Secretaría de la Contraloría del Poder Ejecutivo del Estado, de la Fiscalía Especializada en el Combate a la Corrupción, por el Presidente del Tribunal de Justicia Administrativa del Estado de Querétaro; el Presidente de la Comisión de Transparencia, Acceso a la Información Pública y Protección de Datos Personales del Estado de Querétaro, así como por un representante del Tribunal de Disciplina Judicial y otro del Comité de Participación Ciudadana, quien lo presidirá;
+El Comité deberá integrarse por cinco ciudadanos que se hayan destacado por su contribución a la transparencia, la rendición de cuentas o el combate a la corrupción y serán designados en los términos que establezca la Ley; (Adición P.
 
-b) Un Comité de Participación Ciudadana, cuyo propósito será el de coadyuvar al cumplimiento de los objetivos del Comité Coordinador, en los términos que establezcan las leyes, así como ser la instancia de vinculación entre las organizaciones sociales y académicas relacionadas con las materias del Sistema Estatal Anticorrupción de Querétaro.
+O. No. 71, 21-XII-16)
 
-El Comité deberá integrarse por cinco ciudadanos que se hayan destacado por su contribución a la transparencia, la rendición de cuentas o el combate a la corrupción y serán designados en los términos que establezca la Ley;
+II. Asimismo, el Sistema: (Adición P. O. No. 71, 21-XII-16)
 
-II. Asimismo, el Sistema:
+a) Tendrá acceso a la información pública necesaria, adecuada y oportuna para el ejercicio de sus atribuciones. (Adición P. O. No. 71, 21-XII-16)
 
-a) Tendrá acceso a la información pública necesaria, adecuada y oportuna para el ejercicio de sus atribuciones.
+b) Las recomendaciones, políticas públicas e informes que emita deberán tener respuesta de los sujetos públicos a quienes se dirijan y contará con las atribuciones y procedimientos adecuados para dar seguimiento a las mismas. (Adición P. O. No. 71, 21-XII-16)
 
-b) Las recomendaciones, políticas públicas e informes que emita deberán tener respuesta de los sujetos públicos a quienes se dirijan y contará con las atribuciones y procedimientos adecuados para dar seguimiento a las mismas.
+c) Rendirá un informe público a los titulares de los Poderes del Estado, en el que dará cuenta de las acciones anticorrupción, los riesgos identificados, los costos potenciales generados y los resultados de sus recomendaciones. (Adición P. O. No. 71, 21-XII-16)
 
-c) Rendirá un informe público a los titulares de los Poderes del Estado, en el que dará cuenta de las acciones anticorrupción, los riesgos identificados, los costos potenciales generados y los resultados de sus recomendaciones.
-
-#### Capítulo Tercero · Disposiciones Complementarias
+#### Capítulo Tercero · Disposiciones Complementarias (Ref. P. O. No. 71, 21-XII-16)
 
 ###### Artículo 39.
-
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2008*
 
 Esta Constitución es la Norma Fundamental del Estado y podrá ser adicionada o reformada. Para que las adiciones o reformas lleguen a ser parte de la misma, se requiere la aprobación del Constituyente Permanente consistente en: las dos terceras partes del número total de integrantes de la Legislatura del Estado y el voto favorable de las dos terceras partes de los Ayuntamientos. El voto que emitan los Ayuntamientos podrá ser a favor o en contra, debiendo de fundar y motivar el sentido del mismo, y deberán ser convocados por la Legislatura del Estado a participar en sus trabajos de estudio y dictamen.
 
 Si transcurrieran más de treinta días naturales después de que los Ayuntamientos recibieron para su consideración la propuesta de reformas aprobada por la Legislatura del Estado, sin que ésta reciba el acuerdo municipal respectivo, se entenderá que las reformas han sido aprobadas. Cuando se reciban los votos necesarios para la aprobación de las reformas, se procederá de inmediato a su declaración correspondiente.
 
 ###### Artículo 40.
-
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2008*
 
 Esta Constitución no perderá su fuerza ni su vigor aún cuando por cualquier causa se interrumpa su observancia. En caso de que por algún trastorno público se impusiera un gobierno contrario a los principios que ella sanciona, en cuanto el orden y la legalidad se reimplanten, se restablecerá su observancia y con arreglo a ella y a las leyes que en su virtud se hubieran expedido, serán juzgados los que la hubieran interrumpido.
 

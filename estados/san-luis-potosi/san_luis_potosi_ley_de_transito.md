@@ -10,8 +10,16 @@ articles: 126
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=84076&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-10'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-23'
+pending_reforms:
+- published: '2026-12-22'
+  gazette: Periódico Oficial del Estado de San Luis Potosí
+  decree: '0707'
+  in_force: '2026-12-23'
+  articles:
+  - '38'
+  - '41'
 ---
 
 # Ley de Tránsito del Estado de San Luis Potosí

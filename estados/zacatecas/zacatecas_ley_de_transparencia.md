@@ -7,18 +7,18 @@ jurisdiction: Zacatecas
 published: '2025-10-15'
 last_reform: '2026-07-18'
 articles: 173
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=181979&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
+source: https://www.congresozac.gob.mx/65/ley&cual=162&tipo=doc
+publisher: H. Congreso del Estado de Zacatecas
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Ley de Transparencia y Acceso a la Información Pública del Estado de Zacatecas
 
-### Título PRIMERO · DISPOSICIONES GENERALES
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 
-#### Capítulo PRIMERO · OBJETO DE LA LEY
+#### CAPÍTULO PRIMERO · OBJETO DE LA LEY
 
 ###### Artículo 1.
 
@@ -28,9 +28,7 @@ La presente Ley es reglamentaria del artículo 29 de la Constitución Política 
 
 Son objetivos de esta Ley:
 
-*NOTA: EL 13 DE ABRIL DE 2026, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 193/2025, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DE LAS PORCIONES NORMATIVAS DE LA FRACCIÓN I DE ESTE ARTÍCULO INDICADAS CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 21 DE ABRIL DE 2026, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA https://www.scjn.gob.mx/).*
-
-I. Establecer los principios, bases generales y procedimientos para garantizar el derecho de acceso a la información en posesión de cualquier autoridad, entidad, órgano y organismo de los poderes Legislativo, Ejecutivo, Judicial y de los Municipios, organismos autónomos, PARTIDOS POLÍTICOS, fideicomisos y fondos públicos, así como de cualquier persona física, moral O SINDICATO que reciba y ejerza recursos públicos o realice actos de autoridad en los ámbitos estatal y municipal, conforme a los artículos 6o. de la Constitución Política de los Estados Unidos Mexicanos, y 29 de la Constitución Política del Estado Libre y Soberano de Zacatecas;
+I. Establecer los principios, bases generales y procedimientos para garantizar el derecho de acceso a la información en posesión de cualquier autoridad, entidad, órgano y organismo de los poderes Legislativo, Ejecutivo, Judicial y de los Municipios, organismos autónomos, partidos políticos, fideicomisos y fondos públicos, así como de cualquier persona física, moral o sindicato que reciba y ejerza recursos públicos o realice actos de autoridad en los ámbitos estatal y municipal, conforme a los artículos 6o. de la Constitución Política de los Estados Unidos Mexicanos, y 29 de la Constitución Política del Estado Libre y Soberano de Zacatecas;
 
 II. Distribuir las competencias de las Autoridades garantes en materia de transparencia y acceso a la información pública, conforme a sus respectivos ámbitos de responsabilidad;
 
@@ -50,6 +48,8 @@ IX. Propiciar la participación ciudadana en los procesos de toma de decisiones 
 
 X. Establecer los mecanismos necesarios para garantizar el cumplimiento de las disposiciones de esta Ley, a través de la aplicación efectiva de medidas de apremio y sanciones que correspondan.
 
+*NOTA: EL 13 DE ABRIL DE 2026, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 193/2025, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DE LAS PORCIONES NORMATIVAS DE LA FRACCIÓN I DE ESTE ARTÍCULO INDICADAS CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 21 DE ABRIL DE 2026, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA https://www.scjn.gob.mx/).*
+
 ###### Artículo 3.
 
 Para los efectos de la presente Ley se entiende por:
@@ -62,9 +62,7 @@ III. Autoridad garante local: Transparencia para el Pueblo de Zacatecas, órgano
 
 IV. Autoridad garante federal: Transparencia para el Pueblo, órgano administrativo desconcentrado de la Secretaría Anticorrupción y Buen Gobierno;
 
-*NOTA: EL 13 DE ABRIL DE 2026, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 193/2025, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DE LA PORCIÓN NORMATIVA DE LA FRACCIÓN V DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 21 DE ABRIL DE 2026, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA https://www.scjn.gob.mx/).*
-
-V. Autoridades garantes: Órgano de Control y Disciplina del Poder Judicial; los órganos internos de control o equivalentes de los Órganos Constitucionales Autónomos, el órgano interno de control de la Legislatura del Estado; EL INSTITUTO ELECTORAL DEL ESTADO, POR CUANTO HACE AL ACCESO A LA INFORMACIÓN PÚBLICA DE LOS PARTIDOS POLÍTICOS CON ACREDITACIÓN O REGISTRO ESTATAL; EL CENTRO DE CONCILIACIÓN LABORAL DEL ESTADO, POR CUANTO HACE AL ACCESO A LA INFORMACIÓN PÚBLICA DE LOS SINDICATOS, así como la Autoridad garante establecida en la fracción III del presente artículo;
+V. Autoridades garantes: Órgano de Control y Disciplina del Poder Judicial; los órganos internos de control o equivalentes de los Órganos Constitucionales Autónomos, el órgano interno de control de la Legislatura del Estado; el Instituto Electoral del Estado, por cuanto hace al acceso a la información pública de los partidos políticos con acreditación o registro estatal; el Centro de Conciliación Laboral del Estado, por cuanto hace al acceso a la información pública de los sindicatos, así como la Autoridad garante establecida en la fracción III del presente artículo;
 
 VI. Comité de Transparencia: Instancia a la que hace referencia el artículo 30 de la presente Ley;
 
@@ -116,21 +114,23 @@ XIX. Plataforma Nacional: Plataforma Nacional de Transparencia, a la que se hace
 
 XX. Resoluciones de Lectura Fácil: documentos redactados con un lenguaje claro y sencillo, buscando que sean comprensibles para todos, especialmente para personas con dificultades para leer o comprender información compleja;
 
-*ADICIONADA, P.O. 18 DE JULIO DE 2026*
-
 XXI. Sindicato, en singular o plural: A los sindicatos de los trabajadores al servicio de los Poderes del Estado, los municipios y organismos paraestatales;
+
+*Fracción adicionada POG 18-07-2026*
 
 XXII. Sistema Nacional: Sistema Nacional de Acceso a la Información Pública;
 
 XXIII. Subsistema de Transparencia: Subsistema de Transparencia del Estado de Zacatecas, establecido y conformado de acuerdo al Título Segundo Capítulo III de la Ley General;
 
-*NOTA: EL 13 DE ABRIL DE 2026, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 193/2025, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DE LAS PORCIONES NORMATIVAS DE LA FRACCIÓN XXIII DE ESTE ARTÍCULO INDICADAS CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 21 DE ABRIL DE 2026, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA https://www.scjn.gob.mx/).*
-
-XXIV. Sujetos obligados: Cualquier autoridad, entidad, órgano y organismo de los poderes Legislativo, Ejecutivo, Judicial y de los Municipios, organismos autónomos, PARTIDOS POLÍTICOS, fideicomisos y fondos públicos, así como de cualquier persona física, moral O SINDICATO que reciba y ejerza recursos públicos o realice actos de autoridad en el ámbito estatal y municipal;
+XXIV. Sujetos obligados: Cualquier autoridad, entidad, órgano y organismo de los poderes Legislativo, Ejecutivo, Judicial y de los Municipios, organismos autónomos, partidos políticos, fideicomisos y fondos públicos, así como de cualquier persona física, moral o sindicato que reciba y ejerza recursos públicos o realice actos de autoridad en el ámbito estatal y municipal;
 
 XXV. Unidad de Transparencia: Instancia a la que hace referencia el artículo 32 de la presente Ley, y
 
 XXVI. Versión Pública: Documento o expediente en el que se otorga acceso a la información pública, previa eliminación u omisión de aquellas partes o secciones que se encuentren clasificadas conforme a la Ley.
+
+*NOTA: EL 13 DE ABRIL DE 2026, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 193/2025, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DE LA PORCIÓN NORMATIVA DE LA FRACCIÓN V DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 21 DE ABRIL DE 2026, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA https://www.scjn.gob.mx/).*
+
+*NOTA: EL 13 DE ABRIL DE 2026, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 193/2025, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DE LAS PORCIONES NORMATIVAS DE LA FRACCIÓN XXIII DE ESTE ARTÍCULO INDICADAS CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 21 DE ABRIL DE 2026, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA https://www.scjn.gob.mx/).*
 
 ###### Artículo 4.
 
@@ -138,9 +138,9 @@ El derecho humano de acceso a la información comprende solicitar, investigar, d
 
 Toda la información generada, obtenida, adquirida, transformada o en posesión de los sujetos obligados es pública y accesible a cualquier persona en los términos y condiciones que se establezcan en la Ley General, la presente Ley y en los tratados internacionales de los que el Estado mexicano sea parte, así como en las disposiciones jurídicas aplicables;
 
-*REFORMADO, P.O. 18 DE JULIO DE 2026*
-
 La información podrá ser clasificada como reservada temporalmente por razones de interés público o seguridad nacional conforme a los términos establecidos por la Ley General.
+
+*Párrafo reformado POG 18-07-2026*
 
 ###### Artículo 5.
 
@@ -152,7 +152,7 @@ Ninguna persona podrá ser objeto de inquisición judicial o administrativa deri
 
 *NOTA: EL 13 DE ABRIL DE 2026, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 193/2025, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DE LAS PORCIONES NORMATIVAS DE ESTE ARTÍCULO INDICADAS CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 21 DE ABRIL DE 2026, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA https://www.scjn.gob.mx/).*
 
-El Estado garantizará el efectivo acceso de toda persona a la información en posesión de cualquier autoridad, entidad, órgano y organismo de los poderes Legislativo, Ejecutivo, Judicial y de los Municipios, organismos autónomos, PARTIDOS POLÍTICOS, fideicomisos y fondos públicos, así como de cualquier persona física, moral O SINDICATO que reciba y ejerza recursos públicos o realice actos de autoridad en los ámbitos estatal y municipal.
+El Estado garantizará el efectivo acceso de toda persona a la información en posesión de cualquier autoridad, entidad, órgano y organismo de los poderes Legislativo, Ejecutivo, Judicial y de los Municipios, organismos autónomos, partidos políticos, fideicomisos y fondos públicos, así como de cualquier persona física, moral o sindicato que reciba y ejerza recursos públicos o realice actos de autoridad en los ámbitos estatal y municipal.
 
 ###### Artículo 7.
 
@@ -162,9 +162,9 @@ En la aplicación e interpretación de la presente Ley deberá prevalecer el pri
 
 Para el caso de la interpretación, se podrán considerar los criterios, determinaciones y opiniones de las Autoridades garantes y los organismos internacionales en dicha materia.
 
-#### Capítulo SEGUNDO · PRINCIPIOS GENERALES
+#### CAPÍTULO SEGUNDO · PRINCIPIOS GENERALES
 
-##### Sección PRIMERA · PRINCIPIOS RECTORES DE LAS AUTORIDADES GARANTES
+##### SECCIÓN PRIMERA · PRINCIPIOS RECTORES DE LAS AUTORIDADES GARANTES
 
 ###### Artículo 8.
 
@@ -196,7 +196,7 @@ XII. Profesionalismo: Deben sujetar su actuación a conocimientos técnicos, te�
 
 XIII. Transparencia: Dar publicidad a los actos relacionados con sus atribuciones, así como dar acceso a la información que tengan la obligación de documentar.
 
-##### Sección SEGUNDA · PRINCIPIOS EN MATERIA DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA
+##### SECCIÓN SEGUNDA · PRINCIPIOS EN MATERIA DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA
 
 ###### Artículo 9.
 
@@ -252,9 +252,9 @@ I. Sustanciarse de manera sencilla, clara y expedita, conforme a las disposicion
 
 II. Propiciar las condiciones necesarias para garantizar que este sea accesible a cualquier persona, de conformidad con el artículo 1o. de la Constitución Federal.
 
-### Título SEGUNDO · RESPONSABLES EN MATERIA DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN
+### TÍTULO SEGUNDO · RESPONSABLES EN MATERIA DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN
 
-#### Capítulo PRIMERO · SUJETOS OBLIGADOS
+#### CAPÍTULO PRIMERO · SUJETOS OBLIGADOS
 
 ###### Artículo 19.
 
@@ -308,7 +308,7 @@ Los sujetos obligados serán responsables del cumplimiento de las obligaciones, 
 
 Los fideicomisos y fondos públicos, considerados entidades paraestatales, deberán dar cumplimiento a las obligaciones establecidas en las leyes a que se refiere el artículo anterior por sí mismos, a través de sus propias áreas, unidades de transparencia y comités de transparencia. En el caso de los fideicomisos y fondos públicos que no cuenten con estructura orgánica y, por lo tanto, no sean considerados una entidad paraestatal, así como de los mandatos públicos y demás contratos análogos, cumplirán con las obligaciones de esta Ley, a través de la unidad administrativa responsable de coordinar su operación.
 
-#### Capítulo SEGUNDO · SUBSISTEMA DE TRANSPARENCIA
+#### CAPÍTULO SEGUNDO · SUBSISTEMA DE TRANSPARENCIA
 
 ###### Artículo 23.
 
@@ -354,7 +354,7 @@ Las decisiones del Comité del Subsistema de Transparencia se tomarán por mayor
 
 El Comité del Subsistema de Transparencia podrá invitar a sesionar, de acuerdo a la naturaleza de los asuntos a tratar, a la ciudadanía, instituciones, y representantes de los sujetos obligados, y tendrá como invitados permanentes a los ayuntamientos para el desahogo de las reuniones del mismo. En todo caso, los sujetos obligados tendrán la potestad de solicitar ser invitados a dichas sesiones.
 
-#### Capítulo TERCERO · AUTORIDADES GARANTES
+#### CAPÍTULO TERCERO · AUTORIDADES GARANTES
 
 ###### Artículo 27.
 
@@ -406,7 +406,7 @@ XIX. Las demás atribuciones que les confiera esta Ley y otras disposiciones apl
 
 Las Autoridades garantes para el ejercicio y desempeño de las atribuciones que les otorga la presente Ley, tendrán la naturaleza jurídica, adscripción y estructura administrativa que se establezca en sus respectivos Reglamentos Internos, análogos o acuerdos de carácter general, en el ámbito de sus respectivas competencias.
 
-#### Capítulo CUARTO · COMITÉS DE TRANSPARENCIA
+#### CAPÍTULO CUARTO · COMITÉS DE TRANSPARENCIA
 
 ###### Artículo 30.
 
@@ -442,7 +442,7 @@ VII. Solicitar y autorizar la ampliación del plazo de reserva de la informació
 
 VIII. Las demás que se desprendan de las disposiciones jurídicas aplicables.
 
-#### Capítulo QUINTO · UNIDADES DE TRANSPARENCIA
+#### CAPÍTULO QUINTO · UNIDADES DE TRANSPARENCIA
 
 ###### Artículo 32.
 
@@ -486,9 +486,9 @@ Las Unidades de Transparencia deben contar con las condiciones mínimas de opera
 
 Los sujetos obligados deberán capacitar al personal que integra las Unidades de Transparencia, de conformidad con los lineamientos que para dicho efecto emita el Sistema Nacional.
 
-### Título TERCERO · CULTURA DE TRANSPARENCIA Y APERTURA INSTITUCIONAL
+### TÍTULO TERCERO · CULTURA DE TRANSPARENCIA Y APERTURA INSTITUCIONAL
 
-#### Capítulo PRIMERO · PROMOCIÓN DE LA TRANSPARENCIA Y EL DERECHO DE ACCESO A LA INFORMACIÓN
+#### CAPÍTULO PRIMERO · PROMOCIÓN DE LA TRANSPARENCIA Y EL DERECHO DE ACCESO A LA INFORMACIÓN
 
 ###### Artículo 35.
 
@@ -526,7 +526,7 @@ XI. En la implementación de estos mecanismos se procurará la coordinación con
 
 Para evitar el dispendio de recursos públicos y la duplicidad de programas, las Autoridades garantes y los sujetos obligados, únicamente podrán destinar recursos a la promoción y la difusión de la Transparencia y el Acceso a la Información Pública, mediante las acciones y políticas que se ejecuten en coordinación con el Comité del Subsistema de Acceso a la Información.
 
-#### Capítulo SEGUNDO · TRANSPARENCIA CON SENTIDO SOCIAL
+#### CAPÍTULO SEGUNDO · TRANSPARENCIA CON SENTIDO SOCIAL
 
 ###### Artículo 38.
 
@@ -542,7 +542,7 @@ El Sistema Nacional emitirá los criterios para evaluar la efectividad de la pol
 
 La información que se publique, como resultado de las políticas de transparencia, deberá permitir la generación de conocimiento público útil, para disminuir asimetrías de la información, mejorar los accesos a trámites y servicios, optimizar la toma de decisiones de autoridades o cualquier persona y deberá tener un objeto claro enfocado en las necesidades de sectores de la sociedad determinados o determinables.
 
-#### Capítulo TERCERO · APERTURA INSTITUCIONAL
+#### CAPÍTULO TERCERO · APERTURA INSTITUCIONAL
 
 ###### Artículo 41.
 
@@ -562,9 +562,9 @@ III. Procurar mecanismos que fortalezcan la participación y la colaboración de
 
 Las autoridades garantes deberán realizar acciones en materia de datos abiertos y gobierno abierto conforme a la normatividad aplicable.
 
-### Título CUARTO · OBLIGACIONES DE TRANSPARENCIA
+### TÍTULO CUARTO · OBLIGACIONES DE TRANSPARENCIA
 
-#### Capítulo PRIMERO · DISPOSICIONES GENERALES
+#### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
 
 ###### Artículo 44.
 
@@ -620,7 +620,7 @@ Los sujetos obligados y las personas particulares serán responsables de los dat
 
 Los sujetos obligados no podrán difundir, distribuir o comercializar los datos personales contenidos en los sistemas de información, desarrollados en el ejercicio de sus funciones, salvo que haya mediado el consentimiento expreso, por escrito o por un medio de autenticación similar, de las personas a que haga referencia la información de acuerdo a las disposiciones jurídicas aplicables. Lo anterior, sin perjuicio a lo establecido por el artículo 119 de la Ley General.
 
-#### Capítulo SEGUNDO · OBLIGACIONES DE TRANSPARENCIA COMUNES
+#### CAPÍTULO SEGUNDO · OBLIGACIONES DE TRANSPARENCIA COMUNES
 
 ###### Artículo 53.
 
@@ -676,7 +676,7 @@ j) Mecanismos de exigibilidad;
 
 k) Mecanismos de evaluación, informes de evaluación y seguimiento de recomendaciones;
 
-l) Indicadores con nombre, definición, método de cálculo, unidad de medida, dimensión, frecuencia de medición, nombre de las bases de datos utilizadas para su cálculo;
+l) Indicadores con nombre, definición, método de cálculo, unidad de medida, dimensión, frecuencia de medición, nombre de las bases de datos utilizadas parasu cálculo;
 
 m) Formas de participación social;
 
@@ -810,7 +810,9 @@ Los sujetos obligados deberán informar a las Autoridades garantes de forma fund
 
 Una vez que cuenten con la validación de referencia los sujetos obligados procederán a publicarlas en la Plataforma Nacional.
 
-#### Capítulo TERCERO · OBLIGACIONES DE TRANSPARENCIA ESPECÍFICAS DE LOS SUJETOS OBLIGADOS
+#### CAPÍTULO TERCERO · OBLIGACIONES DE TRANSPARENCIA ESPECÍFICAS
+
+DE LOS SUJETOS OBLIGADOS
 
 ###### Artículo 54.
 
@@ -1132,13 +1134,13 @@ V. Las actas de asamblea;
 
 VI. Los reglamentos interiores de trabajo;
 
-*REFORMADA, P.O. 18 DE JULIO DE 2026*
-
 VII. El tabulador, convenios y las condiciones generales de trabajo, y
 
-*REFORMADA, P.O. 18 DE JULIO DE 2026*
+*Fracción reformada POG 18-07-2026*
 
 VIII. Todos los documentos contenidos en el Expediente de registro sindical.
+
+*Fracción reformada POG 18-07-2026*
 
 Las autoridades administrativas y jurisdiccionales en materia laboral deberán expedir copias de los documentos que obren en los expedientes de los registros a las personas solicitantes que los requieran, de conformidad con el procedimiento de acceso a la información.
 
@@ -1176,7 +1178,9 @@ IV. Coadyuvar en la revisión de la información que sea considerada de interés
 
 El Subsistema de Transparencia coadyuvará en la revisión de la información que sea considerada de interés público.
 
-#### Capítulo CUARTO · OBLIGACIONES ESPECÍFICAS DE LAS PERSONAS FÍSICAS O MORALES QUE RECIBEN Y EJERCEN RECURSOS PÚBLICOS O EJERCEN ACTOS DE AUTORIDAD
+#### CAPÍTULO CUARTO · OBLIGACIONES ESPECÍFICAS DE LAS PERSONAS FÍSICAS O MORALES QUE RECIBEN Y EJERCEN RECURSOS PÚBLICOS
+
+O EJERCEN ACTOS DE AUTORIDAD
 
 ###### Artículo 65.
 
@@ -1196,7 +1200,7 @@ II. Revisar el listado que remitió la persona física o moral en la medida en q
 
 III. Determinar las obligaciones de transparencia que deben cumplir y los plazos para ello.
 
-#### Capítulo QUINTO · VERIFICACIÓN DE LAS OBLIGACIONES DE TRANSPARENCIA
+#### CAPÍTULO QUINTO · VERIFICACIÓN DE LAS OBLIGACIONES DE TRANSPARENCIA
 
 ###### Artículo 67.
 
@@ -1228,7 +1232,7 @@ II. Emitir un dictamen en el que podrán determinar que el sujeto obligado se aj
 
 III. El sujeto obligado deberá informar a la autoridad garante sobre el cumplimento de los requerimientos del dictamen, y
 
-IV. Las Autoridades garantes verificarán el cumplimiento a la resolución una vez transcurrido el plazo señalado en la fracción II de este artículo y si considera que se dio cumplimiento (sic) los requerimientos del dictamen, se emitirá un acuerdo de cumplimiento.
+IV. Las Autoridades garantes verificarán el cumplimiento a la resolución una vez transcurrido el plazo señalado en la fracción II de este artículo y si considera que se dio cumplimiento los requerimientos del dictamen, se emitirá un acuerdo de cumplimiento.
 
 Las Autoridades garantes podrán solicitar los informes complementarios al sujeto obligado que requiera para allegarse de los elementos de juicio que considere necesarios para llevar a cabo la verificación.
 
@@ -1238,7 +1242,7 @@ En caso de que las Autoridades garantes consideren que subsiste el incumplimient
 
 Adicionalmente, las Autoridades garantes podrán emitir recomendaciones a los sujetos obligados, a fin de procurar que los formatos en que se publique la información, sea de mayor utilidad.
 
-#### Capítulo SEXTO · DENUNCIA POR INCUMPLIMIENTO A LAS OBLIGACIONES DE TRANSPARENCIA
+#### CAPÍTULO SEXTO · DENUNCIA POR INCUMPLIMIENTO A LAS OBLIGACIONES DE TRANSPARENCIA
 
 ###### Artículo 73.
 
@@ -1352,9 +1356,11 @@ Cuando las Autoridades garantes consideren que existe un incumplimiento total o 
 
 En caso de que las Autoridades garantes consideren que subsiste el incumplimiento total o parcial de la resolución, en un plazo no mayor a cinco días posteriores al aviso de incumplimiento al superior jerárquico de las personas servidoras públicas responsables del mismo, se emitirá un acuerdo de incumplimiento y, en su caso, se impondrán las medidas de apremio o determinaciones que resulten procedentes, así mismo, dará vista a la autoridad competente en materia de responsabilidades administrativas.
 
-### Título QUINTO · INFORMACIÓN CLASIFICADA
+### TÍTULO QUINTO · INFORMACIÓN CLASIFICADA
 
-#### Capítulo PRIMERO · DISPOSICIONES GENERALES DE LA CLASIFICACIÓN Y DESCLASIFICACIÓN DE LA INFORMACIÓN
+#### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES DE LA CLASIFICACIÓN
+
+Y DESCLASIFICACIÓN DE LA INFORMACIÓN
 
 ###### Artículo 87.
 
@@ -1450,7 +1456,7 @@ Los documentos clasificados serán debidamente custodiados y conservados, confor
 
 La información contenida en las obligaciones de transparencia no podrá omitirse en las Versiones Públicas.
 
-#### Capítulo SEGUNDO · INFORMACIÓN RESERVADA
+#### CAPÍTULO SEGUNDO · INFORMACIÓN RESERVADA
 
 ###### Artículo 99.
 
@@ -1492,7 +1498,7 @@ I. Se trate de violaciones graves de derechos humanos o delitos de lesa humanida
 
 II. Se trate de información relacionada con actos de corrupción acreditados de acuerdo con las leyes aplicables.
 
-#### Capítulo TERCERO · INFORMACIÓN CONFIDENCIAL
+#### CAPÍTULO TERCERO · INFORMACIÓN CONFIDENCIAL
 
 ###### Artículo 102.
 
@@ -1536,7 +1542,7 @@ V. Cuando se transmita entre sujetos obligados y entre estos y los sujetos de de
 
 Para efectos de la fracción IV del presente artículo, la Autoridad garante, debidamente fundada y motivada, deberá aplicar la prueba de interés público. Además, se deberá corroborar una conexión patente entre la información confidencial y un tema de interés público y la proporcionalidad entre la invasión a la intimidad ocasionada por la divulgación de la información confidencial y el interés público de la información.
 
-#### Capítulo CUARTO · VERSIONES PÚBLICAS
+#### CAPÍTULO CUARTO · VERSIONES PÚBLICAS
 
 ###### Artículo 107.
 
@@ -1550,9 +1556,9 @@ Para la realización de versiones públicas, los sujetos obligados deberán proc
 
 En las versiones públicas no podrá omitirse la información que constituya obligaciones de transparencia previstas en la presente Ley.
 
-### Título SEXTO · PROCEDIMIENTOS DE ACCESO A LA INFORMACIÓN PÚBLICA
+### TÍTULO SEXTO · PROCEDIMIENTOS DE ACCESO A LA INFORMACIÓN PÚBLICA
 
-#### Capítulo I · PROCEDIMIENTO DE ACCESO A LA INFORMACIÓN
+#### CAPÍTULO I · PROCEDIMIENTO DE ACCESO A LA INFORMACIÓN
 
 ###### Artículo 110.
 
@@ -1692,7 +1698,7 @@ Cuando se requiera un dato estadístico o numérico, y el resultado de la búsqu
 
 Las personas físicas y morales que reciban y ejerzan recursos públicos o realicen actos de autoridad, serán responsables del cumplimiento de los plazos y términos para otorgar acceso a la información.
 
-#### Capítulo SEGUNDO · CUOTAS DE ACCESO
+#### CAPÍTULO SEGUNDO · CUOTAS DE ACCESO
 
 ###### Artículo 130.
 
@@ -1712,9 +1718,11 @@ La información deberá ser entregada sin costo, cuando implique la entrega de n
 
 Si la persona solicitante aporta un medio de almacenamiento electrónico, ya sea memoria USB, CD o DVD, para recibir la información solicitada, la entrega de dicha información se realizará sin costo alguno.
 
-### Título SÉPTIMO · PROCEDIMIENTOS DE IMPUGNACIÓN EN MATERIA DE ACCESO A LA INFORMACIÓN PÚBLICA
+### TÍTULO SÉPTIMO · PROCEDIMIENTOS DE IMPUGNACIÓN EN MATERIA DE
 
-#### Capítulo PRIMERO · RECURSO DE REVISIÓN
+ACCESO A LA INFORMACIÓN PÚBLICA
+
+#### CAPÍTULO PRIMERO · RECURSO DE REVISIÓN
 
 ###### Artículo 131.
 
@@ -1908,13 +1916,13 @@ Las personas particulares podrán impugnar las determinaciones o resoluciones de
 
 Los juicios de amparo serán sustanciados por jueces y tribunales especializados en los términos del artículo 94 de la Constitución Federal.
 
-#### Capítulo SEGUNDO · RECURSO DE INCONFORMIDAD
+#### CAPÍTULO SEGUNDO · RECURSO DE INCONFORMIDAD
 
 ###### Artículo 149.
 
 Tratándose de las resoluciones a los recursos de revisión de las Autoridades garantes cuando las mismas se encuentren vinculadas con solicitudes de información concernientes a recursos públicos federales, las personas particulares podrán acudir ante la Autoridad garante federal y presentar el recurso de inconformidad de acuerdo a lo establecido en el Título Octavo Capítulo II de la Ley General.
 
-#### Capítulo TERCERO · CUMPLIMIENTO DE LAS RESOLUCIONES
+#### CAPÍTULO TERCERO · CUMPLIMIENTO DE LAS RESOLUCIONES
 
 ###### Artículo 150.
 
@@ -1940,21 +1948,21 @@ II. Notificará al superior jerárquico del responsable de dar cumplimiento, par
 
 III. Determinarán las medidas de apremio o sanciones, según corresponda, que deberán imponerse o las acciones procedentes que deberán aplicarse, de conformidad con lo señalado en el siguiente Título.
 
-#### Capítulo CUARTO · CRITERIOS DE INTERPRETACIÓN
+#### CAPÍTULO CUARTO · CRITERIOS DE INTERPRETACIÓN
 
 ###### Artículo 153.
 
 La Autoridad garante local aplicará los criterios de carácter orientador que emita la Autoridad garante federal que se establecerán por reiteración al resolver tres casos análogos de manera consecutiva en el mismo sentido, derivados de resoluciones que hayan causado estado, en los términos de la Ley General.
 
-### Título OCTAVO · MEDIDAS DE APREMIO Y SANCIONES
+### TÍTULO OCTAVO · MEDIDAS DE APREMIO Y SANCIONES
 
-#### Capítulo PRIMERO · MEDIDAS DE APREMIO
+#### CAPÍTULO PRIMERO · MEDIDAS DE APREMIO
 
 ###### Artículo 154.
 
 *NOTA: EL 13 DE ABRIL DE 2026, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 193/2025, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DE LA PORCIÓN NORMATIVA DEL PRIMER PÁRRAFO DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 21 DE ABRIL DE 2026, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA https://www.scjn.gob.mx/).*
 
-Las Autoridades garantes, en sus respectivos ámbitos de competencia, podrán imponer a la persona servidora pública encargada de cumplir con la resolución, O A LAS Y LOS MIEMBROS DE LOS SINDICATOS, PARTIDOS POLÍTICOS o a la persona física o moral responsable, las siguientes medidas de apremio para asegurar el cumplimiento de sus determinaciones:
+Las Autoridades garantes, en sus respectivos ámbitos de competencia, podrán imponer a la persona servidora pública encargada de cumplir con la resolución, o a las y los miembros de los sindicatos, partidos políticos o a la persona física o moral responsable, las siguientes medidas de apremio para asegurar el cumplimiento de sus determinaciones:
 
 I. Amonestación pública, o
 
@@ -2006,7 +2014,7 @@ Las multas que fijen las Autoridades garantes tendrán el carácter de crédito 
 
 Será supletorio a los mecanismos de notificación, sustanciación de los procedimientos y ejecución de medidas de apremio, lo dispuesto en la Ley del Procedimiento Administrativo del Estado y Municipios de Zacatecas y en el Código de Procedimientos Civiles para el Estado de Zacatecas.
 
-#### Capítulo SEGUNDO · SANCIONES
+#### CAPÍTULO SEGUNDO · SANCIONES
 
 ###### Artículo 162.
 
@@ -2074,11 +2082,11 @@ Las conductas a que se refiere el artículo 163 serán sancionadas por las Autor
 
 *NOTA: EL 13 DE ABRIL DE 2026, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 193/2025, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DEL PRIMER PÁRRAFO DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 21 DE ABRIL DE 2026, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA https://www.scjn.gob.mx/).*
 
-ANTE INCUMPLIMIENTOS EN MATERIA DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN POR PARTE DE LOS PARTIDOS POLÍTICOS, LAS AUTORIDADES GARANTES DARÁN VISTA AL INSTITUTO ELECTORAL DEL ESTADO, PARA QUE RESUELVA LO CONDUCENTE, SIN PERJUICIO DE LAS SANCIONES ESTABLECIDAS PARA LOS PARTIDOS POLÍTICOS EN LAS LEYES APLICABLES.
+Ante incumplimientos en materia de transparencia y acceso a la información por parte de los partidos políticos, las Autoridades garantes darán vista al Instituto Electoral del Estado, para que resuelva lo conducente, sin perjuicio de las sanciones establecidas para los partidos políticos en las leyes aplicables.
+
+En el caso de probables infracciones relacionadas con fideicomisos o fondos públicos, sindicatos o personas físicas o morales que reciban y ejerzan recursos públicos o realicen actos de autoridad, las Autoridades garantes deberán dar vista al Órgano Interno de Control del sujeto obligado relacionado con éstos, cuando sean personas servidoras públicas, con el fin de que instrumenten los procedimientos administrativos a que haya lugar.
 
 *NOTA: EL 13 DE ABRIL DE 2026, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 193/2025, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DE LA PORCIÓN NORMATIVA DEL PÁRRAFO SEGUNDO DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 21 DE ABRIL DE 2026, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA https://www.scjn.gob.mx/).*
-
-En el caso de probables infracciones relacionadas con fideicomisos o fondos públicos, SINDICATOS o personas físicas o morales que reciban y ejerzan recursos públicos o realicen actos de autoridad, las Autoridades garantes deberán dar vista al Órgano Interno de Control del sujeto obligado relacionado con éstos, cuando sean personas servidoras públicas, con el fin de que instrumenten los procedimientos administrativos a que haya lugar.
 
 ###### Artículo 167.
 
@@ -2128,47 +2136,29 @@ Las personas físicas o morales que reciban y ejerzan recursos públicos o ejerz
 
 ## TRANSITORIOS
 
-**Transitorio Primero.**
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial Órgano del Gobierno del Estado de Zacatecas.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial Órgano del Gobierno del Estado de Zacatecas.
+Segundo. Se abroga la Ley de Transparencia y Acceso a la Información Pública del Estado de Zacatecas, aprobada mediante Decreto 603 y publicada en el Periódico Oficial, Órgano del Gobierno del Estado de Zacatecas, el 2 de junio del 2016.
 
-**Transitorio Segundo.**
-
-Se abroga la Ley de Transparencia y Acceso a la Información Pública del Estado de Zacatecas, aprobada mediante Decreto 603 y publicada en el Periódico Oficial, Órgano del Gobierno del Estado de Zacatecas, el 2 de junio del 2016.
-
-**Transitorio Tercero.**
-
-Las personas servidoras públicas del Instituto Zacatecano de Transparencia, Acceso a la Información y Protección de Datos Personales que dejen de prestar sus servicios en el mencionado Instituto y que estén obligadas a presentar declaración patrimonial y de intereses, de conformidad con las disposiciones jurídicas aplicables, lo realizarán en los sistemas de la Secretaría de la Función Pública habilitados para tales efectos o en los medios que esta determine y conforme a la normativa aplicable. Lo anterior también es aplicable a las personas que se hayan desempeñado como servidoras públicas en el mencionado Instituto y que a la fecha de entrada en vigor del presente Decreto aún tengan pendiente cumplir con la presentación de la declaración patrimonial y de intereses final.
+Tercero. Las personas servidoras públicas del Instituto Zacatecano de Transparencia, Acceso a la Información y Protección de Datos Personales que dejen de prestar sus servicios en el mencionado Instituto y que estén obligadas a presentar declaración patrimonial y de intereses, de conformidad con las disposiciones jurídicas aplicables, lo realizarán en los sistemas de la Secretaría de la Función Pública habilitados para tales efectos o en los medios que esta determine y conforme a la normativa aplicable. Lo anterior también es aplicable a las personas que se hayan desempeñado como servidoras públicas en el mencionado Instituto y que a la fecha de entrada en vigor del presente Decreto aún tengan pendiente cumplir con la presentación de la declaración patrimonial y de intereses final.
 
 Las personas que dentro de los diez días previos a la entrada en vigor del presente Decreto se hayan desempeñado como personas servidoras públicas del Instituto Zacatecano de Transparencia, Acceso a la Información y Protección de Datos Personales, con función de nivel de Director, análogo o superior, incluyendo a las personas Comisionadas, deben presentar acta administrativa de transferencia, conforme a los formatos y directrices que establezca la Comisión de Transición. Dicha entrega no implica liberación alguna de responsabilidades que pudiera llegarse a determinar por la autoridad competente con posterioridad.
 
 La Secretaría de la Función Pública del Poder Ejecutivo tendrá las facultades del Órgano Interno de Control del Instituto Zacatecano de Transparencia, Acceso a la Información y Protección de Datos Personales conforme a la Ley General de Responsabilidades Administrativas, a partir de la extinción del organismo.
 
-**Transitorio Cuarto.**
+Cuarto. El titular de Transparencia para el Pueblo de Zacatecas será nombrado por el Gobernador del Estado en un plazo que no podrá exceder de 15 días hábiles posteriores a la entrada en vigor del presente Decreto.
 
-El titular de Transparencia para el Pueblo de Zacatecas será nombrado por el Gobernador del Estado en un plazo que no podrá exceder de 15 días hábiles posteriores a la entrada en vigor del presente Decreto.
+Quinto. La Secretaría de la Función Pública realizará la transferencia del personal y de los recursos materiales necesarios para el funcionamiento de Transparencia para el Pueblo de Zacatecas, en un plazo máximo que no podrá exceder de 30 días hábiles a la entrada en vigor del presente Decreto.
 
-**Transitorio Quinto.**
+Sexto. La Secretaría de la Función Pública podrá transferir en comodato bienes materiales para el funcionamiento de las diferentes Autoridades Garantes conforme a la disponibilidad y a la necesidad, para que dichas autoridades puedan instalarse y comenzar a funcionar.
 
-La Secretaría de la Función Pública realizará la transferencia del personal y de los recursos materiales necesarios para el funcionamiento de Transparencia para el Pueblo de Zacatecas, en un plazo máximo que no podrá exceder de 30 días hábiles a la entrada en vigor del presente Decreto.
-
-**Transitorio Sexto.**
-
-La Secretaría de la Función Pública podrá transferir en comodato bienes materiales para el funcionamiento de las diferentes Autoridades Garantes conforme a la disponibilidad y a la necesidad, para que dichas autoridades puedan instalarse y comenzar a funcionar.
-
-**Transitorio Séptimo.**
-
-Los plazos y términos de recepción de documentos, juicios contenciosos, recursos y demás medios de impugnación presentados ante el Instituto Zacatecano de Transparencia Acceso a la Información y Protección de Datos Personales y la Secretaría de la Función Pública y demás Autoridades Garantes estarán suspendidos hasta 120 días naturales improrrogables, posteriores a la entrada en vigor del presente Decreto; con excepción de las solicitudes de acceso a la información que se tramitan mediante la PNT o a través de cualquier medio reconocido para realizarlas.
+Séptimo. Los plazos y términos de recepción de documentos, juicios contenciosos, recursos y demás medios de impugnación presentados ante el Instituto Zacatecano de Transparencia Acceso a la Información y Protección de Datos Personales y la Secretaría de la Función Pública y demás Autoridades Garantes estarán suspendidos hasta 120 días naturales improrrogables, posteriores a la entrada en vigor del presente Decreto; con excepción de las solicitudes de acceso a la información que se tramitan mediante la PNT o a través de cualquier medio reconocido para realizarlas.
 
 Dicho plazo podrá acotarse mediante declaratoria pública que emitan las Autoridades Garantes en el ámbito de su competencia, informando a los ciudadanos que han concluido con sus procesos de instalación y se encuentran en condiciones de reiniciar la atención de trámites, en dicho supuesto la suspensión concluirá al día siguiente de que se realice la publicación de dicha declaratoria.
 
-**Transitorio Octavo.**
+Octavo. Cumplido el plazo de extinción del Instituto Zacatecano de Transparencia, Acceso a la Información y Protección de Datos Personales, establecido en el artículo segundo transitorio del Decreto número 124, del 7 de junio de 2025, por el cual se emitieron reformas y adiciones a la Constitución Política del Estado Libre y Soberano de Zacatecas, en materia de simplificación orgánica, la persona servidora pública que, previo a la extinción, ocupaba la presidencia de dicho Organismo, asumirá las facultades y obligaciones de liquidadora en los términos de la normatividad aplicable.
 
-Cumplido el plazo de extinción del Instituto Zacatecano de Transparencia, Acceso a la Información y Protección de Datos Personales, establecido en el artículo segundo transitorio del Decreto número 124, del 7 de junio de 2025, por el cual se emitieron reformas y adiciones a la Constitución Política del Estado Libre y Soberano de Zacatecas, en materia de simplificación orgánica, la persona servidora pública que, previo a la extinción, ocupaba la presidencia de dicho Organismo, asumirá las facultades y obligaciones de liquidadora en los términos de la normatividad aplicable.
-
-**Transitorio Noveno.**
-
-La Legislatura del Estado tendrá un plazo improrrogable de 90 días naturales, posteriores a la entrada en vigor del presente Decreto para actualizar y reformar las leyes que determinan atribuciones u obligaciones en materia de transparencia y protección de datos personales.
+Noveno. La Legislatura del Estado tendrá un plazo improrrogable de 90 días naturales, posteriores a la entrada en vigor del presente Decreto para actualizar y reformar las leyes que determinan atribuciones u obligaciones en materia de transparencia y protección de datos personales.
 
 COMUNÍQUESE AL EJECUTIVO DEL ESTADO PARA SU PROMULGACIÓN Y PUBLICACIÓN.
 
@@ -2178,16 +2168,12 @@ Y para que llegue al conocimiento de todos y se le dé el debido cumplimiento, m
 
 DADO en el Despacho del Poder Ejecutivo, a los diez días del mes de julio del año dos mil veinticinco. GOBERNADOR DEL ESTADO.- DAVID MONREAL ÁVILA. SECRETARIO GENERAL DE GOBIERNO.- RODRIGO REYES MUGÜERZA. Rúbricas.
 
-*[N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.]*
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (15 DE OCTUBRE DE 2025). PUBLICACIÓN ORIGINAL.
 
-P.O. 18 DE JULIO DE 2026.
+PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (18 DE JULIO DE 2026).
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NO. 332.- SE ADICIONA UNA FRACCIÓN XXI AL ARTÍCULO 3 Y SE RECORREN LAS DEMÁS EN SU ORDEN, SE REFORMA AL (SIC) PÁRRAFO TERCERO DEL ARTÍCULO 4o Y SE REFORMAN LAS FRACCIONES VII Y VIII DEL ARTÍCULO 62, TODOS DE LA LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA DEL ESTADO DE ZACATECAS".]*
+DECRETO No. 332.- Se adiciona una fracción XXI al artículo 3 y se recorren las demás en su orden, se reforma al párrafo tercero del artículo 4o y se reforman las fracciones VII y VIII del artículo 62, todos de la Ley de Transparencia y Acceso a la Información Pública del Estado de Zacatecas.
 
-**Artículo primero.**
+Artículo primero. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
-
-**Artículo segundo.**
-
-Se derogan las disposiciones que contravengan al presente Decreto.
+Artículo segundo. Se derogan las disposiciones que contravengan al presente Decreto.

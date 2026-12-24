@@ -7,16 +7,17 @@ jurisdiction: San Luis Potosí
 published: '2016-05-09'
 last_reform: '2025-10-02'
 articles: 219
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=114679&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
+source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2025/10/Ley%20de%20Transparencia%20y%20Acceso%20a%20la%20Informacion%20%28al%2002%20octubre%202025%29.pdf
+publisher: H. Congreso del Estado de San Luis Potosí
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
+transitory_source: 'Suprema Corte de Justicia de la Nación: el congreso publica menos transitorios'
 ---
 
 # Ley de Transparencia y Acceso a la Información Pública del Estado de San Luis Potosí
 
-### Título PRIMERO · DISPOSICIONES GENERALES
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 
 #### Capítulo I · Objeto de la Ley
 
@@ -26,7 +27,9 @@ La presente Ley es de orden público y de observancia general en el Estado de Sa
 
 Tiene por objeto transparentar el ejercicio de la función pública y establecer los principios, bases generales y procedimientos para garantizar a toda persona el derecho humano de acceso a la información en posesión de cualquier autoridad, entidad, órgano y organismo de los poderes, Legislativo; Ejecutivo; y Judicial; organismos autónomos; partidos políticos; fideicomisos y fondos públicos; así como de cualquier persona física, moral o sindicato que reciba y ejerza recursos públicos o realice actos de autoridad en el ámbito estatal y municipal.
 
-*REFORMADO, P.O. 4 DE JUNIO DE 2019*
+*REFORMADO, P.O. 29 DE ABRIL DE 2017*
+
+*REFORMADO, P.O. 05 DE JUNIO DE 2019*
 
 La Ley General de Transparencia y Acceso a la Información Pública, los lineamientos que determine el Sistema Nacional de Transparencia, la Constitución Política del Estado de San Luis Potosí, la Ley de Responsabilidades Administrativas para el Estado de San Luis Potosí, el Código Procesal Administrativo para el Estado de San Luis Potosí, y demás disposiciones relacionadas con el derecho de acceso a la información y la protección de datos personales, se aplicarán de manera supletoria en lo no previsto por esta Ley.
 
@@ -64,7 +67,7 @@ III. CEGAIP: la Comisión Estatal de Garantía de Acceso a la Información Públ
 
 IV. Comisionado Numerario: la persona integrante del Pleno de la Comisión;
 
-V. Comisionado Supernumerario: las personas elegidas por el Congreso del Estado que suplirán en el orden de su nombramiento las ausencias y excusas de los comisionados numerarios;
+V. Comisionado Supernumerario. las personas elegidas por el Congreso del Estado que suplirán en el orden de su nombramiento las ausencias y excusas de los comisionados numerarios;
 
 VI. Comité de Transparencia: la instancia a la que hace referencia el artículo 43 de la Ley General de Transparencia y Acceso a la Información Pública;
 
@@ -72,7 +75,7 @@ VII. Consejo: el Consejo Consultivo de la CEGAIP;
 
 VIII. Consejero: La persona integrante del Consejo de la CEGAIP;
 
-IX. Cultura de Transparencia: al conjunto de acciones de los sujetos obligados y de la sociedad, encaminadas a enriquecer el conocimiento, la experiencia, la práctica y los hábitos de las personas en el servicio público y de las personas en general, para que mediante la gestión de aquéllos y el ejercicio de los derechos de éstas, compartan la convicción de fomentar la transparencia y la rendición de cuentas gubernamental; el derecho de acceso a la información pública; y el derecho a la protección de datos personales;
+IX. Cultura de Transparencia. al conjunto de acciones de los sujetos obligados y de la sociedad, encaminadas a enriquecer el conocimiento, la experiencia, la práctica y los hábitos de las personas en el servicio público y de las personas en general, para que mediante la gestión de aquéllos y el ejercicio de los derechos de éstas, compartan la convicción de fomentar la transparencia y la rendición de cuentas gubernamental; el derecho de acceso a la información pública; y el derecho a la protección de datos personales;
 
 X. Datos abiertos: los datos digitales de carácter público que son accesibles en línea que pueden ser usados, reutilizados y redistribuidos por cualquier persona y que tienen las siguientes características:
 
@@ -110,7 +113,7 @@ XV. Formatos abiertos: conjunto de características técnicas y de presentación
 
 XVI. Formatos accesibles: cualquier manera o forma alternativa que dé acceso a las personas solicitantes de información, en forma tan viable y cómoda como la de las personas sin discapacidad ni otras dificultades para acceder a cualquier texto impreso y/o cualquier otro formato convencional en el que la información pueda encontrarse;
 
-XVII. Información confidencial: la información en posesión de los sujetos obligados que refiera a datos personales; la que se refiere a los secretos bancario, fiduciario, industrial, comercial, fiscal, bursátil y postal cuya titularidad corresponda a particulares, sujetos de derecho internacional o a sujetos obligados cuando no involucren el ejercicio de recursos públicos; así como aquella que presenten los particulares a los sujetos obligados siempre que tengan el derecho a entregarla con ese carácter; y toda aquella información susceptible de ser tutelada por los derechos humanos a la privacidad, intimidad, honor y dignidad, que se encuentra en posesión de alguno de los entes obligados y sobre la que no puede realizarse ningún acto o hecho, sin la autorización debida de los titulares o sus representantes legales;
+XVII. Información confidencial. la información en posesión de los sujetos obligados que refiera a datos personales; la que se refiere a los secretos bancario, fiduciario, industrial, comercial, fiscal, bursátil y postal cuya titularidad corresponda a particulares, sujetos de derecho internacional o a sujetos obligados cuando no involucren el ejercicio de recursos públicos; así como aquella que presenten los particulares a los sujetos obligados siempre que tengan el derecho a entregarla con ese carácter; y toda aquella información susceptible de ser tutelada por los derechos humanos a la privacidad, intimidad, honor y dignidad, que se encuentra en posesión de alguno de los entes obligados y sobre la que no puede realizarse ningún acto o hecho, sin la autorización debida de los titulares o sus representantes legales;
 
 XVIII. Información de interés público: aquella que resulta relevante o beneficiosa para la sociedad y no simplemente de interés individual, cuya divulgación resulta útil para que el público comprenda las actividades que llevan a cabo los sujetos obligados;
 
@@ -140,7 +143,7 @@ XXX. Resolución: la decisión fundada y motivada dictada por el Pleno, que deci
 
 XXXI. Servidores públicos: los mencionados en el artículo 124 de la Constitución Política del Estado de San Luis Potosí;
 
-XXXII. (DEROGADA, P.O. 20 DE FEBRERO DE 2024)
+XXXII. (DEROGADA P.O. 20 DE FEBRERO DE 2024)
 
 XXXIII. Sistema Nacional: el Sistema Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales;
 
@@ -172,7 +175,9 @@ Ninguna persona será objeto de inquisición judicial o administrativa con el ob
 
 *REFORMADO, P.O. 12 DE NOVIEMBRE DE 2019*
 
-El Estado garantizará el efectivo acceso de toda persona a la información en posesión de cualquier entidad, autoridad, órgano y organismo de los poderes, Ejecutivo; Legislativo; y Judicial; municipios; organismos autónomos; partidos políticos; candidatas y candidatos independientes; fideicomisos y fondos públicos; así como de cualquier persona física, moral o sindicato que reciba y ejerza recursos públicos o realice actos de autoridad en el ámbito estatal y municipal.
+El Estado garantizará el efectivo acceso de toda persona a la información en posesión de cualquier entidad, autoridad, órgano y organismo de los poderes, Ejecutivo;
+
+Legislativo; y Judicial; municipios; organismos autónomos; partidos políticos; candidatas y candidatos independientes; fideicomisos y fondos públicos; así como de cualquier persona física, moral o sindicato que reciba y ejerza recursos públicos o realice actos de autoridad en el ámbito estatal y municipal.
 
 ###### Artículo 7°.
 
@@ -296,7 +301,7 @@ I. Constituir el Comité de Transparencia, las unidades de transparencia y vigil
 
 *REFORMADA, P.O. 17 DE MARZO DE 2018*
 
-II. Designar en la (sic) unidades de transparencia que dependerán directamente del titular del sujeto obligado con nivel jerárquico no menor de subdirección y quienes, además de experiencia en la materia, deberán acreditar haber cursado estudios específicos en instituciones educativas de nivel superior o medio superior, o contar con una certificación de competencias expedida por una institución de las indicadas;
+II. Designar en las unidades de transparencia que dependerán directamente del titular del sujeto obligado con nivel jerárquico no menor de subdirección y quienes, además de experiencia en la materia, deberán acreditar haber cursado estudios específicos en instituciones educativas de nivel superior o medio superior, o contar con una certificación de competencias expedida por una institución de las indicadas.
 
 III. Proporcionar capacitación continua y especializada al personal que forme parte de los comités y unidades de transparencia;
 
@@ -332,7 +337,7 @@ Los fideicomisos y fondos públicos, considerados entidades paraestatales deber�
 
 Las personas físicas o morales que reciben y ejercen recursos públicos o ejercen actos de autoridad, cumplirán con las obligaciones de transparencia que determine la CEGAIP, de acuerdo con lo establecido en el Capítulo II del Título Cuarto de la presente Ley.
 
-### Título SEGUNDO · RESPONSABLES EN MATERIA DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN
+### TÍTULO SEGUNDO · RESPONSABLES EN MATERIA DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN
 
 #### Capítulo I · De la Comisión Estatal de Garantía de Acceso a la Información Pública
 
@@ -396,7 +401,7 @@ La elección de los Comisionados de la CEGAIP se deberá llevar a cabo a través
 
 ###### Artículo 30.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE SEPTIEMBRE DE 2023*
+*REFORMADO P.O. 08 DE SEPTIEMBRE DE 2023*
 
 Para ser comisionado o comisionada se requiere:
 
@@ -408,15 +413,15 @@ III. (DEROGADA, P.O. 18 DE JUNIO DE 2020)
 
 IV. Ser profesionista con título legalmente expedido, con al menos tres años de experiencia y conocimiento en materia de acceso a la información, protección de datos, transparencia, rendición de cuentas y/o protección a los derechos humanos;
 
-*REFORMADA, P.O. 8 DE SEPTIEMBRE DE 2023*
+*REFORMADA P.O. 08 DE SEPTIEMBRE DE 2023*
 
 V. No haber sido gobernador del Estado, titular de alguna de las dependencias y entidades que conforman la administración pública del Estado, Fiscal o Procurador General de Justicia del Estado, senador, diputado federal o local, presidente municipal, o dirigente de un partido político o asociación religiosa, durante el año previo al día de su elección;
 
-*REFORMADA, P.O. 8 DE SEPTIEMBRE DE 2023*
+*REFORMADA P.O. 08 DE SEPTIEMBRE DE 2023*
 
 VI. Contar con una residencia efectiva en el Estado, cuando menos de dos años previos a su elección, y
 
-*ADICIONADA [N. DE E. CON SUS INCISOS], P.O. 8 DE SEPTIEMBRE DE 2023*
+*ADICIONADA P.O. 08 DE SEPTIEMBRE DE 2023*
 
 VII. No estar en alguno de los siguientes supuestos:
 
@@ -428,7 +433,7 @@ c) Estar registrado o registrada en el padrón de personas deudoras alimentarias
 
 ###### Artículo 31.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE OCTUBRE DE 2019*
+*REFORMADO, P.O. 28 DE OCTUBRE DE 2019*
 
 Los comisionados durarán en su cargo cuatro años y, en ese lapso, podrán ser removidos de su cargo por las causas y a través de los procedimientos establecidos en el Título Cuarto de la Constitución Política de los Estados Unidos Mexicanos; Título Décimo Segundo de la Constitución Política del Estado; y de conformidad con la Ley de Responsabilidades Administrativas para el Estado y Municipios de San Luis Potosí, y demás ordenamientos aplicables.
 
@@ -442,7 +447,7 @@ El Congreso del Estado, deberá otorgar un presupuesto adecuado y suficiente a l
 
 ###### Artículo 33.
 
-La CEGAIP, a través de su Comisionado Presidente, presentará por escrito dentro de los primeros dos meses del año, un informe anual (sic) actividades, que entregará a los poderes del Estado; y comparecerá ante la Comisión de Transparencia y Acceso a la Información Pública del Poder Legislativo, dentro de los treinta días naturales siguientes a su presentación, para exponer el informe en el Congreso del Estado y recibir de los legisladores, opiniones, preguntas, y sugerencias respecto de los resultados de su desempeño. Dicha comparecencia será difundida en la forma más amplia posible para conocimiento de la sociedad.
+La CEGAIP, a través de su Comisionado Presidente, presentará por escrito dentro de los primeros dos meses del año, un informe anual actividades, que entregará a los poderes del Estado; y comparecerá ante la Comisión de Transparencia y Acceso a la Información Pública del Poder Legislativo, dentro de los treinta días naturales siguientes a su presentación, para exponer el informe en el Congreso del Estado y recibir de los legisladores, opiniones, preguntas, y sugerencias respecto de los resultados de su desempeño. Dicha comparecencia será difundida en la forma más amplia posible para conocimiento de la sociedad.
 
 Antes de comenzar la comparecencia, el Secretario de la Comisión de Transparencia y Acceso a la Información Pública del Poder Legislativo, protestará al Comisionado Presidente para que se conduzca con verdad, advirtiéndole de las penas en que incurren aquellos que lo hagan con falsedad.
 
@@ -450,7 +455,7 @@ En el informe anual precitado, se debe utilizar un lenguaje claro y accesible qu
 
 ###### Artículo 33 BIS.
 
-*ADICIONADO, P.O. 1 DE MARZO DE 2023*
+*ADICIONADO, P.O. 01 DE MARZO DE 2023*
 
 La CEGAIP, a través de la comisionada o comisionado que la presida, presentará ante la Comisión de Transparencia y Acceso a la Información Pública del Poder Legislativo, informes trimestrales de actividades correspondientes al primer, segundo y tercer trimestres del ejercicio fiscal, los que entregará en los meses de abril, julio, y octubre de cada año, respectivamente.
 
@@ -466,9 +471,9 @@ III. Cumplir y difundir los lineamientos y criterios técnicos que emita el Sist
 
 IV. Conocer y resolver las denuncias que se interpongan en ejercicio de la acción de protección de datos personales;
 
-V. (DEROGADA, P.O. 20 DE FEBRERO DE 2024)
+V. (DEROGADA P.O. 20 DE FEBRERO DE 2024)
 
-VI. (DEROGADA, P.O. 20 DE FEBRERO DE 2024)
+VI. (DEROGADA P.O. 20 DE FEBRERO DE 2024)
 
 VII. Establecer las normas y políticas para la administración, seguridad y resguardo de los datos personales, en protección de los sujetos obligados;
 
@@ -506,7 +511,9 @@ XXI. Imponer, en los casos que proceda, a los servidores públicos responsables 
 
 XXII. Solicitar al Consejo Estatal Electoral y de Participación Ciudadana se descuenten de las prerrogativas de los partidos políticos, así como de candidatas y candidatos independientes, las multas a que se hayan hecho acreedores;
 
-*REFORMADA, P.O. 1 DE SEPTIEMBRE DE 2023*
+*REFORMADA, P.O. 18 DE JUNIO DE 2020*
+
+*REFORMADA P.O. 01 DE SEPTIEMBRE DE 2023*
 
 XXIII. Requerir, al Instituto de Fiscalización Superior del Estado haga efectivas las multas a que se hayan hecho acreedores los servidores públicos responsables; y al Procurador Fiscal del Estado en los términos de los artículos 205 y 211 de esta Ley;
 
@@ -514,7 +521,7 @@ XXIV. Realizar reuniones o foros anuales, de carácter público, para discutir y
 
 XXV. Vigilar y requerir el cumplimiento de lo dispuesto en los artículos 84 a 96 de la presente Ley, en materia de información que deba difundirse de oficio;
 
-*REFORMADA, P.O. 20 DE FEBRERO DE 2024*
+*REFORMADA P.O. 20 DE FEBRERO DE 2024*
 
 XXVI. Promover la capacitación, actualización y habilitación de los servidores públicos, responsables de atender las solicitudes de acceso a la información, y de la acción de protección de datos personales; desarrollar programas de difusión y educación cívica; y establecer convenios de cooperación con el propósito de hacer más eficaz y eficiente el desempeño de las funciones asignadas por esta Ley;
 
@@ -540,7 +547,7 @@ XXXIV. Fomentar la igualdad sustantiva;
 
 XXXV. Coordinar en conjunto con las autoridades competentes, para que en los procedimientos de acceso a la información, así como en los medios de impugnación, se contemple contar con la información necesaria en lenguas indígenas y formatos accesibles, para que sean sustanciados y atendidos en la misma lengua y, en su caso, se promuevan los ajustes razonables necesarios si se tratara de personas con discapacidad;
 
-*REFORMADA, P.O. 2 DE OCTUBRE DE 2025*
+*REFORMADA EN EL P.O. DEL EDO. DEL 02 OCTUBRE DE 2025*
 
 XXXVI. Garantizar condiciones de accesibilidad para que los grupos de atención prioritaria puedan ejercer, en igualdad de circunstancias, su derecho de acceso a la información;
 
@@ -628,11 +635,11 @@ III. Conducir la administración de la CEGAIP, ejecutando los actos jurídicos y
 
 IV. Remitir oportunamente al titular del Poder Ejecutivo, el presupuesto de egresos de la CEGAIP, para su inclusión en el presupuesto del Estado, una vez aprobado por el Consejo;
 
-*REFORMADA, P.O. 1 DE SEPTIEMBRE DE 2023*
+*REFORMADA P.O. 01 DE SEPTIEMBRE DE 2023*
 
 V. Vigilar el ejercicio del presupuesto de egresos asignado a la CEGAIP, y presentar al Pleno para su aprobación y remisión al Instituto de Fiscalización Superior del Estado, un informe de los ingresos y egresos del mismo, en los términos que señala la Ley General de Contabilidad Gubernamental; la Ley de Presupuesto y Responsabilidad Hacendaria del Estado y Municipios de San Luis Potosí, y demás normativa aplicable en la materia;
 
-*REFORMADA, P.O. 1 DE SEPTIEMBRE DE 2023*
+*REFORMADA P.O. 01 DE SEPTIEMBRE DE 2023*
 
 VI. Remitir al Instituto de Fiscalización Superior del Estado la correspondiente cuenta pública anual de la CEGAIP;
 
@@ -650,7 +657,7 @@ La CEGAIP contará con un Órgano Interno de Control, que tiene encomendada la f
 
 *REFORMADO, P.O. 18 DE MAYO DE 2022*
 
-En el ejercicio de sus atribuciones la persona titular del órgano interno de control, se abstendrá de interferir en el desempeño de las funciones y en el ejercicio de las atribuciones de la CEGAIP.
+En el ejercicio de sus atribuciones la persona titular del órgano interno de control, se abstendrá de interferir en el desempeño de las funciones y en el ejercicio de las atribuciones de la CEGAIP
 
 ###### Artículo 38.
 
@@ -658,9 +665,9 @@ En el ejercicio de sus atribuciones la persona titular del órgano interno de co
 
 El Órgano Interno de Control contará con las siguientes atribuciones:
 
-*REFORMADA, P.O. 1 DE SEPTIEMBRE DE 2023*
+*REFORMADA P.O. 01 DE SEPTIEMBRE DE 2023*
 
-I. Llevar a cabo el cumplimiento de las normas y disposiciones establecidas en las leyes: General de Contabilidad Gubernamental; de Presupuesto y Responsabilidad Hacendaria del Estado y Municipios de San Luis Potosí; de Fiscalización Superior del Estado de San Luis Potosí, de Responsabilidades Administrativas para el Estado y Municipios de San Luis Potosí; de Entrega-Recepción de los Recursos Públicos del Estado y Municipios de San Luis Potosí, y demás normativa vigente aplicable a los órganos internos de control;
+I. Llevar a cabo el cumplimiento de las normas y disposiciones establecidas en las leyes: General de Contabilidad Gubernamental; de Presupuesto y Responsabilidad Hacendaria del Estado y Municipios de San Luis Potosí; de Fiscalización Superior del Estado de San Luis Potosí, de Responsabilidades Administrativas para el Estado y Municipios de San Luis Potosí; de Entrega- Recepción de los Recursos Públicos del Estado y Municipios de San Luis Potosí, y demás normativa vigente aplicable a los órganos internos de control;
 
 II. Planear, organizar, ejecutar y coordinar auditorías internas de carácter financiero, operacional y administrativo, a fin de comprobar el cumplimiento de la normatividad, criterios y procedimientos establecidos;
 
@@ -670,7 +677,7 @@ IV. Realizar los inventarios generales de bienes muebles e inmuebles de la CEGAI
 
 V. Presentar denuncias o querellas ante la autoridad competente, en caso de detectar conductas presumiblemente constitutivas de delito, imputables a los servidores públicos de la CEGAIP, y
 
-VI. Informar oportunamente a los servidores públicos acerca de la obligación de realizar sus declaraciones patrimonial, fiscal y de intereses en los casos en que corresponda; verificando que tales declaraciones se presenten en los términos de la ley de la materia.
+VI. Informar oportunamente a los servidores públicos acerca de la obligación de realizar sus declaraciones patrimoniales, fiscal y de intereses en los casos en que corresponda; verificando que tales declaraciones se presenten en los términos de la ley de la materia.
 
 ###### Artículo 39.
 
@@ -700,17 +707,23 @@ VIII. No estar inhabilitado para desempeñar un empleo, cargo o comisión en el 
 
 ###### Artículo 40.
 
-*REFORMADO, P.O. 5 DE JUNIO DE 2021*
+*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2019*
+
+*REFORMADO, P.O. 05 DE JUNIO DE 2021*
 
 La persona titular del Órgano Interno de Control será elegida, previa convocatoria pública, por el Congreso del Estado, con el voto de la mayoría de sus miembros presentes. Durará en su encargo cuatro años, y podrá ser reelecta por una sola ocasión; así mismo, no podrá ser removida sino por los casos y causas que establezcan las leyes de la materia.
 
 ###### Artículo 41.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE MAYO DE 2022*
+*REFORMADO, P.O. 26 DE NOVIEMBRE DE 2019*
+
+*REFORMADO, P.O. 18 DE MAYO DE 2022*
 
 En la elección de la persona titular del órgano interno de control, el Congreso del Estado se sujetará a lo siguiente:
 
 I. Nombrará una comisión especial de cinco legisladores, encargada de sustanciar el procedimiento en los términos del presente artículo;
+
+*REFORMADA, P.O. 26 DE NOVIEMBRE DE 2019*
 
 *REFORMADA, P.O. 1 DE JULIO DE 2022*
 
@@ -748,25 +761,25 @@ Para la valoración de la persona titular del órgano interno de control que bus
 
 ###### Artículo 42.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE MARZO DE 2024*
+*REFORMADO P.O. 12 DE MARZO DE 2024*
 
-La CEGAIP tendrá un Consejo Consultivo honorifico integrado por cinco consejeras y consejeros, quienes durarán en su encargo cinco años.
+La CEGAIP tendrá un Consejo Consultivo honorifico integrado por cinco consejeras y consejeros, quienes durarán en su encargo cinco años
 
 El Congreso del Estado, previa realización de una amplia consulta a la sociedad, a través de una convocatoria pública dirigida a instituciones académicas, de investigación, asociaciones, colegios de profesionales y la sociedad en general, llevará a cabo la elección del Consejo, con el voto de las dos terceras partes de sus miembros presentes.
 
-*REFORMADO, P.O. 12 DE MARZO DE 2024*
+*REFORMADO P.O. 12 DE MARZO DE 2024*
 
-El Congreso del Estado determinará el procedimiento que deberá seguir para proponer al Pleno, las candidaturas para integrar el Consejo.
+El Congreso del Estado determinará el procedimiento que deberá seguir para proponer al Pleno, las candidaturas para integrar el Consejo
 
-*REFORMADO, P.O. 12 DE MARZO DE 2024*
+*REFORMADO P.O. 12 DE MARZO DE 2024*
 
 En la integración del Consejo Consultivo se deberá garantizar la paridad de género y la inclusión de personas con experiencia en las materias de esta Ley y en derechos humanos, provenientes de organizaciones de la sociedad civil y la academia.
 
-*REFORMADO, P.O. 12 DE MARZO DE 2024*
+*REFORMADO P.O. 12 DE MARZO DE 2024*
 
 El Congreso del Estado establecerá el procedimiento para que el nombramiento de consejeras y consejeros se realice considerando, además de los elementos señalados en este artículo, que el método de proposición y elección sea transparente.
 
-*REFORMADO, P.O. 12 DE MARZO DE 2024*
+*REFORMADO P.O. 12 DE MARZO DE 2024*
 
 En caso de falta absoluta de cualquier integrante del Consejo Consultivo, la Consejera o el Consejero que lo presida lo notificará inmediatamente al Congreso del Estado para que proceda a cubrir la vacante de acuerdo al procedimiento establecido en este artículo.
 
@@ -832,17 +845,21 @@ El Consejo funcionará conforme a las disposiciones del Reglamento Interno, en s
 
 ###### Artículo 49.
 
-*REFORMADO, P.O. 3 DE MARZO DE 2018*
+*REFORMADO, P.O. 03 DE MARZO DE 2018*
 
 Las sesiones ordinarias se verificarán, cuando menos, una cada dos meses. Las sesiones extraordinarias podrán convocarse cuando existan asuntos de importancia, o que deban resolverse de inmediato.
 
 Para las sesiones extraordinarias bastará a que el Presidente del Consejo o por lo menos tres de los consejeros emitan convocatoria respectiva.
 
-##### Sección Quinta · Del Sistema Estatal de Documentación y Archivos
+##### Sección Quinta
+
+#### Capítulo I · Del Sistema Estatal de Documentación y Archivos
+
+*DEROGADO CON EL ARTICULO QUE LO INTEGRA, P.O. 20 DE FEBRERO DE 2024*
 
 ###### Artículo 50.
 
-(DEROGADO, P.O. 20 DE FEBRERO DE 2024)
+(DEROGADO P.O. 20 DE FEBRERO DE 2024)
 
 #### Capítulo II · De los Responsables en Cada Sujeto Obligado
 
@@ -864,7 +881,7 @@ Cada Comité de Transparencia tendrá las siguientes funciones:
 
 I. Instituir, coordinar y supervisar, en términos de las disposiciones aplicables, las acciones y los procedimientos para asegurar la mayor eficacia en la gestión de las solicitudes en materia de acceso a la información;
 
-II. Confirmar, modificar o revocar las determinaciones que en materia de ampliación del plazo de respuesta, clasificación de la información y declaración de inexistencia o de incompetencia realicen los titulares de las áreas de los sujetos obligados;
+II. Confirmar, modificar o revocar las determinaciones que, en materia de ampliación del plazo de respuesta, clasificación de la información y declaración de inexistencia o de incompetencia realicen los titulares de las áreas de los sujetos obligados;
 
 III. Ordenar, en su caso, a las áreas competentes que generen la información que derivado de sus facultades, competencias y funciones deban tener en posesión o que previa acreditación de la imposibilidad de su generación, exponga, de forma fundada y motivada, las razones por las cuales, en el caso particular, no ejercieron dichas facultades, competencias o funciones;
 
@@ -878,7 +895,7 @@ VII. Recabar y enviar a la CEGAIP, de conformidad con los lineamientos que esta 
 
 VIII. Solicitar y autorizar la ampliación del plazo de reserva de la información a que se refiere el artículo 115 de la presente Ley;
 
-IX. Realizar los trámites y gestiones necesarios ante las instituciones u organismos públicos que corresponda que corresponda (sic), para cumplir con sus funciones;
+IX. Realizar los trámites y gestiones necesarios ante las instituciones u organismos públicos que corresponda que corresponda, para cumplir con sus funciones;
 
 X. Aprobar el Programa Anual de Acciones de Mejoramiento de la Transparencia que le presente la unidad de transparencia de la entidad pública de que se trate, mismo que servirá para evaluar el desempeño de los servidores públicos en la materia;
 
@@ -922,11 +939,13 @@ X. Fomentar la transparencia y accesibilidad al interior del sujeto obligado;
 
 XI. Hacer del conocimiento de la instancia competente la probable responsabilidad por el incumplimiento de las obligaciones previstas en esta Ley y en las demás disposiciones aplicables;
 
-*REFORMADA, P.O. 8 DE ABRIL DE 2024*
+*ADICIONADA, P.O. 29 DE ABRIL DE 2017*
+
+*REFORMADA P.O. 08 DE ABRIL DE 2024*
 
 XII. Informar por escrito a la CEGAIP, de forma mensual, sobre las solicitudes de información recibidas, el trámite y respuesta correspondiente en cada caso;
 
-*ADICIONADA [N. DE E. CON SUS INCISOS], P.O. 8 DE ABRIL DE 2024*
+*REFORMADA P.O. 08 DE ABRIL DE 2024*
 
 XIII. Rendir un informe anual de actividades en el mes de enero, ante el cabildo del municipio, o ante la junta u órgano de gobierno de la institución a la que pertenezca. El informe deberá contener al menos, lo siguiente:
 
@@ -946,13 +965,13 @@ Los sujetos obligados promoverán acuerdos con instituciones públicas especiali
 
 ###### Artículo 54 BIS.
 
-*ADICIONADA, P.O. 19 DE JULIO DE 2023*
+*ADICIONADO, P.O. 19 DE JULIO DE 2023*
 
 Las y los titulares, así como el personal, de las Unidades de Transparencia, deberán cumplir dentro de los cuarenta y cinco días hábiles siguientes al día de su nombramiento, con los cursos de capacitación inicial que al efecto implemente la CEGAIP.
 
 ###### Artículo 55.
 
-Cuando alguna área de los sujetos obligados se negara a colaborar con la Unidad de Transparencia, ésta dará aviso al superior jerárquico para que le ordene realizar sin demora las acciones conducentes.
+Cuando alguna área de los sujetos obligados se neg ara a colaborar con la Unidad de Transparencia, ésta dará aviso al superior jerárquico para que le ordene realizar sin demora las acciones conducentes.
 
 Cuando persista la negativa de colaboración, la Unidad de Transparencia lo hará del conocimiento a la contraloría interna o la que haga sus veces, para que inicie, en su caso, el procedimiento de responsabilidad respectivo.
 
@@ -962,7 +981,7 @@ Las unidades de transparencia contarán con el presupuesto, personal, apoyo téc
 
 ###### Artículo 57.
 
-(DEROGADO, P.O. 20 DE FEBRERO DE 2024)
+(DEROGADO P.O. 20 DE FEBRERO DE 2024)
 
 ###### Artículo 58.
 
@@ -970,15 +989,15 @@ Las unidades de transparencia acatarán las resoluciones, disposiciones administ
 
 ###### Artículo 59.
 
-Los sujetos obligados deben proporcionar la información solicitada en la modalidad en que se encuentre.
-
-Cuando la información requerida se encuentre en dos o más tipos de formatos, el solicitante elegirá entre los formatos, para la entrega correspondiente.
+Los sujetos obligados deben proporcionar la información solicitada en la modalidad en que se encuentre. Cuando la información requerida se encuentre en dos o más tipos de formatos, el solicitante elegirá entre los formatos, para la entrega correspondiente.
 
 ###### Artículo 60.
 
 En la formulación, producción, procesamiento, administración, archivo y resguardo de la información, debe atenderse al principio de la máxima publicidad, con el objeto de facilitar el acceso de cualquier persona a su conocimiento.
 
-La obligación de entregarla no implica el procesamiento, ni la adecuación de la información al interés del solicitante, salvo la producción de versiones públicas del documento; El tratamiento de documentación histórica deberá hacerse en términos establecidos en el artículo 50 de esta Ley.
+La obligación de entregarla no implica el procesamiento, ni la adecuación de la información al interés del solicitante, salvo la producción de versiones públicas del documento;
+
+El tratamiento de documentación histórica deberá hacerse en términos establecidos en el artículo 50 de esta Ley.
 
 ###### Artículo 61.
 
@@ -988,9 +1007,7 @@ La obligación de los sujetos obligados de proporcionar información no comprend
 
 ###### Artículo 62.
 
-Los sujetos obligados deberán atender al principio de máxima publicidad, permitiendo que la información pública se difunda en medios electrónicos que facilite su reproducción directa por el interesado o solicitante.
-
-En los demás casos, respetando el principio de gratuidad, los sujetos obligados observarán las cuotas que se fijen en sus respectivas Leyes de Ingresos por su reproducción.
+Los sujetos obligados deberán atender al principio de máxima publicidad, permitiendo que la información pública se difunda en medios electrónicos que facilite su reproducción directa por el interesado o solicitante. En los demás casos, respetando el principio de gratuidad, los sujetos obligados observarán las cuotas que se fijen en sus respectivas Leyes de Ingresos por su reproducción.
 
 Los sujetos obligados que por su naturaleza jurídica no cuenten con Ley de Ingresos, deberá remitirse a la Ley de Ingresos del Estado o Municipios, según corresponda.
 
@@ -998,7 +1015,7 @@ Los sujetos obligados que por su naturaleza jurídica no cuenten con Ley de Ingr
 
 Para hacer efectivo el derecho de acceso a la información pública, la interpretación de esta Ley y Lineamientos que de la misma se deriven, se orientará a favorecer los principios de máxima publicidad y disponibilidad de la información en posesión de los sujetos obligados; así mismo, atenderá a los principios constitucionales y a los instrumentos internacionales suscritos y ratificados en esta materia por el Estado Mexicano, y a la interpretación que de los mismos hayan realizado los órganos nacionales e internacionales especializados.
 
-### Título TERCERO · CULTURA DE TRANSPARENCIA Y APERTURA GUBERNAMENTAL
+### TÍTULO TERCERO · CULTURA DE TRANSPARENCIA Y APERTURA GUBERNAMENTAL
 
 #### Capítulo I · De la Promoción de la Transparencia y el Derecho de Acceso a la Información
 
@@ -1090,13 +1107,13 @@ II. Parlamento Abierto, y
 
 III. Justicia Abierta.
 
-### Título CUARTO · OBLIGACIONES DE TRANSPARENCIA
+### TÍTULO CUARTO · OBLIGACIONES DE TRANSPARENCIA
 
 #### Capítulo I · De las Disposiciones Generales
 
 ###### Artículo 74.
 
-Los sujetos obligados deben poner a disposición de los particulares la información a que se refiere este Título en su página de internet y en la Plataforma Nacional de Transparencia, como lo dispone (sic) los artículos 49 y 60 de la Ley General.
+Los sujetos obligados deben poner a disposición de los particulares la información a que se refiere este Título en su página de internet y en la Plataforma Nacional de Transparencia, como lo dispone los artículos 49 y 60 de la Ley General.
 
 *ADICIONADO, P.O. 27 DE ABRIL DE 2017*
 
@@ -1156,11 +1173,13 @@ III. Poner a disposición de los individuos, a partir del momento en el cual se 
 
 IV. Procurar que los datos personales sean exactos y actualizados;
 
-V. Sustituir, rectificar o completar, de oficio, los datos personales que fueren inexactos, ya sea total o parcialmente, o incompletos, en el momento en que tengan conocimiento de esta situación, y
+V. Sustituir, rectificar o completa r, de oficio, los datos personales que fueren inexactos, ya sea total o parcialmente, o incompletos, en el momento en que tengan conocimiento de esta situación, y
 
 VI. Adoptar las medidas necesarias que garanticen la seguridad de los datos personales y eviten su alteración, pérdida, transmisión y acceso no autorizado.
 
-Los sujetos obligados no podrán difundir, distribuir o comercializar los datos personales contenidos en los sistemas de información, desarrollados en el ejercicio de sus funciones, salvo que haya mediado el consentimiento expreso, por escrito o por un medio de autenticación similar, de los individuos a que haga referencia la información de acuerdo a la normatividad aplicable. Lo anterior, sin perjuicio a lo establecido por el artículo 73 fracción XXIX-S de la Constitución Política de los Estados Unidos Mexicanos y lo que establece el artículo 142 de esta Ley.
+Los sujetos obligados no podrán difundir, distribuir o comercializar los datos personales contenidos en los sistemas de información, desarrollados en el ejercicio de sus funciones, salvo que haya mediado el consentimiento expreso, por escrito o por un medio de autenticación similar, de los individuos a que haga referencia la información de acuerdo a la normatividad aplicable. Lo anterior, sin perjuicio a lo establecido por el artículo 73 fracción
+
+XXIX-S de la Constitución Política de los Estados Unidos Mexicanos y lo que establece el artículo 142 de esta Ley.
 
 *ADICIONADO, P.O. 27 DE DICIEMBRE DE 2022*
 
@@ -1210,7 +1229,7 @@ V. Su estructura orgánica completa, en un formato que permita vincular cada par
 
 VI. Las facultades de cada área;
 
-*REFORMADA, P.O. 3 DE MARZO DE 2018*
+*REFORMADA, P.O. 03 DE MARZO DE 2018*
 
 VII. Los manuales de organización; así como los documentos que contengan las políticas de cada dependencia y unidad administrativa, que incluya metas, objetivos y responsables de los programas operativos a desarrollar;
 
@@ -1234,11 +1253,11 @@ XVI. Las contrataciones de servicios profesionales por honorarios, señalando lo
 
 XVII. La información en versión pública de las declaraciones, de situación patrimonial, fiscal y de intereses de los servidores públicos, en los sistemas habilitados para ello, de acuerdo con lo siguiente:
 
-*REFORMADO, P.O. 1 DE SEPTIEMBRE DE 2023*
+*REFORMADO P.O. 01 DE SEPTIEMBRE DE 2023*
 
 a) En el Poder Legislativo Estatal: los diputados, el oficial mayor, la Auditora o el Auditor Superior del Estado, el tesorero, coordinadores, directores, jefes de departamento y auditores.
 
-*REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2023*
+*REFORMADO P.O. 29 DE SEPTIEMBRE DE 2023*
 
 b) En el Poder Ejecutivo Estatal: todos los servidores públicos, desde el Gobernador del Estado, hasta los jefes de departamento. En cuanto a la Fiscalía General del Estado, también los agentes del Ministerio Público y los agentes de la Policía Ministerial.
 
@@ -1314,7 +1333,7 @@ XXVII. La información presupuestal detallada que contenga por lo menos los dato
 
 XXVIII. La información relativa a la deuda pública, en términos de la normatividad aplicable;
 
-XXIX. Los montos destinados a gastos relativos a comunicación social y publicidad oficial desglosada por tipo de medio, proveedores, número de contrato y concepto o campaña; además, el costo del diseño, programación y alimentación de su página de internet institucional, así como el costo del dominio y mantenimiento del mismo;
+XXIX. . Los montos destinados a gastos relativos a comunicación social y publicidad oficial desglosada por tipo de medio, proveedores, número de contrato y concepto o campaña; además, el costo del diseño, programación y alimentación de su página de internet institucional, así como el costo del dominio y mantenimiento del mismo;
 
 XXX. Los informes finales de resultados definitivos de las auditorías concluidas al ejercicio presupuestal de cada sujeto obligado que se realicen, en su caso, las aclaraciones que correspondan; una vez que se hayan agotado y resuelto los recursos que en su caso hubieren sido promovidos;
 
@@ -1350,7 +1369,7 @@ a) De licitaciones públicas o procedimientos de invitación restringida:
 
 11\. Los convenios modificatorios que, en su caso, sean firmados, precisando el objeto y la fecha de celebración.
 
-12\. Los informes de avance físico y financiero sobre las obras o servicios contratados; Los informes pormenorizados sobre el avance físico de las obras y acciones respectivas que directa o indirectamente tienen que ejecutar con cargo al presupuesto público con préstamos, subvenciones u aportaciones privadas de carácter nacional e internacional. En este caso, deberá precisarse el monto; lugar, plazo de ejecución, entidad pública y servidores públicos responsables de la obra y mecanismos de vigilancia ciudadana. Adicionalmente, cuando corresponda a la diferencia entre el monto de los recursos transferidos y aquellos erogados, así como los resultados de las evaluaciones que se hayan realizado;
+12\. Los informes de avance físico y financiero sobre las obras o servicios contratados; Los informes pormenorizados sobre el avance físico de las obras y acciones respectivas que directa o indirectamente tienen que ejecutar con cargo al presupuesto público con préstamos, subvenciones u aportaciones privadas de carácter nacional e internacional. En este caso, deberá´precisarse el monto; lugar, plazo de ejecución, entidad pública y servidores públicos responsables de la obra y mecanismos de vigilancia ciudadana. Adicionalmente, cuando corresponda a la diferencia entre el monto de los recursos transferidos y aquellos erogados, así como los resultados de las evaluaciones que se hayan realizado;
 
 13\. El convenio de terminación.
 
@@ -1466,13 +1485,11 @@ k) En materia de seguridad pública y procuración de justicia:
 
 2\. La estadística de los procesos de control de confianza desagregada por entidad municipal e institución.
 
-*REFORMADO, P.O. 10 DE MARZO DE 2020*
-
-3\. La incidencia delictiva del fuero común, desagregado por tipo de delito, así como el número de víctimas desagregado por género y rango de edad para los delitos de feminicidio, homicidio, secuestro y extorsión.
+3\. La incidencia delictiva fuero Común, desagregado por tipo de delito, así como el número de víctimas desagregado por género y rango de edad para los delitos de homicidio, secuestro y extorsión.
 
 l) En materia de política interior:
 
-*REFORMADO, P.O. 2 DE OCTUBRE DE 2025*
+*REFORMADO EN P.O. DEL 02 DE OCTUBRE DE 2025*
 
 1\. El listado de asuntos de atención a grupos de atención prioritaria que contenga género, rango de edad, tipo de apoyo y, en su caso, monto.
 
@@ -1624,17 +1641,17 @@ XIII. Las contrataciones de servicios personales señalando el nombre del presta
 
 XIV. El número y la denominación de los grupos parlamentarios, y de las representaciones parlamentarias existentes; el nombre de las diputadas y diputados que los integren, así como quien funja como coordinador del mismo y, si los hubiere, los demás nombramientos de sus integrantes;
 
-XV. Los indicadores de gestión que debe publicar de oficio el Poder Legislativo deberán incluir numeralia general e individual de iniciativas y puntos de acuerdo que hayan promovido sus integrantes; dichos registros deberán clasificarse en rubros tales como: aprobados; improcedentes; pendientes; sin materia; archivados; y caducados;
+XV. Los indicadores de gestión que debe publicar de oficio el Poder Legislativo deberán incluir numeralia general e individual de iniciativas y puntos de acuerdo que haya promovido sus integrantes; dichos registros deberán clasificarse en rubros tales como: aprobados; improcedentes; pendientes; sin materia; archivados; y caducados;
 
-*REFORMADA, P.O. 3 DE MARZO DE 2018*
+*REFORMADA, P.O. 03 DE MARZO DE 2018*
 
-XVI. La información sobre el ejercicio del presupuesto aprobado al Congreso del Estado detallando el uso y destino de los recursos financieros asignados a los órganos de gobierno, grupos parlamentarios, y representaciones parlamentarias, en caso, a las comisiones legislativas, comités, el Instituto de Investigaciones Legislativas, y a cada uno de los diputados que integran la Legislatura correspondiente; así como, los criterios de asignación, el tiempo de ejecución, los mecanismos de evaluación y los responsables de su recepción y ejecución final, mismo que deberá ser actualizado trimestralmente;
+XVI. La información sobre el ejercicio del presupuesto aprobado al Congreso del Estado detallando el uso y destino de los recursos financieros asignados a los órganos de gobierno, grupos parlamentarios, y representaciones parlamentarias, en caso, a las comisiones legislativas, comités, el Instituto de Investigaciones legislativas y a cada uno de los diputados que integran la Legislatura correspondiente; así como, los criterios de asignación, el tiempo de ejecución, los mecanismos de evaluación y los responsables de su recepción y ejecución final, mismo que deberá ser actualizado trimestralmente;
 
 XVII. Los informes y cuentas públicas que por disposición legal deben entregar los sujetos obligados al Poder Legislativo, que los difundirá a más tardar quince días hábiles después de que hubiesen concluido los procedimientos de evaluación, dictamen y aprobación por el Pleno del Congreso del Estado;
 
 XVIII. Las declaraciones, de situación patrimonial, fiscal, y de intereses de los diputados;
 
-XIX. (DEROGADA, P.O. 3 DE MARZO DE 2018)
+XIX. (DEROGADA, P.O. 03 DE MARZO DE 2018)
 
 XX. Los resultados de los estudios o investigaciones de naturaleza económica, política y social que realicen los centros de estudio o investigación legislativa;
 
@@ -1678,11 +1695,13 @@ d) El registro de candidatos a cargos de elección popular.
 
 e) El catálogo de estaciones de radio y canales de televisión, pautas de transmisión, versiones de spots autorizados por el INE para su difusión en el Estado, incluyendo los partidos políticos de registro estatal y de aquellos candidatos independientes registrados;
 
+*REFORMADA, P.O. 05 DE JULIO DE 2018*
+
 *REFORMADO, P.O. 12 DE NOVIEMBRE DE 2019*
 
 f) Los montos de financiamiento público por actividades ordinarias, de campaña y específicas otorgadas a los partidos políticos, candidaturas independientes, asociaciones y agrupaciones políticas o de ciudadanos y demás asociaciones políticas, así como los montos autorizados de financiamiento privado y los topes de los gastos de campañas.
 
-*ADICIONADO, P.O. 5 DE JULIO DE 2018*
+*ADICIONADA, P.O. 05 DE JULIO DE 2018*
 
 g) Los montos autorizados de financiamiento privado a las agrupaciones políticas.
 
@@ -1710,7 +1729,7 @@ b) Las quejas y denuncias presentadas ante las autoridades administrativas y pen
 
 c) La relación de recomendaciones impuestas para lo cual deberán señalar:
 
-1\. El nombre, denominación o razón social del ente recomendado.
+1 . El nombre, denominación o razón social del ente recomendado.
 
 2\. El precepto legal infringido, el tipo de recomendación, el monto o plazo, según corresponda, que la autoridad tiene para cumplir con la recomendación, así como las obligaciones de hacer para con la víctima.
 
@@ -1720,7 +1739,7 @@ En todo caso, si la sanción recomendación impuesta se deja sin efectos por alg
 
 d) Las versiones públicas del acuerdo de conciliación, previo consentimiento del quejoso.
 
-e) Listado de medidas precautorias, cautelares o equivalentes giradas, una vez concluido el expediente.
+e) Listado de medidas precautorias, cautelares o equivalentes girados, una vez concluido el expediente.
 
 f) Toda la información con que cuente, relacionada con hechos constitutivos de violaciones graves de derechos humanos o delitos de lesa humanidad, una vez determinados así por la autoridad competente, incluyendo, en su caso, las acciones de reparación del daño, atención a víctimas y de no repetición.
 
@@ -1738,7 +1757,7 @@ l) El seguimiento, evaluación y monitoreo, en materia de igualdad entre mujeres
 
 m) Los programas y las acciones de coordinación con las dependencias competentes para impulsar el cumplimiento de tratados de los que el Estado mexicano sea parte, en materia de Derechos Humanos.
 
-*REFORMADO, P.O. 18 DE JUNIO DE 2020*
+*REFORMADA, P.O. 18 DE JUNIO DE 2020*
 
 n) Los lineamientos generales de la actuación de la Comisión Estatal de Derechos Humanos y recomendaciones emitidas por el Consejo Consultivo;
 
@@ -1756,11 +1775,11 @@ e) Los estudios que apoyan la resolución de los recursos de revisión.
 
 f) En su caso, las sentencias, ejecutorias o suspensiones judiciales que existan en contra de sus resoluciones.
 
-*REFORMADO, P.O. 18 DE JUNIO DE 2020*
+*REFORMADA, P.O. 18 DE JUNIO DE 2020*
 
 g) El número de, denuncias por incumplimiento, recursos de revisión dirigidos a cada uno de los sujetos obligados, y
 
-*ADICIONADA [N. DE E. CON SUS INCISOS], P.O. 18 DE JUNIO DE 2020*
+*ADICIONADA, P.O. 18 DE JUNIO DE 2020*
 
 IV. La Fiscalía General del Estado:
 
@@ -1972,7 +1991,7 @@ III. Determinar el catálogo de información que el sujeto obligado deberá publ
 
 ###### Artículo 95.
 
-La CEGAIP, dentro de su respectiva competencia, determinará los casos en que las personas físicas o morales que reciban y ejerzan recursos públicos o realicen actos de autoridad, cumplirán con las obligaciones de transparencia y acceso a la información directamente o a través de los sujetos obligados que les asignen dichos recursos o, en los términos de las disposiciones aplicables, realicen actos de autoridad.
+La CEGAI P, dentro de su respectiva competencia, determinará los casos en que las personas físicas o morales que reciban y ejerzan recursos públicos o realicen actos de autoridad, cumplirán con las obligaciones de transparencia y acceso a la información directamente o a través de los sujetos obligados que les asignen dichos recursos o, en los términos de las disposiciones aplicables, realicen actos de autoridad.
 
 Los sujetos obligados correspondientes deberán enviar a la CEGAIP un listado de las personas físicas o morales a los que, por cualquier motivo, asignaron recursos públicos o, en los términos que establezcan las disposiciones aplicables, ejercen actos de autoridad.
 
@@ -2112,7 +2131,7 @@ Cuando la CEGAIP considere que existe incumplimiento total o parcial de la resol
 
 En caso de que la CEGAIP considere que subsiste el incumplimiento total o parcial de la resolución, en un plazo no mayor a cinco días posteriores al aviso de incumplimiento al superior jerárquico del servidor público responsable del mismo, se emitirá un acuerdo de incumplimiento y se informará al Pleno para que, en su caso, imponga las medidas de apremio o determinaciones que resulten procedentes.
 
-### Título QUINTO · INFORMACIÓN CLASIFICADA
+### TÍTULO QUINTO · INFORMACIÓN CLASIFICADA
 
 #### Capítulo I · De las Disposiciones Generales de la Clasificación y Desclasificación de la Información
 
@@ -2262,7 +2281,7 @@ V. Obstruya las actividades de verificación, inspección y auditoría relativas
 
 VI. Obstruya la prevención o persecución de los delitos;
 
-VII. La que contenga las opiniones, recomendaciones o puntos de vista que formen parte del proceso deliberativo de los servidores públicos, hasta en tanto no sea adoptada la decisión definitiva, la cual deberá estar documentada;
+VII. La que contenga las opiniones recomendaciones o puntos de vista que formen parte del proceso deliberativo de los servidores públicos, hasta en tanto no sea adoptada la decisión definitiva, la cual deberá estar documentada;
 
 VIII. Obstruya los procedimientos para fincar responsabilidad a los Servidores Públicos, en tanto no se haya dictado la resolución administrativa;
 
@@ -2362,9 +2381,11 @@ V. Cuando se transmita entre sujetos obligados y entre éstos y los sujetos de d
 
 Para efectos de la fracción IV del presente artículo, la CEGAIP deberá aplicar la prueba de interés público. Además, se deberá corroborar una conexión patente entre la información confidencial y un tema de interés público y la proporcionalidad entre la invasión a la intimidad ocasionada por la divulgación de la información confidencial y el interés público de la información.
 
-### Título SEXTO · PROCEDIMIENTOS DE ACCESO A LA INFORMACIÓN PÚBLICA
+### TÍTULO SEXTO · PROCEDIMIENTOS DE ACCESO A LA INFORMACIÓN PÚBLICA
 
-#### Capítulo I · De las Solicitudes de Información
+#### Capítulo I · De las solicitudes de Información
+
+*REFORMADA SU DENOMINACION, P.O. 31 DE JULIO DE 2023*
 
 ###### Artículo 143.
 
@@ -2380,7 +2401,7 @@ Tratándose de solicitudes de acceso a información formuladas mediante la Plata
 
 ###### Artículo 146.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE JULIO DE 2023*
+*REFORMADO P.O. 31 DE JULIO DE 2023*
 
 La solicitud de información debe hacerse de manera respetuosa y no se podrán exigir mayores requisitos que los siguientes:
 
@@ -2522,7 +2543,7 @@ I. El costo de los materiales utilizados en la reproducción de la información;
 
 II. El costo de envío, en su caso, y
 
-III. El pago de la certificación de los Documentos, cuando proceda
+III. El pago de la certificación de los Documentos, cuando proceda.
 
 Tratándose de la reproducción en medios magnéticos, si el solicitante aporta el medio en el que será almacenada la información, la reproducción será totalmente gratuita.
 
@@ -2534,7 +2555,7 @@ Ante la falta de respuesta a una solicitud en el plazo previsto y en caso de que
 
 Las cuotas de los derechos a que se refiere el artículo 62 de esta Ley, se publicarán en los sitios de Internet de los sujetos obligados. En su determinación se deberá considerar que los montos permitan o faciliten el ejercicio del derecho de acceso a la información, asimismo se establecerá la obligación de fijar una cuenta bancaria única y exclusivamente para que el solicitante realice el pago íntegro del costo de la información que solicitó.
 
-### Título SÉPTIMO · DE LOS PROCEDIMIENTOS DE IMPUGNACIÓN EN MATERIA DE ACCESO A LA INFORMACIÓN PÚBLICA
+### TÍTULO SÉPTIMO · DE LOS PROCEDIMIENTOS DE IMPUGNACIÓN EN MATERIA DE ACCESO A LA INFORMACIÓN PÚBLICA
 
 #### Capítulo I · Del Recurso de Revisión ante la CEGAIP
 
@@ -2604,7 +2625,7 @@ Si el escrito de interposición del recurso no cumple con alguno de los requisit
 
 *REFORMADO, P.O. 12 DE DICIEMBRE DE 2022*
 
-La prevención tendrá el efecto de interrumpir el plazo que tienen la CEGAIP para resolver el recurso, por lo que comenzará a computarse en los términos establecido (sic) en el artículo 169 BIS de esta Ley.
+La prevención tendrá el efecto de interrumpir el plazo que tienen la CEGAIP para resolver el recurso, por lo que comenzará a computarse en los términos establecido en el artículo 169 BIS de esta Ley.
 
 No podrá prevenirse por el nombre que proporcione el solicitante.
 
@@ -2770,7 +2791,7 @@ Los criterios se compondrán de un rubro, un texto y el precedente o precedentes
 
 Todo criterio que emita la CEGAIP deberá contener una clave de control para su debida identificación.
 
-### Título OCTAVO · MEDIDAS DE APREMIO Y SANCIONES
+### TÍTULO OCTAVO · MEDIDAS DE APREMIO Y SANCIONES
 
 #### Capítulo I · Disposiciones Generales
 
@@ -2786,7 +2807,9 @@ La CEGAIP revisará de oficio, que los sujetos obligados publiquen o actualicen 
 
 ###### Artículo 190.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE DICIEMBRE DE 2022*
+*REFORMADO, P.O. 12 DE NOVIEMBRE DE 2019*
+
+*REFORMADO, P.O. 12 DE DICIEMBRE DE 2022*
 
 La CEGAIP, en el ámbito de su competencia, podrá imponer indistintamente al servidor público encargado de cumplir con la resolución, o a los miembros de los sindicatos, partidos políticos, candidatas y candidatos independientes, o a la persona física o moral responsable, las siguientes medidas de apremio para asegurar el cumplimiento de sus determinaciones:
 
@@ -2842,7 +2865,7 @@ Transcurrido el plazo, sin que se haya dado cumplimiento, se determinarán las s
 
 Las medidas de apremio a que se refiere el presente Capítulo, deberán ser impuestas y ejecutadas por la CEGAIP o con el apoyo de la autoridad competente, de conformidad con los procedimientos que establezcan las leyes respectivas.
 
-*REFORMADO, P.O. 1 DE SEPTIEMBRE DE 2023*
+*REFORMADO P.O. 01 DE SEPTIEMBRE DE 2023*
 
 Las multas que fije la CEGAIP tendrán el carácter de créditos fiscales, y las remitirá al Instituto de Fiscalización Superior del Estado, para que las haga efectivas conforme a las disposiciones legales aplicables; debiendo publicar mensualmente las sanciones impuestas a los servidores públicos responsables.
 
@@ -2858,7 +2881,7 @@ Son causas de sanción por incumplimiento de las obligaciones establecidas en la
 
 I. La falta de respuesta a las solicitudes de información en los plazos señalados en la normatividad aplicable;
 
-II. Actuar con negligencia, dolo o mala fe durante la sustanciación de las solicitudes en materia de acceso a la información o bien, al no difundir la información relativa a las obligaciones de transparencia previstas en la presente Ley;
+II . Actuar con negligencia, dolo o mala fe durante la sustanciación de las solicitudes en materia de acceso a la información o bien, al no difundir la información relativa a las obligaciones de transparencia previstas en la presente Ley;
 
 III. Incumplir los plazos de atención previstos en la presente Ley;
 
@@ -2888,7 +2911,7 @@ XV. No acatar las resoluciones emitidas por los Organismos garantes, en ejercici
 
 Las sanciones de carácter económico no podrán ser cubiertas con recursos públicos.
 
-*REFORMADO, P.O. 1 DE SEPTIEMBRE DE 2023*
+*REFORMADO P.O. 01 DE SEPTIEMBRE DE 2023*
 
 Las multas que fije la CEGAIP tendrán el carácter de créditos fiscales, y las remitirá al Instituto de Fiscalización Superior del Estado, para que las haga efectivas conforme a las disposiciones legales aplicables; debiendo publicar mensualmente las sanciones impuestas a los servidores públicos responsables.
 
@@ -2910,7 +2933,7 @@ Para tales efectos, la CEGAIP deberá denunciar ante las autoridades competentes
 
 ###### Artículo 200.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE NOVIEMBRE DE 2019*
+*REFORMADO, P.O. 12 DE NOVIEMBRE DE 2019*
 
 Ante incumplimientos en materia de transparencia y acceso a la información por parte de los partidos políticos, así como de candidatas y candidatos independientes, la CEGAIP dará vista, según corresponda, al Consejo Estatal Electoral y de Participación Ciudadana, para que resuelvan lo conducente, sin perjuicio de las sanciones establecidas para los partidos políticos en las leyes aplicables.
 
@@ -2944,7 +2967,7 @@ Las personas físicas o morales que reciban y ejerzan recursos públicos estatal
 
 ###### Artículo 205.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE NOVIEMBRE DE 2019*
+*REFORMADO, P.O. 12 DE NOVIEMBRE DE 2019*
 
 Las infracciones a lo previsto en la Ley General y la presente Ley, por parte de sujetos obligados que no cuenten con la calidad de servidor público ni sean partidos políticos o, candidatas o candidatos independientes, serán sancionadas por la CEGAIP de conformidad con lo dispuesto en este Capítulo.
 
@@ -2954,7 +2977,7 @@ Si con motivo del desahogo de una verificación que realice la CEGAIP, o denunci
 
 El procedimiento a que se refiere el artículo anterior dará comienzo con la notificación que efectúe la CEGAIP al presunto infractor en su domicilio.
 
-Dicha notificación deberá describirlos (sic) hechos e imputaciones que motivaron el inicio del procedimiento y le otorgarán un término de quince días para que rinda pruebas y manifieste por escrito lo que a su derecho convenga. En caso de no hacerlo, la CEGAIP, de inmediato, resolverá con los elementos de convicción que disponga.
+Dicha notificación deberá describirlos hechos e imputaciones que motivaron el inicio del procedimiento y le otorgarán un término de quince días para que rinda pruebas y manifieste por escrito lo que a su derecho convenga. En caso de no hacerlo, la CEGAIP, de inmediato, resolverá con los elementos de convicción que disponga.
 
 La CEGAIP, admitirá las pruebas que estime pertinentes y procederá a su desahogo; y concluido que esto sea, notificará al presunto infractor el derecho que le asiste para que, de considerarlo necesario, presente sus alegatos dentro de los cinco días siguientes a su notificación.
 
@@ -2988,7 +3011,7 @@ IV. En su caso, la sanción impuesta y el mecanismo para su ejecución.
 
 *REFORMADO, P.O. 18 DE JUNIO DE 2020*
 
-Será supletorio a este procedimiento sancionador lo dispuesto en el Código Procesal Administrativo para el Estado de San Luis Potosí.
+Será supletorio a este procedimiento sancionador y ejecutor de medidas de apremio, lo dispuesto en el Código Procesal Administrativo para el Estado de San Luis Potosí.
 
 ###### Artículo 211.
 

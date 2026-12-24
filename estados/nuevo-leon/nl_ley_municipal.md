@@ -7,18 +7,18 @@ jurisdiction: Nuevo León
 published: '2015-05-27'
 last_reform: '2025-11-07'
 articles: 243
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=108317&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
+source: https://www.hcnl.gob.mx/trabajo_legislativo/leyes/pdf/LEY%20DE%20GOBIERNO%20MUNICIPAL%20DEL%20ESTADO%20DE%20NUEVO%20LEON.docx
+publisher: H. Congreso del Estado de Nuevo León
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Ley de Gobierno Municipal del Estado de Nuevo León
 
-### Título PRIMERO · DEL MUNICIPIO
+### TÍTULO PRIMERO · DEL MUNICIPIO
 
-#### Capítulo I · DISPOSICIONES GENERALES
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 1.
 
@@ -44,7 +44,7 @@ Las facultades que la Constitución Política de los Estados Unidos Mexicanos y 
 
 Las villas podrán ser elevadas a la categoría de Ciudades por el Congreso del Estado, a iniciativa de aquellas por conducto del Ejecutivo, si satisfacen los requisitos a que se refiere la fracción XLII del artículo 63 de la Constitución Política del Estado.
 
-#### Capítulo II · DE LA DIVISIÓN TERRITORIAL
+#### CAPÍTULO II · DE LA DIVISIÓN TERRITORIAL
 
 ###### Artículo 6.
 
@@ -62,7 +62,7 @@ En los términos del artículo 63 fracción VI de la Constitución Política del
 
 De las controversias de cualquier índole en materia territorial que se susciten entre Municipios o entre ellos y el Estado, conocerá el Congreso del Estado, en términos del artículo 63 fracción XXXVII de la Constitución Política del Estado, esta Ley y demás normas jurídicas que expida el Congreso del Estado de Nuevo León.
 
-#### Capítulo III · DE LA POBLACIÓN DE LOS MUNICIPIOS
+#### CAPÍTULO III · DE LA POBLACIÓN DE LOS MUNICIPIOS
 
 ###### Artículo 10.
 
@@ -100,9 +100,9 @@ II. Desempeñar los cargos en los organismos que tengan por objeto la colaboraci
 
 III. Las demás que determinen la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado, las leyes, los reglamentos municipales y demás leyes aplicables.
 
-### Título SEGUNDO · DEL AYUNTAMIENTO Y SU FUNCIONAMIENTO
+### TÍTULO SEGUNDO · DEL AYUNTAMIENTO Y SU FUNCIONAMIENTO
 
-#### Capítulo I · DISPOSICIONES GENERALES
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 15.
 
@@ -114,7 +114,7 @@ Los casos no previstos en la presente Ley, respecto a la Administración del Mun
 
 Los miembros del Ayuntamiento se eligen por sufragio universal, directo, libre y secreto de los ciudadanos, bajo el sistema electoral mixto de mayoría relativa y de representación proporcional de conformidad a lo dispuesto por la Constitución Política del Estado y la Ley Electoral para el Estado de Nuevo León. El periodo de su encargo será de tres años.
 
-#### Capítulo II · DE LA INTEGRACIÓN DEL AYUNTAMIENTO
+#### CAPÍTULO II · DE LA INTEGRACIÓN DEL AYUNTAMIENTO
 
 ###### Artículo 17.
 
@@ -156,11 +156,11 @@ II. Los gastos por servicios médicos para los integrantes del Ayuntamiento, as�
 
 Los Regidores electos por mayoría relativa y los designados conforme al principio de representación proporcional tendrán la misma categoría e iguales derechos y obligaciones.
 
-#### Capítulo III · DE LA INSTALACIÓN DEL AYUNTAMIENTO
+#### CAPÍTULO III · DE LA INSTALACIÓN DEL AYUNTAMIENTO
 
 ###### Artículo 22.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 22 DE ENERO DE 2018*
+*REFORMADO, P.O. 22 DE ENERO DE 2018*
 
 El Ayuntamiento electo se instalará solemne y públicamente el día 30 de septiembre del año que corresponda, conforme a lo establecido en la Constitución Política del Estado, aunque hubiere tomado protesta en hora anterior. El ejercicio del mismo iniciará a las cero horas del día 30 de septiembre.
 
@@ -178,13 +178,13 @@ II. Toma de protesta a los demás integrantes del Ayuntamiento, por el President
 
 III. Declaración de Instalación formal del Ayuntamiento por el Presidente Municipal entrante.
 
-El Presidente Municipal entrante rendirá la protesta de Ley en los siguientes términos: "PROTESTO GUARDAR Y HACER GUARDAR LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS, LA CONSTITUCION POLITICA DEL ESTADO LIBRE Y SOBERANO DE NUEVO LEON Y LAS LEYES QUE DE ELLAS EMANEN, Y DESEMPEÑAR LEAL Y PATRIÓTICAMENTE EL CARGO DE PRESIDENTE MUNICIPAL QUE EL PUEBLO ME HA CONFERIDO, SI NO LO HICIERE ASÍ, QUE LA NACION Y EL ESTADO ME LO DEMANDE".
+El Presidente Municipal entrante rendirá la protesta de Ley en los siguientes términos: “PROTESTO GUARDAR Y HACER GUARDAR LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS, LA CONSTITUCION POLITICA DEL ESTADO LIBRE Y SOBERANO DE NUEVO LEON Y LAS LEYES QUE DE ELLAS EMANEN, Y DESEMPEÑAR LEAL Y PATRIÓTICAMENTE EL CARGO DE PRESIDENTE MUNICIPAL QUE EL PUEBLO ME HA CONFERIDO, SI NO LO HICIERE ASÍ, QUE LA NACION Y EL ESTADO ME LO DEMANDE”.
 
-Acto seguido, el Presidente Municipal tomará la protesta a los demás integrantes del Ayuntamiento en los siguientes términos: "¿PROTESTÁIS GUARDAR Y HACER GUARDAR LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS, LA CONSTITUCION POLITICA DEL ESTADO DEL ESTADO (SIC) LIBRE Y SOBERANO DE NUEVO LEON Y LAS LEYES QUE DE ELLAS EMANEN, Y DESEMPEÑAR LEAL Y PATRIÓTICAMENTE EL CARGO DE REGIDOR Y SÍNDICO QUE EL PUEBLO OS HA CONFERIDO?", a lo que los Regidores y Síndicos entrantes contestarán: "SI PROTESTO", a lo que el Presidente Municipal entrante dirá: "SI NO LO HICIEREIS ASÍ, QUE EL PUEBLO OS LO DEMANDE".
+Acto seguido, el Presidente Municipal tomará la protesta a los demás integrantes del Ayuntamiento en los siguientes términos: “¿PROTESTÁIS GUARDAR Y HACER GUARDAR LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS, LA CONSTITUCION POLITICA DEL ESTADO DEL ESTADO LIBRE Y SOBERANO DE NUEVO LEON Y LAS LEYES QUE DE ELLAS EMANEN, Y DESEMPEÑAR LEAL Y PATRIÓTICAMENTE EL CARGO DE REGIDOR Y SÍNDICO QUE EL PUEBLO OS HA CONFERIDO?”, a lo que los Regidores y Síndicos entrantes contestarán: “SI PROTESTO”, a lo que el Presidente Municipal entrante dirá: “SI NO LO HICIEREIS ASÍ, QUE EL PUEBLO OS LO DEMANDE”.
 
 *REFORMADO, P.O. 22 DE ENERO DE 2018*
 
-Finalmente, el Presidente Municipal hará la declaración de instalación formal del Ayuntamiento en los siguientes términos: "HOY 30 de septiembre DEL AÑO EN CURSO, SIENDO LAS \_\_\_\_ HORAS, QUEDA FORMAL Y LEGALMENTE INSTALADO ESTE REPUBLICANO AYUNTAMIENTO DE\_\_\_\_\_\_, NUEVO LEÓN, ELECTO DEMOCRÁTICAMENTE PARA DESEMPEÑAR SU ENCARGO DURANTE EL PERÍODO CONSTITUCIONAL QUE COMPRENDE DEL\_\_\_\_ AL \_\_\_\_.
+Finalmente, el Presidente Municipal hará la declaración de instalación formal del Ayuntamiento en los siguientes términos: "HOY 30 de septiembre DEL AÑO EN CURSO, SIENDO LAS\_\_\_\_HORAS, QUEDA FORMAL Y LEGALMENTE INSTALADO ESTE REPUBLICANO AYUNTAMIENTO DE \_\_\_\_\_\_\_\_\_, NUEVO LEÓN, ELECTO DEMOCRÁTICAMENTE PARA DESEMPEÑAR SU ENCARGO DURANTE EL PERÍODO CONSTITUCIONAL QUE COMPRENDE DEL \_\_\_\_ AL \_\_\_\_.
 
 ###### Artículo 24.
 
@@ -206,7 +206,7 @@ I. Nombrar al Secretario del Ayuntamiento, al Tesorero Municipal, y al Contralor
 
 II. Designar una comisión que se encargue de revisar y analizar el acta de entrega-recepción para dar cuenta de la situación que guarda la Administración Pública Municipal, en los términos que se establecen en la presente Ley.
 
-#### Capítulo IV · DE LA ENTREGA - RECEPCIÓN
+#### CAPÍTULO IV · DE LA ENTREGA - RECEPCIÓN
 
 ###### Artículo 27.
 
@@ -256,7 +256,7 @@ Los Presidentes Municipales, entrante y saliente, y el Contralor Municipal salie
 
 ###### Artículo 32.
 
-Terminado el acto de entrega-recepción, el expediente integrado será sometido al análisis del Ayuntamiento entrante, el cual nombrará una comisión especial para emitir un dictamen que servirá de base para la glosa. Dicha comisión deberá ser presidida por el Síndico Primero o Síndico Municipal, en su caso. La Contraloría Municipal fungirá como auxiliar de la comisión especial en su caso.
+Terminado el acto de entrega–recepción, el expediente integrado será sometido al análisis del Ayuntamiento entrante, el cual nombrará una comisión especial para emitir un dictamen que servirá de base para la glosa. Dicha comisión deberá ser presidida por el Síndico Primero o Síndico Municipal, en su caso. La Contraloría Municipal fungirá como auxiliar de la comisión especial en su caso.
 
 Dicho dictamen será sometido por la comisión especial a consideración del Ayuntamiento, el cual podrá llamar a los integrantes del Ayuntamiento Saliente y a los servidores públicos antes señalados, para solicitar información o documentación.
 
@@ -268,17 +268,19 @@ Para cumplir lo establecido en este artículo, el Ayuntamiento contará con un p
 
 A fin de proteger los derechos y obligaciones de pagos que tiene pendiente la Administración Pública Municipal, en la primera semana del mes de septiembre, previo a la instalación del Ayuntamiento entrante, el Ayuntamiento saliente está obligado a colaborar con aquel, a efecto de convalidar las firmas de los futuros servidores públicos que se autorizarán en las cuentas bancarias para la expedición de cheques, mismos que cobrarán vigencia y por tanto sólo podrán ejercerse por el servidor público de que se trate, a partir del día 30 de septiembre siguiente.
 
-###### Artículo 32 BIS.
+###### Artículo 32 bis.
 
-*ADICIONADO, P.O. 7 DE NOVIEMBRE DE 2025*
+*ADICIONADO, P.O. 07 DE NOVIEMBRE DE 2025*
 
 El incumplimiento de las disposiciones contenidas en el presente Capítulo, será sancionado en términos de la Ley de Responsabilidades Administrativas del Estado, sin perjuicio de lo que dispongan otros ordenamientos.
 
 Si del análisis del proceso de la entrega recepción se estima la comisión de un delito, el Órgano Interno de Control deberá presentar la denuncia ante el Ministerio Público.
 
-#### Capítulo V · DE LAS ATRIBUCIONES DEL AYUNTAMIENTO
+#### CAPÍTULO V · DE LAS ATRIBUCIONES DEL AYUNTAMIENTO
 
 ###### Artículo 33.
+
+*REFORMADO, P.O. 22 DE MAYO DE 2019*
 
 El Ayuntamiento tendrá las siguientes facultades y obligaciones:
 
@@ -302,17 +304,13 @@ f) Sujetar los servicios de seguridad pública a las disposiciones que sobre la 
 
 g) Ordenar la comparecencia de cualquier servidor público de la Administración Pública Municipal, para el efecto de que informe sobre asuntos de su competencia;
 
-(NOTA: EL 19 DE SEPTIEMBRE DE 2019, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 168/2017, DECLARÓ LA INVALIDEZ DE LA PORCIÓN NORMATIVA DEL INCISO h) DE LA FRACCIÓN I DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 19 DE SEPTIEMBRE DE 2019 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).
-
-[En cuanto a los efectos de esta declaración de invalidez ver la tesis jurisprudencial que lleva por rubro y datos de identificación: “CONTROVERSIA CONSTITUCIONAL. CUANDO ES PROMOVIDA POR UN MUNICIPIO, LA SENTENCIA QUE DECLARA LA INVALIDEZ DE UNA NORMA GENERAL ESTATAL, SOLO TENDRÁ EFECTOS PARA LAS PARTES.” (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo: IV, Noviembre de 1996, Tesis: P./J. 72/96, Página: 249), y “CONTROVERSIAS CONSTITUCIONALES. LOS EFECTOS GENERALES DE LA DECLARACIÓN DE INVALIDEZ DE NORMAS GENERALES, DEPENDEN DE LA CATEGORÍA DE LAS PARTES ACTORA Y DEMANDADA.” (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo IX, Abril de 1999, Materia(s): Constitucional, Tesis: P./J. 9/99, Página: 281)]
-
-h) Aprobar la constitución, transformación o extinción de órganos desconcentrados o descentralizados de la Administración Pública Municipal. EN EL CASO DE LOS ORGANISMOS DESCENTRALIZADOS SERÁ NECESARIA LA APROBACIÓN DEL CONGRESO DEL ESTADO, PARA SU CONSTITUCIÓN;
+h) Aprobar la constitución, transformación o extinción de órganos desconcentrados o descentralizados de la Administración Pública Municipal. En el caso de los organismos descentralizados será necesaria la aprobación del Congreso del Estado, para su constitución;
 
 i) Aprobar la celebración de los actos jurídicos necesarios para la constitución, transformación o extinción de fideicomisos públicos, para el cumplimiento eficaz de los programas de obras y servicios públicos municipales;
 
 j) Elaborar, aprobar y publicar, en los términos de la presente Ley, dentro de los tres primeros meses, a partir de la fecha de la instalación del Ayuntamiento, el Plan Municipal de Desarrollo correspondiente al período constitucional de Gobierno y derivados de éste, los programas de obras y servicios públicos de su competencia, enfocados principalmente a aspectos relacionados con el desarrollo institucional para un buen gobierno, el desarrollo social incluyente, el desarrollo económico sostenible y el desarrollo ambiental sustentable;
 
-*ADICIONADO, P.O. 22 DE ENERO DE 2018*
+*ADICIONADO SEGUNDO PÁRRAFO, P.O. 22 DE ENERO DE 2018*
 
 Garantizar mediante las disposiciones reglamentarias y administrativas necesarias, todos aquellos lineamientos encaminados a establecer y preservar, de manera permanente y definitiva, el uso respectivo de su escudo de armas, sus colores y elementos de composición como imagen única para fines de comunicación social e imagen institucional del gobierno y la administración pública municipal, así como para su uso único y exclusivo en la decoración, identificación, distintivo y diseño de imagen en todos los bienes muebles e inmuebles del patrimonio municipal, formatos, papelería y documentación oficial.
 
@@ -332,25 +330,25 @@ p) Expedir los reglamentos que regulen los instrumentos y procedimientos de cont
 
 q) Podrá aprobar, la creación de un Tribunal de Justicia Administrativa Municipal para dirimir las controversias que se susciten entre la administración pública municipal y los gobernados, cumpliendo con los principios de independencia, igualdad, publicidad, audiencia y legalidad;
 
-*REFORMADO, P.O. 28 DE MARZO DE 2022*
+*REFORMADA, P.O. 28 DE MARZO DE 2022*
 
-r) Podrá expedir en su caso, el reglamento que regule la Gaceta Municipal, como medio de difusión Municipal, conforme a las bases establecidas en la presente Ley;
+r) Podrá expedir en su caso, el reglamento que regule la Gaceta Municipal, como medio de difusión Municipal, conforme a las bases establecidas en Ia presente Ley;
 
-*REFORMADO, P.O. 28 DE MARZO DE 2022*
+*REFORMADA, P.O. 28 DE MARZO DE 2022*
 
 s) Expedir el Reglamento que garantice el acceso a la información o documentación pública, y la protección de datos personales de particulares en posesión de la autoridad municipal; y
 
-*ADICIONADO, P.O. 28 DE MARZO DE 2022*
+*ADICIONADA, P.O. 28 DE MARZO DE 2022*
 
 t) Podrá aprobar, la creación de un Órgano de Justicia Cívica Municipal para dirimir los conflictos que se susciten entre vecinos, cumpliendo con los principios de independencia, igualdad, oralidad, economía procesal, inmediación, publicidad, audiencia y legalidad.
 
 II. En materia de servicios públicos:
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 7 DE NOVIEMBRE DE 2025*
+*REFORMADO, P.O. 07 DE NOVIEMBRE DE 2025*
 
-a) Establecer los criterios y lineamientos para la prestación, en su circunscripción territorial, en los términos de la Constitución Política de los Estados Unidos Mexicanos, de la Constitución Política del Estado y de la presente Ley, los servicios públicos de agua potable, drenaje y alcantarillado; tratamiento y disposición de sus aguas residuales; alumbrado público; limpia, recolección, traslado, tratamiento disposición (sic) residuos; centrales final mercados de y de y (sic) abastos; panteones; rastro; calles, parques, jardines y su equipamiento; Protección Civil; Seguridad Pública Municipal, en los términos del artículo 21 de la Constitución Política de los Estados Unidos Mexicanos, y Tránsito Municipal; así como los demás que se determinen conforme a los ordenamientos señalados. Para tal efecto, en los casos en que los Municipios no cuenten con los reglamentos correspondientes, se estará a lo dispuesto por la presente Ley y por las demás disposiciones aplicables estando obligado en todo momento a observar los tratados internacionales en materia de derechos humanos; y
+a) Establecer los criterios y lineamientos para la prestación, en su circunscripción territorial, en los términos de la Constitución Política de los Estados Unidos Mexicanos, de la Constitución Política del Estado y de la presente Ley, los servicios públicos de agua potable, drenaje y alcantarillado; tratamiento y disposición de sus aguas residuales; alumbrado público; limpia, recolección, traslado, tratamiento disposición residuos; centrales final mercados de y de y abastos; panteones; rastro; calles, parques, jardines y su equipamiento; Protección Civil; Seguridad Pública Municipal, en los términos del artículo 21 de la Constitución Política de los Estados Unidos Mexicanos, y Tránsito Municipal; así como los demás que se determinen conforme a los ordenamientos señalados. Para tal efecto, en los casos en que los Municipios no cuenten con los reglamentos correspondientes, se estará a lo dispuesto por la presente Ley y por las demás disposiciones aplicables estando obligado en todo momento a observar los tratados internacionales en materia de derechos humanos; y
 
-*ADICIONADO, P.O. 7 DE NOVIEMBRE DE 2025*
+*ADICIONADO, P.O. 07 DE NOVIEMBRE DE 2025*
 
 Tratándose del servicio de alumbrado público los ayuntamientos podrán promover la implementación de sistemas o dispositivos de alta eficiencia energética en las obras públicas de infraestructura y equipamiento urbano, así como la utilización de energías renovables.
 
@@ -370,9 +368,9 @@ d) Establecer los criterios para la administración de la Hacienda Pública Muni
 
 e) Enviar cada trimestre al Congreso del Estado los Informes de Avance de Gestión Financiera de conformidad con la Ley;
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2021*
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 2021*
 
-f) Someter anualmente para fiscalización y revisión, al Congreso del Estado, por conducto del Tesorero Municipal, a más tardar el 31 de marzo del año siguiente, la cuenta pública municipal correspondiente al año anterior.
+f). Someter anualmente para fiscalización y revisión, al Congreso del Estado, por conducto del Tesorero Municipal, a más tardar el 31 de marzo del año siguiente, la cuenta pública municipal correspondiente al año anterior.
 
 g) Determinar la forma y los casos en que se deba caucionar el manejo de los fondos públicos;
 
@@ -432,17 +430,19 @@ c) Promover la instrucción cívica de los habitantes;
 
 d) Establecer criterios para apoyar, en la medida de las posibilidades, a las instituciones que prestan servicios de beneficencia, así como a los programas de asistencia social;
 
-*REFORMADO, P.O. 7 DE NOVIEMBRE DE 2025*
+*REFORMADO, P.O. 07 DE NOVIEMBRE DE 2025*
 
 e) Establecer normas de carácter general, para prevenir las emergencias y contingencias, así como dar respuesta a las situaciones de riesgo que pudieran presentarse en el ámbito de su competencia;
 
-*REFORMADO, P.O. 7 DE NOVIEMBRE DE 2025*
+*REFORMADO, P.O. 07 DE NOVIEMBRE DE 2025*
 
 f) Promover los medios de transporte que fomenten la movilidad sustentable, procurando reducir la congestión vial y el consumo de combustibles contaminantes, mediante el impulso al uso de vehículos de propulsión humana o alternativa, tales como la bicicleta, el patinete, el ciclomotor eléctrico, los automóviles híbridos y eléctricos, entre otros; y
 
-*ADICIONADO, P.O. 7 DE NOVIEMBRE DE 2025*
+*ADICIONADO, P.O. 07 DE NOVIEMBRE DE 2025*
 
 g) Promover el interés por la ciencia, la tecnología y las actitudes que estimulen la investigación, la innovación científica y tecnológica en niñas, niños y adolescentes.
+
+*REFORMADO, P.O. 22 DE MAYO DE 2019*
 
 VII. En materia de Participación Ciudadana:
 
@@ -466,7 +466,7 @@ VIII. En materia de Cultura Municipal:
 
 a) Promover y difundir la cultura y la identidad de la comunidad en el ámbito municipal;
 
-*REFORMADO, P.O. 7 DE NOVIEMBRE DE 2025*
+*REFORMADO, P.O. 07 DE NOVIEMBRE DE 2025*
 
 b) Organizar la educación artística en el ámbito municipal, fortalecer, rehabilitar, equipar y modernizar las instalaciones y actualizar el acervo cultural, documental, bibliográfico, hemerográfico, auditivo, visual de las bibliotecas públicas y apoyar los museos municipales, exposiciones artísticas y otros eventos de interés cultural.
 
@@ -526,7 +526,7 @@ II. Representación de la Administración Pública Municipal: La representación
 
 III. Si la personalidad jurídica es delegada, en cualquiera de ambos casos, deberá rendirse cuenta trimestral al Ayuntamiento, sin cesar la responsabilidad del Titular original sobre su competencia.
 
-#### Capítulo VI · DE LAS FACULTADES Y OBLIGACIONES DEL PRESIDENTE MUNICIPAL
+#### CAPÍTULO VI · DE LAS FACULTADES Y OBLIGACIONES DEL PRESIDENTE MUNICIPAL
 
 ###### Artículo 35.
 
@@ -574,7 +574,7 @@ IV. Convocar por sí o por conducto del Secretario de Ayuntamiento, a las sesion
 
 V. Las demás que le confieren esta Ley y demás Leyes aplicables.
 
-#### Capítulo VII · DE LAS FACULTADES Y OBLIGACIONES DE LOS REGIDORES
+#### CAPÍTULO VII · DE LAS FACULTADES Y OBLIGACIONES DE LOS REGIDORES
 
 ###### Artículo 36.
 
@@ -598,11 +598,11 @@ VIII. Sujetarse a los acuerdos que tome el Ayuntamiento de conformidad con las d
 
 IX. Participar en las ceremonias cívicas que se lleven a cabo en el Ayuntamiento, y las que sean convocadas y se lleven a cabo en el Municipio;
 
-X. Estar informados del estado financiero y patrimonial del Municipio y de la situación en general del Ayuntamiento y de la Administración Pública Municipal, teniendo acceso a la información a detalle del origen y aplicación de los recursos públicos municipales, pudiendo acceder a manera de consulta al sistema de contabilidad, incluyendo el libro auxiliar de mayor, del cual se puedan obtener reportes de las diversas operaciones que lleve a cabo la administración municipal; así como a los registros de bienes muebles e inmuebles del Municipio;
+X. Estar informados del estado financiero y patrimonial del Municipio y de la situación en general del Ayuntamiento y de la Administración Pública Municipal, teniendo acceso a la información a detalle del origen y aplicación de los recursos públicos municipales, pudiendo acceder a manera de consulta al sistema de contabilidad, incluyendo el libro auxiliar de mayor, del cual se puedan obtener reportes de las diversas operaciones que lleve a cabo la administración municipal; así como a los registros de bienes muebles e inmuebles del Municipio; y
 
 XI. Las demás que le confiere esta Ley, los reglamentos municipales y los acuerdos del Ayuntamiento.
 
-#### Capítulo VIII · DE LAS FACULTADES Y OBLIGACIONES DE LOS SÍNDICOS
+#### CAPÍTULO VIII · DE LAS FACULTADES Y OBLIGACIONES DE LOS SÍNDICOS
 
 ###### Artículo 37.
 
@@ -652,7 +652,7 @@ g) Participar en las ceremonias cívicas que se lleven a cabo en el Ayuntamiento
 
 h) Las demás que les confiere esta Ley, los reglamentos municipales y los acuerdos del Ayuntamiento.
 
-#### Capítulo IX · DE LAS COMISIONES Y SESIONES DEL AYUNTAMIENTO
+#### CAPÍTULO IX · DE LAS COMISIONES Y SESIONES DEL AYUNTAMIENTO
 
 ###### Artículo 38.
 
@@ -682,7 +682,7 @@ V. De Salud Pública y Asistencia Social;
 
 VI. De Desarrollo Urbano y Obras Públicas;
 
-*REFORMADA, P.O. 4 DE OCTUBRE DE 2019*
+*REFORMADA, P.O. 04 DE OCTUBRE DE 2019*
 
 VII. De Servicios Públicos Municipales;
 
@@ -746,7 +746,7 @@ II. Cuando los asistentes no guarden el orden debido, por lo cual la sesión con
 
 III. Las que el Ayuntamiento considere justificadamente que deban ser privadas, entre otras, en materia de seguridad, las cuales serán calificadas por el propio Ayuntamiento.
 
-*ADICIONADO, P.O. 7 DE NOVIEMBRE DE 2025*
+*ADICIONADO, P.O. 07 DE NOVIEMBRE DE 2025*
 
 Las sesiones del Ayuntamiento, así como sus comisiones serán públicas, documentadas, video grabadas y archivadas para posterior consulta pública. Para los municipios con población mayor a 20 mil habitantes deberán ser transmitidas en tiempo real y difundidas a través del portal oficial de Internet del Municipio.
 
@@ -782,11 +782,11 @@ Previo acuerdo de sus miembros, en las Sesiones de Ayuntamiento deberán compare
 
 ###### Artículo 53 BIS.
 
-*ADICIONADO, P.O. 7 DE NOVIEMBRE DE 2025*
+*ADICIONADO, P.O. 07 DE NOVIEMBRE DE 2025*
 
 En las sesiones de las comisiones y del pleno del Ayuntamiento, previa su deliberación, sus integrantes deberán manifestar cuando se trate algún asunto, si tienen conflicto de interés, ya sea personal, familiar o de negocios, en los términos de la legislación en materia de responsabilidades administrativas.
 
-#### Capítulo X · DE LAS VOTACIONES
+#### CAPÍTULO X · DE LAS VOTACIONES
 
 ###### Artículo 54.
 
@@ -832,7 +832,7 @@ XIII. Para la celebración de convenios de prestación de servicios entre el Mun
 
 *REFORMADA, P.O. 28 DE MARZO DE 2022*
 
-XIV. Para la celebración de los convenios a que se refiere el artículo 115 fracciones III y IV de la Constitución Política de los Estados Unidos Mexicanos;
+XlV. Para la celebración de los convenios a que se refiere el artículo 115 fracciones llI y lV de la Constitución Política de los Estados Unidos Mexicanos;
 
 *REFORMADA, P.O. 28 DE MARZO DE 2022*
 
@@ -840,13 +840,13 @@ XV. La solicitud al Congreso del Estado, y la contratación de créditos que con
 
 *ADICIONADA, P.O. 28 DE MARZO DE 2022*
 
-XVI. Aprobar la creación de un Órgano de Justicia Cívica Municipal.
+XVl. Aprobar la creación de un Órgano de Justicia Cívica Municipal.
 
 ###### Artículo 57.
 
 Para el efecto de las votaciones, cuando se requiera el voto aprobatorio de las dos terceras partes del Ayuntamiento, se considerara sobre la totalidad de sus integrantes; cuando no se exija votación específica, los asuntos se resolverán por el voto de la mayoría simple de los presentes.
 
-#### Capítulo XI · DE LAS FALTAS Y LICENCIAS DE LOS INTEGRANTES DEL AYUNTAMIENTO Y DE LA ADMINISTRACIÓN PÚBLICA MUNICIPAL
+#### CAPITULO XI · DE LAS FALTAS Y LICENCIAS DE LOS INTEGRANTES DEL AYUNTAMIENTO Y DE LA ADMINISTRACIÓN PÚBLICA MUNICIPAL
 
 ###### Artículo 58.
 
@@ -855,6 +855,8 @@ Los integrantes del Ayuntamiento necesitan licencia del mismo para separarse tem
 Las faltas temporales que no excedan de quince días naturales se harán del conocimiento del Ayuntamiento sin que se requiera acuerdo del mismo para autorizarlas; las que excedan de quince días naturales serán aprobadas por el Ayuntamiento cuando exista causa justificada.
 
 ###### Artículo 59.
+
+*REFORMADO, P.O. 22 DE ENERO DE 2018*
 
 De la licencia o renuncia de los miembros del Ayuntamiento, conocerá este, la cual solamente será cuando exista causa justificada, misma que corresponderá calificar al Ayuntamiento.
 
@@ -870,41 +872,23 @@ IV. Aquellas que sean consideradas por el Ayuntamiento como incompatibles al car
 
 Una vez aprobada la licencia o renuncia del integrante el (sic) Ayuntamiento deberá llamarse de inmediato a su suplente para que rinda la protesta de Ley y se incorpore a los trabajos y comisiones de las que formaba parte el propietario.
 
-*REFORMADO [N. DE E. DEROGADO CUARTO PÁRRAFO], P.O. 22 DE ENERO DE 2018*
-
-*REFORMADO [N. DE E. DEROGADO QUINTO PÁRRAFO], P.O. 22 DE ENERO DE 2018*
-
 ###### Artículo 60.
-
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 22 DE ENERO DE 2018*
-
-El Presidente Municipal podrá ausentarse del Municipio, sujetándose a las siguientes disposiciones:
-
-(REPUBLICADA, P.O. 22 DE ENERO DE 2018)
-
-I. Si la ausencia no excede de quince días naturales, los asuntos de mero trámite y aquellos que no admiten demora serán atendidos por el Secretario del Ayuntamiento, cumpliendo con las instrucciones del Presidente Municipal, pero no tendrá derecho de voto en las sesiones del Ayuntamiento; y
-
-*REFORMADA, P.O. 22 DE ENERO DE 2018*
-
-II. Si la ausencia es mayor de quince días naturales, sin exceder de treinta, el Presidente Municipal debe recabar previamente el permiso del Ayuntamiento y será suplido por algún funcionario de los mencionados en el artículo 92 de esta ley o un integrante del Ayuntamiento.
-
-(REPUBLICADA, P.O. 22 DE ENERO DE 2018)
-
-La ausencia podrá ser, entre otras, por enfermedad, vacaciones, o las contempladas por la Ley.
 
 *REFORMADO, P.O. 22 DE ENERO DE 2018*
 
-El Presidente Municipal podrá solicitar licencia por más de treinta días naturales sin exceder de sesenta, únicamente para atender cuestiones de salud personal, en cuyo caso será suplido por algún funcionario de los mencionados en el artículo 92 de esta ley o un integrante del Ayuntamiento.
+El Presidente Municipal podrá ausentarse del Municipio, sujetándose a las siguientes disposiciones:
 
-*ADICIONADO, P.O. 22 DE ENERO DE 2018*
+I. Si la ausencia no excede de quince días naturales, los asuntos de mero trámite y aquellos que no admiten demora serán atendidos por el Secretario del Ayuntamiento, cumpliendo con las instrucciones del Presidente Municipal, pero no tendrá derecho de voto en las sesiones del Ayuntamiento; y
+
+II. Si la ausencia es mayor de quince días naturales, sin exceder de treinta, el Presidente Municipal debe recabar previamente el permiso del Ayuntamiento y será suplido por algún funcionario de los mencionados en el artículo 92 de esta ley o un integrante del Ayuntamiento.
+
+La ausencia podrá ser, entre otras, por enfermedad, vacaciones, o las contempladas por la Ley.
+
+El Presidente Municipal podrá solicitar licencia por más de treinta días naturales sin exceder de sesenta, únicamente para atender cuestiones de salud personal, en cuyo caso será suplido por algún funcionario de los mencionados en el artículo 92 de esta ley o un integrante del Ayuntamiento.
 
 Además, el Presidente Municipal podrá solicitar licencia en su último año de gobierno por más de treinta días naturales sin exceder de cien, en cuyo caso será suplido por algún funcionario de los mencionados en el artículo 92 de esta ley o un integrante del Ayuntamiento.
 
-*ADICIONADO, P.O. 22 DE ENERO DE 2018*
-
 Los encargados del despacho a que se refiere esta fracción serán designados por el Ayuntamiento y tendrán todas las atribuciones que las disposiciones jurídicas dispongan para el Presidente Municipal.
-
-*ADICIONADO, P.O. 22 DE ENERO DE 2018*
 
 En el caso de licencia o ausencia definitiva o renuncia del Presidente Municipal, el Ayuntamiento, por acuerdo de la mayoría absoluta de sus integrantes, respetando el origen partidista, designará dentro de los miembros del Ayuntamiento, quien deba encargarse del despacho de la Presidencia Municipal con todas las atribuciones que las disposiciones jurídicas dispongan para el Presidente Municipal, hasta en tanto rinda protesta el Presidente Municipal Sustituto, que deberá ser designado por el Congreso del Estado.
 
@@ -928,7 +912,7 @@ La falta absoluta del Secretario del Ayuntamiento y del Tesorero Municipal, del 
 
 La falta temporal de los servidores públicos municipales referidos en el párrafo anterior será cubierta por quien designe el Presidente Municipal, excepto en el caso del Contralor Municipal que será el propio Ayuntamiento a propuesta del Presidente Municipal.
 
-#### Capítulo XII · DE LA DIFUSION DE LOS ACTOS DEL AYUNTAMIENTO
+#### CAPITULO XII · DE LA DIFUSION DE LOS ACTOS DEL AYUNTAMIENTO
 
 ###### Artículo 64.
 
@@ -972,9 +956,9 @@ XIV. Un resumen del presupuesto de egresos.
 
 Se publicaran en la Tabla de avisos los actos que dispongan las leyes y los reglamentos municipales.
 
-### Título TERCERO · DE LA SUSPENSIÓN Y DECLARACIÓN DE DESAPARICIÓN DE AYUNTAMIENTOS Y DE LA SUSPENSIÓN Y REVOCACIÓN DEL MANDATO DE ALGUNO DE SUS MIEMBROS
+### TÍTULO TERCERO · DE LA SUSPENSIÓN Y DECLARACIÓN DE DESAPARICIÓN DE AYUNTAMIENTOS Y DE LA SUSPENSIÓN Y REVOCACIÓN DEL MANDATO DE ALGUNO DE SUS MIEMBROS
 
-#### Capítulo I · DISPOSICIONES GENERALES
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 67.
 
@@ -998,7 +982,7 @@ V. Cuando se susciten entre los integrantes de un Ayuntamiento o entre éste y l
 
 Son causas que motiven la desaparición de un Ayuntamiento:
 
-I. Violar la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado Libre y Soberano de Nuevo León o las leyes locales, causando con ello un perjuicio grave al Estado, al Municipio o a la Sociedad que haga imposible la gobernabilidad municipal y genere una afectación severa a la estructura del Municipio; debiendo encontrase (sic) plenamente acreditado con los elementos de prueba conducentes y al tenor de las reglas generales que rigen su valoración;
+I. Violar la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado Libre y Soberano de Nuevo León o las leyes locales, causando con ello un perjuicio grave al Estado, al Municipio o a la Sociedad que haga imposible la gobernabilidad municipal y genere una afectación severa a la estructura del Municipio; debiendo encontrase plenamente acreditado con los elementos de prueba conducentes y al tenor de las reglas generales que rigen su valoración;
 
 II. Se susciten entre los integrantes de un Ayuntamiento o entre éste y la comunidad, conflictos reiterados que imposibiliten el cumplimiento de los fines del mismo, o el ejercicio de las funciones que tiene encomendadas;
 
@@ -1028,9 +1012,9 @@ A los miembros del Ayuntamiento se les podrá suspender su mandato por las causa
 
 I. Por faltar sin causa justificada a tres sesiones ordinarias del Ayuntamiento, en forma consecutiva;
 
-*REFORMADA, P.O. 6 DE AGOSTO DE 2021*
+*REFORMADA, P.O. 06 DE AGOSTO DE 2021*
 
-II. Por incapacidad física o mental debidamente diagnosticada y certificada por institución de salud, que les impida desempeñar temporalmente su función;
+ll. Por incapacidad física o mental debidamente diagnosticada y certificada por institución de salud, que les impida desempeñar temporalmente su función;
 
 III. Infrinjan la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado o demás ordenamientos legales locales o municipales, causando perjuicio grave al Estado, al Municipio o a la colectividad;
 
@@ -1056,7 +1040,7 @@ VI. Por reincidir en lo personal, cualquiera de los actos a que se refiere el ar
 
 VII. Por faltar, sin causa justificada, a siete sesiones ordinarias en un plazo de un año.
 
-#### Capítulo II · DEL PROCEDIMIENTO DE SUSPENSIÓN Y DE DESAPARICIÓN DE AYUNTAMIENTOS Y SUSPENSIÓN Y REVOCACIÓN DEL MANDATO DE ALGUNO DE SUS MIEMBROS
+#### CAPITULO II · DEL PROCEDIMIENTO DE SUSPENSIÓN Y DE DESAPARICIÓN DE AYUNTAMIENTOS Y SUSPENSIÓN Y REVOCACIÓN DEL MANDATO DE ALGUNO DE SUS MIEMBROS
 
 ###### Artículo 72.
 
@@ -1092,7 +1076,7 @@ La Comisión aprobará el dictamen respectivo en un plazo que no exceda de 10 d�
 
 En caso de procedencia de suspensión de Ayuntamiento o de alguno de los miembros de éste, se deberá establecer el plazo que durará la medida, atendiendo, en todo caso, a la gravedad de los hechos que la motivaron, pero no podrá exceder de seis meses naturales, tratándose de Ayuntamientos, o un año en el caso de miembros de éste.
 
-#### Capítulo III · DE LA SUPLENCIA POR SUSPENSIÓN Y REVOCACIÓN DE MANDATO
+#### CAPÍTULO III · DE LA SUPLENCIA POR SUSPENSIÓN Y REVOCACIÓN DE MANDATO
 
 ###### Artículo 78.
 
@@ -1104,7 +1088,7 @@ Cuando el suplente no asuma su cargo, en caso de suspensión o revocación de ma
 
 El integrante del Ayuntamiento, cuyo mandato haya sido suspendido, asumirá de nuevo su cargo, una vez concluido el plazo de la suspensión, con el apercibimiento de que, en caso de reincidencia, se procederá a la revocación del mandato.
 
-#### Capítulo IV · DE LOS CONCEJOS MUNICIPALES, Y DE LA SUPLENCIA POR SUSPENSIÓN Y DESAPARICIÓN DE AYUNTAMIENTOS
+#### CAPÍTULO IV · DE LOS CONCEJOS MUNICIPALES, Y DE LA SUPLENCIA POR SUSPENSIÓN Y DESAPARICIÓN DE AYUNTAMIENTOS
 
 ###### Artículo 80.
 
@@ -1132,9 +1116,9 @@ La designación de los Concejos Municipales o de algunos de sus miembros puede s
 
 En el caso de suspensión del Ayuntamiento, los miembros suspendidos asumirán de nuevo sus cargos una vez concluido el plazo de la suspensión, apercibidos por el Congreso del Estado de que, en caso de reincidencia, se procederá a declarar la desaparición del Ayuntamiento.
 
-### Título CUARTO · DE LA ADMINISTRACIÓN PÚBLICA MUNICIPAL
+### TÍTULO CUARTO · DE LA ADMINISTRACIÓN PÚBLICA MUNICIPAL
 
-#### Capítulo I · DISPOSICIONES GENERALES
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 86.
 
@@ -1166,7 +1150,7 @@ Los Titulares de las Dependencias y Entidades de la Administración Pública Mun
 
 Los actos administrativos y jurídicos celebrados por cada Dependencia de la Administración Pública Municipal, deberán ser firmados por los Titulares de las mismas, sin perjuicio de que deban firmarlos quien más corresponda.
 
-#### Capítulo II · DE LA ADMINISTRACIÓN PÚBLICA MUNICIPAL CENTRALIZADA
+#### CAPÍTULO II · DE LA ADMINISTRACIÓN PÚBLICA MUNICIPAL CENTRALIZADA
 
 ###### Artículo 92.
 
@@ -1178,7 +1162,7 @@ II. La Tesorería Municipal;
 
 *REFORMADA, P.O. 24 DE MAYO DE 2019*
 
-III. La Contraloría Municipal, en los Municipios con población superior a veinte mil habitantes;
+III.- La Contraloría Municipal, en los Municipios con población superior a veinte mil habitantes;
 
 *REFORMADA, P.O. 22 DE ENERO DE 2020*
 
@@ -1224,7 +1208,7 @@ Corresponden al Presidente Municipal y a los titulares de las dependencias y ent
 
 En el ejercicio de sus funciones, podrán delegar en los servidores públicos municipales que les estén subordinados, cualquiera de sus facultades administrativas, exceptuando aquellas que, por disposición de carácter general, deban ser ejercidas directamente por aquéllos, en todo caso, la delegación deberá preverla el reglamento municipal.
 
-##### Sección I · DE LA SECRETARÍA DEL AYUNTAMIENTO
+##### SECCIÓN I · DE LA SECRETARÍA DEL AYUNTAMIENTO
 
 ###### Artículo 97.
 
@@ -1276,15 +1260,15 @@ XIX. Coordinar la edición, publicación y difusión de la Gaceta Municipal;
 
 XX. Auxiliar al Cronista Municipal en sus actividades y proporcionar los insumos necesarios para el desarrollo de su gestión;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 27 DE ABRIL DE 2018*
+*REFORMADA, P.O. 27 DE ABRIL DE 2018*
 
 XXI. Elaborar con el apoyo y auxilio de las demás dependencias y entidades de la Administración Pública Municipal, un padrón de los lotes baldíos y casas desocupadas que representen un riesgo latente ya sea de inseguridad o insalubridad para los habitantes del Municipio, mismo que tendrá en su resguardo; y
 
-*REFORMADA [N. DE E. REUBICADA], P.O. 27 DE ABRIL DE 2018*
+*ADICIONADA, P.O. 27 DE ABRIL DE 2018*
 
 XXII. Las que se señalen en esta Ley, las demás disposiciones legales y los reglamentos del Municipio.
 
-##### Sección II · DE LA TESORERÍA MUNICIPAL
+##### SECCIÓN II · DE LA TESORERÍA MUNICIPAL
 
 ###### Artículo 99.
 
@@ -1340,15 +1324,15 @@ XX. Proponer la partida contingente, para hacer frente a la responsabilidad patr
 
 XXI. Poner a disposición de los integrantes del Ayuntamiento, Regidores y Síndicos, el sistema de contabilidad para su consulta, incluyendo el libro auxiliar de mayor, en el que puedan obtener reportes de las diversas operaciones que lleva a cabo la Administración Municipal, así como a los registros de bienes muebles e inmuebles del Municipio;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 27 DE ABRIL DE 2018*
+*REFORMADA, P.O. 27 DE ABRIL DE 2018*
 
 XXII. Requerir a los propietarios o poseedores de algún lote baldío o casa desocupada, que lleven a cabo la limpieza, desmonte o deshierbe de dichas propiedades e informarles en su caso de las sanciones establecidas en la ley a las que pueden ser acreedores; y
 
-*REFORMADA [N. DE E. REUBICADA], P.O. 27 DE ABRIL DE 2018*
+*ADICIONADA, P.O. 27 DE ABRIL DE 2018*
 
 XXIII. Las demás que le confiere la presente Ley y otros ordenamientos de carácter general.
 
-##### Sección III · DE LA CONTRALORÍA MUNICIPAL
+##### SECCIÓN III · DE LA CONTRALORÍA MUNICIPAL
 
 ###### Artículo 101.
 
@@ -1420,7 +1404,7 @@ XXV. Las que le confieren esta Ley, las demás disposiciones legales y los regla
 
 Los indicadores de desempeño y sus parámetros de medición, así como el comportamiento de los mismos se integraran en los informes de Avance de Gestión Financiera y de Cuenta Pública que se remitan al Congreso del Estado.
 
-##### Sección IV · DE SEGURIDAD PÚBLICA MUNICIPAL
+##### SECCIÓN IV · DE SEGURIDAD PÚBLICA MUNICIPAL
 
 ###### Artículo 105.
 
@@ -1466,9 +1450,11 @@ Los Municipios previa aprobación de sus Ayuntamientos podrán celebrar convenio
 
 El Ejecutivo del Estado y los Municipios coordinarán sus esfuerzos para desarrollar mecanismos de intercambio de información que permitan dar seguimiento a los programas, planes y acciones que, en materia de seguridad pública, se implementen en el Estado y en la Federación.
 
-##### Sección V · DE LA PROTECCIÓN AL MEDIO AMBIENTE
+##### SECCIÓN V · DE LA PROTECCIÓN AL MEDIO AMBIENTE
 
-###### Artículo 110 Bis.
+*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 24 DE MAYO DE 2019*
+
+###### ARTíCULO 110 Bis.
 
 *ADICIONADO, P.O. 24 DE MAYO DE 2019*
 
@@ -1490,9 +1476,11 @@ Son facultades y obligaciones del área encargada de la Protección al Medio Amb
 
 *ADICIONADO, P.O. 24 DE MAYO DE 2019*
 
-·Cuando las competencias del Estado y los Municipios sean concurrentes, la autoridad que hubiere dado cumplimiento a la atribución, deberá informarlo de inmediato a la otra autoridad también considerada como competente, debiendo tener un registro físico o electrónico de ello, evitando la duplicidad de acciones.
+Cuando las competencias del Estado y los Municipios sean concurrentes, la autoridad que hubiere dado cumplimiento a la atribución, deberá informarlo de inmediato a la otra autoridad también considerada como competente, debiendo tener un registro físico o electrónico de ello, evitando la duplicidad de acciones.
 
-##### Sección VI · DE LA PROTECCIÓN AL ADULTO MAYOR
+##### SECCIÓN VI · DE LA PROTECCIÓN AL ADULTO MAYOR
+
+*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 22 DE ENERO DE 2020*
 
 ###### Artículo 110 BIS III.
 
@@ -1534,25 +1522,27 @@ X. Realizar programas de prevención y protección para aquellos que se encuentr
 
 XI. Coordinarse con las dependencias estatales o federales para celebrar conjuntamente programas de prevención y protección, en materia de defensa o atención al Adulto Mayor.
 
-##### Sección VII · DEL CUIDADO Y PROTECCIÓN DE PARQUES Y JARDINES MUNICIPALES
+##### SECCIÓN VII · DEL CUIDADO Y PROTECCIÓN DE PARQUES Y JARDINES MUNICIPALES
 
-###### Artículo 110 BIS V.
+*ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 16 DE OCTUBRE DE 2020*
+
+###### Artículo 110 Bis V.
 
 *ADICIONADO, P.O. 16 DE OCTUBRE DE 2020*
 
 El área encargada del cuidado y protección de parques y jardines es la unidad administrativa que tendrá a cargo la creación, cuidado, protección, la conservación, el mantenimiento y la restauración de los parques y jardines de competencia municipal, con base a lo establecido en la Ley Ambiental del Estado, la Ley para la Conservación y Protección del Arbolado Urbano del Estado de Nuevo León y demás leyes y reglamentos municipales.
 
-*NOTA: EL 24 DE AGOSTO DE 2021, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VIII Y IX, ASÍ COMO EN EL RESOLUTIVO CUARTO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 195/2020, DECLARÓ LA INVALIDEZ DEL PÁRRAFO SEGUNDO DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 25 DE AGOSTO DE 2021 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
+“En los Municipios con más de cien mil habitantes, el área tendrá el nivel de Secretaría o de Dirección General. En los demás Municipios dicha área tendrá el nivel de acuerdo con sus posibilidades presupuestales.”
 
-[En cuanto a los efectos de estas declaraciones de invalidez ver las tesis jurisprudenciales que llevan por rubro y datos de identificación: "CONTROVERSIA CONSTITUCIONAL. CUANDO ES PROMOVIDA POR UN MUNICIPIO, LA SENTENCIA QUE DECLARA LA INVALIDEZ DE UNA NORMA GENERAL ESTATAL, SÓLO TENDRÁ EFECTOS PARA LAS PARTES." (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo: IV, Noviembre de 1996, Tesis: P./J. 72/96, Página: 249), y "CONTROVERSIAS CONSTITUCIONALES. LOS EFECTOS GENERALES DE LA DECLARACIÓN DE INVALIDEZ DE NORMAS GENERALES, DEPENDEN DE LA CATEGORÍA DE LAS PARTES ACTORA Y DEMANDADA." (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo IX, Abril de 1999, Materia(s): Constitucional, Tesis: P./J. 9/99, Página: 281)]
+*N. de E. La porción normativa entrecomillada fue declarada inválida en Sesión celebrada en fecha 24 de agosto de 2021, por el Tribunal en Pleno de la Suprema Corte de Justicia de la Nación, al resolver la Controversia Constitucional 195/2020.*
 
-EN LOS MUNICIPIOS CON MÁS DE CIEN MIL HABITANTES, EL ÁREA TENDRÁ EL NIVEL DE SECRETARÍA O DE DIRECCIÓN GENERAL. EN LOS DEMÁS MUNICIPIOS DICHA ÁREA TENDRÁ EL NIVEL DE ACUERDO CON SUS POSIBILIDADES PRESUPUESTALES.
-
-*ADICIONADO, P.O. 7 DE NOVIEMBRE DE 2025*
+*ADICIONADO, P.O. 07 DE NOVIEMBRE DE 2025*
 
 Dicha área deberá desarrollar y actualizar anualmente un Programa Municipal de Parques y Jardines, en el que se establezcan las acciones concretas de rehabilitación, equipamiento y mantenimiento.
 
-##### Sección VIII · DE LA PROMOCIÓN Y PROTECCIÓN DE LA MUJER
+##### SECCIÓN VIII · DE LA PROMOCIÓN Y PROTECCIÓN DE LA MUJER
+
+*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 28 DE FEBRERO DE 2022*
 
 ###### Artículo 110 BIS VI.
 
@@ -1572,7 +1562,7 @@ El titular del área será designado por el Ayuntamiento a propuesta del Preside
 
 Son atribuciones del área de la Promoción y Protección de la Mujer:
 
-I. Elaborar, actualizar, coordinar e instrumentar con perspectiva de igualdad sustantiva entre mujeres y hombres y de derechos humanos, previo diagnóstico de las necesidades y requerimientos sobre la materia en el Municipio, programas municipales en materia de atención y participación de las mujeres, con apego a las políticas nacional y estatal en la materia, y proponerlos al Ayuntamiento para su inclusión en los instrumentos de planeación municipal;
+I. Elaborar, actualizar, coordinar e instrumentar con perspectiva de igualdad sustantiva entre mujeres y hombres y de derechos humanos, previo diagnostico de las necesidades y requerimientos sobre la materia en el Municipio, programas municipales en materia de atención y participación de las mujeres, con apego a las políticas nacional y estatal en la materia, y proponerlos al Ayuntamiento para su inclusión en los instrumentos de planeación municipal;
 
 II. Implementar políticas, programas, lineamientos, estrategias y criterios para la ejecución, seguimiento, supervisión y evaluación del cumplimiento de los programas municipales en materia de atención y participación de las mujeres y de igualdad sustantiva entre mujeres y hombres;
 
@@ -1582,9 +1572,9 @@ IV. Ejecutar los convenios o cualquier acto jurídico que el Ayuntamiento haya c
 
 V. Diseñar y evaluar políticas públicas con perspectiva de igualdad sustantiva entre mujeres y hombres;
 
-VI. Impulsar la incorporación de la perspectiva de igualdad sustantiva entre mujeres y hombres, los derechos humanos de las mujeres, así como la no discriminación (sic) contra de las mujeres en la planeación municipal del desarrollo, programación y presupuestación de los egresos del Municipio;
+VI. Impulsar la incorporación de la perspectiva de igualdad sustantiva entre mujeres y hombres, los derechos humanos de las mujeres, así como la no discriminación contra de las mujeres en la planeación municipal del desarrollo, programación y presupuestación de los egresos del Municipio;
 
-VII. Promover y realizar capacitaciones y campañas para la difusión, concientización y sensibilización acerca de la igualdad sustantiva entre mujeres y hombres, derechos humanos de las mujeres y el desarrollo e integridad de las mismas, dirigidos al personal que atienda víctimas de violencia tanto en el ámbito público como privado, a integrantes del servicio público y a la ciudadanía en general;
+VII. Promover y realizar capacitaciones y campanas para la difusión, concientización y sensibilización acerca de la igualdad sustantiva entre mujeres y hombres, derechos humanos de las mujeres y el desarrollo e integridad de las mismas, dirigidos al personal que atienda víctimas de violencia tanto en el ámbito público como privado, a integrantes del servicio público y a la ciudadanía en general;
 
 VIII. Actuar como órgano de consulta, capacitación o asesoría de las dependencias y entidades de la administración pública municipal, así como de las autoridades que así lo requieran y de los sectores social y privado, en materia de políticas públicas de igualdad sustantiva entre mujeres y hombres, derechos humanos de las mujeres, inclusión social y desarrollo para las mujeres, cuando así lo soliciten;
 
@@ -1592,7 +1582,7 @@ IX. Coordinarse con las autoridades responsables de la procuración e impartici�
 
 X. Formular e impulsar la integración y participación plena y efectiva de las mujeres en la vida económica, laboral, política, cultural, científica y social del Municipio, en condiciones de igualdad con los hombres;
 
-XI. Coordinarse con las dependencias y entidades de la administración pública municipal, para evitar que las campañas de información institucionales incurran en estereotipos de género, lenguaje discriminatorio o violación a los derechos humanos de las mujeres;
+XI. Coordinarse con las dependencias y entidades de la administración pública municipal, para evitar que las campanas de información institucionales incurran en estereotipos de género, lenguaje discriminatorio o violación a los derechos humanos de las mujeres;
 
 XII. Asesorar y orientar en aspectos jurídicos, psicológicos y de capacitación para el empleo a las mujeres que lo soliciten, o bien, canalizar sus peticiones a las instituciones competentes;
 
@@ -1602,7 +1592,7 @@ XIV. Proponer al Ayuntamiento las reformas a la legislación estatal o a la regl
 
 XV. Las demás previstas en otras leyes y reglamentos.
 
-#### Capítulo III · DE LA ADMINISTRACIÓN PÚBLICA PARAMUNICIPAL
+#### CAPÍTULO III · DE LA ADMINISTRACIÓN PÚBLICA PARAMUNICIPAL
 
 ###### Artículo 111.
 
@@ -1612,15 +1602,13 @@ El Ayuntamiento, con objeto de llevar a cabo una oportuna toma de decisiones y l
 
 Para los efectos de esta Ley, los organismos descentralizados, cualquiera que sea la forma o estructura que adopten, serán los que se constituyan total o mayoritariamente con fondos del Municipio.
 
-##### Sección I · DE LOS ORGANISMOS DESCENTRALIZADOS
+##### SECCIÓN I · DE LOS ORGANISMOS DESCENTRALIZADOS
 
 ###### Artículo 113.
 
 *NOTA: EL 19 DE SEPTIEMBRE DE 2019, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 168/2017, DECLARÓ LA INVALIDEZ DE LA PORCIÓN NORMATIVA DEL PÁRRAFO PRIMERO DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 19 DE SEPTIEMBRE DE 2019 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
 
-[En cuanto a los efectos de esta declaración de invalidez ver la tesis jurisprudencial que lleva por rubro y datos de identificación: “CONTROVERSIA CONSTITUCIONAL. CUANDO ES PROMOVIDA POR UN MUNICIPIO, LA SENTENCIA QUE DECLARA LA INVALIDEZ DE UNA NORMA GENERAL ESTATAL, SOLO TENDRÁ EFECTOS PARA LAS PARTES.” (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo: IV, Noviembre de 1996, Tesis: P./J. 72/96, Página: 249), y “CONTROVERSIAS CONSTITUCIONALES. LOS EFECTOS GENERALES DE LA DECLARACIÓN DE INVALIDEZ DE NORMAS GENERALES, DEPENDEN DE LA CATEGORÍA DE LAS PARTES ACTORA Y DEMANDADA.” (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo IX, Abril de 1999, Materia(s): Constitucional, Tesis: P./J. 9/99, Página: 281)]
-
-El Ayuntamiento, con objeto de llevar a cabo una oportuna toma de decisiones y una más eficaz prestación de los servicios públicos, podrá SOLICITAR DEL CONGRESO SU APROBACIÓN PARA crear organismos descentralizados, con personalidad jurídica y patrimonio propios atendiendo al menos a los siguientes aspectos:
+El Ayuntamiento, con objeto de llevar a cabo una oportuna toma de decisiones y una más eficaz prestación de los servicios públicos, podrá solicitar del Congreso su aprobación para crear organismos descentralizados, con personalidad jurídica y patrimonio propios atendiendo al menos a los siguientes aspectos:
 
 I. Estructura jurídico-administrativa;
 
@@ -1644,7 +1632,7 @@ La Administración de los Organismos Descentralizados estará a cargo de un Órg
 
 Para la extinción de organismos descentralizados deberá fungir como órgano liquidador la Contraloría Municipal en su caso. La extinción se formulará mediante acuerdo del Ayuntamiento, misma que deberá ser publicada en el Periódico Oficial del Estado.
 
-##### Sección II · DE LOS FIDEICOMISOS PÚBLICOS MUNICIPALES
+##### SECCIÓN II · DE LOS FIDEICOMISOS PÚBLICOS MUNICIPALES
 
 ###### Artículo 116.
 
@@ -1696,7 +1684,7 @@ Tratándose de fideicomisos públicos, para llevar a cabo su control y evaluaci�
 
 Para la extinción de fideicomisos públicos deberá fungir como órgano liquidador la Contraloría Municipal en su caso. La extinción se formulará a propuesta de la Contraloría, mediante acuerdo del Ayuntamiento resolviendo la misma.
 
-#### Capítulo IV · DEL CRONISTA MUNICIPAL
+#### CAPÍTULO IV · DEL CRONISTA MUNICIPAL
 
 ###### Artículo 120.
 
@@ -1704,7 +1692,7 @@ El Cronista Municipal es el ciudadano que por encargo del Ayuntamiento tiene com
 
 ###### Artículo 121.
 
-*REFORMADO, P.O. 7 DE NOVIEMBRE DE 2025*
+*REFORMADO, P.O. 07 DE NOVIEMBRE DE 2025*
 
 El Cronista Municipal será nombrado por el Ayuntamiento, a propuesta del Presidente Municipal, por el tiempo que dure el Ayuntamiento, con posibilidad de ser ratificado. Dicho cargo podrá ser honorífico.
 
@@ -1715,6 +1703,8 @@ El nombramiento del Cronista Municipal recaerá en un ciudadano que se distinga 
 Dos o más Municipios vecinos podrán convenir en la designación de un Cronista Regional.
 
 ###### Artículo 123.
+
+*REFORMADO, P.O. 07 DE NOVIEMBRE DE 2025*
 
 Son funciones y atribuciones del Cronista Municipal, las siguientes:
 
@@ -1736,35 +1726,35 @@ VII. Coadyuvar en el fomento y difusión de eventos culturales, tradiciones y co
 
 VIII. Promover la inserción en los medios de comunicación de noticias, boletines y reportajes sobre el Municipio y sus instituciones;
 
-*REFORMADA, P.O. 7 DE NOVIEMBRE DE 2025*
+*REFORMADO, P.O. 07 DE NOVIEMBRE DE 2025*
 
 IX. Emitir opiniones cuando las autoridades así lo requieran sobre acontecimientos históricos del Municipio;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 7 DE NOVIEMBRE DE 2025*
+*REFORMADO, P.O. 07 DE NOVIEMBRE DE 2025*
 
-X. Elaborar el inventario de monumentos arqueológicos, históricos y artísticos localizados en el municipio;
+X.- Elaborar el inventario de monumentos arqueológicos, históricos y artísticos localizados en el municipio;
 
-*ADICIONADA, P.O. 7 DE NOVIEMBRE DE 2025*
+*ADICIONADA, P.O. 07 DE NOVIEMBRE DE 2025*
 
-XI. Opinar sobre la preservación, restauración y modificación de monumentos históricos, edificios, jardines, calles o plazas, con objeto de que conserven su valor histórico y cultural;
+XI.- Opinar sobre la preservación, restauración y modificación de monumentos históricos, edificios, jardines, calles o plazas, con objeto de que conserven su valor histórico y cultural;
 
-*ADICIONADA, P.O. 7 DE NOVIEMBRE DE 2025*
+*ADICIONADA, P.O. 07 DE NOVIEMBRE DE 2025*
 
-XII. Presentar anualmente a la Secretaria del Ayuntamiento, un Plan de Trabajo para el desarrollo de sus funciones; y
+XII.- Presentar anualmente a la Secretaría del Ayuntamiento, un Plan de Trabajo para el desarrollo de sus funciones; y
 
-*ADICIONADA [N. DE E. REUBICADA], P.O. 7 DE NOVIEMBRE DE 2025*
+*ADICIONADA, P.O. 07 DE NOVIEMBRE DE 2025*
 
-XIII. Las demás que el Ayuntamiento le asigne.
+XIII.- Las demás que el Ayuntamiento le asigne.
 
 ###### Artículo 123 BIS.
 
-*ADICIONADO, P.O. 7 DE NOVIEMBRE DE 2025*
+*ADICIONADO, P.O. 07 DE NOVIEMBRE DE 2025*
 
 La Administración Pública Municipal proporcionará al Cronista Municipal las facilidades que sean necesarias para el cumplimiento de su labor. En su caso, podrá contar con los recursos que se deriven del trabajo coordinado con las instituciones públicas y privadas que tengan injerencia en la investigación, acervo y difusión de las culturas municipales.
 
-### Título QUINTO · DE LOS SERVICIOS PÚBLICOS MUNICIPALES
+### TÍTULO QUINTO · DE LOS SERVICIOS PÚBLICOS MUNICIPALES
 
-#### Capítulo I · DE LAS DISPOSICIONES GENERALES Y DE LAS MODALIDADES PARA LA PRESTACIÓN DE LOS SERVICIOS PÚBLICOS MUNICIPALES
+#### CAPÍTULO I · DE LAS DISPOSICIONES GENERALES Y DE LAS MODALIDADES PARA LA PRESTACIÓN DE LOS SERVICIOS PÚBLICOS MUNICIPALES
 
 ###### Artículo 124.
 
@@ -1788,7 +1778,9 @@ IV. Concesión: Cuando el Municipio concede a los particulares el derecho para l
 
 V. Convenios Intermunicipales: Cuando los Municipios, previo acuerdo del Ayuntamiento y con sujeción a la Ley, se coordinan y asocian para la más eficaz prestación de los servicios públicos que les correspondan. Tratándose de la asociación de municipios de dos o más Estados, se deberá contar previamente con la aprobación del Congreso del Estado.
 
-#### Capítulo II · DE LOS CONVENIOS DE PRESTACIÓN DE SERVICIOS ENTRE EL MUNICIPIO Y EL ESTADO
+#### CAPÍTULO II · DE LOS CONVENIOS DE PRESTACIÓN DE SERVICIOS
+
+ENTRE EL MUNICIPIO Y EL ESTADO
 
 ###### Artículo 126.
 
@@ -1798,7 +1790,7 @@ El Congreso del Estado resolverá cuando el Gobierno Estatal asuma una función 
 
 I. Será necesaria solicitud aprobada por el Ayuntamiento;
 
-II. Una vez recibida, la Legislatura la turnará a la Comisión respectiva en la que se oirá al Ejecutivo del Estado y al Municipio de que se trate
+II. Una vez recibida, la Legislatura la turnará a la Comisión respectiva en la que se oirá al Ejecutivo del Estado y al Municipio de que se trate;
 
 III. La Comisión respectiva presentará dictamen al Pleno, requiriéndose para su aprobación, la votación de las dos terceras partes de los integrantes de la Legislatura; y
 
@@ -1824,7 +1816,7 @@ VII. Los medios no jurisdiccionales de resolución de controversias; y
 
 VIII. La vigencia del convenio y las formas de extinción del mismo; las sanciones por el incumplimiento de las obligaciones pactadas por alguna de las partes; así como el Tribunal competente para el caso de controversias en su vigencia, interpretación y aplicación.
 
-#### Capítulo III · DE LA CONCESIÓN DE SERVICIOS PÚBLICOS
+#### CAPÍTULO III · DE LA CONCESIÓN DE SERVICIOS PÚBLICOS
 
 ###### Artículo 128.
 
@@ -1874,19 +1866,31 @@ El Ayuntamiento proporcionará a los interesados, previo el pago de los derechos
 
 ###### Artículo 135.
 
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2024*
+
 La información que proporcionará el Ayuntamiento para el efecto de que los interesados presenten sus solicitudes, deberá comprender, los siguientes aspectos:
+
+*REFORMDA, P.O. 30 DE DICIEMBRE DE 2024*
 
 I. Efectos económicos y sociales que se pretendan lograr;
 
+*REFORMDA, P.O. 30 DE DICIEMBRE DE 2024*
+
 II. Objetivos y metas que se persiguen con la prestación del servicio público;
+
+*REFORMDA, P.O. 30 DE DICIEMBRE DE 2024*
 
 III. Fecha probable de inicio de la prestación del servicio público concesionado;
 
+*REFORMDA, P.O. 30 DE DICIEMBRE DE 2024*
+
 IV. Monto de las tarifas iniciales de operación;
+
+*REFORMDA, P.O. 30 DE DICIEMBRE DE 2024*
 
 V. Descripción de instalación y equipo con que debe iniciarse la prestación del servicio;
 
-*REFORMADA, P.O. 30 DE DICIEMBRE DE 2024*
+*REFORMDA, P.O. 30 DE DICIEMBRE DE 2024*
 
 VI. Lugar de ubicación y periodo de la concesión la cual no debe exceder a siete años y con posibilidad de renovarse por el mismo periodo;
 
@@ -2040,9 +2044,9 @@ Las resoluciones de terminación de concesiones de servicios públicos deberán 
 
 Cumplido el plazo por el que se haya otorgado la concesión, sin que esta sea renovada, los bienes afectos a la misma se revertirán a favor del Municipio. Éste y el concesionario establecerán en el contrato respectivo cuáles son los bienes afectos a la concesión.
 
-### Título SEXTO · DE LOS PLANES MUNICIPALES DE DESARROLLO Y SUS PROGRAMAS
+### TÍTULO SEXTO · DE LOS PLANES MUNICIPALES DE DESARROLLO Y SUS PROGRAMAS
 
-#### Capítulo ÚNICO · DISPOSICIONES GENERALES
+#### CAPÍTULO ÚNICO · DISPOSICIONES GENERALES
 
 ###### Artículo 150.
 
@@ -2106,9 +2110,9 @@ La coordinación con el Gobierno Federal y del Gobierno del Estado, en la ejecuc
 
 Al enviar al Congreso del Estado sus iniciativas de Ley y Presupuestos de Ingresos, el Ayuntamiento informará el contenido general de éstos y de su relación con los objetivos y prioridades del Plan Municipal de Desarrollo.
 
-### Título SÉPTIMO · DE LA COORDINACIÓN Y DE LOS CONVENIOS
+### TÍTULO SÉPTIMO · DE LA COORDINACIÓN Y DE LOS CONVENIOS
 
-#### Capítulo ÚNICO · Capítulo ÚNICO
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 157.
 
@@ -2178,9 +2182,9 @@ VII. Sanciones por el incumplimiento, por alguna de las partes, de las obligacio
 
 VIII. Medios no jurisdiccionales de resolución de conflictos.
 
-### Título OCTAVO · DE LA PARTICIPACIÓN CIUDADANA
+### TÍTULO OCTAVO · DE LA PARTICIPACIÓN CIUDADANA
 
-#### Capítulo I · DISPOSICIONES GENERALES
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 162.
 
@@ -2200,7 +2204,7 @@ Cada Ayuntamiento, de acuerdo a su posibilidad presupuestal, podrá crear uno o 
 
 El Ayuntamiento reglamentará la participación ciudadana, atendiendo a los siguientes principios rectores: transparencia, coordinación, autonomía, responsabilidad, objetividad, legalidad, imparcialidad, participación, igualdad, tolerancia, eficacia, eficiencia, equidad, competitividad y el respeto a los acuerdos.
 
-#### Capítulo II · DE LA CONTRALORÍA SOCIAL
+#### CAPÍTULO II · DE LA CONTRALORÍA SOCIAL
 
 ###### Artículo 164.
 
@@ -2218,7 +2222,7 @@ II. Contribuir a la evaluación de las políticas públicas;
 
 III. Emitir su opinión para mejorar la eficiencia y la actuación de servidores públicos;
 
-IV. Denunciar ante las autoridades competentes las conductas que consideren que puedan derivar en responsabilidades administrativas, civiles o penales,
+IV. Denunciar ante las autoridades competentes las conductas que consideren que puedan derivar en responsabilidades administrativas, civiles o penales;
 
 V. Participar en el diseño de políticas que faciliten la participación ciudadana en el fomento de la denuncia de ilícitos para contribuir a combatir la corrupción; y
 
@@ -2226,19 +2230,19 @@ VI. Coordinarse, en su caso, con la Contraloría Municipal y con el Síndico Mun
 
 El Ayuntamiento y la Administración Pública Municipal deberán facilitar la información necesaria, para el cumplimiento de sus funciones.
 
-#### Capítulo III · DE LA INICIATIVA CIUDADANA
+#### CAPÍTULO III · DE LA INICIATIVA CIUDADANA
 
 ###### Artículo 166.
 
 La Iniciativa Ciudadana es el mecanismo mediante el cual los ciudadanos del Municipio proponen normas reglamentarias ante un Ayuntamiento. La Iniciativa Ciudadana deberá señalar los artículos que se pretenden reformar, adicionar, derogar o abrogar, la redacción que se propone y la exposición de motivos. Los promoventes de la Iniciativa Ciudadana tendrán el derecho de nombrar a un representante para que participe con voz en las sesiones de las comisiones del Ayuntamiento que tengan por objeto analizar a la misma. Dichas sesiones deberán realizarse a más tardar dentro de los tres meses siguientes a la presentación de la Iniciativa.
 
-#### Capítulo IV · DE LA CONSULTA CIUDADANA
+#### CAPÍTULO IV · DE LA CONSULTA CIUDADANA
 
 ###### Artículo 167.
 
 La Consulta Ciudadana es la institución a través de la cual el Ayuntamiento somete a consideración de los vecinos del Municipio, por medio de preguntas directas, foros, o cualquier otro instrumento de consulta, cualquier tema que tenga impacto trascendental en los distintos ámbitos materiales y del Municipio.
 
-#### Capítulo V · DE LA AUDIENCIA PÚBLICA
+#### CAPÍTULO V · DE LA AUDIENCIA PÚBLICA
 
 ###### Artículo 168.
 
@@ -2250,13 +2254,13 @@ II. Recibir información de los órganos que integran la Administración Públic
 
 III. Entregar al Ayuntamiento y a la Administración Pública Municipal las peticiones, propuestas o quejas de los habitantes del Municipio en todo lo relacionado con la Administración Pública Municipal.
 
-#### Capítulo VI · DE LOS ORGANISMOS DE COLABORACIÓN
+#### CAPÍTULO VI · DE LOS ORGANISMOS DE COLABORACIÓN
 
 ###### Artículo 169.
 
 Para los fines de esta Ley, los organismos de colaboración son aquellas instancias de participación ciudadana de carácter honorífico que se crean por el Ayuntamiento para el estudio, asesoría y propuesta de solución de los problemas que afectan a la comunidad en las diferentes materias que son atribución del Municipio. El Ayuntamiento reglamentará la integración de los organismos de colaboración.
 
-#### Capítulo VII · DEL PRESUPUESTO PARTICIPATIVO
+#### CAPÍTULO VII · DEL PRESUPUESTO PARTICIPATIVO
 
 ###### Artículo 170.
 
@@ -2276,9 +2280,9 @@ Los ciudadanos responsables de la ejecución o administración del presupuesto p
 
 Los Ayuntamientos podrán expedir las demás normas que deberán observarse en el ejercicio del presupuesto participativo.
 
-### Título NOVENO · DEL PATRIMONIO MUNICIPAL
+### TÍTULO NOVENO · DEL PATRIMONIO MUNICIPAL
 
-#### Capítulo I · DISPOSICIONES GENERALES
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 171.
 
@@ -2296,7 +2300,7 @@ IV. Los demás bienes, derechos o aprovechamientos que señalen las leyes y otro
 
 El Patrimonio Municipal es inalienables, imprescriptibles e inembargables, y no estarán sujetos mientras no varíe la situación jurídica, a acciones reivindicatorias o de posesión definitiva o provisional. Sin embargo, los particulares y las instituciones de derecho público podrán adquirir sobre éstos, sin que se constituyan derechos reales, su uso, aprovechamiento y explotación, mediante el otorgamiento de las concesiones respectivas.
 
-#### Capítulo II · DE LA HACIENDA PÚBLICA MUNICIPAL
+#### CAPÍTULO II · DE LA HACIENDA PÚBLICA MUNICIPAL
 
 ###### Artículo 173.
 
@@ -2316,7 +2320,7 @@ Los Presupuestos de Ingresos Municipales tendrán vigencia anual y regirán el e
 
 ###### Artículo 175.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 22 DE ENERO DE 2018*
+*REFORMADO, P.O. 22 DE ENERO DE 2018*
 
 El Ayuntamiento deberá someter anualmente, al Congreso del Estado, para su examen y aprobación, su proyecto de Presupuesto de Ingresos, a más tardar el 30 de noviembre. De no realizarlo, el Congreso declarará aplicable para el siguiente ejercicio fiscal el que se encuentre en vigor, con las modificaciones que se estimen pertinentes, sin demérito de que dicho proyecto se apruebe posteriormente.
 
@@ -2336,7 +2340,7 @@ La Cuenta Pública Municipal deberá de contener al menos lo preceptuado en el a
 
 El Congreso del Estado revisará, y aprobará o rechazará, según corresponda, la Cuenta Pública de los Municipios en los términos de la Constitución Política del Estado y las leyes aplicables.
 
-#### Capítulo III · DE LOS PRESUPUESTOS DE EGRESOS
+#### CAPÍTULO III · DE LOS PRESUPUESTOS DE EGRESOS
 
 ###### Artículo 178.
 
@@ -2380,13 +2384,13 @@ El sistema contable deberá diseñarse y operar en concordancia a lo establecido
 
 Los libros o los registros contables deberán ser conservados por el Ayuntamiento, en su Archivo Administrativo durante el término que dispongan la Ley General de Contabilidad Gubernamental y las leyes aplicables; y no podrán por ningún motivo, modificarse o destruirse.
 
-#### Capítulo IV · DE LA RESPONSABILIDAD PATRIMONIAL
+#### CAPÍTULO IV · DE LA RESPONSABILIDAD PATRIMONIAL
 
 ###### Artículo 187.
 
 La responsabilidad del Municipio por los daños que con motivo de su actividad administrativa irregular, causen en los bienes o derechos de los particulares, se sujetara a lo previsto en la Ley de Responsabilidad Patrimonial del Estado y Municipios de Nuevo León.
 
-#### Capítulo V · DE LA DEUDA PÚBLICA MUNICIPAL
+#### CAPÍTULO V · DE LA DEUDA PÚBLICA MUNICIPAL
 
 ###### Artículo 188.
 
@@ -2396,7 +2400,7 @@ I. La suscripción de títulos de crédito o cualquier otro documento pagadero a
 
 II. La adquisición de bienes de cualquier tipo, así como la contratación de obras o servicios cuyo pago se pacte a plazos; y
 
-III. La celebración de actos jurídicos análogos a los anteriores
+III. La celebración de actos jurídicos análogos a los anteriores.
 
 ###### Artículo 189.
 
@@ -2472,7 +2476,7 @@ I. Los datos relacionados con la operación o emisión correspondiente, anexando
 
 II. El Decreto mediante el cual la Legislatura hubiese autorizado la contratación del financiamiento y en su caso, la garantía.
 
-#### Capítulo VI · DE LOS BIENES MUNICIPALES
+#### CAPÍTULO VI · DE LOS BIENES MUNICIPALES
 
 ###### Artículo 203.
 
@@ -2546,7 +2550,7 @@ La enajenación o gravamen de los bienes muebles del dominio privado del Municip
 
 Tratándose de la enajenación de bienes inmuebles, así como del gravamen de los mismos, en el caso de que el plazo de éste exceda el período constitucional del Ayuntamiento, se requerirá el acuerdo del Ayuntamiento. Cuando el gravamen no rebase el término del mandato constitucional municipal, se requerirá el acuerdo de la mayoría de los integrantes del Ayuntamiento.
 
-Para tales efectos, se requerirá que se reúnan los siguientes requisitos.
+Para tales efectos, se requerirá que se reúnan los siguientes requisitos:
 
 I. Que la necesidad de las enajenaciones responda a la ejecución de un programa, cuyo objetivo sea la satisfacción de suelo urbano para vivienda, atendiendo preferentemente a la población urbana y rural de bajos ingresos, o bien, al impulso o fomento de las actividades productivas o de desarrollo social, cívico, deportivo o cultural de sus comunidades;
 
@@ -2614,17 +2618,19 @@ El documento en que conste la enajenación realizada en los términos del artíc
 
 Cumplidas las condiciones a que se refiere el artículo anterior, el Ayuntamiento deberá girar oficio al encargado del Instituto Registral y Catastral que corresponda, haciendo de su conocimiento tal situación para que, previas las anotaciones registrales del caso, surta plenamente sus efectos la enajenación realizada.
 
-### Título DECIMO · DEL PROCEDIMIENTO CONTENCIOSO ADMINISTRATIVO MUNICIPAL
+### TITULO DECIMO · DEL PROCEDIMIENTO CONTENCIOSO
 
-#### Capítulo ÚNICO · Capítulo ÚNICO
+ADMINISTRATIVO MUNICIPAL
+
+#### CAPITULO ÚNICO
 
 ###### Artículo 221.
 
 Los conflictos y controversias que se susciten entre los particulares y los Municipios, sus organismos centralizados y paramunicipales, así como las empresas de participación municipal cuando estas últimas realicen funciones administrativas de autoridad, se sujetaran a lo previsto en la Ley de Justicia Administrativa para el Estado y Municipios de Nuevo León.
 
-### Título DÉCIMO PRIMERO · DE LA FACULTAD REGLAMENTARIA DEL AYUNTAMIENTO
+### TÍTULO DÉCIMO PRIMERO · DE LA FACULTAD REGLAMENTARIA DEL AYUNTAMIENTO
 
-#### Capítulo I · DE LOS REGLAMENTOS, DISPOSICIONES ADMINISTRATIVAS Y CIRCULARES MUNICIPALES
+#### CAPÍTULO I · DE LOS REGLAMENTOS, DISPOSICIONES ADMINISTRATIVAS Y CIRCULARES MUNICIPALES
 
 ###### Artículo 222.
 
@@ -2686,7 +2692,9 @@ Con la normatividad que acuerde el Ayuntamiento, se podrán modificar los reglam
 
 Corresponde al Ayuntamiento regular lo referente a la administración, organización, planeación y operación del servicio público de Tránsito Municipal en congruencia con las disposiciones legales y administrativas aplicables.
 
-#### Capítulo II · DE LAS BASES GENERALES PARA LA EXPEDICIÓN DE REGLAMENTOS MUNICIPALES
+#### CAPÍTULO II · DE LAS BASES GENERALES PARA LA EXPEDICIÓN DE
+
+REGLAMENTOS MUNICIPALES
 
 ###### Artículo 227.
 
@@ -2722,7 +2730,9 @@ Los particulares o las autoridades podrán, independientemente de los recursos a
 
 En la medida en que se modifiquen las condiciones socioeconómicas del Municipio, en virtud de su crecimiento demográfico, del surgimiento y desarrollo de actividades productivas, de la modificación de las condiciones políticas y múltiples aspectos de la vida comunitaria, el Ayuntamiento deberá adecuar su reglamentación municipal, con el fin de preservar su autoridad institucional y propiciar el desarrollo armónico de la sociedad.
 
-### Título DECIMO SEGUNDO · DEL COMBATE A LA CORRUPCIÓN
+### TÍTULO DECIMO SEGUNDO · DEL COMBATE A LA CORRUPCIÓN
+
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 22 DE ENERO DE 2018*
 
 ###### Artículo 229.
 
@@ -2750,35 +2760,21 @@ Los municipios realizarán capacitaciones frecuentes sobre anticorrupción y el 
 
 ## TRANSITORIOS
 
-**Transitorio Primero.**
+Primero.- La presente Ley previa publicación en el Periódico Oficial del Estado, entrará en vigor el día 31 de Octubre de 2015.
 
-La presente Ley previa publicación en el Periódico Oficial del Estado, entrará en vigor el día 31 de Octubre de 2015.
+Segundo.- Se abroga la Ley Orgánica de la Administración Pública Municipal del Estado de Nuevo León, publicada en el Periódico Oficial del Estado el día 28 de enero de 1991, y todas sus reformas.
 
-**Transitorio Segundo.**
+Tercero.- Se derogan todas las disposiciones que se opongan a la presente Ley.
 
-Se abroga la Ley Orgánica de la Administración Pública Municipal del Estado de Nuevo León, publicada en el Periódico Oficial del Estado el día 28 de enero de 1991, y todas sus reformas.
+Cuarto.- Los actos jurídicos municipales, los trámites y los recursos administrativos contra actos o resoluciones ante las autoridades municipales que se hayan interpuesto antes de entrar en vigor esta Ley, se substanciarán y resolverán conforme a las reglas de la Ley que se abroga.
 
-**Transitorio Tercero.**
+Quinto.- Los Ayuntamientos, en un plazo de ciento veinte días naturales, contados a partir de la entrada en vigor del presente Decreto deberán de adecuar los reglamentos municipales respectivos conforme a lo establecido en esta Ley.
 
-Se derogan todas las disposiciones que se opongan a la presente Ley.
-
-**Transitorio Cuarto.**
-
-Los actos jurídicos municipales, los trámites y los recursos administrativos contra actos o resoluciones ante las autoridades municipales que se hayan interpuesto antes de entrar en vigor esta Ley, se substanciarán y resolverán conforme a las reglas de la Ley que se abroga.
-
-**Transitorio Quinto.**
-
-Los Ayuntamientos, en un plazo de ciento veinte días naturales, contados a partir de la entrada en vigor del presente Decreto deberán de adecuar los reglamentos municipales respectivos conforme a lo establecido en esta Ley.
-
-**Transitorio Sexto.**
-
-Para cumplir con los fines de medios de difusión, los Municipios deberán crear su Gaceta Municipal en un plazo de ciento veinte días naturales, en caso de que no constituyan la creación de su Gaceta Municipal, los actos serán difundidos en el Periódico Oficial del Estado.
+Sexto.- Para cumplir con los fines de medios de difusión, los Municipios deberán crear su Gaceta Municipal en un plazo de ciento veinte días naturales, en caso de que no constituyan la creación de su Gaceta Municipal, los actos serán difundidos en el Periódico Oficial del Estado.
 
 Por lo tanto envíese al Ejecutivo del Estado para su promulgación y publicación en el Periódico Oficial del Estado.
 
-Dado en el Salón de Sesiones del H. Congreso del Estado Libre y Soberano de Nuevo León, en Monterrey, su capital, a los veintinueve días del mes de abril de 2015.
-
-PRESIDENTA DIP. MARÍA DOLORES LEAL CANTÚ; DIP. SECRETARIO: JUAN MANUEL CAVAZOS BALDERAS; DIP. SECRETARIA: IMELDA GUADALUPE ALEJANDRO DE LA GARZA.- Rúbricas.-
+Dado en el Salón de Sesiones del H. Congreso del Estado Libre y Soberano de Nuevo León, en Monterrey, su capital, a los veintinueve días del mes de abril de 2015. PRESIDENTA: DIP. MARÍA DOLORES LEAL CANTÚ; DIP. SECRETARIO: JUAN MANUEL CAVAZOS BALDERAS; DIP. SECRETARIA: IMELDA GUADALUPE ALEJANDRO DE LA GARZA.- RÚBRICAS.-
 
 Por tanto mando se imprima, publique circule y se le dé el debido cumplimiento. Dado en el Despacho del Poder Ejecutivo del Estado de Nuevo León, en Monterrey, su Capital, al día 11 de mayo de 2015.
 
@@ -2786,176 +2782,104 @@ EL C. GOBERNADOR CONSTITUCIONAL DEL ESTADO DE NUEVO LEÓN
 
 RODRIGO MEDINA DE LA CRUZ
 
+RÚBRICAS.-
+
 EL C. SECRETARIO GENERAL DE GOBIERNO
 
 FELIPE ÁNGEL GONZÁLEZ ALANÍZ
 
-*[N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.]*
+RÚBRICAS.-
 
-P.O. 22 DE ENERO DE 2018.
+(F. DE E., P.O. 19 DE JUNIO DE 2015
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚM. 350. SE REFORMA POR MODIFICACIÓN DEL PRIMER PÁRRAFO DEL ARTÍCULO 123 Y EL PÁRRAFO PRIMERO DEL ARTÍCULO 128 AMBOS DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE NUEVO LEÓN; ASÍ MISMO SE REFORMA EL PRIMER PÁRRAFO DEL ARTÍCULO 22, CUARTO PÁRRAFO DEL ARTÍCULO 23, QUINTO PÁRRAFO DEL ARTÍCULO 32; AL ARTÍCULO 33 EN SU INCISO A) FRACCIÓN I, INCISO E) FRACCIÓN I, INCISO B) FRACCIÓN III, FRACCIÓN VI DEL APARTADO A DEL ARTÍCULO 35, PÁRRAFOS CUARTO Y QUINTO DEL ARTÍCULO 59, TERCER PÁRRAFO DEL ARTÍCULO 60, FRACCIÓN SEXTA DEL ARTÍCULO 123, PÁRRAFO PRIMERO DEL ARTÍCULO 175, LA FRACCIÓN V DEL ARTÍCULO 227; POR ADICIÓN DE UN SEGUNDO PÁRRAFO AL INCISO J) DE LA FRACCIÓN I DEL ARTÍCULO 33, DE UN TÍTULO DÉCIMO SEGUNDO QUE CONTIENE LOS ARTÍCULOS 229, 230, 231 Y 232 TODOS DE LA LEY DE GOBIERNO MUNICIPAL DEL ESTADO DE NUEVO LEÓN”.]*
+*N. DE E. A CONTINUACIÓN, SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS QUE REFORMAN EL PRESENTE ORDENAMIENTO LEGAL.*
 
-**Transitorio Primero.**
+P.O. 22 DE ENERO DE 2018. DEC. 350
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+Primero.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-**Transitorio Segundo.**
+Segundo.- Los Ayuntamientos que resultaron electos en el proceso electoral del año 2015, concluirán el día 30 de octubre de 2018.
 
-Los Ayuntamientos que resultaron electos en el proceso electoral del año 2015, concluirán el día 30 de octubre de 2018.
+Tercero.- Los Ayuntamientos que resulten electos en el proceso electoral del año 2018, tendrán un periodo constitucional que iniciará el 31 de octubre de 2018 y concluirá el día 29 de septiembre de 2021.
 
-**Transitorio Tercero.**
+P.O. 27 DE ABRIL DE 2018. DEC. 378
 
-Los Ayuntamientos que resulten electos en el proceso electoral del año 2018, tendrán un periodo constitucional que iniciará el 31 de octubre de 2018 y concluirá el día 29 de septiembre de 2021.
+Primero.- El presente Decreto entrara en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-P.O. 27 DE ABRIL DE 2018.
+Segundo.- Los Municipios del Estado, en un plazo no mayor a 30 días hábiles a la entrada en vigor del presente Decreto, deberán de realizar las modificaciones y en un plazo de 90 días hábiles posteriores a sus reformas, crear el padrón de lotes y casas abandonadas que sean detectadas en el Municipio.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚM. 378. SE REFORMAN LAS FRACCIONES XX, XXI Y XXII DEL ARTÍCULO 98; ASÍ COMO LAS FRACCIONES XXI, XXII Y XXIII DEL ARTÍCULO 100 DE LA LEY DE GOBIERNO MUNICIPAL DEL ESTADO DE NUEVO LEÓN”.]*
+P.O. 22 DE MAYO DE 2019. DEC. 125
 
-**Transitorio Primero.**
+Primero.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-El presente Decreto entrara en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+Segundo.- Los Ayuntamientos en un término de noventa días naturales contados a partir de la publicación de este Decreto, deberán adecuar sus reglamentos municipales respectivos de conformidad a lo establecido en el mismo.
 
-**Transitorio Segundo.**
+P.O. 24 DE MAYO DE 2019. DEC. 137
 
-Los Municipios del Estado, en un plazo no mayor a 30 días hábiles a la entrada en vigor del presente Decreto, deberán de realizar las modificaciones y en un plazo de 90 días hábiles posteriores a sus reformas, crear el padrón de lotes y casas abandonadas que sean detectadas en el Municipio.
+Primero.- El presente Decreto entrará en vigor a los treinta días naturales contados a partir de su publicación en el Periódico Oficial del Estado.
 
-P.O. 22 DE MAYO DE 2019.
+Segundo.- Los Ayuntamientos de los Municipios tendrán un plazo de ciento veinte días naturales, contados a partir del día de la vigencia del presente Decreto para adecuar sus reglamentos a lo establecido en el mismo.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚM. 125. SE REFORMAN LOS INCISOS C) Y D) Y POR ADICIÓN DE UN INCISO E) AL ARTÍCULO 33 FRACCIÓN VII, POR ADICIÓN DE LOS PÁRRAFOS TERCERO Y CUARTO AL ARTÍCULO 162, AMBOS DE LA LEY DE GOBIERNO MUNICIPAL DEL ESTADO DE NUEVO LEÓN".]*
+P.O. 04 DE OCTUBRE DE 2019. DEC. 169
 
-**Transitorio Primero.**
+Primero. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+Segundo. Los ayuntamientos dispondrán de un plazo de hasta noventa días naturales posteriores a la entrada en vigor del presente decreto para homologar sus respectivos Reglamentos.
 
-**Transitorio Segundo.**
+*NOTA DE EDITOR: VER FE DE ERRATAS PUBLICADA EN EL PERIÓDICO OFICIAL DEL 27 DE NOVIEMBRE DE 2019, AL DECRETO 169 PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE FECHA 04 DE OCTUBRE DE 2019.*
 
-Los Ayuntamientos en un término de noventa días naturales contados a partir de la publicación de este Decreto, deberán adecuar sus reglamentos municipales respectivos de conformidad a lo establecido en el mismo.
+P.O. 22 DE ENERO DE 2020. DEC. 264. ARTS. 92, 110 BIS III y 110 BIS IV.
 
-P.O. 24 DE MAYO DE 2019.
+Primero.- El presente decreto entrará en vigor a los treinta días naturales contados a partir de su publicación en el Periódico Oficial del Estado.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚM. 137. SE REFORMAN LAS FRACCIONES III Y IV DEL ARTÍCULO 92 Y SE ADICIONAN LA FRACCIÓN V AL ARTÍCULO 92 Y UNA SECCIÓN V DEL CAPÍTULO II DEL TÍTULO CUARTO, DENOMINADA "DE LA PROTECCIÓN AL MEDIO AMBIENTE" CON LOS ARTÍCULOS 110 BIS, 110 BIS I Y 110 BIS II, DE LA LEY DE GOBIERNO MUNICIPAL PARA EL ESTADO DE NUEVO LEÓN”.]*
+Segundo.- Los Ayuntamientos de los Municipios tendrán un plazo de noventa días naturales contados a partir del día de la vigencia del presente Decreto para adecuar sus reglamentos a lo establecido en el mismo.
 
-**Transitorio Primero.**
+P.O. 16 DE OCTUBRE DE 2020. DEC. 359. ARTS. 92 Y 110 BIS V
 
-El presente Decreto entrará en vigor a los treinta días naturales contados a partir de su publicación en el Periódico Oficial del Estado.
+Primero.- El presente Decreto entrará en vigor a los treinta días naturales contados a partir de su publicación en el Periódico Oficial del Estado.
 
-**Transitorio Segundo.**
+Segundo.- Los Ayuntamientos de los Municipios tendrán un plazo de ciento ochenta días naturales contados a partir de la vigencia del presente Decreto para adecuar sus reglamentos a lo establecido en el mismo.
 
-Los Ayuntamientos de los Municipios tendrán un plazo de ciento veinte días naturales, contados a partir del día de la vigencia del presente Decreto para adecuar sus reglamentos a lo establecido en el mismo.
+P.O. 20 DE NOVIEMBRE DE 2020. DEC. 380. ART. 40
 
-P.O. 4 DE OCTUBRE DE 2019.
+Artículo Primero.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚM. 169. SE REFORMAN LAS FRACCIONES VII Y VIII Y SE ADICIONA LA FRACCIÓN IX AL ARTÍCULO 40 DE LA LEY DE GOBIERNO MUNICIPAL DEL ESTADO DE NUEVO LEÓN; Y SE ADICIONA UN PÁRRAFO QUINTO AL ARTÍCULO 43 DE LA LEY DEL SISTEMA ESTATAL ANTICORRUPCIÓN DEL ESTADO DE NUEVO LEÓN”.]*
+Artículo Segundo. Los Ayuntamientos dispondrán de 45 días hábiles contados a partir de la publicación del presente Decreto en el Periódico Oficial del Estado, para adecuar los reglamentos municipales correspondientes de conformidad con lo estipulado en el mismo.
 
-**Transitorio Primero.**
+P.O. 06 DE AGOSTO DE 2021. DEC. 435. ART. 70
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+ÚNICO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-**Transitorio Segundo.**
+*N. de E.: A continuación, se transcribe el Resolutivo Cuarto de la Controversia Constitucional 195/2020, dictada por el Tribunal en Pleno de la Suprema Corte de Justicia de la Nación en fecha 24 de agosto de 2021, publicada en el Diario Oficial de la federación en fecha 24 de noviembre de 2021 y en el Periódico Oficial del Estado en fecha 15 de diciembre de 2021.*
 
-Los ayuntamientos dispondrán de un plazo de hasta de noventa días naturales posteriores a la entrada en vigor del presente decreto para homologar sus respectivos Reglamentos.
+“…CUARTO. Se declara la invalidez del artículo 110 Bis V, párrafo segundo, de la Ley de Gobierno Municipal del Estado de Nuevo León, adicionado mediante el Decreto Núm. 359, publicado en el Periódico Oficial de dicha entidad federativa el dieciséis de octubre de dos mil veinte, la cual surtirá sus efectos únicamente entre las partes a partir de la notificación de estos puntos resolutivos al Congreso del Estado de Nuevo León, en términos de los apartados VIII y IX de esta resolución…”
 
-P.O. 22 DE ENERO DE 2020.
+P.O. 31 DE DICIEMBRE DE 2021. DEC. 019
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚM. 264. SE REFORMA (SIC) LAS FRACCIONES IV Y V DEL ARTÍCULO 92; SE ADICIONA UNA FRACCIÓN VI AL ARTÍCULO 92, Y UNA SECCIÓN VI DEL CAPÍTULO II DEL TÍTULO CUARTO, QUE SE DENOMINADA (SIC) “DE LA PROTECCIÓN AL ADULTO MAYOR” CON LOS ARTÍCULOS 110 BIS III Y 110 BIS IV, DE LA LEY DE GOBIERNO MUNICIPAL PARA EL ESTADO DE NUEVO LEÓN”.]*
+ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-**Transitorio Primero.**
+P.O. 28 DE FEBRERO DE 2022. DEC. 096
 
-El presente decreto entrará en vigor a los treinta días naturales contados a partir de su publicación en el Periódico Oficial del Estado.
+PRIMERO.- El presente Decreto entrará en vigor a los treinta días naturales contados a partir de su publicación en el Periódico Oficial del Estado.
 
-**Transitorio Segundo.**
+SEGUNDO.- Los Ayuntamientos de los Municipios tendrán un plazo de noventa días hábiles contados a partir de la vigencia del presente Decreto para adecuar sus Reglamentos conforme a lo establecido en el mismo.
 
-Los Ayuntamientos de los Municipios tendrán un plazo de noventa días naturales contados a partir del día de la vigencia del presente Decreto para adecuar sus reglamentos a lo establecido en el mismo.
+P.O. 28 DE MARZO DE 2022. DEC. 108
 
-P.O. 16 DE OCTUBRE DE 2020.
+PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚM. 359. SE REFORMAN LAS FRACCIONES V Y VI DEL ARTÍCULO 92; Y SE ADICIONAN LA FRACCIÓN VII AL ARTÍCULO 92; Y UNA SECCIÓN VII QUE SE DENOMINARÁ “DEL CUIDADO Y PROTECCIÓN DE PARQUES Y JARDINES MUNICIPALES” AL CAPÍTULO II DEL TÍTULO CUARTO QUE CONTIENE EL ARTÍCULO 110 BIS V DE LA LEY DE GOBIERNO MUNICIPAL DEL ESTADO DE NUEVO LEÓN”.]*
+SEGUNDO.- Los Municipios en un plazo no mayor de 120-ciento veinte días naturales contados a partir de la entrada en vigor de este Decreto deberán realizar las reformas necesarias para ajustar sus Reglamentos Municipales a las disposiciones del presente Decreto.
 
-**Transitorio Primero.**
+P.O. 20 DE MAYO DE 2022. DEC. 149 ART. 33
 
-El presente Decreto entrará en vigor a los treinta días naturales contados a partir de su publicación en el Periódico Oficial del Estado.
+ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-**Transitorio Segundo.**
+P.O. 30 DE DICIEMBRE DE 2024. DEC. 022 ARTS. 135, 137 Y 138.
 
-Los Ayuntamientos de los Municipios tendrán un plazo de ciento ochenta días naturales contados a partir de la vigencia del presente Decreto para adecuar sus reglamentos a lo establecido en el mismo.
+ÚNICO.- El presente Decreto entrará en vigor al día siguiente al de su publicación.
 
-P.O. 20 DE NOVIEMBRE DE 2020.
+P.O. 07 DE NOVIEMBRE DE 2025. DEC. 143
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚM. 380. SE REFORMAN LAS FRACCIONES VIII Y IX Y SE ADICIONA LA FRACCIÓN X AL PÁRRAFO PRIMERO DEL ARTÍCULO 40 DE LA LEY DE GOBIERNO MUNICIPAL DEL ESTADO DE NUEVO LEÓN”.]*
+PRIMERO.- El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Estado de Nuevo León.
 
-**Artículo Primero.**
-
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
-
-**Artículo Segundo.**
-
-Los Ayuntamientos dispondrán de 45 días hábiles contados a partir de la publicación del presente Decreto en el Periódico Oficial del Estado, para adecuar los reglamentos municipales correspondientes de conformidad con lo estipulado en el mismo.
-
-P.O. 6 DE AGOSTO DE 2021.
-
-*[N. DE E. TRANSITORIO DEL “DECRETO NÚM. 435. SE REFORMA LA FRACCIÓN II DEL ARTÍCULO 70, DE LA LEY DE GOBIERNO MUNICIPAL DEL ESTADO NUEVO LEÓN”.]*
-
-**Transitorio ÚNICO.**
-
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
-
-P.O. 31 DE DICIEMBRE DE 2021.
-
-*[N. DE E. TRANSITORIO DEL “DECRETO NÚM. 019. SE REFORMA EL PÁRRAFO PRIMERO DEL ARTÍCULO 137 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE NUEVO LEÓN; SE REFORMA EL PRIMER PÁRRAFO DEL ARTÍCULO 7, DE LA LEY DE FISCALIZACIÓN SUPERIOR DEL ESTADO DE NUEVO LEÓN; Y SE REFORMA EL INCISO F), DE LA FRACCIÓN III DEL ARTÍCULO 33 DE LA LEY DE GOBIERNO MUNICIPAL DEL ESTADO DE NUEVO LEÓN”.]*
-
-**Transitorio ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
-
-P.O. 28 DE FEBRERO DE 2022.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚM. 096. SE REFORMAN LAS FRACCIONES VI Y VII DEL ARTÍCULO 92; Y SE ADICIONA LA FRACCIÓN VIII AL ARTÍCULO 92 Y UNA SECCIÓN VIII AL CAPÍTULO II DEL TÍTULO CUARTO, DENOMINADA “DE LA PROMOCIÓN Y PROTECCIÓN DE LA MUJER” CON LOS ARTÍCULOS 110 BIS VI Y 110 BIS VII, DE LA LEY DE GOBIERNO MUNICIPAL DEL ESTADO DE NUEVO LEÓN”.]*
-
-**Transitorio PRIMERO.**
-
-El presente Decreto entrará en vigor a los treinta días naturales contados a partir de su publicación en el Periódico Oficial del Estado.
-
-**Transitorio SEGUNDO.**
-
-Los Ayuntamientos de los Municipios tendrán un plazo de noventa días hábiles contados a partir de la vigencia del presente Decreto para adecuar sus Reglamentos conforme a lo establecido en el mismo.
-
-P.O. 28 DE MARZO DE 2022.
-
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚM. 108. SE REFORMAN LOS INCISOS R) Y S) DE LA FRACCIÓN I DEL ARTÍCULO 33, Y LAS FRACCIONES XIV Y XV DEL ARTÍCULO 56; Y POR ADICIÓN DEL INCISO T) A LA FRACCIÓN I DEL ARTÍCULO 33, Y LA FRACCIÓN XVI AL ARTÍCULO 56, TODOS DE LA LEY DE GOBIERNO MUNICIPAL DEL ESTADO DE NUEVO LEÓN".]*
-
-**Transitorio PRIMERO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
-
-**Transitorio SEGUNDO.**
-
-Los Municipios en un plazo no mayor de 120-ciento veinte días naturales contados a partir de la entrada en vigor de este Decreto deberán realizar las reformas necesarias para ajustar sus Reglamentos Municipales a las disposiciones del presente Decreto.
-
-P.O. 20 DE MAYO DE 2022.
-
-*[N. DE E. TRANSITORIO DEL “DECRETO NÚM. 149. SE REFORMA LOS INCISOS D) Y E) Y SE ADICIONA EL INCISO F) DE LA FRACCIÓN IX DEL ARTÍCULO 33 DE LA LEY DE GOBIERNO MUNICIPAL DEL ESTADO DE NUEVO LEÓN”.]*
-
-**Transitorio ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
-
-P.O. 30 DE DICIEMBRE DE 2024.
-
-*[N. DE E. TRANSITORIO DEL “DECRETO NÚM. 022. SE REFORMA LA FRACCIÓN VI DEL ARTÍCULO 135, LA FRACCIÓN V DEL ARTICULO 137 Y EL ARTÍCULO 138 DE LA LEY DE GOBIERNO MUNICIPAL DEL ESTADO DE NUEVO LEÓN”.]*
-
-**Transitorio ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente al de su publicación.
-
-P.O. 7 DE NOVIEMBRE DE 2025.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚM. 143. SE REFORMAN DIVERSOS ARTÍCULOS DE LA LEY DE GOBIERNO MUNICIPAL DEL ESTADO DE NUEVO LEÓN”.]*
-
-**Transitorio PRIMERO.**
-
-El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Estado de Nuevo León.
-
-**Transitorio SEGUNDO.**
-
-Para efectos del cumplimiento de lo establecido en el último párrafo del Artículo 46, los municipios tendrán un plazo de 2 años, a partir de la entrada en vigor del presente decreto para grabar o transmitir las sesiones de cabildo, según corresponda; después de éste periodo contarán con 2 años más para que se graben o transmitan las sesiones de comisiones del cabildo.
+SEGUNDO.- Para efectos del cumplimiento de lo establecido en el último párrafo del Artículo 46, los municipios tendrán un plazo de 2 años, a partir de la entrada en vigor del presente decreto para grabar o transmitir las sesiones de cabildo, según corresponda; después de éste periodo contarán con 2 años más para que se graben o transmitan las sesiones de comisiones del cabildo.

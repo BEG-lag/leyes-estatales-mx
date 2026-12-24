@@ -7,18 +7,18 @@ jurisdiction: Tamaulipas
 published: '2025-07-10'
 last_reform: '2026-08-18'
 articles: 176
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=180865&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
+source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20de%20Transparencia%20y%20Acceso%20a%20la%20Informacion%20Publica%2018-08-2026.docx
+publisher: H. Congreso del Estado de Tamaulipas
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Ley de Transparencia y Acceso a la Información Pública del Estado de Tamaulipas
 
-### Título PRIMERO · DISPOSICIONES GENERALES
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 
-#### Capítulo I · DISPOSICIONES PRELIMINARES
+#### CAPÍTULO I · DISPOSICIONES PRELIMINARES
 
 ###### Artículo 1.
 
@@ -126,9 +126,9 @@ El derecho humano de acceso a la información comprende solicitar, investigar, d
 
 Toda la información generada, obtenida, adquirida, transformada o en posesión de los sujetos obligados es pública y accesible a cualquier persona, en los términos y condiciones que se establezcan en la Ley General, en los tratados internacionales de los que el Estado mexicano sea parte, la presente ley y en las disposiciones jurídicas aplicables dentro de sus respectivos ámbitos de competencia.
 
-*NOTA: EL 7 DE ABRIL DE 2026, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 199/2025, DECLARÓ LA INVALIDEZ DE LA PORCIÓN NORMATIVA DEL ÚLTIMO PÁRRAFO DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 10 DE ABRIL DE 2026, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
+La información podrá ser clasificada como reservada temporalmente por razones de interés público o seguridad nacional conforme a los términos establecidos por esta Ley.
 
-La información podrá ser clasificada como reservada temporalmente por razones de interés público o seguridad nacional CONFORME A LOS TÉRMINOS ESTABLECIDOS POR ESTA LEY.
+*NOTA: EL 7 DE ABRIL DE 2026, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 199/2025, DECLARÓ LA INVALIDEZ DE LA PORCIÓN NORMATIVA DEL ÚLTIMO PÁRRAFO DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 10 DE ABRIL DE 2026, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
 
 ###### Artículo 5.
 
@@ -148,9 +148,9 @@ En la aplicación e interpretación de la presente Ley, deberá prevalecer el pr
 
 Para el caso de la interpretación, se podrán considerar los criterios, determinaciones y opiniones de las autoridades garantes y los organismos internacionales en dicha materia.
 
-#### Capítulo II · DE LOS PRINCIPIOS GENERALES
+#### CAPÍTULO II · DE LOS PRINCIPIOS GENERALES
 
-##### Sección PRIMERA · DE LOS PRINCIPIOS RECTORES DE LAS AUTORIDADES GARANTES
+##### SECCIÓN PRIMERA · DE LOS PRINCIPIOS RECTORES DE LAS AUTORIDADES GARANTES
 
 ###### Artículo 8.
 
@@ -182,7 +182,7 @@ XII. Profesionalismo: Deben sujetar su actuación a conocimientos técnicos, te�
 
 XIII. Transparencia: Dar publicidad a los actos relacionados con sus atribuciones, así como dar acceso a la información que tengan la obligación de documentar.
 
-##### Sección SEGUNDA · DE LOS PRINCIPIOS EN MATERIA DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA
+##### SECCIÓN SEGUNDA · DE LOS PRINCIPIOS EN MATERIA DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA
 
 ###### Artículo 9.
 
@@ -242,7 +242,7 @@ I. Sustanciarse de manera sencilla, clara y expedita, conforme a las disposicion
 
 II. Propiciar las condiciones necesarias para garantizar que este sea accesible a cualquier persona, de conformidad con el artículo 1o. de la Constitución Política de los Estados Unidos Mexicanos.
 
-#### Capítulo III · DE LOS SUJETOS OBLIGADOS
+#### CAPÍTULO III · DE LOS SUJETOS OBLIGADOS
 
 ###### Artículo 19.
 
@@ -294,9 +294,9 @@ Los sujetos obligados serán responsables del cumplimiento de las obligaciones, 
 
 Los fideicomisos y fondos públicos que no cuenten con estructura orgánica y, por lo tanto, no sean considerados una entidad paraestatal, así como de los mandatos públicos y demás contratos análogos, deberán cumplir con las obligaciones de esta Ley a través de la unidad administrativa responsable de coordinar su operación.
 
-### Título SEGUNDO · RESPONSABLES EN MATERIA DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN
+### TÍTULO SEGUNDO · RESPONSABLES EN MATERIA DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN
 
-#### Capítulo I · DEL SUBSISTEMA DE TRANSPARENCIA
+#### CAPÍTULO I · DEL SUBSISTEMA DE TRANSPARENCIA
 
 ###### Artículo 23.
 
@@ -328,9 +328,9 @@ III. Poder judicial;
 
 IV. Cada uno de los órganos constitucionales autónomos; y
 
-*REFORMADA, P.O. 25 DE NOVIEMBRE DE 2025*
-
 V. Seis titulares de los órganos internos de control u homólogos de los municipios, dos correspondientes a la zona norte, dos a la zona centro y dos a la zona sur del Estado, los cuales serán designados por la presidencia del Comité del Subsistema de Transparencia, y podrán rotarse por acuerdo de la mayoría de sus integrantes.
+
+*Fracción reformada, P.O. No.141, del 25 de noviembre de 2025*
 
 Las personas integrantes del Comité del Subsistema de Transparencia, podrán ser suplidas en sus ausencias por la persona servidora pública que al efecto designen, quienes deberán tener el nivel jerárquico inmediato inferior al de ellas.
 
@@ -342,7 +342,7 @@ Las decisiones del Comité del Subsistema de Transparencia se tomarán por mayor
 
 El Comité del Subsistema de Transparencia podrá invitar, por la naturaleza de los asuntos a tratar, a las personas, instituciones, representantes de los sujetos obligados y de la sociedad para el desahogo de las reuniones del mismo. En todo caso, los sujetos obligados tendrán la potestad de solicitar ser invitados a estas reuniones, quienes podrán tener voz pero no voto en las decisiones tomadas.
 
-#### Capítulo II · DE LAS AUTORIDADES GARANTES
+#### CAPÍTULO II · DE LAS AUTORIDADES GARANTES
 
 ###### Artículo 26.
 
@@ -404,7 +404,7 @@ La autoridad garante federal resolverá el recurso de inconformidad que interpon
 
 La persona titular de Transparencia para el Pueblo de Tamaulipas, será nombrada por la persona titular del Ejecutivo Estatal o en su caso la persona titular de la Secretaría Anticorrupción y Buen Gobierno.
 
-#### Capítulo III · DE LOS COMITÉS DE TRANSPARENCIA
+#### CAPÍTULO III · DE LOS COMITÉS DE TRANSPARENCIA
 
 ###### Artículo 31.
 
@@ -440,7 +440,7 @@ VII. Solicitar la ampliación del plazo de reserva de la información, conforme 
 
 VIII. Las demás que se desprendan de las disposiciones jurídicas aplicables.
 
-#### Capítulo IV · DE LAS UNIDADES DE TRANSPARENCIA
+#### CAPÍTULO IV · DE LAS UNIDADES DE TRANSPARENCIA
 
 ###### Artículo 33.
 
@@ -484,9 +484,9 @@ Las Unidades de Transparencia deben contar con las condiciones mínimas de opera
 
 Los sujetos obligados deberán capacitar al personal que integra las Unidades de Transparencia, de conformidad con los lineamientos que para dicho efecto emita el Sistema Nacional.
 
-### Título TERCERO · PLATAFORMA NACIONAL DE TRANSPARENCIA
+### TÍTULO TERCERO · PLATAFORMA NACIONAL DE TRANSPARENCIA
 
-#### Capítulo ÚNICO · DE LA PLATAFORMA NACIONAL DE TRANSPARENCIA
+#### CAPÍTULO ÚNICO · DE LA PLATAFORMA NACIONAL DE TRANSPARENCIA
 
 ###### Artículo 36.
 
@@ -500,9 +500,9 @@ La Plataforma Nacional contará con los módulos que determine la Ley General.
 
 Las autoridades garantes y los sujetos obligados deberán incorporarse a la Plataforma Nacional, para lo cual deberán acatar los lineamientos expedidos para tal efecto por el Sistema Nacional.
 
-### Título CUARTO · CULTURA DE TRANSPARENCIA Y APERTURA INSTITUCIONAL
+### TÍTULO CUARTO · CULTURA DE TRANSPARENCIA Y APERTURA INSTITUCIONAL
 
-#### Capítulo I · DE LA PROMOCIÓN DE LA TRANSPARENCIA Y EL DERECHO DE ACCESO A LA INFORMACIÓN
+#### CAPÍTULO I · DE LA PROMOCIÓN DE LA TRANSPARENCIA Y EL DERECHO DE ACCESO A LA INFORMACIÓN
 
 ###### Artículo 39.
 
@@ -544,7 +544,7 @@ III. Facilitar el ejercicio del derecho de acceso a la información a las person
 
 IV. Procurar la accesibilidad de la información.
 
-#### Capítulo II · DE LA TRANSPARENCIA CON SENTIDO SOCIAL
+#### CAPÍTULO II · DE LA TRANSPARENCIA CON SENTIDO SOCIAL
 
 ###### Artículo 42.
 
@@ -560,7 +560,7 @@ El Sistema Nacional emitirá los criterios para evaluar la efectividad de la pol
 
 La información que se publique, como resultado de las políticas de transparencia, deberá permitir la generación de conocimiento público útil, para disminuir asimetrías de la información, mejorar los accesos a trámites y servicios, optimizar la toma de decisiones de Autoridades o cualquier persona y deberá tener un objeto claro enfocado en las necesidades de sectores de la sociedad determinados o determinables.
 
-#### Capítulo III · DE LA APERTURA INSTITUCIONAL
+#### CAPÍTULO III · DE LA APERTURA INSTITUCIONAL
 
 ###### Artículo 45.
 
@@ -580,9 +580,9 @@ III. Procurar mecanismos que fortalezcan la participación y la colaboración de
 
 Las dependencias y entidades de la administración pública estatal deberán realizar acciones en materia de datos abiertos y gobierno abierto conforme a los lineamientos que al efecto emita la Agencia de Innovación e Inteligencia Digital de Tamaulipas.
 
-### Título QUINTO · OBLIGACIONES DE TRANSPARENCIA
+### TÍTULO QUINTO · OBLIGACIONES DE TRANSPARENCIA
 
-#### Capítulo I · DE LAS OBLIGACIONES GENERALES
+#### CAPÍTULO I · DE LAS OBLIGACIONES GENERALES
 
 ###### Artículo 48.
 
@@ -636,7 +636,7 @@ Los sujetos obligados y las personas particulares serán responsables de los dat
 
 Los sujetos obligados no podrán difundir, distribuir o comercializar los datos personales contenidos en los sistemas de información, desarrollados en el ejercicio de sus funciones, salvo que haya mediado el consentimiento expreso, por escrito o por un medio de autenticación similar, de las personas a que haga referencia la información de acuerdo a las disposiciones jurídicas aplicables. Lo anterior, sin perjuicio a lo establecido por el artículo 107 de esta Ley.
 
-#### Capítulo II · DE LAS OBLIGACIONES COMUNES
+#### CAPÍTULO II · DE LAS OBLIGACIONES COMUNES
 
 ###### Artículo 57.
 
@@ -826,7 +826,7 @@ Los sujetos obligados deberán informar a las autoridades garantes correspondien
 
 Una vez validada, los sujetos obligados deberán publicar la información en la Plataforma Nacional.
 
-#### Capítulo III · DE LAS OBLIGACIONES ESPECÍFICAS
+#### CAPÍTULO III · DE LAS OBLIGACIONES ESPECÍFICAS
 
 ###### Artículo 58.
 
@@ -956,7 +956,7 @@ c) Las versiones públicas del acuerdo de conciliación, previo consentimiento d
 
 d) Listado de medidas precautorias, cautelares o equivalentes, giradas una vez concluido el expediente;
 
-e) Toda la información con que cuente, relacionada con hechos constitutivos de violaciones graves de derechos humanos o delitos de lesa humanidad, una vez determinados así por las autoridades competente (sic), incluyendo, en su caso, las acciones de reparación del daño, atención a víctimas y de no repetición;
+e) Toda la información con que cuente, relacionada con hechos constitutivos de violaciones graves de derechos humanos o delitos de lesa humanidad, una vez determinados así por las autoridades competente, incluyendo, en su caso, las acciones de reparación del daño, atención a víctimas y de no repetición;
 
 f) La información relacionada con las acciones y resultados de defensa, promoción y protección de los derechos humanos;
 
@@ -982,9 +982,13 @@ b) Indicadores de la procuración de justicia. En materia de carpetas de investi
 
 c) Número de órdenes de presentación, aprehensión y de cateo solicitadas por el Ministerio Público y/o emitidas por una Jueza o Juez competente.
 
-IV. (DEROGADA, P.O. 18 DE AGOSTO DE 2026)
+IV. Se deroga.
 
-V. (DEROGADA, P.O. 18 DE AGOSTO DE 2026)
+*Fracción Derogada P.O. Edición Vespertina No. 98, del 18 de agosto del 2026*
+
+V. Se deroga.
+
+*Fracción Derogada P.O. Edición Vespertina No. 98, del 18 de agosto del 2026*
 
 ###### Artículo 62.
 
@@ -1172,7 +1176,7 @@ II. Revisar el listado que remitió el sujeto obligado con base en las funciones
 
 III. Determinar el catálogo de información que el sujeto obligado deberá publicar como obligación de transparencia.
 
-#### Capítulo IV · DE LAS OBLIGACIONES ESPECÍFICAS DE LAS PERSONAS FÍSICAS O MORALES QUE RECIBEN Y EJERCEN RECURSOS PÚBLICOS O EJERCEN ACTOS DE AUTORIDAD
+#### CAPÍTULO IV · DE LAS OBLIGACIONES ESPECÍFICAS DE LAS PERSONAS FÍSICAS O MORALES QUE RECIBEN Y EJERCEN RECURSOS PÚBLICOS O EJERCEN ACTOS DE AUTORIDAD
 
 ###### Artículo 69.
 
@@ -1192,7 +1196,7 @@ II. Revisar el listado que remitió la persona física o moral en la medida en q
 
 III. Determinar las obligaciones de transparencia que deben cumplir y los plazos para ello.
 
-#### Capítulo V · DE LA VERIFICACIÓN DE LAS OBLIGACIONES DE TRANSPARENCIA
+#### CAPÍTULO V · DE LA VERIFICACIÓN DE LAS OBLIGACIONES DE TRANSPARENCIA
 
 ###### Artículo 71.
 
@@ -1228,7 +1232,7 @@ En caso de que las autoridades garantes consideren que subsiste el incumplimient
 
 Adicionalmente, las autoridades garantes podrán emitir recomendaciones a los sujetos obligados, a fin de procurar que los formatos en que se publique la información, sean de mayor utilidad.
 
-#### Capítulo VI · DE LA DENUNCIA POR INCUMPLIMIENTO A LAS OBLIGACIONES DE TRANSPARENCIA
+#### CAPÍTULO VI · DE LA DENUNCIA POR INCUMPLIMIENTO A LAS OBLIGACIONES DE TRANSPARENCIA
 
 ###### Artículo 76.
 
@@ -1300,7 +1304,7 @@ Las autoridades garantes podrán determinar la improcedencia de la denuncia cuan
 
 ###### Artículo 84.
 
-Si la denuncia no versa sobre presuntos incumplimientos a las obligaciones de transparencia establecidas en la presente Ley, o se refiere al ejercicio del derecho de acceso a la información o al trámite del recurso de revisión, las autoridades garantes dictará (sic) un acuerdo de desechamiento y, en su caso, dejará a salvo los derechos de la persona promovente para que los haga valer por la vía y forma correspondientes.
+Si la denuncia no versa sobre presuntos incumplimientos a las obligaciones de transparencia establecidas en la presente Ley, o se refiere al ejercicio del derecho de acceso a la información o al trámite del recurso de revisión, las autoridades garantes dictará un acuerdo de desechamiento y, en su caso, dejará a salvo los derechos de la persona promovente para que los haga valer por la vía y forma correspondientes.
 
 Las autoridades garantes correspondiente, en el ámbito de sus competencias, debe notificar al sujeto obligado la denuncia dentro de los siete días siguientes a su admisión.
 
@@ -1342,9 +1346,9 @@ Cuando las autoridades garantes consideren que existe un incumplimiento total o 
 
 En caso de que las autoridades garantes consideren que subsiste el incumplimiento total o parcial de la resolución, en un plazo no mayor a cinco días posteriores al aviso de incumplimiento al superior jerárquico de la persona servidora pública responsable del mismo, se emitirá un acuerdo de incumplimiento y, en su caso, se impondrán las medidas de apremio o determinaciones que resulten procedentes.
 
-### Título SEXTO · INFORMACIÓN CLASIFICADA
+### TÍTULO SEXTO · INFORMACIÓN CLASIFICADA
 
-#### Capítulo I · DE LAS DISPOSICIONES GENERALES DE LA CLASIFICACIÓN Y DESCLASIFICACIÓN DE LA INFORMACIÓN
+#### CAPÍTULO I · DE LAS DISPOSICIONES GENERALES DE LA CLASIFICACIÓN Y DESCLASIFICACIÓN DE LA INFORMACIÓN
 
 ###### Artículo 90.
 
@@ -1434,7 +1438,7 @@ Los lineamientos generales que emita el Sistema Nacional en materia de clasifica
 
 Los documentos clasificados serán debidamente custodiados y conservados, conforme a las disposiciones aplicables y, en su caso, a los lineamientos que expida el Sistema Nacional.
 
-#### Capítulo II · DE LA INFORMACIÓN RESERVADA
+#### CAPÍTULO II · DE LA INFORMACIÓN RESERVADA
 
 ###### Artículo 100.
 
@@ -1486,7 +1490,7 @@ I. Se trate de violaciones graves de derechos humanos o delitos de lesa humanida
 
 II. Se trate de información relacionada con actos de corrupción acreditados de acuerdo con las leyes aplicables.
 
-#### Capítulo III · DE LA INFORMACIÓN CONFIDENCIAL
+#### CAPÍTULO III · DE LA INFORMACIÓN CONFIDENCIAL
 
 ###### Artículo 103.
 
@@ -1530,7 +1534,7 @@ V. Cuando se transmitan entre sujetos obligados y entre estos y los sujetos de d
 
 Para efectos de la fracción IV del presente artículo, las autoridades garantes, debidamente fundada y motivada, deberán aplicar la prueba de interés público. Además, se deberá corroborar una conexión patente entre la información confidencial y un tema de interés público y la proporcionalidad entre la invasión a la intimidad ocasionada por la divulgación de la información confidencial y el interés público de la información.
 
-#### Capítulo IV · DE LAS VERSIONES PÚBLICAS
+#### CAPÍTULO IV · DE LAS VERSIONES PÚBLICAS
 
 ###### Artículo 108.
 
@@ -1544,9 +1548,9 @@ Los sujetos obligados deberán procurar que los sistemas o medios empleados para
 
 En las versiones públicas no podrá omitirse la información que constituya obligaciones de transparencia previstas en la presente Ley.
 
-### Título SÉPTIMO · PROCEDIMIENTOS DE ACCESO A LA INFORMACIÓN PÚBLICA
+### TÍTULO SÉPTIMO · PROCEDIMIENTOS DE ACCESO A LA INFORMACIÓN PÚBLICA
 
-#### Capítulo I · DEL PROCEDIMIENTO DE ACCESO A LA INFORMACIÓN
+#### CAPÍTULO I · DEL PROCEDIMIENTO DE ACCESO A LA INFORMACIÓN
 
 ###### Artículo 111.
 
@@ -1686,7 +1690,7 @@ Cuando se requiera un dato estadístico o numérico, y el resultado de la búsqu
 
 Las personas físicas y morales que reciban y ejerzan recursos públicos o realicen actos de autoridad, serán responsables del cumplimiento de los plazos y términos para otorgar acceso a la información.
 
-#### Capítulo II · DE LAS CUOTAS DE ACCESO
+#### CAPÍTULO II · DE LAS CUOTAS DE ACCESO
 
 ###### Artículo 131.
 
@@ -1704,9 +1708,9 @@ Los sujetos obligados a los que no les sea aplicable la Ley de Hacienda para el 
 
 La información deberá ser entregada sin costo, cuando implique la entrega de no más de veinte hojas simples. Las Unidades de Transparencia podrán exceptuar el pago de reproducción y envío atendiendo a las circunstancias socioeconómicas de la persona solicitante.
 
-### Título OCTAVO · DE LOS PROCEDIMIENTOS DE IMPUGNACIÓN
+### TÍTULO OCTAVO · DE LOS PROCEDIMIENTOS DE IMPUGNACIÓN
 
-#### Capítulo I · DEL RECURSO DE REVISIÓN
+#### CAPÍTULO I · DEL RECURSO DE REVISIÓN
 
 ###### Artículo 132.
 
@@ -1900,7 +1904,7 @@ Las y los jueces y tribunales especializados en materia de transparencia tendrá
 
 Las personas particulares podrán impugnar las determinaciones o resoluciones de las autoridades garantes por la vía del recurso de inconformidad en los casos y mediante el procedimiento previsto en el Título Octavo, Capítulo II de la Ley General de Transparencia o ante las y los jueces y tribunales especializados en materia de transparencia establecidos por el Poder Judicial de la Federación mediante el juicio de amparo. Los juicios de amparo serán sustanciados por las y los jueces y tribunales especializados en los términos del artículo 94 de la Constitución Política de los Estados Unidos Mexicanos.
 
-#### Capítulo II · DEL CUMPLIMIENTO DE LAS RESOLUCIONES
+#### CAPÍTULO II · DEL CUMPLIMIENTO DE LAS RESOLUCIONES
 
 ###### Artículo 150.
 
@@ -1918,7 +1922,7 @@ Las autoridades garantes verificarán de oficio la calidad de la información y,
 
 ###### Artículo 152.
 
-Las autoridades garantes deberán pronunciarse, en un plazo no mayor a cinco días, sobre todas las causas que el o la recurrente manifieste, así como del resultado de la verificación realizada. Si las autoridades antes señaladas consideran que se dio cumplimiento a la resolución, emitirán un acuerdo de cumplimiento y ordenarán el archivo del expediente. En caso contrario, dicha autoridad:
+Las autoridades garantes deberán pronunciarse, en un plazo no mayor a cinco días, sobre todas las causas que él o la recurrente manifieste, así como del resultado de la verificación realizada. Si las autoridades antes señaladas consideran que se dio cumplimiento a la resolución, emitirán un acuerdo de cumplimiento y ordenarán el archivo del expediente. En caso contrario, dicha autoridad:
 
 I. Emitirá un acuerdo de incumplimiento;
 
@@ -1926,7 +1930,7 @@ II. Notificará al superior jerárquico del responsable de dar cumplimiento, par
 
 III. Determinarán las medidas de apremio o sanciones, según corresponda, que deberán imponerse o las acciones procedentes que deberán aplicarse, de conformidad con lo señalado en el siguiente Título.
 
-#### Capítulo III · DE LOS CRITERIOS DE INTERPRETACIÓN
+#### CAPÍTULO III · DE LOS CRITERIOS DE INTERPRETACIÓN
 
 ###### Artículo 153.
 
@@ -1936,9 +1940,9 @@ Los criterios de interpretación que emita la autoridad garante federal, tendrá
 
 La composición de los criterios descritos en el artículo anterior, será conforme a lo establecido en el artículo 195 de la Ley General.
 
-### Título NOVENO · MEDIDAS DE APREMIO Y SANCIONES
+### TÍTULO NOVENO · MEDIDAS DE APREMIO Y SANCIONES
 
-#### Capítulo I · DE LAS MEDIDAS DE APREMIO
+#### CAPÍTULO I · DE LAS MEDIDAS DE APREMIO
 
 ###### Artículo 155.
 
@@ -1994,7 +1998,7 @@ Las multas que fijen las autoridades garantes se harán efectivas ante la Secret
 
 Será supletorio a los mecanismos de notificación y ejecución de medidas de apremio, lo dispuesto en la Ley de Procedimiento Administrativo para el Estado de Tamaulipas.
 
-#### Capítulo II · DE LAS SANCIONES
+#### CAPÍTULO II · DE LAS SANCIONES
 
 ###### Artículo 163.
 
@@ -2068,7 +2072,7 @@ Ante incumplimientos en materia de transparencia y acceso a la información por 
 
 En aquellos casos en que la persona presunta infractora tenga la calidad de persona servidora pública, las autoridades garantes deberán remitir a la autoridad competente, junto con la denuncia correspondiente, un expediente en que se contengan todos los elementos que sustenten la presunta responsabilidad administrativa.
 
-La autoridad que conozca del asunto deberán (sic) informar de la conclusión del procedimiento y, en su caso, de la ejecución de la sanción a las autoridades denunciantes.
+La autoridad que conozca del asunto deberán informar de la conclusión del procedimiento y, en su caso, de la ejecución de la sanción a las autoridades denunciantes.
 
 ###### Artículo 170.
 
@@ -2078,7 +2082,7 @@ Cuando se trate de personas presuntas infractoras que no cuenten con la calidad 
 
 El procedimiento a que se refiere el artículo anterior dará comienzo con la notificación que efectúen la autoridad garante a la persona presunta infractora, sobre los hechos e imputaciones que motivaron el inicio del procedimiento y le otorgará un término de quince días para que rinda pruebas y manifieste por escrito lo que a su derecho convenga. En caso de no hacerlo, la autoridad competente que conozca del procedimiento resolverá de inmediato con los elementos de convicción que disponga.
 
-La autoridad garante admitirá las pruebas que estime pertinentes y procederá a su desahogo. Una vez desahogadas las pruebas, la autoridad garantes (sic) notificará a la persona presunta infractora el derecho que le asiste para que, de considerarlo necesario, presente sus alegatos dentro de los cinco días siguientes a su notificación.
+La autoridad garante admitirá las pruebas que estime pertinentes y procederá a su desahogo. Una vez desahogadas las pruebas, la autoridad garante notificará a la persona presunta infractora el derecho que le asiste para que, de considerarlo necesario, presente sus alegatos dentro de los cinco días siguientes a su notificación.
 
 Una vez analizadas las pruebas y demás elementos de convicción, la autoridad garante resolverá en definitiva, dentro de los treinta días siguientes a la fecha en que inició el procedimiento sancionador. Dicha resolución deberá ser notificada a la persona presunta infractora y, dentro de los diez días siguientes a la notificación, se hará pública la resolución correspondiente.
 
@@ -2110,9 +2114,9 @@ En caso de que el incumplimiento de las determinaciones de las autoridades garan
 
 Las personas físicas o morales que reciban y ejerzan recursos públicos o ejerzan actos de autoridad deberán proporcionar la información que permita al sujeto obligado que corresponda, cumplir con sus obligaciones de transparencia y para atender las solicitudes de acceso correspondientes.
 
-### Título DÉCIMO · COORDINACIÓN DEL PODER EJECUTIVO ESTATAL
+### TÍTULO DÉCIMO · COORDINACIÓN DEL PODER EJECUTIVO ESTATAL
 
-#### Capítulo ÚNICO · DE LA COORDINACIÓN GENERAL DE UNIDADES DE TRANSPARENCIA
+#### CAPÍTULO ÚNICO · DE LA COORDINACIÓN GENERAL DE UNIDADES DE TRANSPARENCIA
 
 ###### Artículo 176.
 
@@ -2130,35 +2134,23 @@ V. Dar seguimiento al número de respuestas a las solicitudes de información p�
 
 VI. Administrar el Portal de Transparencia del Poder Ejecutivo del Estado; y
 
-VIII (SIC). Llevar a cabo el desempeño de las funciones que en el ámbito de su competencia se le deleguen.
+VIII. Llevar a cabo el desempeño de las funciones que en el ámbito de su competencia se le deleguen.
 
 Las atribuciones de la Coordinación General de Unidades de Transparencia se ejercitarán respetando las facultades propias de los responsables en materia de transparencia y acceso a la información, garantizando los principios de certeza, legalidad, independencia, imparcialidad, eficacia, objetividad, profesionalismo, transparencia y máxima publicidad.
 
 ## TRANSITORIOS
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO SEGUNDO. A la entrada en vigor del presente Decreto se abroga la Ley de Transparencia y Acceso a la Información Pública del Estado de Tamaulipas, por Decreto No. LXII-948, del 26 de abril de 2016, publicado en el Anexo al P.O. No. 50, del 27 de abril de 2016.
 
-**Artículo SEGUNDO.**
+ARTÍCULO TERCERO. A la entrada en vigor del presente Decreto y en atención a los artículos TERCERO y SEXTO transitorios del Decreto número 66-318, publicado en el Periódico Oficial del Estado, el 13 de mayo de 2025, se extingue el Instituto de Transparencia de Acceso a la Información y de Protección de Datos Personales del Estado de Tamaulipas (ITAIT).
 
-A la entrada en vigor del presente Decreto se abroga la Ley de Transparencia y Acceso a la Información Pública del Estado de Tamaulipas, por Decreto No. LXII-948, del 26 de abril de 2016, publicado en el Anexo al P.O. No. 50, del 27 de abril de 2016.
+ARTÍCULO CUARTO. Se crea el Órgano desconcentrado de la Secretaría Anticorrupción y Buen Gobierno, denominado “Transparencia para el Pueblo de Tamaulipas”, el cual conocerá de los asuntos en materia de transparencia y protección de datos personales con las facultades y atribuciones establecidas en el presente Decreto.
 
-**Artículo TERCERO.**
+ARTÍCULO QUINTO. Las menciones, atribuciones o funciones contenidas en otras leyes, reglamentos y en general, en cualquier disposición normativa, respecto al Instituto de Transparencia de Acceso a la Información y de Protección de Datos Personales del Estado de Tamaulipas, se entenderán hechas o conferidas a los entes públicos que adquieren tales atribuciones o funciones, según corresponda.
 
-A la entrada en vigor del presente Decreto y en atención a los artículos TERCERO y SEXTO transitorios del Decreto número 66-318, publicado en el Periódico Oficial del Estado, el 13 de mayo de 2025, se extingue el Instituto de Transparencia de Acceso a la Información y de Protección de Datos Personales del Estado de Tamaulipas (ITAIT).
-
-**Artículo CUARTO.**
-
-Se crea el Órgano desconcentrado de la Secretaría Anticorrupción y Buen Gobierno, denominado “Transparencia para el Pueblo de Tamaulipas”, el cual conocerá de los asuntos en materia de transparencia y protección de datos personales con las facultades y atribuciones establecidas en el presente Decreto.
-
-**Artículo QUINTO.**
-
-Las menciones, atribuciones o funciones contenidas en otras leyes, reglamentos y en general, en cualquier disposición normativa, respecto al Instituto de Transparencia de Acceso a la Información y de Protección de Datos Personales del Estado de Tamaulipas, se entenderán hechas o conferidas a los entes públicos que adquieren tales atribuciones o funciones, según corresponda.
-
-**Artículo SEXTO.**
-
-Los derechos laborales de las personas servidoras públicas del Instituto de Transparencia de Acceso a la Información y de Protección de Datos Personales del Estado de Tamaulipas, serán respetados, en términos de la legislación aplicable. Los recursos humanos con que cuente el referido Instituto pasarán a formar parte, en su caso, de la Secretaría Anticorrupción y Buen Gobierno.
+ARTÍCULO SEXTO. Los derechos laborales de las personas servidoras públicas del Instituto de Transparencia de Acceso a la Información y de Protección de Datos Personales del Estado de Tamaulipas, serán respetados, en términos de la legislación aplicable. Los recursos humanos con que cuente el referido Instituto pasarán a formar parte, en su caso, de la Secretaría Anticorrupción y Buen Gobierno.
 
 El Instituto de Transparencia de Acceso a la Información y de Protección de Datos Personales del Estado de Tamaulipas, transferirá los recursos correspondientes al valor del inventario o plantilla de plazas subsistentes a la Secretaría Anticorrupción y Buen Gobierno, dentro de los veinte días hábiles siguientes contados a partir de la entrada en vigor del presente Decreto, a fin de que esa dependencia realice las acciones que correspondan, conforme a las disposiciones jurídicas aplicables.
 
@@ -2168,89 +2160,51 @@ Lo anterior también es aplicable a las personas que se hayan desempeñado como 
 
 Las personas que dentro de los diez días previos a la entrada en vigor del presente Decreto se hayan desempeñado como personas servidoras públicas del Instituto de Transparencia, Acceso a la Información y Protección de Datos Personales del Estado de Tamaulipas (ITAIT), incluyendo a las personas Comisionadas, deben presentar acta administrativa de entrega-recepción institucional e individual, según corresponda, a la persona servidora pública que la Secretaría Anticorrupción y Buen Gobierno designe y conforme a la normativa aplicable a la Administración Pública Estatal, en los sistemas de la referida dependencia habilitados para tales efectos o en los medios que ésta determine, en el entendido que la entrega que se realice no implica liberación alguna de responsabilidades que pudieran llegarse a determinar por las autoridades competentes con posterioridad.
 
-**Artículo SÉPTIMO.**
+ARTÍCULO SÉPTIMO. Los recursos materiales con que cuente el Instituto de Transparencia de Acceso a la Información y de Protección de Datos Personales del Estado de Tamaulipas (ITAIT) serán transferidos a la Secretaría Anticorrupción y Buen Gobierno, dentro de los veinte días hábiles siguientes a la entrada en vigor del presente Decreto.
 
-Los recursos materiales con que cuente el Instituto de Transparencia de Acceso a la Información y de Protección de Datos Personales del Estado de Tamaulipas (ITAIT) serán transferidos a la Secretaría Anticorrupción y Buen Gobierno, dentro de los veinte días hábiles siguientes a la entrada en vigor del presente Decreto.
-
-**Artículo OCTAVO.**
-
-El Instituto de Transparencia de Acceso a la Información y de Protección de Datos Personales del Estado de Tamaulipas (ITAIT), transferirá los recursos financieros a la Secretaría Anticorrupción y Buen Gobierno, de conformidad con las disposiciones jurídicas aplicables.
+ARTÍCULO OCTAVO. El Instituto de Transparencia de Acceso a la Información y de Protección de Datos Personales del Estado de Tamaulipas (ITAIT), transferirá los recursos financieros a la Secretaría Anticorrupción y Buen Gobierno, de conformidad con las disposiciones jurídicas aplicables.
 
 Asimismo, el Instituto de Transparencia de Acceso a la Información y de Protección de Datos Personales del Estado de Tamaulipas (ITAIT), deberá entregar a la citada dependencia la información y formatos necesarios para integrar la Cuenta Pública y demás informes correspondientes al segundo trimestre, de conformidad con las disposiciones jurídicas aplicables, dentro de los treinta días naturales siguientes a la publicación del presente Decreto.
 
-*ADICIONADO, P.O. 17 DE MARZO DE 2026*
+ARTÍCULO NOVENO. Los registros, padrones y sistemas, internos y externos, con los que cuenta el Instituto de Transparencia de Acceso a la Información y de Protección de Datos Personales del Estado de Tamaulipas (ITAIT), así como los sistemas informáticos utilizados por dicho Instituto, incluso los que ya no se utilicen pero contengan registros históricos, incluida su documentación y titularidad, serán transferidos a la Secretaría Anticorrupción y Buen Gobierno dentro de los treinta días naturales siguientes a la entrada en vigor del presente Decreto.
 
-Los requerimientos que formule la Auditoría Superior del Estado de Tamaulipas, serán atendidos con la información y documentación que haya sido proporcionada por el Instituto de Transparencia de Acceso a la Información y de Protección de Datos Personales del Estado de Tamaulipas, con motivo de su extinción.
-
-**Artículo NOVENO.**
-
-Los registros, padrones y sistemas, internos y externos, con los que cuenta el Instituto de Transparencia de Acceso a la Información y de Protección de Datos Personales del Estado de Tamaulipas (ITAIT), así como los sistemas informáticos utilizados por dicho Instituto, incluso los que ya no se utilicen pero contengan registros históricos, incluida su documentación y titularidad, serán transferidos a la Secretaría Anticorrupción y Buen Gobierno dentro de los treinta días naturales siguientes a la entrada en vigor del presente Decreto.
-
-**Artículo DÉCIMO.**
-
-Los procedimientos iniciados con anterioridad a la entrada en vigor de éste Decreto ante el Instituto de Transparencia de Acceso a la Información y de Protección de Datos Personales del Estado de Tamaulipas (ITAIT), en materia de acceso a la información pública, se sustanciarán ante las autoridades garantes correspondientes, conforme a las disposiciones aplicables vigentes al momento de su inicio.
+ARTÍCULO DÉCIMO. Los procedimientos iniciados con anterioridad a la entrada en vigor de este Decreto ante el Instituto de Transparencia de Acceso a la Información y de Protección de Datos Personales del Estado de Tamaulipas (ITAIT), en materia de acceso a la información pública, se sustanciarán ante las autoridades garantes correspondientes, conforme a las disposiciones aplicables vigentes al momento de su inicio.
 
 La defensa legal ante autoridades administrativas, jurisdiccionales y judiciales de los actos administrativos y jurídicos emitidos por el Instituto de Transparencia de Acceso a la Información y de Protección de Datos Personales del Estado de Tamaulipas (ITAIT), en materia de acceso a la información pública, se llevará a cabo por las autoridades garantes correspondientes.
 
 La Secretaría Anticorrupción y Buen Gobierno a través de Transparencia para el Pueblo de Tamaulipas, remitirá a las autoridades garantes competentes aquellos asuntos que se mencionan en los párrafos anteriores que les correspondan conforme al ámbito de sus atribuciones para su atención.
 
-*ADICIONADO, P.O. 17 DE MARZO DE 2026*
-
-De igual forma, cualquier trámite, procedimiento o asunto que haya quedado pendiente y que derive del extinto Instituto de Transparencia de Acceso a la Información y de Protección de Datos Personales del Estado de Tamaulipas, en materia administrativa, civil, mercantil o en cualquier otra, será atendido por las autoridades competentes de la Secretaría Anticorrupción y Buen Gobierno o por las dependencias o entidades de la Administración Pública del Estado de Tamaulipas que resulten, conforme a sus respectivas atribuciones.
-
-**Artículo DÉCIMO PRIMERO.**
-
-Sin perjuicio de que la información que generen y posean es considerada pública, de conformidad con lo señalado en la presente Ley y que le son aplicables los procedimientos, principios y bases de la misma; en tanto el Sistema Nacional emite los lineamientos, mecanismos y criterios correspondientes para determinar las acciones a tomar, los municipios con población menor a 70,000 habitantes cumplirán con las obligaciones de transparencia de conformidad con sus posibilidades presupuestarias.
+ARTÍCULO DÉCIMO PRIMERO. Sin perjuicio de que la información que generen y posean es considerada pública, de conformidad con lo señalado en la presente Ley y que le son aplicables los procedimientos, principios y bases de la misma; en tanto el Sistema Nacional emite los lineamientos, mecanismos y criterios correspondientes para determinar las acciones a tomar, los municipios con población menor a 70,000 habitantes cumplirán con las obligaciones de transparencia de conformidad con sus posibilidades presupuestarias.
 
 Lo anterior, sin perjuicio de que dichos municipios continuarán cumpliendo con las obligaciones de información a que se refiere la Ley General de Contabilidad Gubernamental y las disposiciones que emanan de ésta, en los plazos, términos y condiciones previstas en dicha ley y en las disposiciones referidas.
 
 Dichos municipios podrán solicitar a Transparencia para el Pueblo de Tamaulipas que, de manera subsidiaria, proporcione mecanismos de apoyo para que éstos puedan divulgar vía Internet las obligaciones de transparencia correspondientes.
 
-**Artículo DÉCIMO SEGUNDO.**
-
-La persona titular del Ejecutivo Estatal deberá expedir las adecuaciones correspondientes a los reglamentos y demás disposiciones aplicables, incluida la emisión del Reglamento Interior de Transparencia para el Pueblo de Tamaulipas, dentro de los noventa días naturales siguientes a la entrada en vigor del presente Decreto, a fin de armonizarlos a lo previsto en el mismo.
+ARTÍCULO DÉCIMO SEGUNDO. La persona titular del Ejecutivo Estatal deberá expedir las adecuaciones correspondientes a los reglamentos y demás disposiciones aplicables, incluida la emisión del Reglamento Interior de Transparencia para el Pueblo de Tamaulipas, dentro de los noventa días naturales siguientes a la entrada en vigor del presente Decreto, a fin de armonizarlos a lo previsto en el mismo.
 
 El Poder Judicial; los órganos internos de control de los órganos constitucionales autónomos; la contraloría interna del Poder Legislativo, en un plazo máximo de noventa días naturales contados a partir de la entrada en vigor del presente Decreto, deberán realizar las adecuaciones necesarias a su normativa interna para dar cumplimiento a lo dispuesto en este instrumento.
 
-**Artículo DÉCIMO TERCERO.**
-
-Los expedientes y archivos institucionales que a la entrada en vigor del presente Decreto estén a cargo del Instituto de Transparencia de Acceso a la Información y de Protección de Datos Personales del Estado de Tamaulipas (ITAIT), para el ejercicio de sus facultades sustantivas, competencias o funciones, de conformidad con la Ley de Archivos del Estado y demás disposiciones jurídicas aplicables, serán transferidos a la Secretaría Anticorrupción y Buen Gobierno dentro de los veinte días hábiles siguientes a la entrada en vigor del presente Decreto.
+ARTÍCULO DÉCIMO TERCERO. Los expedientes y archivos institucionales que a la entrada en vigor del presente Decreto estén a cargo del Instituto de Transparencia de Acceso a la Información y de Protección de Datos Personales del Estado de Tamaulipas (ITAIT), para el ejercicio de sus facultades sustantivas, competencias o funciones, de conformidad con la Ley de Archivos del Estado y demás disposiciones jurídicas aplicables, serán transferidos a la Secretaría Anticorrupción y Buen Gobierno dentro de los veinte días hábiles siguientes a la entrada en vigor del presente Decreto.
 
 La Secretaría Anticorrupción y Buen Gobierno dentro de los treinta días naturales siguientes contados a partir de que se reciban los expedientes y archivos que se mencionan en el párrafo anterior, podrán transferirlos a las autoridades garantes correspondientes.
 
-**Artículo DÉCIMO CUARTO.**
+ARTÍCULO DÉCIMO CUARTO. El Órgano Interno de Control del Instituto de Transparencia de Acceso a la Información y de Protección de Datos Personales del Estado de Tamaulipas (ITAIT), queda extinto y sus asuntos y procedimientos que a la entrada en vigor del presente Decreto estén a su cargo, así como los expedientes y archivos, serán transferidos al Órgano Interno de Control de la Secretaría Anticorrupción y Buen Gobierno dentro de los veinte días hábiles siguientes, y serán tramitados y resueltos por dicho órgano conforme a las disposiciones jurídicas vigentes al momento de su inicio.
 
-El Órgano Interno de Control del Instituto de Transparencia de Acceso a la Información y de Protección de Datos Personales del Estado de Tamaulipas (ITAIT), queda extinto y sus asuntos y procedimientos que a la entrada en vigor del presente Decreto estén a su cargo, así como los expedientes y archivos, serán transferidos al Órgano Interno de Control de la Secretaría Anticorrupción y Buen Gobierno dentro de los veinte días hábiles siguientes, y serán tramitados y resueltos por dicho órgano conforme a las disposiciones jurídicas vigentes al momento de su inicio.
-
-*ADICIONADO, P.O. 17 DE MARZO DE 2026*
-
-Los asuntos, procedimientos, denuncias, investigaciones y demás trámites que se inicien con posterioridad a la entrada en vigor del presente Decreto, derivados de conductas que pudieran constituir faltas administrativas cometidas por quienes se hayan desempeñado como personas servidoras públicas del Instituto de Transparencia de Acceso a la Información y de Protección de Datos Personales del Estado de Tamaulipas, serán investigados, sustanciados y resueltos por las unidades administrativas competentes de la Secretaría Anticorrupción y Buen Gobierno, de conformidad con las disposiciones jurídicas aplicables.
-
-**Artículo DÉCIMO QUINTO.**
-
-Para efectos de lo dispuesto en los transitorios SEXTO, SÉPTIMO, OCTAVO, NOVENO y DÉCIMO TERCERO, del presente Decreto, el Pleno del Instituto de Transparencia de Acceso a la Información y de Protección de Datos Personales del Estado de Tamaulipas (ITAIT) deberá integrar en la fecha de publicación de este instrumento, un Comité de Transferencia conformado por los Comisionados del mencionado Instituto y personas servidoras públicas del mismo, con al menos el nivel de Dirección de área o equivalente, que tengan conocimiento o que se encuentren a su cargo los asuntos que se mencionan en los propios transitorios.
+ARTÍCULO DÉCIMO QUINTO. Para efectos de lo dispuesto en los transitorios SEXTO, SÉPTIMO, OCTAVO, NOVENO y DÉCIMO TERCERO, del presente Decreto, el Pleno del Instituto de Transparencia de Acceso a la Información y de Protección de Datos Personales del Estado de Tamaulipas (ITAIT) deberá integrar en la fecha de publicación de este instrumento, un Comité de Transferencia conformado por los Comisionados del mencionado Instituto y personas servidoras públicas del mismo, con al menos el nivel de Dirección de área o equivalente, que tengan conocimiento o que se encuentren a su cargo los asuntos que se mencionan en los propios transitorios.
 
 El Comité de Transferencia estará vigente por un periodo de 30 días naturales, en el que sus integrantes participarán con las diversas autoridades competentes para recibir los asuntos que se señalan en los transitorios antes citados y realizar las demás acciones que se consideren necesarias para dichos efectos.
 
-**Artículo DÉCIMO SEXTO.**
+ARTÍCULO DÉCIMO SEXTO. Se suspenden por un plazo de noventa días naturales contados a partir de la entrada en vigor del presente Decreto, todos y cada uno de los trámites, procedimientos y demás medios de impugnación, establecidos en este instrumento y demás normativa aplicable, con excepción de la recepción y atención de las solicitudes de información que se tramitan a través de la Plataforma Nacional de Transparencia por las autoridades garantes.
 
-Se suspenden por un plazo de noventa días naturales contados a partir de la entrada en vigor del presente Decreto, todos y cada uno de los trámites, procedimientos y demás medios de impugnación, establecidos en este instrumento y demás normativa aplicable, con excepción de la recepción y atención de las solicitudes de información que se tramitan a través de la Plataforma Nacional de Transparencia por las autoridades garantes.
+ARTÍCULO DÉCIMO SÉPTIMO. En tanto inicie funciones el órgano de control y disciplina del Poder Judicial, las atribuciones conferidas a la autoridad garante se efectuarán por el órgano encargado del control interno en dicho Poder
 
-**Artículo DÉCIMO SÉPTIMO.**
+ARTÍCULO DÉCIMO OCTAVO. La Secretaría Anticorrupción y Buen Gobierno del Estado de Tamaulipas, a través de las unidades administrativas correspondientes, deberá realizar las acciones legales, administrativas, fiscales y otras de naturaleza análoga que resulten necesarias para concluir el proceso de liquidación del Instituto de Transparencia de Acceso a la Información y de Protección de Datos Personales del Estado de Tamaulipas.
 
-En tanto inicie funciones el órgano de control y disciplina del Poder Judicial, las atribuciones conferidas a la autoridad garante se efectuarán por el órgano encargado del control interno en dicho Poder.
+*Artículo adicionado, P.O. Extraordinario No.02, del 16 de enero de 2026*
 
-*ADICIONADO, P.O. 16 DE ENERO DE 2026*
+ARTÍCULO DÉCIMO NOVENO. La Secretaría Anticorrupción y Buen Gobierno del Estado de Tamaulipas, a través de su Dirección Administrativa dará cumplimiento a las obligaciones fiscales que se encuentren pendientes por cubrir ante el Servicio de Administración Tributaria de la Secretaría de Hacienda y Crédito Público y posteriormente se llevará a cabo el proceso de baja y/o cancelación del Registro Federal de Contribuyentes del Instituto de Transparencia de Acceso a la Información y de Protección de Datos Personales del Estado de Tamaulipas.
 
-**Artículo DÉCIMO OCTAVO.**
-
-La Secretaría Anticorrupción y Buen Gobierno del Estado de Tamaulipas, a través de las unidades administrativas correspondientes, deberá realizar las acciones legales, administrativas, fiscales y otras de naturaleza análoga que resulten necesarias para concluir el proceso de liquidación del Instituto de Transparencia de Acceso a la Información y de Protección de Datos Personales del Estado de Tamaulipas.
-
-*ADICIONADO, P.O. 16 DE ENERO DE 2026*
-
-**Artículo DÉCIMO NOVENO.**
-
-La Secretaría Anticorrupción y Buen Gobierno del Estado de Tamaulipas, a través de su Dirección Administrativa dará cumplimiento a las obligaciones fiscales que se encuentren pendientes por cubrir ante el Servicio de Administración Tributaria de la Secretaría de Hacienda y Crédito Público y posteriormente se llevará a cabo el proceso de baja y/o cancelación del Registro Federal de Contribuyentes del Instituto de Transparencia de Acceso a la Información y de Protección de Datos Personales del Estado de Tamaulipas.
+*Artículo adicionado, P.O. Extraordinario No.02, del 16 de enero de 2026*
 
 SALÓN DE SESIONES DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE TAMAULIPAS.- Cd. Victoria, Tam., a 08 de julio del año 2025.- DIPUTADO PRESIDENTE.- FRANCISCO HERNÁNDEZ NIÑO.- Rúbrica.- DIPUTADA SECRETARIA.- ANA LAURA HUERTA VALDOVINOS.- Rúbrica.- DIPUTADA SECRETARIA.- PATRICIA MIREYA SALDÍVAR CANO.- Rúbrica.”
 
@@ -2258,38 +2212,46 @@ Por tanto, mando se imprima, publique, circule y se le dé el debido cumplimient
 
 Dado en la residencia del Poder Ejecutivo, en Victoria, Capital del Estado de Tamaulipas, a los nueve días del mes de julio del año dos mil veinticinco.
 
-ATENTAMENTE.- EL GOBERNADOR CONSTITUCIONAL DEL ESTADO LIBRE Y SOBERANO DE TAMAULIPAS.- AMÉRICO VILLARREAL ANAYA.- Rúbrica.- EL SECRETARIO GENERAL DE GOBIERNO.- HÉCTOR JOEL VILLEGAS GONZÁLEZ.- Rúbrica.
+ATENTAMENTE.- EL GOBERNADOR CONSTITUCIONAL DEL ESTADO LIBRE Y SOBERANO DE TAMAULIPAS.- AMÉRICO VILLARREAL ANAYA.- Rúbrica.- EL SECRETARIO GENERAL DE GOBIERNO.-HÉCTOR JOEL VILLEGAS GONZÁLEZ.- Rúbrica.
 
-*[N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.]*
+LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA DEL ESTADO DE TAMAULIPAS.
 
-P.O. 25 DE NOVIEMBRE DE 2025.
+Decreto No. 66-368, del 08 de julio de 2025.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO NO. 66-536 MEDIANTE EL CUAL SE REFORMA LA FRACCIÓN V DEL PÁRRAFO PRIMERO, DEL ARTÍCULO 24 DE LA LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA DEL ESTADO DE TAMAULIPAS”.]*
+P.O. No. 83, del 10 de julio de 2025.
 
-**Artículo ÚNICO.**
+Se abroga la Ley de Transparencia y Acceso a la Información Pública del Estado de Tamaulipas, contenida en el Decreto No. LXII-948, del 26 de abril de 2016, publicado en el Anexo al P.O. No. 50, del 27 de abril de 2016, así como sus reformas y adiciones que tuvo durante su vigencia.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.**
 
-P.O. 16 DE ENERO DE 2026.
+1\. ARTÍCULOS TRANSITORIOS DEL DECRETO NÚMERO 66-536, DEL 04 DE NOVIEMBRE DE 2025 Y PUBLICADO EN EL PERIÓDICO OFICIAL NÚMERO 141, DEL 25 DE NOVIEMBRE DE 2025.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO NO. 66-950 MEDIANTE EL CUAL SE ADICIONAN LOS ARTÍCULOS DÉCIMO OCTAVO Y DÉCIMO NOVENO TRANSITORIOS AL DECRETO NO. 66-368, EXPEDIDO POR LA LEGISLATURA 66 CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE TAMAULIPAS, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO NÚMERO 83, DE FECHA 10 DE JULIO DE 2025”.]*
+ARTÍCULO ÚNICO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-**Artículo ÚNICO.**
+2\. ARTÍCULOS TRANSITORIOS DEL DECRETO NÚMERO 66-950, DEL 14 DE ENERO DE 2026 Y PUBLICADO EN EL PERIÓDICO OFICIAL EXTRAORDINARIO NÚMERO 02, DEL 16 DE ENERO DE 2026.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-P.O. 17 DE MARZO DE 2026.
+3\. ARTÍCULOS TRANSITORIOS DEL DECRETO NÚMERO 66-1360, DEL 18 DE AGOSTO DE 2026 Y PUBLICADO EN EL PERIÓDICO OFICIAL EDICIÓN VESPERTINA NÚMERO 98, DEL 18 DE AGOSTO DE 2026.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO NO. 66-998 MEDIANTE EL CUAL SE ADICIONA UN PÁRRAFO TERCERO AL ARTÍCULO OCTAVO TRANSITORIO; UN PÁRRAFO CUARTO AL ARTÍCULO DÉCIMO TRANSITORIO; Y UN PÁRRAFO SEGUNDO AL ARTÍCULO DÉCIMO CUARTO TRANSITORIO DEL DECRETO 66-368, EXPEDIDO POR LA LEGISLATURA 66 DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE TAMAULIPAS, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO NÚMERO 83, DE FECHA 10 DE JULIO DE 2025”.]*
+ARTÍCULO ÚNICO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-**Artículo ÚNICO.**
+R E F O R M A S:
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
+1\. Decreto No. 66-536, del 04 de noviembre de 2025.
 
-P.O. 18 DE AGOSTO DE 2026.
+P.O. No. 141, del 25 de noviembre de 2025.
 
-*[N. DE E. TRANSITORIO DEL "DECRETO NO. 66-1360 MEDIANTE EL CUAL SE DEROGAN LAS FRACCIONES IV Y V DEL ARTÍCULO 61 DE LA LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA DEL ESTADO DE TAMAULIPAS".]*
+ARTÍCULO ÚNICO. Se reforma la fracción V del párrafo primero, del artículo 24.
 
-**Artículo ÚNICO.**
+2\. Decreto No. 66-950, del 14 de enero de 2026.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
+P.O. Extraordinario No. 02, del 16 de enero de 2026.
+
+ARTÍCULO ÚNICO. Se adicionan los Artículos Décimo Octavo y Décimo Noveno Transitorios al Decreto No. 66- 368, expedido por la Legislatura 66 Constitucional del Congreso del Estado Libre y Soberano de Tamaulipas, publicado en el Periódico Oficial del Estado número 83, de fecha 10 de julio de 2025.
+
+3\. Decreto No. 66-1360, del 18 de agosto de 2026.
+
+P.O. Edición Vespertina No. 98, del 18 de agosto de 2026.
+
+ARTÍCULO ÚNICO. Se derogan las fracciones IV y V del artículo 61.

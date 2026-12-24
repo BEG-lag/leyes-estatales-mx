@@ -7,18 +7,18 @@ jurisdiction: Nuevo León
 published: '2017-05-02'
 last_reform: '2023-10-11'
 articles: 64
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=121234&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-10'
+source: https://www.hcnl.gob.mx/trabajo_legislativo/leyes/pdf/LEY%20DE%20PROPIEDAD%20EN%20CONDOMINIO%20DE%20INMUEBLES%20PARA%20EL%20ESTADO%20DE%20NUEVO%20LEON.docx
+publisher: H. Congreso del Estado de Nuevo León
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Ley de Propiedad en Condominio de Inmuebles para el Estado de Nuevo León
 
-### Título PRIMERO · DE LA PROPIEDAD EN CONDOMINIO DE INMUEBLES
+### TITULO PRIMERO · DE LA PROPIEDAD EN CONDOMINIO DE INMUEBLES
 
-#### Capítulo I · DISPOSICIONES GENERALES
+#### CAPITULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 1.
 
@@ -74,7 +74,9 @@ SUB-CONDOMINIO: Aquel Condominio horizontal, vertical o mixto que forma parte de
 
 UNIDAD DE PROPIEDAD PRIVATIVA: Los diferentes lotes de terreno, departamentos, casas, locales, áreas o naves y los elementos anexos que le correspondan sobre el cual el Condómino tiene un derecho de propiedad de uso exclusivo.
 
-#### Capítulo II · DE LA CONSTITUCIÓN, MODALIDADES Y EXTINCIÓN DEL CONDOMINIO
+#### CAPITULO II · DE LA CONSTITUCIÓN, MODALIDADES Y EXTINCIÓN DEL
+
+CONDOMINIO
 
 ###### Artículo 3.
 
@@ -90,41 +92,41 @@ Para realizar dicha formalización, él o los propietarios deberán, previamente
 
 Para ello, deberán presentar los siguientes documentos:
 
-I. Original de la solicitud suscrita por el representante o representantes legales, propietario o propietarios dirigida a la autoridad competente;
+I.- Original de la solicitud suscrita por el representante o representantes legales, propietario o propietarios dirigida a la autoridad competente;
 
-II. Copia certificada del documento mediante el cual se acredite la representación legal en su caso;
+II.- Copia certificada del documento mediante el cual se acredite la representación legal en su caso;
 
-III. Copia certificada del título de propiedad de cada inmueble;
+III.- Copia certificada del título de propiedad de cada inmueble;
 
-IV. Certificados de libertad de gravamen de cada inmueble o en caso de estar gravados contar con autorización del o los acreedores;
+IV.- Certificados de libertad de gravamen de cada inmueble o en caso de estar gravados contar con autorización del o los acreedores;
 
-V. Documento donde conste la autorización del régimen de propiedad en Condominio expedido por la autoridad competente; y
+V.- Documento donde conste la autorización del régimen de propiedad en Condominio expedido por la autoridad competente; y
 
-VI. Original o copia certificada del recibo del pago de impuesto predial correspondiente a cada inmueble.
+VI.- Original o copia certificada del recibo del pago de impuesto predial correspondiente a cada inmueble.
 
 ###### Artículo 5.
 
 Los Condominios de acuerdo con sus características de estructura y uso, podrán ser:
 
-I. Por su estructura:
+I.- Por su estructura:
 
-a) Condominio vertical.- Se establece en aquel inmueble edificado en más de un nivel en un terreno común, con Unidades de Propiedad Privativa y derechos de copropiedad sobre el suelo y demás elementos y partes comunes del inmueble para su uso y disfrute;
+a) Condominio vertical. - Se establece en aquel inmueble edificado en más de un nivel en un terreno común, con Unidades de Propiedad Privativa y derechos de copropiedad sobre el suelo y demás elementos y partes comunes del inmueble para su uso y disfrute;
 
-b) Condominio horizontal.- Se constituye en inmuebles con construcción horizontal donde el Condómino tiene derecho de uso exclusivo de parte de un terreno y es propietario de la edificación establecida en el mismo, pudiendo compartir o no su estructura y medianería, siendo titular de un derecho de copropiedad para el uso y disfrute de las áreas del terreno, construcciones e instalaciones destinadas al uso común;
+b) Condominio horizontal. - Se constituye en inmuebles con construcción horizontal donde el Condómino tiene derecho de uso exclusivo de parte de un terreno y es propietario de la edificación establecida en el mismo, pudiendo compartir o no su estructura y medianería, siendo titular de un derecho de copropiedad para el uso y disfrute de las áreas del terreno, construcciones e instalaciones destinadas al uso común;
 
 c) Condominio de Terreno Urbano.- Se constituye por lotes de terreno individual, considerados como Unidades de Propiedad Exclusiva, en los cuales cada condómino edificará su construcción atendiendo las especificaciones técnicas que establezca la autoridad municipal correspondiente al momento de otorgar la licencia de construcción respectiva, así como las normas generales y especiales del Condominio; y
 
-d) Condominio mixto.- Es aquél formado por Condominios verticales y horizontales, que pueden estar constituidos en grupos de Unidades de Propiedad Privativa como: edificios, cuerpos, torres, manzanas, secciones o zonas;
+d) Condominio mixto. - Es aquél formado por Condominios verticales y horizontales, que pueden estar constituidos en grupos de Unidades de Propiedad Privativa como: edificios, cuerpos, torres, manzanas, secciones o zonas;
 
-II. Por su uso:
+II.- Por su uso:
 
-a) Habitacional.- Son aquéllos en los que las Unidades de Propiedad Privativa están destinadas a la vivienda;
+a) Habitacional. - Son aquéllos en los que las Unidades de Propiedad Privativa están destinadas a la vivienda;
 
-b) Comercial o de servicios.- Son aquéllos en los que las Unidades de Propiedad Privativa están destinadas al giro o servicio que corresponda según su actividad;
+b) Comercial o de servicios. - Son aquéllos en los que las Unidades de Propiedad Privativa están destinadas al giro o servicio que corresponda según su actividad;
 
-c) Industrial.- Son aquéllos donde las Unidades de Propiedad Privativa se destinan a actividades propias del ramo; y
+c) Industrial. - Son aquéllos donde las Unidades de Propiedad Privativa se destinan a actividades propias del ramo; y
 
-d) Mixtos.- Son aquéllos donde las Unidades de Propiedad Privativa se destinan a dos o más de los usos señalados en los incisos anteriores.
+d) Mixtos. - Son aquéllos donde las Unidades de Propiedad Privativa se destinan a dos o más de los usos señalados en los incisos anteriores.
 
 ###### Artículo 6.
 
@@ -166,11 +168,11 @@ XI. La obligación de los Condóminos de garantizar el pago de las cuotas corres
 
 XII. La obligación de los Condóminos de cumplir con el Reglamento Interno y con los deberes que los diversos ordenamientos legales les imponen;
 
-XIII. Los lineamientos a que se han de sujetar la convocatoria y las facultades de la asamblea general ordinaria y extraordinaria; y,
+XIII.- Los lineamientos a que se han de sujetar la convocatoria y las facultades de la asamblea general ordinaria y extraordinaria; y,
 
-XIV. Los lineamientos para las notificaciones a los condóminos, las facultades del administrador y lo conducente referente a las licencias otorgadas por las autoridades competentes.
+XIV.- Los lineamientos para las notificaciones a los condóminos, las facultades del administrador y lo conducente referente a las licencias otorgadas por las autoridades competentes.
 
-Al apéndice de la escritura se agregarán en original o copias certificados (sic) los siguientes documentos: el plano general, los planos correspondientes a cada una de las Unidades de Propiedad Privativa, Áreas y Bienes de Uso Común con medidas y colindancias, el Reglamento Interno, así como todos los planos autorizados por la autoridad competente en la constitución del Condominio.
+Al apéndice de la escritura se agregarán en original o copias certificados los siguientes documentos: el plano general, los planos correspondientes a cada una de las Unidades de Propiedad Privativa, Áreas y Bienes de Uso Común con medidas y colindancias, el Reglamento Interno, así como todos los planos autorizados por la autoridad competente en la constitución del Condominio.
 
 ###### Artículo 9.
 
@@ -188,9 +190,9 @@ En todo contrato de adquisición de los derechos de una Unidad de Propiedad Priv
 
 La Extinción, así como cualquier modificación a la Escritura Constitutiva, deberá ser aprobada por lo menos con el voto favorable del sesenta y cinco por ciento del Proindiviso total del Condominio. La extinción del Condominio deberá constar en escritura pública e inscribirse en el Instituto Registral y Catastral del Estado. La Extinción no procederá en los casos que, conforme a la legislación o al Condominio resulte obligatoria su existencia.
 
-### Título SEGUNDO · DE LOS BIENES DE PROPIEDAD PRIVATIVA Y LOS DE USO COMÚN
+### TÍTULO SEGUNDO · DE LOS BIENES DE PROPIEDAD PRIVATIVA Y LOS DE USO COMÚN
 
-#### Capítulo I · DEL CONDÓMINO Y SU PROPIEDAD PRIVATIVA
+#### CAPÍTULO I · DEL CONDÓMINO Y SU PROPIEDAD PRIVATIVA
 
 ###### Artículo 13.
 
@@ -220,9 +222,9 @@ IV. Solicitar a la Administración información respecto al estado que guardan l
 
 V. Denunciar ante las autoridades competentes, hechos posiblemente constitutivos de algún delito, en agravio del Condominio o Condominio Maestro;
 
-VI. Realizar las obras y reparaciones necesarias al interior de su Unidad de Propiedad Privativa, quedando prohibida toda modificación o innovación que afecte la estructura, muros de carga u otros elementos esenciales del Condominio o que puedan poner en peligro la estabilidad, seguridad, salubridad o comodidad del mismo; de conformidad con las leyes y reglamentos correspondientes; y
+VI.- Realizar las obras y reparaciones necesarias al interior de su Unidad de Propiedad Privativa, quedando prohibida toda modificación o innovación que afecte la estructura, muros de carga u otros elementos esenciales del Condominio o que puedan poner en peligro la estabilidad, seguridad, salubridad o comodidad del mismo; de conformidad con las leyes y reglamentos correspondientes; y
 
-VII. Los demás que esta Ley les confiere.
+VII.- Los demás que esta Ley les confiere.
 
 ###### Artículo 17.
 
@@ -250,33 +252,33 @@ En todo contrato de arrendamiento, comodato o cualquier otro instrumento jurídi
 
 Queda prohibido a los Condóminos, Poseedores y en general, a todo habitante o visitante del Condominio:
 
-I. Realizar acto alguno que afecte la tranquilidad de los demás Condóminos y Poseedores, o que comprometa la estabilidad, seguridad, salubridad o infraestructura del Condominio, ni incurrir en omisiones que produzcan los mismos resultados;
+I.- Realizar acto alguno que afecte la tranquilidad de los demás Condóminos y Poseedores, o que comprometa la estabilidad, seguridad, salubridad o infraestructura del Condominio, ni incurrir en omisiones que produzcan los mismos resultados;
 
-II. Efectuar todo acto, en el exterior o en el interior de su Unidad de Propiedad Privativa, que impida o haga ineficaz la operación de los servicios comunes e instalaciones generales, estorbe o dificulte el uso de las Áreas y Bienes de (sic) Común incluyendo las Áreas Verdes o ponga en riesgo la seguridad o tranquilidad de los Condóminos u (sic) Poseedores, así como de los Poseedores que transiten por los pasillos, andenes y escaleras, estando obligados a mantener en buen estado de conservación y funcionamiento sus propios servicios e instalaciones;
+II.- Efectuar todo acto, en el exterior o en el interior de su Unidad de Propiedad Privativa, que impida o haga ineficaz la operación de los servicios comunes e instalaciones generales, estorbe o dificulte el uso de las Áreas y Bienes de Común incluyendo las Áreas Verdes o ponga en riesgo la seguridad o tranquilidad de los Condóminos u Poseedores, así como de los Poseedores que transiten por los pasillos, andenes y escaleras, estando obligados a mantener en buen estado de conservación y funcionamiento sus propios servicios e instalaciones;
 
-III. Realizar obras, edificaciones o modificaciones en el interior de su Unidad de Propiedad Privativa, como abrir claros, puertas o ventanas, entre otras, que afecten la imagen arquitectónica del Condominio o dañen la estructura, muros de carga u otros elementos esenciales del edificio o que puedan perjudicar su estabilidad, seguridad, salubridad o comodidad, por ello, no será aplicable tratándose de Condominios el numeral 846 del Código Civil para el Estado de Nuevo León.
+III.- Realizar obras, edificaciones o modificaciones en el interior de su Unidad de Propiedad Privativa, como abrir claros, puertas o ventanas, entre otras, que afecten la imagen arquitectónica del Condominio o dañen la estructura, muros de carga u otros elementos esenciales del edificio o que puedan perjudicar su estabilidad, seguridad, salubridad o comodidad, por ello, no será aplicable tratándose de Condominios el numeral 846 del Código Civil para el Estado de Nuevo León.
 
-IV. Realizar en Condominios de uso habitacional, obras y reparaciones en horario comprendido de las diecinueve a las ocho horas, salvo los casos de fuerza mayor o que el Reglamento Interno disponga otro horario.
+IV.- Realizar en Condominios de uso habitacional, obras y reparaciones en horario comprendido de las diecinueve a las ocho horas, salvo los casos de fuerza mayor o que el Reglamento Interno disponga otro horario.
 
 Para el caso de uso Comercial o de Servicios, Industrial o Mixto, la Asamblea General acordará los horarios que mejor convengan al destino del Condominio;
 
-V. Decorar, pintar o realizar obras que modifiquen la fachada o las paredes exteriores desentonando con el conjunto o que contravenga lo establecido y aprobado por la Asamblea General;
+V.- Decorar, pintar o realizar obras que modifiquen la fachada o las paredes exteriores desentonando con el conjunto o que contravenga lo establecido y aprobado por la Asamblea General;
 
 VI. Derribar, trasplantar, podar, talar u ocasionar la muerte o sequía de uno o más árboles o arbustos, cambiar el uso o naturaleza de las áreas verdes; sin embargo, en caso de que los árboles representen un riesgo para las construcciones o para los Condóminos o Poseedores o bien, se encuentren en malas condiciones fitosanitarias de acuerdo al dictamen de la autoridad competente, se determinarán las acciones más convenientes a realizar.
 
 La no observancia a esta fracción y en caso que un Área Verde sufra modificación o daño, el Administrador dará aviso a la autoridad competente y a la Asamblea General, a fin de que se determine la sanción aplicable.
 
-VII. Delimitar con cualquier tipo de material o pintar señalamientos de exclusividad, así como techar o realizar construcciones que indiquen exclusividad, en el área de estacionamiento de uso común o en cualquier otra área de destino de uso común del Condominio, excepto las Áreas Verdes las cuales sí podrán delimitarse para su protección, según acuerde la Asamblea General o quien ésta designe.
+VII.- Delimitar con cualquier tipo de material o pintar señalamientos de exclusividad, así como techar o realizar construcciones que indiquen exclusividad, en el área de estacionamiento de uso común o en cualquier otra área de destino de uso común del Condominio, excepto las Áreas Verdes las cuales sí podrán delimitarse para su protección, según acuerde la Asamblea General o quien ésta designe.
 
 No se podrá hacer uso de los estacionamientos en las Áreas y Bienes de Uso Común, para fines distintos;
 
-VIII. Poseer animales que por su número, tamaño o naturaleza afecten las condiciones de seguridad, salubridad o comodidad del Condominio o de los Condóminos, debiendo el Reglamento Interno establecer puntualmente las reglas y demás requisitos respecto a la posesión y tenencia de cualquier animal vivo por parte de los Condóminos.
+VIII.- Poseer animales que por su número, tamaño o naturaleza afecten las condiciones de seguridad, salubridad o comodidad del Condominio o de los Condóminos, debiendo el Reglamento Interno establecer puntualmente las reglas y demás requisitos respecto a la posesión y tenencia de cualquier animal vivo por parte de los Condóminos.
 
 En todos los casos, los Condóminos y Poseedores, serán absolutamente responsables de las acciones de los animales que introduzcan, éstos o alguna persona que habite con ellos en el Condominio, cuando afecten la limpieza, salubridad y protección del Condominio o bien, causen cualquier daño, molestia, plaga o enfermedades a otros Condóminos y Poseedores, en sus bienes o en su persona. Para delimitar el pago de los daños causados, le serán aplicables al Condómino o Poseedor, las reglas que dispone el artículo 1826 del Código Civil para el Estado;
 
-IX. Ocupar otro cajón de estacionamiento distinto al asignado; y
+IX.- Ocupar otro cajón de estacionamiento distinto al asignado; y
 
-X. Realizar obras en la propiedad privativa que puedan poner en peligro la seguridad y estabilidad física del edificio ocasionando peligro o riesgo a los Poseedores o que no permitan la conservación de zonas comunes o su flora, así como las que realicen los Condóminos en áreas comunes que afecten la comodidad de tránsito del Condominio; las que impidan permanentemente el uso de una parte o servicio común, aunque sea a un solo Poseedor, y las que demeriten cualquier parte exclusiva de una Unidad de Propiedad Privativa.
+X.- Realizar obras en la propiedad privativa que puedan poner en peligro la seguridad y estabilidad física del edificio ocasionando peligro o riesgo a los Poseedores o que no permitan la conservación de zonas comunes o su flora, así como las que realicen los Condóminos en áreas comunes que afecten la comodidad de tránsito del Condominio; las que impidan permanentemente el uso de una parte o servicio común, aunque sea a un solo Poseedor, y las que demeriten cualquier parte exclusiva de una Unidad de Propiedad Privativa.
 
 El infractor de estas disposiciones será responsable del pago de los gastos que se efectúen para reparar las instalaciones o restablecer los servicios de que se trate, además de tener la obligación de suspender de inmediato las acciones señaladas, así mismo responderá de los daños y perjuicios que resulten, lo anterior con independencia de la sanción que se aplique de acuerdo a la Ley y al Reglamento Interno.
 
@@ -286,21 +288,23 @@ La realización de las obras que requieran los entrepisos, suelos, pavimentos u 
 
 En los Condominios verticales, las obras que requieran los techos en su parte exterior y los sótanos, serán por cuenta de todos los Condóminos, así como la reparación de desperfectos ocasionados por sismos, hundimientos diferenciales o por cualquier otro fenómeno natural.
 
-#### Capítulo II · DE LAS ÁREAS Y BIENES CONSIDERADOS DE PROPIEDAD Y USO COMÚN
+#### CAPÍTULO II · DE LAS ÁREAS Y BIENES CONSIDERADOS DE PROPIEDAD
+
+Y USO COMÚN
 
 ###### Artículo 23.
 
 Son objeto de propiedad y uso común:
 
-I. El terreno, puertas de entrada, fachada, vestíbulos, galerías, bardas perimetrales, corredores, escaleras, patios, plazas, senderos, calles interiores, instalaciones deportivas, de recreo, de recepción o reunión social, siempre que dichas áreas sean de uso general;
+I.- El terreno, puertas de entrada, fachada, vestíbulos, galerías, bardas perimetrales, corredores, escaleras, patios, plazas, senderos, calles interiores, instalaciones deportivas, de recreo, de recepción o reunión social, siempre que dichas áreas sean de uso general;
 
-II. Los locales, mobiliario, e infraestructura destinados a la administración, portería y alojamiento del portero o los vigilantes; más los destinados a las instalaciones generales y servicios comunes;
+II.- Los locales, mobiliario, e infraestructura destinados a la administración, portería y alojamiento del portero o los vigilantes; más los destinados a las instalaciones generales y servicios comunes;
 
-III. Las obras, instalaciones, aparatos y demás objetos que sirvan de uso o disfrute común, tales como subestaciones, fosas, pozos, cisternas, tinacos, cámaras y monitores, luminarias, elevadores, montacargas, incineradores, extintores, estufas, hornos, bombas y motores; albañales, canales, conductos de distribución de agua, drenaje, calefacción, aire acondicionado, electricidad y gas; los locales y las obras de seguridad, de ornatos, de acopio de basura, zonas de carga en lo general, y otras semejantes, con excepción de los que sirvan exclusivamente a cada Unidad de Propiedad Privativa;
+III.- Las obras, instalaciones, aparatos y demás objetos que sirvan de uso o disfrute común, tales como subestaciones, fosas, pozos, cisternas, tinacos, cámaras y monitores, luminarias, elevadores, montacargas, incineradores, extintores, estufas, hornos, bombas y motores; albañales, canales, conductos de distribución de agua, drenaje, calefacción, aire acondicionado, electricidad y gas; los locales y las obras de seguridad, de ornatos, de acopio de basura, zonas de carga en lo general, y otras semejantes, con excepción de los que sirvan exclusivamente a cada Unidad de Propiedad Privativa;
 
-IV. Los recursos, equipo, muebles e inmuebles derivados de donaciones o convenios, así como la aplicación de programas, subsidios u otras acciones de la Administración Pública;
+IV.- Los recursos, equipo, muebles e inmuebles derivados de donaciones o convenios, así como la aplicación de programas, subsidios u otras acciones de la Administración Pública;
 
-V. Los bienes muebles que hubieran sido adquiridos con cuotas ordinarias o extraordinarias hechas por los Condóminos y los que hubieren sido conseguidos por gestiones de la Asamblea General;
+V.- Los bienes muebles que hubieran sido adquiridos con cuotas ordinarias o extraordinarias hechas por los Condóminos y los que hubieren sido conseguidos por gestiones de la Asamblea General;
 
 VI. Los cimientos, estructuras, muros de carga, los techos y azoteas de uso general;
 
@@ -328,17 +332,17 @@ En el caso que los Condóminos o cualquier Poseedor hagan caso omiso a los párr
 
 Para la ejecución de obras en las Áreas y Bienes de Uso Común e instalaciones generales, se observarán las siguientes reglas:
 
-I. Para mantener el Condominio en buen estado de seguridad, estabilidad y conservación, y los servicios funcionen normal y eficazmente, se efectuarán por el Administrador las obras necesarias, previa obtención de las autorizaciones de la autoridad competente cuando éstas se requieran, de conformidad con la Asamblea General, con cargo al fondo de gastos de mantenimiento y administración, debiendo informar al respecto en la siguiente Asamblea General. Cuando este fondo no baste o sea preciso efectuar obras no previstas, el Administrador convocará a Asamblea General Extraordinaria, a fin de que, conforme lo prevenga el Reglamento Interno, resuelva lo conducente;
+I.- Para mantener el Condominio en buen estado de seguridad, estabilidad y conservación, y los servicios funcionen normal y eficazmente, se efectuarán por el Administrador las obras necesarias, previa obtención de las autorizaciones de la autoridad competente cuando éstas se requieran, de conformidad con la Asamblea General, con cargo al fondo de gastos de mantenimiento y administración, debiendo informar al respecto en la siguiente Asamblea General. Cuando este fondo no baste o sea preciso efectuar obras no previstas, el Administrador convocará a Asamblea General Extraordinaria, a fin de que, conforme lo prevenga el Reglamento Interno, resuelva lo conducente;
 
-II. Para realizar obras nuevas, excepto en Áreas Verdes, que no impliquen la modificación de la Escritura Constitutiva y se traduzcan en mejor aspecto o mayor comodidad, se requerirá acuerdo aprobatorio por Mayoría Simple de la Asamblea General;
+II.- Para realizar obras nuevas, excepto en Áreas Verdes, que no impliquen la modificación de la Escritura Constitutiva y se traduzcan en mejor aspecto o mayor comodidad, se requerirá acuerdo aprobatorio por Mayoría Simple de la Asamblea General;
 
-III. En caso de falta de Administrador, las reparaciones o reposiciones urgentes en las áreas y bienes de uso común que no hayan sido dadas en uso exclusivo, podrán ser efectuados por cualquiera de los Condóminos o poseedores, los gastos que haya realizado serán reembolsados repartiendo el costo en función del Proindiviso de cada Condómino, e informando detalladamente en la Asamblea General siguiente;
+III.- En caso de falta de Administrador, las reparaciones o reposiciones urgentes en las áreas y bienes de uso común que no hayan sido dadas en uso exclusivo, podrán ser efectuados por cualquiera de los Condóminos o poseedores, los gastos que haya realizado serán reembolsados repartiendo el costo en función del Proindiviso de cada Condómino, e informando detalladamente en la Asamblea General siguiente;
 
-IV. Las cuotas ordinarias o extraordinarias que se originen con motivo de la operación, reparación, conservación y mantenimiento de las instalaciones y servicios generales, así como de las Áreas y Bienes de Uso Común, serán cubiertos por todos los Condóminos en relación a su Proindiviso;
+IV.- Las cuotas ordinarias o extraordinarias que se originen con motivo de la operación, reparación, conservación y mantenimiento de las instalaciones y servicios generales, así como de las Áreas y Bienes de Uso Común, serán cubiertos por todos los Condóminos en relación a su Proindiviso;
 
-V. Tratándose de los gastos que se originen por la prestación del servicio de energía eléctrica, agua y otros en las Áreas y Bienes de Uso Común que no hayan sido dadas en uso exclusivo se cubrirán por todos los Condóminos en relación a su Proindiviso; y
+V.- Tratándose de los gastos que se originen por la prestación del servicio de energía eléctrica, agua y otros en las Áreas y Bienes de Uso Común que no hayan sido dadas en uso exclusivo se cubrirán por todos los Condóminos en relación a su Proindiviso; y
 
-VI. Dar el visto bueno a que hace referencia la fracción V del artículo 63 de esta Ley.
+VI.- Dar el visto bueno a que hace referencia la fracción V del artículo 63 de esta Ley.
 
 ###### Artículo 27.
 
@@ -346,9 +350,11 @@ Se podrá en casos de emergencia, celebrar convenios con las autoridades municip
 
 El Condominio deberá contar con una póliza de responsabilidad civil frente a terceros para las Áreas y Bienes de Uso Común, en caso de que no se contrate dicha póliza, habrá responsabilidad solidaria indiviso en caso de siniestro.
 
-### Título TERCERO · DE LA ORGANIZACIÓN Y ADMINISTRACIÓN DEL CONDOMINIO
+### TÍTULO TERCERO · DE LA ORGANIZACIÓN Y ADMINISTRACIÓN
 
-#### Capítulo I · DE LAS ATRIBUCIONES DE LA ASAMBLEA
+DEL CONDOMINIO
+
+#### CAPÍTULO I · DE LAS ATRIBUCIONES DE LA ASAMBLEA
 
 ###### Artículo 28.
 
@@ -362,27 +368,27 @@ Las Asambleas Generales podrán ser ordinarias o extraordinarias y serán convoc
 
 Las Asambleas Generales se regirán por lo siguiente:
 
-I. Serán presididas por quien designe la Asamblea General y contará con un Secretario cuya función será desempeñada por el Administrador o a falta de éste por quien disponga el Reglamento Interno o por quien nombre la Asamblea General;
+I.- Serán presididas por quien designe la Asamblea General y contará con un Secretario cuya función será desempeñada por el Administrador o a falta de éste por quien disponga el Reglamento Interno o por quien nombre la Asamblea General;
 
-II. Las Ordinarias deberán celebrarse, por lo menos, una vez al año y las Extraordinarias cuando se traten asuntos de su competencia;
+II.- Las Ordinarias deberán celebrarse, por lo menos, una vez al año y las Extraordinarias cuando se traten asuntos de su competencia;
 
-III. Las Asambleas Generales se celebrarán en el domicilio del Condominio salvo casos de fuerza mayor;
+III.- Las Asambleas Generales se celebrarán en el domicilio del Condominio salvo casos de fuerza mayor;
 
-IV. El voto de cada Condómino representa el factor de porcentaje del Proindiviso de su Unidad de Propiedad Privativa establecido en la Escritura Constitutiva;
+IV.- El voto de cada Condómino representa el factor de porcentaje del Proindiviso de su Unidad de Propiedad Privativa establecido en la Escritura Constitutiva;
 
-V. La votación será personal, secreta, nominal y directa, pudiéndose delegar la representación vía carta poder a otro Condómino o a través de un poder otorgado ante notario a quien no sea Condómino. En ningún caso una solo (sic) persona podrá representar a más de cuatro condóminos. La Escritura Constitutiva o el Reglamento Interno podrán determinar otras formas y procedimientos;
+V.- La votación será personal, secreta, nominal y directa, pudiéndose delegar la representación vía carta poder a otro Condómino o a través de un poder otorgado ante notario a quien no sea Condómino. En ningún caso una solo persona podrá representar a más de cuatro condóminos. La Escritura Constitutiva o el Reglamento Interno podrán determinar otras formas y procedimientos;
 
-VI. Las resoluciones de las Asambleas Generales deberán aprobarse por Mayoría Simple, excepto en las que la presente Ley, la Escritura Constitutiva o el Reglamento Interno establezca requieren aprobarse por un porcentaje mayor;
+VI.- Las resoluciones de las Asambleas Generales deberán aprobarse por Mayoría Simple, excepto en las que la presente Ley, la Escritura Constitutiva o el Reglamento Interno establezca requieren aprobarse por un porcentaje mayor;
 
-VII. Cuando un sólo Condómino represente el treinta por ciento o más del Proindiviso, se requerirá, además, el voto a favor de la mayoría del porcentaje restante para que sean válidos los acuerdos;
+VII.- Cuando un sólo Condómino represente el treinta por ciento o más del Proindiviso, se requerirá, además, el voto a favor de la mayoría del porcentaje restante para que sean válidos los acuerdos;
 
-VIII. El Presidente designará de entre los concurrentes a dos personas que actuarán como escrutadores, a fin de constatar la existencia del quórum;
+VIII.- El Presidente designará de entre los concurrentes a dos personas que actuarán como escrutadores, a fin de constatar la existencia del quórum;
 
-IX. Las actas de las Asambleas Generales Ordinarias serán firmadas por su Presidente, Secretario y por un miembro del Comité Consultivo y de Vigilancia en el Libro de Actas y será necesario protocolizar ante Notario Público e inscribir aquellas que la Asamblea determine. Todas las actas de las Asambleas Generales Extraordinarias deberán protocolizarse ante Notario Público e inscribirse;
+IX.- Las actas de las Asambleas Generales Ordinarias serán firmadas por su Presidente, Secretario y por un miembro del Comité Consultivo y de Vigilancia en el Libro de Actas y será necesario protocolizar ante Notario Público e inscribir aquellas que la Asamblea determine. Todas las actas de las Asambleas Generales Extraordinarias deberán protocolizarse ante Notario Público e inscribirse;
 
-X. Los Condóminos que representen por los menos un veinticinco por ciento del Proindiviso podrán convocar a Asamblea cuando en dos ejercicios consecutivos no se haya celebrado la Asamblea General Ordinaria; y
+X.- Los Condóminos que representen por los menos un veinticinco por ciento del Proindiviso podrán convocar a Asamblea cuando en dos ejercicios consecutivos no se haya celebrado la Asamblea General Ordinaria; y
 
-XI. El orden del día de una Asamblea General Ordinaria podrá incluir asuntos generales como último punto. Para registrar un asunto en dicho punto, deberá ser solicitado por escrito por lo menos 72 horas antes al inicio de la asamblea por Condóminos que representen al menos el 10 por ciento del proindiviso.
+XI.- El orden del día de una Asamblea General Ordinaria podrá incluir asuntos generales como último punto. Para registrar un asunto en dicho punto, deberá ser solicitado por escrito por lo menos 72 horas antes al inicio de la asamblea por Condóminos que representen al menos el 10 por ciento del proindiviso.
 
 ###### Artículo 30.
 
@@ -408,47 +414,47 @@ Las Asambleas Generales podrán celebrarse sin necesidad de convocatoria, siempr
 
 Las Asambleas Generales Ordinarias tendrán las siguientes facultades:
 
-I. Nombrar y remover libremente al Administrador y fijar en su caso su retribución o emolumentos en los términos del Reglamento Interno;
+I.- Nombrar y remover libremente al Administrador y fijar en su caso su retribución o emolumentos en los términos del Reglamento Interno;
 
-II. Precisar las responsabilidades del Administrador frente a terceros y las que corran a cargo de los Condóminos por actos de aquél, ejecutados en o con motivo del desempeño de su cargo;
+II.- Precisar las responsabilidades del Administrador frente a terceros y las que corran a cargo de los Condóminos por actos de aquél, ejecutados en o con motivo del desempeño de su cargo;
 
-III. Nombrar y remover libremente, parcial o totalmente, al Comité Consultivo y de Vigilancia;
+III.- Nombrar y remover libremente, parcial o totalmente, al Comité Consultivo y de Vigilancia;
 
-IV. Resolver en su caso sobre la clase y monto de la garantía en el desempeño de su cargo que deba otorgar el Administrador;
+IV.- Resolver en su caso sobre la clase y monto de la garantía en el desempeño de su cargo que deba otorgar el Administrador;
 
-V. Aprobar los manuales operativos y examinar el informe de cuenta anual que someta el Administrador a su consideración;
+V.- Aprobar los manuales operativos y examinar el informe de cuenta anual que someta el Administrador a su consideración;
 
-VI. Discutir y en su caso aprobar el presupuesto de gastos para el año siguiente;
+VI.- Discutir y en su caso aprobar el presupuesto de gastos para el año siguiente;
 
-VII. Establecer el monto, plazo y forma de pago de las cuotas ordinarias a cargo de los Condóminos y aprobar la constitución de los fondos de reserva, gastos, mantenimiento, operación, administración y otros que sean necesarios para el debido funcionamiento del Condominio;
+VII.- Establecer el monto, plazo y forma de pago de las cuotas ordinarias a cargo de los Condóminos y aprobar la constitución de los fondos de reserva, gastos, mantenimiento, operación, administración y otros que sean necesarios para el debido funcionamiento del Condominio;
 
-VIII. Promover lo que proceda ante las autoridades competentes, cuando el Administrador o alguno de los Condóminos infrinja esta Ley, el Reglamento Interno o la Escritura Constitutiva; y en su caso, nombrar delegados especiales para tal efecto;
+VIII.- Promover lo que proceda ante las autoridades competentes, cuando el Administrador o alguno de los Condóminos infrinja esta Ley, el Reglamento Interno o la Escritura Constitutiva; y en su caso, nombrar delegados especiales para tal efecto;
 
-IX. Instruir al Administrador para el cumplimiento de lo previsto en esta Ley;
+IX.- Instruir al Administrador para el cumplimiento de lo previsto en esta Ley;
 
-X. Adoptar las medidas conducentes sobre los asuntos de interés común, que no se encuentren comprendidos dentro de las funciones conferidas al Administrador, pudiendo nombrar delegados especiales para la ejecución de actos concretos;
+X.- Adoptar las medidas conducentes sobre los asuntos de interés común, que no se encuentren comprendidos dentro de las funciones conferidas al Administrador, pudiendo nombrar delegados especiales para la ejecución de actos concretos;
 
-XI. Establecer y modificar las tasas moratorias a cargo de los Condóminos, en caso de incumplimiento del pago de las cuotas de mantenimiento, administración y para el fondo de reserva;
+XI.- Establecer y modificar las tasas moratorias a cargo de los Condóminos, en caso de incumplimiento del pago de las cuotas de mantenimiento, administración y para el fondo de reserva;
 
-XII. Ratificar los estados de cuenta aprobados por el Comité Consultivo y de Vigilancia; y
+XII.- Ratificar los estados de cuenta aprobados por el Comité Consultivo y de Vigilancia; y
 
-XIII. Las demás que le confiera esta Ley, la Escritura Constitutiva, el Reglamento Interno y demás preceptos legales aplicables.
+XIII.- Las demás que le confiera esta Ley, la Escritura Constitutiva, el Reglamento Interno y demás preceptos legales aplicables.
 
 ###### Artículo 33.
 
 Las Asambleas Generales Extraordinarias tendrán las siguientes facultades:
 
-I. Modificar la Escritura Constitutiva o el Reglamento Interno;
+I.- Modificar la Escritura Constitutiva o el Reglamento Interno;
 
-II. Aprobar la reconstrucción de la Unidad de Propiedad Privativa en caso de destrucción, ruina o vetustez del Condominio;
+II.- Aprobar la reconstrucción de la Unidad de Propiedad Privativa en caso de destrucción, ruina o vetustez del Condominio;
 
-III. Cambiar el destino general del Condominio o hacer alteraciones substanciales al mismo;
+III.- Cambiar el destino general del Condominio o hacer alteraciones substanciales al mismo;
 
-IV. Aprobar las Cuotas Extraordinarias;
+IV.- Aprobar las Cuotas Extraordinarias;
 
-V. Acordar la extinción del Condominio; y
+V.- Acordar la extinción del Condominio; y
 
-VI. Afectar el dominio de las Áreas y Bienes de uso común del inmueble.
+VI.- Afectar el dominio de las Áreas y Bienes de uso común del inmueble.
 
 ###### Artículo 34.
 
@@ -466,7 +472,7 @@ III. Sentencia judicial o laudo administrativo debidamente ejecutoriado, se haya
 
 Los Condóminos o Poseedores Morosos no serán considerados para el quórum de instalación de la Asamblea General, estando además impedidos para ser electos como Condómino Administrador o miembros del Comité Consultivo y de Vigilancia.
 
-#### Capítulo II · DEL NOMBRAMIENTO Y FACULTADES DEL ADMINISTRADOR
+#### CAPÍTULO II · DEL NOMBRAMIENTO Y FACULTADES DEL ADMINISTRADOR
 
 ###### Artículo 35.
 
@@ -486,29 +492,29 @@ Cuando la Asamblea General decida contratar servicios profesionales para la Admi
 
 Corresponderá al Administrador:
 
-I. Llevar un libro de actas de asamblea, debidamente autorizado por el Comité Consultivo y de Vigilancia;
+I.- Llevar un libro de actas de asamblea, debidamente autorizado por el Comité Consultivo y de Vigilancia;
 
-II. Cuidar, vigilar y mantener en buen estado las Áreas y Bienes de Uso Común del Condominio, instalaciones y los servicios comunes, así como promover la integración organización y desarrollo de la comunidad.
+II.- Cuidar, vigilar y mantener en buen estado las Áreas y Bienes de Uso Común del Condominio, instalaciones y los servicios comunes, así como promover la integración organización y desarrollo de la comunidad.
 
 Entre los servicios comunes están comprendidos los que a su vez sean comunes con otros Condominios, como en el caso de Condominios Maestros.
 
 La prestación de estos servicios y los problemas que surjan con motivo de la contigüidad del Condominio con otros, serán resueltos en las Asambleas Generales correspondientes a cada Condominio, llevando cada Administrador la representación de los Condóminos respectivos ante el Consejo de Administradores en las que se acordarán las instrucciones pertinentes para el Comité de Administración General del Condominio Maestro;
 
-III. Recabar y conservar, mientras dure su gestión, los libros y la documentación relacionada con el Condominio, mismos que en todo tiempo podrán ser consultados por los Condóminos o sus representantes, haciendo entrega de ellos a las subsecuentes administraciones;
+III.- Recabar y conservar, mientras dure su gestión, los libros y la documentación relacionada con el Condominio, mismos que en todo tiempo podrán ser consultados por los Condóminos o sus representantes, haciendo entrega de ellos a las subsecuentes administraciones;
 
-IV. Realizar todos los actos de administración y conservación que el Condominio requiera en sus Áreas y Bienes de Uso Común; así como contratar el suministro de la energía eléctrica y otros bienes y servicios necesarios para las instalaciones y Áreas y Bienes de Uso Común;
+IV.- Realizar todos los actos de administración y conservación que el Condominio requiera en sus Áreas y Bienes de Uso Común; así como contratar el suministro de la energía eléctrica y otros bienes y servicios necesarios para las instalaciones y Áreas y Bienes de Uso Común;
 
-V. Realizar las obras necesarias en los términos de la fracción I del artículo 26 de esta Ley;
+V.- Realizar las obras necesarias en los términos de la fracción I del artículo 26 de esta Ley;
 
-VI. Difundir y ejecutar los acuerdos de la Asamblea General, salvo que ésta designe a otra u otras personas para tal efecto;
+VI.- Difundir y ejecutar los acuerdos de la Asamblea General, salvo que ésta designe a otra u otras personas para tal efecto;
 
-VII. Recaudar de los Condóminos lo que a cada uno corresponda aportar para el fondo de mantenimiento y administración y para el fondo de reserva, así como las Cuotas Extraordinarias. Para la recaudación podrá contratar, a nombre del Condominio, servicios bancarios, legales, de inversión y contables que autorice la Asamblea General;
+VII.- Recaudar de los Condóminos lo que a cada uno corresponda aportar para el fondo de mantenimiento y administración y para el fondo de reserva, así como las Cuotas Extraordinarias. Para la recaudación podrá contratar, a nombre del Condominio, servicios bancarios, legales, de inversión y contables que autorice la Asamblea General;
 
-VIII. Efectuar los gastos de mantenimiento y administración del Condominio, con cargo al fondo correspondiente, en los términos del Reglamento Interno;
+VIII.- Efectuar los gastos de mantenimiento y administración del Condominio, con cargo al fondo correspondiente, en los términos del Reglamento Interno;
 
-IX. Otorgar recibo a nombre del Condominio o del Administrador que reúna los requisitos que establece la legislación fiscal aplicable, a cada uno de los Condóminos por las cuotas que aporten para el fondo de mantenimiento y administración, así como para el fondo de reserva u otro concepto; en estos recibos se expresarán, en su caso, los saldos en liquidación a cargo de cada Condómino;
+IX.- Otorgar recibo a nombre del Condominio o del Administrador que reúna los requisitos que establece la legislación fiscal aplicable, a cada uno de los Condóminos por las cuotas que aporten para el fondo de mantenimiento y administración, así como para el fondo de reserva u otro concepto; en estos recibos se expresarán, en su caso, los saldos en liquidación a cargo de cada Condómino;
 
-X. Tener a disposición de los Condóminos un estado de cuenta que muestre:
+X.- Tener a disposición de los Condóminos un estado de cuenta que muestre:
 
 a) La relación pormenorizada de cobranza y de los gastos del mes o meses anteriores efectuados con cargo al fondo de mantenimiento y administración;
 
@@ -522,21 +528,21 @@ d) Saldo de las cuentas bancarias, de los recursos en inversiones, con mención 
 
 El Condómino podrá formular hasta antes de ser aprobado en su caso por la Asamblea General, las observaciones u objeciones que considere pertinentes, en relación a los documentos señalados previamente. Transcurrido dicho plazo se considera que está de acuerdo con los mismos, y se someterán a la aprobación de la Asamblea General, en los términos de la fracción V del artículo 32 de esta Ley;
 
-XI. Colaborar en la convocatoria para la Asamblea General de conformidad con lo dispuesto por los artículos 29 y 30 de esta Ley;
+XI.- Colaborar en la convocatoria para la Asamblea General de conformidad con lo dispuesto por los artículos 29 y 30 de esta Ley;
 
-XII. Exigir, con la representación de los demás Condóminos, el cumplimiento de las disposiciones de esta Ley, la Escritura Constitutiva y el Reglamento Interno;
+XII.- Exigir, con la representación de los demás Condóminos, el cumplimiento de las disposiciones de esta Ley, la Escritura Constitutiva y el Reglamento Interno;
 
-XIII. Cuidar la debida observancia de las disposiciones de esta Ley, el Reglamento Interno y de la Escritura Constitutiva;
+XIII.- Cuidar la debida observancia de las disposiciones de esta Ley, el Reglamento Interno y de la Escritura Constitutiva;
 
-XIV. Inscribir la Escritura Constitutiva, así como las escrituras de modificaciones al mismo, en el Instituto Registral y Catastral del Estado;
+XIV.- Inscribir la Escritura Constitutiva, así como las escrituras de modificaciones al mismo, en el Instituto Registral y Catastral del Estado;
 
-XV. En relación con los bienes e intereses comunes del Condominio, el Administrador tendrá facultades generales para pleitos, cobranzas y actos de administración de bienes, incluyendo a aquellas que requieran cláusula especial conforme a la Ley, para articular y absolver posiciones, para formular denuncias y querellas, desistir y otorgar perdón y nombrar abogados con las facultades específicas que en cada caso se requieran debiendo justificar su nombramiento con acta de asamblea protocolizada ante Notario Público.
+XV.- En relación con los bienes e intereses comunes del Condominio, el Administrador tendrá facultades generales para pleitos, cobranzas y actos de administración de bienes, incluyendo a aquellas que requieran cláusula especial conforme a la Ley, para articular y absolver posiciones, para formular denuncias y querellas, desistir y otorgar perdón y nombrar abogados con las facultades específicas que en cada caso se requieran debiendo justificar su nombramiento con acta de asamblea protocolizada ante Notario Público.
 
 De manera mancomunada con el Presidente del Comité Consultivo y de Vigilancia, aperturar cuentas de cheques, librar cheques y cuando así lo acuerde la Asamblea General, designar firmas autorizadas para el manejo de las cuentas del régimen en condominio;
 
-XVI. Cumplir con lo establecido en la Ley de Protección Civil y en su Reglamento; y
+XVI.- Cumplir con lo establecido en la Ley de Protección Civil y en su Reglamento; y
 
-XVII. Realizar las demás funciones y cumplir con las obligaciones que establezcan a su cargo esta Ley, la Escritura Constitutiva, el Reglamento Interno, y demás disposiciones legales aplicables.
+XVII.- Realizar las demás funciones y cumplir con las obligaciones que establezcan a su cargo esta Ley, la Escritura Constitutiva, el Reglamento Interno, y demás disposiciones legales aplicables.
 
 Las medidas que adopte y las disposiciones que emita el Administrador dentro de sus funciones y con base en la Ley, la Escritura Constitutiva y el Reglamento Interno, serán obligatorias para todos los Condóminos.
 
@@ -548,7 +554,7 @@ Cuando la Asamblea General designe una nueva administración, la administración
 
 La Asamblea General en todo momento podrá determinar la práctica de auditoría documental, financiera y contable a la administración del Condominio en funciones y a la saliente.
 
-#### Capítulo III · DE LOS COMITÉS ADMINISTRATIVOS DE LOS CONDOMINIOS MAESTROS
+#### CAPÍTULO III · DE LOS COMITÉS ADMINISTRATIVOS DE LOS CONDOMINIOS MAESTROS
 
 ###### Artículo 40.
 
@@ -566,7 +572,7 @@ Para la elección de los miembros del Comité de Administración General de un C
 
 En la segunda, el Consejo de Administradores, que no podrá celebrarse en un lapso mayor a 60 días de haberse celebrado la primera, éstos aprobarán por Mayoría Simple el reglamento que les va a regir en su organización, mismo en el que se pormenorizarán las facultades y obligaciones del Comité de Administración.
 
-#### Capítulo IV · DEL COMITÉ CONSULTIVO Y DE VIGILANCIA
+#### CAPÍTULO IV · DEL COMITÉ CONSULTIVO Y DE VIGILANCIA
 
 ###### Artículo 42.
 
@@ -578,37 +584,39 @@ El Comité Consultivo y de Vigilancia se constituirá por un Presidente, un Secr
 
 El Comité Consultivo y de Vigilancia tendrá las siguientes funciones y obligaciones:
 
-I. Cerciorarse de que el Administrador cumpla con los acuerdos de la Asamblea General de Condóminos respectiva;
+I.- Cerciorarse de que el Administrador cumpla con los acuerdos de la Asamblea General de Condóminos respectiva;
 
-II. Revisar periódicamente todos los documentos, comprobantes, contabilidad, libros de actas, estados de cuenta y en general toda la documentación e información relacionada con el Condominio, para lo cual el Administrador deberá permitirle el acceso a dicha información y documentación;
+II.- Revisar periódicamente todos los documentos, comprobantes, contabilidad, libros de actas, estados de cuenta y en general toda la documentación e información relacionada con el Condominio, para lo cual el Administrador deberá permitirle el acceso a dicha información y documentación;
 
-II (SIC).- Supervisar que el Administrador lleve a cabo el cumplimiento de sus funciones;
+III.- Supervisar que el Administrador lleve a cabo el cumplimiento de sus funciones;
 
-III. Vigilar la contratación y terminación de servicios profesionales convenidos por el Administrador, cuando así lo hubiese acordado la Asamblea General;
+IV.- Vigilar la contratación y terminación de servicios profesionales convenidos por el Administrador, cuando así lo hubiese acordado la Asamblea General;
 
-V (SIC).- En su caso, dar su conformidad para la realización de las obras a que se refiere la fracción I del artículo 26 de esta Ley;
+V.- En su caso, dar su conformidad para la realización de las obras a que se refiere la fracción I del artículo 26 de esta Ley;
 
-VI. Verificar y aprobar los estados de cuenta que debe rendir el Administrador ante la Asamblea General;
+VI.- Verificar y aprobar los estados de cuenta que debe rendir el Administrador ante la Asamblea General;
 
-VII. Constatar y supervisar la inversión del fondo de reserva;
+VII.- Constatar y supervisar la inversión del fondo de reserva;
 
-VIII. Dar cuenta a la Asamblea General de sus observaciones sobre la Administración del Condominio;
+VIII.- Dar cuenta a la Asamblea General de sus observaciones sobre la Administración del Condominio;
 
-IX. Coadyuvar con el Administrador en observaciones a los Condóminos sobre el cumplimiento de sus obligaciones;
+IX.- Coadyuvar con el Administrador en observaciones a los Condóminos sobre el cumplimiento de sus obligaciones;
 
-X. Convocar a Asamblea General de Condóminos, cuando éstos lo hayan requerido al Administrador y él no lo haga dentro de los diez días siguientes a la petición;
+X.- Convocar a Asamblea General de Condóminos, cuando éstos lo hayan requerido al Administrador y él no lo haga dentro de los diez días siguientes a la petición;
 
 Asimismo, cuando a su juicio sea necesario informar a la Asamblea General de irregularidades en que haya incurrido el Administrador, con notificación a éste para que comparezca a la Asamblea General relativa;
 
-XI. Solicitar la presencia de un representante de la autoridad municipal correspondiente o de un Notario Público en los casos previstos en esta Ley, su Reglamento Interno o en los que considere necesario;
+XI.- Solicitar la presencia de un representante de la autoridad municipal correspondiente o de un Notario Público en los casos previstos en esta Ley, su Reglamento Interno o en los que considere necesario;
 
-XII. El Presidente del Comité Consultivo y de Vigilancia, de manera mancomunada con el Administrador, podrá aperturar cuentas de cheques, librar cheques y cuando así lo acuerde la Asamblea General, designar firmas autorizadas para el manejo de las cuentas del régimen en condominio; y
+XII.- El Presidente del Comité Consultivo y de Vigilancia, de manera mancomunada con el Administrador, podrá aperturar cuentas de cheques, librar cheques y cuando así lo acuerde la Asamblea General, designar firmas autorizadas para el manejo de las cuentas del régimen en condominio; y
 
-XIII. Las demás que se deriven de esta Ley, de la aplicación que otras impongan deberes a su cargo, así como de la Escritura Constitutiva y el Reglamento Interno.
+XIII.- Las demás que se deriven de esta Ley, de la aplicación que otras impongan deberes a su cargo, así como de la Escritura Constitutiva y el Reglamento Interno.
 
-### Título CUARTO · DE LOS DERECHOS Y OBLIGACIONES DEL CONDOMINIO
+### TÍTULO CUARTO · DE LOS DERECHOS Y OBLIGACIONES
 
-#### Capítulo I · DEL REGLAMENTO INTERNO
+DEL CONDOMINIO
+
+#### CAPÍTULO I · DEL REGLAMENTO INTERNO
 
 ###### Artículo 44.
 
@@ -618,63 +626,65 @@ La elaboración del Reglamento Interno se hará por quienes otorguen la Escritur
 
 El Reglamento Interno deberá agregarse en copia certificada al apéndice de la Escritura Constitutiva y entregarse a cada uno de los Condóminos que adquieren, debiendo contener, por lo menos, lo siguiente:
 
-I. Los derechos y obligaciones de los Condóminos referidos a las Áreas y Bienes de Uso Común, así como las limitaciones a que queda sujeto el ejercicio del derecho de usar tales bienes y servicios;
+I.- Los derechos y obligaciones de los Condóminos referidos a las Áreas y Bienes de Uso Común, así como las limitaciones a que queda sujeto el ejercicio del derecho de usar tales bienes y servicios;
 
-II. Las bases para determinar las contribuciones que por cuotas deben ser aportadas por los Condóminos y Poseedores y que servirán para conformar el fondo de mantenimiento, administración y el fondo de reserva;
+II.- Las bases para determinar las contribuciones que por cuotas deben ser aportadas por los Condóminos y Poseedores y que servirán para conformar el fondo de mantenimiento, administración y el fondo de reserva;
 
-III. Las medidas convenientes para la mejor administración, mantenimiento y operación del Condominio, así como las necesarias para integrar Comités de Protección Civil y Seguridad Pública;
+III.- Las medidas convenientes para la mejor administración, mantenimiento y operación del Condominio, así como las necesarias para integrar Comités de Protección Civil y Seguridad Pública;
 
-IV. Las disposiciones necesarias que propicien la integración, organización y desarrollo de la comunidad;
+IV.- Las disposiciones necesarias que propicien la integración, organización y desarrollo de la comunidad;
 
-V. Forma de convocar a Asamblea General y persona que la presidirá;
+V.- Forma de convocar a Asamblea General y persona que la presidirá;
 
-VI. Forma de designación y obligaciones del Administrador y de los Comités de Administración y de Vigilancia;
+VI.- Forma de designación y obligaciones del Administrador y de los Comités de Administración y de Vigilancia;
 
-VII. Requisitos que deben reunir el Administrador, los miembros del Comité de Administración y los de Vigilancia, así como sus facultades;
+VII.- Requisitos que deben reunir el Administrador, los miembros del Comité de Administración y los de Vigilancia, así como sus facultades;
 
-VIII. Bases de remuneración, en su caso, del Administrador, así como lo relativo a la fianza que debe otorgar éste, en su caso;
+VIII.- Bases de remuneración, en su caso, del Administrador, así como lo relativo a la fianza que debe otorgar éste, en su caso;
 
-IX. Causas para la remoción del Administrador, de los miembros del Comité de Administración y los de Vigilancia;
+IX.- Causas para la remoción del Administrador, de los miembros del Comité de Administración y los de Vigilancia;
 
-X. Las bases para la modificación de la Escritura Constitutiva y del Reglamento Interno;
+X.- Las bases para la modificación de la Escritura Constitutiva y del Reglamento Interno;
 
-XI. El establecimiento de medidas provisionales en los casos de ausencia temporal del Administrador;
+XI.- El establecimiento de medidas provisionales en los casos de ausencia temporal del Administrador;
 
-XII. La determinación de criterios para el uso de las Áreas y Bienes de Uso Común, especialmente para aquéllas que deban destinarse exclusivamente a personas con discapacidad, ya sean Condóminos o cualquier ocupante;
+XII.- La determinación de criterios para el uso de las Áreas y Bienes de Uso Común, especialmente para aquéllas que deban destinarse exclusivamente a personas con discapacidad, ya sean Condóminos o cualquier ocupante;
 
 *REFORMADA, P.O. 11 DE OCTUBRE DE 2023*
 
-XIII. Determinar, en su caso, las medidas y limitaciones para poseer animales tanto en las Unidades de Propiedad Privada como en las Áreas y Bienes de Uso Común.
+XIII.- Determinar, en su caso, las medidas y limitaciones para poseer animales tanto en las Unidades de Propiedad Privada como en las Áreas y Bienes de Uso Común.
 
 En las Unidades de Propiedad Privada no se podrá prohibir la tenencia o posesión de animales de compañía que por sus características físicas no representan un riesgo a la salud ni la integridad de las personas; y se ajuste a lo establecido en la Ley de Protección y Bienestar Animal para la Sustentabilidad del Estado de Nuevo León.
 
-XIV. La determinación de criterios para asuntos que requieran para su aprobación un porcentaje mayor de respaldo en caso de votación;
+XIV.- La determinación de criterios para asuntos que requieran para su aprobación un porcentaje mayor de respaldo en caso de votación;
 
-XV. Las bases para la integración del programa interno de Protección Civil;
+XV.- Las bases para la integración del programa interno de Protección Civil;
 
-XVI. Las previsiones conducentes para otorgar a terceros las Áreas y Bienes de Uso Común que sean objeto de arrendamiento o que se destinen al comercio, estableciendo la temporalidad y las garantías respectivas para su cumplimiento;
+XVI.- Las previsiones conducentes para otorgar a terceros las Áreas y Bienes de Uso Común que sean objeto de arrendamiento o que se destinen al comercio, estableciendo la temporalidad y las garantías respectivas para su cumplimiento;
 
-XVII. Las sanciones por incumpliendo a las obligaciones consignadas en esta Ley o el Reglamento Interno; y
+XVII.- Las sanciones por incumpliendo a las obligaciones consignadas en esta Ley o el Reglamento Interno; y
 
-XVIII. Las materias que le reserven la Escritura Constitutiva y la presente Ley.
+XVIII.- Las materias que le reserven la Escritura Constitutiva y la presente Ley.
 
 El Reglamento Interno podrá establecer la obligación a cargo de cada uno de los Condóminos de contratar un seguro con compañía legalmente autorizada para ello y a su elección, contra fenómenos hidrometereológicos, terremotos, inundaciones, explosiones o incendios y con cobertura contra daños a terceros.
 
 El Reglamento Interno y sus modificaciones deberán formar parte de la Escritura Constitutiva o estar agregada a su legajo e inscribirse en el Instituto Registral y Catastral del Estado.
 
-#### Capítulo II · DE LAS CUOTAS PREVISTAS PARA GASTOS Y OBLIGACIONES COMUNES
+#### CAPITULO II · DE LAS CUOTAS PREVISTAS PARA GASTOS
+
+Y OBLIGACIONES COMUNES
 
 ###### Artículo 46.
 
 La contribución de los Condóminos a la constitución del fondo de mantenimiento y administración y el fondo de reserva, deberá efectuarse de la siguiente manera:
 
-I. Las cuotas ordinarias o extraordinarias para el mantenimiento o cualquier otro fin a que se refiere el presente capítulo no son sujetas a compensación, excepciones personales, ni a otro supuesto que pueda excusar su pago;
+I.- Las cuotas ordinarias o extraordinarias para el mantenimiento o cualquier otro fin a que se refiere el presente capítulo no son sujetas a compensación, excepciones personales, ni a otro supuesto que pueda excusar su pago;
 
-II. Dicho pago podrá dividirse en mensualidades, que habrán de cubrirse por adelantado, o como lo decida la Asamblea General. El monto de estos fondos se integrará en proporción al Proindiviso que corresponda a cada Condómino, en relación a lo establecido conforme a la fracción VI del artículo 8 de esta Ley. Las primeras aportaciones para la constitución de ambos fondos, serán determinadas en el Reglamento Interno;
+II.- Dicho pago podrá dividirse en mensualidades, que habrán de cubrirse por adelantado, o como lo decida la Asamblea General. El monto de estos fondos se integrará en proporción al Proindiviso que corresponda a cada Condómino, en relación a lo establecido conforme a la fracción VI del artículo 8 de esta Ley. Las primeras aportaciones para la constitución de ambos fondos, serán determinadas en el Reglamento Interno;
 
-III. Ambos fondos, mientras no se ejerzan, podrán invertirse en valores de inversión a la vista, conservando la liquidez necesaria para solventar obligaciones de corto plazo; y
+III.- Ambos fondos, mientras no se ejerzan, podrán invertirse en valores de inversión a la vista, conservando la liquidez necesaria para solventar obligaciones de corto plazo; y
 
-IV. La Asamblea General, en el caso de los Bienes de Uso Común, que sean objeto de arrendamiento o se destinen al comercio, dictará las previsiones conducentes para su contratación a terceros, estableciendo la temporalidad y las garantías respectivas para su cumplimiento.
+IV.- La Asamblea General, en el caso de los Bienes de Uso Común, que sean objeto de arrendamiento o se destinen al comercio, dictará las previsiones conducentes para su contratación a terceros, estableciendo la temporalidad y las garantías respectivas para su cumplimiento.
 
 En el caso de las fracciones III y IV, la Asamblea General, determinará anualmente el porcentaje de los frutos o utilidades obtenidas que deberán aplicarse a cada uno de los fondos del Condominio.
 
@@ -706,23 +716,23 @@ Cuando se celebre un contrato de compraventa en relación a una Unidad de Propie
 
 Los Condóminos pagarán las contribuciones municipales, estatales y federales que les correspondan, tanto por lo que hace a su Unidad de Propiedad Privativa, como a la parte alícuota sobre las Áreas y Bienes de Uso Común.
 
-#### Capítulo III · DE LOS GRAVÁMENES AL CONDOMINIO
+#### CAPÍTULO III · DE LOS GRAVÁMENES AL CONDOMINIO
 
 ###### Artículo 52.
 
 Los gravámenes del Condominio son divisibles entre las diferentes Unidades de Propiedad Privativa que lo conforman.
 
-Cada uno de los Condóminos responderá sólo por el gravamen que corresponda a su Unidad de Propiedad Privativa y proporcionalmente de acuerdo a su Proindiviso respecto de los (sic) Áreas y Bienes de Uso Común. Toda cláusula que establezca mancomunidad o solidaridad de los propietarios de los bienes comunes, para responder de un gravamen, se tendrá por no puesta.
+Cada uno de los Condóminos responderá sólo por el gravamen que corresponda a su Unidad de Propiedad Privativa y proporcionalmente de acuerdo a su Proindiviso respecto de los Áreas y Bienes de Uso Común. Toda cláusula que establezca mancomunidad o solidaridad de los propietarios de los bienes comunes, para responder de un gravamen, se tendrá por no puesta.
 
 ###### Artículo 53.
 
-Los créditos que se originen por obligaciones contenidas en las Escrituras Constitutivas y de traslación de dominio, por el Reglamento Interno o por esta Ley y demás disposiciones aplicables, así como el pago de cuotas o cualquier otra obligación en numerario, quedan garantizados preferentemente por la Unidad de Propiedad Privativa respectiva, en la inteligencia de que su prelación queda sujeta a lo dispuesto de (sic) esta Ley y que, en todo caso, sólo tendrá derecho preferente el crédito por pensión alimenticia, aunque la Unidad de Propiedad Privativa se transmita a terceros.
+Los créditos que se originen por obligaciones contenidas en las Escrituras Constitutivas y de traslación de dominio, por el Reglamento Interno o por esta Ley y demás disposiciones aplicables, así como el pago de cuotas o cualquier otra obligación en numerario, quedan garantizados preferentemente por la Unidad de Propiedad Privativa respectiva, en la inteligencia de que su prelación queda sujeta a lo dispuesto de esta Ley y que, en todo caso, sólo tendrá derecho preferente el crédito por pensión alimenticia, aunque la Unidad de Propiedad Privativa se transmita a terceros.
 
 Todo interesado podrá obtener del Administrador una liquidación de los adeudos pendientes, la que sólo surtirá efectos legales si va suscrita por el Presidente del Comité Consultivo y de Vigilancia o quien la sustituya.
 
 Para proceder legalmente se estará a lo dispuesto en el segundo párrafo del artículo 52 de ésta Ley.
 
-### Título QUINTO · DE LA CULTURA CONDOMINAL
+### TÍTULO QUINTO · DE LA CULTURA CONDOMINAL
 
 ###### Artículo 54.
 
@@ -738,7 +748,9 @@ Toda persona que sea Administrador, miembro de la Administración o del Comité 
 
 Las autoridades municipales y estatales promoverán en el Estado de Nuevo León una Cultura Condominal, con base en el espíritu y principios de la presente Ley.
 
-### Título SEXTO · DE LA DESTRUCCIÓN, RUINA Y RECONSTRUCCIÓN DEL CONDOMINIO
+### TÍTULO SEXTO · DE LA DESTRUCCIÓN, RUINA
+
+Y RECONSTRUCCIÓN DEL CONDOMINIO
 
 ###### Artículo 57.
 
@@ -756,7 +768,7 @@ Para efectos del párrafo que antecede, la Asamblea General, podrá acordar la c
 
 De conformidad con las disposiciones de este Título si se optare por la extinción total del Condominio, se deberá asimismo decidir sobre la división de los Bienes de Uso Común o su venta en proporción al Proindiviso que le corresponda a cada Condómino respecto de su Unidad de Propiedad Privativa.
 
-### Título SÉPTIMO · DE LAS CONTROVERSIAS Y PROCEDIMIENTOS
+### TÍTULO SÉPTIMO · DE LAS CONTROVERSIAS Y PROCEDIMIENTOS
 
 ###### Artículo 60.
 
@@ -766,7 +778,7 @@ Los Centros de Métodos Alternos de Solución de Controversias del Poder Judicia
 
 Las acciones que resulten en responsabilidad civil o penal, que no sean transigibles, las resolverá la autoridad competente según corresponda.
 
-### Título OCTAVO · DE LAS SANCIONES
+### TÍTULO OCTAVO · DE LAS SANCIONES
 
 ###### Artículo 62.
 
@@ -774,11 +786,11 @@ Los Condóminos o Poseedores que incumplan con las obligaciones que les son impu
 
 l.- Multas de 20 a 40 cuotas por la inobservancia de lo establecido en las fracciones I, IV, V, VII y VIII del artículo 21 de esta Ley;
 
-II. Multa de 15 a 100 cuotas por incumplir con las obligaciones señaladas en las fracciones II, III, VI y IX del artículo 21 de esta Ley;
+II.- Multa de 15 a 100 cuotas por incumplir con las obligaciones señaladas en las fracciones II, III, VI y IX del artículo 21 de esta Ley;
 
-III. Multa de 50 a 100 cuotas y cubrir el costo que se genere por la reparación o restablecimiento de los bienes, servicios o Áreas y Bienes de Uso Común que se hubiesen dañado por un mal uso o negligencia; y
+III.- Multa de 50 a 100 cuotas y cubrir el costo que se genere por la reparación o restablecimiento de los bienes, servicios o Áreas y Bienes de Uso Común que se hubiesen dañado por un mal uso o negligencia; y
 
-IV. Multa de 10 a 150 cuotas, el pago de intereses moratorios en los términos que establezca el Reglamento Interno o en su caso la Asamblea General y la restricción del derecho de voto en las Asambleas, por no cumplir en el plazo establecido con las cuotas fijadas por la Asamblea relativa a los fondos de mantenimiento y administración y de reserva.
+IV.- Multa de 10 a 150 cuotas, el pago de intereses moratorios en los términos que establezca el Reglamento Interno o en su caso la Asamblea General y la restricción del derecho de voto en las Asambleas, por no cumplir en el plazo establecido con las cuotas fijadas por la Asamblea relativa a los fondos de mantenimiento y administración y de reserva.
 
 Las sanciones señaladas en este artículo serán impuestas por el Administrador y revaloradas por la Asamblea General en caso de que el infractor objete su imposición.
 
@@ -798,23 +810,17 @@ Las sanciones se aplicarán independientemente de las que se impongan por la vio
 
 ## TRANSITORIOS
 
-**Transitorio Primero.**
+Primero.- La presente Ley entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-La presente Ley entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
+Segundo.- Se abroga la Ley del Régimen de Propiedad en Condominio para el Estado de Nuevo León, publicada en el Periódico Oficial del Estado mediante Decreto No. 163 de fecha 02 de abril de 1993.
 
-**Transitorio Segundo.**
-
-Se abroga la Ley del Régimen de Propiedad en Condominio para el Estado de Nuevo León, publicada en el Periódico Oficial del Estado mediante Decreto No. 163 de fecha 02 de abril de 1993.
-
-**Transitorio Tercero.**
-
-Los regímenes de propiedad en Condominio constituidos con anterioridad a la vigencia de la presente Ley seguirán rigiéndose por su Escritura Constitutiva y su Reglamento Interno, pero las modificaciones que se den a estos a partir de la vigencia del presente decreto se deberán ajustarse a lo previsto por esta Ley.
+Tercero.- Los regímenes de propiedad en Condominio constituidos con anterioridad a la vigencia de la presente Ley seguirán rigiéndose por su Escritura Constitutiva y su Reglamento Interno, pero las modificaciones que se den a estos a partir de la vigencia del presente decreto se deberán ajustarse a lo previsto por esta Ley.
 
 Por lo tanto envíese al Ejecutivo del Estado para su promulgación y publicación en el Periódico Oficial del Estado.
 
 Dado en el Salón de Sesiones del H. Congreso del Estado Libre y Soberano de Nuevo León, en Monterrey, su Capital a los veintinueve días del mes de marzo de dos mil diecisiete.
 
-PRESIDENTE: DIP. ANDRÉS MAURICIO CANTÚ RAMÍREZ; PRIMER SECRETARIA: DIP. LAURA PAULA LÓPEZ SÁNCHEZ; SEGUNDA SECRETARIA: DIP. LILIANA TIJERINA CANTÚ.- Rúbricas.-
+PRESIDENTE: DIP. ANDRÉS MAURICIO CANTÚ RAMÍREZ; PRIMER SECRETARIA: DIP. LAURA PAULA LÓPEZ SÁNCHEZ; SEGUNDA SECRETARIA: DIP. LILIANA TIJERINA CANTÚ.- RÚBRICAS
 
 Por tanto mando se imprima, publique, circule y se le dé el debido cumplimiento. Dado en el Despacho del Poder Ejecutivo del Estado de Nuevo León, en Monterrey, su Capital, al día 03 de abril de 2017.
 
@@ -822,20 +828,22 @@ EL C. GOBERNADOR CONSTITUCIONAL DEL ESTADO DE NUEVO LEÓN
 
 JAIME HELIODORO RODRÍGUEZ CALDERÓN
 
+RÚBRICA
+
 EL C. SECRETARIO GENERAL DE GOBIERNO
 
 MANUEL FLORENTINO GONZÁLEZ FLORES
+
+RÚBRICA
 
 EL C. SECRETARIO DE DESARROLLO SUSTENTABLE
 
 ROBERTO RUSSILDI MONTELLANO
 
-*[N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.]*
+RÚBRICA
 
-P.O. 11 DE OCTUBRE DE 2023.
+N. DE. A CONTINUACIÓN, SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS QUE REFORMAN EL PRESENTE ORDENAMIENTO LEGAL.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO NÚM. 368. SE TIENEN POR RECIBIDAS EN TIEMPO Y FORMA LAS OBSERVACIONES AL DECRETO NÚMERO 368, POR EL QUE SE REFORMA LA FRACCIÓN XIII DEL ARTÍCULO 45 DE LA LEY DE PROPIEDAD EN CONDOMINIO DE INMUEBLES PARA EL ESTADO DE NUEVO LEÓN”.]*
+P.O. 11 DE OCTUBRE DE 2023. DEC. 368. Art. 45.
 
-**Transitorio ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente al de su publicación.
+ÚNICO.- El presente Decreto entrará en vigor al día siguiente al de su publicación.

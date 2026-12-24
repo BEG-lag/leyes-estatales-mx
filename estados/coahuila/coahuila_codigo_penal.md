@@ -7,11 +7,11 @@ jurisdiction: Coahuila
 published: '2017-10-27'
 last_reform: '2026-11-06'
 articles: 490
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=124261&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-11-30'
+source: https://congresocoahuila.gob.mx/transparencia/03/Leyes_Coahuila/coa08_Nuevo_Codigo.docx
+publisher: H. Congreso del Estado de Coahuila de Zaragoza
+captured: '2026-12-23'
 audit: atrasado
-audit_date: '2026-12-22'
+audit_date: '2026-12-23'
 pending_reforms:
 - published: '2026-12-04'
   gazette: Periódico Oficial del Estado de Coahuila
@@ -53,7 +53,7 @@ pending_reforms:
 
 ## Libro Primero · Disposiciones generales
 
-### Título · Preliminar
+### Título Preliminar · Principios, derechos y garantías penales
 
 ###### Artículo 1.
 
@@ -183,19 +183,13 @@ Dentro del marco punible señalado por la ley para el delito de que se trata, el
 
 (Prisión preventiva oficiosa, y factores de riesgo que indican imponer prisión preventiva)
 
-*NOTA: EL 9 DE JULIO DE 2019, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL APARTADO VII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 143/2017, DECLARÓ LA INVALIDEZ, EN VÍA DE CONSECUENCIA, DE ESTE ARTÍCULO, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 26 DE NOVIEMBRE DE 2017, FECHA EN QUE ENTRÓ EN VIGOR DICHO PRECEPTO, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
-
 A. (Prisión preventiva oficiosa)
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 5 DE JULIO DE 2019*
+*REFORMADO, P.O. 05 DE JULIO DE 2019*
 
 La prisión preventiva se ordenará oficiosamente en los supuestos del artículo 19 de la Constitución Política de los Estados Unidos Mexicanos, y conforme a lo previsto en el artículo 167 del Código Nacional de Procedimientos Penales.
 
-*NOTA: EL 9 DE JULIO DE 2019, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL APARTADO VII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 143/2017, DECLARÓ LA INVALIDEZ, EN VÍA DE CONSECUENCIA, DE LA FRACCIÓN I, DEL APARTADO A DE ESTE ARTÍCULO, INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 13 DE ABRIL DE 2019, FECHA EN QUE ENTRÓ EN VIGOR DICHO PRECEPTO, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
-
-*REFORMADA, P.O. 12 DE ABRIL DE 2019*
-
-I. HOMICIDIO DOLOSO, SIMPLE O CALIFICADO, INCLUSIVE EL COMETIDO EN RIÑA CON CARÁCTER DE PROVOCADOR, O BAJO EMOCIÓN VIOLENTA. ASÍ COMO LOS DELITOS DE FEMINICIDIO, PARRICIDIO, MATRICIDIO, FILICIDIO, FRATRICIDIO Y OTROS HOMICIDIOS POR RAZÓN DEL PARENTESCO O RELACIÓN. IGUALMENTE, CUANDO SE TRATE DE HOMICIDIO COMETIDO CON ACUERDO E INDETERMINACIÓN DEL AUTOR, DE HOMICIDIO EN CODOMINIO, O DE HOMICIDIO POR CORRESPONSABILIDAD EN DELITO EMERGENTE, SEAN O NO CALIFICADOS.
+I. Homicidio doloso, simple o calificado, inclusive el cometido en riña con carácter de provocador, o bajo emoción violenta. Así como los eventos de feminicidio, parricidio, matricidio, filicidio, uxoricidio, fratricidio y otros homicidios por razón del parentesco o relación. Igualmente, cuando se trate de homicidio cometido con acuerdo e indeterminación del autor, de homicidio en codominio, o de homicidio por corresponsabilidad en delito emergente, sean o no calificados.
 
 II. Violación, violación equiparada y violación impropia por instrumento o elemento distinto al natural, cometidas con o sin modalidades agravantes, previstas en las fracciones I y III del artículo 224 y los artículos 225 y 228 de este código; con inclusión de cualquiera de dichas conductas cometidas contra personas menores de quince años previstas en las fracciones I y II del artículo 229 y los artículos 230 y 231 de este código.
 
@@ -220,6 +214,12 @@ I. Que el imputado se encuentre sujeto a investigación por otro delito que amer
 II. Cuando el delito se encuentre excluido del beneficio de condena condicional.
 
 III. La reiteración en diversas ocasiones de actos dolosos de violencia o intimidación en contra de la víctima, o cuando el delito se haya cometido en situaciones de violencia familiar ocasionando lesiones.
+
+El artículo 13, del Código Penal, expedido mediante Decreto Número 990, publicado en el Periódico Oficial de dicha entidad el veintisiete de octubre de dos mil diecisiete, fue declarado inválido por sentencia de la SCJN, en el expediente relativo a la Acción de Inconstitucionalidad No. 143/2017, con efectos a partir de la notificación de sus puntos resolutivos al Congreso del Estado de Coahuila de Zaragoza, la cual se realizó el 09 de julio de 2019.
+
+*NOTA: EL 9 DE JULIO DE 2019, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL APARTADO VII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 143/2017, DECLARÓ LA INVALIDEZ, EN VÍA DE CONSECUENCIA, DE ESTE ARTÍCULO, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 26 DE NOVIEMBRE DE 2017, FECHA EN QUE ENTRÓ EN VIGOR DICHO PRECEPTO, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
+
+*NOTA: EL 9 DE JULIO DE 2019, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL APARTADO VII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 143/2017, DECLARÓ LA INVALIDEZ, EN VÍA DE CONSECUENCIA, DE LA FRACCIÓN I, DEL APARTADO A DE ESTE ARTÍCULO, INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 13 DE ABRIL DE 2019, FECHA EN QUE ENTRÓ EN VIGOR DICHO PRECEPTO, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
 
 ###### Artículo 14.
 
@@ -653,6 +653,8 @@ Si se trata de una persona partícipe, a falta de prueba directa, el dolo de aqu
 
 ##### Sección Cuarta · Culpa
 
+## Primera Parte · Conductas culposas
+
 ###### Artículo 40.
 
 (Bases para determinar una conducta culposa)
@@ -683,7 +685,7 @@ Asimismo, el agente que haya aceptado la custodia profesional de una persona enf
 
 IV. (Imputación del resultado)
 
-Para resolver sobre la imputación o no del resultado a la conducta culposa del agente se estará a lo previsto en la fracción I, y en los párrafos tercero y cuarto de la fracción II, ambas de este artículo, o en el párrafo siguiente de esta fracción, así como a lo previsto en los artículos 41 y 42, el apartados (sic) C y la fracción V del apartado D del artículo 48 y el artículo 49, todos de este código, que en el caso concreto sean aplicables.
+Para resolver sobre la imputación o no del resultado a la conducta culposa del agente se estará a lo previsto en la fracción I, y en los párrafos tercero y cuarto de la fracción II, ambas de este artículo, o en el párrafo siguiente de esta fracción, así como a lo previsto en los artículos 41 y 42, el apartados C y la fracción V del apartado D del artículo 48 y el artículo 49, todos de este código, que en el caso concreto sean aplicables.
 
 El resultado se imputará a la violación del deber de cuidado, cuando aquél no se habría producido o se habría evitado, si el agente se hubiera ajustado a los límites de riesgo permitidos; o bien, el resultado no se habría producido o se habría evitado, de haber tomado el agente las providencias que en el caso eran necesarias y posibles para resguardar el bien bajo su custodia.
 
@@ -719,9 +721,7 @@ IV. (Pautas de posiciones de garante en delitos culposos)
 
 Las posiciones de garante referidas en este artículo, en la fracción II del artículo 42 y en el párrafo segundo de la fracción III del artículo 45, se complementarán con lo previsto en la fracción I del apartado D del artículo 48, todos de este código, según la medida requerida para la clase de actividad y/o situación peligrosa de que se trate.
 
-Segunda Parte
-
-Culpa de terceros
+## Segunda Parte · Culpa de terceros
 
 ###### Artículo 42.
 
@@ -737,9 +737,7 @@ II. (Mediación culposa)
 
 Cuando siendo administradora o gerente de una empresa que preste un servicio al público, o en la que se fabriquen o elaboren productos destinados al público, o bien, respecto de quien esté a su cargo la inspección de fuentes de peligro, sepa que en las instalaciones o maquinaria de aquélla, o en algún medio físico en el que se presta el servicio, o en el producto mismo, existe el peligro de que se produzca la muerte de una o más personas o daños a su salud, o daños respecto a bienes materiales ajenos, si cualquiera de estos resultados acontece sin que haya provisto lo necesario para suprimir el peligro o minimizarlo a límites de riesgo permitidos, con inclusión de cuando el resultado sea ocasionado por una o más personas o la propia víctima, por no estar en condiciones de saber del peligro, o porque crean que se proveyó lo necesario.
 
-Tercera parte
-
-Número cerrado y punibilidad para los delitos culposos
+## Tercera parte · Número cerrado y punibilidad para los delitos culposos
 
 ###### Artículo 43.
 
@@ -783,9 +781,7 @@ VI. (Penalidad alternativa para los delitos culposos de lesiones y daños)
 
 Los delitos culposos de lesiones levísimas, leves y leves extendidas, y de daños, se sancionarán desde una tercera parte del mínimo, hasta una tercera parte del máximo de las penas que legalmente correspondan al tipo penal doloso; o en la misma proporción que las penas de prisión y multa que correspondan, se sancionarán con libertad supervisada y multa, así como con suspensión desde tres meses, hasta una tercera parte del máximo de la pena de prisión que legalmente corresponda al delito doloso, para realizar la actividad en virtud de la cual se cometió el delito culposo, si respecto de aquélla se requiere título profesional, o bien autorización, licencia, concesión o permiso emitidos por autoridad competente.
 
-Cuarta Parte
-
-Modalidades agravantes de ciertos tipos penales culposos
+## Cuarta Parte · Modalidades agravantes de ciertos tipos penales culposos
 
 ###### Artículo 45.
 
@@ -815,9 +811,7 @@ V. (Agravación por el número de personas fallecidas o lesionadas, o por la gra
 
 Cuando por una conducta culposa se cause a dos o más personas la privación de su vida, o cualquiera de la lesiones previstas en las fracciones V, VI, VII y VIII del artículo 200 de este Código, se impondrá de una mitad del mínimo a dos terceras partes del máximo de la pena de prisión correspondiente al delito doloso de homicidio o de la lesión más grave de que se trate; adicionalmente, se impondrá suspensión de los derechos en cuyo ejercicio se hubiese cometido el delito, en la medida señalada en el párrafo primero de este artículo. En estos casos no cabrá aplicar las pautas del concurso ideal de delitos.
 
-Quinta Parte
-
-Persecución de los delitos culposos
+## Quinta Parte · Persecución de los delitos culposos
 
 ###### Artículo 46.
 
@@ -825,7 +819,7 @@ Persecución de los delitos culposos
 
 Los delitos culposos sólo se perseguirán si existe querella de la víctima o persona ofendida, o de sus representantes legítimos o apoderados para dichos efectos.
 
-*REFORMADO, P.O. 3 DE JUNIO DE 2025*
+*REFORMADO, P.O. 03 DE JUNIO DE 2025*
 
 Se exceptúan de la regla del párrafo anterior a los delitos culposos de incendio forestal, incendio en zona urbana y de homicidio, con inclusión de cuando éste último se cometa bajo error vencible de tipo, mismos que se perseguirán de oficio.
 
@@ -1127,9 +1121,9 @@ Cuando se produce una lesión al ejercer un deporte que el Estado permite, obser
 
 ###### Artículo 57.
 
-(Defensa legítima privilegiada)
+*REFORMADO, PRIMER PÁRRAFO, P.O. 24 DE ENERO DE 2020*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE ENERO DE 2020*
+(Defensa legítima privilegiada)
 
 Se considerará que obra en defensa legítima privilegiada, quien cause cualquier daño, lesión o prive de la vida a un extraño, siempre y cuando éste sin motivo lícito realice una conducta, o emplee un medio físico o porte un arma, que involucren un peligro para la vida o la integridad corporal para quien causa el daño o para otra u otras personas del lugar donde el extraño penetra o intente penetrar, sin causa lícita, y en el lugar habite de forma temporal o permanente el que se defiende, su familia o cualquier otra persona respecto de la que el agente tenga la obligación de defender, a sus dependencias, o al sitio donde se encuentren bienes propios, o ajenos respecto de los que tenga la obligación de resguardar.
 
@@ -1255,7 +1249,7 @@ Al individualizar la pena en un delito cometido con ignorancia o error vencibles
 
 ### Título Tercero · Formas de aparición del delito
 
-#### Capítulo Primero · Delitos instantáneos, permanentes, continuados y plurisubsistentes
+#### Capitulo Primero · Delitos instantáneos, permanentes, continuados y plurisubsistentes
 
 ###### Artículo 64.
 
@@ -1939,9 +1933,9 @@ Las circunstancias no imputables a la persona sentenciada, con inclusión de la 
 
 *REFORMADA, P.O. 27 DE NOVIEMBRE DE 2020*
 
-VII. (Pertenencia étnica, indígena o afromexicana de la persona sentenciada)
+VII. (Pertenencia étnica o indígena o afromexicana de la persona sentenciada)
 
-Cuando la persona sentenciada pertenezca a un grupo étnico, pueblo indígena o comunidad afromexicana, también se tomarán en cuenta, sus usos y costumbres, según hayan influido en su conducta culposa.
+Cuando la persona sentenciada pertenezca a un grupo étnico o pueblo indígena o comunidad afromexicana, también se tomarán en cuenta, sus usos y costumbres, según hayan influido en su conducta culposa.
 
 ###### Artículo 95.
 
@@ -2327,7 +2321,7 @@ Cuando el sentenciado incumpla sin motivo justificado por más de una ocasión c
 
 II. (Reincidencia)
 
-Cuando aparezca que el sentenciado, al concedérsele la condena condicional, se encontraba en el supuesto de reincidencia previsto en el artículo 79 este (sic) código.
+Cuando aparezca que el sentenciado, al concedérsele la condena condicional, se encontraba en el supuesto de reincidencia previsto en el artículo 79 este código.
 
 III. (Comisión de delito doloso durante la condena condicional)
 
@@ -2337,7 +2331,7 @@ Mientras se procese a la persona sentenciada por el o los nuevos delitos, se sus
 
 IV. (Incumplimiento de la reparación del daño)
 
-Cuando la persona sentenciada no pague la reparación de (sic) daño en el plazo o plazos que se le hayan fijado.
+Cuando la persona sentenciada no pague la reparación de daño en el plazo o plazos que se le hayan fijado.
 
 Para la revocación de la condena condicional, se tramitará incidente ante el juez de ejecución penal. La inasistencia de la persona sentenciada no justificada por causa de licitud o fuerza mayor, no impedirá el desarrollo de las audiencias, ni que se resuelva la revocación. Si en la condena condicional que se revoca se fijó multa sustitutiva, su importe pagado no se reintegrará.
 
@@ -2405,7 +2399,7 @@ Cuando la persona sentenciada sea puesta en libertad, el juez decretará la reha
 
 En los casos de libertad supervisada, la suspensión de derechos no políticos durará mientras se aplique la misma, y concluirá hasta que el juez de ejecución determine su extinción o que la suspensión ya resulta innecesaria.
 
-En los supuestos de la fracción II de este artículo, si la suspensión o la privación de derechos se imponen con pena de prisión, comenzarán al extinguirse ésta, y su duración será la señalada en la sentencia. Si la suspensión o la privación no van acompañadas de pena de prisión, o respecto a ésta se concede un sustitutivo penal o cualquiera de las formas de libertad anticipada que prevé la Ley Nacional de Ejecución Penal, empezarán a aplicarse desde se (sic) apliquen aquéllas, o en su defecto, a partir de que cause ejecutoria la sentencia que las impuso.
+En los supuestos de la fracción II de este artículo, si la suspensión o la privación de derechos se imponen con pena de prisión, comenzarán al extinguirse ésta, y su duración será la señalada en la sentencia. Si la suspensión o la privación no van acompañadas de pena de prisión, o respecto a ésta se concede un sustitutivo penal o cualquiera de las formas de libertad anticipada que prevé la Ley Nacional de Ejecución Penal, empezarán a aplicarse desde se apliquen aquéllas, o en su defecto, a partir de que cause ejecutoria la sentencia que las impuso.
 
 ###### Artículo 119.
 
@@ -2547,7 +2541,7 @@ Cuando el objeto del delito consistió en suma de dinero o documentos que import
 
 IV. (Lucro cesante)
 
-El pago de los ingresos económicos que se hubieran perdido o dejado de ganar, o bien, el pago del lucro cesante ocasionado por la comisión del delito, para el cual se tomará como base el salario o los ingresos que en el momento de sufrir el delito tenía la víctima y que dejó de percibir con motivo del mismo, y en caso de no contar con la información del monto de los salarios o ingresos de la víctima, pero sí que dejó de percibirlos o que estuvo incapacitado para percibirlos, se tomará como base el importe del valor diario de la unidad de medida y actualización, desde que se cometió el delito hasta el día en que se pronuncie la sentencia o la resolución correspondiente en la audiencia de individualización de penas y reparación del daño.
+El pago de los ingresos económicos que se hubieran perdido o dejado de ganar , o bien, el pago del lucro cesante ocasionado por la comisión del delito, para el cual se tomará como base el salario o los ingresos que en el momento de sufrir el delito tenía la víctima y que dejó de percibir con motivo del mismo, y en caso de no contar con la información del monto de los salarios o ingresos de la víctima, pero sí que dejó de percibirlos o que estuvo incapacitado para percibirlos, se tomará como base el importe del valor diario de la unidad de medida y actualización, desde que se cometió el delito hasta el día en que se pronuncie la sentencia o la resolución correspondiente en la audiencia de individualización de penas y reparación del daño.
 
 V. (Gastos emergentes)
 
@@ -2593,7 +2587,7 @@ La indemnización por daño moral se ajustará a las reglas siguientes:
 
 I. (Independencia del daño moral)
 
-El responsable tendrá obligación de indemnizar por el daño moral, con independencia de que se cause o no daño un (sic) material. La indemnización por daño moral equivaldrá a su reparación.
+El responsable tendrá obligación de indemnizar por el daño moral, con independencia de que se cause o no daño un material. La indemnización por daño moral equivaldrá a su reparación.
 
 II. (Prueba del daño moral)
 
@@ -2639,7 +2633,7 @@ Cuando la víctima muera, tendrán derecho a la reparación del daño, en orden 
 
 III. (Reparación del daño exigible a terceros obligados)
 
-Cuando dicha reparación se exija a terceros obligados, tendrá el carácter de responsabilidad civil, exigible por esa vía. Sin embargo, ello no impedirá para que si en el proceso penal se condena a la persona imputada a la reparación del daño, los terceros obligados también sean condenados, siempre y cuando el ministerio público, o la víctima u ofendido hayan pedido la reparación contra alguno de aquéllos, precisando los conceptos de (sic) misma, a más tardar dentro de los siguientes cinco días de que se haya dictado auto de vinculación a proceso, y para tal efecto soliciten audiencia, con cita al tercero obligado, para que tenga oportunidad de preparar su defensa, y en la audiencia del juicio o en la de individualización de penas y de reparación, pueda probar y alegar en contra, tanto respecto a su calidad, como en cuanto al daño o su monto.
+Cuando dicha reparación se exija a terceros obligados, tendrá el carácter de responsabilidad civil, exigible por esa vía. Sin embargo, ello no impedirá para que si en el proceso penal se condena a la persona imputada a la reparación del daño, los terceros obligados también sean condenados, siempre y cuando el ministerio público, o la víctima u ofendido hayan pedido la reparación contra alguno de aquéllos, precisando los conceptos de misma, a más tardar dentro de los siguientes cinco días de que se haya dictado auto de vinculación a proceso, y para tal efecto soliciten audiencia, con cita al tercero obligado, para que tenga oportunidad de preparar su defensa, y en la audiencia del juicio o en la de individualización de penas y de reparación, pueda probar y alegar en contra, tanto respecto a su calidad, como en cuanto al daño o su monto.
 
 IV. (Obligación civil de reparar el daño para el inimputable que lo cause)
 
@@ -2779,7 +2773,7 @@ Los bienes que no sean ni puedan ser decomisados, y se hallen a disposición del
 
 (Medidas de deshabituación o desintoxicación)
 
-Cuando a la persona se le sentencie por un delito que cometió por hábito o dependencia al abuso de bebidas alcohólicas, de estupefacientes, psicotrópicos, o sustancias que produzcan efectos similares, e independientemente si se le concede o no la condena condicional, el juez o tribunal lo invitará (sic) un tratamiento de deshabituación o desintoxicación, el cual no podrá exceder del término de la pena impuesta por el delito cometido. El juez o tribunal informará de todo lo anterior a las autoridades de salud, para que le brinden el tratamiento y la asistencia necesaria.
+Cuando a la persona se le sentencie por un delito que cometió por hábito o dependencia al abuso de bebidas alcohólicas, de estupefacientes, psicotrópicos, o sustancias que produzcan efectos similares, e independientemente si se le concede o no la condena condicional, el juez o tribunal lo invitará un tratamiento de deshabituación o desintoxicación, el cual no podrá exceder del término de la pena impuesta por el delito cometido. El juez o tribunal informará de todo lo anterior a las autoridades de salud, para que le brinden el tratamiento y la asistencia necesaria.
 
 Asimismo, el Estado organizará el Sistema de Justicia Terapéutica en los términos previstos en la Ley Nacional de Ejecución Penal.
 
@@ -2837,7 +2831,7 @@ II. (Suspensión)
 
 La suspensión consistirá en la cesación de toda o parte de la actividad de la persona moral durante el tiempo que determine el juez en la sentencia, la cual no podrá ser menor de tres meses ni exceder de tres años.
 
-La suspensión será comunicada por el juez de ejecución al titular del Registro Público de la Propiedad y del Comercio para la anotación que corresponda, y será publicada en (sic) Periódico Oficial del Estado.
+La suspensión será comunicada por el juez de ejecución al titular del Registro Público de la Propiedad y del Comercio para la anotación que corresponda, y será publicada en Periódico Oficial del Estado.
 
 Durante la suspensión, la persona moral afectada no podrá, válidamente, realizar nuevos trabajos, gestiones o empresas, ni contraer nuevos compromisos, ni adquirir nuevos derechos, conforme a los fines para los que fue constituida. Sin embargo, mientras dure la suspensión deberá cumplir todos los compromisos y obligaciones correspondientes y se podrán hacer efectivos los derechos adquiridos anteriormente.
 
@@ -2855,7 +2849,7 @@ La prohibición de realizar determinados negocios jurídicos u operaciones, que 
 
 Los administradores y el comisario de la sociedad serán responsables ante el juez, del cumplimiento de esta prohibición, además, a quien con alguna de aquellas calidades incumpla con dicha prohibición, se le impondrán las penas que establece el párrafo primero del artículo 382 de este código.
 
-V. (Inhabilitación temporal)
+V. (Inhabilitación temporal
 
 La inhabilitación temporal de seis a doce años, consistente en la suspensión de derechos para participar de manera directa o por interpósita persona en procedimientos de contratación del sector público del Estado y sus municipios.
 
@@ -2971,7 +2965,7 @@ II. Que el término medio aritmético de la pena de prisión que tiene señalada
 
 III. Que el imputado no se encuentre dentro de los casos de reiteración delictiva o se haya beneficiado anteriormente con la misma causa de extinción de la acción penal.
 
-A (SIC). Asimismo, procederá la extinción de la acción penal por acto equivalente cuando, tratándose de los delitos mencionados en las fracciones I y II del párrafo anterior, se reúnen las condiciones siguientes:
+A. Asimismo, procederá la extinción de la acción penal por acto equivalente cuando, tratándose de los delitos mencionados en las fracciones I y II del párrafo anterior, se reúnen las condiciones siguientes:
 
 I. Se trate de delitos perseguibles de oficio.
 
@@ -3043,7 +3037,7 @@ En caso de que la sentencia haya causado ejecutoria, el legitimado podrá acudir
 
 Las personas físicas legitimadas para formular querella, o para satisfacer un requisito equivalente a ella, también podrán dar poder a un abogado, con título registrado en el Poder Judicial del Estado y que tenga su residencia en el mismo Estado, para que presente el perdón a nombre de aquéllas. El poder deberá darse ante un notario público del Estado de Coahuila de Zaragoza, mediante escritura pública expedida dentro de protocolo, en la cual el notario se cerciore plenamente de la identidad del legitimado y del abogado a quien da poder, haga constar lo anterior y los documentos con que acreditan sus domicilios, y en la escritura se identifique la investigación o el proceso y la persona imputada o sentenciada a cuyo favor se otorga.
 
-El abogado deberá estar presente ante el notario cuando el legitimado formule el perdón y le dé el poder para presentarlo. Asimismo, conjuntamente el notario y el abogado se entrevistarán en privado con la víctima u ofendido, a quien le preguntarán si otorga el poder sin ninguna clase (sic) coacción.
+El abogado deberá estar presente ante el notario cuando el legitimado formule el perdón y le dé el poder para presentarlo. Asimismo, conjuntamente el notario y el abogado se entrevistarán en privado con la víctima u ofendido, a quien le preguntarán si otorga el poder sin ninguna clase coacción.
 
 El abogado declarará ante el juez o tribunal, bajo protesta de decir verdad, que el poder le fue expedido en los términos de los párrafos precedentes de este artículo, y lo presentará en ese acto.
 
@@ -3089,7 +3083,7 @@ No procederá el perdón o acuerdos reparatorios en los delitos de violencia fam
 
 ###### Artículo 165.
 
-(Disposiciones complementaria (sic))
+(Disposiciones complementaria)
 
 Los legitimados para manifestar que se dan por reparados del daño, extender el perdón o para intervenir en la suspensión condicional de la acción penal o del proceso, también podrán hacerlo satisfaciendo los requisitos previstos en el artículo 151 de este código.
 
@@ -3183,7 +3177,7 @@ V. En los delitos cuyo tipo penal contemple la afectación a un menor de diecioc
 
 VI. Cuando se trate de delitos contemplados en el Titulo Quinto del Libro Segundo de este Código, si el sujeto pasivo es una persona menor de edad o no tuviera la capacidad de comprender el significado del hecho o resistirlo, la acción penal será imprescriptible.
 
-*ADICIONADA, P.O. 7 DE AGOSTO DE 2020*
+*ADICIONADO, P.O. 07 DE AGOSTO DE 2020*
 
 VII. Para efectos de los delitos de servidores públicos o contra la función pública, el término de prescripción de la acción penal empezará a computarse al día siguiente a aquel en que se notifique el resultado de la valoración de la solventación de las irregularidades previamente dadas a conocer al servidor público responsable.
 
@@ -3197,7 +3191,7 @@ La regla del párrafo precedente se aplicará cuando la pena de prisión esté s
 
 II. En un año, si el delito no se sanciona con pena de prisión.
 
-*ADICIONADA, P.O. 7 DE AGOSTO DE 2020*
+*ADICIONADO, P.O. 07 DE AGOSTO DE 2020*
 
 III. En un período de siete años, cualquiera que sea la modalidad del delito cometido, tratándose de delitos cometidos por servidores públicos en el ejercicio de su función.
 
@@ -3231,7 +3225,7 @@ El derecho para formular querella precluye en un año, y su preclusión extingui
 
 Los términos de preclusión también aplicarán por no satisfacer requisitos de procedibilidad equivalentes a la querella, y su transcurso extinguirá la acción penal, aun cuando aquéllos estén contemplados en leyes federales en las que los jueces del Estado tengan competencia concurrente, y se computarán conforme a lo que previene el párrafo precedente respecto a la querella, salvo disposición legal específica.
 
-*ADICIONADO, P.O. 7 DE AGOSTO DE 2020*
+*ADICIONADO, P.O. 07 DE AGOSTO DE 2020*
 
 En el caso de los delitos de servidores públicos o contra la función pública, se entenderá que la parte legitimada tiene conocimiento de dichos delitos hasta la conclusión de los procedimientos de revisión, auditoría u otros de naturaleza análoga, practicadas por los órganos facultados para ejercer esas funciones. En ese caso el término de preclusión empezará a computarse al día siguiente a aquel en que se notifique el resultado de la valoración de la solventación de las irregularidades previamente dadas a conocer.
 
@@ -3261,7 +3255,7 @@ La prescripción de las demás sanciones se interrumpirá por cualquier acto de 
 
 ###### Artículo 179.
 
-(Autoridades competente (sic) para resolver la extinción de la acción penal)
+(Autoridades competente para resolver la extinción de la acción penal)
 
 La extinción de la acción penal será resuelta por el titular del Ministerio Público durante la investigación inicial o por el juez en cualquier etapa del proceso.
 
@@ -3295,7 +3289,11 @@ II. Una sentencia y un procedimiento distinto, se archivará o se sobreseerá de
 
 III. Dos sentencias, dictadas en procesos distintos, se hará la declaratoria de nulidad de la sentencia que corresponda al proceso que se inició en segundo término y se extinguirán sus efectos.
 
-## Libro Segundo · Parte especial
+## Libro Segundo
+
+## Parte especial · Apartado Primero
+
+Protección de bienes jurídicos personales
 
 ### Título Primero · Delitos contra la vida
 
@@ -3391,9 +3389,9 @@ XII. (Por retribución)
 
 Por retribución: existe retribución, cuando el agente comete el homicidio por pago en dinero o/y otro beneficio material, ya sea dados o prometidos.
 
-XIII. (Por calidad de la víctima)
+*REFORMADA, P.O. 26 DE JUNIO DE 2020*
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 26 DE JUNIO DE 2020*
+XIII. (Por calidad de la víctima)
 
 Cuando el agente cometa el homicidio por la condición social o económica de la víctima, o por su vinculación, pertenencia o relación con un grupo social definido; o por su origen étnico, su nacionalidad o lugar de origen, o por su color o cualquier otra característica genética; o por su religión, edad, opiniones, discapacidad, condiciones de salud, apariencia física, preferencias sexuales, estado civil u ocupación, o en función de la clase de actividad profesional de la víctima, en especial dentro del periodismo o en la prestación de los servicios de salud, o porque aquélla auxilie o colabore con alguna institución de seguridad pública, o en razón de que la víctima labore en alguna institución de seguridad pública estatal o municipal, o en otra institución o dependencia oficial que actúe en auxilio de las mismas, o en contra de testigos en razón del testimonio que vayan a rendir o hayan rendido en procedimiento o juicio, o bien, en razón de las funciones de la víctima como juez, magistrado o magistrada, o servidor público del poder judicial.
 
@@ -3453,7 +3451,7 @@ Se impondrá de cuatro a nueve años de prisión y multa, a quien cometa un homi
 
 (Tipo penal complementado de feminicidio)
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 24 DE SEPTIEMBRE DE 2019*
+*REFORMADO, P.O. 24 DE SEPTIEMBRE DE 2019*
 
 Se aplicará prisión de cuarenta a sesenta años y multa, al que prive de la vida a una mujer por razón de género. Se considera que existe razón de género cuando concurra cualquiera de las siguientes circunstancias:
 
@@ -3469,7 +3467,7 @@ III. Existan antecedentes o datos de cualquier tipo de violencia o discriminaci�
 
 IV. Haya existido entre el sujeto activo y la víctima una relación sentimental, afectiva o de confianza; o bien, que haya existido la pretensión infructuosa del sujeto activo de establecer o restablecer una relación de pareja, sexual, o de intimidad con la víctima.
 
-*REFORMADA, P.O. 28 DE NOVIEMBRE DE 2023*
+*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2023) (REFORMADA, P.O. 24 DE SEPTIEMBRE DE 2019*
 
 V. Existan datos que establezcan que hubo amenazas relacionadas con el hecho delictuoso, acoso, acecho o lesiones del sujeto activo en contra de la víctima;
 
@@ -3477,7 +3475,7 @@ V. Existan datos que establezcan que hubo amenazas relacionadas con el hecho del
 
 VI. La víctima haya sido incomunicada, cualquiera que sea el tiempo previo a la privación de la vida;
 
-*ADICIONADA [N. DE E. REUBICADA Y REFORMADA ANTES FRACCIÓN V], P.O. 24 DE SEPTIEMBRE DE 2019*
+*ADICIONADA, P.O. 24 DE SEPTIEMBRE DE 2019*
 
 VII. El cuerpo sea expuesto, depositado o arrojado en un lugar público.
 
@@ -3549,7 +3547,7 @@ Se impondrá de dos a seis años de prisión y multa, a quien determine o ayude 
 
 Si el agente presta la ayuda hasta el punto de causar él mismo la muerte, se le impondrá de tres a siete años de prisión y multa. Más si el agente también fue determinador, se le impondrá de cuatro a nueve años de prisión y multa.
 
-Los delitos previstos en este artículo no admitirán la tentativa punible, pero si en virtud de los actos de tentativa el agente causa lesiones en el supuesto del párrafo segundo precedente, de las previstas en las fracciones IV a VIII del artículo 200 de (sic) código, se le impondrán las penas que correspondan a las lesiones de que se trate.
+Los delitos previstos en este artículo no admitirán la tentativa punible, pero si en virtud de los actos de tentativa el agente causa lesiones en el supuesto del párrafo segundo precedente, de las previstas en las fracciones IV a VIII del artículo 200 de código, se le impondrán las penas que correspondan a las lesiones de que se trate.
 
 ###### Artículo 194.
 
@@ -3581,9 +3579,11 @@ Comete aborto quien causa la muerte al producto de la concepción, en cualquier 
 
 (Aborto autoprocurado o consentido)
 
-*NOTA: EL 7 DE SEPTIEMBRE DE 2021 EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS CONSIDERANDOS QUINTO Y SÉPTIMO, ASÍ COMO EN EL RESOLUTIVO CUARTO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 148/2017, DECLARÓ LA INVALIDEZ DE ESTE ARTÍCULO, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 26 DE NOVIEMBRE DE 2017, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 990, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
-
 Se impondrá de uno a tres años de prisión, a la mujer que voluntariamente practique su aborto o a la persona que la hiciere abortar con el consentimiento de aquella.
+
+El Artículo 196, del Código Penal de Coahuila de Zaragoza, expedido mediante Decreto Número 990, publicado en el Periódico Oficial de dicha entidad el veintisiete de octubre de dos mil diecisiete, fue declarado inválido por sentencia de la SCJN, en el expediente relativo a la Acción de Inconstitucionalidad No. 148/2017.
+
+*NOTA: EL 7 DE SEPTIEMBRE DE 2021 EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS CONSIDERANDOS QUINTO Y SÉPTIMO, ASÍ COMO EN EL RESOLUTIVO CUARTO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 148/2017, DECLARÓ LA INVALIDEZ DE ESTE ARTÍCULO, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 26 DE NOVIEMBRE DE 2017, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 990, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
 
 ###### Artículo 197.
 
@@ -3599,27 +3599,27 @@ Si en cualquiera de los supuestos de este artículo o del precedente, el agente 
 
 (Suspensión de derechos a ciertas personas que causen el aborto)
 
-*NOTA: EL 7 DE SEPTIEMBRE DE 2021 EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS CONSIDERANDOS QUINTO Y SÉPTIMO, ASÍ COMO EN EL RESOLUTIVO CUARTO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 148/2017, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DE LA PORCIÓN NORMATIVA DEL PÁRRAFO PRIMERO DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 26 DE NOVIEMBRE DE 2017, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 990, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
+Si el aborto doloso, sea o no consentido o forzado, lo comete un médico o médica, comadrona o partero, enfermero o enfermera, o practicante de medicina o de enfermería, además de las penas que le correspondan conforme a este capítulo, se le suspenderá de dos a seis años en el ejercicio de su profesión, oficio o práctica señalados.
 
-Si el aborto doloso, SEA O no consentido o forzado, lo comete un médico o médica, comadrona o partero, enfermero o enfermera, o practicante de medicina o de enfermería, además de las penas que le correspondan conforme a este capítulo, se le suspenderá de dos a seis años en el ejercicio de su profesión, oficio o práctica señalados.
+El Artículo 198, del Código Penal de Coahuila de Zaragoza, expedido mediante Decreto Número 990, publicado en el Periódico Oficial de dicha entidad el veintisiete de octubre de dos mil diecisiete, en su porción normativa “sea o” fue declarado inválido por sentencia de la SCJN, en el expediente relativo a la Acción de Inconstitucionalidad No. 148/2017.
 
 Si el médico o médica, comadrona o partero, enfermero o enfermera, o practicante de medicina o de enfermería solo ayudan a que se cometa el aborto doloso que se produce, se les suspenderá desde seis meses hasta dos años en el ejercicio de su profesión, oficio o práctica señalados.
 
-###### Artículo 199.
-
-(ABORTO NO PUNIBLE)
-
-*NOTA: EL 7 DE SEPTIEMBRE DE 2021 EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS CONSIDERANDOS QUINTO Y SÉPTIMO, ASÍ COMO EN EL RESOLUTIVO CUARTO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 148/2017, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DEL ACÁPITE DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 26 DE NOVIEMBRE DE 2017, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 990, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
-
 *NOTA: EL 7 DE SEPTIEMBRE DE 2021 EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS CONSIDERANDOS QUINTO Y SÉPTIMO, ASÍ COMO EN EL RESOLUTIVO CUARTO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 148/2017, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DE LA PORCIÓN NORMATIVA DEL PÁRRAFO PRIMERO DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 26 DE NOVIEMBRE DE 2017, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 990, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
 
-SE EXCUSARÁ DE PENA POR ABORTO Y no se perseguirá:
+###### Artículo 199.
+
+(Aborto no punible)
+
+Se excusará de pena por aborto y no se perseguirá:
+
+El Artículo 199, del Código Penal de Coahuila de Zaragoza, expedido mediante Decreto Número 990, publicado en el Periódico Oficial de dicha entidad el veintisiete de octubre de dos mil diecisiete, en su acápite y párrafo primero, en su porción normativa “Se excusará de pena por aborto y” fue declarado inválido por sentencia de la SCJN, en el expediente relativo a la Acción de Inconstitucionalidad No. 148/2017.
 
 I. (Aborto por violación, o por inseminación o implantación indebidas)
 
-*NOTA: EL 7 DE SEPTIEMBRE DE 2021 EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS CONSIDERANDOS QUINTO Y SÉPTIMO, ASÍ COMO EN EL RESOLUTIVO CUARTO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 148/2017, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DE LA PORCIÓN NORMATIVA DEL PÁRRAFO PRIMERO DE LA FRACCIÓN I DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 26 DE NOVIEMBRE DE 2017, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 990, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
+Cuando el embarazo sea resultado de una violación, o de una inseminación artificial o implantación de un óvulo en cualquiera de los supuestos referidos en los artículos 240 y 241 de este código, y la mujer embarazada practique su aborto o consienta el mismo, dentro de las doce semanas siguientes a la concepción.
 
-Cuando el embarazo sea resultado de una violación, o de una inseminación artificial o implantación de un óvulo en cualquiera de los supuestos referidos en los artículos 240 y 241 de este código, y la mujer embarazada practique su aborto o consienta el mismo, DENTRO DE LAS DOCE SEMANAS SIGUIENTES A LA CONCEPCIÓN.
+El Artículo 199, del Código Penal de Coahuila de Zaragoza, expedido mediante Decreto Número 990, publicado en el Periódico Oficial de dicha entidad el veintisiete de octubre de dos mil diecisiete, en su fracción I, párrafo primero, en su porción normativa “dentro de las doce semanas siguientes de la concepción” fue declarado inválido por sentencia de la SCJN, en el expediente relativo a la Acción de Inconstitucionalidad No. 148/2017.
 
 En caso de violación, los prestadores de servicios de salud deberán realizar el aborto, dar vista al Ministerio Público y observar lo dispuesto en las normas oficiales mexicanas y demás disposiciones legales aplicables.
 
@@ -3638,6 +3638,12 @@ IV. (Culpa de la mujer embarazada)
 Cuando el aborto sea consecuencia de una conducta culposa de la mujer embarazada.
 
 En los casos previstos en las fracciones I, II y III de este artículo, siempre que sea posible demorar el aborto sin que se incremente el peligro para la mujer embarazada, los médicos tendrán la obligación de proporcionarle información objetiva, veraz, suficiente y oportuna sobre los procedimientos, riesgos y consecuencias, así como sobre las alternativas existentes, para que aquélla pueda tomar la decisión de manera libre e informada. Sin embargo, la falta de dicha información en los casos de las fracciones señaladas no será motivo para punir el aborto.
+
+*NOTA: EL 7 DE SEPTIEMBRE DE 2021 EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS CONSIDERANDOS QUINTO Y SÉPTIMO, ASÍ COMO EN EL RESOLUTIVO CUARTO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 148/2017, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DEL ACÁPITE DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 26 DE NOVIEMBRE DE 2017, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 990, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
+
+*NOTA: EL 7 DE SEPTIEMBRE DE 2021 EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS CONSIDERANDOS QUINTO Y SÉPTIMO, ASÍ COMO EN EL RESOLUTIVO CUARTO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 148/2017, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DE LA PORCIÓN NORMATIVA DEL PÁRRAFO PRIMERO DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 26 DE NOVIEMBRE DE 2017, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 990, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
+
+*NOTA: EL 7 DE SEPTIEMBRE DE 2021 EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS CONSIDERANDOS QUINTO Y SÉPTIMO, ASÍ COMO EN EL RESOLUTIVO CUARTO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 148/2017, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DE LA PORCIÓN NORMATIVA DEL PÁRRAFO PRIMERO DE LA FRACCIÓN I DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 26 DE NOVIEMBRE DE 2017, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 990, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
 
 ### Título Segundo · Delitos contra la integridad corporal
 
@@ -3693,9 +3699,9 @@ Si en un mismo contexto de ocasión, se le causan a la víctima varias de las le
 
 ###### Artículo 201.
 
-(Lesiones calificadas)
-
 *REFORMADO, P.O. 20 DE DICIEMBRE DE 2019*
+
+(Lesiones calificadas)
 
 Las lesiones dolosas serán calificadas cuando se cometan con una o más de las circunstancias previstas en el artículo 184 de este código.
 
@@ -3703,7 +3709,7 @@ Cuando respecto a la conducta lesiva concurran hasta tres circunstancias calific
 
 Más si respecto a la conducta lesiva concurren más de tres circunstancias calificativas de las previstas en el artículo 184 de este código, se incrementará en tres cuartas partes el mínimo y el máximo de las penas señaladas para las lesiones simples en el artículo 200 de este código, según la lesión de que se trate conforme a dicho artículo 200.
 
-También se considerarán lesiones calificadas las lesiones que se causen dolosamente lesiones (sic) a una mujer en razón de su género.
+También se considerarán lesiones calificadas las lesiones que se causen dolosamente lesiones a una mujer en razón de su género.
 
 Se considera que existe razón de género cuando concurra cualquiera de las siguientes circunstancias:
 
@@ -3717,7 +3723,7 @@ Se considera que existe razón de género cuando concurra cualquiera de las sigu
 
 4\) Que las lesiones sean infligidas por ácidos, sustancias corrosivas o inflamables con la intención de alterar su salud y provocar daños físicos externos.
 
-Cuando respecto a la conducta lesiva concurran cualquiera de las circunstancias de las previstas (sic) el párrafo anterior, se aumentará en una mitad el mínimo y el máximo de las penas señaladas para las lesiones simples en el artículo 200 de este código, según las lesiones de que se trate conforme a dicho artículo 200.
+Cuando respecto a la conducta lesiva concurran cualquiera de las circunstancias de las previstas el párrafo anterior, se aumentará en una mitad el mínimo y el máximo de las penas señaladas para las lesiones simples en el artículo 200 de este código, según las lesiones de que se trate conforme a dicho artículo 200.
 
 Más si respecto a la conducta lesiva concurren una o más circunstancias de las previstas en el artículo 184 de este código con alguna de las previstas en el párrafo anterior, se incrementará en tres cuartas partes el mínimo y el máximo de las penas señaladas para las lesiones simples en el artículo 200 de este código, según la lesión de que se trate conforme a dicho artículo 200.
 
@@ -3831,7 +3837,7 @@ Se impondrá de la mitad del mínimo a la mitad del máximo de las penas de pris
 
 (Sustitución por medicamento inadecuado)
 
-Se impondrá de una cuarta parte del mínimo a la mitad del máximo de las penas de prisión previstas en el artículo 200 de este código, según la lesión de que se trate conforme a dicho artículo 200, de doscientos a cuatrocientos días multa, y suspensión de tres meses a un año para para (sic) surtir recetas, al encargado, empleado o dependiente de una farmacia, que al surtir una receta sustituya el medicamento específicamente recetado por otro que dañe la salud del paciente, siempre y cuando el medicamento sustituido sea claramente inadecuado o contraindicado al padecimiento para el que se prescribió o al estado de salud del paciente.
+Se impondrá de una cuarta parte del mínimo a la mitad del máximo de las penas de prisión previstas en el artículo 200 de este código, según la lesión de que se trate conforme a dicho artículo 200, de doscientos a cuatrocientos días multa, y suspensión de tres meses a un año para para surtir recetas, al encargado, empleado o dependiente de una farmacia, que al surtir una receta sustituya el medicamento específicamente recetado por otro que dañe la salud del paciente, siempre y cuando el medicamento sustituido sea claramente inadecuado o contraindicado al padecimiento para el que se prescribió o al estado de salud del paciente.
 
 Los delitos previstos en este artículo y en el precedente, solo se punirán cuando se consumen.
 
@@ -3843,7 +3849,7 @@ Los delitos previstos en este artículo y en el precedente, solo se punirán cua
 
 (Abandono de persona incapaz de valerse por sí misma)
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE OCTUBRE DE 2020*
+*REFORMADO, PRIMER PÁRRAFO, P.O. 20 DE OCTUBRE DE 2020*
 
 Se impondrá de tres meses a dos años de prisión y multa, a quien, teniendo la obligación jurídica de cuidarla, realice o induzca a la realización de acciones discriminatorias de abuso, explotación, aislamiento, violencia, abandono, hacinamiento o desalojo de una persona incapaz de valerse por sí misma, incluyendo a las personas adultas mayores y/o con discapacidad, por más tiempo del necesario para preservar o no agravar su estado de salud.
 
@@ -3857,19 +3863,19 @@ Además, en cualquiera de los supuestos de este artículo, si el sujeto activo e
 
 *ADICIONADO, P.O. 20 DE OCTUBRE DE 2020*
 
-Así mismo se proporcionara (sic) las medidas de protección idóneas que considere pertinentes el Ministerio Público, cuando estime que el imputado representa un riesgo inminente en contra de la seguridad de la víctima, establecidas en el Código Nacional de Procedimientos Penales
+Así mismo se proporcionará las medidas de protección idóneas que considere pertinentes el Ministerio Público, cuando estime que el imputado representa un riesgo inminente en contra de la seguridad de la víctima, establecidas en el Código Nacional de Procedimientos Penales
 
 ###### Artículo 212.
 
 (Abandono en institución o ante otra persona)
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE OCTUBRE DE 2020*
+*REFORMADO, PRIMER PÁRRAFO, P.O. 20 DE OCTUBRE DE 2020*
 
 Se impondrá de tres a seis meses de prisión, a quien abandone en una institución o ante cualquier otra persona, que no hayan aceptado el cuidado, a una persona incapaz de valerse por sí misma, incluyendo a las personas adultas mayores y/o con discapacidad, respecto de la cual tenga la obligación de cuidar o se encuentre legalmente a su cargo.
 
 *REFORMADO, P.O. 26 DE ENERO DE 2021*
 
-El ascendiente o tutor que entregue en una casa de expósitos, de menores o de asilo, a una persona que tenga menos de doce años que esté bajo su potestad o custodia, sin que haya autorización legal o judicial para aquel efecto, perderán por ese solo hecho los derechos que tengan sobre la persona y bienes del expósito, incluyendo los derechos a adquirir por testamento o intestado que tuviese en relación a la víctima. Mismas penas se impondrán cuando el sujeto activo sea descendiente en línea recta sin limitación de grado de la víctima, cónyuge o compañero civil.
+El ascendiente o tutor que entregue en una casa de e pósitos, de menores o de asilo, a una persona que tenga menos de doce años que esté bajo su potestad o custodia, sin que ha a autorización legal o judicial para aquel efecto, perderán por ese solo hecho los derechos que tengan sobre la persona y bienes del expósito, incluyendo los derechos a adquirir por testamento o intestado que tuviese en relación a la víctima. Mismas penas se impondrán cuando el sujeto activo sea descendiente en línea recta sin limitación de grado de la víctima, cónyuge o compañero civil.
 
 No se impondrá pena alguna a la madre que entregue a su hijo por ignorancia, pobreza extrema, o cuando sea producto de una violación, o de una inseminación artificial, o de la implantación de un óvulo en cualquiera de los casos previstos en los artículos 240 y 241 de este código.
 
@@ -3877,13 +3883,13 @@ No se impondrá pena alguna a la madre que entregue a su hijo por ignorancia, po
 
 (Abandono de lesionado)
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE FEBRERO DE 2021*
+*REFORMADO, P.O. 12 DE FEBRERO DE 2021*
 
 Se impondrá de seis meses a dos años de prisión o de cien a quinientos días de multa, independientemente de las penas que procedan por las lesiones inferidas, a quien después de lesionar culposa o fortuitamente a una persona, no le preste auxilio o no solicite su asistencia, pudiendo hacerlo.
 
 En caso de que el sujeto activo fuese respecto de la víctima, pariente consanguíneo en línea recta ascendente o descendente, o colateral hasta el cuarto grado, cónyuge, concubina o concubinario, compañero o compañera civil, adoptante, adoptada o adoptado, se le privará de los derechos que pueda tener como acreedor alimentario.
 
-*ADICIONADO, P.O. 3 DE OCTUBRE DE 2025*
+*ADICIONADO, P.O. 03 DE OCTUBRE DE 2025*
 
 Se aumentarán hasta un tercio las penas mínimas y máximas previstas en el primer párrafo, cuando aquél se cometa en despoblado o lugar solitario.
 
@@ -3905,8 +3911,6 @@ Se impondrá de tres días a seis meses de prisión y de trescientos a quiniento
 
 (Peligro de contagio)
 
-*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 4 DE DICIEMBRE DE 2020*
-
 Se impondrá de tres meses a un año de prisión y de cincuenta a cien días multa, a quien sabiendo que padece una enfermedad grave o incurable, en período infectante, ponga a otra persona en peligro de contagiársela, por relaciones sexuales u otro medio transmisible, siempre y cuando la víctima no tenga conocimiento de aquella circunstancia, o teniéndolo, ignore su transmisibilidad por relaciones sexuales o por el medio empleado.
 
 Para los efectos de este artículo, se entenderá como enfermedad grave a la sífilis, a la gonorrea y a cualquier otra que aun con el tratamiento adecuado tarde en sanar más de sesenta días o sea incurable.
@@ -3915,15 +3919,11 @@ Cuando la enfermedad padecida por el sujeto activo fuera incurable, de tal modo 
 
 Si la enfermedad incurable padecida por el sujeto activo, de haber sido contraída por el pasivo, le habría puesto en peligro su vida, se impondrá al agente de uno a tres años de prisión y de quinientos a mil días multa.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 4 DE DICIEMBRE DE 2020*
+*ADICIONADA, P.O. 04 DE DICIEMBRE DE 2020*
 
 Se impondrá de tres meses a tres años de prisión y de cien a cuatrocientas unidades de medida como multa, a quien con conocimiento de que padece algún mal grave y transmisible, ponga a otro en peligro de contagio. Si el sujeto pasivo es menor de dieciocho años o mayor de 60 años o se encuentra en alguna situación de vulnerabilidad, se incrementará en un tanto el mínimo y el máximo de la pena respectiva.
 
-*REFORMADO [N. DE E. REPUBLICADO], P.O. 4 DE DICIEMBRE DE 2020*
-
 Este delito se perseguirá por querella de la víctima.
-
-*REFORMADO [N. DE E. REPUBLICADO], P.O. 4 DE DICIEMBRE DE 2020*
 
 No será punible poner a una persona en peligro de contagio de un herpes.
 
@@ -3975,9 +3975,9 @@ Se obre en grupo de dos o más sujetos activos.
 
 (Retenciones o sustracciones de menores de edad o de incapaces)
 
-Se impondrá de dos a seis años de prisión y de cien a quinientos días multa, a quien sin ser ascendiente, descendiente, cónyuge, pariente colateral o afín hasta el cuarto grado, tutora o tutor, de una persona que tenga menos de dieciocho años (sic) edad o de una incapaz de comprender la naturaleza de la conducta o de auto-determinarse de acuerdo con esa comprensión, retenga en su poder a la persona menor de edad o incapaz que se le haya confiado, sin el consentimiento de quien ejerza su custodia legítima o su guarda.
+Se impondrá de dos a seis años de prisión y de cien a quinientos días multa, a quien sin ser ascendiente, descendiente, cónyuge, pariente colateral o afín hasta el cuarto grado, tutora o tutor, de una persona que tenga menos de dieciocho años edad o de una incapaz de comprender la naturaleza de la conducta o de auto-determinarse de acuerdo con esa comprensión, retenga en su poder a la persona menor de edad o incapaz que se le haya confiado, sin el consentimiento de quien ejerza su custodia legítima o su guarda.
 
-Se impondrá de seis a quince años de prisión y de doscientos a mil días multa, a quien sin ser ascendiente, descendiente, cónyuge, pariente colateral o afín hasta el cuarto grado, tutora o tutor, de una persona que tenga menos de dieciocho años (sic) edad, o de una incapaz de comprender la naturaleza de la conducta o de auto-determinarse de acuerdo con esa comprensión, sustraiga a la persona menor de edad o incapaz de su custodia legítima o de su guarda, siempre y cuando el agente no tenga como fin cometer alguno de los delitos previstos en los artículos 10 a 31 de la Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y Para la Protección y Asistencia a las Víctimas de estos Delitos.
+Se impondrá de seis a quince años de prisión y de doscientos a mil días multa, a quien sin ser ascendiente, descendiente, cónyuge, pariente colateral o afín hasta el cuarto grado, tutora o tutor, de una persona que tenga menos de dieciocho años edad, o de una incapaz de comprender la naturaleza de la conducta o de auto-determinarse de acuerdo con esa comprensión, sustraiga a la persona menor de edad o incapaz de su custodia legítima o de su guarda, siempre y cuando el agente no tenga como fin cometer alguno de los delitos previstos en los artículos 10 a 31 de la Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y Para la Protección y Asistencia a las Víctimas de estos Delitos.
 
 Se incrementará en una tercera parte el mínimo y el máximo de las penas previstas en los párrafos precedentes, si la retención o sustracción contempladas en los mismos, se realizan en contra de una persona que tenga menos de doce años.
 
@@ -4007,21 +4007,17 @@ Se impondrá de una cuarta parte del mínimo a cuarta parte del máximo de las p
 
 (Privación de la libertad con fines sexuales)
 
-*NOTA: EL 8 DE JUNIO DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS CONSIDERANDOS QUINTO Y SEXTO, ASÍ COMO EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 53/2019, DECLARÓ LA INVALIDEZ DE ESTE ARTÍCULO, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 13 DE ABRIL DE 2019, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO 242, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
+Se impondrá de uno a siete años de prisión y multa, a quien prive a una persona de su libertad con el propósito de realizar con ella un acto sexual.
 
-*REFORMADO, P.O. 12 DE ABRIL DE 2019*
+Cuando la persona a quien se le prive de la libertad sea menor de dieciocho años o sea una persona que no tuviere capacidad de comprender el significado del hecho o de decidir conforme a esa comprensión, o por cualquier circunstancia personal no pueda resistirlo, se le impondrá de dos a ocho años de prisión y multa.
 
-Se impondrá de dos a ocho años de prisión y multa, a quien prive a una persona de su libertad con el propósito de realizar con ella un acto sexual.
-
-*REFORMADO, P.O. 12 DE ABRIL DE 2019*
-
-Cuando la persona a quien se le prive de la libertad sea menor de dieciocho años o sea una persona que no tuviere capacidad de comprender el significado del hecho o de decidir conforme a esa comprensión, o por cualquier circunstancia personal no pueda resistirlo, se le impondrá de tres a nueve años de prisión y multa.
-
-*REFORMADO, P.O. 12 DE ABRIL DE 2019*
-
-Si dentro de las veinticuatro horas siguientes a la privación, el autor del delito restituye la libertad a la víctima, sin haber practicado el acto sexual, la sanción será de cuatro meses a cuatro años de prisión.
+Si dentro de las veinticuatro horas siguientes a la privación, el autor del delito restituye la libertad a la víctima, sin haber practicado el acto sexual, la sanción será de tres meses a tres años de prisión.
 
 Este delito se perseguirá de oficio solo en cuanto hace a personas menores de dieciocho años y personas que no tuvieren capacidad de comprender el significado del hecho o de decidir conforme a esa comprensión, o por cualquier circunstancia personal no puedan resistirlo.
+
+*REFORMADO SU DENOMINACIÓN, P.O. 05 DE JULIO DE 2019*
+
+*NOTA: EL 8 DE JUNIO DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS CONSIDERANDOS QUINTO Y SEXTO, ASÍ COMO EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 53/2019, DECLARÓ LA INVALIDEZ DE ESTE ARTÍCULO, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 13 DE ABRIL DE 2019, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO 242, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
 
 ### Título Quinto · Delitos contra la libertad y seguridad sexuales y el desarrollo de la personalidad.
 
@@ -4055,13 +4051,13 @@ Se considera violación y se impondrá de ocho a quince años de prisión y mult
 
 II. (Violación a cónyuge y a otras personas con vínculos similares)
 
-*NOTA: EL 7 DE SEPTIEMBRE DE 2021, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS CONSIDERANDOS SEXTO Y SÉPTIMO, ASÍ COMO EN EL RESOLUTIVO QUINTO, DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 148/2017, DECLARÓ LA INVALIDEZ DEL PÁRRAFO PRIMERO DE LA FRACCIÓN II DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 10 DE SEPTIEMBRE DE 2021 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
+*REFORMADO, P.O. 12 DE ABRIL DE 2019*
 
-SE APLICARÁ PRISIÓN DE TRES A DIEZ AÑOS Y MULTA, A QUIEN POR MEDIO DE LA VIOLENCIA FÍSICA, PSICOLÓGICA O MORAL TENGA CÓPULA CON LA PERSONA CON QUIEN ESTÉ UNIDA EN MATRIMONIO, CONCUBINATO O PACTO CIVIL SIN LA VOLUNTAD DE ÉSTA.
+Se aplicará la misma pena prevista en la fracción anterior, a quien por medio de la violencia física, psicológica o moral tenga cópula con la persona con quien esté unida en matrimonio, concubinato o pacto civil sin la voluntad de ésta.
 
-*NOTA: EL 7 DE SEPTIEMBRE DE 2021, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS CONSIDERANDOS SEXTO Y SÉPTIMO, ASÍ COMO EN EL RESOLUTIVO QUINTO, DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 148/2017, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DEL PÁRRAFO SEGUNDO DE LA FRACCIÓN II DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 10 DE SEPTIEMBRE DE 2021 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
+En los supuestos de esta fracción, el delito se perseguirá por querella.
 
-EN LOS SUPUESTOS DE ESTA FRACCIÓN, EL DELITO SE PERSEGUIRÁ POR QUERELLA.
+El Artículo 224, del Código Penal de Coahuila de Zaragoza, expedido mediante Decreto Número 990, publicado en el Periódico Oficial de dicha entidad el veintisiete de octubre de dos mil diecisiete, en su fracción II, párrafo segundo, fue declarado inválido por sentencia de la SCJN, en el expediente relativo a la Acción de Inconstitucionalidad No. 148/2017.
 
 III. (Violación equiparada)
 
@@ -4075,6 +4071,10 @@ Si el autor matare a la víctima y esta es mujer, o a través de la violencia se
 
 El párrafo anterior también será aplicable a la violación equiparada prevista en la fracción primera del artículo 229 de este código.
 
+*NOTA: EL 7 DE SEPTIEMBRE DE 2021, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS CONSIDERANDOS SEXTO Y SÉPTIMO, ASÍ COMO EN EL RESOLUTIVO QUINTO, DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 148/2017, DECLARÓ LA INVALIDEZ DEL PÁRRAFO PRIMERO DE LA FRACCIÓN II DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 10 DE SEPTIEMBRE DE 2021 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
+
+*NOTA: EL 7 DE SEPTIEMBRE DE 2021, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS CONSIDERANDOS SEXTO Y SÉPTIMO, ASÍ COMO EN EL RESOLUTIVO QUINTO, DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 148/2017, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DEL PÁRRAFO SEGUNDO DE LA FRACCIÓN II DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 10 DE SEPTIEMBRE DE 2021 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
+
 ###### Artículo 225.
 
 (Violación impropia por instrumento o elemento distinto al natural)
@@ -4083,7 +4083,7 @@ El párrafo anterior también será aplicable a la violación equiparada previst
 
 Se considera violación impropia y se impondrá prisión de cinco a diez años y multa, a quien ilícitamente introduzca en forma total o parcial por la vía anal o vaginal cualquier elemento o instrumento distinto al pene, sin el consentimiento de la persona.
 
-*REFORMADO, P.O. 26 DE JUNIO DE 2020*
+*REFORMADO, P.O. 26 DE JUNIO DE 2020) (REFORMADO, P.O. 12 DE ABRIL DE 2019*
 
 Se aplicará de siete a doce años de prisión y multa, a quien ilícitamente introduzca en forma total o parcial cualquier elemento o instrumento distinto al pene, por la vía anal o vaginal a persona que por cualquier causa no tenga la capacidad para comprender el significado del hecho o posibilidad de resistir la conducta delictuosa.
 
@@ -4095,7 +4095,7 @@ Si en el supuesto del párrafo precedente se infieren lesiones a la víctima, la
 
 (Abuso sexual)
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE NOVIEMBRE DE 2020*
+*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE NOVIEMBRE DE 2020) (REFORMADO, P.O. 12 DE ABRIL DE 2019*
 
 Se aplicará de seis a diez años de prisión y multa, a quien sin el propósito de llegar a la cópula y sin consentimiento de una persona de cualquier sexo, mayor de quince años de edad, ejecute en ella o la haga ejecutar un acto erótico.
 
@@ -4105,11 +4105,11 @@ Si se hiciere uso de la violencia física, psicológica o moral suficiente para 
 
 (Abuso sexual de persona incapaz)
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE NOVIEMBRE DE 2020*
+*REFORMADO, P.O. 17 DE NOVIEMBRE DE 2020) (REFORMADO, P.O. 12 DE ABRIL DE 2019*
 
 Se impondrá de seis a trece años de prisión y multa, a quien, sin el propósito de llegar a la cópula, ejecute en ella o la haga ejecutar un acto erótico en una persona que no tenga la capacidad de comprender el significado del hecho o decidir conforme a esa comprensión; o por cualquier circunstancia no pueda resistirlo.
 
-*REFORMADO, P.O. 17 DE NOVIEMBRE DE 2020*
+*REFORMADO, P.O. 17 DE NOVIEMBRE DE 2020) (REFORMADO, P.O. 12 DE ABRIL DE 2019*
 
 Si se emplea violencia física, psicológica o moral suficiente para intimidar a la víctima y cometer el delito, se aumentará en una mitad más en su mínimo y máximo. Si en el supuesto del párrafo precedente se infieren lesiones a la víctima, las mismas se considerarán calificadas y se aplicarán las reglas de concurso de delitos que procedan.
 
@@ -4155,13 +4155,15 @@ VI. (Inmueble público o centro de naturaleza social)
 
 Se cometa dentro de un inmueble público, centro educativo, cultural, deportivo, religioso o de trabajo, o dentro de cualquier otro centro de naturaleza social.
 
-#### Capítulo Quinto · Delitos contra la libertad y seguridad en el desarrollo psicosexual de personas menores de edad
+#### Capítulo Quinto · Delitos contra la libertad y seguridad en el desarrollo
+
+psicosexual de personas menores de edad
 
 ###### Artículo 229.
 
-(Violación equiparada, violación impropia y abuso sexual contra persona menor de quince años)
-
 *REFORMADO, P.O. 17 DE NOVIEMBRE DE 2020*
+
+(Violación equiparada, violación impropia y abuso sexual contra persona menor de quince años)
 
 I. (Violación equiparada en persona menor de quince años)
 
@@ -4231,17 +4233,17 @@ Se hubiera administrado a la víctima alcohol, fármacos, narcóticos o cualquie
 
 ###### Artículo 232.
 
-(Procuración sexual a menores de quince años).
-
 *REFORMADO, P.O. 17 DE NOVIEMBRE DE 2020*
+
+(Procuración sexual a menores de quince años)
 
 Se impondrá de cuatro a seis años de prisión y multa, a quien solicite a una persona que tenga menos de quince años, que brinde favores sexuales para aquél o para otra persona.
 
 ###### Artículo 233.
 
-(Omisión de denuncia respecto a los delitos de violación equiparada, violación impropia o abuso sexual, contra personas menores de edad)
-
 *REFORMADO, P.O. 12 DE ABRIL DE 2019*
+
+(Omisión de denuncia respecto a los delitos de violación equiparada, violación impropia o abuso sexual, contra personas menores de edad)
 
 Se impondrá de cuatro meses a tres años de prisión y multa, a quien le conste cualquiera de las conductas de violación equiparada, violación impropia o abuso sexual contra una persona menor de quince años de edad, previstas en este capítulo, o le conste cualquiera de dichas conductas cuando sean cometidas contra incapaces, y no acuda a denunciarlas, a menos que haya causa de licitud o excusa legal para esa omisión.
 
@@ -4252,6 +4254,8 @@ Se impondrá de cuatro meses a tres años de prisión y multa, a quien le conste
 Cuando a consecuencia de la comisión de alguno de los delitos previstos en este Título, resulta descendencia, la reparación del daño comprenderá, además, el pago de alimentos para el hijo o la hija y para la madre, en los términos de la Ley para la Familia de Coahuila de Zaragoza.
 
 #### Capítulo Sexto · Estupro, acoso sexual, hostigamiento sexual y violación a la intimidad sexual
+
+*REFORMADA SU DENOMINACIÓN, P.O. 12 DE JULIO DE 2019*
 
 ###### Artículo 235.
 
@@ -4267,9 +4271,9 @@ Sólo se procederá contra el estuprador por querella del ofendido o de sus repr
 
 ###### Artículo 236.
 
-(Acoso sexual, hostigamiento sexual y privacidad sexual)
+*REFORMADO EN SU DENOMINACIÓN, P.O. 12 DE JULIO DE 2019*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE JULIO DE 2019*
+(Acoso sexual, hostigamiento sexual y privacidad sexual)
 
 I. (Acoso sexual)
 
@@ -4335,7 +4339,7 @@ IV. (Difusión de imágenes falsificadas de personas)
 
 *REFORMADO, P.O. 26 DE DICIEMBRE DE 2025*
 
-Se impondrá de tres a seis años de prisión y multa de setecientos (sic) a mil doscientas unidades de medida y actualización, a quien, valiéndose de cualquier tipo de tecnología, incluyendo inteligencia artificial, altere, edite o modifique imágenes o videos de una persona o falsifique su perfil o datos de identidad con ánimo de mostrarla en medios informáticos en situaciones íntimas o sexuales para causarle descrédito público, vergüenza, o afectación a su honor y reputación.
+Se impondrá de tres a seis años de prisión y multa de setecientos a mil doscientas unidades de medida y actualización, a quien, valiéndose de cualquier tipo de tecnología, incluyendo inteligencia artificial, altere, edite o modifique imágenes o videos de una persona o falsifique su perfil o datos de identidad con ánimo de mostrarla en medios informáticos en situaciones íntimas o sexuales para causarle descrédito público, vergüenza, o afectación a su honor y reputación.
 
 Estas penas se aumentarán hasta en una mitad del máximo de la pena cuando el delito se cometa contra una persona menor de edad o que carezca de la capacidad de comprender el alcance del hecho.
 
@@ -4367,9 +4371,9 @@ Las penas previstas en este artículo se impondrán sin perjuicio de las que pud
 
 ###### Artículo 236 Quáter.
 
-(Modalidades agravantes del delito previsto en el artículo 236 Ter de este código)
-
 *ADICIONADO, P.O. 28 DE NOVIEMBRE DE 2023*
+
+(Modalidades agravantes del delito previsto en el artículo 236 Ter de este código)
 
 Se incrementarán en una mitad los mínimos y máximos de las sanciones que se señalan en el artículo anterior cuando concurran cualquiera de las circunstancias siguientes:
 
@@ -4409,9 +4413,9 @@ Habrá corrupción de menores o de incapaces, cuando se realice cualquiera de la
 
 I. (Exhibicionismo sexual, ingestión de bebidas alcohólicas o narcóticos, o comisión de un hecho delictuoso)
 
-*REFORMADO, P.O. 26 DE ENERO DE 2021*
+*REFORMADO, P.O. 26 DE ENERO DE 2021) (REFORMADO, P.O. 17 DE NOVIEMBRE DE 2020*
 
-Se impondrá de dos a cuatro años de prisión y de mil a dos mil quinientos días multa, a quien sin que actúe con los fines a que se refiere el artículo 16 de la Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos, determine a una persona menor de dieciocho años de edad, o a quien no tenga la capacidad de comprender el significado del hecho, a realizar con sus órganos genitales desnudos, y/o en su caso, con sus mamas desnudas si es mujer, actos de exhibicionismo de clara índole sexual, simulados o no, ante el mismo determinador o terceras personas; o a quien obligue, induzca, facilite o procure que un menor o incapaz ingiera bebidas alcohólicas; o ilegalmente haga que consuma narcóticos, o lo determine a cometer o participar en un hecho delictuoso determinado, aunque éste no se lleve a cabo.
+Se impondrá de dos a cuatro años de prisión y de mil a dos mil quinientos días multa, a quien sin que actúe con los fines a que se refiere el artículo 16 de la Ley General para Prevenir, Sancionar Erradicar los Delitos en Materia de Trata de Personas para la Protección Asistencia a las Víctimas de estos Delitos, determine a una persona menor de dieciocho años de edad, o a quien no tenga la capacidad de comprender el significado del hecho, a realizar con sus órganos genitales desnudos, o en su caso, con sus mamas desnudas si es mujer, actos de exhibicionismo de clara índole sexual, simulados o no, ante el mismo determinador o terceras personas; o a quien obligue, induzca, facilite o procure que un menor o incapaz ingiera bebidas alcohólicas; o ilegalmente haga que consuma narcóticos, o lo determine a cometer o participar en un hecho delictuoso determinado, aunque este no se lleve a cabo.
 
 II. (Observación de actos sexuales)
 
@@ -4461,11 +4465,11 @@ No será punible la conducta del familiar que, al trabajar durante la noche en u
 
 #### Capítulo Tercero · Cohabitación forzada de personas menores de dieciocho años de edad o de personas que no tienen capacidad para comprender el significado del hecho o de personas que no tienen capacidad para resistirlo.
 
+*ADICIONADO, P.O. 26 DE DICIEMBRE DE 2025*
+
 ###### Artículo 238 Bis.
 
 (Cohabitación forzada de personas menores de dieciocho años de edad o de personas que no tienen capacidad para comprender el significado del hecho o de personas que no tienen capacidad para resistirlo)
-
-*ADICIONADO, P.O. 26 DE DICIEMBRE DE 2025*
 
 Comete el delito de cohabitación forzada de personas menores de dieciocho años de edad o de personas que no tienen capacidad para comprender el significado del hecho o de personas que no tienen capacidad para resistirlo, quien obligue, coaccione, induzca, solicite, gestione u oferte a una o varias de estas personas a unirse informal o consuetudinariamente, con o sin su consentimiento, con alguien de su misma condición o con persona mayor de dieciocho años de edad, con el fin de convivir en forma constante y equiparable a la de un matrimonio.
 
@@ -4557,7 +4561,7 @@ Se estimará que la víctima no fue debidamente informada, si no se le proporcio
 
 (Esterilización en incapaz o menor de edad)
 
-Se impondrán de seis a diez años de prisión y multa, a quien practique procedimientos quirúrgicos, químicos o de cualquier otra índole con el propósito de provocar la esterilidad de una persona sin capacidad para comprender el significado del hecho o para resistirlo, o de una persona menor de dieciocho años, aún con su consentimiento o de quien detente la guarda, custodia, atención o cuidado, tutela o patria potestad de la víctimas (sic).
+Se impondrán de seis a diez años de prisión y multa, a quien practique procedimientos quirúrgicos, químicos o de cualquier otra índole con el propósito de provocar la esterilidad de una persona sin capacidad para comprender el significado del hecho o para resistirlo, o de una persona menor de dieciocho años, aún con su consentimiento o de quien detente la guarda, custodia, atención o cuidado, tutela o patria potestad de la víctimas.
 
 ###### Artículo 245.
 
@@ -4607,7 +4611,7 @@ Si como consecuencia de la comisión de alguno de los delitos previstos en las f
 
 (Suspensión de derechos a sujetos activos)
 
-Además de las penas previstas en los dos capítulos anteriores, se impondrá respecto a los delitos contemplados en los mismos, la suspensión para ejercer la profesión u oficio de quien los haya cometido, determinado a cometer, o participado en ellos, valiéndose de la profesión u oficio de que se trate, además, en caso de que el sujeto activo sea servidor público, se le destituirá e inhabilitará de cuatro a ocho años para para (sic) desempeñar algún cargo, empleo o comisión en cualquier entidad oficial del Estado o de sus municipios, y se le suspenderá de cuatro a ocho años del derecho a celebrar con aquellas entidades contratos o convenios de prestación de servicios profesionales.
+Además de las penas previstas en los dos capítulos anteriores, se impondrá respecto a los delitos contemplados en los mismos, la suspensión para ejercer la profesión u oficio de quien los haya cometido, determinado a cometer, o participado en ellos, valiéndose de la profesión u oficio de que se trate, además, en caso de que el sujeto activo sea servidor público, se le destituirá e inhabilitará de cuatro a ocho años para para desempeñar algún cargo, empleo o comisión en cualquier entidad oficial del Estado o de sus municipios, y se le suspenderá de cuatro a ocho años del derecho a celebrar con aquellas entidades contratos o convenios de prestación de servicios profesionales.
 
 #### Capítulo Tercero · Incesto
 
@@ -4627,7 +4631,7 @@ Se impondrá de dos a seis meses de prisión, o libertad supervisada de dos a se
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 28 DE NOVIEMBRE DE 2023*
 
-Se impondrá de seis meses a seis años de prisión, pérdida de los derechos que tenga respecto de la víctima, hasta la pérdida de la patria potestad o de restricción para el régimen de visitas y los de carácter sucesorio y, en su caso, como medida de seguridad, a juicio del juez, la restricción para el régimen de visitas, prohibición de ir a lugar determinado o de residir en él hasta por un tiempo igual al de la pena de prisión impuesta: a quien dentro o fuera del domicilio o del lugar en el que habite, ejerza violencia contra los derechos reproductivos, o violencia física, psicológica, patrimonial, económica, sexual y/o vicaria, respecto al cónyuge o excónyuge, concubina o ex-concubina, concubinario o ex-concubinario, compañera o excompañera civil, compañero o ex-compañero civil, pariente consanguíneo en línea recta ascendente o descendente sin limitación de grado, o pariente colateral consanguíneo o por afinidad hasta el cuarto grado, así como contra el adoptante, adoptado o adoptada, o respecto a quien tenga o haya tenido una relación de pareja o noviazgo, al igual que contra cualquiera otra persona que esté sujeta a la custodia, guarda protección, educación o cuidado del sujeto activo, independientemente de que la violencia produzca o no lesiones.
+Se impondrá de seis meses a seis años de prisión, pérdida de los derechos que tenga respecto de la víctima, hasta la pérdida de la patria potestad o de restricción para el régimen de visitas y los de carácter sucesorio y, en su caso, como medida de seguridad, a juicio del juez, la restricción para el régimen de visitas, prohibición de ir a lugar determinado o de residir en él hasta por un tiempo igual al de la pena de prisión impuesta: a quien dentro o fuera del domicilio o del lugar en el que habite, ejerza violencia contra los derechos reproductivos, o violencia física, psicológica, patrimonial, económica, sexual y/o vicaria, respecto al cónyuge o ex-cónyuge, concubina o ex-concubina, concubinario o ex-concubinario, compañera o excompañera civil, compañero o ex-compañero civil, pariente consanguíneo en línea recta ascendente o descendente sin limitación de grado, o pariente colateral consanguíneo o por afinidad hasta el cuarto grado, así como contra el adoptante, adoptado o adoptada, o respecto a quien tenga o haya tenido una relación de pareja o noviazgo, al igual que contra cualquiera otra persona que esté sujeta a la custodia, guarda protección, educación o cuidado del sujeto activo, independientemente de que la violencia produzca o no lesiones.
 
 En cualquier caso, al agente se le sujetará como medida de seguridad, a tratamiento psicológico especializado, que en ningún caso excederá del tiempo de la pena de prisión impuesta, independientemente de las penas que correspondan por cualquier otro delito que resulte.
 
@@ -4635,9 +4639,9 @@ La educación o formación de una persona menor de dieciocho años, no será en 
 
 ###### Artículo 252.
 
-(Pautas específicas de aplicación sobre las clases de violencia familiar y sobre la relación de pareja o, de hecho).
-
 *REFORMADO, P.O. 28 DE NOVIEMBRE DE 2023*
+
+(Pautas específicas de aplicación sobre las clases de violencia familiar y sobre la relación de pareja o, de hecho)
 
 Para los efectos del artículo anterior, se entenderá:
 
@@ -4743,7 +4747,7 @@ Los delitos que prevé este capítulo se perseguirán por querella.
 
 Podrá formular la querella un representante de la dependencia que se encargue de la defensa del menor o de la familia, cuando falten los representantes legítimos del menor, o éstos no lo hagan y se estime conveniente a los intereses superiores del menor, en cuyo caso sólo un representante de aquella dependencia podrá otorgar el perdón.
 
-Cuando se trate del incumplimiento frente a los padres o ascendientes previsto en la Ley para la Familia, la querella podrá ser presentada por el acreedor alimentario, el Sistema para el Desarrollo Integral de la Familia, así como cualquiera de los enumerados en el artículo 289 de la Ley de la citada Ley (sic).
+Cuando se trate del incumplimiento frente a los padres o ascendientes previsto en la Ley para la Familia, la querella podrá ser presentada por el acreedor alimentario, el Sistema para el Desarrollo Integral de la Familia, así como cualquiera de los enumerados en el artículo 289 de la Ley de la citada Ley.
 
 Para que el perdón concedido extinga la acción penal o la pena impuesta cuando se trate de los delitos previstos en este capítulo, cometidos en contra de menores de edad, el imputado o sentenciado deberá pagar o garantizar el pago de todas las cantidades que hubiera dejado de ministrar y otorgar garantía de que en lo sucesivo pagará las cantidades que le correspondan.
 
@@ -4751,23 +4755,23 @@ Asimismo, se extinguirá la acción, o no se impondrá pena alguna o no se ejecu
 
 ### Título Décimo · Delitos contra los seres sintientes que afectan al derecho de una vida libre de violencia
 
+*REFORMADA SU DENOMINACIÓN, P.O. 08 DE DICIEMBRE DE 2023*
+
 #### Capítulo Único · Delitos de crueldad y violencia contra seres sintientes
+
+*REFORMADA SU DENOMINACIÓN, P.O. 08 DE DICIEMBRE DE 2023*
 
 ###### Artículo 261.
 
+*REFORMADO SU APÍGRAFE, P.O. 19 DE MAYO DE 2026) (REFORMADO, P.O. 08 DE DICIEMBRE DE 2023*
+
 (Crueldad y violencia contra los seres sintientes)
-
-*REFORMADO SU EPÍGRAFE, P.O. 19 DE MAYO DE 2026*
-
-*REFORMADO, P.O. 8 DE DICIEMBRE DE 2023*
 
 A. (Pautas específicas de aplicación)
 
 Toda persona tiene la obligación de respetar a los seres sintientes vivos vertebrados, no humanos, que no constituyan plaga y con arreglo a las disposiciones aplicables.
 
 Los seres sintientes objeto de violencia o crueldad a que se refiere este artículo sólo serán los que se comprenden en el párrafo precedente.
-
-*REFORMADO, P.O. 8 DE DICIEMBRE DE 2023*
 
 B. (Delitos de crueldad contra seres sintientes)
 
@@ -4801,9 +4805,7 @@ VI. (Modalidad agravante para los delitos de crueldad a un ser sintiente)
 
 Se aumentará en una mitad los mínimos y máximos de las penas señaladas en el primer párrafo, cuando a causa de las conductas señaladas en las fracciones precedentes, se hubiera causado al ser sintiente la pérdida o la inutilidad de un sentido, órgano o miembro principal.
 
-Cuando el ser intiente (sic) muera a causa de las conductas previstas en las fracciones anteriores, se aumentarán al doble los mínimos y máximos de las penas señaladas al inicio de este apartado.
-
-*REFORMADO, P.O. 8 DE DICIEMBRE DE 2023*
+Cuando el ser sintiente muera a causa de las conductas previstas en las fracciones anteriores, se aumentarán al doble los mínimos y máximos de las penas señaladas al inicio de este apartado.
 
 C. (Delito de violencia contra los seres sintientes)
 
@@ -4815,19 +4817,11 @@ D. (Sustracción ilícita de seres sintientes de compañía)
 
 Se impondrá de dos a cuatro años de prisión y de cien a quinientos días multa al que dolosamente sustraiga ilícitamente a un ser sintiente de compañía del lugar en que se encuentre, sea ocultado de su dueño o retenido en contra de la voluntad de este, salvo que el acto tenga por objeto preservar la integridad física o vida del ser sintiente. La pena prevista se aumentará en una mitad el mínimo y el máximo de las penas señaladas, cuando el sujeto activo obtenga un lucro indebido con motivo de esta conducta o realice actos tendientes a obtenerlo, así como cuando se trate de un ser sintiente de servicio o asistencia, en los términos de las leyes aplicables en el Estado. En los supuestos de este apartado, el delito se perseguirá por querella.
 
-*REFORMADO, P.O. 8 DE DICIEMBRE DE 2023*
-
 Los seres sintientes que hayan sido objeto de decomiso a que se refiere este artículo, podrán ser puestos bajo los cuidados de las asociaciones protectoras de seres sintientes debidamente registradas que lo soliciten, hasta en tanto se determine su destino legal.
-
-*REFORMADO, P.O. 8 DE DICIEMBRE DE 2023*
 
 En caso de que la conducta prevista en el presente artículo sea provocada por médico veterinario o persona relacionada con el cuidado, resguardo o comercio de seres sintientes, además de las penas anteriores se aplicará la suspensión o inhabilitación, según sea el caso, por un lapso de uno a cinco años del empleo, cargo, profesión, oficio, autorización, licencia, comercio o cualquier circunstancia bajo la cual hubiese cometido el delito.
 
-*REFORMADO, P.O. 8 DE DICIEMBRE DE 2023*
-
 Las mismas penas se aplicarán a los agentes del estado que teniendo conocimiento de los actos no realicen actividad para prevenirlo, salvaguardar al ser sintiente o sus restos.
-
-*REFORMADO, P.O. 8 DE DICIEMBRE DE 2023*
 
 En estos delitos se considerará como parte de la reparación del daño el trabajo bajo supervisión de instituciones privadas o a cargo del estado que brinden apoyo y/o atención a seres sintientes preferentemente de la misma especie que aquellos sobre los que recayó la conducta delictiva.
 
@@ -4925,7 +4919,7 @@ I. (Allanamiento de morada)
 
 Se impondrá de seis meses a dos años de prisión y de cien a doscientos días multa, a quien se introduzca a un departamento, vivienda, aposento o dependencia cercada de una vivienda, sin consentimiento de su morador, o de la persona autorizada por él para darlo, o sin orden de autoridad competente, o bien lo haga mediante engaño.
 
-Si cualquiera de las conductas previstas en el párrafo precedente, se realiza por dos o más personas, o por uno o más servidores públicos valiéndose de su posición como autoridad o aprovechándose de los medios que su cargo les proporciona, la pena será de dos a cuatro años de prisión y de trescientos a seiscientos días multa, además, al servidor público se le destituirá e inhabilitará de cuatro a ocho años para para (sic) desempeñar un cargo, empleo o comisión en cualquier entidad oficial del Estado o de sus municipios.
+Si cualquiera de las conductas previstas en el párrafo precedente, se realiza por dos o más personas, o por uno o más servidores públicos valiéndose de su posición como autoridad o aprovechándose de los medios que su cargo les proporciona, la pena será de dos a cuatro años de prisión y de trescientos a seiscientos días multa, además, al servidor público se le destituirá e inhabilitará de cuatro a ocho años para para desempeñar un cargo, empleo o comisión en cualquier entidad oficial del Estado o de sus municipios.
 
 (Modalidades agravantes). Si en cualquiera de las conductas previstas en los dos párrafos anteriores, se emplea violencia física que origine lesiones que tarden menos de quince días en sanar y no pongan en peligro la vida, o se emplea intimidación contra una o más personas para acceder a cualquiera de los lugares señalados en el párrafo primero de este artículo, el mínimo y el máximo de las penas señaladas en aquellos párrafos se aumentará en una mitad más.
 
@@ -4959,11 +4953,9 @@ Los delitos previstos en este capítulo se perseguirán por querella, salvo cuan
 
 ###### Artículo 268.
 
+*REFORMADO, P.O. 03 DE ENERO DE 2023) (REFORMADO, P.O. 01 DE JUNIO DE 2021) (REFORMADO, P.O. 12 DE FEBRERO DE 2021*
+
 (Suplantación de identidad)
-
-*REFORMADO, P.O. 12 DE FEBRERO DE 2021*
-
-*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 3 DE ENERO DE 2023*
 
 Se impondrá una pena de tres a ocho años de prisión y de 600 a 900 días multa, a quien se atribuya la identidad de otra persona por cualquier medio, u otorgue su consentimiento para llevar la suplantación de su identidad, produciendo con ello un daño moral o patrimonial, u obteniendo un lucro o un provecho indebido para sí o para otra persona.
 
@@ -4991,7 +4983,7 @@ I. (Revelación de secretos, intimidades y comunicaciones reservadas, confiadas 
 
 Se impondrá de tres meses a un año de prisión y de cien a quinientos días multa, o de tres meses de libertad supervisada y de doscientos a setecientos días multa, a quien sin consentimiento de quien tenga derecho a otorgarlo, revele un secreto, intimidad personal o comunicación reservada, que se le haya confiado con ese carácter, siempre y cuando la revelación perjudique la reputación, o las relaciones con un miembro de la familia o el patrimonio de quien podía consentir o de un miembro de su familia, o los intereses profesionales o comerciales de cualquiera de aquéllos.
 
-Se consideran miembros de la familia a las personas señaladas en las de (sic) este código.
+Se consideran miembros de la familia a las personas señaladas en las de este código.
 
 II. (Revelación de secretos profesionales)
 
@@ -5073,13 +5065,11 @@ II. (Afectación de datos o información contenidos en un sistema informático)
 
 Se impondrá de cuatro meses a cuatro años de prisión y de setecientos cincuenta a mil quinientos días multa, a quien sin consentimiento de quien tenga derecho de disponer de datos o información privada contenidos en un sistema informático, a propósito, altere, dañe, borre, destruya o de cualquier otra manera provoque a propósito la pérdida de datos o información contenidos en el sistema.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 23 DE FEBRERO DE 2021*
+*REFORMADO, P.O. 23 DE FEBRERO DE 2021*
 
 Se aplicará hasta un tercio más de las penas previstas en el párrafo anterior cuando las conductas delictivas establecidas recaigan sobre datos o información que pertenezcan a un sistema informático de periodistas o trabajadores de medios de comunicación.
 
-*[N. DE E. PERTENECE A LA FRACCIÓN II, P.O. 23 DE FEBRERO DE 2021.]*
-
-*ADICIONADO [N. DE E. REFORMADO], P.O. 23 DE FEBRERO DE 2021*
+*ADICIONADO, P.O. 23 DE FEBRERO DE 2021*
 
 Si en los supuestos del primer párrafo de la presente fracción hubiera algún resguardo o copia de los datos o información afectados, solo se impondrá al autor de cuatro meses a un año de libertad supervisada y de quinientos a mil días multa.
 
@@ -5161,7 +5151,7 @@ A quien cometa robo simple se le impondrá:
 
 I. (Robo de cuantía menor)
 
-De uno a tres años de prisión y de sesenta a ciento cincuenta días multa, cuando el valor estimado de la cosa o cosas no exceda de trecientos (sic) veces del importe del valor diario de la unidad de medida y actualización, al momento de la comisión del delito.
+De uno a tres años de prisión y de sesenta a ciento cincuenta días multa, cuando el valor estimado de la cosa o cosas no exceda de trecientos veces del importe del valor diario de la unidad de medida y actualización, al momento de la comisión del delito.
 
 II. (Robo de cuantía media)
 
@@ -5315,9 +5305,7 @@ En vivienda o cuarto destinados a habitación, si al momento del robo no se encu
 
 *ADICIONADA, P.O. 26 DE JUNIO DE 2020*
 
-XII (SIC). (Robo de insumos médicos, medicamentos y equipo de protección personal de las instituciones de salud pública o privada).
-
-*[N. DE E. PERTENECE A LA FRACCIÓN XII, P.O. 26 DE JUNIO DE 2020.]*
+XII. (Robo de insumos médicos, medicamentos y equipo de protección personal de las instituciones de salud pública o privada).
 
 Cuando el robo recaiga sobre insumos médicos, medicamentos y equipo de protección personal destinados a las instituciones de salud pública o privada, con independencia de la cuantía de la misma.
 
@@ -5345,7 +5333,7 @@ Mediante intimidación con armas.
 
 V. (Violencia)
 
-Mediante violencia física, o cuando se ejerza esa clase de violencia para darse a la fuga o defender lo robado.
+Mediante violencia física, o cuando se ejerza esa clase de violencia para darse a la fuga o defender lo robad.
 
 (Pautas específicas de aplicación)
 
@@ -5377,19 +5365,19 @@ VIII. (Participación de menor de edad)
 
 Valiéndose de un menor de doce años; o con la intervención de quien tenga doce años o más, pero menos de dieciocho años, ya sea que el mismo intervenga como autor, determinador o como cómplice.
 
-*REFORMADA, P.O. 23 DE FEBRERO DE 2021*
+*REFORMADA, P.O. 23 DE FEBRERO DE 2021) (ADICIONADA, P.O. 9 DE ABRIL DE 2019*
 
 IX. (Robo a centros educativos)
 
 Cuando se cometa en contra de uno o más bienes de cualquier institución pública o privada que funcione como Centro Educativo, o bien, a quien adquiera, oculte o comercialice algún bien producto de dicho robo, conociendo la procedencia del mismo.
 
-*ADICIONADA, P.O. 6 DE DICIEMBRE DE 2019*
+*ADICIONADA, P.O. 06 DE DICIEMBRE DE 2019*
 
 X. (Robo de nuez y en lugar destinado a su cultivo, almacenamiento o venta)
 
 Cuando el robo recaiga sobre nuez con independencia de la cuantía de la misma, y se realice en lugar destinado a su cultivo, almacenamiento o venta.
 
-*ADICIONADA, P.O. 6 DE DICIEMBRE DE 2019*
+*ADICIONADA, P.O. 06 DE DICIEMBRE DE 2019*
 
 XI. (Robo de vehículo automotor y retención de su conductor y/o sus ocupantes)
 
@@ -5481,7 +5469,7 @@ Los delitos previstos en este capítulo se perseguirán por querella.
 
 A quien, por medio del engaño, o aprovechándose del error en que una persona se halla, se haga de alguna cosa ajena, mueble o inmueble, u obtenga un lucro, en beneficio propio o de una tercera persona, física o moral, se le impondrá:
 
-*REFORMADA, P.O. 4 DE DICIEMBRE DE 2020*
+*REFORMADA, P.O. 04 DE DICIEMBRE DE 2020*
 
 I. (Fraude de cuantía mínima)
 
@@ -5503,11 +5491,11 @@ V. (Fraude de cuantía mayor)
 
 De tres a nueve años de prisión y de ochocientos a mil doscientos días multa, cuando el valor de lo defraudado exceda de diez mil veces el importe del valor diario de la unidad de medida y actualización, al momento en que se cometió el delito.
 
+*REFORMADO, P.O. 23 DE FEBRERO DE 2021) (ADICIONADO, P.O. 27 DE OCTUBRE DE 2020*
+
+Se aumentarán en un tanto más, las sanciones previstas en el presente artículo, cuando para cometer las conductas típicas se utilicen esquemas de reclutamiento de dos o más personas, esquema piramidal, o cuando por algún medio se acceda a los sistemas o programas de informática del sistema financiero para realizar los hechos.
+
 *NOTA: EL 4 DE NOVIEMBRE DE 2021 EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS CONSIDERANDOS QUINTO Y SEXTO, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 302/2020, DECLARÓ LA INVALIDEZ DEL PÁRRAFO ÚLTIMO DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 28 DE OCTUBRE DE 2020, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 780, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
-
-*ADICIONADO, P.O. 27 DE OCTUBRE DE 2020*
-
-SE AUMENTARÁN EN UN TANTO MÁS, LAS SANCIONES PREVISTAS EN EL ARTÍCULO ANTERIOR, CUANDO PARA COMETER LA CONDUCTA TÍPICA SE UTILICEN ESQUEMAS DE RECLUTAMIENTO DE DOS O MÁS PERSONAS, O BIEN UTILICEN UN ESQUEMA PIRAMIDAL PARO (SIC) REALIZAR LOS HECHOS.
 
 ###### Artículo 292.
 
@@ -5649,7 +5637,7 @@ Este delito se perseguirá por querella.
 
 (Despojo)
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE DICIEMBRE DE 2024*
+*REFORMADO, P.O. 03 DE DICIEMBRE DE 2024*
 
 Se impondrán de tres a siete años de prisión y de cien a setecientos días multa:
 
@@ -5675,9 +5663,9 @@ Por violencia física se entenderá el empleo doloso de alguna parte del cuerpo,
 
 ###### Artículo 299.
 
-(Modalidades agravantes de despojo)
+*REFORMADO, P.O. 03 DE DICIEMBRE DE 2024*
 
-*REFORMADO, P.O. 3 DE DICIEMBRE DE 2024*
+(Modalidades agravantes de despojo)
 
 I. (Violencia con lesiones graves o gravísimas)
 
@@ -5705,9 +5693,9 @@ Se impondrá de seis a catorce años de prisión y de mil quinientos a tres mil 
 
 ###### Artículo 300.
 
-(Querella)
+*REFORMADO, P.O. 03 DE DICIEMBRE DE 2024*
 
-*REFORMADO, P.O. 3 DE DICIEMBRE DE 2024*
+(Querella)
 
 Los delitos previstos en este capítulo sólo se perseguirán por querella, salvo cuando se cometan mediante intimidación con arma o violencia física, o se trate de cualquiera de las modalidades agravantes previstas en las fracciones II, III, IV, y V del artículo precedente.
 
@@ -5745,9 +5733,9 @@ Prisión de cuatro a ocho años y de cuatrocientos a seiscientos días multa, cu
 
 ###### Artículo 302 Bis.
 
-(Daños agravados)
+*ADICIONADO, P.O. 03 DE DICIEMBRE DE 2024*
 
-*ADICIONADO, P.O. 3 DE DICIEMBRE DE 2024*
+(Daños agravados)
 
 Se aumentará en una mitad los mínimos y máximos de las penas previstas en el artículo 302, a quien cause daños a escuelas en sus instalaciones y sus bienes muebles o mobiliario. En estos casos, también se impondrá la reparación del daño causado.
 
@@ -5823,7 +5811,7 @@ Se aumentará en una mitad el mínimo y máximo de las penas previstas en el pá
 
 (Daño por culpa)
 
-Cuando el daño sea causado por culpa, se impondrá al responsable de una cuarta parte del mínimo a una cuarta parte del máximo de las penas a que se refiere el artículo 302 del (sic) este código, según la cuantía del daño de que se trate, o de veinte días multa hasta por el valor de los daños causados, y también se le condenará a la reparación de éstos.
+Cuando el daño sea causado por culpa, se impondrá al responsable de una cuarta parte del mínimo a una cuarta parte del máximo de las penas a que se refiere el artículo 302 del este código, según la cuantía del daño de que se trate, o de veinte días multa hasta por el valor de los daños causados, y también se le condenará a la reparación de éstos.
 
 Si se repara el daño se extinguirá la acción penal. Si la reparación ocurre antes de que el Ministerio Público ejercite acción penal se determinará su no ejercicio. Se sobreseerá el proceso o juicio, si la reparación ocurre después, pero antes de que se dicte sentencia en segunda instancia.
 
@@ -5921,11 +5909,11 @@ Se impondrá de uno a dos años de prisión y de doscientos a trescientos días 
 
 Se aumentará en un tanto el mínimo y el máximo de las penas previstas en el párrafo anterior, para quien realice actos propios de la profesión médica, sin tener el título que la ley exige para ejercerla, así como para el médico que practique un procedimiento médico quirúrgico de especialidad, y no cuente con los requisitos establecidos en la Ley General de Salud, salvo que se trate de atención del embarazo o parto así como urgencias médicas.
 
-###### Artículo 313 Bis.
+###### Artículo 313 bis.
+
+*ADICIONADO, P.O. 07 DE AGOSTO DE 2020*
 
 (Violencia contra trabajadores de instituciones de salud pública o privada).
-
-*ADICIONADO, P.O. 7 DE AGOSTO DE 2020*
 
 Se impondrá de tres meses a dos años de prisión y de doscientos a quinientos días multa, a quien ejerza violencia en contra de quien labore en instituciones de salud pública o privada, por razón de sus funciones o para injustificadamente obligarlo a ejecutar u omitir algún acto propio de su cargo o a realizar uno contrario a sus deberes.
 
@@ -5957,11 +5945,11 @@ Los delitos previstos en este artículo se perseguirán por querella.
 
 ###### Artículo 314 Bis.
 
-(Delitos contra personal de salud cometidos durante una emergencia sanitaria)
-
 *ADICIONADO, P.O. 26 DE JUNIO DE 2020*
 
-Se impondrá de seis meses a tres años de prisión, con independencia de la pena que le corresponda por la comisión de otros tipos penales, a quien corneta un delito en contra de médicos, personal de enfermería, auxiliares de estos o de personas que laboren en una institución de salud pública o privada, en el acto del ejercicio de sus funciones o con motivo de ellas, durante una emergencia sanitaria declarada por autoridad competente.
+(Delitos contra personal de salud cometidos durante una emergencia sanitaria)
+
+Se impondrá de seis meses a tres años de prisión, con independencia de la pena que le corresponda por la comisión de otros tipos penales, a quien cometa un delito en contra de médicos, personal de enfermería, auxiliares de estos o de personas que laboren en una institución de salud pública o privada, en el acto del ejercicio de sus funciones o con motivo de ellas, durante una emergencia sanitaria declarada por autoridad competente.
 
 #### Capítulo Tercero · Delitos de peligro para la vida o salud de trabajadores, cometidos por responsables o corresponsables de obra
 
@@ -6017,7 +6005,7 @@ Si se repara el daño se extinguirá la acción penal, cualquiera que sea la eta
 
 Asimismo, para determinar la violación del deber de cuidado y la imputación de los daños a la conducta culposa, se estará a lo dispuesto en los artículos 40, 41, 42, 43, 44, 45, 46, 47, 48 y 53 de este código, según sea el caso.
 
-El daño por culpa a una vía pública, o a un medio de transmisión o medición de consumo de energía eléctrica o de agua, o a un drenaje, que se hallen en una vía pública y que no exceda del equivalente a veinte días del importe del valor diario de la unidad de medida y actualización, al momento en que se cometió el delito, solo generará la obligación civil de repararlo, y en su caso, el deber de pagar la multa administrativa que sea (sic) prevea en la normatividad correspondiente.
+El daño por culpa a una vía pública, o a un medio de transmisión o medición de consumo de energía eléctrica o de agua, o a un drenaje, que se hallen en una vía pública y que no exceda del equivalente a veinte días del importe del valor diario de la unidad de medida y actualización, al momento en que se cometió el delito, solo generará la obligación civil de repararlo, y en su caso, el deber de pagar la multa administrativa que sea prevea en la normatividad correspondiente.
 
 ###### Artículo 319.
 
@@ -6103,7 +6091,7 @@ Si se repara el daño se extinguirá la acción penal, cualquiera que sea la eta
 
 Asimismo, para la determinación de la violación del deber de cuidado y la imputación de los daños a la conducta culposa, se estará a lo dispuesto en los artículos 40, 41, 42, 43, 44, 45, 46, 47, 48 y 53 de este código, según sea el caso.
 
-El daño por culpa respecto a la fracción I del artículo 324 de este código, que no exceda del equivalente a veinte días del importe del valor diario de la unidad de medida y actualización, al momento en que se cometió el delito, solo generará la obligación civil de repararlo, y en su caso, el deber de pagar la multa administrativa que sea (sic) prevea en el reglamento correspondiente.
+El daño por culpa respecto a la fracción I del artículo 324 de este código, que no exceda del equivalente a veinte días del importe del valor diario de la unidad de medida y actualización, al momento en que se cometió el delito, solo generará la obligación civil de repararlo, y en su caso, el deber de pagar la multa administrativa que sea prevea en el reglamento correspondiente.
 
 ###### Artículo 326.
 
@@ -6279,9 +6267,9 @@ Se impondrá de dos a cuatro años de prisión y de mil a dos mil días multa, o
 
 ###### Artículo 340 bis.
 
-(Incendio en zona urbana)
+*ADICIONADO, P.O. 03 DE JUNIO DE 2025*
 
-*ADICIONADO, P.O. 3 DE JUNIO DE 2025*
+(Incendio en zona urbana)
 
 Se impondrá de dos a seis años de prisión y de cuatrocientos a ochocientos días multa, a quien dolosamente y sin contar con el permiso o autorización de la autoridad competente para otorgarlo, provoque un incendio en un inmueble ubicado en zona urbana, propiedad o en posesión de una persona física o jurídica, de un ente público estatal o municipal y federal, cuando este se encuentre administrado por el Estado.
 
@@ -6291,11 +6279,9 @@ Cuando se incendie a propósito uno o más árboles en algún parque o área ver
 
 ###### Artículo 340 ter.
 
+*ADICIONADO, P.O. 03 DE JUNIO DE 2025*
+
 (Modalidades agravantes de incendios en zona urbana)
-
-*ADICIONADO, P.O. 3 DE JUNIO DE 2025*
-
-Se aumentará en una mitad el mínimo y el máximo de las penas previstas en el artículo precedente, cuando:
 
 I. (Incendio con beneficio económico)
 
@@ -6317,9 +6303,9 @@ Si como consecuencia de los incendios a que se refieren las fracciones anteriore
 
 ###### Artículo 340 quáter.
 
-(Incendio en zona urbana por culpa)
+*ADICIONADO, P.O. 03 DE JUNIO DE 2025*
 
-*ADICIONADO, P.O. 3 DE JUNIO DE 2025*
+(Incendio en zona urbana por culpa)
 
 Cuando el incendio en las áreas referidas en los artículos 340 bis y 340 ter de este Código, sea causado por culpa, se impondrá a la persona responsable de la mitad del mínimo a la mitad del máximo de las penas de prisión señaladas en los artículos 340 bis y 340 ter, según el supuesto que se actualice, pero si el incendio no daña la propiedad, la vida o la salud de terceras personas, la pena de prisión que corresponda será alternativa a la de cien días multa, hasta multa por el valor de los daños causados, y también se le condenará a la reparación de dichos daños, en los términos de las disposiciones aplicables que para tal efecto prevé este Código.
 
@@ -6331,19 +6317,19 @@ Si antes de dictar sentencia se repara el daño causado culposamente, el hecho s
 
 ###### Artículo 341.
 
-(Instituciones de seguridad pública y equiparadas)
+*REFORMADO, P.O. 05 DE JULIO DE 2019*
 
-*REFORMADO, P.O. 5 DE JULIO DE 2019*
+(Instituciones de seguridad pública y equiparadas)
 
 Para los efectos de este código, se entiende por integrantes de instituciones de seguridad pública a las personas que tengan un cargo o laboren en las Instituciones Policiales, de Procuración de Justicia, del Sistema Penitenciario y dependencias legalmente encargadas de la seguridad pública de los tres órdenes de gobierno.
 
 Para los mismos efectos del párrafo primero de este artículo y de las penas previstas en los delitos de este código, se equiparará a labores de seguridad pública, a los servicios de seguridad privada que lícitamente presten personas físicas o éstas a través de personas morales.
 
-###### Artículo 341 Bis.
+###### Artículo 341 bis.
 
-(Violencia contra miembros o integrantes de instituciones de seguridad pública)
+*ADICIONADO, P.O. 05 DE JULIO DE 2019*
 
-*ADICIONADO, P.O. 5 DE JULIO DE 2019*
+(Violencia contra miembros o integrantes de instituciones de seguridad pública).
 
 Se impondrá de tres meses a dos años de prisión y de doscientos a quinientos días multa, a quien ejerza violencia contra un miembro o integrante de instituciones de seguridad pública, por razón de sus funciones o para obligarlo a ejecutar u omitir algún acto propio de su cargo o a realizar uno contrario a sus deberes oficiales.
 
@@ -6359,9 +6345,9 @@ Se impondrán las mismas penas previstas en el párrafo precedente, al servidor 
 
 ###### Artículo 343.
 
-(Delito contra las funciones de seguridad y justicia)
+*REFORMADO, P.O. 05 DE JULIO DE 2019*
 
-*REFORMADO, P.O. 5 DE JULIO DE 2019*
+(Delito contra las funciones de seguridad y justicia)
 
 Se impondrá de cuatro a ocho años de prisión y multa de doscientos a cuatrocientos días a quien incurra en cualquiera de las conductas siguientes:
 
@@ -6401,9 +6387,9 @@ Se incrementará hasta el doble de la sanción prevista en este artículo, al se
 
 ###### Artículo 343 bis.
 
-(Facilitación de medios para la comisión de delitos contra la seguridad y justicia)
+*ADICIONADO, P.O. 05 DE JULIO DE 2019*
 
-*ADICIONADO, P.O. 5 DE JULIO DE 2019*
+(Facilitación de medios para la comisión de delitos contra la seguridad y justicia)
 
 Se impondrá de seis a doce años de prisión y multa de cuatrocientos a seiscientos días a quien procure o administre recursos materiales, económicos o de cualquier tipo para la comisión de las conductas previstas en las fracciones del artículo 343.
 
@@ -6447,11 +6433,11 @@ VI. (Consunción)
 
 Si quien realiza cualquiera de las conductas previstas en las fracciones I y III de este artículo, es autor o partícipe del robo del vehículo u objeto a que se refieren esas fracciones, solo se le punirá por el robo que corresponda, sin perjuicio de atender al aumento de penas por la modalidad agravante prevista en la fracción V de este artículo, si la misma se actualiza.
 
-###### Artículo 345 Bis.
+###### Artículo 345 bis.
 
-(Uso indebido de los sistemas de emergencia y de denuncia)
+*ADICIONADO, P.O. 05 DE JULIO DE 2019*
 
-*ADICIONADO, P.O. 5 DE JULIO DE 2019*
+(Uso indebido de los sistemas de emergencia y de denuncia).
 
 Se impondrá de seis meses a dos años de libertad vigilada y multa de quinientos a mil días de salario mínimo, a quien utilice indebidamente los números telefónicos de emergencia proporcionados por las autoridades en materia de seguridad pública, protección civil, bomberos, cruz roja o cualquier número telefónico destinado a atender emergencias en la población, para dar un aviso que resulte falso y que provoque la movilización o presencia de personal de emergencia.
 
@@ -6493,7 +6479,7 @@ Si cualquiera de las conductas delictivas descritas en los párrafos primero y t
 
 Se impondrá de uno a seis meses de prisión y de cincuenta a cien días multa, o de uno a seis meses de libertad supervisada y de cincuenta a cien días multa, a quien conociendo que se está cometiendo un delito permanente o continuado, cuyo término medio aritmético punible exceda de cinco años de prisión, omita dar noticia del mismo a la autoridad, a pesar de poder hacerlo sin que corra peligro personal, además, la autoridad ignore que el delito se está cometiendo.
 
-*ADICIONADO, P.O. 3 DE OCTUBRE DE 2025*
+*ADICIONADO, P.O. 03 DE OCTUBRE DE 2025*
 
 Se aumentará en un tercio las penas mínimas y máximas señaladas en el párrafo anterior a quien detente la guarda, custodia, atención, educación o cuidado de la víctima cuando se trate de niñas, niños o adolescentes, y que teniendo conocimiento de cualquier condición o circunstancia que pudiera derivar en una situación de violencia, riesgo, amenaza o cualquier afectación a sus derechos, omita hacer la denuncia ante la autoridad correspondiente.
 
@@ -6689,7 +6675,7 @@ Si el sujeto activo logra sus fines se aumentará en una quinta parte el máximo
 
 Si la persona sobornada o cohechada no realizan la conducta propuesta no se les impondrá las penas de prisión y multa, pero a la cohechada se le destituirá de su cargo, empleo o comisión, y se le inhabilitará de cinco a diez años para obtener empleo, cargo o comisión en cualquier entidad oficial del Estado o sus municipios.
 
-XI. (Soborno o cohecho para presentar evidencia (sic) físicas falsas o adulteradas)
+XI. (Soborno o cohecho para presentar evidencia físicas falsas o adulteradas)
 
 Soborne a un particular o coheche a otro servidor público, para que, en la investigación de un delito, o en un proceso o juicio penal, o en alguno de sus incidentes, presente una evidencia física, indicio o algún otro elemento o medio de prueba, o un documento o la copia del mismo, que sean falsos o estén adulterados, o bien, para que presente como verdadera la constancia de un acto o negocio jurídicos simulados o la copia de cualquiera de ellos.
 
@@ -6699,7 +6685,7 @@ Si la persona sobornada o cohechada no realizan la conducta propuesta no se les 
 
 XII. (Soborno o cohecho para no declarar o declarar con falsedad)
 
-Soborne a un particular o coheche a otro servidor público, para que en la investigación (sic) un delito, o en un proceso o juicio penal, o en alguno de sus incidentes, no declare sobre un hecho propio o alguna circunstancia del mismo, o no declare sobre un hecho o circunstancia que le haya constado, relacionados con la detención o con un delito, o para que declare con falsedad respecto a aquéllos.
+Soborne a un particular o coheche a otro servidor público, para que en la investigación un delito, o en un proceso o juicio penal, o en alguno de sus incidentes, no declare sobre un hecho propio o alguna circunstancia del mismo, o no declare sobre un hecho o circunstancia que le haya constado, relacionados con la detención o con un delito, o para que declare con falsedad respecto a aquéllos.
 
 Si el sujeto activo logra sus fines se aumentará en una quinta parte el máximo de las penas señaladas en el párrafo primero de este artículo, tanto para aquél como para el sobornado o cohechado que realice las conductas propuestas.
 
@@ -6739,11 +6725,11 @@ Se impondrá de tres a seis años de prisión y de cien a trescientos días mult
 
 ###### Artículo 360 bis.
 
+*ADICIONADO, P.O. 12 DE FEBRERO DE 2021*
+
 (Difusión del material relacionado con la investigación de un delito)
 
-*ADICIONADO, P.O. 12 DE FEBERO DE 2021*
-
-Se le impondrá prisión de dos a ocho años y multa de quinientas a mil unidades de medida y actualización al que por cualquier medio y, ajeno a un acto de investigación de autoridad competente, difunda, entregue, revele, publique, transmita, exponga, remita, distribuya, videograbe, audiograbe, fotografié, filme, reproduzca, comercialice, oferta, intercambie o comparta imágenes, audios, videos o documentos del lugar de los hechos o del hallazgo, indicios, evidencias, objetos, instrumentos relacionados con el procedimiento penal o productos relacionados con un hecho que la Ley señala como delito.
+Se le impondrá prisión de dos a ocho años y multa de quinientas a mil unidades de medida y actualización al que por cualquier medio y, ajeno a un acto de investigación de autoridad competente, difunda, entregue, revele, publique, transmita, exponga, remita, distribuya, videograbe, audiograbe, fotografíe, filme, reproduzca, comercialice, oferta, intercambie o comparta imágenes, audios, videos o documentos del lugar de los hechos o del hallazgo, indicios, evidencias, objetos, instrumentos relacionados con el procedimiento penal o productos relacionados con un hecho que la Ley señala como delito.
 
 Si se trata de imágenes, audios o videos de cuerpos sin vida, restos humanos o parte de ellos, de las circunstancias de su muerte, de las lesiones o estado de salud, las penas previstas en el párrafo anterior, se incrementarán hasta en una tercera parte.
 
@@ -6883,7 +6869,7 @@ Si la persona sobornada o cohechada no realizan la conducta propuesta no se les 
 
 XII. (Soborno o cohecho a peritos)
 
-Soborne a un perito o perita particular, o coheche a un perito o perita oficial, para (sic) se conduzca con falsedad en su dictamen que rinda en la investigación de un delito, o bien, en un proceso o juicio penal, o en alguno de sus incidentes.
+Soborne a un perito o perita particular, o coheche a un perito o perita oficial, para se conduzca con falsedad en su dictamen que rinda en la investigación de un delito, o bien, en un proceso o juicio penal, o en alguno de sus incidentes.
 
 Si el sujeto activo logra sus fines se aumentará en una quinta parte el máximo de las penas señaladas en el párrafo primero de este artículo, tanto para aquél como para el sobornado o cohechado que realice las conductas propuestas.
 
@@ -6925,11 +6911,13 @@ La dádiva, retribución o beneficio no aceptados se sancionarán como tentativa
 
 #### Capítulo Cuarto · Delitos que afectan la investigación o persecución de delitos, o impartición de justicia penal
 
+*REFORMADA SU DENOMINACIÓN, P.O. 26 DE DICIEMBRE DE 2025*
+
 ###### Artículo 365.
 
-(Intimidación o violencia relativas a la investigación, procuración o impartición de justicia penal)
+*REFORMADO EL EPÍGRAFE, P.O. 26 DE DICIEMBRE DE 2025*
 
-*REFORMADO SU EPÍGRAFE, P.O. 26 DE DICIEMBRE DE 2025*
+(Intimidación o violencia relativas a la investigación, procuración o impartición de justicia penal).
 
 Se impondrá de ocho a doce años de prisión y de mil a dos mil días multa, a quien:
 
@@ -7219,7 +7207,7 @@ Se impondrá de cuatro a diez años de prisión y de doscientos a cuatrocientos 
 
 (Modalidades agravantes)
 
-Se aumentará una mitad al mínimo y al máximo de las penas de prisión y de multa señaladas en los dos párrafos anteriores, si se trata de servidor público, además, se le destituirá, y al mismo o al particular que haya intervenido típicamente, se le inhabilitará de veinte a veinticinco años para para (sic) desempeñar un cargo, empleo o comisión en cualquier entidad oficial del Estado o de sus municipios, y se le suspenderá de veinte a veinticinco años del derecho a realizar cualquier clase de actividad de seguridad privada, ya sea que cometa el delito solo o con otro u otros servidores públicos, internos o personas del exterior del reclusorio.
+Se aumentará una mitad al mínimo y al máximo de las penas de prisión y de multa señaladas en los dos párrafos anteriores, si se trata de servidor público, además, se le destituirá, y al mismo o al particular que haya intervenido típicamente, se le inhabilitará de veinte a veinticinco años para para desempeñar un cargo, empleo o comisión en cualquier entidad oficial del Estado o de sus municipios, y se le suspenderá de veinte a veinticinco años del derecho a realizar cualquier clase de actividad de seguridad privada, ya sea que cometa el delito solo o con otro u otros servidores públicos, internos o personas del exterior del reclusorio.
 
 (Límite punible)
 
@@ -7345,7 +7333,7 @@ I. (Incomparecencia previo citatorio)
 
 No comparezca ante la autoridad si fue citado conforme a la ley.
 
-II. (Negativa a declarar)
+II. (Negativa a declarar
 
 Se niegue a declarar ante la autoridad, o guarde silencio cuando sea requerido a declarar.
 
@@ -7371,7 +7359,7 @@ Se entenderá por días laborables, de lunes a viernes, excluyendo los días que
 
 (Desacato de servidor público)
 
-Se impondrá de tres meses a dos años de prisión o de quinientos a mil días multa, y en cualquier caso, destitución e inhabilitación de cuatro a ocho años para desempeñar un cargo, empleo o comisión en cualquier entidad oficial del Estado o de sus municipios, y de cuatro a ocho años del derecho a celebrar con aquellas entidades contratos o convenios de prestación de servicios profesionales, al servidor público que prevenido del cumplimiento de una resolución emanada de un procedimiento, proceso o juicio, ya sea del Estado o de sus municipios, incumpla con aquélla o se niegue a cumplirla, sin que para ello exista causa de licitud o algún impedimento material no procurado, o no proporcione los elementos o medios necesario (sic) para que se cumpla con la resolución, a menos que estuviese imposibilitado para proporcionarlos sin que el mismo se haya procurado dicha imposibilidad.
+Se impondrá de tres meses a dos años de prisión o de quinientos a mil días multa, y en cualquier caso, destitución e inhabilitación de cuatro a ocho años para desempeñar un cargo, empleo o comisión en cualquier entidad oficial del Estado o de sus municipios, y de cuatro a ocho años del derecho a celebrar con aquellas entidades contratos o convenios de prestación de servicios profesionales, al servidor público que prevenido del cumplimiento de una resolución emanada de un procedimiento, proceso o juicio, ya sea del Estado o de sus municipios, incumpla con aquélla o se niegue a cumplirla, sin que para ello exista causa de licitud o algún impedimento material no procurado, o no proporcione los elementos o medios necesario para que se cumpla con la resolución, a menos que estuviese imposibilitado para proporcionarlos sin que el mismo se haya procurado dicha imposibilidad.
 
 En la prevención que corresponda, la autoridad competente, advertirá al servidor público que se expondrá a cometer un desacato punible, previsto con las penas señaladas en este artículo, si omite cumplir con la resolución de que se trate.
 
@@ -7383,9 +7371,9 @@ Cuando la ley autorice el empleo de medidas de apremio para hacer efectiva la re
 
 ###### Artículo 388.
 
-(Disposiciones comunes al desacato)
+*REFORMADO, P.O. 06 DE NOVIEMBRE DE 2026*
 
-*REFORMADO, P.O. 6 DE NOVIEMBRE DE 2026*
+(Disposiciones comunes al desacato)
 
 Al ocurrir un desacato, la autoridad que previno lo comunicará de inmediato al ministerio público, quien deberá iniciar en seguida la investigación correspondiente y en su momento resolver sobre el ejercicio de la acción penal. La comunicación de la autoridad hará las veces de denuncia.
 
@@ -7393,7 +7381,9 @@ Si es un agente del ministerio público quien incurre en desacato, la autoridad 
 
 Si el agente del ministerio público que le corresponda iniciar la investigación, no la inicia dentro los tres días siguientes de recibir la orden, se le destituirá del cargo. Si la persona titular de la Fiscalía General del Estado no emite la orden de inicio de investigación dentro de los siguientes tres días al en que se le comunicó del desacato, se le aplicarán las medidas de apremio que legalmente le competa aplicar a la autoridad requirente.
 
-Si la autoridad requirente no tiene facultades legales de aplicar medidas de apremio y han transcurrido más de seis días sin que la persona titular de la Fiscalía General del Estado emita la orden de investigación desde que se le comunicó el desacato, o cuando agotadas las medidas de apremio, la persona titular de la Fiscalía General del Estado continúe sin emitir la orden de investigación, el mismo será responsable de desacato y se le impondrán las penas previstas en el párrafo primero del artículo 387 de este código. La prescripción de la acción penal respecto al delito previsto en el párrafo anterior se iniciará a partir del día siguiente de que la persona titular de la Fiscalía General del Estado sea desaforado o removido de su encargo, o bien al día siguiente de que renuncie o concluya su encargo.
+Si la autoridad requirente no tiene facultades legales de aplicar medidas de apremio y han transcurrido más de seis días sin que la persona titular de la Fiscalía General del Estado emita la orden de investigación desde que se le comunicó el desacato, o cuando agotadas las medidas de apremio, la persona titular de la Fiscalía General del Estado continúe sin emitir la orden de investigación, el mismo será responsable de desacato y se le impondrán las penas previstas en el párrafo primero del artículo 387 de este código.
+
+La prescripción de la acción penal respecto al delito previsto en el párrafo anterior se iniciará a partir del día siguiente de que la persona titular de la Fiscalía General del Estado sea desaforado o removido de su encargo, o bien al día siguiente de que renuncie o concluya su encargo.
 
 #### Capítulo Cuarto · Imputaciones falsas a servidor público
 
@@ -7693,7 +7683,7 @@ Se aumentará en una mitad el mínimo y el máximo de las penas señaladas en el
 
 (Usurpación de la calidad de notario público)
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE FEBRERO DE 2021*
+*REFORMADO, P.O. 12 DE FEBRERO DE 2021*
 
 Se impondrá de dos a siete años de prisión, de doscientos a cuatrocientos días multa, suspensión de tres a siete años del derecho de obtener patente de notario público, e inhabilitación de cuatro a ocho años para desempeñar cualquier cargo, empleo o comisión en una entidad oficial del Estado o de sus municipios, a quien se ostente o se haga pasar como notario público y realice un acto propio de esa calidad, sin tenerla o cuando la misma le hubiese sido revocada o suspendida temporalmente, perjudicando a una o más personas físicas o morales en uno o más de sus bienes jurídicos.
 
@@ -7787,7 +7777,7 @@ Se aumentará en una mitad el mínimo y máximo de las penas previstas en este a
 
 (Elaboración sin permiso, falsificación o adulteración de documentos de identificación de vehículos automotores)
 
-*REFORMADO, P.O. 6 DE FEBRERO DE 2026*
+*REFORMADO, P.O. 06 DE FEBRERO DE 2026*
 
 Se impondrá de cuatro a ocho años de prisión y de trescientos a dos mil días multa, a quien, sin permiso de la autoridad competente, elabore una placa, el engomado, la tarjeta de circulación o cualquiera de los demás documentos oficiales que se expiden para identificar vehículos automotores o remolques, o bien falsifique cualquiera de aquellos documentos, o adultere uno verdadero. En el caso de las placas aplica la misma sanción para quien altere, modifique, borre, utilice o realice cualquier otra acción que impida su correcta identificación.
 
@@ -7833,11 +7823,11 @@ VIII. (Aprovechamiento de firma o rúbrica ajenas o de la manifestación documen
 
 Aproveche para su beneficio económico o el de otra persona, o perjudicando al autor del documento, una firma o rúbrica puestas en un documento en blanco, completándolo con una obligación o negocio jurídicos, o con fechas, plazos, términos o intereses determinados, o con una manifestación del autor de aquéllas, sin consentimiento del mismo.
 
-*ADICIONADA, P.O. 5 DE JULIO DE 2019*
+*ADICIONADA, P.O. 05 DE JULIO DE 2019*
 
 IX. (Obligación forzosa para firmar una carta o documento en blanco que implique la renuncia de los derechos del trabajador).
 
-El que obligue a los trabajadores a firmar documentos en blanco, o de cualquier otro tipo que impliquen renuncia de los derechos del trabajador, o le imponga obligaciones a éste, con el fin (sic) menoscabarlos o anularlos, ya sea que el trabajador labore en una empresa o institución pública o privada.
+El que obligue a los trabajadores a firmar documentos en blanco, o de cualquier otro tipo que impliquen renuncia de los derechos del trabajador, o le imponga obligaciones a éste, con el fin menoscabarlos o anularlos, ya sea que el trabajador labore en una empresa o institución pública o privada.
 
 ###### Artículo 407.
 
@@ -8073,9 +8063,9 @@ Se impondrá de dos a seis años de prisión y de cien a trescientos días multa
 
 ###### Artículo 420.
 
-(Incendio forestal o a árboles en parques y áreas verdes)
+*REFORMADO, P.O. 03 DE JUNIO DE 2025*
 
-*REFORMADO, P.O. 3 DE JUNIO DE 2025*
+(Incendio forestal o a árboles en parques y áreas verdes)
 
 Se impondrá de tres a siete años de prisión y de quinientos a mil días multa, a quien provoque dolosamente un incendio en no más de dos hectáreas, a algún bosque ubicado en cualquier parte del Estado que no sea de jurisdicción federal o que siéndolo se encuentre bajo la administración del Estado, o a propósito incendie uno o más árboles en algún parque o área verde de uso común que se ubiquen en una zona urbana del Estado o de cualquiera de sus municipios.
 
@@ -8225,25 +8215,17 @@ En el caso de concurso de delitos, en lo referente a la reparación del daño te
 
 ###### Artículo 432.
 
-(Responsabilidad de personas morales)
+*REFORMADO, P.O. 27 DE NOVIEMBRE DE 2020*
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 27 DE NOVIEMBRE DE 2020*
+(Responsabilidad de personas morales)
 
 Las personas morales serán penalmente responsables por los delitos contra el ambiente y el equilibrio ecológico previstos en este Código, de conformidad con lo dispuesto en este Título, el Capítulo Décimo del Título Quinto del Libro Primero de este ordenamiento, del artículo 421 del Código Nacional de Procedimientos Penales y de la Ley de Responsabilidad Ambiental del Estado de Coahuila de Zaragoza. Lo anterior con independencia de la responsabilidad penal en que puedan incurrir sus representantes o administradores de hecho o de derecho.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 27 DE NOVIEMBRE DE 2020*
-
 Tratándose de responsabilidad de personas morales, se cuadruplicarán los mínimos y máximos de las multas, fijados en este código para una persona física, respecto de los delitos previstos en este Título.
-
-*REFORMADO [N. DE E. ADICIONADO], P.O. 27 DE NOVIEMBRE DE 2020*
 
 Las cantidades que se obtengan por concepto de las multas por la comisión de los delitos contenidos en este Título, se destinarán al Fondo Estatal de Responsabilidad Ambiental previsto en la Ley de Responsabilidad Ambiental del Estado de Coahuila de Zaragoza.
 
-*REFORMADO [N. DE E. REUBICADO], P.O. 27 DE NOVIEMBRE DE 2020*
-
 Cuando uno o más de los delitos previstos en este Título sean cometidos a nombre, bajo el amparo o en beneficio de una persona moral y mediante alguna forma de intervención típica de uno o más de sus fundadores, administradores, representantes legales o miembros del consejo de administración, como consecuencia jurídica, a la persona moral se le suspenderá de seis meses a dos años del derecho para realizar la clase de actividad que motivó el delito, así como se le prohibirá obtener o celebrar de dos a cinco años, contratos, convenios, concesiones, permisos o licencias ambientales, de o con cualquier entidad oficial, estatal o municipal.
-
-*REFORMADO [N. DE E. REUBICADO], P.O. 27 DE NOVIEMBRE DE 2020*
 
 En su caso, será nula de pleno derecho la obtención o celebración de contratos, convenios, concesiones, permisos o licencias ambientales, realizadas en contravención de la sanción impuesta. Sin perjuicio de imponer las penas de quebrantamiento de sanciones previstas en el último párrafo del artículo 382 de este código, a quien, con alguna de las calidades previstas en el párrafo precedente, haya cometido o participado en el delito que dio pie a la responsabilidad de la persona moral.
 
@@ -8257,7 +8239,7 @@ En su caso, será nula de pleno derecho la obtención o celebración de contrato
 
 En los delitos contra la salud pública en materia de animales, se atenderá a lo siguiente:
 
-A. (Delitos de peligro potencial para la salud pública, en materia de animales)
+A) (Delitos de peligro potencial para la salud pública, en materia de animales)
 
 Se impondrá prisión de tres meses a dos años de prisión y de mil a dos mil días multa, o de seis meses a dos años de libertad supervisada y de mil a dos mil días multa, y, en cualquier caso, el decomiso de los animales o productos cárnicos a que se refiere este apartado, a quien:
 
@@ -8281,7 +8263,7 @@ A quien comercie con la carne u órganos de animales que provengan de áreas que
 
 En este supuesto, las penas alternas de prisión y de multa se aumentarán en una quinta parte.
 
-B. (Delitos de peligro cercano para la salud pública, en materia de animales)
+B) (Delitos de peligro cercano para la salud pública, en materia de animales)
 
 Se impondrá prisión de cuatro meses a tres años de prisión, de mil quinientos a dos mil quinientos días multa y el decomiso de los animales o productos cárnicos a que se refiere este apartado, a quien:
 
@@ -8313,7 +8295,7 @@ Para todos los efectos de este código, se entenderá como entidad oficial, a la
 
 Para todos los efectos de este código, se tendrá como servidor público a toda persona que desempeñe un cargo, empleo o comisión, remunerados, en una entidad oficial estatal o municipal.
 
-#### Capítulo Segundo · Penas específicas para servidores públicos
+#### Capitulo Segundo · Penas específicas para servidores públicos
 
 ###### Artículo 435.
 
@@ -8541,9 +8523,9 @@ Las consecuencias jurídicas que se impongan a la persona moral en virtud del p�
 
 ###### Artículo 448.
 
-(Ejercicio abusivo de funciones)
+*REFORMADO SU DENOMINACIÓN, P.O. 05 DE JULIO DE 2019*
 
-*REFORMADA SU DENOMINACIÓN, P.O. 5 DE JULIO DE 2019*
+(Ejercicio abusivo de funciones)
 
 Se impondrá de tres a cinco años de prisión y de mil a dos mil días multa, al servidor público que:
 
@@ -8629,7 +8611,7 @@ Cuando en la realización de uno de los delitos previstos en los dos artículos 
 
 V. (Intervención o prohibición de realizar ciertas operaciones o negocios jurídicos y remoción)
 
-Cuando en la realización de uno de los delitos previstos (sic) los dos artículos precedentes intervengan típicamente dos de cualquiera de los sujetos activos cualificados a que se refieren los párrafos segundo y tercero del artículo 68 de este código, a la persona moral se le prohibirá realizar las operaciones o negocios jurídicos en virtud de los cuales se cometió el delito, durante el tiempo que fije el juez o tribunal en la sentencia, conforme a los artículos 145 y 149 de este código; o bien se impondrá la intervención de la persona moral por el tiempo que fije el juez en la sentencia, conforme a los artículos 145 y 149 de este código, además de la remoción de aquellos sujetos activos.
+Cuando en la realización de uno de los delitos previstos los dos artículos precedentes intervengan típicamente dos de cualquiera de los sujetos activos cualificados a que se refieren los párrafos segundo y tercero del artículo 68 de este código, a la persona moral se le prohibirá realizar las operaciones o negocios jurídicos en virtud de los cuales se cometió el delito, durante el tiempo que fije el juez o tribunal en la sentencia, conforme a los artículos 145 y 149 de este código; o bien se impondrá la intervención de la persona moral por el tiempo que fije el juez en la sentencia, conforme a los artículos 145 y 149 de este código, además de la remoción de aquellos sujetos activos.
 
 VI. (Remoción o intervención)
 
@@ -8737,9 +8719,9 @@ Se impondrá de dos a cuatro años de prisión y de trescientos a quinientos dí
 
 ###### Artículo 455.
 
-(Enriquecimiento ilícito)
-
 *REFORMADO, P.O. 12 DE FEBRERO DE 2021*
+
+(Enriquecimiento ilícito)
 
 Comete el delito de enriquecimiento ilícito, cuando el servidor público durante el tiempo de su encargo o en el año posterior al término del mismo; aumente en desproporción sustancial su patrimonio con relación a los bienes que declaró al iniciar su desempeño y sin que acredite la legítima procedencia de los que adquirió por sí o por interpósita persona.
 
@@ -8759,9 +8741,9 @@ De cinco a nueve años de prisión y de una cuarta parte a dos tantos del increm
 
 ###### Artículo 457.
 
-(Penas adicionales para el delito de enriquecimiento ilícito)
-
 *REFORMADO, P.O. 12 DE FEBRERO DE 2021*
+
+(Penas adicionales para el delito de enriquecimiento ilícito)
 
 Además de las penas señaladas en el artículo precedente, se impondrá al servidor público, el decomiso del dinero, bienes y valores que obtuvo ilícitamente, además de la reparación del daño a que haya lugar.
 
@@ -9005,41 +8987,23 @@ Se aumentará en una mitad el mínimo y máximo de las penas previstas en este a
 
 ## TRANSITORIOS
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO. Publíquese en el Periódico Oficial del Gobierno del Estado.
 
-Publíquese en el Periódico Oficial del Gobierno del Estado.
+ARTÍCULO SEGUNDO. El presente Decreto entrará en vigor a los treinta días naturales siguientes contados a partir del día posterior al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-**Artículo SEGUNDO.**
+ARTÍCULO TERCERO. Desde el día que inicie su vigencia este Código, quedará abrogado el Código Penal del Estado de Coahuila de Zaragoza contenido en el Decreto N° 298, que se publicó el 28 de mayo de 1999 en el Periódico Oficial del Gobierno del Estado, así como también quedarán derogadas todas sus reformas, a excepción de sus artículos del 212 BIS al 212 BIS 6 que continuarán vigentes de conformidad con el transitorio tercero de la reforma al inciso a) de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos publicada en el Diario Oficial de la Federación el 10 de julio de 2015.
 
-El presente Decreto entrará en vigor a los treinta días naturales siguientes contados a partir del día posterior al de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-**Artículo TERCERO.**
-
-Desde el día que inicie su vigencia este Código, quedará abrogado el Código Penal del Estado de Coahuila de Zaragoza contenido en el Decreto N° 298, que se publicó el 28 de mayo de 1999 en el Periódico Oficial del Gobierno del Estado, así como también quedarán derogadas todas sus reformas, a excepción de sus artículos del 212 BIS al 212 BIS 6 que continuarán vigentes de conformidad con el transitorio tercero de la reforma al inciso a) de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos publicada en el Diario Oficial de la Federación el 10 de julio de 2015.
-
-**Artículo CUARTO.**
-
-Cuando se publique el Decreto del nuevo Código Penal de Coahuila de Zaragoza en el Periódico Oficial del Gobierno del Estado, en el mismo también se publicará su Exposición de Motivos, con el fin de coadyuvar a su comprensión, interpretación y exacta aplicación de la ley penal.
+ARTÍCULO CUARTO. Cuando se publique el Decreto del nuevo Código Penal de Coahuila de Zaragoza en el Periódico Oficial del Gobierno del Estado, en el mismo también se publicará su Exposición de Motivos, con el fin de coadyuvar a su comprensión, interpretación y exacta aplicación de la ley penal.
 
 DADO en el Salón de Sesiones del Congreso del Estado, en la Ciudad de Saltillo, Coahuila de Zaragoza, a los veintiséis días del mes de octubre del año dos mil diecisiete.
 
 DIPUTADO PRESIDENTE
 
-SERGIO GARZA CASTILLO.
+SERGIO GARZA CASTILLO
 
 (RÚBRICA)
 
-DIPUTADA SECRETARIA
-
-MARTHA HORTENSIA GARAY CADENA.
-
-(RÚBRICA)
-
-DIPUTADA SECRETARIA
-
-CLAUDIA ELISA MORALES SALAZAR.
-
-(RÚBRICA)
+DIPUTADA SECRETARIA MARTHA HORTENSIA GARAY CADENA (RÚBRICA) | DIPUTADA SECRETARIA CLAUDIA ELISA MORALES SALAZAR (RÚBRICA)
 
 IMPRÍMASE, COMUNÍQUESE Y OBSÉRVESE
 
@@ -9051,676 +9015,520 @@ RUBÉN IGNACIO MOREIRA VALDEZ
 
 (RÚBRICA)
 
-EL SECRETARIO DE GOBIERNO
+EL SECRETARIO DE GOBIERNO VÍCTOR MANUEL ZAMORA RODRÍGUEZ (RÚBRICA) |
 
-VÍCTOR MANUEL ZAMORA RODRÍGUEZ
+*N. DE E. A CONTINUACION SE TRANSCRIBEN LOS ARTICULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE CÓDIGO.*
 
-(RÚBRICA)
+P.O. 9 DE ABRIL DE 2019 / DECRETO 220
 
-*[N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.]*
+PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-P.O. 9 DE ABRIL DE 2019.
+SEGUNDO.- Se derogan las disposiciones que se opongan al presente Decreto.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 220.- SE ADICIONA LA FRACCIÓN IX AL ARTÍCULO 285, PARA AÑADIR EL ROBO A CENTROS EDUCATIVOS, COMO CALIFICATIVA ESPECIAL DE ROBO, DEL CÓDIGO PENAL DEL ESTADO DE COAHUILA DE ZARAGOZA”.]*
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los doce días del mes de marzo del año dos mil diecinueve.
 
-**Transitorio PRIMERO.**
+P.O. 30 / 12 DE ABRIL DE 2019 / DECRETO 242
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+ÚNICO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-**Transitorio SEGUNDO.**
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los veinte días del mes de marzo del año dos mil diecinueve.
 
-Se derogan las disposiciones que se opongan al presente Decreto.
+P.O. 54 / 05 DE JULIO DE 2019 / DECRETO 293
 
-P.O. 12 DE ABRIL DE 2019.
+PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación.
 
-*[N. DE E. TRANSITORIO DEL "DECRETO 242.- SE REFORMAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA".]*
+SEGUNDO.- Publíquese el presente Decreto en el Periódico oficial del Estado.
 
-**Transitorio ÚNICO.**
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los doce días del mes de junio del año dos mil diecinueve.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
+P.O. 54 / 05 DE JULIO DE 2019 / DECRETO 299
 
-P.O. 5 DE JULIO DE 2019.
+ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 293.- SE ADICIONA EL ARTÍCULO 345 BIS AL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA.”]*
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los dieciocho días del mes de junio del año dos mil diecinueve.
 
-**Transitorio PRIMERO.**
+P.O. 54 / 05 DE JULIO DE 2019 / DECRETO 300
 
-El presente Decreto entrará en vigor al día siguiente de su publicación.
+ARTÍCULO PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-**Transitorio SEGUNDO.**
+ARTÍCULO SEGUNDO.-Se derogan las disposiciones que se opongan al presente decreto.
 
-Publíquese el presente Decreto en el Periódico oficial del Estado.
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los dieciocho días del mes de junio del año dos mil diecinueve.
 
-P.O. 5 DE JULIO DE 2019.
+P.O. 54 / 05 DE JULIO DE 2019 / DECRETO 301
 
-*[N. DE E. TRANSITORIO DEL “DECRETO 299.- SE ADICIONA EL ARTÍCULO 341 BIS AL CÓDIGO PENAL PARA EL ESTADO DE COAHUILA DE ZARAGOZA”.]*
+ÚNICO.- El presente Decreto, entrará en vigor el día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado, excepto lo concerniente a los delitos de enriquecimiento ilícito y ejercicio abusivo de funciones, que entrarán en vigor conforme a lo establecido en el artículo Tercero Transitorio del Decreto por el que se Declara reformado el artículo 19 de la Constitución Política de los Estados Unidos Mexicanos, en materia de prisión preventiva oficiosa, publicado en el Diario Oficial de la Federación, el 12 de febrero de 2019.
 
-**Transitorio ÚNICO.**
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los dieciocho días del mes de junio del año dos mil diecinueve.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+P.O. 54 / 05 DE JULIO DE 2019 / DECRETO 305
 
-P.O. 5 DE JULIO DE 2019.
+ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 300.- SE ADICIONA LA FRACCIÓN IX AL ARTÍCULO 406 DEL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA”.]*
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los veintiséis días del mes de junio del año dos mil diecinueve.
 
-**Artículo PRIMERO.**
+P.O. 56 / 12 DE JULIO DE 2019 / DECRETO 308
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-**Artículo SEGUNDO.**
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los veintiséis días del mes de junio del año dos mil diecinueve.
 
-Se derogan las disposiciones que se opongan al presente decreto.
+P.O. 56 / 12 DE JULIO DE 2019 / DECRETO 309
 
-P.O. 5 DE JULIO DE 2019
+ARTÍCULO ÚNICO.- El presente decreto iniciará su vigencia el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-*[N. DE E. TRANSITORIO DEL "DECRETO 301.- SE REFORMA EL PRIMER PÁRRAFO DEL ARTÍCULO 13, LA DENOMINACIÓN DEL TÍTULO QUINTO, LA DENOMINACIÓN DEL ARTÍCULO 448, DEL CÓDIGO PENAL PARA EL ESTADO DE COAHUILA DE ZARAGOZA".]*
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los veintisiete días del mes de junio del año dos mil diecinueve.
 
-**Transitorio ÚNICO.**
+P.O. 68 / 23 DE AGOSTO DE 2019 / DECRETO 332
 
-El presente Decreto, entrará en vigor el día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado, excepto lo concerniente a los delitos de enriquecimiento ilícito y ejercicio abusivo de funciones, que entrarán en vigor conforme a lo establecido en el artículo Tercero Transitorio del Decreto por el que se Declara reformado el artículo 19 de la Constitución Política de los Estados Unidos Mexicanos, en materia de prisión preventiva oficiosa, publicado en el Diario Oficial de la Federación, el 12 de febrero de 2019.
+PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Coahuila de Zaragoza.
 
-P.O. 5 DE JULIO DE 2019.
+SEGUNDO.- Se derogan todas las disposiciones que se opongan al presente decreto.
 
-*[N. DE E. TRANSITORIO DEL "DECRETO 305.- SE REFORMAN EL ARTÍCULO 341, EL ARTÍCULO 343, Y SE ADICIONA EL ARTÍCULO 343 BIS, DEL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA".]*
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los dieciocho días del mes de julio del año dos mil diecinueve.
 
-**Transitorio ÚNICO.**
+P.O. 77 / 24 DE SEPTIEMBRE DE 2019 / DECRETO 346
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
+Único.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-P.O. 12 DE JULIO DE 2019.
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los dos días del mes de septiembre del año dos mil diecinueve.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO 308.- SE REFORMA EL PÁRRAFO TERCERO, DE LA FRACCIÓN III, DEL ARTÍCULO 101, DEL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA”.]*
+P.O. 98 / 06 DE DICIEMBRE DE 2019 / DECRETO 377
 
-**Artículo ÚNICO.**
+Único.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los treinta días del mes de octubre del año dos mil diecinueve.
 
-P.O. 12 DE JULIO DE 2019.
+P.O. 98 / 06 DE DICIEMBRE DE 2019 / DECRETO 389
 
-*[N. DE E. TRANSITORIO DEL "DECRETO 309.- SE REFORMA LA DENOMINACIÓN DEL CAPÍTULO SEXTO DEL TÍTULO QUINTO DEL LIBRO SEGUNDO, DEL APARTADO PRIMERO Y LA DENOMINACIÓN DEL ARTÍCULO 236; SE ADICIONAN LAS FRACCIONES III Y IV AL ARTÍCULO 236 AL CÓDIGO PENAL DEL ESTADO LIBRE Y SOBERANO DE COAHUILA".]*
+ARTÍCULO PRIMERO.- El presente decreto iniciará su vigencia el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-**Artículo ÚNICO.**
+ARTÍCULO SEGUNDO.- Publíquese en el Periódico Oficial del Estado, una vez que haya entrado en vigor el Decreto No. 377 expedido por esta legislatura el 30 de octubre de 2019.
 
-El presente decreto iniciará su vigencia el día siguiente al de su publicación en el Periódico Oficial del Estado.
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los seis días del mes de noviembre del año dos mil diecinueve.
 
-P.O. 23 DE AGOSTO DE 2019.
+P.O. 102 / 20 DE DICIEMBRE DE 2019 / DECRETO 403
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 332.- SE MODIFICA EL ARTÍCULO 90 EN SU INCISO 2) Y AL 184 SE LE ADICIONA LA FRACCIÓN XVII, DEL CÓDIGO PENAL PARA EL ESTADO DE COAHUILA DE ZARAGOZA”.]*
+ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-**Transitorio PRIMERO.**
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los veintinueve días del mes de noviembre del año dos mil diecinueve.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Coahuila de Zaragoza.
+P.O. 102 / 20 DE DICIEMBRE DE 2019 / DECRETO 404
 
-**Transitorio SEGUNDO.**
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-Se derogan todas las disposiciones que se opongan al presente decreto.
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los veintinueve días del mes de noviembre del año dos mil diecinueve.
 
-P.O. 24 DE SEPTIEMBRE DE 2019.
+P.O. 007 / 24 DE ENERO DE 2020 / DECRETO 434
 
-*[N. DE E. TRANSITORIO DEL “DECRETO 346.- SE REFORMA: EL SEGUNDO PÁRRAFO, LA FRACCIÓN II Y LA FRACCIÓN V DEL ARTÍCULO 188; SE ADICIONA: LA FRACCIÓN VI Y LA FRACCIÓN VII, DEL MISMO ARTÍCULO DEL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA”.]*
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación el Periódico Oficial del Gobierno del Estado.
 
-**Transitorio Único.**
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los once días del mes de diciembre del año dos mil diecinueve.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+P.O. 009 / 31 DE ENERO DE 2020 / DECRETO 497
 
-P.O. 6 DE DICIEMBRE DE 2019.
+PRIMERO.- Publíquese el presente Decreto en el Periódico Oficial del Gobierno del Estado.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO 377.- SE ADICIONA LA FRACCIÓN X AL ARTÍCULO 285 DEL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA”.]*
+SEGUNDO.- La publicación referida en el artículo transitorio primero deberá hacerse una vez que haza entrado en vigor el Decreto 403, de 2019.
 
-**Transitorio Único.**
+TERCERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los diecinueve días del mes de diciembre del año dos mil diecinueve.
 
-P.O. 6 DE DICIEMBRE DE 2019.
+P.O. 017 / 28 DE FEBRERO DE 2020 / DECRETO 556
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 389.- SE ADICIONA UNA FRACCIÓN XI AL ARTÍCULO 285 DEL CÓDIGO PENAL DE COAHUILA, PARA EL EFECTO DE INCORPORAR EXPRESAMENTE COMO CALIFICATIVA ESPECIAL EL DELITO DE ROBO DE VEHÍCULO AUTOMOTOR Y RETENCIÓN DE SU CONDUCTOR Y/O SUS OCUPANTES, IMPIDIÉNDOLES MOMENTÁNEAMENTE DENUNCIAR TAL ILÍCITO Y SOLICITAR EL AUXILIO CORRESPONDIENTE”.]*
+PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-**Artículo PRIMERO.**
+SEGUNDO.- Se derogan todas las disposiciones legales que se opongan al presente decreto.
 
-El presente decreto iniciará su vigencia el día siguiente al de su publicación en el Periódico Oficial del Estado.
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los diecinueve días del mes de febrero del año dos mil veinte.
 
-**Artículo SEGUNDO.**
+P.O. 025 / 27 DE MARZO DE 2020 / DECRETO 574
 
-Publíquese en el Periódico Oficial del Estado, una vez que haya entrado en vigor el Decreto No. 377 expedido por esta legislatura el 30 de octubre de 2019.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-P.O. 20 DE DICIEMBRE DE 2019.
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los once días del mes de marzo del año dos mil veinte.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO 403.- SE REFORMA EL ARTÍCULO 201 DEL CÓDIGO PENAL PARA EL ESTADO DE COAHUILA DE ZARAGOZA”.]*
+P.O. 051 / 26 DE JUNIO DE 2020 / DECRETO 606
 
-**Transitorio ÚNICO.**
+ÚNICO.- El presente decreto iniciará su vigencia el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los veintisiete días del mes de mayo del año dos mil veinte.
 
-P.O. 20 DE DICIEMBRE DE 2019.
+P.O. 051 / 26 DE JUNIO DE 2020 / DECRETO 607
 
-*[N. DE E. TRANSITORIO DEL “DECRETO 404.- SE ADICIONA UN SEGUNDO PÁRRAFO AL ARTÍCULO 313 DEL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA”.]*
+ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-**Artículo ÚNICO.**
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los veintisiete días del mes de mayo del año dos mil veinte.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+P.O. 051 / 26 DE JUNIO DE 2020 / DECRETO 650
 
-P.O. 24 DE ENERO DE 2020.
+ÚNICO. - El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO 434.- SE MODIFICA EL PRIMER PÁRRAFO DEL ARTÍCULO 57 DEL CÓDIGO PENAL DEL ESTADO DE COAHUILA DE ZARAGOZA, PUBLICADO EN EL PERIÓDICO OFICIAL, EL 27 DE OCTUBRE DE 2017”.]*
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los veinticuatro días del mes de junio del año dos mil veinte.
 
-**Artículo ÚNICO.**
+P.O. 055 / 10 DE JULIO DE 2020 / DECRETO 638
 
-El presente Decreto entrará en vigor al día siguiente de su publicación el Periódico Oficial del Gobierno del Estado.
+ARTÍCULO ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-P.O. 31 DE ENERO DE 2020.
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los veinticuatro días del mes de junio del año dos mil veinte.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 497.- SE ADICIONA UN ÚLTIMO PÁRRAFO AL ARTÍCULO 201 DEL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA”.]*
+P.O. 63 / 07 DE AGOSTO DE 2020 / DECRETO 664
 
-**Transitorio PRIMERO.**
+PRIMERO.- El presente decreto entrará en vigor a los treinta días naturales posteriores al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-Publíquese el presente Decreto en el Periódico Oficial del Gobierno del Estado.
+SEGUNDO.- Se derogan todas las disposiciones que se opongan a este decreto.
 
-**Transitorio SEGUNDO.**
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los treinta días del mes de junio del año dos mil veinte.
 
-La publicación referida en el artículo transitorio primero deberá hacerse una vez que haza (sic) entrado en vigor el Decreto 403, de 2019.
+P.O. 63 / 07 DE AGOSTO DE 2020 / DECRETO 687
 
-**Transitorio TERCERO.**
+ARTÍCULO ÚNICO.- El presente decreto iniciará su vigencia el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los treinta días del mes de junio del año dos mil veinte.
 
-P.O. 28 DE FEBRERO DE 2020.
+P.O. 84 / 20 DE OCTUBRE DE 2020 / DECRETO 731
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO 556.- SE ADICIONA EL NUMERAL 10 A LA FRACCIÓN III DEL ARTÍCULO 102; Y SE DEROGA LA FRACCIÓN VII DEL ARTÍCULO 284, DEL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA".]*
+ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación el Periódico Oficial del Gobierno del Estado.
 
-**Transitorio PRIMERO.**
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los veintitrés días del mes de septiembre del año dos mil veinte.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
+P.O. 92 / 17 DE NOVIEMBRE DE 2020 / DECRETO 749
 
-**Transitorio SEGUNDO.**
+ÚNICO.- Las presentes modificaciones al Código Penal de Coahuila de Zaragoza, entrarán en vigor el día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-Se derogan todas las disposiciones legales que se opongan al presente decreto.
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los siete días del mes de octubre del año dos mil veinte.
 
-P.O. 27 DE MARZO DE 2020.
+P.O. 92 / 17 DE NOVIEMBRE DE 2020 / DECRETO 765
 
-*[N. DE E. TRANSITORIO DEL "DECRETO 574.- SE REFORMA EL INCISO A) DE LA FRACCIÓN VII DEL ARTÍCULO 252 DEL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA".]*
+ÚNICO.- El presente decreto, entrará en vigor al día siguiente de su publicación en el Periódico Oficial de Gobierno del Estado.
 
-**Artículo ÚNICO.**
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los quince días del mes de octubre del año dos mil veinte.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+P.O. 95 / 27 DE NOVIEMBRE DE 2020 / DECRETO 784
 
-P.O. 26 DE JUNIO DE 2020.
+PRIMERO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO 606.- SE ADICIONA UNA FRACCIÓN XII AL ARTÍCULO 284 DEL CÓDIGO PENAL PARA EL ESTADO DE COAHUILA DE ZARAGOZA”.]*
+SEGUNDO.- Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-**Transitorio ÚNICO.**
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los veintiocho días del mes de octubre del año dos mil veinte.
 
-El presente decreto iniciará su vigencia el día siguiente al de su publicación en el Periódico Oficial del Estado.
+P.O. 95 / 27 DE NOVIEMBRE DE 2020 / DECRETO 802
 
-P.O. 26 DE JUNIO DE 2020.
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor a los ciento ochenta días hábiles, contados a partir de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO 607.- SE REFORMA LA FRACCIÓN XIII DEL ARTÍCULO 184 Y SE ADICIONAN: UN ANTEPENÚLTIMO PÁRRAFO RECORRIÉNDOSE LOS SIGUIENTES PÁRRAFOS DEL ARTÍCULO 239, LAS FRACCIONES VIII Y IX AL ARTÍCULO 303 Y EL ARTÍCULO 314 BIS DEL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA”.]*
+ARTÍCULO SEGUNDO.- Las reformas y adiciones realizadas al Código Penal de Coahuila de Zaragoza, entrarán en vigor a los ciento ochenta días hábiles, contados a partir de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-**Transitorio ÚNICO.**
+ARTÍCULO TERCERO.- En un plazo que no exceda de ciento ochenta días hábiles, contados a partir de la entrada en vigor del presente Decreto, el Congreso del Estado de Coahuila de Zaragoza deberá realizar las adecuaciones necesarias a la legislación estatal.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTÍCULO CUARTO.- La Secretaría deberá expedir las bases y reglas de operación del Fondo Estatal de Responsabilidad Ambiental.
 
-P.O. 26 DE JUNIO DE 2020.
+ARTÍCULO QUINTO.- Se derogan todas las disposiciones que se opongan a lo previsto en el presente Decreto.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO 650.- SE REFORMA EL ARTÍCULO 225, SEGUNDO PÁRRAFO Y EL ARTÍCULO 229, FRACCIÓN II DEL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA”.]*
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los doce días del mes de noviembre del año dos mil veinte.
 
-**Transitorio ÚNICO.**
+P.O. 97 / 04 DE DICIEMBRE DE 2020 / DECRETO 766
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
+ÚNICO.- El presente Decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-P.O. 10 DE JULIO DE 2020.
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los quince días del mes de octubre del año dos mil veinte.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO 638.- SE ADICIONA UN TERCER PÁRRAFO AL ARTÍCULO 453 DEL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA”.]*
+P.O. 97 / 04 DE DICIEMBRE DE 2020 / DECRETO 767
 
-**Artículo ÚNICO.**
+ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los quince días del mes de octubre del año dos mil veinte.
 
-P.O. 7 DE AGOSTO DE 2020.
+P.O. 97 / 04 DE DICIEMBRE DE 2020 / DECRETO 768
 
-*[N. DE E. TRANSITORIO DEL “DECRETO 664.- SE ADICIONA LA FRACCIÓN VII DEL APARTADO A Y LA FRACCIÓN III DEL APARTADO B DEL ARTÍCULO 175, Y UN TERCER PÁRRAFO AL ARTÍCULO 176, DEL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA”.]*
+ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-**Transitorio PRIMERO.**
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los quince días del mes de octubre del año dos mil veinte.
 
-El presente decreto entrará en vigor a los treinta días naturales posteriores al de su publicación en el Periódico Oficial del Gobierno del Estado.
+P.O. 97 / 04 DE DICIEMBRE DE 2020 / DECRETO 769
 
-**Transitorio SEGUNDO.**
+ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-Se derogan todas las disposiciones que se opongan a este decreto.
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los quince días del mes de octubre del año dos mil veinte.
 
-P.O. 7 DE AGOSTO DE 2020.
+P.O. 101 / 18 DE DICIEMBRE DE 2020 / DECRETO 785
 
-*[N. DE E. TRANSITORIO DEL “DECRETO 687.- SE ADICIONA EL ARTÍCULO 313 BIS AL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA”.]*
+ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-**Artículo ÚNICO.**
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los veintiocho días del mes de octubre del año dos mil veinte.
 
-El presente decreto iniciará su vigencia el día siguiente al de su publicación en el Periódico Oficial del Estado.
+P.O. 101 / 18 DE DICIEMBRE DE 2020 / DECRETO 786
 
-P.O. 20 DE OCTUBRE DE 2020.
+PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-*[N. DE E. TRANSITORIO DEL "DECRETO 731.- SE REFORMA LA FRACCIÓN XVI DEL ARTÍCULO 5 Y LA FRACCIÓN IV DEL ARTÍCULO 28 DE LA LEY DE LOS DERECHOS DE LAS PERSONAS ADULTAS MAYORES DEL ESTADO DE COAHUILA DE ZARAGOZA; Y SE REFORMA EL PRIMER PÁRRAFO DEL ARTÍCULOS (SIC) 211 Y SE ADICIONA UN PÁRRAFO AL FINAL, ASIMISMO SE REFORMA EL PRIMER PÁRRAFO DEL ARTÍCULO 212 Y EL ARTÍCULO 254 DEL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA".]*
+SEGUNDO.- Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-**Transitorio ÚNICO.**
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los veintiocho días del mes de octubre del año dos mil veinte.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación (sic) el Periódico Oficial del Gobierno del Estado.
+P.O. 08 / 26 DE ENERO DE 2021 / DECRETO 809
 
-P.O. 27 DE OCTUBRE DE 2020.
+ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO 780.- SE ADICIONA UN ÚLTIMO PÁRRAFO AL ARTÍCULO 291 DEL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA”.]*
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los veinticinco días del mes de noviembre del año dos mil veinte.
 
-**Transitorio PRIMERO.**
+P.O. 08 / 26 DE ENERO DE 2021 / DECRETO 810
 
-El presente decreto, entrará en vigor al día siguiente de su publicación en el Periódico Oficial de (sic) Gobierno del Estado.
+ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-P.O. 17 DE NOVIEMBRE DE 2020.
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los veinticinco días del mes de noviembre del año dos mil veinte.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO 749.- SE MODIFICA EL ARTÍCULO 229 Y 232, DEL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA”.]*
+P.O. 08 / 26 DE ENERO DE 2021 / DECRETO 811
 
-**Transitorio ÚNICO.**
+ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-Las presentes modificaciones al Código Penal de Coahuila de Zaragoza, entrarán en vigor el día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los veinticinco días del mes de noviembre del año dos mil veinte.
 
-P.O. 17 DE NOVIEMBRE DE 2020.
+P.O. 13 / 12 DE FEBRERO DE 2021 / DECRETO 897
 
-*[N. DE E. TRANSITORIO DEL “DECRETO 765.- SE REFORMA: EL PRIMER PÁRRAFO DEL ARTÍCULO 226, EL PRIMERO Y SEGUNDO PÁRRAFOS DEL ARTÍCULO 227 Y LA FRACCIÓN I DEL ARTÍCULO 237 DEL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA”.]*
+PRIMERO.- El presente decreto entrará en vigor a partir del día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Coahuila de Zaragoza.
 
-**Transitorio ÚNICO.**
+SEGUNDO.- Se derogan todas las disposiciones que se opongan al presente decreto.
 
-El presente decreto, entrará en vigor al día siguiente de su publicación en el Periódico Oficial de Gobierno del Estado.
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los veintitrés días del mes de diciembre del año dos mil veinte.
 
-P.O. 27 DE NOVIEMBRE DE 2020.
+P.O. 13 / 12 DE FEBRERO DE 2021 / DECRETO 898
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 784.- SE REFORMA LA FRACCIÓN XVI Y XVIII DEL ARTÍCULO 3 Y SE REFORMAN LOS ARTÍCULOS 15 FRACCIÓN III Y 17 FRACCIÓN VI DE LA LEY PARA PROMOVER LA IGUALDAD Y PREVENIR LA DISCRIMINACIÓN EN EL ESTADO DE COAHUILA DE ZARAGOZA; SE REFORMAN LOS ARTÍCULOS 93 PÁRRAFO SEGUNDO APARTADO B FRACCIÓN V Y 94 APARTADO B FRACCIÓN VII DEL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA; SE REFORMAN LOS ARTÍCULO 20 PÁRRAFO SEGUNDO Y 169 FRACCIÓN III NUMERAL 7 DE LA LEY DE ACCESO A LA INFORMACIÓN PÚBLICA PARA EL ESTADO DE COAHUILA DE ZARAGOZA; SE REFORMAN LOS ARTÍCULOS 9 FRACCIÓN V Y 48 FRACCIÓN VI DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA PARA EL ESTADO DE COAHUILA DE ZARAGOZA; SE REFORMAN LOS ARTÍCULOS 5 FRACCIÓN VIII, 18 FRACCIÓN IV Y 35 FRACCIÓN X DE LA LEY DE ASENTAMIENTOS HUMANOS, ORDENAMIENTO TERRITORIAL Y DESARROLLO URBANO DEL ESTADO DE COAHUILA DE ZARAGOZA; SE REFORMA EL ARTÍCULO 6 FRACCIÓN IV DE LA LEY DE ASISTENCIA SOCIAL Y PROTECCIÓN DE DERECHOS DEL ESTADO DE COAHUILA DE ZARAGOZA; SE REFORMA EL ARTÍCULO 15 BIS PÁRRAFO PRIMERO FRACCIÓN VI DE LA LEY DE PLANEACIÓN PARA EL DESARROLLO DEL ESTADO DE COAHUILA DE ZARAGOZA; SE REFORMAN LOS ARTÍCULOS 144 PÁRRAFO TERCERO Y 147 FRACCIÓN V DE LA LEY DE PROTECCIÓN DE DATOS PERSONALES EN POSESIÓN DE SUJETOS OBLIGADOS DEL ESTADO DE COAHUILA DE ZARAGOZA; SE REFORMAN LOS ARTÍCULOS 7 PÁRRAFO SEXTO, 12 PÁRRAFO TERCERO, 82 PÁRRAFO PRIMERO, 85 PÁRRAFO SEGUNDO Y 145 PÁRRAFO TERCERO FRACCIÓN IV DE LA LEY DE VÍCTIMAS PARA EL ESTADO DE COAHUILA DE ZARAGOZA; SE REFORMA EL ARTÍCULO 82 BIS PÁRRAFO TERCERO FRACCIÓN IV DE LA LEY DEL EQUILIBRIO ECOLÓGICO Y LA PROTECCIÓN AL AMBIENTE DEL ESTADO DE COAHUILA DE ZARAGOZA; SE REFORMAN LOS ARTÍCULOS 41 PÁRRAFO PRIMERO, 45 PÁRRAFO SEGUNDO, 53 FRACCIÓN XIII Y 258 PÁRRAFO CUARTO DE LA LEY DEL SISTEMA INTEGRAL DE JUSTICIA PARA ADOLESCENTES DEL ESTADO DE COAHUILA DE ZARAGOZA; SE REFORMA EL ARTÍCULO 19 PÁRRAFO SEGUNDO DE LA LEY PARA LA FAMILIA DE COAHUILA DE ZARAGOZA; SE REFORMA EL ARTÍCULO 5 PÁRRAFO PRIMERO FRACCIÓN IV DE LA LEY PARA PREVENIR Y SANCIONAR LA TORTURA EN EL ESTADO DE COAHUILA DE ZARAGOZA; SE REFORMA EL ARTÍCULO 68 PÁRRAFO SEGUNDO DE LA LEY ESTATAL DE EDUCACIÓN; SE REFORMA EL ARTÍCULO 53 DE LA LEY ESTATAL DE SALUD”.]*
+PRIMERO.- El presente decreto, entrará en vigor al día siguiente de su publicación en el Periódico Oficial de Gobierno del Estado.
 
-**Transitorio PRIMERO.**
+SEGUNDO.- Se derogan todas las disposiciones legales que se opongan al presente Decreto.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los veintitrés días del mes de diciembre del año dos mil veinte.
 
-**Transitorio SEGUNDO.**
+P.O. 13 / 12 DE FEBRERO DE 2021 / DECRETO 899
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-P.O. 27 DE NOVIEMBRE DE 2020.
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los veintitrés días del mes de diciembre del año dos mil veinte.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO 802.- SE CREA LA LEY DE RESPONSABILIDAD AMBIENTAL DEL ESTADO DE COAHUILA DE ZARAGOZA".]*
+P.O. 13 / 12 DE FEBRERO DE 2021 / DECRETO 900
 
-**Artículo PRIMERO.**
+PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente Decreto entrará en vigor a los ciento ochenta días hábiles, contados a partir de su publicación en el Periódico Oficial del Gobierno del Estado.
+SEGUNDO.- Se derogan las disposiciones que se opongan al presente decreto.
 
-**Artículo SEGUNDO.**
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los veintitrés días del mes de diciembre del año dos mil veinte.
 
-Las reformas y adiciones realizadas al Código Penal de Coahuila de Zaragoza, entrarán en vigor a los ciento ochenta días hábiles, contados a partir de su publicación en el Periódico Oficial del Gobierno del Estado.
+P.O. 13 / 12 DE FEBRERO DE 2021 / DECRETO 901
 
-**Artículo TERCERO.**
+PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-En un plazo que no exceda de ciento ochenta días hábiles, contados a partir de la entrada en vigor del presente Decreto, el Congreso del Estado de Coahuila de Zaragoza deberá realizar las adecuaciones necesarias a la legislación estatal.
+SEGUNDO.- Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-**Artículo CUARTO.**
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los veintitrés días del mes de diciembre del año dos mil veinte.
 
-La Secretaría deberá expedir las bases y reglas de operación del Fondo Estatal de Responsabilidad Ambiental.
+P.O. 13 / 12 DE FEBRERO DE 2021 / DECRETO 902
 
-**Artículo QUINTO.**
+Único.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-Se derogan todas las disposiciones que se opongan a lo previsto en el presente Decreto.
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los veintitrés días del mes de diciembre del año dos mil veinte.
 
-P.O. 4 DE DICIEMBRE DE 2020.
+P.O. 16 / 23 DE FEBRERO DE 2021 / DECRETO 984
 
-*[N. DE E. TRANSITORIO DEL “DECRETO 766.- SE REFORMA EL ARTÍCULO 216 DEL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA”.]*
+ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-**Transitorio ÚNICO.**
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los treinta días del mes de diciembre del año dos mil veinte.
 
-El presente Decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
+P.O. 16 / 23 DE FEBRERO DE 2021 / DECRETO 985
 
-P.O. 4 DE DICIEMBRE DE 2020.
+ARTÍCULO ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO 767.- SE REFORMA LA FRACCIÓN I DEL ARTÍCULO 291 DEL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA”.]*
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los treinta días del mes de diciembre del año dos mil veinte.
 
-**Transitorio ÚNICO.**
+P.O. 16 / 23 DE FEBRERO DE 2021 / DECRETO 986
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
+ÚNICO. - El presente decreto, entrará en vigor al día siguiente de su publicación en el Periódico Oficial de Gobierno del Estado.
 
-P.O. 4 DE DICIEMBRE DE 2020.
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los treinta días del mes de diciembre del año dos mil veinte.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO 768.- SE ADICIONA UN CUARTO PÁRRAFO A LA FRACCIÓN III DEL ARTÍCULO 333 DEL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA”.]*
+P.O. 16 / 23 DE FEBRERO DE 2021 / DECRETO 987
 
-**Transitorio ÚNICO.**
+PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
+SEGUNDO.- Se derogan las disposiciones que se opongan al presente decreto.
 
-P.O. 4 DE DICIEMBRE DE 2020.
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los treinta días del mes de diciembre del año dos mil veinte.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO 769.- SE REFORMAN EL PRIMER PÁRRAFO Y LA FRACCIÓN V DEL INCISO B, Y EL PRIMER PÁRRAFO DEL INCISO C DEL ARTÍCULO 261 DEL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA”.]*
+P.O. 16 / 23 DE FEBRERO DE 2021 / DECRETO 988
 
-**Transitorio ÚNICO.**
+ARTÍCULO ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los treinta días del mes de diciembre del año dos mil veinte.
 
-P.O. 18 DE DICIEMBRE DE 2020.
+P.O. 44 / 01 DE JUNIO DE 2021 / DECRETO 067
 
-*[N. DE E. TRANSITORIO DEL "DECRETO 785.- SE REFORMA EL INCISO 6, DE LA FRACCIÓN III, DEL ARTÍCULO 102 DEL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA".]*
+ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-**Transitorio ÚNICO.**
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los veinticinco días del mes de mayo del año dos mil veintiuno.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
+P.O. 01 / 03 DE ENERO DE 2023 / DECRETO 309
 
-P.O. 18 DE DICIEMBRE DE 2020.
+ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-*[N. DE E. TRANSITORIOS DEL"DECRETO 786.- SE REFORMAN LAS FRACCIONES IV Y V DEL APARTADO B Y SE ADICIONA UN ÚLTIMO PÁRRAFO AL ARTÍCULO 261 DEL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA".]*
+DADO en el Salón de Sesiones del Congreso del Estado, en la Ciudad de Saltillo, Coahuila de Zaragoza, a los quince días del mes de noviembre del año dos mil veintidós.
 
-**Transitorio PRIMERO.**
+P.O. 95 / 28 DE NOVIEMBRE DE 2023 / DECRETO 553
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-**Transitorio SEGUNDO.**
+ARTÍCULO SEGUNDO.- Se derogan todas las disposiciones en contrario a este Decreto.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los veinticuatro días del mes de octubre del año dos mil veintitrés.
 
-P.O. 26 DE ENERO DE 2021.
+P.O. 95 / 28 DE NOVIEMBRE DE 2023 / DECRETO 555
 
-*[N. DE E. TRANSITORIO DEL “DECRETO 809.- SE REFORMA EL CUARTO PÁRRAFO DEL ARTÍCULO 211 Y EL SEGUNDO PÁRRAFO DEL ARTÍCULO 212 DEL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA”.]*
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-**Transitorio ÚNICO.**
+ARTÍCULO SEGUNDO.- Se derogan todas las disposiciones en contrario a este Decreto.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los veinticuatro días del mes de octubre del año dos mil veintitrés.
 
-P.O. 26 DE ENERO DE 2021.
+P.O. 95 / 28 DE NOVIEMBRE DE 2023 / DECRETO 556
 
-*[N. DE E. TRANSITORIO DEL “DECRETO 810.- SE REFORMA EL SEGUNDO PÁRRAFO DE LA FRACCIÓN I DEL ARTÍCULO 237 DEL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA”.]*
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-**Transitorio ÚNICO.**
+ARTÍCULO SEGUNDO.- Se derogan todas las disposiciones en contrario a este Decreto.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los veinticuatro días del mes de octubre del año dos mil veintitrés.
 
-P.O. 26 DE ENERO DE 2021.
+P.O. 98 / 08 DE DICIEMBRE DE 2023 / DECRETO 567
 
-*[N. DE E. TRANSITORIO DEL “DECRETO 811.- SE ADICIONA LA FRACCIÓN VI AL ARTÍCULO 231 DEL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA”.]*
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-**Transitorio ÚNICO.**
+ARTÍCULO SEGUNDO.- Se derogan todas las disposiciones en contrario a este Decreto.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los catorce días del mes de noviembre del año dos mil veintitrés.
 
-P.O. 12 DE FEBRERO DE 2021.
+P.O. 97 / 03 DE DICIEMBRE DE 2024 / DECRETO 136
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 897.- SE REFORMA EL PRIMER PÁRRAFO DEL ARTICULO 213 Y EL ARTÍCULO 307 DEL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA”.]*
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-**Transitorio PRIMERO.**
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los veintiocho días del mes de noviembre del año dos mil veinticuatro.
 
-El presente decreto entrará en vigor a partir del día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Coahuila de Zaragoza.
+P.O. 44 / 03 DE JUNIO DE 2025 / DECRETO 251
 
-**Transitorio SEGUNDO.**
+ARTÍCULO ÚNICO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-Se derogan todas las disposiciones que se opongan al presente decreto.
+DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los trece días del mes de mayo del año dos mil veinticinco.
 
-P.O. 12 DE FEBRERO DE 2021.
+P.O. 79 / 03 DE OCTUBRE DE 2025 / DECRETO 300
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO 898.- SE REFORMA EL PRIMER PÁRRAFO DEL ARTÍCULO 399 DEL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA".]*
+ARTÍCULO ÚNICO.- El presente Decreto, entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-**Transitorio PRIMERO.**
+DADO en el Salón de Sesiones del Congreso del Estado, en la Ciudad de Saltillo, Coahuila de Zaragoza, a los diecisiete días del mes de septiembre del año dos mil veinticinco.
 
-El presente decreto, entrará en vigor al día siguiente de su publicación en el Periódico Oficial de (sic) Gobierno del Estado.
+P.O. 79 / 03 DE OCTUBRE DE 2025 / DECRETO 301
 
-**Transitorio SEGUNDO.**
+ARTÍCULO ÚNICO.- El presente Decreto, entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-Se derogan todas las disposiciones legales que se opongan al presente Decreto.
+DADO en el Salón de Sesiones del Congreso del Estado, en la Ciudad de Saltillo, Coahuila de Zaragoza, a los diecisiete días del mes de septiembre del año dos mil veinticinco.
 
-P.O. 12 DE FEBRERO DE 2021.
+P.O. 103 / 26 DE DICIEMBRE DE 2025 / DECRETO 417
 
-*[N. DE E. TRANSITORIO DEL “DECRETO 899.- SE MODIFICA EL CONTENIDO DEL ARTÍCULO 268 DEL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA”.]*
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-**Transitorio ÚNICO.**
+ARTÍCULO SEGUNDO. En los procesos penales pendientes de dictarse sentencia en primera y segunda instancia, se estará a lo dispuesto por el artículo cuarto transitorio de la Ley General para la Prevención, Investigación y Sanción en Materia del Delito de Extorsión, Reglamentaria de la fracción XXI, del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
-
-P.O. 12 DE FEBERO DE 2021.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO 900.- SE ADICIONA EL ARTÍCULO 360 BIS AL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA”.]*
-
-**Transitorio PRIMERO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-**Transitorio SEGUNDO.**
-
-Se derogan las disposiciones que se opongan al presente decreto.
-
-P.O. 12 DE FEBRERO DE 2021.
-
-*[N. DE E. TRANSITORIOS DEL "DECRETO 901.- SE REFORMA EL SEGUNDO PÁRRAFO DE LA FRACCIÓN IV Y EL SEGUNDO PÁRRAFO DE LA FRACCIÓN V DEL APARTADO B Y SE ADICIONA UN ÚLTIMO PÁRRAFO AL ARTÍCULO 261 DEL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA".]*
-
-**Transitorio PRIMERO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-**Transitorio SEGUNDO.**
-
-Se derogan todas las disposiciones que se opongan al presente Decreto.
-
-P.O. 12 DE FEBRERO DE 2021.
-
-*[N. DE E. TRANSITORIO DEL “DECRETO 902.- SE REFORMAN LOS ARTÍCULOS 455 Y 457 DEL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA”.]*
-
-**Transitorio Único.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
-
-P.O. 23 DE FEBRERO DE 2021.
-
-*[N. DE E. TRANSITORIO DEL "DECRETO 984.- SE REFORMA EL CUARTO PÁRRAFO DEL ARTÍCULO 194 DEL CÓDIGO PENAL PARA EL ESTADO DE COAHUILA DE ZARAGOZA".]*
-
-**Transitorio ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-P.O. 23 DE FEBRERO DE 2021.
-
-*[N. DE E. TRANSITORIO DEL “DECRETO 985.- SE REFORMA EL PÁRRAFO SEGUNDO Y SE ADICIONA UN PÁRRAFO TERCERO A LA FRACCIÓN II DEL ARTÍCULO 273 DEL CÓDIGO PENAL PARA EL ESTADO DE COAHUILA DE ZARAGOZA”.]*
-
-**Artículo ÚNICO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-P.O. 23 DE FEBRERO DE 2021.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO 986.- SE REFORMA LA FRACCIÓN IX DEL ARTÍCULO 285 DEL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA”.]*
-
-**Transitorio ÚNICO.**
-
-El presente decreto, entrará en vigor al día siguiente de su publicación en el Periódico Oficial de Gobierno del Estado.
-
-P.O. 23 DE FEBRERO DE 2021.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO 987.- SE REFORMAN LA FRACCIÓN IV DEL ARTÍCULO 188 DEL CÓDIGO PENAL DEL ESTADO DE COAHUILA DE ZARAGOZA”.]*
-
-**Transitorio PRIMERO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-**Transitorio SEGUNDO.**
-
-Se derogan las disposiciones que se opongan al presente decreto.
-
-P.O. 23 DE FEBRERO DE 2021.
-
-*[N. DE E. TRANSITORIO DEL “DECRETO 988.- SE REFORMA EL SEGUNDO PÁRRAFO DEL ARTÍCULO 291 DEL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA”.]*
-
-**Artículo ÚNICO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-P.O. 1 DE JUNIO DE 2021.
-
-*[N. DE E. TRANSITORIO DEL "DECRETO 67.- SE REFORMA EL PRIMER PÁRRAFO DEL ARTÍCULO 268 DEL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA".]*
-
-**Transitorio ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-P.O. 3 DE ENERO DE 2023.
-
-*[N. DE E. TRANSITORIO DEL “DECRETO 309.- SE REFORMA EL ARTÍCULO 268 DEL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA”.]*
-
-**Transitorio ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-P.O. 28 DE NOVIEMBRE DE 2023.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO 555.- SE REFORMA LA FRACCIÓN V, EL SEGUNDO PÁRRAFO DEL ARTÍCULO 188, EL PRIMER PÁRRAFO DEL ARTÍCULO 251, EL ARTÍCULO 252, EL TERCER PÁRRAFO DEL ARTÍCULO 351; SE ADICIONA UN TERCER PÁRRAFO, RECORRIÉNDOSE LOS ULTERIORES DEL ARTÍCULO 188, DEL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA”.]*
-
-**Artículo PRIMERO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-**Artículo SEGUNDO.**
-
-Se derogan todas las disposiciones en contrario a este Decreto.
-
-P.O. 28 DE NOVIEMBRE DE 2023.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO 556.- SE ADICIONA EL NUMERAL 4), AL PÁRRAFO QUINTO, DEL ARTÍCULO 201 DEL CÓDIGO PENAL DE COAHUILA DE 8 ZARAGOZA”.]*
-
-**Artículo PRIMERO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-**Artículo SEGUNDO.**
-
-Se derogan todas las disposiciones en contrario a este Decreto.
-
-P.O. 28 DE NOVIEMBRE DE 2023.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO 553.- SE ADICIONAN LOS ARTÍCULOS 236 BIS, 236 TER Y 236 QUÁTER DEL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA; SE ADICIONA LA FRACCIÓN XIII, RECORRIENDO LA ULTERIOR DEL ARTÍCULO 8 DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DEL ESTADO DE COAHUILA DE ZARAGOZA”.]*
-
-**Artículo PRIMERO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-**Artículo SEGUNDO.**
-
-Se derogan todas las disposiciones en contrario a este Decreto.
-
-P.O. 8 DE DICIEMBRE DE 2023.
-
-*[N. DE E. TRANSITORIOS DEL "DECRETO 567.- SE REFORMA LA DENOMINACIÓN DEL TÍTULO DÉCIMO Y LA DENOMINACIÓN DE SU CAPÍTULO ÚNICO, Y EL ARTÍCULO 261, DEL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA".]*
-
-**Artículo PRIMERO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-**Artículo SEGUNDO.**
-
-Se derogan todas las disposiciones en contrario a este Decreto.
-
-P.O. 3 DE DICIEMBRE DE 2024.
-
-*[N. DE E. TRANSITORIO DEL "DECRETO 136.- SE REFORMA EL PÁRRAFO PRIMERO DEL ARTÍCULO 298; EL ARTÍCULO 299 Y EL ARTÍCULO 300; SE ADICIONA EL ARTÍCULO 302 BIS, TODOS DEL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA".]*
-
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-P.O. 3 DE JUNIO DE 2025.
-
-*[N. DE E. TRANSITORIO DEL "DECRETO 251.- SE REFORMA EL SEGUNDO PÁRRAFO DEL ARTÍCULO 46 Y EL ARTÍCULO 420; SE ADICIONA EL ARTÍCULO 340 BIS, EL ARTÍCULO 340 TER Y EL ARTÍCULO 340 QUÁTER DEL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA".]*
-
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-P.O. 3 DE OCTUBRE DE 2025.
-
-*[N. DE E. TRANSITORIO DEL “DECRETO 300.- SE ADICIONA UN SEGUNDO PÁRRAFO AL ARTÍCULO 349 DEL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA”.]*
-
-**Artículo ÚNICO.**
-
-El presente Decreto, entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-P.O. 3 DE OCTUBRE DE 2025.
-
-*[N. DE E. TRANSITORIO DEL "DECRETO 301.- SE ADICIONA UN TERCER PÁRRAFO AL ARTÍCULO 213 DEL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA".]*
-
-**Artículo ÚNICO.**
-
-El presente Decreto, entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-P.O. 26 DE DICIEMBRE DE 2025.
-
-*[N. DE E. TRANSITORIOS DEL "DECRETO 417.- SE REFORMAN Y DEROGAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA; SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DE LA SECRETARÍA DE SEGURIDAD PÚBLICA DE COAHUILA DE ZARAGOZA".]*
-
-**Artículo PRIMERO.**
-
-El presente Decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-**Artículo SEGUNDO.**
-
-En los procesos penales pendientes de dictarse sentencia en primera y segunda instancia, se estará a lo dispuesto por el artículo cuarto transitorio de la Ley General para la Prevención, Investigación y Sanción en Materia del Delito de Extorsión, Reglamentaria de la fracción XXI, del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos.
-
-**Artículo TERCERO.**
-
-Las disposiciones relativas a los delitos de extorsión previstas en el Código Penal de Coahuila de Zaragoza, vigente antes de la entrada en vigor del presente Decreto, seguirán aplicándose por los hechos realizados durante su vigencia. Asimismo, dichos preceptos seguirán aplicándose a las personas procesadas o sentenciadas por el delito de extorsión, sus modalidades, agravantes y sanciones, salvo lo dispuesto en el artículo anterior.
+ARTÍCULO TERCERO. Las disposiciones relativas a los delitos de extorsión previstas en el Código Penal de Coahuila de Zaragoza, vigente antes de la entrada en vigor del presente Decreto, seguirán aplicándose por los hechos realizados durante su vigencia. Asimismo, dichos preceptos seguirán aplicándose a las personas procesadas o sentenciadas por el delito de extorsión, sus modalidades, agravantes y sanciones, salvo lo dispuesto en el artículo anterior.
 
 Los procedimientos penales en materia de extorsión, iniciados antes de la entrada en vigor del presente Decreto, seguirán tramitándose hasta su conclusión conforme a las disposiciones aplicables antes de la vigencia del mismo.
 
-**Artículo CUARTO.**
+ARTÍCULO CUARTO. Toda referencia en la legislación estatal al delito de extorsión, se entenderá hecha al delito de extorsión previsto en la Ley General para Prevenir, Investigar y Sancionar los Delitos en Materia de Extorsión, Reglamentaria de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos.
 
-Toda referencia en la legislación estatal al delito de extorsión, se entenderá hecha al delito de extorsión previsto en la Ley General para Prevenir, Investigar y Sancionar los Delitos en Materia de Extorsión, Reglamentaria de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos.
+ARTÍCULO QUINTO. Se derogan todas las disposiciones que se opongan a este Decreto.
 
-**Artículo QUINTO.**
+Salón de Sesiones del Congreso del Estado, en la Ciudad de Saltillo, Coahuila de Zaragoza, a los veintidós días del mes de diciembre del año dos mil veinticinco.
 
-Se derogan todas las disposiciones que se opongan a este Decreto.
+P.O. 103 / 26 DE DICIEMBRE DE 2025 / DECRETO 418
 
-P.O. 26 DE DICIEMBRE DE 2025.
+ARTÍCULO PRIMERO. - El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 418.- SE REFORMA EL PRIMER PÁRRAFO DE LA FRACCIÓN IV, DEL ARTÍCULO 236; Y SE ADICIONA EL CAPÍTULO TERCERO “COHABITACIÓN FORZADA DE PERSONAS MENORES DE DIECIOCHO AÑOS DE EDAD O DE PERSONAS QUE NO TIENEN CAPACIDAD PARA COMPRENDER EL SIGNIFICADO DEL HECHO O DE PERSONAS QUE NO TIENEN CAPACIDAD PARA RESISTIRLO”, CON SU ARTÍCULO 238 BIS, AL TÍTULO SEXTO “DELITOS CONTRA EL DESARROLLO DE LA PERSONALIDAD DE MENORES DE EDAD”, DEL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA”.]*
+ARTÍCULO SEGUNDO.- Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-**Artículo PRIMERO.**
+Salón de Sesiones del Congreso del Estado, en la Ciudad de Saltillo, Coahuila de Zaragoza, a los veintidós días del mes de diciembre del año dos mil veinticinco.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+P.O. 11 / 06 DE FEBRERO DE 2026 / DECRETO 339
 
-**Artículo SEGUNDO.**
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+DADO en el Salón de Sesiones del Congreso del Estado, en la Ciudad de Saltillo, Coahuila de Zaragoza, a los quince días del mes de diciembre del año dos mil veinticinco.
 
-P.O. 6 DE FEBRERO DE 2026.
+P.O. 40 / 19 DE MAYO DE 2026 / DECRETO 447
 
-*[N. DE E. TRANSITORIO DEL “DECRETO 339.- SE REFORMA EL PRIMER PÁRRAFO DEL ARTÍCULO 405, DEL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA”.]*
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-**Artículo ÚNICO.**
+DADO en el Salón de Sesiones del Congreso del Estado, en la Ciudad de Saltillo, Coahuila de Zaragoza, a los dieciocho días del mes de marzo del año dos mil veintiséis.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
+P.O. 40 / 19 DE MAYO DE 2026 / DECRETO 452
 
-P.O. 19 DE MAYO DE 2026.
+ARTÍCULO ÚNICO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO 447.- SE REFORMA EL EPÍGRAFE; Y SE ADICIONA UN APARTADO D, Y UN ÚLTIMO PÁRRAFO AL ARTÍCULO 261, DEL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA”.]*
+DADO en el Salón de Sesiones del Congreso del Estado, en la Ciudad de Saltillo, Coahuila de Zaragoza, a los veinticuatro días del mes de marzo del año dos mil veintiséis.
 
-**Artículo ÚNICO.**
+P.O. 40 / 19 DE MAYO DE 2026 / DECRETO 453
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTÍCULO PRIMERO.- Publíquese el presente Decreto en el Periódico Oficial del Estado.
 
-P.O. 19 DE MAYO DE 2026.
+ARTÍCULO SEGUNDO.- El presente Decreto entrará en vigor al día siguiente de su publicación.
 
-*[N. DE E. TRANSITORIO DEL "DECRETO 452.- SE ADICIONA UN SEGUNDO PÁRRAFO, RECORRIENDO EL ULTERIOR AL ARTÍCULO 79 DEL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA".]*
+DADO en el Salón de Sesiones del Congreso del Estado, en la Ciudad de Saltillo, Coahuila de Zaragoza, a los veinticuatro días del mes de marzo del año dos mil veintiséis.
 
-**Artículo ÚNICO.**
+P.O. 89 / 06 DE NOVIEMBRE DE 2026 / DECRETO 530
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-P.O. 19 DE MAYO DE 2026.
+DADO en el Salón de Sesiones del Congreso del Estado, en la Ciudad de Saltillo, Coahuila de Zaragoza, a los veintisiete días del mes de octubre del año dos mil veintiséis.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 453.- SE REFORMA LA FRACCIÓN V DEL INCISO B DEL ARTÍCULO 261 DEL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA”.]*
+Resolución de la Suprema Corte de Justicia de la Nación, de fecha 09 de julio de 2019, relativa a la Acción de Inconstitucionalidad 143/2017:
 
-**Artículo PRIMERO.**
+“El Tribunal Peno, en su sesión celebrada el nueve de julio del dos mil diecinueve, resolvió la acción de inconstitucionalidad, 143/2017, promovida por la Procuraduría General de la República, en los siguientes términos:
 
-Publíquese el presente Decreto en el Periódico Oficial del Estado.
+PRIMERO. Es procedente y fundada la presente acción de inconstitucionalidad.
 
-**Artículo SEGUNDO.**
+SEGUNDO. Se declara la invalidez del artículo 9 del Código Penal del Estado de Coahuila de Zaragoza, reformado mediante Decreto Número 932, publicado en el Periódico Oficial de dicha entidad el veintidós de septiembre del dos mil diecisiete y, en vía de consecuencia, la del artículo 9 Bis del citado ordenamiento legal, así como los artículos 13 del Código Penal de Coahuila de Zaragoza, expedido mediante decreto No. 990, publicado en el Periódico Oficial de dicha entidad el veintisiete de octubre de dos mil diecisiete y 13, aparatado A, fracción I, del Código Penal de Coahuila de Zaragoza, reformado mediante Decreto Número 242, publicado en el Periódico Oficial de dicha entidad el doce de abril del dos mil diecinueve, para los efectos retroactivos precisados en el último apartado de este fallo; en la inteligencia de que dichas declaraciones de invalidez surtirán sus efectos a partir de la notificación de los puntos resolutivos de esta sentencia al Congreso del Estado de Coahuila de Zaragoza.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación.
+TERCERO. Publíquese esta resolución en el Diario Oficial de la Federación, en el Periódico Oficial del Estado de Coahuila, así como en el Semanario Judicial de la Federación y su Gaceta.”
 
-P.O. 6 DE NOVIEMBRE DE 2026.
+“El Tribunal Pleno, en su sesión celebrada el ocho de junio del dos mil veinte, resolvió la acción de inconstitucionalidad 53/2019, promovida por la Comisión Nacional de Derechos Humanos, en los términos siguientes:
 
-*[N. DE E. TRANSITORIO DEL "DECRETO 530.- SE REFORMA EL ARTÍCULO 388 DEL CÓDIGO PENAL DE COAHUILA DE ZARAGOZA".]*
+“PRIMERO. Es procedente y fundada la presente acción de inconstitucionalidad.
 
-**Artículo ÚNICO.**
+SEGUNDO. Se reconoce la validez de las porciones normativas ’y multa’ de los artículos 224, fracciones I y III, 225, párrafo primero, 226, párrafo primero, 227, párrafos primero y segundo, 229, fracciones I y III, párrafo primero, 232, 233, 235, párrafo primero, y 236, fracciones I, párrafo primero, y II párrafo primero, del Código Penal de Coahuila de Zaragoza, reformado mediante decreto 242, publicado en el Periódico Oficial de dicha entidad federativa el doce de abril del dos mil diecinueve, en atención a lo dispuesto en el considerando quinto de esta decisión.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
+TERCERO. Se declara la invalidez de los artículos 222, 225, párrafo segundo, y 229, fracción II, del Código Penal de Coahuila de Zaragoza, reformado mediante decreto 242, publicado en el Periódico Oficial de dicha entidad federativa el doce de abril del dos mil diecinueve, en atención a lo dispuesto en el considerando quinto de esta determinación, para los efectos retroactivos precisados en el considerando sexto de este fallo, en la inteligencia de que dichas declaraciones de invalidez, surtirán sus efectos a partir de la notificación de los puntos resolutivos de esta sentencia al Congreso del Estado de Coahuila de Zaragoza.
+
+CUARTO. Publíquese esta resolución en el Diario Oficial de la Federación, en el Diario Oficial de la Federación, en el Periódico Oficial del Estado de Coahuila de Zaragoza, así como en el Semanario Judicial de la Federación y su Gaceta.”.
+
+“El Tribunal Pleno, en su sesión celebrada el siete de septiembre de dos mil veinte uno, resolvió la acción de inconstitucionalidad 148/2017, promovida por la entonces Procuraduría General de la República, en los términos siguientes:
+
+"PRIMERO. Es parcialmente procedente y parcialmente fundada la presente acción de inconstitucionalidad.
+
+SEGUNDO. Se sobresee en la presente acción de inconstitucionalidad respecto del artículo 13, apartado A, del Código Penal de Coahuila de Zaragoza, expedido mediante el Decreto No.990, publicado en el Periódico Oficial de dicha entidad federativa el veintisiete de octubre de dos mil diecisiete, en términos del considerando cuarto de esta decisión.
+
+TERCERO. Se reconoce la validez el artículo 195 del Código Penal de Coahuila de Zaragoza, expedido mediante el Decreto No. 990, publicado en el Periódico Oficial de dicha entidad federativa el veintisiete de octubre de dos mil diecisiete, de conformidad con el considerando quinto de esta determinación.
+
+CUARTO. Se declara la invalidez del artículo 196 del Código Penal de Coahuila de Zaragoza, expedido mediante el Decreto No. 990, publicado en el Periódico Oficial de dicha entidad federativa, el veintisiete de octubre de dos mil diecisiete y, por extensión, la de los artículos 198, párrafo primero, en su porción normativa ‘sea o’, y 199, en su acápite y párrafo primero, en su porción normativa ‘Se excusará de pena de aborto y’, y fracción I, párrafo primero, en su porción normativa ‘dentro de las doce semanas siguientes a la concepción’, del ordenamiento legal referido, las cuales surtirán sus efectos retroactivos al veintiséis de noviembre de dos mil diecisiete, a partir de la notificación de estos puntos resolutivos al Congreso del Estado de Coahuila de Zaragoza, de conformidad con los considerandos quinto y séptimo de esta ejecutoria.
+
+QUINTO. Se declara la invalidez del artículo 224, fracción II, párrafo primero, del Código Penal de Coahuila de Zaragoza, expedido mediante el Decreto No. 990, publicado en el Periódico Oficial de dicha entidad federativa el veintisiete de octubre de dos mil diecisiete y, por extensión, la del artículo 224, fracción II, párrafo segundo, del ordenamiento legal referido, para los efectos precisados en el último considerando de esta ejecutoria, los cuales surtirán a partir de la notificación de estos puntos resolutivos al Congreso del Estado de Coahuila de Zaragoza, de conformidad con los considerandos quinto y séptimo de esta ejecutoria.
+
+SEXTO. Publíquese esta resolución en el Diario Oficial de la Federación, en el Periódico Oficial del Estado de Coahuila de Zaragoza, así como en el Semanario Judicial de la Federación y su Gaceta.”
+
+“El Tribunal Pleno, resolvió la acción de inconstitucionalidad 302/2020, en los términos siguientes:
+
+"PRIMERO. Es parcialmente procedente y parcialmente fundada la presente acción de inconstitucionalidad.
+
+SEGUNDO. Se declara la invalidez del artículo 291 del Código Penal de Coahuila de Zaragoza, adicionado mediante el Decreto 780. publicado en el Periódico Oficial de dicha entidad federativa, el veintisiete de octubre de dos mil veinte, la cuales surtirá sus efectos retroactivos al veintiocho de octubre de dos mil veinte, a partir de la notificación de estos puntos resolutivos al Congreso del Estado de Coahuila de Zaragoza, en términos de los considerandos quinto y sexto de esta decisión.
+
+TERCERO. Publíquese esta resolución en el Diario Oficial de la Federación, en el Periódico Oficial del Estado de Coahuila de Zaragoza, así como en el Semanario Judicial de la Federación y su Gaceta.”
+
+“El Tribunal Pleno, resolvió la acción de inconstitucionalidad 46/2021, en los términos siguientes:
+
+"PRIMERO. Es procedente y parcialmente fundada la presente acción de inconstitucionalidad.
+
+SEGUNDO. Se declara la invalidez del artículo 268, párrafo primero, en su porción normativa ´de tres a ocho años y´, del Código Penal de Coahuila de Zaragoza, modificado mediante el Decreto 899, publicado en el Periódico Oficial de dicha entidad federativa, el doce de febrero de dos mil veintiuno, la cuales surtirá sus efectos retroactivos a la fecha que se precisa en este fallo a partir de la notificación de estos puntos resolutivos al Congreso del Estado de Coahuila de Zaragoza, de conformidad con los apartados VII y VIII de esta decisión.
+
+TERCERO. Publíquese esta resolución en el Diario Oficial de la Federación, en el Periódico Oficial del Estado de Coahuila de Zaragoza, así como en el Semanario Judicial de la Federación y su Gaceta.”

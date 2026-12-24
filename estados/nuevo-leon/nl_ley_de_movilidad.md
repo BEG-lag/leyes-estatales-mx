@@ -7,18 +7,19 @@ jurisdiction: Nuevo León
 published: '2020-01-08'
 last_reform: '2026-10-30'
 articles: 294
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=139831&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
+source: https://www.hcnl.gob.mx/trabajo_legislativo/leyes/pdf/LEY%20DE%20MOVILIDAD%20SOSTENIBLE%2C%20DE%20ACCESIBILIDAD%20Y%20SEGURIDAD%20VIAL%20PARA%20EL%20ESTADO%20DE%20NUEVO%20LEON.doc
+publisher: H. Congreso del Estado de Nuevo León
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
+transitory_source: 'Suprema Corte de Justicia de la Nación: el congreso publica menos transitorios'
 ---
 
 # Ley de Movilidad Sostenible, de Accesibilidad y Seguridad Vial para el Estado de Nuevo León
 
-### Título PRIMERO · DISPOSICIONES GENERALES
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 
-#### Capítulo PRIMERO · OBJETO DE LA LEY Y PRINCIPIOS DE MOVILIDAD Y SEGURIDAD VIAL
+#### CAPÍTULO PRIMERO · OBJETO DE LA LEY
 
 ###### Artículo 1.
 
@@ -48,7 +49,7 @@ IX. Definir la jerarquía de la movilidad y los principios rectores ante los cua
 
 X. Establecer las bases para priorizar los modos de transporte de personas, bienes y mercancías, con menor costo ambiental y social, la movilidad no motorizada, vehículos no contaminantes, y la intermodalidad;
 
-XI. Establecer los mecanismos y las acciones para la gestión de factores de nesgo que permitan reducir las muertes y lesiones graves ocasionadas por siniestros viales, así como salvaguardar la vida e integridad física de las personas usuarias del sistema de movilidad, bajo un enfoque de sistemas seguros, y
+XI. Establecer los mecanismos y las acciones para la gestión de factores de riesgo que permitan reducir las muertes y lesiones graves ocasionadas por siniestros viales, así como salvaguardar la vida e integridad física de las personas usuarias del sistema de movilidad, bajo un enfoque de sistemas seguros, y
 
 XII. Promover la toma de decisiones con base en evidencia científica y territorial en materia de movilidad y seguridad vial.
 
@@ -76,13 +77,13 @@ VIII. La transición total, en forma gradual, a la electromovilidad y al uso de 
 
 IX. La reestructuración del servicio de transporte público; y
 
-X. La ocupación y adquisición de los bienes públicos o privados necesarios para la ejecución de las obras y programas que la prestación de los servicios de movilidad, infraestructura especializada, y servicios conexos que se (sic) requieran, en los términos de la Ley de expropiación cuando se trate de bienes privados.
+X. La ocupación y adquisición de los bienes públicos o privados necesarios para la ejecución de las obras y programas que la prestación de los servicios de movilidad, infraestructura especializada, y servicios conexos que se requieran, en los términos de la Ley de expropiación cuando se trate de bienes privados.
 
 ###### Artículo 3.
 
 A falta de disposición expresa en esta Ley de manera supletoria resultarán aplicables, los siguientes ordenamientos legales:
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*REFORMADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 I. Ley General de Movilidad y Seguridad Vial;
 
@@ -90,7 +91,7 @@ I. Ley General de Movilidad y Seguridad Vial;
 
 II. Ley de Justicia Administrativa para el Estado de Nuevo León; y
 
-*ADICIONADA [N. DE E. REUBICADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 III. Código de Procedimientos Civiles para el Estado de Nuevo León.
 
@@ -140,7 +141,7 @@ Las autoridades competentes, en el ámbito de sus atribuciones, deberán garanti
 
 Las leyes y reglamentos en la materia contendrán las previsiones necesarias para garantizar, al menos, lo siguiente:
 
-I. Que los servicios de transporte prevean vehículos y entornos con diseño universal y en su caso, cuenten con ayudas técnicas para la accesibilidad de personas con discapacidad y movilidad reducida, con las acciones afirmativas y los ajustes razonables que se requieran para ello:
+I. Que los servicios de transporte prevean vehículos y entornos con diseño universal y en su caso, cuenten con ayudas técnicas para la accesibilidad de personas con discapacidad y movilidad reducida, con las acciones afirmativas y los ajustes razonables que se requieran para ello;
 
 II. Que las vías y el espacio público se diseñen contemplando infraestructura que permita que las personas con discapacidad y movilidad reducida se desplacen de manera segura, tales como rutas accesibles, señales auditivas, visuales, táctiles, rampas, entre otras;
 
@@ -250,7 +251,7 @@ IV. Personas prestadoras del servicio de transporte público y privado de pasaje
 
 V. Personas prestadoras del servicio de transporte público y privado de pasajeros que utilicen combustible fósil;
 
-VI. Personas prestadoras del servicio de transporte de carga y distribución de bienes y mercancías: y
+VI. Personas prestadoras del servicio de transporte de carga y distribución de bienes y mercancías; y
 
 VII. Personas usuarias de vehículos motorizados particulares.
 
@@ -262,7 +263,7 @@ El Estado y los municipios deberán vigilar, regular, y sancionar aquellos hecho
 
 ###### Artículo 5 Bis.
 
-*ADICIONADO, P.O. 22 DE MAYO DE 2026*
+*ADICIONADO, P.O.22 DE MAYO DE 2026*
 
 El Estado deberá garantizar el libre tránsito y el derecho a la movilidad de los vehículos foráneos que se encuentren de paso o en estancia temporal en el territorio del Estado, a través de la expedición del permiso turístico, el cual deberá ser solicitado de manera gratuita por personas usuarias de vehículos automotores.
 
@@ -288,7 +289,7 @@ V. Una vez que el usuario utilice los permisos a que se refiere la fracción II 
 
 Para los efectos del presente artículo, el permiso turístico, tiene como fin, garantizar la protección y seguridad de las personas foráneas, por lo que contarán con orientación e información de los programas y planes turísticos en coordinación con la Secretaría de Turismo.
 
-#### Capítulo SEGUNDO · PRINCIPIOS
+#### CAPÍTULO SEGUNDO · PRINCIPIOS
 
 ###### Artículo 6.
 
@@ -308,7 +309,7 @@ V. Confiabilidad: Las personas usuarias de los servicios de transporte deben ten
 
 VI. Diseño universal: Todos los componentes de los sistemas de movilidad deben seguir los criterios de diseño universal, a fin de incluir a todas las personas, independientemente de su condición y en igualdad de oportunidades, en el uso y goce de las calles y los servicios de movilidad, de acuerdo con las condiciones de cada centro de población; así como otorgarles las condiciones mínimas de infraestructura necesarias para ejercer el derecho a la movilidad;
 
-VII. Eficiencia: Maximizar los desplazamientos ágiles y asequibles, tanto de personas usuarias como de bienes y mercancías, optimizando los recursos ambientales y económicos disponible (sic), sin que su diseño y operación produzcan externalidades negativas;
+VII. Eficiencia: Maximizar los desplazamientos ágiles y asequibles, tanto de personas usuarias como de bienes y mercancías, optimizando los recursos ambientales y económicos disponible, sin que su diseño y operación produzcan externalidades negativas;
 
 VIII. Equidad: Reconocer condiciones y aspiraciones diferenciadas para lograr el ejercicio de iguales derechos y oportunidades, para todas las personas, especialmente los grupos en situación de vulnerabilidad;
 
@@ -358,7 +359,7 @@ Para los efectos de esta Ley, se entiende por:
 
 I. Accesibilidad: Es el derecho de acceso de las personas con discapacidad, mediante medidas pertinentes, en igualdad de condiciones con las demás personas, al entorno físico, el transporte público y privado, la información y las comunicaciones, incluidos los sistemas y las tecnologías de la información, y a otros servicios e instalaciones abiertos al público o de uso público, tanto en zonas urbanas como rurales;
 
-*ADICIONADA, P.O. 3 DE OCTUBRE DE 2025*
+*ADICIONADA, P.O. 03 DE OCTUBRE DE 2025*
 
 I Bis. Accidente Menor: Cualquier suceso, hecho, accidente o evento ocurrido en la vía pública en el que intervengan al menos dos vehículos y cuyo daño resulte exclusivamente material y/o estético a los vehículos involucrados, sin que exista daño físico o lesión de cualquier tipo a personas;
 
@@ -398,7 +399,7 @@ IX. Autobús Convencional: Vehículo de pasajeros con puerta de acceso ubicada d
 
 X. Autobús Panorámico: Vehículo de pasajeros con puerta de acceso ubicada delante de sus ruedas frontales y con más de 10 metros de largo;
 
-*ADICIONADA, P.O. 22 DE MAYO DE 2026*
+*ADICIONADA, P.O.22 DE MAYO DE 2026*
 
 X Bis. Automóvil compartido (carpool): Vehículo que utilizan varias personas que tienen el mismo destino, o cuentan con un recorrido o trayecto similar;
 
@@ -468,7 +469,7 @@ XXVI. Comité Técnico de Movilidad: órgano con autonomía técnica y de gesti�
 
 *REFORMADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
-XXVII. Comité de Vigilancia: órgano encargado de la auditoria, supervisión y control interno de los actos de administración y finanzas del Instituto;
+XXVII. Comité de Vigilancia: órgano encargado de la auditoría, supervisión y control interno de los actos de administración y finanzas del Instituto;
 
 *REFORMADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
@@ -492,7 +493,7 @@ XXXII. Director General: Servidor Público encargado de la dirección, administr
 
 *REFORMADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
-XXXIII. Discriminación por motivos de discapacidad: Se entenderá cualquier distinción, exclusión, o restricción por motivos de discapacidad que tenga el propósito y/o el efecto de obstaculizar, menoscabar, y/o dejar sin efecto el reconocimiento, goce o ejercicio, en igualdad de condiciones, de todos los derechos humanos y libertades fundamentales en los ámbitos político, económico, social, cultural, civil o de otro tipo. Incluye todas las formas de discriminación entre ellas, la denegación de acceso, uso, y de ajustes razonables en el transporte público y privado;
+XXXIII. Discriminación por motivos de discapacidad: Se entenderá cualquier distinción, exclusión, o restricción por motivos de discapacidad que tenga el propósito y/o el efecto de obstaculizar, menoscabar, y/o dejar sin efecto el reconocimiento, goce o ejercicio, en igualdad de condiciones, de todos los derechos humanos y libertades fundamentales en los ámbitos político, económico, social, cultural, civil o de otro tipo. Incluye todas las formas de discriminación, entre ellas, la denegación de acceso, uso, y de ajustes razonables en el transporte público y privado;
 
 *REFORMADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
@@ -576,7 +577,7 @@ LIII. Gestión de la velocidad: Conjunto de medidas integradas que llevan a las 
 
 *REFORMADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
-LIV. Grupos en situación de vulnerabilidad: Población que enfrenta barreras para ejercer su derecho a la movilidad y a la seguridad vial derivado de la discriminación motivada por origen étnico o nacional, el género, la edad, las discapacidades, la condición social, las condiciones de salud, entre otros, incluyendo a las personas adultas mayores, las mujeres, niñas, niños, y adolescentes, y la población de la (sic) poblaciones de la diversidad sexual y de género, así como las demás personas que por su condición particular enfrenten algún tipo de exclusión;
+LIV. Grupos en situación de vulnerabilidad: Población que enfrenta barreras para ejercer su derecho a la movilidad y a la seguridad vial derivado de la discriminación motivada por origen étnico o nacional, el género, la edad, las discapacidades, la condición social, las condiciones de salud, entre otros, incluyendo a las personas adultas mayores, las mujeres, niñas, niños, y adolescentes, y la población de la poblaciones de la diversidad sexual y de género, así como las demás personas que por su condición particular enfrenten algún tipo de exclusión;
 
 *REFORMADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
@@ -614,7 +615,7 @@ LXII. Ley: Ley de Movilidad Sostenible, de Accesibilidad y Seguridad Vial para e
 
 LXIII. Ley General: Ley General de Movilidad y Seguridad Vial;
 
-*ADICIONADA, P.O. 22 DE MAYO DE 2026*
+*ADICIONADA, P.O.22 DE MAYO DE 2026*
 
 LXIII. Bis. Medios de prepago: Aplicación móvil con QR determinadas por el Instituto de Movilidad y Accesibilidad y por Metrorrey, previa recomendación del Consejo Consultivo, para el pago de las tarifas por el uso de las diferentes modalidades de transporte público de pasajeros;
 
@@ -654,131 +655,131 @@ LXXI. Motociclista: Persona que conduce una motocicleta;
 
 LXXII. Motopuerto: Espacio de estacionamiento destinado para el uso exclusivo de motocicletas;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 LXXIII. Mototaxi: Servicio auxiliar de transporte de pasajeros que se presta en áreas delimitadas denominadas como cuencas o zonas de influencia, preponderantemente en sectores de la población ubicadas en zonas de difícil acceso, y determinadas como técnicamente viables por el Instituto previa opinión favorable del Comité Técnico;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 LXXIV. Movilidad: El derecho humano a realizar el efectivo desplazamiento propio, de pasajeros, y bienes, mediante un sistema de movilidad que se ajuste a la jerarquía y principios que se establecen en este ordenamiento.
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 LXXV. Movilidad Activa o No Motorizada: Movilidad y desplazamiento de personas y bienes que requiere esfuerzo físico y/o utiliza ayuda técnica y/o vehículos no motorizados;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 LXXVI. Movilidad del Cuidado: Viajes realizados en la consecución de actividades relacionadas con el trabajo no remunerado, de cuidados y el cuidado de las personas que requieren de otra persona para su traslado, sean dependientes o personas con necesidades específicas;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 LXXVII. Movilidad Eléctrica: Estrategia que consiste en la integración de nuevas tecnologías para el desplazamiento en vehículos eléctricos que tiene como principal objetivo mitigar el daño al medio ambiente y reducir los efectos del cambio climático.
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
-LXXVIII. Movilidad Sostenible: Desplazamiento de personas y/o bienes que se realiza a través de modos de transporte de bajo o nulo consumo (sic) combustibles fósiles, y por ende emiten baja (sic) o nulas emisiones de dióxido de carbono, y que privilegian la calidad de vida y el bienestar colectivo, así como la creación de espacios públicos que favorezcan la convivencia ciudadana con mínimos efectos negativos al medio ambiente;
+LXXVIII. Movilidad Sostenible: Desplazamiento de personas y/o bienes que se realiza a través de modos de transporte de bajo o nulo consumo combustibles fósiles, y por ende emiten baja o nulas emisiones de dióxido de carbono, y que privilegian la calidad de vida y el bienestar colectivo, así como la creación de espacios públicos que favorezcan la convivencia ciudadana con mínimos efectos negativos al medio ambiente;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 LXXIX. Observatorios: Los Observatorios de Movilidad y Seguridad Vial;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 LXXX. Paradas: Lugar donde obligatoriamente se detienen los autobuses, midibuses y microbuses para realizar sólo labores de ascenso y descenso de pasajeros;
 
-*ADICIONADA, P.O. 22 DE MAYO DE 2026*
+*ADICIONADA, P.O.22 DE MAYO DE 2026*
 
 LXXX Bis. Permiso Turístico: Tarjeta digital gratuita expedida por el Instituto de Control Vehicular, que deberán portar las personas usuarias de los vehículos foráneos por tiempo determinado;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 LXXXI. Peatón: Persona que se traslada de un lugar a otro en la vía pública a pie, o que por su condición de discapacidad o de movilidad reducida utiliza ayuda técnica para desplazarse;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 LXXXII. Perro de asistencia: Son aquellos perros que han sido certificados para el acompañamiento, conducción, y/o auxilio de personas con discapacidad;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 LXXXIII. Persona con discapacidad: Toda persona que, por alguna razón congénita o adquirida, presenta una o más deficiencias de carácter físico, mental, sensorial, intelectual o psicosocial, ya sea de manera permanente o temporal, y que al interactuar con las barreras del entorno impiden su inclusión y participación plena y efectiva en la sociedad, en igualdad de condiciones con las demás, en términos de lo previsto en el artículo 2 fracción XXIV de la Ley para la Protección de los Derechos de las Personas con Discapacidad;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 LXXXIV. Persona con movilidad reducida: Toda persona cuya movilidad se encuentre reducida por motivos de edad, embarazo, y/o alguna otra situación que, sin ser una discapacidad, requiere una atención adecuada y la adaptación a sus necesidades particulares en el servicio;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 LXXXV. Personas usuarias en situación de vulnerabilidad: Niñas y niños menores de doce años, personas adultas mayores, y personas con movilidad reducida;
 
-*ADICIONADA, P.O. 22 DE MAYO DE 2026*
+*ADICIONADA, P.O.22 DE MAYO DE 2026*
 
 LXXXV Bis. Plan de Transporte Sostenible: Documento desarrollado por los centros de trabajo en el cual se contemplan alternativas para el desplazamiento de sus trabajadores hacia su lugar de trabajo. Su objetivo es recopilar información e identificar problemas para plantear medidas de actuación encaminadas a reducir la dependencia del vehículo particular, la implementación de servicios de transporte, la promoción del vehículo compartido (carpool) y el fomento a la movilidad activa;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 LXXXVI. Plataforma Digital: Las aplicaciones descargables en teléfonos móviles o instrumentos electrónicos a través de las cuáles se puedan recibir datos vía texto, imágenes, videos, algoritmos, o comunicaciones de voz, a través de la telefonía celular o el internet;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 LXXXVII. Prestador: Prestador de servicio de transporte público;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 LXXXVIII. Proximidad: Circunstancias que permiten a las personas usuarias desplazarse con facilidad a sus destinos;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 LXXXIX. Ramal: Recorrido o trayecto determinado que realizan las unidades de transporte público de pasajeros;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
-XC. REA: El Organismo Público Descentralizado denominado Red Estatal de Autopistas de Nuevo León;
+CX. REA: El Organismo Público Descentralizado denominado Red Estatal de Autopistas de Nuevo León;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 XCI. Reglamento: El Reglamento de la Ley de Movilidad Sostenible de Accesibilidad y Seguridad Vial para el Estado de Nuevo León.
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 XCII. Reglamento Interior: Reglamento Interior del Instituto de Movilidad y Accesibilidad;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 XCIII. Ruta: Recorrido o trayecto determinado que realizan las unidades de transporte público de pasajeros y que sirve para la identificación de una flotilla de transporte público de pasajeros en un itinerario y modalidad específica;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 XCIV. Secretaría: Secretaría de Movilidad y Planeación Urbana;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 XCV. Seguridad vial: Conjunto de políticas y sistemas orientados a controlar los factores de riesgo, con el fin de prevenir y reducir las muertes y lesiones graves ocasionadas por siniestros de tránsito;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
-XCVI. Sensibilización: Transmisión de información a la población, con el fin de concientizada sobre el uso de la vía y las problemáticas que en ella se generan;
+XCVI. Sensibilización: Transmisión de información a la población, con el fin de concientizarla sobre el uso de la vía y las problemáticas que en ella se generan;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 XCVII. Sensibilización de género: Diseño, instrumentación y ejecución de programas y políticas públicas que atiendan la problemática de las desigualdades e inequidades de género;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 XCVIII. Señalización: Conjunto integrado de dispositivos, marcas, y señales que indican la geometría de las vías, sus acotamientos, las velocidades máximas, la dirección de tránsito, así como sus bifurcaciones, cruces y pasos a nivel, garantizando su adecuada visibilidad de manera permanente;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 XCIX. Servicios auxiliares: Son todos los bienes muebles o inmuebles e infraestructura, y servicios que resulten complementarios a la prestación del servicio de transporte público, previsto en la Ley y que son susceptibles de autorización, permiso o concesión a particulares por parte del Estado y los Municipios;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 C. Servicios Auxiliares del Transporte: Aquel que se presta previa autorización del Instituto por medios alternos, entre los que se encuentran los de tracción humana, eléctrica, mecánica o de combustión interna;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 CI. Siniestro de tránsito: Cualquier suceso, hecho, accidente o evento en la vía pública derivado del tránsito vehicular y de personas, en el que interviene por lo menos un vehículo y en el cual se causa la muerte o lesiones de alguno de los involucrados, incluidas en las que se adquiere alguna discapacidad, o se causen daños materiales;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 CII. Sistema de Información Territorial y Urbano: Sistema al que hace referencia el artículo 27 de la presente Ley;
 
@@ -786,147 +787,151 @@ CII. Sistema de Información Territorial y Urbano: Sistema al que hace referenci
 
 CIII. Sistema Único de Peaje: Sistema de cobro electrónico de la tarifa a través de medios electrónicos por los servicios de transporte público de pasajeros del SETRA que será compatible con el sistema de peaje del SETME;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 CIV. Sistema Estatal de Movilidad (SEM): Es el sistema de planeación y operación del personal, infraestructura y vehículos que integran la red de movilidad en el Estado;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 CV. Sistema Metrorrey: Es el conformado por líneas de Metro, servicios alimentadores y difusores operados directamente, o contratadas por Metrorrey, denominadas Transmetro, Metrobús y Metroenlace, Circuito DIF Nuevo León y otros sistemas de alimentación similares;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 CVI. Sistemas de movilidad: Conjunto de elementos y recursos relacionados directa o indirectamente con el tránsito y la movilidad, cuya estructura e interacción permiten el desplazamiento de personas, bienes y mercancías en el espacio público;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 CVII. Sistemas de retención infantil: Dispositivos de seguridad para limitar la movilidad del cuerpo para personas menores de doce años, a fin de disminuir el riesgo de lesiones en caso de colisión o desaceleración brusca del vehículo;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 CVIII. Sistemas seguros: Prácticas efectivas, eficientes y prioritarias, que redistribuyen responsabilidades entre los diversos actores relacionados con la movilidad y no solo con las personas usuarias, cobran especial relevancia las vías libres de riesgos, los sistemas de seguridad en el transporte, en los vehículos y las velocidades seguras;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 CIX. SETIAP: Servicio de Transporte Individual de Alquiler Privado;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 CX. SETME: Servicio de Transporte Metropolitano;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 CXI. SETRA: Servicio Tradicional de Transporte;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 CXII. STDE: Servicio de Transporte con Destino Específico;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 CXIII. Taller: Instalación para las labores de mantenimiento de los vehículos dentro o próxima al recorrido del servicio público de pasajeros;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 CXIV. Tarifa: Costo del pasaje a los usuarios, por el uso de las diversas modalidades de transporte público de pasajeros;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 CXV. Taxi: Servicio Público de Transporte de Alquiler de Pasajeros;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 CXVI. Taxi de Barrio: Servicio auxiliar de transporte de pasajeros que se ofrece en polígonos donde por sus características sociales y orográficas el sistema tradicional no ofrece sus servicios, y que es determinado técnicamente viable por el Comité Técnico;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 CXVII. Terminal: Instalaciones para la concentración, administración del servicio y pernocta de los autobuses;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 CXVIII. TP: Transporte Particular de Pasajeros;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 CXIX. Transporte: Es el medio físico a través del cual se realiza el traslado de personas, bienes y mercancías;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
-CXX. Transporte público de pasajeros: Es el medio de traslado que se ofrece a (sic) al público en general de forma continua, uniforme, regular, permanente e ininterrumpida, y sujeta a horarios establecidos y criterios de optimización mediante algoritmos tecnológicos que otorga la autoridad competente a través de entidades, concesionarios o mediante permisos;
-
-*ADICIONADA, P.O. 21 DE ABRIL DE 2025*
-
-CXX BIS. Transporte Público Intermunicipal: el servicio cuyo recorrido comprende puntos situados dentro de vialidades de dos o más municipios;
+CXX. Transporte público de pasajeros: Es el medio de traslado que se ofrece a al público en general de forma continua, uniforme, regular, permanente e ininterrumpida, y sujeta a horarios establecidos y criterios de optimización mediante algoritmos tecnológicos que otorga la autoridad competente a través de entidades, concesionarios o mediante permisos;
 
 *ADICIONADA, P.O. 21 DE ABRIL DE 2025*
 
-CXX BIS. 1 (SIC) Transporte Público Municipal: el servicio cuyo recorrido comprende puntos situados dentro de los límites de un municipio;
+CXX Bis. Transporte Público Intermunicipal: el servicio cuyo recorrido comprende puntos situados dentro de vialidades de dos o más municipios;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 21 DE ABRIL DE 2025*
+
+CXX Bis. 1 Transporte Público Municipal: el servicio cuyo recorrido comprende puntos situados dentro de los límites de un municipio;
+
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 CXXI. Transporte Regional: Servicio de Transporte Público de pasajeros fuera del área metropolitana o del área conurbada de Monterrey;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 CXXII. Transversalidad: Es el proceso mediante el cual se instrumentan las políticas, programas y acciones, desarrollados por las dependencias y entidades de la administración pública, que proveen bienes y servicios a la población, basados en un esquema de acción y coordinación de esfuerzos y recursos en tres dimensiones: vertical, horizontal y de fondo;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 CXXIII. UMAS: Unidades de Medida y Actualización establecidas por el INEGI;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 CXXIV. Usuario: La persona que realiza desplazamientos haciendo uso del sistema de transporte público;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 CXXV. Vehículo: Modo de transporte diseñado para facilitar la movilidad y tránsito de personas o bienes por la vía pública, propulsado por una fuerza humana directa o asistido para ello por un motor de combustión interna, eléctrico o cualquier fuerza motriz;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 CXXVI. Vehículo Eficiente: Vehículo que cumple con las Normas Oficiales Mexicanas sobre emisiones y con las obligaciones de verificación;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 CXXVII. Vehículo Eléctrico: Vehículos impulsados por uno o más motores eléctricos que se alimentan de la energía almacenada en una batería recargable.
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 CXXVIII. Vehículo Motorizado: Vehículo de transporte terrestre particular, de carga o de pasajeros, así como vehículos utilizados para la prestación de cualquier tipo de servicio público o privado regulado por las Leyes de autotransporte federales o estales, que dependen de un motor de combustión interna, eléctrica o de cualquier otra tecnología que les proporciona velocidad superior a los veinticinco kilómetros por hora;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 CXXIX. Vehículo No Motorizado: Vehículo de tracción humana como bicicleta, monociclo, triciclo, cuatriciclo; vehículos recreativos como patines, patinetas y monopatines; incluye a aquellos asistidos por motor de baja potencia no susceptible de alcanzar velocidades mayores a veinticinco kilómetros por hora, y los que son utilizados por personas con discapacidad;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 CXXX. Velocidad de operación: Velocidad establecida por las autoridades correspondientes en los reglamentos de tránsito;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 CXXXI. Vía: Espacio físico destinado al tránsito de personas peatonas y vehículos;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 CXXXII. Vía pública: Todo espacio de dominio público y uso común destinado al tránsito de peatones y vehículos, así como a la prestación de servicios públicos y la instalación de infraestructura y mobiliario;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 CXXXIII. Vialidad: Conjunto integrado de vías de uso común que conforman la traza urbana;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 CXXXIV. Violencias contra las mujeres: Cualquier acción u omisión, basada en su género, que les cause daño o sufrimiento psicológico, físico, patrimonial, económico, sexual, o la muerte, tanto en el ámbito privado como en el público;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
-CXXXV. Zona 30: Es el área de accesibilidad determinada con señalamientos y dispositivos viales para reducir la velocidad a un máximo de treinta kilómetros por hora, otorgando a peatones, usuarios de transporte no motorizado y usuarios de transporte público, preferencial permanente sobre automóviles, motocicletas y cualquier otro tipo de vehículo motorizados (sic) ubicado principalmente en los entornos de equipamientos escolares y de salud; y
+CXXXV. Zona 30: Es el área de accesibilidad determinada con señalamientos y dispositivos viales para reducir la velocidad a un máximo de treinta kilómetros por hora, otorgando a peatones, usuarios de transporte no motorizado y usuarios de transporte público, preferencial permanente sobre automóviles, motocicletas y cualquier otro tipo de vehículo motorizados ubicado principalmente en los entornos de equipamientos escolares y de salud; y
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 CXXXVI. Zona de Influencia: Ámbito territorial establecido en los títulos de concesión o permisos, para determinar el otorgamiento de derechos y obligaciones derivados de dicho instrumento.
 
-#### Capítulo SEGUNDO · (SIC)
+#### CAPÍTULO SEGUNDO · DE LA SENSIBILIZACIÓN, EDUCACIÓN Y
+
+*ADICIONADO, CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 24 DE NOVIEMBRE DE 2023*
+
+FORMACIÓN EN MATERIA DE MOVILIDAD Y SEGURIDAD VIAL
 
 ###### Artículo 8 Bis.
 
@@ -986,9 +991,9 @@ La formación en materia de movilidad y seguridad vial implica que el personal t
 
 El Estado y los Municipios, en el ámbito de sus respectivas atribuciones, promoverán acciones y mecanismos en coordinación con las dependencias y entidades competentes, las concesionarias, las permisionarias, los sectores privado y social, para que el personal técnico y/o profesional en materia de movilidad y seguridad vial acredite su capacidad técnica y operativa.
 
-### Título SEGUNDO · GOBERNANZA, AUTORIDADES COMPETENTES Y MECANISMOS DE COORDINACIÓN
+### TÍTULO SEGUNDO · GOBERNANZA, AUTORIDADES COMPETENTES Y MECANISMOS DE COORDINACIÓN
 
-#### Capítulo PRIMERO · AUTORIDADES COMPETENTES
+#### CAPÍTULO PRIMERO · AUTORIDADES COMPETENTES
 
 ###### Artículo 9.
 
@@ -1022,7 +1027,7 @@ XI. Los demás que señalen esta Ley, su Reglamento y otros ordenamientos legale
 
 ###### Artículo 10.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE NOVIEMBRE DE 2023*
+*REFORMADO, P.O. 24 DE NOVIEMBRE DE 2023*
 
 En las acciones en materia de vialidad, accesibilidad, movilidad, y seguridad vial en Zonas Conurbadas o Metropolitanas, las Comisiones establecidas en los términos de la LAHOTDU, fungirán como mecanismos de coordinación entre el Estado y los Municipios.
 
@@ -1030,9 +1035,9 @@ En las acciones en materia de vialidad, accesibilidad, movilidad, y seguridad vi
 
 La aprobación de los nuevos desarrollos habitacionales, estará supeditada a la existencia de factibilidad para el servicio de transporte público de pasajeros, la cual será emitida por el Instituto, tras evaluar el estudio de movilidad presentado por el desarrollador de acuerdo a lo antes establecido en la Ley de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano del Estado.
 
-*DEROGADO TERCER PÁRRAFO, P.O. 21 DE ABRIL DE 2025*
+*TERCER PÁRRAFO DEROGADO, P.O. 21 DE ABRIL DE 2025*
 
-*DEROGADO CUARTO PÁRRAFO, P.O. 21 DE ABRIL DE 2025*
+*CUARTO PÁRRAFO DEROGADO, P.O. 21 DE ABRIL DE 2025*
 
 *REFORMADO, P.O. 21 DE ABRIL DE 2025*
 
@@ -1150,7 +1155,7 @@ XXVIII. Las demás atribuciones que le otorguen la presente normativa y las Leye
 
 ###### Artículo 12.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE MARZO DE 2022*
+*REFORMADO, P.O. 18 DE MARZO DE 2022*
 
 Corresponde a la Secretaría de Movilidad y Planeación Urbana, el ejercicio de las siguientes atribuciones:
 
@@ -1160,9 +1165,9 @@ II. Implementar los programas y acciones necesarios en materia de prevención y 
 
 III. Coordinarse con las dependencias y entidades estatales, para emitir las normas técnicas en las materias objeto de esta Ley, establecer las acciones y estrategias de protección al medio ambiente, que estén vinculadas al impulso de la utilización de energías de bajo carbono en la prestación de los servicios de transporte, en los términos de la Ley Ambiental del Estado de Nuevo León y su Reglamento;
 
-*ADICIONADA, P.O. 22 DE MAYO DE 2026*
+*ADICIONADA, P.O.22 DE MAYO DE 2026*
 
-III Bis. Celebrar convenios de colaboración con municipios y sectores público, privado y social a fin de promover e instalar ceniceros de pie con contenedor de basura para residuos sólidos urbanos cerca de las áreas y lugares destinados al ascenso y descenso de pasajeros;
+III Bis. Celebrar convenios de colaboración con municipios y sectores público, privado y social a fin de promover e instalar ceniceros de pie con contenedor de basura para residuos sólidos urbanos cerca de las áreas y lugares destinados al ascenso у descenso de pasajeros;
 
 IV. Colaborar con las autoridades municipales en la implementación de acciones y estrategias que incidan en la reducción de los percances viales y aumenten la seguridad vial;
 
@@ -1190,9 +1195,9 @@ XIV. Definir dentro de los programas de ordenamiento territorial y de desarrollo
 
 XV. Emitir en coordinación con el Instituto los lineamientos, manuales y criterios para el diseño de la infraestructura y equipamiento para la movilidad, con la participación de los Municipios y de la sociedad en general;
 
-*REFORMADA, P.O. 22 DE MAYO DE 2026*
+*REFORMADA, P.O.22 DE MAYO DE 2026*
 
-XVI. Deberá elaborar, ejecutar y promover de manera permanente en colaboración con el Instituto y otras autoridades de la Administración Pública Estatal y municipales programas de incentivos para el uso del transporte público SETME y SETRA a través de mecanismos de reciclaje de botellas de plástico, aluminio, desechos electrónicos, papel y vidrio;
+XVI. Deberá elaborar, ejecutar y promover de manera permanente en colaboración con el Instituto y otras autoridades de la Administración Pública Estatal y municipales programas de incentivos para el uso del transporte público SEТМЕ y SETRA a través de mecanismos de reciclaje de botellas de plástico, aluminio, desechos electrónicos, papel y vidrio;
 
 Los programas deberán garantizar al menos un centro de reciclaje en operación en cada municipio de la zona metropolitana, y deberán desarrollarse con base en los principios de accesibilidad, sustentabilidad ambiental, equidad social, participación ciudadana y priorizando los sectores vulnerables.
 
@@ -1200,17 +1205,17 @@ Para ello la autoridad podrá realizar convenios de colaboración con las empres
 
 La Secretaría deberá publicar anualmente un informe sobre el impacto del programa, incluyendo cantidad de residuos recolectados, número de usuarios beneficiados y el nivel de reducción estimada de emisiones;
 
-*REFORMADA, P.O. 22 DE MAYO DE 2026*
+*REFORMADA, P.O.22 DE MAYO DE 2026*
 
 XVII. Fomentar la elaboración del Plan de Transporte Sostenible en los centros de trabajo que corresponda; y
 
-*REFORMADA, P.O. 22 DE MAYO DE 2026*
+*REFORMADA, P.O.22 DE MAYO DE 2026*
 
 XVIII. Las demás atribuciones que le otorguen la presente Ley, su Reglamento y otros ordenamientos jurídicos aplicables en la materia siempre y cuando no contravengan esta Ley;
 
 ###### Artículo 13.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE MARZO DE 2022*
+*REFORMADO, P.O. 18 DE MARZO DE 2022*
 
 Corresponden a la Secretaría de Movilidad y Planeación Urbana, en materia de infraestructura, las siguientes atribuciones:
 
@@ -1224,7 +1229,7 @@ III. Realizar las acciones de mantenimiento y conservación a la infraestructura
 
 IV. Integrar en forma trimestral, los registros de las obras y proyectos en los que participen los Profesionales Responsables y los Laboratorios Certificados, definidos en la Ley para la Construcción y Rehabilitación de Pavimentos del Estado de Nuevo León y la normatividad en la materia;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*REFORMADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 V. En términos de lo establecido en el presente ordenamiento, considerará implementar auditorías e inspecciones en materia estatal, como parte de instrumentos preventivos, correctivos y evaluativos que analicen la operación de la infraestructura de movilidad e identifiquen las medidas necesarias que se deben emprender para que se cumplan los principios y criterios establecidos en la presente Ley, de acuerdo a los lineamientos en materia de auditorías e inspecciones de infraestructura y seguridad vial que emita el Sistema Nacional;
 
@@ -1240,7 +1245,7 @@ VII. Establecer los estándares de diseño vial y dispositivos de control de tr�
 
 VIII. Establecer estrategias, planes, y programas de infraestructura vial que, reconociendo la posibilidad del error humano, y la interseccionalidad de las personas usuarias de la vía, estén encaminados a evitar muertes y lesiones, incluidas las que como consecuencia generan discapacidad, mediante el mejoramiento de la infraestructura vial; y
 
-*ADICIONADA [N. DE E. REUBICADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 IX. Las demás atribuciones que le otorguen la presente Ley y otros ordenamientos aplicables en la materia siempre y cuando no contravengan esta Ley.
 
@@ -1280,7 +1285,7 @@ VIII. Crear, mejorar o adaptar la infraestructura para la movilidad dentro del �
 
 IX. Podrá proporcionar a la Secretaría los registros de las obras y proyectos en los que participen los Profesionales Responsables y los Laboratorios Certificados, definidos en la Ley para la Construcción y Rehabilitación de Pavimentos del Estado de Nuevo León y la normatividad en la materia;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*REFORMADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 X. Participar en el Sistema Nacional de Movilidad y Seguridad Vial, de conformidad con lo que establezca la Ley General de Movilidad y Seguridad Vial y los lineamientos que establezca el Sistema Nacional;
 
@@ -1388,11 +1393,11 @@ XXXV. En términos de lo establecido en el presente ordenamiento, considerará i
 
 XXXVI. Otorgar, previo cumplimiento de los requisitos establecidos en el reglamento y en la factibilidad del Instituto, permiso a particulares para la operación de rutas municipales e intermunicipales de transporte público y transporte de personal;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 21 DE ABRIL DE 2025*
+*REFORMADA, P.O. 21 DE ABRIL DE 2025*
 
 XXXVII. Impulsar la creación de rutas municipales e intermunicipales de transporte; y
 
-*ADICIONADA [N. DE E. REUBICADA], P.O. 21 DE ABRIL DE 2025*
+*ADICIONADA, P.O. 21 DE ABRIL DE 2025*
 
 XXXVIII. Las demás atribuciones que le otorguen la presente Ley, su Reglamento, y otros ordenamientos jurídicos aplicables en la materia.
 
@@ -1400,7 +1405,7 @@ XXXVIII. Las demás atribuciones que le otorguen la presente Ley, su Reglamento,
 
 Ninguna de las autoridades competentes podrá contravenir en sus reglamentos disposición alguna de ésta Ley.
 
-#### Capítulo SEGUNDO · COORDINACIÓN Y CONCURRENCIA
+#### CAPÍTULO SEGUNDO · COORDINACIÓN Y CONCURRENCIA
 
 ###### Artículo 17.
 
@@ -1416,13 +1421,13 @@ Los municipios que integren áreas conurbadas, metropolitanas o Regiones, en los
 
 *ADICIONADO, P.O. 24 DE NOVIEMBRE DE 2023*
 
-En el caso de la zona metropolitana del Estado, su planeación y regulación en materia de movilidad y seguridad vial se podrá realizar de manera conjunta y coordinada entre Municipios, a través de sus instancias de gobernanza establecidas por la Ley General de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano, mediante convenios de coordinación que para tal efecto se elaboren, con apego a la dispuesto en este (sic) Ley y demás disposiciones jurídicas aplicables.
+En el caso de la zona metropolitana del Estado, su planeación y regulación en materia de movilidad y seguridad vial se podrá realizar de manera conjunta y coordinada entre Municipios, a través de sus instancias de gobernanza establecidas por la Ley General de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano, mediante convenios de coordinación que para tal efecto se elaboren, con apego a lo dispuesto en este Ley y demás disposiciones jurídicas aplicables.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 22 DE MAYO DE 2026*
+*ADICIONADO, P.O. 22 DE MAYO DE 2026*
 
 En las vialidades colindantes entre Municipios metropolitanos, los contraflujos vehiculares deberán establecerse con base en estudios técnicos de factibilidad realizados por los municipios colindantes de mutuo acuerdo. Su implementación será provisional o permanente según lo determinen en el acuerdo respectivo.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 22 DE MAYO DE 2026*
+*ADICIONADO, P.O. 22 DE MAYO DE 2026*
 
 Los Municipios colindantes de la Zona Metropolitana deberán coordinarse entre sí y con el Instituto para integrar y operar un Sistema Integral Metropolitano de Semaforización, garantizando la sincronización de semáforos, mantenimiento y aplicación de criterios técnicos uniformes en toda la Zona Metropolitana. Para tal efecto, podrán apoyarse en los agentes de tránsito de cada corporación municipal, a fin de supervisar y asegurar la correcta operación de las vialidades.
 
@@ -1434,15 +1439,15 @@ Las facultades de inspección, vigilancia y sanciones podrán ser concurrentes e
 
 La construcción, mejoramiento y adaptación de las vías, aceras, pasos peatonales será facultad de los municipios, los cuales podrán celebrar convenios con la Administración Pública Estatal y el Instituto a fin de realizar infraestructura para la movilidad dentro del ámbito de su competencia.
 
-### Título TERCERO · INSTITUTO
+### TÍTULO TERCERO · INSTITUTO
 
-#### Capítulo PRIMERO · DISPOSICIONES GENERALES
+#### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
 
 ###### Artículo 21.
 
 Se crea el Organismo Público Descentralizado de la Administración Pública del Estado de Nuevo León, denominado Instituto de Movilidad y Accesibilidad de Nuevo León, dotado de personalidad jurídica y patrimonio propio, autonomía técnica, administrativa y económica, siendo la autoridad operativa y rectora en materia de movilidad cuya estructura orgánica y funcionamiento lo determinará esta normativa y su reglamento. El cual contará con domicilio en el Municipio de Monterrey, Nuevo León, sin perjuicio de las oficinas con las que pueda contar en otros municipios del Estado.
 
-El Instituto de Movilidad y Accesibilidad, tendrá el carácter de autoridad fiscal, con todas las atribuciones que para efectos de la recaudación, fiscalización y administración de contribuciones, productos y aprovechamientos en materia de esta Ley prevén las leyes fiscales del Estado.
+El Instituto, tendrá el carácter de autoridad fiscal, con todas las atribuciones que para efectos de la recaudación, fiscalización y administración de contribuciones, productos y aprovechamientos en materia de esta Ley prevén las leyes fiscales del Estado.
 
 El Instituto tendrá a su cargo de manera originaria la prestación del servicio público de transporte, mismo que podrá brindar por sí, o bien concesionar o permisionar temporalmente a particulares para que estos lo presten mediante permisos, contratos administrativos o concesiones en los términos de este ordenamiento y demás disposiciones jurídicas y administrativas aplicables.
 
@@ -1484,7 +1489,7 @@ VIII. En coordinación con la Secretaría, instrumentar, programas y campañas p
 
 IX. Prestar de manera directa el servicio de transporte público de pasajeros, así como realizar todas las gestiones técnicas, operativas, financieras, administrativas y demás necesarias para tal efecto, tomando en consideración los estudios, análisis, dictámenes y recomendaciones que realice el Comité Técnico;
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 24 DE NOVIEMBRE DE 2023*
+*REFORMADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 X. Aplicar las tarifas autorizadas por la Junta de Gobierno al transporte en sus diversas modalidades, no comprendidas por Metrorrey, con base en la propuesta que realice el Comité Técnico al propio Consejo Consultivo;
 
@@ -1534,13 +1539,13 @@ XXX. Gestionar y contratar con las diversas instituciones públicas y/o privadas
 
 XXXI. Celebrar convenios con los municipios para ejercer la facultad concurrente de inspección y vigilancia del Servicio de Transporte Público;
 
-XXXII. Establecer en coordinación con el Instituto Estatal de las Mujeres e implementar protocolos para la prevención y combate a la violencia de género, particularmente el acoso sexual, para los concesionarios, permisionarios y en general, cualquier prestador de servicio de transporte (sic) pasajeros;
+XXXII. Establecer en coordinación con el Instituto Estatal de las Mujeres e implementar protocolos para la prevención y combate a la violencia de género, particularmente el acoso sexual, para los concesionarios, permisionarios y en general, cualquier prestador de servicio de transporte pasajeros;
 
-(F. DE E., P.O. 24 DE ENERO DE 2020)
+(F. DE E. P.O. 24 DE ENERO DE 2020)
 
 XXXIII. Establecer, instrumentar e implementar las políticas, normas y acciones que regulen la instalación de publicidad en los vehículos que se utilicen para la prestación de cualquiera de las modalidades de transporte que regula esta Ley, tomando en consideración los estudios, análisis, dictámenes y recomendaciones que realice el Comité Técnico; así como vigilar y sancionar su cumplimiento conforme lo establezca el Reglamento;
 
-(F. DE E., P.O. 24 DE ENERO DE 2020)
+(F. DE E. P.O. 24 DE ENERO DE 2020)
 
 XXXIV. Recaudar, fiscalizar y administrar las contribuciones, productos y aprovechamientos que se generen por la prestación de los servicios que formen parte de su objeto, así como celebrar con toda clase de autoridades y terceros los convenios que estime necesarios para la realización de estas tareas;
 
@@ -1548,21 +1553,21 @@ XXXIV. Recaudar, fiscalizar y administrar las contribuciones, productos y aprove
 
 XXXV. Celebrar convenios con los municipios a efecto de destinar recursos para el mantenimiento y reparación de pavimentos, banquetas, cruces peatonales, semáforos y demás infraestructura para la movilidad;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*REFORMADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 XXXVI. Coadyuvar y colaborar conforme a su ámbito de competencia con el Observatorio Ciudadano de Movilidad y Seguridad Vial;
 
-*REFORMADA [N. DE E. REUBICADA], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 XXXVII. Las demás que determine esta Ley, su Reglamento, el Reglamento Interior del Instituto de Movilidad y Accesibilidad y otros ordenamientos aplicables.
 
 En la prestación de servicios y trámites que sean de la competencia del Instituto, deberá privilegiarse el uso de la tecnología y trámites digitales.
 
-#### Capítulo SEGUNDO · DIRECCIÓN GENERAL
+#### CAPÍTULO SEGUNDO · DIRECCIÓN GENERAL
+
+(F. DE E. P.O. 24 DE ENERO DE 2020)
 
 ###### Artículo 24.
-
-(F. DE E., P.O. 24 DE ENERO DE 2020)
 
 El Director General será designado por el Titular del Poder Ejecutivo del Estado previa opinión de la Junta de Gobierno.
 
@@ -1610,11 +1615,11 @@ X. En coordinación con la Secretaría, implementar las acciones que en materia 
 
 XI. Fungir como Secretario Técnico de la Junta de Gobierno y ejecutar los acuerdos que esta determine;
 
-XII. Delegar en sus subalternos cualesquiera de sus facultades, salvo aquellas que la (sic) normativas aplicables a la materia así lo señalen;
+XII. Delegar en sus subalternos cualesquiera de sus facultades, salvo aquellas que la normativas aplicables a la materia así lo señalen;
 
 XIII. Presentar el programa anual de trabajo y el informe anual a la Junta de Gobierno;
 
-XIV. Presentar a la Junta de Gobierno los estados financieros y demás balances anuales, informes generales y especiales;
+XVI. Presentar a la Junta de Gobierno los estados financieros y demás balances anuales, informes generales y especiales;
 
 XV. Administrar los ingresos del Instituto, los bienes que se incorporen a su patrimonio y sugerir, en su caso, al Titular del Poder Ejecutivo del Estado, formas alternativas para optimizar la administración y la obtención de los recursos para su operación;
 
@@ -1624,15 +1629,15 @@ XVII. Contratar, nombrar y remover al personal del Instituto, así como aceptar 
 
 XVIII. En coordinación con la Secretaría, implementar las acciones que en materia de protección al medio ambiente se establezcan para la prestación de los servicios de transporte; y
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 10 DE MARZO DE 2021*
+*REFORMADA, P.O. 10 DE MARZO DE 2021*
 
 XIX. Emitir una Alerta de Violencia de Género contra las Mujeres en el Sistema Estatal de Movilidad, cuando las circunstancias así lo ameriten, de acuerdo a los protocolos establecidos, y en coordinación con las autoridades federales en la materia y el Instituto Estatal de las Mujeres, tomar las medidas necesarias que garanticen la seguridad de las mujeres, creando entornos seguros y libres de violencia; y
 
-*ADICIONADA [N. DE E. REUBICADA], P.O. 10 DE MARZO DE 2021*
+*ADICIONADA, P.O. 10 DE MARZO DE 2021*
 
 XX. Las demás que determine esta Ley, su Reglamento, el Reglamento Interior, otros ordenamientos jurídicos aplicables o el Titular del Poder Ejecutivo del Estado.
 
-#### Capítulo TERCERO · JUNTA DE GOBIERNO
+#### CAPÍTULO TERCERO · JUNTA DE GOBIERNO
 
 ###### Artículo 27.
 
@@ -1680,19 +1685,19 @@ XV. Un representante de la Cámara de la Industria de la Transformación en Nuev
 
 XVI. Cuatro representantes de los prestadores del servicio de vehículos de alquiler nombrados respectivamente por las siguientes organizaciones en el Estado de Nuevo León, procurando la observancia del principio de paridad de género: Asociación Neolonesa del Autotransporte Ecológico, ANAE, Confederación Revolucionaria de Obreros y Campesinos, CROC, la Confederación de Trabajadores de México, CTM y Sindicato de Trabajadores del Transporte en general, industria, construcción, similares y conexos;
 
-*REFORMADA, P.O. 22 DE MAYO DE 2026*
+*REFORMADA, P.O.22 DE MAYO DE 2026*
 
 XVII. Cuatro representantes de Colectivos y Organizaciones No Gubernamentales, mismos que designará el Congreso del Estado, previa convocatoria pública procurando la observancia del principio de paridad de género;
 
-*REFORMADA, P.O. 22 DE MAYO DE 2026*
+*REFORMADA, P.O.22 DE MAYO DE 2026*
 
 XVIII. Un representante de colegios y asociaciones de arquitectos e ingenieros de Nuevo León, designados por el Congreso del Estado, previa convocatoria pública, procurando la observancia del principio de paridad de género; y
 
-*ADICIONADA, P.O. 22 DE MAYO DE 2026*
+*ADICIONADA, P.O.22 DE MAYO DE 2026*
 
 XIX. Dos representantes de las personas usuarias del transporte público, designados por el Congreso del Estado, previa convocatoria pública.
 
-*REFORMADO, P.O. 22 DE MAYO DE 2026*
+*REFORMADO, P.O.22 DE MAYO DE 2026*
 
 Los integrantes que señalan las fracciones XVII, XVIII y XIX durarán en su encargo tres años a partir de su nombramiento, o en su defecto, hasta que el Congreso del Estado proceda a la designación de sus sucesores, una vez concluido el período correspondiente. Los cargos dentro de la Junta de Gobierno serán de carácter honorífico, no obstante, lo anterior, por los actos de Autoridad emitidos dentro de la Junta de Gobierno, serán sujetos de responsabilidad en los términos de la Ley de Responsabilidades Administrativas del Estado. Cada integrante deberá designar un suplente para que, debidamente acreditado, cubra sus ausencias temporales. La designación del suplente deberá recaer en una misma persona; esta atribución es indelegable a fin de garantizar la continuidad de los trabajos. Cuando un presidente municipal designe suplente, éste deberá ser otro presidente municipal. En el caso del Presidente de la Junta de Gobierno, su ausencia será suplida por la persona titular de la Secretaria. En el caso de los Secretarios del Gabinete, su suplente deberá ser un subsecretario.
 
@@ -1748,7 +1753,7 @@ X. Aprobar la solicitud de la contratación de financiamiento en los términos d
 
 XI. Autorizar al Comité Técnico los recursos económicos necesarios, pudiendo gestionar recursos federales, municipales o de otras instituciones públicas o privadas;
 
-*REFORMADA, P.O. 22 DE MAYO DE 2026*
+*REFORMADA, P.O.22 DE MAYO DE 2026*
 
 XII. Autorizar o rechazar la propuesta anual de revisión tarifaria con base en la recomendación y opinión que le realicen el Comité Técnico y el Consejo Consultivo de Movilidad y Accesibilidad, la cual en su caso solo se podrá efectuar una vez al año;
 
@@ -1756,7 +1761,7 @@ XIII. Requerir opinión al Comité Técnico, respecto a los dictámenes y/o estu
 
 XIV. Las demás que le otorgue esta Ley, su Reglamento u otras disposiciones jurídicas aplicables.
 
-#### Capítulo CUARTO · COMITÉ DE VIGILANCIA
+#### CAPÍTULO CUARTO · COMITÉ DE VIGILANCIA
 
 ###### Artículo 31.
 
@@ -1798,7 +1803,7 @@ Los vocales del Comité de Vigilancia serán electos entre ciudadanos que partic
 
 El Comité de Vigilancia contará con el personal administrativo y operativo a su cargo para realizar sus funciones.
 
-#### Capítulo QUINTO · COMITÉ TÉCNICO
+#### CAPÍTULO QUINTO · COMITÉ TÉCNICO
 
 ###### Artículo 37.
 
@@ -1838,7 +1843,7 @@ X. Elaborar estudios de tránsito para determinar capacidades y niveles de servi
 
 XI. Elaborar estudios que establezcan y fundamenten medidas que mejoren la seguridad vial en la red;
 
-*REFORMADA, P.O. 22 DE MAYO DE 2026*
+*REFORMADA, P.O.22 DE MAYO DE 2026*
 
 XII. Elaborar análisis de demanda de transporte, considerando los factores técnicos, sociales y económicos, proponer anualmente a la Junta de Gobierno las tarifas por servicios de transporte público, las cuales se definirán conforme a los procedimientos y formas de determinación que señale el Reglamento de la presente ley;
 
@@ -1882,7 +1887,7 @@ VI. No ser ministro de culto religioso, militar en activo, dirigente de partido 
 
 VII. Acreditar experiencia profesional, no menor a diez años, en materia de movilidad, transporte o materias afines.
 
-#### Capítulo SEXTO · CENTRO DE GESTIÓN DE LA MOVILIDAD
+#### CAPÍTULO SEXTO · CENTRO DE GESTIÓN DE LA MOVILIDAD
 
 ###### Artículo 42.
 
@@ -1902,7 +1907,9 @@ El Centro de Gestión de Movilidad coordinará los Centros de Control y Operaci�
 
 El Centro de Gestión de Movilidad, contará con un Director y cuerpo técnico propio que tendrán las funciones definidas en el Reglamento Interior. Al Director del Centro de Gestión de Movilidad le será aplicable en lo conducente lo establecido en el artículo 40 de la presente Ley.
 
-#### Capítulo SÉPTIMO · OBSERVATORIO CIUDADANO DE MOVILIDAD Y SEGURIDAD VIAL
+*REFORMADA SU DENOMINACIÓN, P.O. 24 DE NOVIEMBRE DE 2023) CAPÍTULO SÉPTIMO*
+
+OBSERVATORIO CIUDADANO DE MOVILIDAD Y SEGURIDAD VIAL
 
 ###### Artículo 46.
 
@@ -1914,7 +1921,7 @@ El Instituto de Control Vehicular destinará recursos humanos, materiales y econ
 
 ###### Artículo 47.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE NOVIEMBRE DE 2023*
+*REFORMADO, P.O. 24 DE NOVIEMBRE DE 2023*
 
 El Observatorio Ciudadano de Movilidad y Seguridad Vial podrá emitir recomendaciones no vinculatorias a las dependencias y entidades de la Administración Pública Estatal y Municipal, respectivamente, sobre temas de carácter normativo, infraestructura vial, aplicación y usos de tecnología, educación y cultura vial, capacitación, profesionalización y planeación de uso de espacios públicos; y tendrá las siguientes facultades:
 
@@ -1938,7 +1945,7 @@ IX. Celebrar convenios para intercambios de información con las instituciones a
 
 X. Emitir y publicar en sus portales electrónicos reportes trimestrales acerca de las estadísticas viales.
 
-#### Capítulo OCTAVO · CONSEJO CONSULTIVO DE MOVILIDAD Y ACCESIBILIDAD
+#### CAPÍTULO OCTAVO · CONSEJO CONSULTIVO DE MOVILIDAD Y ACCESIBILIDAD
 
 ###### Artículo 48.
 
@@ -1954,7 +1961,7 @@ II. Proponer al Instituto la realización de acciones de mejora y aseguramiento 
 
 III. Nombrar a los integrantes de las Comisiones ordinarias y especiales así como a sus coordinadores;
 
-*REFORMADA, P.O. 22 DE MAYO DE 2026*
+*REFORMADA, P.O.22 DE MAYO DE 2026*
 
 IV. Emitir recomendaciones al Comité Técnico sobre las tarifas del servicio público de pasajeros, competencia del Instituto y de Metrorrey, con base a los estudios técnicos y financieros;
 
@@ -1974,11 +1981,11 @@ XI. Emitir recomendaciones administrativas al Instituto;
 
 XII. Emitir opinión al Instituto respecto a la implementación de políticas públicas para la disminución de las emisiones generadas por fuentes móviles, así como en el diseño, implementación y fomento de la movilidad no motorizada; y
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 22 DE MAYO DE 2026*
+*REFORMADA, P.O.22 DE MAYO DE 2026*
 
 XIII. Promover ante la autoridad competente, de conformidad con la Ley de Participación Ciudadana para el Estado de Nuevo León, las consultas ciudadanas en materia de movilidad, accesibilidad y transporte público, cuando las modificaciones propuestas impliquen un impacto directo en una comunidad, colonia o zona determinada; y
 
-*ADICIONADA [N. DE E. REUBICADA], P.O. 22 DE MAYO DE 2026*
+*ADICIONADA, P.O.22 DE MAYO DE 2026*
 
 XIV. Las demás que expresamente le fijen esta Ley y otras disposiciones legales.
 
@@ -2026,7 +2033,7 @@ l) Un Estudiante de la Universidad Emiliano Zapata;
 
 m) Un representante de la Cámara Nacional de Comercio en Nuevo León;
 
-n) Un representante de la Cámara de la Industria de la Transformación, en Nuevo León;
+n) Un representante de la Cámara de la Industria de la Transformación; en Nuevo León;
 
 o) Un representante de la Cámara Nacional de la Industria de Desarrollo y Promoción de Vivienda en Nuevo León;
 
@@ -2040,15 +2047,15 @@ s) Un diputado local designado por el Pleno del Congreso del Estado;
 
 t) Un representante de los prestadores del servicio público de taxis en Nuevo León;
 
-*REFORMADO, P.O. 22 DE MAYO DE 2026*
+*REFORMADO, P.O.22 DE MAYO DE 2026*
 
 u) Un representante de la Unión de Choferes Tierra y Libertad;
 
-*REFORMADO, P.O. 22 DE MAYO DE 2026*
+*REFORMADO, P.O.22 DE MAYO DE 2026*
 
 v) Un representante del Consejo para Personas con Discapacidad; y
 
-*ADICIONADO, P.O. 22 DE MAYO DE 2026*
+*ADICIONADO, P.O.22 DE MAYO DE 2026*
 
 w) Un representante del Consejo de Participación Ciudadana del Instituto Estatal de las Mujeres.
 
@@ -2060,7 +2067,7 @@ En los nombramientos que realice el Congreso se deberá atender al principio de 
 
 Para el desempeño de sus funciones el Consejo contará con el apoyo de las unidades administrativas del Instituto.
 
-Las resoluciones del Consejo se tomarán por mayoría simple. Cada uno de sus miembros tendrá derecho a voz y voto durante las sesiones del mismo. EI Presidente del Consejo tendrá voto de calidad en caso de empate en las votaciones. Cuándo así lo considere conveniente, el Presidente del Consejo podrá invitar a participar a otras personas quienes tendrán voz en las sesiones, pero sin tener derecho a voto. Los cargos de representación previstos en este artículo serán con carácter honorífico.
+Las resoluciones del Consejo se tomarán por mayoría simple. Cada uno de sus miembros tendrá derecho a voz y voto durante las sesiones del mismo. El Presidente del Consejo tendrá voto de calidad en caso de empate en las votaciones. Cuándo así lo considere conveniente, el Presidente del Consejo podrá invitar a participar a otras personas quienes tendrán voz en las sesiones, pero sin tener derecho a voto. Los cargos de representación previstos en este artículo serán con carácter honorífico.
 
 ###### Artículo 51.
 
@@ -2084,7 +2091,7 @@ Se integrarán pluralmente por ocho o más integrantes del Consejo, electos o ra
 
 Las Comisiones tendrán un coordinador nombrado por el Pleno a propuesta de su Presidente.
 
-Las sesiones de las comisiones serán válidas con la presencia de la mitad más uno de los integrantes, la toma de decisiones serán (sic) por mayoría simple, sus dictámenes, informes, opiniones o resoluciones, relativos a los asuntos que les encomienden deberán de someterse para su aprobación al Pleno del Consejo. Las Comisiones rendirán informes sobre los avances de los trabajos al Presidente del Consejo.
+Las sesiones de las comisiones serán válidas con la presencia de la mitad más uno de los integrantes, la toma de decisiones serán por mayoría simple, sus dictámenes, informes, opiniones o resoluciones, relativos a los asuntos que les encomienden deberán de someterse para su aprobación al Pleno del Consejo. Las Comisiones rendirán informes sobre los avances de los trabajos al Presidente del Consejo.
 
 ###### Artículo 53.
 
@@ -2138,11 +2145,11 @@ Para considerar válida una sesión, deberán comparecer cuando menos la mitad m
 
 Todas las sesiones y reuniones de trabajo del Consejo y sus comisiones serán públicas y deberán transmitirse en vivo en el portal de internet del Consejo y del Instituto, y a través de sus redes sociales.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 21 DE ABRIL DE 2025*
+*REFORMADO, P.O. 21 DE ABRIL DE 2025*
 
 Una vez finalizadas, las transmisiones no deberán ser eliminadas, a fin de resguardar cada video para consulta directa del público.
 
-*ADICIONADO [N. DE E. REUBICADO], P.O. 21 DE ABRIL DE 2025*
+*ADICIONADO, P.O. 21 DE ABRIL DE 2025*
 
 Las propuestas que emita el Consejo no serán vinculatorias, las relativas a la aplicación de tarifas, la Junta de Gobierno y el Director General del Instituto deberán aplicar en los términos de esta Ley.
 
@@ -2192,7 +2199,7 @@ VIII. Actuar como escrutador en la votación de los asuntos tratados; y
 
 IX. En general, llevar a cabo todas las actividades que específicamente le encomiende el Presidente del Consejo.
 
-#### Capítulo NOVENO · PATRIMONIO
+#### CAPÍTULO NOVENO · PATRIMONIO
 
 ###### Artículo 59.
 
@@ -2214,7 +2221,9 @@ VII. Los créditos que obtenga, así como los bienes y derechos que adquiera leg
 
 VIII. Cualquiera otra percepción de la cual el Instituto resulte beneficiario.
 
-### Título CUARTO · DE LOS INSTRUMENTOS DE POLÍTICA PÚBLICA DE MOVILIDAD Y SEGURIDAD VIAL DEL TRÁNSITO
+### TÍTULO CUARTO · DE LOS INSTRUMENTOS DE POLÍTICA PÚBLICA DE MOVILIDAD Y SEGURIDAD VIAL DEL TRÁNSITO
+
+*REFORMADA SU DENOMINACIÓN, P.O. 24 DE NOVIEMBRE DE 2023*
 
 ###### Artículo 59 Bis.
 
@@ -2236,7 +2245,7 @@ Las autoridades competentes, en las regulaciones que se emitan sobre el diseño 
 
 *ADICIONADO, P.O. 24 DE NOVIEMBRE DE 2023*
 
-La Estrategia Estatal de Movilidad y Seguridad Vial establecerá las bases para el desarrollo de la movilidad y la seguridad vial del Estado, en el corto, mediano y largo plazo, en congruencia con el Plan Estatal de Desarrollo, los programas sectoriales, regionales, y municipales en materia de movilidad, seguridad vial y ordenamiento territorial, y demás aplicables, así como aquellas especificas a los grupos en situación de vulnerabilidad.
+La Estrategia Estatal de Movilidad y Seguridad Vial establecerá las bases para el desarrollo de la movilidad y la seguridad vial del Estado, en el corto, mediano y largo plazo, en congruencia con el Plan Estatal de Desarrollo, los programas sectoriales, regionales, y municipales en materia de movilidad, seguridad vial y ordenamiento territorial, y demás aplicables, así como aquellas específicas a los grupos en situación de vulnerabilidad.
 
 La Estrategia Estatal de Movilidad y Seguridad Vial será formulada y aprobada por el Sistema Estatal y publicada en el Periódico Oficial del Estado.
 
@@ -2280,7 +2289,7 @@ El Instituto y los Municipios promoverán y ejecutarán acciones en materia de s
 
 ###### Artículo 60 Bis.
 
-*ADICIONADO, P.O. 22 DE MAYO DE 2026*
+*ADICIONADO, P.O.22 DE MAYO DE 2026*
 
 El Instituto y los Municipios promoverán e implementarán un programa de capacitación para autoridades estatales y municipales en materia de seguridad ciclista, con el objetivo de fortalecer la vigilancia, el diseño urbano y la atención a incidentes viales que involucren a ciclistas.
 
@@ -2474,29 +2483,25 @@ b) Para vehículos destinados al transporte de pasajeros y de carga, queda prohi
 
 La autoridad competente realizará el respectivo control de alcoholimetría mediante el método aprobado por la Secretaría de Salud;
 
-*REFORMADA, P.O. 3 DE OCTUBRE DE 2025*
+*REFORMADA, P.O. 03 DE OCTUBRE DE 2025*
 
-XIII. La supervisión de pesos y dimensiones de todos los vehículos motorizados en todas sus modalidades deberán cumplir con las Normas Oficiales Mexicanas (sic) demás leyes aplicables;
+XIII. La supervisión de pesos y dimensiones de todos los vehículos motorizados en todas sus modalidades deberán cumplir con las Normas Oficiales Mexicanas demás leyes aplicables;
 
-XIV. Medidas para la prevención y mitigación de factores de riesgo.
-
-*REFORMADA, P.O. 22 DE MAYO DE 2026*
+*REFORMADA, P.O.22 DE MAYO DE 2026*
 
 XIV. Medidas para la prevención y mitigación de factores de riesgo;
 
-*ADICIONADA, P.O. 3 DE OCTUBRE DE 2025*
+*ADICIONADA, P.O. 03 DE OCTUBRE DE 2025*
 
-XV. Establecer disposiciones que regulen la obligatoriedad para que las personas conductoras implicadas en un accidente menor, a retirar sus vehículos de la vía hacia el acotamiento o área más cercana, una vez hayan tomado fotografías o videos del hecho, y llegado a común acuerdo, inclusive ante la ausencia de un agente de tránsito con el objetivo de liberar el tránsito en la vía afectada, agilizar el tráfico y salvaguardar la integridad física y seguridad vial.
-
-*[N. DE E. ESTE PÁRRAFO PERTENECE A LA FRACCIÓN XV, P.O. 3 DE OCTUBRE DE 2025.]*
+XV.- Establecer disposiciones que regulen la obligatoriedad para que las personas conductoras implicadas en un accidente menor, a retirar sus vehículos de la vía hacia el acotamiento o área más cercana, una vez hayan tomado fotografías o videos del hecho, y llegado a común acuerdo, inclusive ante la ausencia de un agente de tránsito con el objetivo de liberar el tránsito en la vía afectada, agilizar el trafico y salvaguardar la integridad física y seguridad vial.
 
 Esta medida aplicará, siempre y cuando, cuenten con seguro vehicular vigente, existan solo daños materiales en los vehículos involucrados y estos se encuentren en condiciones de circular, así como no existan indicios que ninguno de los conductores involucrados se encuentre bajo los efectos del alcohol o de cualquier tipo de estupefaciente. De igual forma se deberá establecer los supuestos específicos y las sanciones correspondientes para su aplicación eficaz.
 
-*ADICIONADA, P.O. 22 DE MAYO DE 2026*
+*ADICIONADA, P.O.22 DE MAYO DE 2026*
 
 XVI. La prohibición de realizar alteración, sustitución o modificación al silenciador de fábrica de un vehículo, así como a la instalación de cualquier dispositivo en el sistema de escape que genere emisiones sonoras superiores a los límites establecidos en las disposiciones normativas correspondientes; y
 
-*ADICIONADA, P.O. 22 DE MAYO DE 2026*
+*ADICIONADA, P.O.22 DE MAYO DE 2026*
 
 XVII. La prohibición de instalar, sustituir o modificar bocinas (claxon) que generen emisiones sonoras superiores a los límites máximos permitidos por la normatividad aplicable o que produzcan sonidos distintos a los previstos por el fabricante para el modelo correspondiente.
 
@@ -2508,21 +2513,25 @@ Los municipios establecerán en sus respectivos reglamentos de tránsito que a l
 
 ###### Artículo 68 Bis 2.
 
-*ADICIONADO, P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 El Estado y los Municipios, en el ámbito de sus competencias, procurarán que todos los proyectos de infraestructura vial a implementar generen espacios públicos de calidad, incluyendo estacionamientos públicos, bahías de carga y descarga de bienes y mercancías, entre otros, que sean respetuosos del medio ambiente, accesibles, seguros, incluyentes, con perspectiva de interseccionalidad y con criterios de diseño universal y habitabilidad para la circulación de personas peatonas y vehículos no motorizados, debiendo considerar también la conectividad con la red vial, a través de intersecciones que sigan los criterios de velocidad, legibilidad, trayectorias directas, multimodalidad, continuidad de superficie, prioridad de paso, paradores seguros y visibilidad, en términos de lo que establezca la Ley de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano para el Estado de Nuevo León.
 
 ###### Artículo 68 Bis 3.
 
-*ADICIONADO, P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 A efecto de mejorar la calidad ambiental y disminuir los riesgos de siniestros de tránsito, las autoridades competentes podrán promover mecanismos y programas para la renovación del parque vehicular de prestadores del servicio de transporte público de pasajeros y de carga.
 
 Las autoridades competentes podrán establecer los acuerdos necesarios para la conservación, mantenimiento, renovación y cumplimiento de las especificaciones técnicas del parque vehicular destinado a la prestación de los sistemas de transporte, además de implementar las medidas necesarias para fomentar la renovación.
 
-### Título QUINTO · SISTEMA ESTATAL DE MOVILIDAD Y SEGURIDAD VIAL
+### TÍTULO QUINTO · SISTEMA ESTATAL DE MOVILIDAD Y SEGURIDAD VIAL
 
-#### Capítulo PRIMERO · SISTEMA ESTATAL DE MOVILIDAD Y SEGURIDAD VIAL
+*REFORMADA SU DENOMINACIÓN, P.O. 24 DE NOVIEMBRE DE 2023*
+
+#### CAPÍTULO PRIMERO · SISTEMA ESTATAL DE MOVILIDAD Y SEGURIDAD VIAL
+
+*REFORMADA SU DENOMINACIÓN, P.O. 24 DE NOVIEMBRE DE 2023*
 
 ###### Artículo 68 Bis 4.
 
@@ -2600,7 +2609,9 @@ n) Remitir la información generada en materia de movilidad y seguridad vial a l
 
 o) Las demás que se establezcan para el funcionamiento del Sistema y el cumplimiento del objeto de la presente Ley.
 
-#### Capítulo SEGUNDO · SISTEMA DE TRANSPORTE PÚBLICO
+*REFORMADA SU DENOMINACIÓN, P.O. 24 DE NOVIEMBRE DE 2023*
+
+#### CAPÍTULO SEGUNDO · SISTEMA DE TRANSPORTE PÚBLICO
 
 ###### Artículo 69.
 
@@ -2630,7 +2641,7 @@ Asimismo, deberán establecer rutas de transporte público destinadas a facilita
 
 ###### Artículo 69 Bis 1.
 
-*ADICIONADO, P.O. 22 DE MAYO DE 2026*
+*ADICIONADO, P.O.22 DE MAYO DE 2026*
 
 Queda prohibida la cancelación, suspensión, fusión o modificación sustancial de rutas del Sistema Estatal de Transporte Metropolitano (SETME) y del Sistema Estatal de Transporte de Ruta Alimentadora (SETRA) salvo que previamente se cumplan los siguientes requisitos:
 
@@ -2676,7 +2687,7 @@ e) Padres y madres de familias monoparentales en las que la patria potestad reca
 
 f) Estudiantes de cualquier grado en Instituciones Incorporadas a la Secretaría de Educación.
 
-*REFORMADO, P.O. 22 DE MAYO DE 2026*
+*REFORMADO SEGUNDO PÁRRAFO, P.O.22 DE MAYO DE 2026*
 
 Para garantizar la transparencia en la asignación de tarifas preferenciales, se deberá cumplir con los requisitos que se establezcan en la presente Ley y en su Reglamento.
 
@@ -2744,7 +2755,9 @@ VII. Recibir asesoría y representación legal de la Procuraduría de la Defensa
 
 VIII. A que no le sea retenida la licencia de conducir o tarjeta de circulación por alguna infracción cometida, salvo causa debidamente justificada conforme al Reglamento de esta ley.
 
-##### Sección PRIMERA · SETME SERVICIO DE TRANSPORTE METROPOLITANO
+##### SECCIÓN PRIMERA · SETME
+
+SERVICIO DE TRANSPORTE METROPOLITANO
 
 ###### Artículo 71.
 
@@ -2762,7 +2775,7 @@ V. Ruta Alimentadora: destinada para unidades que movilizan pasajeros desde y ha
 
 VI. Ruta Metrobús: destinada para unidades que movilizan pasajeros desde y hacia las estaciones de las líneas del metro dentro de la circunscripción de la Zona Metropolitana de Monterrey;
 
-VII. Ruta Metroenlance (sic): destinada para unidades que movilizan pasajeros desde y hacia las estaciones de las líneas del metro, con orígenes o destinos fuera de la Zona Metropolitana de Monterrey;
+VII. Ruta Metroenlance: destinada para unidades que movilizan pasajeros desde y hacia las estaciones de las líneas del metro, con orígenes o destinos fuera de la Zona Metropolitana de Monterrey;
 
 VIII. Ruta Intersectorial: destinada para unidades que conectan en su itinerario dos o más puntos extremos de la zona periférica del área metropolitana de Monterrey enlazando con una o varias Terminales de Integración;
 
@@ -2792,7 +2805,9 @@ V. Cualquier otra instalación que dé soporte a las modalidades del SETME.
 
 El servicio se prestará por Metrorrey en los términos que en su caso establezca la Ley que crea el Organismo Público Descentralizado denominado Sistema de Transporte Colectivo Metrorrey.
 
-##### Sección SEGUNDA · SETRA SERVICIO TRADICIONAL DE TRANSPORTE
+##### SECCIÓN SEGUNDA · SETRA
+
+SERVICIO TRADICIONAL DE TRANSPORTE
 
 ###### Artículo 74.
 
@@ -2810,7 +2825,7 @@ I. Colaborar con las autoridades competentes en el cuidado y conservación de la
 
 II. Garantizar al usuario la prestación del servicio por personal competente, capacitado en forma permanente y que cumpla los requisitos establecidos en la presente Ley y demás reglamentos aplicables;
 
-III. Contar por lo menos (sic) el 20% unidades adaptadas para personas con discapacidad;
+III. Contar por lo menos el 20% unidades adaptadas para personas con discapacidad;
 
 IV. Cubrir los gastos médicos, indemnizaciones y demás prestaciones económicas que se generen a favor de los usuarios, por concepto de hechos viales en los que resulten responsables;
 
@@ -2818,9 +2833,9 @@ V. Mantener los vehículos en óptimo estado de higiene, mecánico y eléctrico,
 
 VI. Cumplir con la normativa ambiental que emitan las autoridades competentes, y que los vehículos con los que prestan el servicio público y especial de transporte cuenten con el distintivo y constancia que acredite la verificación vehicular del periodo correspondiente;
 
-VII. Presentar ante el Instituto los vehículos a revisión físico mecánico eléctrico una (sic) al año cumpliendo las condiciones que para el efecto establezca el reglamento correspondiente, así como aquellas disposiciones que emita la autoridad competente;
+VII. Presentar ante el Instituto los vehículos a revisión físico mecánico eléctrico una al año cumpliendo las condiciones que para el efecto establezca el reglamento correspondiente, así como aquellas disposiciones que emita la autoridad competente;
 
-VIII. Proporcionar al Instituto la información que corresponda la información (sic), informes, documentos técnicos o estadísticos que se le solicite para conocer y evaluar la forma de prestación del servicio;
+VIII. Proporcionar al Instituto la información que corresponda la información, informes, documentos técnicos o estadísticos que se le solicite para conocer y evaluar la forma de prestación del servicio;
 
 *REFORMADA, P.O. 24 DE ENERO DE 2023*
 
@@ -2840,13 +2855,13 @@ XII. Garantizar que los operadores cuenten con capacitación básica en primeros
 
 ###### Artículo 76.
 
-*ADICIONADO, P.O. 1 DE JUNIO DE 2020*
+*ADICIONADO, P.O. 01 DE JUNIO DE 2020*
 
 El transporte público de pasajeros y el transporte regional, referidos en el artículo 74 de esta Ley, cuando no sean brindados directamente por el Estado, únicamente podrán brindarse mediante la concesión o permiso respectivo.
 
 ###### Artículo 77.
 
-*ADICIONADO, P.O. 1 DE JUNIO DE 2020*
+*ADICIONADO, P.O. 01 DE JUNIO DE 2020*
 
 Los prestadores del SETRA garantizarán que sus vehículos cuenten por lo menos con:
 
@@ -2862,7 +2877,7 @@ V. Verificación vehicular anual en los términos que les señale el Instituto.
 
 ###### Artículo 78.
 
-*REFORMADO, P.O. 1 DE JUNIO DE 2020*
+*REFORMADO, P.O.01 DE JUNIO DE 2020*
 
 Tratándose de la modalidad de transporte público de pasajeros, adicionalmente deberán contar con un sistema de localización vía satelital que pueda ser monitoreado desde el Centro de Gestión de Movilidad, en cada uno de los vehículos sujetos a la concesión, que permita generar la información de la ruta, ubicación y destino del vehículo.
 
@@ -2876,21 +2891,21 @@ La violación a los artículos 76, 77 y 78 de esta Ley, serán consideradas grav
 
 Los conductores de este servicio de transporte deberán de cumplir mínimo con los siguientes requisitos:
 
-I. Licencia de conducir vigente del tipo "E" que establezca el Instituto;
+I. Licencia de conducir vigente del tipo “E” que establezca el Instituto;
 
-*REFORMADA, P.O. 25 DE OCTUBRE DE 2023*
+*REFORMADA, P.O. 25 DE OCTUBRE 2023*
 
 II. Acreditar de inicio y cada año, exámenes toxicológicos, dichos exámenes anuales se realizarán sin previo aviso, los resultados de laboratorio tendrán validez para acreditación, por diez días hábiles, contados a partir de la fecha en la cual fueron expedidos;
 
 III. Carta de No antecedentes Penales, para lo que, deberán entregar y enviar al Instituto, copias simples del acta de nacimiento, de la clave única de registro de población y de una identificación oficial vigente, para gestionar la carta de no antecedentes penales correspondiente, ante la autoridad competente, misma que será gratuita para el conductor;
 
-*REFORMADA, P.O. 25 DE OCTUBRE DE 2023*
+*REFORMADA, P.O. 25 DE OCTUBRE 2023*
 
-IV. Capacitarse vía internet de forma anual conforme a la convocatoria del Instituto. En caso que el conductor se vea involucrado en hechos de transito deberán (sic) tomar el curso de manera presencial, al igual que de no aprobar la evaluación de dicha capacitación se deberán (sic) llevar la misma de manera presencial.
+IV. Capacitarse vía internet de forma anual conforme a la convocatoria del Instituto. En caso que el conductor se vea involucrado en hechos de transito deberán tomar el curso de manera presencial, al igual que de no aprobar la evaluación de dicha capacitación se deberán llevar la misma de manera presencial.
 
 El Instituto deberá promover cursos gratuitos periódicamente en materia de seguridad vial y cultura vial a fin de reforzar los conocimientos para la prevención de hechos de transito;
 
-*REFORMADA, P.O. 25 DE OCTUBRE DE 2023*
+*REFORMADA, P.O. 25 DE OCTUBRE 2023*
 
 V. Capacitarse en talleres informativos en materia de acoso sexual, violencia de género, trata de personas, cultura vial y seguridad vial, mismos que serán impartidos por el Instituto.
 
@@ -2902,7 +2917,7 @@ En ningún caso se autorizarán asociaciones o fusiones que ofrezcan servicios q
 
 Las rutas del SETRA que brinden servicio dentro de la zona metropolitana de Monterrey, deberán de operar en función de un sistema integral de movilidad compatible y funcional con el SETME.
 
-##### Sección TERCERA · SERVICIO DE TAXIS
+##### SECCIÓN TERCERA · SERVICIO DE TAXIS
 
 ###### Artículo 81.
 
@@ -2936,7 +2951,7 @@ Las placas, tarjetas de circulación, identificación de unidades serán expedid
 
 Todo conductor que se desempeñe dentro del Servicio de Taxis deberá cumplir con lo siguiente:
 
-I. Licencia de conducir vigente del tipo "E" que establezca el Instituto;
+I. Licencia de conducir vigente del tipo “E” que establezca el Instituto;
 
 *REFORMADA, P.O. 25 DE OCTUBRE DE 2023*
 
@@ -2950,7 +2965,7 @@ V. Registro Federal de contribuyentes;
 
 *REFORMADA, P.O. 25 DE OCTUBRE DE 2023*
 
-VI. Capacitarse vía internet de forma anual conforme a la convocatoria del Instituto. En caso de que el conductor se vea involucrado en hechos de transito deberán tomar el curso de manera presencial, al igual que de no aprobar la evaluación de dicha capacitación se deberá llevar la misma de manera presencial.; (sic) y
+VI. Capacitarse vía internet de forma anual conforme a la convocatoria del Instituto. En caso de que el conductor se vea involucrado en hechos de transito deberán tomar el curso de manera presencial, al igual que de no aprobar la evaluación de dicha capacitación se deberá llevar la misma de manera presencial.; y
 
 VII. Estar dado de alta ante el Servicio de Administración Tributaria.
 
@@ -2960,7 +2975,7 @@ El Instituto establecerá los contenidos de la Capacitación los cuales deberán
 
 El Instituto no podrá exigir cursos, exámenes y demás requisitos no contemplados en esta Ley.
 
-##### Sección CUARTA · EL SERVICIO AUXILIAR DE TRANSPORTE
+##### SECCIÓN CUARTA · EL SERVICIO AUXILIAR DE TRANSPORTE
 
 ###### Artículo 86.
 
@@ -2968,9 +2983,9 @@ El Servicio auxiliar de transporte es el que se ofrece en polígonos donde por s
 
 Los conductores y los vehículos que se utilicen para la prestación de este servicio deberán contar con permiso conforme a los requisitos que establezcan el Instituto y el Reglamento.
 
-#### Capítulo SEGUNDO · (SIC)
+#### CAPÍTULO SEGUNDO · SERVICIO DE TRANSPORTE PRIVADO
 
-##### Sección PRIMERA · TRANSPORTE DE CARGA
+##### SECCIÓN PRIMERA · TRANSPORTE DE CARGA
 
 ###### Artículo 87.
 
@@ -3046,7 +3061,9 @@ El Instituto podrá realizar inspecciones de verificación de los vehículos de 
 
 Cuando un vehículo exceda del diez por ciento del peso autorizado en la norma oficial relativa a peso y dimensiones, se impedirá su circulación y se retirará el vehículo, independientemente de las sanciones a que se haya hecho acreedor el transportista.
 
-##### Sección SEGUNDA · SERVICIO DE TRANSPORTE INDIVIDUAL DE ALQUILER PRIVADO SETIAP
+##### SECCIÓN SEGUNDA · SERVICIO DE TRANSPORTE INDIVIDUAL DE ALQUILER PRIVADO
+
+SETIAP
 
 ###### Artículo 99.
 
@@ -3138,15 +3155,15 @@ V. Bolsas de aire frontales, frenos ABS o superiores, aire climatizado; y
 
 VI. Verificación vehicular anual en los términos que los señale el Instituto.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 22 DE MAYO DE 2026*
+*REFORMADO, P.O.22 DE MAYO DE 2026*
 
 En ningún caso podrán registrar, habilitar ni permitir la operación, en sus plataformas, de vehículos que no cumplan o dejen de cumplir con los requisitos y características establecidos en la normativa aplicable.
 
-*ADICIONADO, P.O. 22 DE MAYO DE 2026*
+*ADICIONADO, P.O.22 DE MAYO DE 2026*
 
 Asimismo, el Instituto deberá notificar a las personas propietarias de los vehículos registrados cuando la antigüedad máxima permitida esté próxima a vencerse, con al menos noventa días naturales de anticipación.
 
-*ADICIONADO [N. DE E. REFORMADO], P.O. 22 DE MAYO DE 2026*
+*ADICIONADO, P.O.22 DE MAYO DE 2026*
 
 La violación a este artículo será considerada grave para efectos de sanciones
 
@@ -3166,13 +3183,13 @@ V. Pagar a la Secretaría de Finanzas y Tesorería General del Estado una cantid
 
 Las aportaciones de las contribuciones y derechos señalados en el presente Capítulo, así como sus mecanismos, ingresaran al Instituto. El destino de estas aportaciones será para la realización de acciones y obras en beneficio del transporte y la movilidad, previo dictamen del Comité Técnico.
 
-Las Empresa (sic) de Redes de Transporte, para ser registradas ante el Instituto, deberán demostrar que su Plataforma Digital o la Plataforma Digital de su empresa relacionada, cuenta con la posibilidad de calificar e individualizar al conductor y al usuario, identificar el vehículo que prestará el traslado y conocer el valor aproximado del servicio.
+Las Empresa de Redes de Transporte, para ser registradas ante el Instituto, deberán demostrar que su Plataforma Digital o la Plataforma Digital de su empresa relacionada, cuenta con la posibilidad de calificar e individualizar al conductor y al usuario, identificar el vehículo que prestará el traslado y conocer el valor aproximado del servicio.
 
 Toda empresa de redes de transporte que opere dentro del Estado deberá estar debidamente constituida como persona moral, estar registrada ante el Registro Público de la Propiedad y al corriente de sus obligaciones fiscales ante el Servicio de Administración Tributaria.
 
 El incumplimiento por cualquier causa o motivo, a uno o varios de los requisitos u obligaciones señaladas en la presente sección, podrá anular de pleno derecho el registro y permiso otorgado a cualquier persona moral, para desempeñar labores como Empresa de Redes de Transporte.
 
-Toda persona moral interesada en brindar el servicio de Empresa de Redes de Transporte, deberá rubricar ante la autoridad competente bajo protesta de decir verdad. estar de acuerdo en el cumplimiento de los requisitos y obligaciones que la presente Ley señala, aceptando de conformidad que la falta a cualquiera de dichas obligaciones y requerimientos, dejará sin efectos e invalidará en forma inmediata y sin mayor proceso, su respectivo registro y permiso.
+Toda persona moral interesada en brindar el servicio de Empresa de Redes de Transporte, deberá rubricar ante la autoridad competente bajo protesta de decir verdad, estar de acuerdo en el cumplimiento de los requisitos y obligaciones que la presente Ley señala, aceptando de conformidad que la falta a cualquiera de dichas obligaciones y requerimientos, dejará sin efectos e invalidará en forma inmediata y sin mayor proceso, su respectivo registro y permiso.
 
 ###### Artículo 107.
 
@@ -3186,7 +3203,7 @@ El Instituto requerirá que los sistemas tecnológicos o plataformas digitales d
 
 Las placas, tarjetas de circulación, identificación de unidades serán expedidas por el Instituto de Control Vehicular.
 
-##### Sección TERCERA · AUTOMÓVILES Y MOTOCICLETAS PARTICULARES
+##### SECCIÓN TERCERA · AUTOMÓVILES Y MOTOCICLETAS PARTICULARES
 
 ###### Artículo 110.
 
@@ -3202,7 +3219,7 @@ Los Municipios regularán las normas viales de circulación de estos vehículos,
 
 Los usuarios de automóviles particulares deberán en todo momento respetar el espacio público abierto, las banquetas y los carriles exclusivos y confinados de los medios de transporte no motorizados y motorizados.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADO, P.O. 24 DE NOVIEMBRE DE 2023*
 
 Se sancionará a los motociclistas que no respeten su carril de circulación, así como a los que circulen por pasos a desnivel o puentes donde se encuentre expresamente prohibida su circulación, en contravención con las disposiciones de esta Ley y su Reglamento.
 
@@ -3242,7 +3259,13 @@ Los automóviles particulares de motor de combustión interna de combustible fó
 
 El Instituto emitirá en el Reglamento las modalidades para el cumplimiento de este artículo.
 
-##### Sección CUARTA · SERVICIO DE TRANSPORTE CON DESTINO ESPECÍFICO STDE
+##### SECCIÓN CUARTA · SERVICIO DE TRANSPORTE CON
+
+*REFORMADA SU DENOMINACIÓN P.O. 01 DE JUNIO DE 2020*
+
+DESTINO ESPECÍFICO
+
+STDE
 
 ###### Artículo 115.
 
@@ -3260,9 +3283,13 @@ III. Transporte turístico: aquel que se proporciona a grupos mayor de cinco per
 
 IV. Otros que el Instituto determine que guardan similitud con los anteriores.
 
-#### Capítulo TERCERO · MEDIOS NO MOTORIZADOS, MICROMOVILIDAD, Y MOVILIDAD ELÉCTRICA
+#### CAPÍTULO TERCERO · MEDIOS NO MOTORIZADOS, MICROMOVILIDAD,
 
-##### Sección PRIMERA · MEDIOS NO MOTORIZADOS
+*REFORMADA SU DENOMINACIÓN, P.O. 24 DE NOVIEMBRE DE 2023*
+
+Y MOVILIDAD ELÉCTRICA
+
+##### SECCIÓN PRIMERA · MEDIOS NO MOTORIZADOS
 
 ###### Artículo 117.
 
@@ -3308,9 +3335,9 @@ IV. Estrategia de financiamiento; y
 
 V. Estrategia de monitoreo y evaluación.
 
-###### Artículo 120.
+(F. DE E. P.O. 24 DE ENERO DE 2020)
 
-(F. DE E., P.O. 24 DE ENERO DE 2020)
+###### Artículo 120.
 
 Los reglamentos de tránsito municipales establecerán los lineamientos y requerimientos para brindar la seguridad de los peatones y a los medios no motorizados, los cuales deberán de ser acordes a la jerarquía establecida en el Artículo 5 de esta Ley.
 
@@ -3318,7 +3345,7 @@ En la implementación de mecanismos para traslados óptimos, se debe contemplar 
 
 En la implementación del uso de la bicicleta como modalidad para el transporte, son fundamentales la habilitación de bici-estacionamientos que reduzcan la posibilidad de robo u otros daños a estos vehículos, bajo la responsabilidad de las administraciones públicas o privadas.
 
-*ADICIONADO [N. DE E. REFORMADO], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADO, P.O. 24 DE NOVIEMBRE DE 2023*
 
 Se sancionará a las personas conductoras o personas propietarias de vehículos que circulen o se estacionen en ciclocarriles o en los lugares específicamente destinados como biciestacionamientos, aun cuando se trate de conductores de motocicletas.
 
@@ -3330,7 +3357,7 @@ Se sancionará en los términos establecidos por el artículo 120 del presente o
 
 I. El conductor y/o su acompañante no porte debidamente colocado y ajustado con las correas de seguridad, casco protector para motociclista;
 
-*REFORMADA, P.O. 22 DE MAYO DE 2026*
+*REFORMADA, P.O.22 DE MAYO DE 2026*
 
 II. Llevar como acompañante a un menor de edad, que, aun estando correctamente sentado, no pueda sujetarse por sí mismo a la motocicleta o colocar de manera adecuada y firme los pies en los estribos o posapiés, salvo que se utilicen aditamentos especialmente diseñados para garantizar su seguridad.
 
@@ -3384,7 +3411,7 @@ Además de las sanciones anteriormente señaladas, se retirará de la circulaci�
 
 En caso de que los medios señalados en las fracciones II y III del artículo 117 de la presente Ley, sean ofrecidos como servicio al público de traslado de personas, el prestador del servicio requerirá permiso del Instituto previo dictamen favorable del Comité Técnico en los términos del Reglamento. Debiendo contar con las autorizaciones municipales correspondientes.
 
-##### Sección SEGUNDA · MICROMOVILIDAD
+##### SECCIÓN SEGUNDA · MICROMOVILIDAD
 
 ###### Artículo 122.
 
@@ -3406,7 +3433,9 @@ Los municipios en sus reglamentos de tránsito deberán de establecer los lineam
 
 En caso de que dichos vehículos sean ofrecidos como servicio al público de traslado de personas, el prestador del servicio requerirá permiso del Instituto previo dictamen favorable del Comité Técnico en los términos del Reglamento. Debiendo contar con las autorizaciones municipales correspondientes.
 
-##### Sección TERCERA · MOVILIDAD ELÉCTRICA
+##### SECCIÓN TERCERA · MOVILIDAD ELÉCTRICA
+
+*ADICIONADA, CONLOS ARTÍCULOS QUE LA INTEGRAN, P.O. 24 DE NOVIEMBRE DE 2023*
 
 ###### Artículo 124 Bis.
 
@@ -3466,7 +3495,7 @@ V. Datos, operación y estadísticas de la movilidad eléctrica en el Estado.
 
 *ADICIONADO, P.O. 24 DE NOVIEMBRE DE 2023*
 
-Los propietarios de vehículo (sic) eléctricos e híbridos, estarán exentos del pago de refrendo anual a que se refiere la Ley que Crea el Instituto de Control Vehicular del Estado de Nuevo León, por considerarse contribuyentes al medio ambiente y el desarrollo sostenible de la Entidad.
+Los propietarios de vehículo eléctricos e híbridos, estarán exentos del pago de refrendo anual a que se refiere la Ley que Crea el Instituto de Control Vehicular del Estado de Nuevo León, por considerarse contribuyentes al medio ambiente y el desarrollo sostenible de la Entidad.
 
 ###### Artículo 124 Bis 8.
 
@@ -3480,9 +3509,13 @@ Los municipios deberán promover la inclusión de estaciones de carga para vehí
 
 Con el fin de optimizar la movilidad de los Nuevoleoneses, los municipios realizarán las gestiones necesarias para introducir la movilidad eléctrica para el uso local y recreativo.
 
-### Título SEXTO · SISTEMA DE PLANEACIÓN DE LA MOVILIDAD
+### TÍTULO SEXTO · SISTEMA DE PLANEACIÓN DE LA MOVILIDAD
 
-#### Capítulo PRIMERO · INSTRUMENTOS EN MATERIA DE MOVILIDAD Y SEGURIDAD VIAL EN LA GESTION DE LA DEMANDA Y EL SISTEMA DE PLANEACIÓN DE LA MOVILIDAD
+*REFORMADO, P.O. 24 DE NOVIEMBRE DE 2023*
+
+#### CAPÍTULO PRIMERO · INSTRUMENTOS EN MATERIA DE MOVILIDAD Y SEGURIDAD VIAL EN LA GESTION DE LA DEMANDA Y EL SISTEMA DE PLANEACIÓN DE LA MOVILIDAD
+
+*REFORMADA SU DENOMINACIÓN, P.O. 24 DE NOVIEMBRE DE 2023*
 
 ###### Artículo 124 Bis 10.
 
@@ -3592,7 +3625,7 @@ II. Incluir en las estrategias e instrumentos de movilidad y seguridad vial, en 
 
 III. Considerar en la planeación de la movilidad y la seguridad vial los criterios y contenido de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, la Ley de Acceso de las Mujeres a una Vida Libre de Violencia y demás legislación en materia de prevención de la violencia en razón de género, así como incorporar recomendaciones y políticas para asegurar la integridad, dignidad y libertad de las mujeres al hacer uso de la vía, emitidas por el Instituto Nacional de las Mujeres, el Instituto Estatal de las Mujeres, la Comisión Nacional de los Derechos Humanos, la Comisión Estatal de Derechos Humanos, y demás dependencias e institutos estatales y municipales relevantes, así como de la sociedad civil y organismos internacionales.
 
-#### Capítulo SEGUNDO · DISEÑO DE RUTAS, ITINERARIOS Y DE INFRAESTRUCTURA.
+#### CAPÍTULO SEGUNDO · DISEÑO DE RUTAS, ITINERARIOS Y DE INFRAESTRUCTURA.
 
 ###### Artículo 129.
 
@@ -3634,7 +3667,7 @@ La Interconexión de viaductos y vialidades con las modalidades de servicio a tr
 
 I. Terminales de Integración: Áreas básicas del sistema para ascenso y descenso de pasajeros que sirven como centro de confluencia de diferentes modalidades del transporte público de pasajeros y la Red Troncal;
 
-*REFORMADA, P.O. 22 DE MAYO DE 2026*
+*REFORMADA, P.O.22 DE MAYO DE 2026*
 
 II. Sistema de Peaje: Sistema de cobro a través de medios de prepago que sirve para la utilización de los diversos servicios del servicio de transporte;
 
@@ -3670,7 +3703,7 @@ VI. Paradas: Lugar donde obligatoriamente se detienen los autobuses, midibuses y
 
 Los materiales para la construcción de las estaciones inteligentes sustentables que se mencionan en la fracción IV del presente artículo buscarán ser preferentemente de material reciclable.
 
-*ADICIONADO, P.O. 22 DE MAYO DE 2026*
+*ADICIONADO, P.O.22 DE MAYO DE 2026*
 
 Los ceniceros de pie con contenedor de basura, previstos en el inciso g) de la fracción IV del presente artículo, deberán instalarse en un lugar próximo a la estación, procurando en todo momento que su ubicación no interfiera ni contravenga la delimitación del espacio declarado como 100% libre de humo de tabaco y emisiones, de conformidad con la normativa aplicable.
 
@@ -3680,9 +3713,9 @@ Los ceniceros de pie con contenedor de basura, previstos en el inciso g) de la f
 
 Para efecto de la fracción VI del artículo anterior, la autoridad competente bajo convenio podrá concesionar, por tiempo determinado, la instalación, climatización y equipamiento de las casetas a empresas publicitarias en contraprestación del servicio, para el cumplimiento de la disposición.
 
-### Título SÉPTIMO · ESPACIO PÚBLICO E INFRAESTRUCTURA
+### TÍTULO SÉPTIMO · ESPACIO PÚBLICO E INFRAESTRUCTURA
 
-#### Capítulo ÚNICO · Capítulo ÚNICO
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 134.
 
@@ -3690,7 +3723,7 @@ La infraestructura para la movilidad, sus servicios y los usos de estos espacios
 
 *REFORMADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
-I. La infraestructura para la movilidad y sus servicios deberán promover el respeto a los derechos humanos, así como la salvaguarda del orden público y serán planeados, diseñados, regulados y ejecutados bajo los principios jerarquía de la movilidad y criterios establecidos en la presente Ley, priorizando aquellas que atiendan a personas peatonas vehículos no motorizados y transporte público, de conformidad con las necesidades en el Estado;
+I. La infraestructura para la movilidad y sus servicios deberán promover el respeto a los derechos humanos, así como la salvaguarda del orden público y serán planeados, diseñados, regulados y ejecutados bajo los principios jerarquía de la movilidad y criterios establecidos en la presente Ley, priorizando aquellas que atiendan a personas peatonas, vehículos no motorizados y transporte público, de conformidad con las necesidades en el Estado;
 
 II. Establecer políticas y mecanismos que eviten actividades que interfieran en la seguridad de los usuarios, especialmente en los sistemas de transporte público de vía exclusiva o que utilizan carriles preferenciales;
 
@@ -3750,7 +3783,7 @@ IV. Áreas que permitan la intermodalidad del transporte público con modos no m
 
 V. Disponibilidad de información oportuna al usuario y señalización que oriente sus movimientos; y
 
-VI. Servicios básicos para que la conexión se efectúe con seguridad y comodidad.
+Servicios básicos para que la conexión se efectúe con seguridad y comodidad.
 
 ###### Artículo 141.
 
@@ -3760,15 +3793,17 @@ El espacio público comprende el establecido por la LAHOTDU y deberán cumplir c
 
 *ADICIONADO, P.O. 24 DE NOVIEMBRE DE 2023*
 
-Los servicios de transporte público y privado, tanto de pasajeros como de carga, podrán desarrollarse en sistemas integrados, los cuates permitirán la incorporación gradual de la articulación física, operacional, informativa, de imagen y del medio de pago de los diversos modos.
+Los servicios de transporte público y privado, tanto de pasajeros como de carga, podrán desarrollarse en sistemas integrados, los cuales permitirán la incorporación gradual de la articulación física, operacional, informativa, de imagen y del medio de pago de los diversos modos.
 
 Los sistemas integrados de transporte podrán considerarse dentro de la planeación e implementación de políticas y programas de movilidad y seguridad vial, y podrán operar a través de los diferentes servicios de transporte y, en su caso, bajo esquemas metropolitanos.
 
 Las autoridades estatales y municipales tomarán en cuenta las medidas necesarias para articular, dentro de los sistemas integrados de transporte, los servicios para vehículos no motorizados y de tracción humana.
 
-### Título OCTAVO · SISTEMA DE PEAJE DEL TRANSPORTE PÚBLICO Y SISTEMA DE INFORMACIÓN
+### TÍTULO OCTAVO · SISTEMA DE PEAJE DEL TRANSPORTE PÚBLICO
 
-#### Capítulo PRIMERO · SISTEMA DE PEAJE DEL TRANSPORTE PÚBLICO
+Y SISTEMA DE INFORMACIÓN
+
+#### CAPÍTULO PRIMERO · SISTEMA DE PEAJE DEL TRANSPORTE PÚBLICO
 
 ###### Artículo 142.
 
@@ -3782,13 +3817,13 @@ El cobro del servicio de transporte Servicio de Taxi deberá posibilitarse por m
 
 ###### Artículo 144.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE MAYO DE 2026*
+*REFORMADO, P.O.22 DE MAYO DE 2026*
 
 El Sistema único de Peaje del servicio de transporte, deberá utilizar medios electrónicos para el cobro de las tarifas e incorporar de manera eficiente los avances tecnológicos a que haya lugar en esta materia. El recaudo llevado a cabo mediante el Sistema de Peaje se realizará exclusivamente en los términos de las concesiones y permisos que para la prestación de dichos servicios expida el Instituto.
 
-*ADICIONADO, P.O. 22 DE MAYO DE 2026*
+*ADICIONADO, P.O.22 DE MAYO DE 2026*
 
-Se deberá realizar la revisión tarifaría conforme al procedimiento, plazos y condicionamientos establecidos en esta Ley y su Reglamento.
+Se deberá realizar la revisión tarifaria conforme al procedimiento, plazos y condicionamientos establecidos en esta Ley y su Reglamento.
 
 ###### Artículo 145.
 
@@ -3796,7 +3831,7 @@ A fin de garantizar que la información del sistema único de peaje sea homogén
 
 ###### Artículo 146.
 
-Con el fin de lograr la integración de las distintas modalidades de transporte, los prestadores de servicio del SETME, del SETRA en su modalidad de transporte público de pasajeros y transporte regional y del Servicio de Taxis, deberán aprovisionar a las unidades de transporte con los dispositivos tecnológicos destinados a la operación (sic) el Sistema único de Peaje, con las características y funcionalidades que se establezcan en la norma técnica de movilidad estatal, emitida para tal efecto.
+Con el fin de lograr la integración de las distintas modalidades de transporte, los prestadores de servicio del SETME, del SETRA en su modalidad de transporte público de pasajeros y transporte regional y del Servicio de Taxis, deberán aprovisionar a las unidades de transporte con los dispositivos tecnológicos destinados a la operación el Sistema único de Peaje, con las características y funcionalidades que se establezcan en la norma técnica de movilidad estatal, emitida para tal efecto.
 
 ###### Artículo 147.
 
@@ -3818,7 +3853,9 @@ Las rutas y unidades del SETRA y del servicio de taxi operadas directamente por 
 
 La operación y administración del sistema único de peaje es responsabilidad y atribución del Instituto.
 
-#### Capítulo SEGUNDO · SISTEMA DE INFORMACIÓN TERRITORIAL Y URBANO
+*REFORMADA SU DENOMINACIÓN, P.O. 24 DE NOVIEMBRE DE 2023) CAPÍTULO SEGUNDO*
+
+SISTEMA DE INFORMACIÓN TERRITORIAL Y URBANO
 
 ###### Artículo 149 Bis.
 
@@ -3866,7 +3903,7 @@ La información del Estado deberá ser remitida en datos georreferenciados y est
 
 El Instituto integrará y operará un Sistema de Información y Registro del Transporte, en los términos que establezca el Reglamento de esta Ley. Mismo que a través de aplicación móvil y página de internet será público y de fácil acceso en términos de la Ley de Transparencia y Acceso a la Información del Estado de Nuevo León.
 
-*REFORMADO [N. DE E. ADICIONADO CON SUS FRACCIONES], P.O. 10 DE JUNIO DE 2022*
+*ADICIONADO, P.O. 10 DE JUNIO DE 2022*
 
 Para efectos de supervisión y control, el Instituto deberá recabar dentro de la información general de los concesionarios, permisionarios y vehículos que prestan el servicio público de transporte en todas las modalidades establecidas en el artículo 69 de esta Ley, a fin de integrar una base de datos, que será operada por el Instituto, en el que al menos se establezca lo siguiente:
 
@@ -3888,15 +3925,15 @@ VIII. Tipo de cobertura contratada; y
 
 IX. Fecha de vencimiento de la póliza de seguro.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 10 DE JUNIO DE 2022*
+*ADICIONADO, P.O. 10 DE JUNIO DE 2022*
 
 Terminado el plazo de vigencia de la póliza de los vehículos que prestan el servicio de transporte público, esta deberá ser renovada de inmediato por el permisionario o concesionario, dando aviso al Instituto, en los términos que este señale, dentro de los tres días hábiles siguientes al del vencimiento, acompañando copia de la renovación de la póliza de seguro.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 10 DE JUNIO DE 2022*
+*ADICIONADO, P.O. 10 DE JUNIO DE 2022*
 
 El Instituto mantendrá constantemente actualizada la base de datos de vigencia de pólizas de seguro.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 10 DE JUNIO DE 2022*
+*ADICIONADO, P.O. 10 DE JUNIO DE 2022*
 
 La falta de renovación oportuna de la póliza de seguro será considerada grave y se sancionará en los términos de lo establecido en esta Ley y su Reglamento.
 
@@ -3926,9 +3963,9 @@ IV. Información sobre peaje, saldo en abono de transporte y facilidad de propor
 
 V. Ofrecer al usuario información acerca del costo, tiempo de espera y tiempo de recorrido a través de los diferentes servicios de transporte público y privado.
 
-### Título NOVENO · CONCESIONES Y PERMISOS
+### TÍTULO NOVENO · CONCESIONES Y PERMISOS
 
-#### Capítulo PRIMERO · CONCESIONES
+#### CAPÍTULO PRIMERO · CONCESIONES
 
 ###### Artículo 155.
 
@@ -4034,7 +4071,7 @@ j) Terminales e instalaciones autorizadas, ó las condiciones de uso de la infra
 
 El otorgamiento de una concesión de servicio público de transporte en las modalidades de SETRA, SETME y Servicio de Taxi, deberá ajustarse a los requisitos siguientes, sin que bajo ninguna circunstancia pueda alterarse el orden establecido al efecto, ni omitirse alguno de ellos:
 
-I. El Instituto, en el ámbito de su competencia, realizarán u ordenaran los estudios técnicos al Comité Técnico para detectar de manera oportuna las necesidades de transporte que se vayan presentando y que justifiquen el establecimiento de nuevos servicios o el aumento de los ya existentes
+I. El Instituto, en el ámbito de su competencia, realizarán u ordenaran los estudios técnicos al Comité Técnico para detectar de manera oportuna las necesidades de transporte que se vayan presentando y que justifiquen el establecimiento de nuevos servicios o el aumento de los ya existentes.
 
 Los estudios técnicos a que se refiere el párrafo anterior, según corresponda al servicio de que se trate, contendrán como mínimo lo siguiente:
 
@@ -4044,19 +4081,19 @@ b) Datos estadísticos debidamente sustentados que avalen la demanda actual y el
 
 c) Modalidad y características del servicio de transporte que deba prestarse, precisando el número de vehículos que se requieran, especificando sus particularidades técnicas;
 
-*REFORMADO, P.O. 24 DE NOVIEMBRE DE 2023*
+*REFORMADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 d) Evaluación económica que considere los beneficios, así como los costos de operación del transporte;
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 24 DE NOVIEMBRE DE 2023*
+*REFORMADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 e) Vincular los estudios técnicos aplicables a la movilidad y la seguridad vial, con los principios y criterios establecidos en esta Ley, y
 
-*ADICIONADO [N. DE E. REUBICADO], P.O. 24 DE NOVIEMBRE DE 2023*
+*ADICIONADA, P.O. 24 DE NOVIEMBRE DE 2023*
 
 f) Conclusiones y propuestas.
 
-II. Con base en los estudios que se lleven a cabo según lo señalado en la fracción anterior, el Instituto, de ser procedente, emitirán (sic) la declaratoria de necesidad publica de transporte, que deberá ser publicada en el Periódico Oficial del Estado, por dos veces consecutivas y por una ocasión en algún periódico de mayor circulación;
+II. Con base en los estudios que se lleven a cabo según lo señalado en la fracción anterior, el Instituto, de ser procedente, emitirán la declaratoria de necesidad publica de transporte, que deberá ser publicada en el Periódico Oficial del Estado, por dos veces consecutivas y por una ocasión en algún periódico de mayor circulación;
 
 III. Emitida la declaratoria de necesidad publica de transporte, el Instituto, hará la publicación de la convocatoria pública en los mismos términos de la fracción anterior, precisando el tipo de servicio, las modalidades y el número de concesiones a otorgar, a fin de que los interesados en concursar, dentro del término previsto, presenten sus respectivas propuestas, así como la documentación legal y administrativa que se requiera, de conformidad con los reglamentos y las bases correspondientes;
 
@@ -4172,13 +4209,11 @@ IX. Las demás que establezca esta Ley y su reglamento.
 
 Además de la revocación a la que hace referencia este artículo, el Instituto, con la aprobación de la Junta de Gobierno, podrá solicitar la inhabilitación por causa de revocación por un periodo de entre cinco y veinticinco años según la gravedad de la infracción cometida.
 
-(F. DE E., P.O. 24 DE ENERO DE 2020)
+(F. DE E. P.O. 24 DE ENERO DE 2020)
 
 De igual manera, se ordenará la inscripción de la resolución de la revocación en el Sistema de Información y Registro de Transporte.
 
 ###### Artículo 169.
-
-(F. DE E., P.O. 24 DE ENERO DE 2020)
 
 Para la terminación anticipada de las concesiones, se sujetará a las causales establecidas en ésta Ley y se ajustara al procedimiento que se señale en el Reglamento, respetando las formalidades esenciales de los procedimientos.
 
@@ -4188,13 +4223,15 @@ En la modalidad de servicio de taxi, el traspaso, endoso, comercialización, o c
 
 Para los efectos del párrafo anterior, en la modalidad de vehículos de servicio de taxi la transmisión o transferencia de la titularidad de la concesión, para ser válida requiere la previa autorización y registro del Instituto. En caso de personas físicas procederá su transferencia únicamente en los casos de muerte, invalidez, cesantía, o de carácter voluntario cuando haya cumplido una antigüedad no menor de seis años en calidad de concesionario; y en caso de personas morales, queda prohibida la transferencia de sus títulos de concesión a personas físicas y a otras personas morales. El titular propuesto debe reunir los requisitos establecidos en esta Ley y el Reglamento para el otorgamiento de concesiones en la modalidad de servicio de taxi, y aceptar expresamente en su caso, las modificaciones a la concesión, establecidas por el Instituto, para garantizar la adecuada prestación del servicio.
 
-#### Capítulo SEGUNDO · PERMISOS
+#### CAPÍTULO SEGUNDO · PERMISOS
 
-##### Sección PRIMERA · PERMISOS DE TRANSPORTE
+##### SECCIÓN PRIMERA · PERMISOS DE TRANSPORTE
+
+*REFORMADA SU DENOMINACIÓN P.O. 01 DE JUNIO DE 2020*
 
 ###### Artículo 171.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JUNIO DE 2020*
+*REFORMADO, P.O. 01 DE JUNIO DE 2020*
 
 El permiso de transporte es el acto administrativo por medio del cual el Instituto puede conferir a una persona moral la prestación temporal del servicio de transporte de personas, en los términos de esta Ley y, su Reglamento.
 
@@ -4206,7 +4243,7 @@ Son susceptibles de permiso, en los términos de esta Ley y su Reglamento, las s
 
 I. El SETME;
 
-*REFORMADA, P.O. 1 DE JUNIO DE 2020*
+*REFORMADA, P.O. 01 DE JUNIO DE 2020*
 
 II. El SETRA; y el
 
@@ -4222,13 +4259,13 @@ La vigencia de los permisos para el STDE será por un plazo no mayor de cinco a�
 
 ###### Artículo 173 Bis.
 
-*ADICIONADO, P.O. 22 DE MAYO DE 2026*
+*ADICIONADO, P.O.22 DE MAYO DE 2026*
 
 El permiso otorgado bajo la modalidad STDE podrá ser suspendido por el tiempo que determine la autoridad competente cuando alguna unidad de transporte de personal o de transporte turístico resulte responsable en un accidente de tránsito derivado del incumplimiento a lo dispuesto en la presente Ley, en los Reglamentos Municipales de Tránsito y/o en el Reglamento de esta Ley, conforme a lo establecido en el artículo 116 Bis del presente ordenamiento.
 
-###### Artículo 174.
+(F. DE E. P.O. 24 DE ENERO DE 2020)
 
-(F. DE E., P.O. 24 DE ENERO DE 2020)
+###### Artículo 174.
 
 La vigencia de los permisos de emergencia del SETRA o SETME será no mayor a un año, mismo plazo en que el Comité Técnico y la Junta de Gobierno podrán preparar el otorgamiento de la concesión respectiva en caso de ser necesario. Dichos permisos no serán renovables.
 
@@ -4280,7 +4317,7 @@ XXI. Terminales e instalaciones autorizadas.
 
 Concluido el plazo de vigencia del permiso del STDE, su titular tendrá derecho a su renovación incluso en grado preferente respecto a los nuevos solicitantes siempre que haya cumplido con sus obligaciones en calidad de permisionario, dicha renovación será tramitada, previamente a su vencimiento, por los interesados en la forma y términos que se establece en el permiso, en esta Ley y su Reglamento.
 
-##### Sección SEGUNDA · PERMISOS DE TRANSPORTE DE CARGA Y DEL SETIAP.
+##### SECCIÓN SEGUNDA · PERMISOS DE TRANSPORTE DE CARGA Y DEL SETIAP.
 
 ###### Artículo 176.
 
@@ -4306,9 +4343,9 @@ El procedimiento para el otorgamiento de dichos permisos será determinado en el
 
 La vigencia de los permisos de Transporte de Carga será por un plazo no mayor a cinco años y del SETIAP por un plazo no mayor a seis años.
 
-### Título DÉCIMO · INCENTIVOS
+### TÍTULO DÉCIMO · INCENTIVOS
 
-#### Capítulo PRIMERO · INCENTIVOS AL USO DE TRANSPORTE PÚBLICO
+#### CAPÍTULO PRIMERO · INCENTIVOS AL USO DE TRANSPORTE PÚBLICO
 
 ###### Artículo 182.
 
@@ -4322,7 +4359,9 @@ Como contraprestación el Estado otorgará incentivos fiscales a las empresas y 
 
 Los incentivos fiscales a que se refiere el párrafo anterior serán los que prevean las Leyes de Hacienda y Fiscales respectivas.
 
-#### Capítulo SEGUNDO · INCENTIVOS A TRANSPORTE CON TECNOLOGÍA DE ENERGÍAS LIMPIAS.
+#### CAPÍTULO SEGUNDO · INCENTIVOS A TRANSPORTE CON
+
+TECNOLOGÍA DE ENERGÍAS LIMPIAS.
 
 ###### Artículo 184.
 
@@ -4332,9 +4371,9 @@ Los vehículos de transporte público que utilicen energías limpias tendrán pr
 
 Los municipios en los términos de las Leyes aplicables, podrán implementar subsidios o cualquiera otro mecanismo que permitan otorgar el uso de estacionamiento con parquímetro sin costo a los propietarios de aquellos vehículos particulares que sean energías limpias. El Estado dará tarifa preferencial en el pago de derechos o impuestos que genere el vehículo.
 
-(sic) Gobierno del Estado podrá otorgar incentivos fiscales a los concesionarios o permisionarios que presten cualquiera de las modalidades de transporte establecidas en esta Ley, para facilitar la adquisición de vehículos que utilicen energías limpias, así como vehículos adaptados para personas con discapacidad.
+Gobierno del Estado podrá otorgar incentivos fiscales a los concesionarios o permisionarios que presten cualquiera de las modalidades de transporte establecidas en esta Ley, para facilitar la adquisición de vehículos que utilicen energías limpias, así como vehículos adaptados para personas con discapacidad.
 
-#### Capítulo TERCERO · INCENTIVOS A AUTOMÓVIL COMPARTIDO.
+#### CAPÍTULO TERCERO · INCENTIVOS A AUTOMÓVIL COMPARTIDO.
 
 ###### Artículo 186.
 
@@ -4346,17 +4385,17 @@ Los municipios, mediante convenio con el Instituto podrán solicitar el apoyo de
 
 ###### Artículo 186 Bis.
 
-*ADICIONADO, P.O. 22 DE MAYO DE 2026*
+*ADICIONADO, P.O.22 DE MAYO DE 2026*
 
 Los centros de trabajo cuya plantilla laboral exceda de trescientos trabajadores podrán elaborar, implementar y difundir un Plan de Transporte Sostenible.
 
 Dicho plan deberá incluir una evaluación periódica de los patrones de desplazamiento de su personal, con el objeto de proponer y promover alternativas de movilidad hacia y desde el centro de trabajo, priorizando el bienestar de las personas trabajadoras, la reducción de la congestión vehicular, la disminución de la contaminación atmosférica y la mitigación de emisiones de gases de efecto invernadero.
 
-### Título DÉCIMO PRIMERO · INSPECCIÓN Y VIGILANCIA
+### TÍTULO DÉCIMO PRIMERO · INSPECCIÓN Y VIGILANCIA
 
-#### Capítulo PRIMERO · INSPECCIÓN Y VIGILANCIA CONCURRENTE
+#### CAPÍTULO PRIMERO · INSPECCIÓN Y VIGILANCIA CONCURRENTE
 
-##### Sección PRIMERA · DISPOSICIONES GENERALES
+##### SECCIÓN PRIMERA · DISPOSICIONES GENERALES
 
 ###### Artículo 187.
 
@@ -4376,7 +4415,7 @@ El Instituto podrá verificar la vigencia del permiso otorgado o la falta de est
 
 Los Reglamentos de Tránsito y Movilidad establecerán las normas para la seguridad vial y uso de vías para los automóviles particulares, medios no motorizados y micromovilidad, y los municipios vigilarán el cumplimiento.
 
-##### Sección SEGUNDA · INSPECCIÓN Y VIGILANCIA DE LAS MODALIDADES DE TRANSPORTE.
+##### SECCIÓN SEGUNDA · INSPECCIÓN Y VIGILANCIA DE LAS MODALIDADES DE TRANSPORTE.
 
 ###### Artículo 191.
 
@@ -4384,7 +4423,7 @@ Para verificar el cumplimiento de esta Ley, sin perjuicio de lo previsto en otro
 
 Dicha orden deberá contener la fecha de su emisión, nombre, denominación o razón social del visitado, o cuando estos datos se ignoren, los datos necesarios para su identificación, el lugar de la inspección, el objeto de la visita, su alcance, las personas autorizadas para realizar la diligencia y la firma autógrafa de la autoridad que la expide.
 
-Cuando se trate de visitas ordinarias a las instalaciones de los prestadores de servicio, éstas se realizarán en días y horas hábiles. Tratándose de visitas extraordinarias, el Instituto podrá habilitar cualquier hora y/o día cuando las circunstancias de la (sic) caso así lo requieran.
+Cuando se trate de visitas ordinarias a las instalaciones de los prestadores de servicio, éstas se realizarán en días y horas hábiles. Tratándose de visitas extraordinarias, el Instituto podrá habilitar cualquier hora y/o día cuando las circunstancias de la caso así lo requieran.
 
 ###### Artículo 192.
 
@@ -4400,15 +4439,21 @@ A continuación se procederá a firmar el acta por la persona con quien se enten
 
 La autoridad que expida la orden de visita podrá solicitar el auxilio de la fuerza pública para efectuarla cuando alguna o algunas de las personas obstaculicen o se opongan a la práctica de la diligencia, independientemente de las sanciones a que haya lugar.
 
-### Título DÉCIMO SEGUNDO · MEDIDAS DE SEGURIDAD, INFRACCIONES Y SANCIONES
+### TÍTULO DÉCIMO SEGUNDO · MEDIDAS DE SEGURIDAD, INFRACCIONES Y SANCIONES
 
-#### Capítulo PRIMERO · MEDIDAS DE SEGURIDAD
+*ADICIONADA SU DENOMINACIÓN P.O. 01 DE JUNIO DE 2020*
+
+#### CAPÍTULO PRIMERO · MEDIDAS DE SEGURIDAD
+
+*REFORMADA SU DENOMINACIÓN P.O. 01 DE JUNIO DE 2020*
 
 ###### Artículo 194.
 
 Cuando los prestadores del servicio público de transporte y/o personas físicas o morales, realicen acciones que pongan en riesgo la seguridad de las personas o del interés público en contravención de esta Ley y su Reglamento, la autoridad facultada dictará medidas de seguridad de inmediata ejecución, mismas que se aplicarán sin perjuicio de las sanciones que en su caso correspondan.
 
 ###### Artículo 195.
+
+*REFORMADO, P.O. 21 DE ABRIL DE 2025*
 
 Son consideradas como medidas de seguridad las siguientes acciones:
 
@@ -4470,7 +4515,7 @@ El concesionario o permisionario de los bienes requisados llevará la contabilid
 
 La requisa concluirá cuando cesen las causas que le dieron origen, o bien, cuando se determine la terminación anticipada de la concesión, lo cual será declarado mediante acuerdo del Director General del Instituto. Al terminar la requisa, el administrador deberá entregar los bienes materia de la requisa al concesionario o permisionario, así como la documentación contable o fiscal y un informe de las actividades realizadas. Si el concesionario o permisionario se negare a recibir los bienes, el informe, la contabilidad, o se negare a liquidar las cantidades adeudadas con motivo de la administración de la requisa, el administrador de la requisa podrá consignarlos ante el Instituto hasta en tanto las reciba y liquide, en caso de que ese resguardo genere algún costo por el deposito será a cargo del permisionario o concesionario.
 
-El Instituto podrá determinar en cualquier tiempo que los bienes objeto de la requisa pasen sean (sic) propiedad del Instituto siempre que los mismos se destinen a la prestación del servicio, para lo cual procederá al avalúo de los bienes a precio actual para determinar el pago de la indemnización, dando vista del mismo al permisionario o concesionario para que manifieste lo conducente dentro del término de diez días hábiles contados a partir de que le sea notificada la vista y en su caso pueda aportar elementos de prueba únicamente relacionados al valor de los bienes, una vez transcurrido ese plazo, el Instituto resolverá lo conducente en cuanto al valor a tomar en consideración y la forma en que se realizará la transmisión de dominio, incluyendo el tiempo de pago de la indemnización el cual no podrá ser mayor al de dos años.
+El Instituto podrá determinar en cualquier tiempo que los bienes objeto de la requisa pasen sean propiedad del Instituto siempre que los mismos se destinen a la prestación del servicio, para lo cual procederá al avalúo de los bienes a precio actual para determinar el pago de la indemnización, dando vista del mismo al permisionario o concesionario para que manifieste lo conducente dentro del término de diez días hábiles contados a partir de que le sea notificada la vista y en su caso pueda aportar elementos de prueba únicamente relacionados al valor de los bienes, una vez transcurrido ese plazo, el Instituto resolverá lo conducente en cuanto al valor a tomar en consideración y la forma en que se realizará la transmisión de dominio, incluyendo el tiempo de pago de la indemnización el cual no podrá ser mayor al de dos años.
 
 ###### Artículo 204.
 
@@ -4486,7 +4531,9 @@ Siempre que la autoridad ejecute cualquiera de las medidas de seguridad establec
 
 Las medidas de seguridad a que hace referencia el presente Capítulo, deberán inscribirse en el Sistema de Información que contempla la presente Ley.
 
-#### Capítulo SEGUNDO · INFRACCIONES Y SANCIONES
+#### CAPÍTULO SEGUNDO · INFRACCIONES Y SANCIONES
+
+*REFORMADA SU DENOMINACIÓN P.O. 01 DE JUNIO DE 2020*
 
 ###### Artículo 207.
 
@@ -4528,7 +4575,9 @@ III. Retiro de la circulación de vehículos, previo acuerdo por escrito.
 
 El plazo de prescripción para la aplicación de las sanciones será de cinco años y empezará a computarse desde el día en que se hubiere cometido la infracción si fuera consumada, o desde que cesó; si fuera continúa.
 
-##### Sección PRIMERA · SANCIONES AL TRANSPORTE PÚBLICO
+##### SECCIÓN PRIMERA · SANCIONES AL TRANSPORTE PÚBLICO
+
+*REFORMADA SU DENOMINACIÓN P.O. 01 DE JUNIO DE 2020*
 
 ###### Artículo 213.
 
@@ -4560,11 +4609,15 @@ Se considera reincidente al infractor que incurra más de una vez en conductas q
 
 El prestador del servicio será responsable solidario de los conductores de sus autobuses, únicamente por los daños y perjuicios que se cometan con motivo de la prestación del servicio de transporte público.
 
-##### Sección SEGUNDA · SANCIONES AL SETIAP, STDE Y AL TRANSPORTE DE CARGA
+##### SECCIÓN SEGUNDA · SANCIONES AL SETIAP, STDE Y AL
+
+*REFORMADA SU DENOMINACIÓN P.O. 01 DE JUNIO DE 2020*
+
+TRANSPORTE DE CARGA
 
 ###### Artículo 214.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JUNIO DE 2020*
+*REFORMADO, P.O. 01 DE JUNIO DE 2020*
 
 Las sanciones para el SETIAP y el STDE, las impondrá el Instituto, por la violación a los preceptos de esta Ley o su Reglamento y demás disposiciones son las siguientes:
 
@@ -4630,15 +4683,17 @@ XVIII. Por no cumplir con las disposiciones operativas y de seguridad que se est
 
 XIX. Por transitar sin el permiso establecido en el artículo 91 expedido por el Instituto se impondrá multa de 495 a 500 UMAs.
 
-##### Sección TERCERA · SANCIONES A AUTOMOVILISTAS PARTICULARES, MEDIOS NO MOTORIZADOS, PEATONES Y MICROMOVILIDAD
+##### SECCIÓN TERCERA · SANCIONES A AUTOMOVILISTAS PARTICULARES, MEDIOS NO MOTORIZADOS, PEATONES Y MICROMOVILIDAD.
+
+*REFORMADA SU DENOMINACIÓN P.O. 01 DE JUNIO DE 2020*
 
 ###### Artículo 216.
 
 Las sanciones a automovilistas particulares, medios no motorizados, peatones y medios de micromovilidad se establecerán en los reglamentos municipales.
 
-### Título DÉCIMO TERCERO · DELITOS
+### TÍTULO DÉCIMO TERCERO · DELITOS
 
-#### Capítulo ÚNICO · Capítulo ÚNICO
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 217.
 
@@ -4664,9 +4719,9 @@ Los delitos contenidos en los Artículos 217 al 219 de ésta Ley se perseguirán
 
 El o los responsables de cualquiera de los delitos contemplados en este capítulo, no tendrán derecho a solicitar y obtener concesión o permiso alguno para la prestación de servicio público de transporte de pasajeros. A efecto, se hará de conocimiento del Sistema Estatal de Información y Registro de Transporte, el nombre y demás datos personales de quien haya cometido alguno de los delitos en comento, a fin de que se proceda al registro correspondiente.
 
-### Título DÉCIMO CUARTO · PROCEDIMIENTO ADMINISTRATIVO
+### TÍTULO DÉCIMO CUARTO · PROCEDIMIENTO ADMINISTRATIVO
 
-#### Capítulo PRIMERO · DEL PROCEDIMIENTO ADMINISTRATIVO DE SANCIÓN
+#### CAPÍTULO PRIMERO · DEL PROCEDIMIENTO ADMINISTRATIVO DE SANCIÓN
 
 ###### Artículo 222.
 
@@ -4696,7 +4751,7 @@ En los casos en que proceda, se dará vista al Ministerio Público por la realiz
 
 Las autoridades facultadas conforme a esta Ley, su Reglamento y demás disposiciones aplicables, podrán llevar a cabo las acciones de inspección y vigilancia correspondiente y la imposición de sanciones y medidas de seguridad, cuando se trate de infracciones visiblemente violatorias a las disposiciones de esta Ley y/o su Reglamento.
 
-#### Capítulo SEGUNDO · RECURSO DE INCONFORMIDAD
+#### CAPÍTULO SEGUNDO · RECURSO DE INCONFORMIDAD
 
 ###### Artículo 229.
 
@@ -4712,11 +4767,11 @@ El promovente y el Instituto, deberán sujetarse a los requisitos, elementos, t�
 
 En contra de los actos o resoluciones que dicte la Autoridad en aplicación a esta Ley, su Reglamento y disposiciones que de ella emanen, los afectados podrán, de manera optativa, interponer el recurso de inconformidad a que se refiere este Capítulo, o acudir al Tribunal de Justicia Administrativa.
 
-### Título DÉCIMO QUINTO · TRANSPARENCIA Y RENDICIÓN DE CUENTAS
+### TÍTULO DÉCIMO QUINTO · TRANSPARENCIA Y RENDICIÓN DE CUENTAS
+
+(F. DE E. P.O. 24 DE ENERO DE 2020)
 
 ###### Artículo 232.
-
-(F. DE E., P.O. 24 DE ENERO DE 2020)
 
 La información derivada de la totalidad del Sistema de Transporte Público y Privado, así como la Rendición de Cuentas derivada del manejo de los recursos públicos pertenecientes a esta materia, serán de carácter público, por lo que cualquier persona podrá obtener la información y copias certificadas que solicite, previo el pago de los derechos correspondientes. Salvo las excepciones que señala la Ley de Transparencia y Acceso a la Información del Estado de Nuevo León.
 

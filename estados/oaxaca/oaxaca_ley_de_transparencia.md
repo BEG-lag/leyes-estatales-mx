@@ -7,18 +7,18 @@ jurisdiction: Oaxaca
 published: '2025-12-31'
 last_reform: '2025-12-31'
 articles: 215
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=183146&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
+source: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/Ley_de_Transparencia_y_acceso_a_la_Informacion_Publica_con_sentido_social_y_buen_gobierno_del_estado_de_Oaxaca_(txt_orig_dto_867_aprob_LXVI_Legis_26_nov_2025_PO_Extra_31_dic_2025).pdf
+publisher: H. Congreso del Estado de Oaxaca
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Ley de Transparencia, Acceso a la Información Pública con Sentido Social y Buen Gobierno del Estado de Oaxaca
 
-### Título PRIMERO · DISPOSICIONES GENERALES
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 
-#### Capítulo I · DEL OBJETO DE LA LEY Y SUS GENERALIDADES
+#### CAPÍTULO I · DEL OBJETO DE LA LEY Y SUS GENERALIDADES
 
 ###### Artículo 1.
 
@@ -178,9 +178,9 @@ En la aplicación e interpretación de la presente Ley, deberá prevalecer el pr
 
 Para el caso de la interpretación, se podrán considerar los criterios, determinaciones y opiniones de las Autoridades garantes y los organismos internacionales en dicha materia.
 
-#### Capítulo II · PRINCIPIOS GENERALES
+#### CAPÍTULO II · PRINCIPIOS GENERALES
 
-##### Sección Primera · . De los Principios Rectores de las Autoridades Garantes en el Estado
+##### Sección Primera · De los Principios Rectores de las Autoridades Garantes en el Estado
 
 ###### Artículo 8.
 
@@ -212,7 +212,7 @@ XII. Profesionalismo: Deben sujetar su actuación a conocimientos técnicos, te�
 
 XIII. Transparencia: Dar publicidad a los actos relacionados con sus atribuciones, así como dar acceso a la información que tengan la obligación de documentar.
 
-##### Sección Segunda · . De los Principios en Materia de Transparencia y Acceso a la Información Pública
+##### Sección Segunda · De los Principios en Materia de Transparencia y Acceso a la Información Pública
 
 ###### Artículo 9.
 
@@ -268,7 +268,7 @@ I. Sustanciarse de manera sencilla, clara y expedita, conforme a las disposicion
 
 II. Propiciar las condiciones necesarias para garantizar que este sea accesible a cualquier persona, de conformidad con el artículo 1o. de la Constitución Política de los Estados Unidos Mexicanos.
 
-#### Capítulo III · DE LOS SUJETOS OBLIGADOS
+#### CAPÍTULO III · DE LOS SUJETOS OBLIGADOS
 
 ###### Artículo 19.
 
@@ -360,15 +360,15 @@ Los sujetos obligados serán responsables del cumplimiento de las obligaciones, 
 
 Los fideicomisos y fondos públicos que no cuenten con estructura orgánica y, por lo tanto, no sean considerados una entidad paraestatal, así como de los mandatos públicos y demás contratos análogos, deberán cumplir con las obligaciones de esta Ley a través de la unidad administrativa responsable de coordinar su operación.
 
-### Título SEGUNDO · DE LOS RESPONSABLES EN MATERIA DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN EN EL ESTADO
+### TÍTULO SEGUNDO · DE LOS RESPONSABLES EN MATERIA DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN EN EL ESTADO
 
-#### Capítulo I · DEL SUBSISTEMA ESTATAL DE TRANSPARENCIA
+#### CAPÍTULO I · DEL SUBSISTEMA ESTATAL DE TRANSPARENCIA
 
 ###### Artículo 25.
 
 El Subsistema Estatal de Transparencia es un órgano colegiado que forma parte del Sistema Nacional, es la máxima autoridad de coordinación y deliberación en materia de transparencia y acceso a la información en el Estado, funciona bajo los principios de certeza, congruencia, eficacia, independencia, legalidad, objetividad, profesionalismo, publicidad y transparencia contribuyendo al ejercicio de los derechos a favor de la ciudadanía a nivel estatal y municipal, funcionará por conducto de un Comité.
 
-#### Capítulo II · DEL COMITÉ DEL SUBSISTEMA
+#### CAPÍTULO II · DEL COMITÉ DEL SUBSISTEMA
 
 ###### Artículo 26.
 
@@ -466,7 +466,7 @@ IV. Colaborar con los integrantes del Subsistema Estatal, para fortalecer y gara
 
 V. Las demás que le encomiende la persona titular de la Presidencia del Subsistema Estatal, así como las que se establezcan en los Lineamientos que se emitan para tal efecto.
 
-#### Capítulo III · DE LAS AUTORIDADES GARANTES EN EL ESTADO
+#### CAPÍTULO III · DE LAS AUTORIDADES GARANTES EN EL ESTADO
 
 ###### Artículo 31.
 
@@ -494,7 +494,7 @@ III. Las demás que le confiera el Sistema Nacional por conducto de su Consejo, 
 
 Las Autoridades Garantes en el Estado para el ejercicio y desempeño de las atribuciones que les otorga la Ley General y la presente Ley, tendrán la naturaleza jurídica, adscripción y estructura administrativa que se establezca en sus respectivos reglamentos internos o análogos, o acuerdos de carácter general en el ámbito de sus respectivas competencias.
 
-#### Capítulo IV · DE LOS COMITÉS DE TRANSPARENCIA
+#### CAPÍTULO IV · DE LOS COMITÉS DE TRANSPARENCIA
 
 ###### Artículo 35.
 
@@ -542,7 +542,7 @@ VII. Solicitar y autorizar la ampliación del plazo de reserva de la informació
 
 VIII. Las demás que se desprendan de las disposiciones jurídicas aplicables.
 
-#### Capítulo V · DE LAS UNIDADES DE TRANSPARENCIA
+#### CAPÍTULO V · DE LAS UNIDADES DE TRANSPARENCIA
 
 ###### Artículo 37.
 
@@ -608,15 +608,15 @@ Así mismo, las Unidades de Transparencia deben contar con las condiciones técn
 
 Los sujetos obligados deberán capacitar al personal que integra las Unidades de Transparencia, de conformidad con los lineamientos que para dicho efecto emita el Sistema Nacional.
 
-### Título TERCERO · DE LAS PLATAFORMAS DIGITALES
+### TÍTULO TERCERO · DE LAS PLATAFORMAS DIGITALES
 
-#### Capítulo I · DE LA PLATAFORMA NACIONAL DE TRANSPARENCIA
+#### CAPÍTULO I · DE LA PLATAFORMA NACIONAL DE TRANSPARENCIA
 
 ###### Artículo 42.
 
 La Plataforma Nacional a la que se hace referencia en el Título Tercero de la Ley General, será el medio electrónico que le permitirá cumplir con los procedimientos y obligaciones señaladas en la presente Ley a las autoridades garantes en el estado y sujetos obligados en el Estado.
 
-#### Capítulo II · DE LAS PLATAFORMAS LOCALES
+#### CAPÍTULO II · DE LAS PLATAFORMAS LOCALES
 
 ###### Artículo 43.
 
@@ -636,9 +636,9 @@ El Sistema de Control de Carga de Obligaciones, es la plataforma por medio de la
 
 Esta herramienta tecnológica permite a la Autoridad Garante Local dar seguimiento al cumplimiento de la carga de obligaciones, así como coordinar la visualización y/o publicación de dicha información en sus portales institucionales.
 
-### Título CUARTO · DE LA CULTURA DE TRANSPARENCIA Y APERTURA INSTITUCIONAL
+### TÍTULO CUARTO · DE LA CULTURA DE TRANSPARENCIA Y APERTURA INSTITUCIONAL
 
-#### Capítulo I · DE LA PROMOCIÓN DE LA TRANSPARENCIA Y EL DERECHO DE ACCESO A LA INFORMACIÓN
+#### CAPÍTULO I · DE LA PROMOCIÓN DE LA TRANSPARENCIA Y EL DERECHO DE ACCESO A LA INFORMACIÓN
 
 ###### Artículo 46.
 
@@ -680,7 +680,7 @@ III. Facilitar el ejercicio del derecho de acceso a la información a las person
 
 IV. Procurar la accesibilidad de la información.
 
-#### Capítulo II · DE LA TRANSPARENCIA CON SENTIDO SOCIAL
+#### CAPÍTULO II · DE LA TRANSPARENCIA CON SENTIDO SOCIAL
 
 ###### Artículo 49.
 
@@ -694,7 +694,7 @@ La información publicada por los sujetos obligados, en el marco de la política
 
 La información que se publique, como resultado de las políticas de transparencia, deberá permitir la generación de conocimiento público útil, para disminuir asimetrías de la información, mejorar los accesos a trámites y servicios, optimizar la toma de decisiones de autoridades o cualquier persona y deberá tener un objeto claro enfocado en las necesidades de sectores de la sociedad determinados o determinables, sobre todo aquellos que se encuentren en situación de vulnerabilidad.
 
-#### Capítulo III · DE LA APERTURA INSTITUCIONAL
+#### CAPÍTULO III · DE LA APERTURA INSTITUCIONAL
 
 ###### Artículo 52.
 
@@ -714,7 +714,7 @@ III. Procurar mecanismos que fortalezcan la participación y la colaboración de
 
 Las dependencias y entidades de la Administración Pública Estatal, así como las que correspondan a los demás sujetos obligados del Estado de Oaxaca, deberán realizar acciones en materia de datos abiertos y gobierno abierto conforme a los lineamientos que al efecto emita la Agencia de Tecnologías e Innovación Digital.
 
-#### Capítulo IV · DE LAS NORMAS Y PRINCIPIOS DE BUEN GOBIERNO
+#### CAPÍTULO IV · DE LAS NORMAS Y PRINCIPIOS DE BUEN GOBIERNO
 
 ###### Artículo 55.
 
@@ -772,13 +772,13 @@ V. Las demás que establezca la Ley o la reglamentación correspondiente.
 
 Las autoridades garantes difundirán y promoverán, en el ámbito de su competencia, los principios de buen gobierno y las obligaciones de gobierno abierto establecidos en esta Ley, con la finalidad de incentivar la participación ciudadana.
 
-#### Capítulo V · OBLIGACIONES DE GOBIERNO ABIERTO
+#### CAPÍTULO V · OBLIGACIONES DE GOBIERNO ABIERTO
 
 ###### Artículo 58.
 
 El Subsistema Estatal será el medio de coordinación de las acciones entre los sujetos obligados, la Sociedad Civil y las organizaciones sociales en general, para implementar los mecanismos de colaboración que sean necesarios encaminados a promover e implementar políticas y mecanismos de apertura gubernamental.
 
-Para tal efecto fomentará las acciones que sean necesarias para consolidar las políticas públicas, que se traduzcan en mejores condiciones de vida y beneficio social, fomentando la cocreación gobierno ciudadano y gobierno-organizaciones.
+Para tal efecto fomentará las acciones que sean necesarias para consolidar las políticas públicas, que se traduzcan en mejores condiciones de vida y beneficio social, fomentando la cocreación gobierno- ciudadano y gobierno-organizaciones.
 
 Los Sujetos Obligados del Estado adoptarán mecanismos de apertura institucional, con base en la transparencia, el acceso a la información pública y la participación ciudadana, para el fortalecimiento de la rendición de cuentas y la innovación social y tecnológica, para la identificación y solución de problemas y necesidades públicas, mejorar la toma de decisiones, aumentar la confianza ciudadana y la colaboración efectiva entre gobierno y ciudadanía.
 
@@ -790,9 +790,9 @@ Así mismo implementará un modelo de gobierno abierto para los sujetos obligado
 
 El Subsistema Estatal integrará y coordinará un secretariado técnico de gobierno abierto en el Estado, con la representación de los tres poderes y organismos constitucionalmente autónomos del Estado, y en colaboración con la sociedad civil organizada, que proponga mejores prácticas de transparencia, rendición de cuentas, participación ciudadana e innovación.
 
-### Título QUINTO · DE LAS OBLIGACIONES DE TRANSPARENCIA
+### TÍTULO QUINTO · DE LAS OBLIGACIONES DE TRANSPARENCIA
 
-#### Capítulo I · OBLIGACIONES GENERALES
+#### CAPÍTULO I · OBLIGACIONES GENERALES
 
 ###### Artículo 60.
 
@@ -864,7 +864,7 @@ Los sujetos obligados y las personas particulares serán responsables de los dat
 
 Los sujetos obligados no podrán difundir, distribuir o comercializar los datos personales contenidos en los sistemas de información, desarrollados en el ejercicio de sus funciones, salvo que haya mediado el consentimiento expreso, por escrito o por un medio de autenticación similar, de las personas a que haga referencia la información de acuerdo a las disposiciones jurídicas aplicables. Lo anterior, sin perjuicio a lo establecido por el artículo 119 de la Ley General y el artículo 138 de esta Ley.
 
-#### Capítulo II · DE LAS OBLIGACIONES DE TRANSPARENCIA COMUNES
+#### CAPÍTULO II · DE LAS OBLIGACIONES DE TRANSPARENCIA COMUNES
 
 ###### Artículo 70.
 
@@ -874,7 +874,7 @@ Los Lineamientos que emita el Sistema Nacional para la publicación de obligacio
 
 Los lineamientos a que se refiere el párrafo anterior procurarán la homologación en la presentación de la información a la que hace referencia este Título por parte de los sujetos obligados. Así mismo, contendrán las especificaciones y políticas necesarias para la homologación en la presentación de la información, así como los criterios mínimos de contenido y de forma, que los sujetos obligados deberán tomar en consideración al preparar la información que publiquen para cumplir con sus obligaciones de transparencia.
 
-#### Capítulo III · DE LAS OBLIGACIONES DE TRANSPARENCIA ESPECÍFICAS
+#### CAPÍTULO III · DE LAS OBLIGACIONES DE TRANSPARENCIA ESPECÍFICAS
 
 ###### Artículo 71.
 
@@ -1172,7 +1172,7 @@ c. El tipo de respuesta emitida, y
 
 d. La temática de las solicitudes;
 
-Las estadísticas respecto de los medios de impugnación que tenga a bien atender, identificando entre otros datos:
+III. Las estadísticas respecto de los medios de impugnación que tenga a bien atender, identificando entre otros datos:
 
 a. La denominación del sujeto obligado recurrido;
 
@@ -1344,13 +1344,13 @@ II. Revisar el listado que remitió el sujeto obligado con base en las funciones
 
 III. Determinar el catálogo de información que el sujeto obligado deberá publicar como obligación de transparencia.
 
-#### Capítulo IV · DE LOS MEDIOS ALTERNATIVOS AL CUMPLIMIENTO DE OBLIGACIONES
+#### CAPÍTULO IV · DE LOS MEDIOS ALTERNATIVOS AL CUMPLIMIENTO DE OBLIGACIONES
 
 ###### Artículo 91.
 
 Los municipios indígenas y afromexicanos que cuenten con menos de setenta mil habitantes podrán dar cumplimiento y realizar la difusión de la información pública en materia de transparencia a través de medios alternativos, en concordancia con sus sistemas normativos internos y formas de organización propias.
 
-##### Sección Primera · . De los Municipios que se rigen por Sistemas Normativos Internos
+##### Sección Primera · De los Municipios que se rigen por Sistemas Normativos Internos
 
 ###### Artículo 92.
 
@@ -1372,7 +1372,7 @@ La Autoridad Garante Local podrá llevar a cabo un registro de los medios altern
 
 Asimismo, procurará impulsar acciones y políticas públicas interculturales y con pertinencia lingüística que faciliten la difusión y publicación de dichas obligaciones, incorporando herramientas tecnológicas pertinentes, accesibles y culturalmente adecuadas, sin menoscabar las formas propias de comunicación comunitaria.
 
-##### Sección Segunda · . De los Municipios Afromexicanos
+##### Sección Segunda · De los Municipios Afromexicanos
 
 ###### Artículo 95.
 
@@ -1394,7 +1394,7 @@ La Autoridad Garante Local podrá llevar a cabo un registro de los medios altern
 
 Asimismo, procurará impulsar acciones y políticas públicas interculturales, antirracistas y con pertinencia cultural que faciliten la difusión y publicación de dichas obligaciones, incorporando herramientas tecnológicas pertinentes, accesibles y culturalmente adecuadas, sin menoscabar las formas propias de comunicación afromexicana.
 
-#### Capítulo V · DE LA VERIFICACIÓN DE LAS OBLIGACIONES DE TRANSPARENCIA
+#### CAPÍTULO V · DE LA VERIFICACIÓN DE LAS OBLIGACIONES DE TRANSPARENCIA
 
 ###### Artículo 98.
 
@@ -1412,7 +1412,7 @@ Las Autoridades Garantes en el Estado vigilarán el debido cumplimiento a las ob
 
 Las acciones de vigilancia a que se refiere este Capítulo podrán ser de oficio o a petición de las y los particulares, mediante la denuncia por incumplimiento a las obligaciones de transparencia, tal como lo contempla el artículo 104 de la presente Ley. Para efecto de la realización de verificaciones de cumplimiento, las Autoridades Garantes elaborarán y difundirán la metodología de evaluación que utilizarán.
 
-Las acciones de vigilancia de las Autoridades Garante (sic) en el Estado se realizarán mediante la verificación virtual, para revisar que los sujetos obligados de su competencia cumplan con la publicación y actualización de la información pública derivada de las obligaciones de transparencia comunes y/o específicas que les correspondan, en su portal de Internet, en la Plataforma Nacional y en las plataformas locales, según corresponda.
+Las acciones de vigilancia de las Autoridades Garante en el Estado se realizarán mediante la verificación virtual, para revisar que los sujetos obligados de su competencia cumplan con la publicación y actualización de la información pública derivada de las obligaciones de transparencia comunes y/o específicas que les correspondan, en su portal de Internet, en la Plataforma Nacional y en las plataformas locales, según corresponda.
 
 ###### Artículo 102.
 
@@ -1436,7 +1436,7 @@ En caso de que las Autoridades Garantes en el Estado consideren que subsiste el 
 
 Adicionalmente, las Autoridades Garantes en el Estado podrán emitir recomendaciones a los sujetos obligados, a fin de procurar que los formatos en que se publique la información, sea de mayor utilidad.
 
-#### Capítulo VI · DE LA DENUNCIA POR INCUMPLIMIENTO A LAS OBLIGACIONES DE TRANSPARENCIA
+#### CAPÍTULO VI · DE LA DENUNCIA POR INCUMPLIMIENTO A LAS OBLIGACIONES DE TRANSPARENCIA
 
 ###### Artículo 104.
 
@@ -1550,9 +1550,9 @@ Cuando las Autoridades Garantes consideren que existe un incumplimiento total o 
 
 En caso de que las Autoridades garantes consideren que subsiste el incumplimiento total o parcial de la resolución, en un plazo no mayor a cinco días posteriores al aviso de incumplimiento al superior jerárquico de la persona servidora pública responsable del mismo, se emitirá un acuerdo de incumplimiento y, en su caso, se impondrán las medidas de apremio o determinaciones que resulten procedentes.
 
-### Título SEXTO · DE LA INFORMACIÓN CLASIFICADA
+### TÍTULO SEXTO · DE LA INFORMACIÓN CLASIFICADA
 
-#### Capítulo I · DE LAS DISPOSICIONES GENERALES DE LA CLASIFICACIÓN Y DESCLASIFICACIÓN DE LA INFORMACIÓN
+#### CAPÍTULO I · DE LAS DISPOSICIONES GENERALES DE LA CLASIFICACIÓN Y DESCLASIFICACIÓN DE LA INFORMACIÓN
 
 ###### Artículo 118.
 
@@ -1656,7 +1656,7 @@ Los lineamientos generales que emita el Sistema Nacional y/o en su caso el Subsi
 
 Los Documentos clasificados serán debidamente custodiados y conservados, conforme a las disposiciones aplicables y, en su caso, a los lineamientos que expida el Sistema Nacional y/o el Subsistema.
 
-#### Capítulo II · DE LA INFORMACIÓN RESERVADA
+#### CAPÍTULO II · DE LA INFORMACIÓN RESERVADA
 
 ###### Artículo 129.
 
@@ -1714,7 +1714,7 @@ III. Elaborar la versión pública de la información solicitada; y
 
 IV. Entregar la información por un mandato de autoridad competente.
 
-#### Capítulo III · DE LA INFORMACIÓN CONFIDENCIAL
+#### CAPÍTULO III · DE LA INFORMACIÓN CONFIDENCIAL
 
 ###### Artículo 134.
 
@@ -1782,7 +1782,7 @@ Ante las solicitudes de acceso en las que se requieran datos personales de terce
 
 Durante el procedimiento de sustanciación del Recurso de Revisión en materia de protección de datos personales, deberá respetarse la garantía de audiencia de los titulares de la información confidencial y la Autoridad Garante realizará una valoración objetiva, cuantitativa y cualitativa, de los intereses en conflicto que permita razonablemente asegurar que los beneficios de divulgar la información sean mayores a la eventual afectación de los intereses de los particulares.
 
-#### Capítulo IV · DE LAS VERSIONES PÚBLICAS
+#### CAPÍTULO IV · DE LAS VERSIONES PÚBLICAS
 
 ###### Artículo 142.
 
@@ -1814,9 +1814,9 @@ Las versiones públicas elaboradas por las áreas del sujeto obligado para efect
 
 Así mismo, el área administrativa del sujeto obligado deberá designar responsables del estado, quienes se encargarán de verificar que la información confidencial o reservada se encuentra debidamente suprimida, resguardada o cubierta conforme a la determinación del Comité de Transparencia.
 
-### Título SÉPTIMO · DEL PROCEDIMIENTO DE ACCESO A LA INFORMACIÓN PÚBLICA
+### TÍTULO SÉPTIMO · DEL PROCEDIMIENTO DE ACCESO A LA INFORMACIÓN PÚBLICA
 
-#### Capítulo I · DEL PROCEDIMIENTO DE ACCESO A LA INFORMACIÓN
+#### CAPÍTULO I · DEL PROCEDIMIENTO DE ACCESO A LA INFORMACIÓN
 
 ###### Artículo 147.
 
@@ -1974,7 +1974,7 @@ Cuando se requiera un dato estadístico o numérico, y el resultado de la búsqu
 
 Las personas físicas y morales que reciban y ejerzan recursos públicos o realicen actos de autoridad, serán responsables del cumplimiento de los plazos y términos para otorgar acceso a la información que les sea solicitada.
 
-#### Capítulo II · DE LAS CUOTAS DE ACCESO
+#### CAPÍTULO II · DE LAS CUOTAS DE ACCESO
 
 ###### Artículo 168.
 
@@ -1992,9 +1992,9 @@ Los sujetos obligados a los que no les sea aplicable la Ley Estatal de Derechos 
 
 La información deberá ser entregada sin costo, cuando implique la entrega de no más de veinte hojas simples. Las Unidades de Transparencia podrán exceptuar el pago de reproducción y envío atendiendo a las circunstancias socioeconómicas de la persona solicitante, así como también respecto de personas que pertenezcan a grupos vulnerables, de acuerdo a los Lineamientos que para tal efecto emita el Subsistema.
 
-### Título OCTAVO · DE LOS PROCEDIMIENTOS DE IMPUGNACIÓN
+### TÍTULO OCTAVO · DE LOS PROCEDIMIENTOS DE IMPUGNACIÓN
 
-#### Capítulo I · DEL RECURSO DE REVISIÓN
+#### CAPÍTULO I · DEL RECURSO DE REVISIÓN
 
 ###### Artículo 169.
 
@@ -2192,7 +2192,7 @@ Así mismo, las autoridades garantes deberán publicar las resoluciones en versi
 
 Las personas particulares podrán impugnar las determinaciones o resoluciones de las Autoridades garantes por la vía del recurso de inconformidad, en los casos previstos en la presente Ley, o mediante el juicio de amparo.
 
-#### Capítulo II · DEL RECURSO DE INCONFORMIDAD
+#### CAPÍTULO II · DEL RECURSO DE INCONFORMIDAD
 
 ###### Artículo 188.
 
@@ -2204,7 +2204,7 @@ En el supuesto de que el Sistema Nacional adopte los acuerdos previstos en el ar
 
 La substanciación del recurso de inconformidad seguirá las reglas, plazos y términos establecidos en el Capítulo II del Título Octavo de la Ley General, así como las determinaciones que establezca el Sistema Nacional.
 
-#### Capítulo III · DEL CUMPLIMIENTO DE LAS RESOLUCIONES
+#### CAPÍTULO III · DEL CUMPLIMIENTO DE LAS RESOLUCIONES
 
 ###### Artículo 190.
 
@@ -2246,7 +2246,7 @@ Para el caso de los sujetos obligados del Poder Ejecutivo y Municipios, la Autor
 
 Una vez que se cumplan las resoluciones o queden sin materia, se procederá al archivo del expediente respectivo.
 
-#### Capítulo IV · DE LOS CRITERIOS DE INTERPRETACIÓN
+#### CAPÍTULO IV · DE LOS CRITERIOS DE INTERPRETACIÓN
 
 ###### Artículo 195.
 
@@ -2260,9 +2260,9 @@ Los criterios se compondrán de un rubro, un texto y el precedente o precedentes
 
 Todo criterio que emita la Autoridad Garante local debe contener una clave de control para su debida identificación y serán publicados en el portal institucional correspondiente para su consulta y difusión.
 
-### Título NOVENO · DE LAS SANCIONES
+### TÍTULO NOVENO · DE LAS SANCIONES
 
-#### Capítulo I · DE LAS MEDIDAS DE APREMIO
+#### CAPÍTULO I · DE LAS MEDIDAS DE APREMIO
 
 ###### Artículo 197.
 
@@ -2340,7 +2340,7 @@ Para ello, las Autoridades Garantes deberán remitir las multas impuestas de man
 
 Será supletorio a los mecanismos de notificación y ejecución de medidas de apremio, lo dispuesto en la Ley de Procedimiento y Justicia Administrativa para el Estado de Oaxaca.
 
-#### Capítulo II · DE LAS SANCIONES
+#### CAPÍTULO II · DE LAS SANCIONES
 
 ###### Artículo 205.
 
@@ -2454,35 +2454,23 @@ Las personas físicas o morales que reciban y ejerzan recursos públicos o ejerz
 
 ## TRANSITORIOS
 
-**Transitorio PRIMERO.**
+PRIMERO. El presente Decreto entrará en vigor a partir del día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Oaxaca. Publíquese.
 
-El presente Decreto entrará en vigor a partir del día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Oaxaca. Publíquese.
-
-**Transitorio SEGUNDO.**
-
-A la entrada en vigor del presente Decreto se abrogan las disposiciones siguientes:
+SEGUNDO. A la entrada en vigor del presente Decreto se abrogan las disposiciones siguientes:
 
 I. Ley de Transparencia, Acceso a la Información Pública y Buen Gobierno del Estado de Oaxaca, publicada en el Periódico Oficial del Gobierno del Estado de Oaxaca el 09 de octubre de 2021;
 
 II. Todas las disposiciones de menor jerarquía que se opongan al contenido establecido en el presente Decreto y sus Transitorios.
 
-**Transitorio TERCERO.**
+TERCERO. Las menciones, atribuciones o funciones contenidas en otras leyes, reglamentos y, en general, en cualquier disposición normativa en materia de transparencia y acceso a la información pública, respecto al Órgano Garante de Acceso a la Información Pública, Transparencia, Protección de Datos Personales y Buen Gobierno del Estado de Oaxaca, se entenderán hechas o conferidas a los entes públicos que adquieren tales atribuciones o funciones, según corresponda.
 
-Las menciones, atribuciones o funciones contenidas en otras leyes, reglamentos y, en general, en cualquier disposición normativa en materia de transparencia y acceso a la información pública, respecto al Órgano Garante de Acceso a la Información Pública, Transparencia, Protección de Datos Personales y Buen Gobierno del Estado de Oaxaca, se entenderán hechas o conferidas a los entes públicos que adquieren tales atribuciones o funciones, según corresponda.
-
-**Transitorio CUARTO.**
-
-El Órgano Garante de Acceso a la Información Pública, Transparencia, Protección de Datos Personales y Buen Gobierno del Estado de Oaxaca, transferirá los recursos financieros del ejercicio 2025 que correspondan a la Secretaría de Finanzas, previo cumplimiento de sus diversas obligaciones de conformidad con las disposiciones jurídicas aplicables.
+CUARTO. El Órgano Garante de Acceso a la Información Pública, Transparencia, Protección de Datos Personales y Buen Gobierno del Estado de Oaxaca, transferirá los recursos financieros del ejercicio 2025 que correspondan a la Secretaría de Finanzas, previo cumplimiento de sus diversas obligaciones de conformidad con las disposiciones jurídicas aplicables.
 
 Los recursos financieros que correspondan al Órgano Garante de Acceso a la Información Pública, Transparencia, Protección de Datos Personales y Buen Gobierno del Estado de Oaxaca, conforme a lo establecido en el Presupuesto de Egresos del Estado de Oaxaca para el ejercicio 2026, serán transferidos a la Secretaría de Finanzas en los términos de la legislación aplicable.
 
-**Transitorio QUINTO.**
+QUINTO. Los recursos materiales y bienes muebles del Órgano Garante de Acceso a la Información Pública, Transparencia, Protección de Datos Personales y Buen Gobierno del Estado de Oaxaca, serán transferidos a la Secretaría de Administración; así mismo, los registros, padrones, plataformas y sistemas electrónicos de dicho Órgano, serán transferidos a la Secretaría de Honestidad, Transparencia y Función Pública en los términos de la legislación aplicable dentro de los veinte días hábiles siguientes a la entrada en vigor del presente Decreto.
 
-Los recursos materiales y bienes muebles del Órgano Garante de Acceso a la Información Pública, Transparencia, Protección de Datos Personales y Buen Gobierno del Estado de Oaxaca, serán transferidos a la Secretaría de Administración; así mismo, los registros, padrones, plataformas y sistemas electrónicos de dicho Órgano, serán transferidos a la Secretaría de Honestidad, Transparencia y Función Pública en los términos de la legislación aplicable dentro de los veinte días hábiles siguientes a la entrada en vigor del presente Decreto.
-
-**Transitorio SEXTO.**
-
-La persona servidora pública titular del área administrativa del Órgano Garante de Acceso a la Información Pública, Transparencia, Protección de Datos Personales y Buen Gobierno del Estado de Oaxaca, será la instancia liquidadora; por lo que, se le otorga facultades de representación ante las autoridades fiscales y administrativas federales y estatales para realizar la liquidación del Órgano Garante de Acceso a la Información Pública, Transparencia, Protección de Datos Personales y Buen Gobierno del Estado de Oaxaca.
+SEXTO. La persona servidora pública titular del área administrativa del Órgano Garante de Acceso a la Información Pública, Transparencia, Protección de Datos Personales y Buen Gobierno del Estado de Oaxaca, será la instancia liquidadora; por lo que, se le otorga facultades de representación ante las autoridades fiscales y administrativas federales y estatales para realizar la liquidación del Órgano Garante de Acceso a la Información Pública, Transparencia, Protección de Datos Personales y Buen Gobierno del Estado de Oaxaca.
 
 La instancia liquidadora contará con noventa días naturales contados a partir del día siguiente de la publicación del presente Decreto, para realizar lo siguiente:
 
@@ -2504,54 +2492,34 @@ La instancia liquidadora contará con noventa días naturales contados a partir 
 
 En este orden de ideas, no se considerará patrón sustituto ni responsable solidario a la Dependencia o Entidad que asuma las funciones y/o facultades de garantizar el derecho de acceso a la información y la protección de datos personales para sujetos obligados del Poder Ejecutivo y Municipios. Así mismo los asuntos que por su naturaleza corresponda quedan extintos en sus efectos con la entrada en vigor de la presente normatividad.
 
-**Transitorio SÉPTIMO.**
-
-Se extingue el nombramiento del Comisionado Presidente del Órgano Garante de Acceso a la Información Pública, Transparencia, Protección de Datos Personales y Buen Gobierno del Estado de Oaxaca a la entrada en vigor del presente Decreto.
+SÉPTIMO. Se extingue el nombramiento del Comisionado Presidente del Órgano Garante de Acceso a la Información Pública, Transparencia, Protección de Datos Personales y Buen Gobierno del Estado de Oaxaca a la entrada en vigor del presente Decreto.
 
 Por consiguiente, los nombramientos por condición laboral de mandos medios otorgados por el Comisionado que fungía como Presidente del Consejo General y del Órgano Garante se extinguen, salvo aquellos cuya vigencia de su nombramiento hubiese concluido previamente.
 
 Las personas servidoras públicas del Órgano Garante de Acceso a la Información Pública, Transparencia, Protección de Datos Personales y Buen Gobierno del Estado de Oaxaca, que dejen de prestar sus servicios en el mencionado Órgano Garante y que estén obligadas a presentar declaración patrimonial y de intereses, de conformidad con las disposiciones jurídicas aplicables, las realizarán en el mismo sistema designado por el Órgano Garante y conforme a la normatividad aplicable. Lo anterior también es aplicable a las personas que se hayan desempeñado como servidoras públicas en el mencionado Órgano Garante y que a la fecha de entrada en vigor del presente Decreto aún tengan pendiente cumplir con dicha obligación.
 
-**Transitorio OCTAVO.**
-
-Los procedimientos iniciados con anterioridad a la entrada en vigor de este Decreto ante el Órgano Garante de Acceso a la Información Pública, Transparencia, Protección de Datos Personales y Buen Gobierno del Estado de Oaxaca, en materia de acceso a la información pública, se sustanciarán ante la Autoridad Garante del Poder Ejecutivo y Municipios conforme a las disposiciones aplicables vigentes al momento de su inicio.
+OCTAVO. Los procedimientos iniciados con anterioridad a la entrada en vigor de este Decreto ante el Órgano Garante de Acceso a la Información Pública, Transparencia, Protección de Datos Personales y Buen Gobierno del Estado de Oaxaca, en materia de acceso a la información pública, se sustanciarán ante la Autoridad Garante del Poder Ejecutivo y Municipios conforme a las disposiciones aplicables vigentes al momento de su inicio.
 
 La defensa legal ante autoridades administrativas, jurisdiccionales y judiciales de los actos administrativos y jurídicos emitidos por el Órgano Garante de Acceso a la Información Pública, Transparencia, Protección de Datos Personales y Buen Gobierno del Estado de Oaxaca, en materia de transparencia y acceso a la información pública, se llevará a cabo por la Autoridad Garante Local.
 
 La Autoridad Garante Local podrá remitir a la Autoridad garante competente aquellos asuntos que se mencionan en los párrafos anteriores que le corresponda conforme al ámbito de sus atribuciones para su atención, de conformidad con las disposiciones normativas aplicables.
 
-**Transitorio NOVENO.**
-
-Los expedientes y archivos que a la entrada en vigor del presente Decreto estén a cargo del Órgano Garante de Acceso a la Información Pública, Transparencia, Protección de Datos Personales y Buen Gobierno del Estado de Oaxaca para el ejercicio de sus facultades sustantivas, competencias o funciones, de conformidad con la Ley General de Archivos, la Ley Local de Archivos y demás disposiciones jurídicas aplicables, serán transferidos a la Secretaría de Honestidad, Transparencia y Función Pública dentro de los veinte días hábiles siguientes a la entrada en vigor del presente Decreto.
+NOVENO. Los expedientes y archivos que a la entrada en vigor del presente Decreto estén a cargo del Órgano Garante de Acceso a la Información Pública, Transparencia, Protección de Datos Personales y Buen Gobierno del Estado de Oaxaca para el ejercicio de sus facultades sustantivas, competencias o funciones, de conformidad con la Ley General de Archivos, la Ley Local de Archivos y demás disposiciones jurídicas aplicables, serán transferidos a la Secretaría de Honestidad, Transparencia y Función Pública dentro de los veinte días hábiles siguientes a la entrada en vigor del presente Decreto.
 
 La Secretaría de Honestidad, Transparencia y Función Pública, dentro de los treinta días naturales siguientes contados a partir de que se reciban los expedientes y archivos que se mencionan en el párrafo anterior, deberá transferirlos a la Autoridad Garante Local.
 
-**Transitorio DÉCIMO.**
+DÉCIMO. El Órgano Interno de Control del Órgano Garante de Acceso a la Información Pública, Transparencia, Protección de Datos Personales y Buen Gobierno del Estado de Oaxaca queda extinto y sus asuntos y procedimientos que a la entrada en vigor del presente Decreto estén a su cargo, así como los expedientes y archivos, serán transferidos a las áreas correspondientes de la Secretaría de Honestidad, Transparencia y Función Pública, dentro de los veinte días hábiles siguientes a su entrada en vigor, y serán tramitados y resueltos por dicho órgano conforme a las disposiciones jurídicas vigentes al momento de su inicio.
 
-El Órgano Interno de Control del Órgano Garante de Acceso a la Información Pública, Transparencia, Protección de Datos Personales y Buen Gobierno del Estado de Oaxaca queda extinto y sus asuntos y procedimientos que a la entrada en vigor del presente Decreto estén a su cargo, así como los expedientes y archivos, serán transferidos a las áreas correspondientes de la Secretaría de Honestidad, Transparencia y Función Pública, dentro de los veinte días hábiles siguientes a su entrada en vigor, y serán tramitados y resueltos por dicho órgano conforme a las disposiciones jurídicas vigentes al momento de su inicio.
+DÉCIMO PRIMERO. Para efectos de lo dispuesto en los transitorios Cuarto, Quinto, Noveno y Décimo del presente Decreto, el Comisionado Presidente del extinto Órgano Garante de Acceso a la Información Pública, Transparencia, Protección de Datos Personales y Buen Gobierno del Estado de Oaxaca, deberá realizar el procedimiento de entrega-recepción correspondiente a la Secretaría de Honestidad, Transparencia y Función Pública, en un plazo de treinta días hábiles.
 
-**Transitorio DÉCIMO PRIMERO.**
-
-Para efectos de lo dispuesto en los transitorios Cuarto, Quinto, Noveno y Décimo del presente Decreto, el Comisionado Presidente del extinto Órgano Garante de Acceso a la Información Pública, Transparencia, Protección de Datos Personales y Buen Gobierno del Estado de Oaxaca, deberá realizar el procedimiento de entrega-recepción correspondiente a la Secretaría de Honestidad, Transparencia y Función Pública, en un plazo de treinta días hábiles.
-
-**Transitorio DÉCIMO SEGUNDO.**
-
-El Comité del Subsistema Estatal de Transparencia deberá instalarse a más tardar en sesenta días naturales, a partir de la entrada en vigor del presente Decreto, previa convocatoria que al efecto emita la Secretaría de Honestidad, Transparencia y Función Pública.
+DÉCIMO SEGUNDO. El Comité del Subsistema Estatal de Transparencia deberá instalarse a más tardar en sesenta días naturales, a partir de la entrada en vigor del presente Decreto, previa convocatoria que al efecto emita la Secretaría de Honestidad, Transparencia y Función Pública.
 
 La persona titular de la Secretaría Ejecutiva del Comité del Subsistema Estatal propondrá las reglas de operación y funcionamiento que se señalan en el artículo 29, fracción XI, de la Ley de Transparencia, Acceso a la Información Pública con Sentido Social y Buen Gobierno del Estado de Oaxaca, para que sean aprobadas en la instalación de dicho Consejo.
 
-**Transitorio DÉCIMO TERCERO.**
+DÉCIMO TERCERO. La persona titular del Ejecutivo Estatal deberá expedir las adecuaciones correspondientes a los reglamentos y demás disposiciones aplicables, incluida la emisión del Reglamento Interno de la Autoridad Garante Local, dentro de los noventa días naturales siguientes a la entrada en vigor del presente Decreto, a fin de armonizarlos a lo previsto en el mismo.
 
-La persona titular del Ejecutivo Estatal deberá expedir las adecuaciones correspondientes a los reglamentos y demás disposiciones aplicables, incluida la emisión del Reglamento Interno de la Autoridad Garante Local, dentro de los noventa días naturales siguientes a la entrada en vigor del presente Decreto, a fin de armonizarlos a lo previsto en el mismo.
-
-**Transitorio DÉCIMO CUARTO.**
-
-Las Autoridades Garantes en un plazo máximo de sesenta días naturales contados a partir de la entrada en vigor del presente Decreto deberán realizar las adecuaciones necesarias a su normativa interna para dar cumplimiento a lo dispuesto en este instrumento.
+DÉCIMO CUARTO. Las Autoridades Garantes en un plazo máximo de sesenta días naturales contados a partir de la entrada en vigor del presente Decreto deberán realizar las adecuaciones necesarias a su normativa interna para dar cumplimiento a lo dispuesto en este instrumento.
 
 Para efectos de lo previsto en este Transitorio, se suspenden por un plazo de noventa días naturales contados a partir de la entrada en vigor de este Decreto todos y cada uno de los trámites, procedimientos y demás medios de impugnación, establecidos en este instrumento y demás normativa aplicable, con excepción de la recepción y atención de las solicitudes de información que se tramitan a través de la Plataforma Nacional de Transparencia por las autoridades que se mencionan en el párrafo anterior.
 
 Así mismo, se suspenden por un plazo de noventa días naturales contados a partir de la entrada en vigor del presente Decreto, todos y cada uno de los trámites, procedimientos y demás medios de impugnación establecidos en esta Ley para todos los sujetos obligados del Poder Ejecutivo y Municipios del Estado de Oaxaca, con excepción de la recepción y atención de las solicitudes de acceso a la información, que se tramitan a través de la Plataforma Nacional de Transparencia.
-
-"Dado en el Salón de Sesiones del H. Congreso del Estado, San Raymundo Jalpan, Centro, Oaxaca, a 26 de Noviembre de 2025.- Dip. Eva Diego Cruz, Presidenta.- Dip. Isaac López López, Vicepresidente.- Dip. Irma Pineda Santiago, Secretaria.- Dip. Lizbeth Anaid Concha Ojeda, Secretaria.- Dip.- Isaías Carranza Secundino, Secretario.- Rúbricas."
-
-Por lo tanto, mando que se imprima, publique, circule y se le dé el debido cumplimiento. Palacio de Gobierno, Centro, Oax., a 1 de Diciembre de 2025. EL GOBERNADOR CONSTITUCIONAL DEL ESTADO. Ing. Salomón Jara Cruz.- Rúbrica.- El Secretario de Gobierno. Lcdo. José de Jesús Romero López.- Rúbrica.

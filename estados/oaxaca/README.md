@@ -12,7 +12,7 @@
 | [Código de Procedimientos Penales para el Estado Libre y Soberano de Oaxaca](oaxaca_codigo_de_procedimientos_penales_para_el_estado_libre_y_soberano_de_oaxaca.md) | 2016-01-30 | 595 | Coincide · con aviso |
 | [Código Familiar para el Estado de Oaxaca](oaxaca_codigo_familiar.md) | 2026-09-26 | 1,077 | Coincide |
 | [Código Fiscal Municipal del Estado de Oaxaca](oaxaca_codigo_fiscal_municipal_del_estado_de_oaxaca.md) | 2021-10-16 | 203 | Coincide |
-| [Código Fiscal para el Estado de Oaxaca](oaxaca_codigo_fiscal.md) | 2025-12-10 | 300 | Coincide · con aviso |
+| [Código Fiscal para el Estado de Oaxaca](oaxaca_codigo_fiscal.md) | 2025-12-10 | 299 | Coincide · con aviso |
 | [Código Penal para el Estado Libre y Soberano de Oaxaca](oaxaca_codigo_penal.md) | 2026-10-10 | 577 | Coincide · con aviso |
 | [Código Procesal Penal para el Estado de Oaxaca](oaxaca_codigo_procesal_penal_para_el_estado_de_oaxaca.md) | 2015-08-31 | 488 | Coincide · con aviso |
 | [Ley de Adquisiciones, Enajenaciones, Arrendamientos, Prestación de Servicios y Administración de Bienes Muebles e Inmuebles del Estado de Oaxaca](oaxaca_ley_de_adquisiciones_enajenaciones_arrendamientos_prestacion_de_servicios_y_admi_857448f8.md) | 2026-01-31 | 109 | Coincide |

@@ -6,8 +6,8 @@
 
 | Ordenamiento | Última reforma | Artículos | Vigencia |
 |:--|:--|--:|:--|
-| [Constitución Política del Estado de Aguascalientes](aguascalientes_constitucion.md) | 2026-09-07 | 133 | Coincide · con aviso |
-| [Código Civil del Estado de Aguascalientes](aguascalientes_codigo_civil.md) | 2026-11-30 | 2,989 | Coincide · con aviso |
+| [Constitución Política del Estado de Aguascalientes](aguascalientes_constitucion.md) | 2026-12-03 | 132 | Coincide · con aviso |
+| [Código Civil del Estado de Aguascalientes](aguascalientes_codigo_civil.md) | 2026-12-07 | 2,988 | Coincide · con aviso |
 | [Código de Conducta del Poder Legislativo del Estado de Aguascalientes](aguascalientes_codigo_de_conducta_del_poder_legislativo_del_estado_de_aguascalientes.md) | 2019-11-11 | 1 | Coincide · con aviso |
 | [Código de Procedimientos Civiles del Estado de Aguascalientes](aguascalientes_codigo_de_procedimientos_civiles.md) | 2018-11-12 | 924 | Coincide |
 | [Código de Ética Legislativa del Honorable Congreso del Estado de Aguascalientes](aguascalientes_codigo_de_etica_legislativa_del_honorable_congreso_del_estado_de_aguascalientes.md) | 2024-08-12 | 36 | Coincide |

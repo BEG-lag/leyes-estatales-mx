@@ -7,18 +7,19 @@ jurisdiction: Zacatecas
 published: '1986-05-24'
 last_reform: '2026-07-18'
 articles: 2549
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=8277&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-10-15'
+source: https://www.congresozac.gob.mx/65/ley&cual=101&tipo=doc
+publisher: H. Congreso del Estado de Zacatecas
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
+transitory_source: 'Suprema Corte de Justicia de la Nación: el congreso publica menos transitorios'
 ---
 
 # Código Civil del Estado de Zacatecas
 
-## Libro PRIMERO · DISPOSICIONES PRELIMINARES
+## LIBRO PRIMERO · DISPOSICIONES PRELIMINARES
 
-### Título PRIMERO · REGLAS GENERALES
+### TÍTULO PRIMERO · REGLAS GENERALES
 
 ###### Artículo 1.
 
@@ -100,7 +101,7 @@ El silencio, oscuridad o insuficiencia de la ley, no autoriza a los jueces o Tri
 
 ###### Artículo 19.
 
-Las controversias judiciales del orden civil deberán resolverse conforme a la letra de la ley o a su interpretación jurídica. A falta de ley se resolverán conforme a los principios generales del derecho, teniendo siempre en cuenta el espíritu de la ley, y lo dispuesto en el artículo 2º, de este Código.
+Las controversias judiciales del orden civil deberán resolverse conforme a la letra de la ley o a su interpretación jurídica. A falta de ley se resolverán conforme a los principios generales del derecho, teniendo siempre en cuenta el espíritu de la ley, y lo dispuesto en el artículo 2, de este Código.
 
 ###### Artículo 20.
 
@@ -110,9 +111,9 @@ Cuando haya conflictos de derechos, a falta de ley expresa que sea aplicable, la
 
 La ignorancia de las leyes no excusa su cumplimiento; pero los Jueces, teniendo en cuenta el notorio atraso cultural de algunos individuos, su apartamiento de las vías de comunicación, su miserable situación económica, o circunstancias similares, podrán, si está de acuerdo el Ministerio Público, eximirlos de las sanciones en que hubieren incurrido por la falta de cumplimiento de la ley que ignoraban o de ser posible, concederles un plazo para que la cumplan, siempre que no se trate de leyes que afecten directamente al interés público, ni se lesionen derechos de terceros.
 
-## Libro SEGUNDO · DE LAS PERSONAS
+## LIBRO SEGUNDO · DE LAS PERSONAS
 
-### Título PRIMERO · Disposiciones Generales
+### TÍTULO PRIMERO · Disposiciones Generales
 
 ###### Artículo 22.
 
@@ -138,7 +139,7 @@ V. El estado civil; y
 
 VI. La nacionalidad.
 
-#### Capítulo PRIMERO · DE LA CAPACIDAD
+#### CAPÍTULO PRIMERO · DE LA CAPACIDAD
 
 ###### Artículo 25.
 
@@ -160,7 +161,7 @@ La capacidad para testar se rige por las reglas especiales contenidas en las nor
 
 Ninguno puede celebrar actos jurídicos a nombre de otro sin estar autorizado por él o por la ley.
 
-#### Capítulo SEGUNDO · DEL NOMBRE
+#### CAPÍTULO SEGUNDO · DEL NOMBRE
 
 ###### Artículo 30.
 
@@ -174,7 +175,7 @@ El derecho al nombre no implica una facultad de orden patrimonial; en las person
 
 Ninguno debe usar o atribuirse un nombre que no le corresponda.
 
-#### Capítulo TERCERO · DEL DOMICILIO
+#### CAPÍTULO TERCERO · DEL DOMICILIO
 
 ###### Artículo 33.
 
@@ -184,13 +185,13 @@ El domicilio es el lugar que se fija a las personas para el normal cumplimiento 
 
 El domicilio puede ser legal o convencional. Es domicilio legal el que esta ley fija a una persona para el ejercicio de sus derechos o el cumplimiento de sus obligaciones, aunque de hecho no esté allí presente; es convencional el lugar que voluntariamente fijan las personas para el ejercicio de sus derechos, el cumplimiento de determinadas obligaciones o la realización de actos jurídicos concretos.
 
-#### Capítulo CUARTO · DE LA NACIONALIDAD
+#### CAPÍTULO CUARTO · DE LA NACIONALIDAD
 
 ###### Artículo 35.
 
 La nacionalidad es un vínculo jurídico político que une a las personas con el Estado Mexicano; en todo lo relativo a ella se estará a las leyes especiales.
 
-#### Capítulo QUINTO · DEL ESTADO CIVIL
+#### CAPÍTULO QUINTO · DEL ESTADO CIVIL
 
 ###### Artículo 36.
 
@@ -200,7 +201,7 @@ Para los efectos de este Código el Estado civil de una persona es la situación
 
 El estado civil puede derivar de una relación jurídica o de una situación de hecho.
 
-#### Capítulo SEXTO · DEL PATRIMONIO
+#### CAPÍTULO SEXTO · DEL PATRIMONIO
 
 ###### Artículo 38.
 
@@ -218,7 +219,7 @@ El patrimonio es inalienable en su totalidad durante la vida del titular.
 
 Las personas responden con los bienes y derechos patrimoniales destinados a un fin jurídico concreto.
 
-### Título SEGUNDO · DE LAS PERSONAS JURIDICAS INDIVIDUALES
+### TÍTULO SEGUNDO · DE LAS PERSONAS JURÍDICAS INDIVIDUALES
 
 ###### Artículo 42.
 
@@ -232,9 +233,9 @@ La capacidad de ejercicio para celebrar actos jurídicos, cumplir obligaciones y
 
 *NOTA: EL 4 DE JUNIO DE 2024, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 136/2022, DECLARÓ LA INVALIDEZ DE ESTE ARTÍCULO, LA CUAL SURTIÓ EFECTOS EL 6 DE JUNIO DE 2024, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
 
-*REFORMADO, P.O. 27 DE AGOSTO DE 2022*
+El estado de interdicción y las demás condiciones de discapacidad establecidas por este Código, deberán ser valoradas en cada caso para decidir qué tipo de ajustes razonables se requieren a fin de que las decisiones que tengan relevancia jurídica y afecten la vida de las personas en tal situación puedan ser válidas y acorde con sus derechos humanos; las personas con discapacidad pueden ejercitar sus derechos o contraer obligaciones mediante el apoyo de sus representantes, sin que las decisiones que, en su caso, tomen éstos sean contrarias a su voluntad, atenten contra su dignidad humana o socaven sus derechos.
 
-El estado de interdicción y las demás condiciones de discapacidad establecidas por este Código, deberán ser valoradas en cada caso para decidir qué tipo de ajustes razonables se requieren a fin de que las decisiones que tengan relevancia jurídica y afecten la vida de las personas en tal situación puedan ser válidas y acordes con sus derechos humanos; las personas con discapacidad pueden ejercitar sus derechos o contraer obligaciones mediante el apoyo de sus representantes, sin que las decisiones que, en su caso, tomen estos sean contrarias a su voluntad, atenten contra su dignidad humana o socaven sus derechos.
+*Artículo reformado POG 27-08- 2022*
 
 ###### Artículo 45.
 
@@ -270,7 +271,7 @@ V. De los sentenciados a sufrir una pena privativa de libertad por más de seis 
 
 En lo relativo al nombre, a la nacionalidad, al estado civil y al patrimonio de las personas jurídicas individuales se estará a lo dispuesto en el Título Primero del Libro Segundo de este Código.
 
-### Título TERCERO · DE LAS PERSONAS JURIDICAS COLECTIVAS
+### TÍTULO TERCERO · DE LAS PERSONAS JURÍDICAS COLECTIVAS
 
 ###### Artículo 51.
 
@@ -308,9 +309,9 @@ Las sucursales que operen en lugares distintos de donde radica la casa matriz, t
 
 Se tiene derecho de designar un domicilio convencional para el cumplimiento de determinadas obligaciones y el ejercicio de derechos o realizar actos jurídicos concretos.
 
-## Libro TERCERO · DE LOS BIENES Y DE LOS DERECHOS REALES
+## LIBRO TERCERO · DE LOS BIENES Y DE LOS DERECHOS REALES
 
-### Título PRIMERO · DISPOSICIONES PRELIMINARES
+### TÍTULO PRIMERO · DISPOSICIONES PRELIMINARES
 
 ###### Artículo 58.
 
@@ -326,9 +327,9 @@ El derecho real es un poder jurídico que en forma directa e inmediata se ejerce
 
 El derecho personal es la facultad jurídica que corresponde al acreedor para exigir al deudor el cumplimiento de una obligación de dar, hacer o no hacer.
 
-### Título SEGUNDO · CLASIFICACION DE LOS BIENES
+### TÍTULO SEGUNDO · CLASIFICACIÓN DE LOS BIENES
 
-#### Capítulo PRIMERO · DE LOS BIENES INMUEBLES
+#### CAPÍTULO PRIMERO · DE LOS BIENES INMUEBLES
 
 ###### Artículo 60.
 
@@ -366,7 +367,7 @@ XIII. El material rodante de los ferrocarriles, las líneas telefónicas, telegr
 
 Los bienes que sean muebles por su naturaleza, pero que se hayan considerado como inmuebles, conforme al artículo que antecede, volverán a reputarse como muebles cuando el mismo dueño los separe del edificio o del predio, salvo el caso de que en el valor de éstos haya computado el de aquéllos, para constituir algún derecho real a favor de un tercero. En este caso, dicho tercero tendrá las acciones reales de persecución, venta y preferencia en el pago que conforme a derecho corresponda según la naturaleza del gravamen que se hubiere constituido.
 
-#### Capítulo SEGUNDO · DE LOS BIENES MUEBLES
+#### CAPÍTULO SEGUNDO · DE LOS BIENES MUEBLES
 
 ###### Artículo 62.
 
@@ -394,7 +395,7 @@ Los bienes muebles son fungibles o no fungibles. Pertenecen a la primera clase l
 
 Los no fungibles son los que no pueden ser sustituidos, en las mismas condiciones, por otros de la misma especie, calidad y cantidad.
 
-#### Capítulo TERCERO · DE LOS BIENES CONSIDERADOS SEGUN LAS PERSONAS A QUIENES PERTENECEN
+#### CAPÍTULO TERCERO · DE LOS BIENES CONSIDERADOS SEGÚN LAS PERSONAS A QUIENES PERTENECEN
 
 ###### Artículo 65.
 
@@ -438,7 +439,7 @@ Son bienes de propiedad de los particulares todas las cosas y derechos cuyo domi
 
 Los extranjeros y las personas colectivas, para adquirir la propiedad de bienes inmuebles, observarán lo dispuesto en el artículo 27 de la Constitución Política de los Estados Unidos Mexicanos y sus leyes reglamentarias.
 
-#### Capítulo CUARTO · DE LOS BIENES MOSTRENCOS
+#### CAPÍTULO CUARTO · DE LOS BIENES MOSTRENCOS
 
 ###### Artículo 75.
 
@@ -462,7 +463,7 @@ Si el bien hallado fuere de los que no pueden conservarse, la autoridad dispondr
 
 ###### Artículo 80.
 
-Si durante el plazo designado se presentare alguno reclando (sic) el bien, la autoridad municipal remitirá todos los datos del caso al Juez competente, según el valor del bien, ante quien el reclamante probará su acción, interviniendo como parte demandada el Ministerio Público.
+Si durante el plazo designado se presentare alguno reclando(sic) el bien, la autoridad municipal remitirá todos los datos del caso al Juez competente, según el valor del bien, ante quien el reclamante probará su acción, interviniendo como parte demandada el Ministerio Público.
 
 ###### Artículo 81.
 
@@ -480,7 +481,7 @@ Cuando por alguna circunstancia especial fuere necesaria, a juicio de la autorid
 
 La venta se hará siempre en almoneda pública. Debiendo sujetarse a lo dispuesto por el Código de Procedimientos Civiles vigentes en el Estado.
 
-#### Capítulo QUINTO · DE LOS BIENES VACANTES
+#### CAPÍTULO QUINTO · DE LOS BIENES VACANTES
 
 ###### Artículo 85.
 
@@ -494,13 +495,13 @@ El que tuviere noticia de la existencia de bienes vacantes en el Estado de Zacat
 
 El Ministerio Público, si estima que procede, deducirá ante el Juez competente, según el valor de los bienes, la acción que corresponda a fin de que, declarados vacantes los bienes, se adjudiquen al Fisco del Estado. Se tendrá al que hizo la denuncia como tercero coadyuvante.
 
-*ADICIONADO, P.O. 21 DE FEBRERO DE 2018*
-
 Tratándose de bienes inmuebles destinados a la prestación de servicios públicos, así como a la infraestructura de los Entes Públicos estatales o municipales, éstos serán los únicos legitimados para solicitar la declaratoria judicial a que se refiere el párrafo anterior.
 
-*ADICIONADO, P.O. 21 DE FEBRERO DE 2018*
+*Párrafo adicionado POG 21-02-2018*
 
 Declarada la vacancia de tales bienes, el Juez ordenará la adjudicación en favor del Ente Público de que se trate y mandará remitir el expediente para su protocolización correspondiente ante la autoridad que corresponda.
+
+*Párrafo adicionado POG 21-02-2018*
 
 ###### Artículo 88.
 
@@ -510,9 +511,9 @@ El denunciante recibirá la cuarta parte del valor catastral de los bienes que d
 
 El que se apodere de un bien vacante sin cumplir con lo prevenido en este Capítulo, pagará una multa de una a diez cuotas del salario mínimo vigente.
 
-### Título TERCERO · DE LA POSESION
+### TÍTULO TERCERO · DE LA POSESIÓN
 
-#### Capítulo UNICO · Capítulo UNICO
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 90.
 
@@ -550,9 +551,9 @@ Se entiende que cada uno de los poseedores de un bien que poseen en común, ha p
 
 ###### Artículo 98.
 
-*REFORMADO, P.O. 14 DE SEPTIEMBRE DE 1988*
-
 La posesión originaria establece la presunción de propiedad a favor de quien la tiene para todos los efectos legales. No se establece la misma presunción en favor de quien posee en virtud de un derecho personal o real distinto al de dominio, pero si es poseedor de buena fe, se tiene la presunción de haber obtenido la posesión del dueño del bien o derecho poseído.
+
+*Reformado POG 14-09-1988*
 
 ###### Artículo 99.
 
@@ -614,7 +615,7 @@ Los poseedores originarios tienen los siguientes derechos:
 
 I. Adquirir los bienes por prescripción positiva;
 
-II. Gozar de una prescripción juris tantum de propiedad;
+II. Gozar de una prescripción juris-tantum de propiedad;
 
 III. Adquirir los frutos y demás percepciones que se mencionan en los artículos del 113 al 115.
 
@@ -712,9 +713,13 @@ Posesión continua es la que no ha sido interrumpida por algunos de los medios e
 
 ###### Artículo 128.
 
-*REFORMADO, P.O. 21 DE ABRIL DE 2001*
+Posesión pública, es la que se disfruta de manera que pueda ser conocida por todos aquéllos que tengan interés en interrumpirla y que la misma se encuentre inscrita en el Registro Público de la Propiedad.
 
-La posesión pública es la que se disfruta de manera que pueda ser conocida por todos aquéllos que tengan interés en interrumpirla y que la misma se encuentre inscrita en el Registro Público de la Propiedad.
+*Reformado POG 14-09-1988*
+
+*Reformado POG 07-06-1995*
+
+*Reformado POG 21-04-2001*
 
 ###### Artículo 129.
 
@@ -746,9 +751,9 @@ VI. Por reivindicación del propietario;
 
 VII. Por expropiación por causa de utilidad pública.
 
-### Título CUARTO · DE LA PROPIEDAD
+### TÍTULO CUARTO · DE LA PROPIEDAD
 
-#### Capítulo PRIMERO · DISPOSICIONES GENERALES
+#### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
 
 ###### Artículo 133.
 
@@ -808,7 +813,7 @@ Nadie puede edificar ni plantar cerca de las plazas, fuertes, fortalezas y edifi
 
 ###### Artículo 146.
 
-Las servidumbres establecidas por utilidad publica o comunal para mantener expedita la navegación de los ríos, la construcción o reparación de las vías publicas y para las demás obras comunales de esta clase, se regirán por las leyes o reglamentos especiales, y, a falta de éstos, por las disposiciones de este Código.
+Las servidumbres establecidas por utilidad pública o comunal para mantener expedita la navegación de los ríos, la construcción o reparación de las vías públicas y para las demás obras comunales de esta clase, se regirán por las leyes o reglamentos especiales, y, a falta de éstos, por las disposiciones de este Código.
 
 ###### Artículo 147.
 
@@ -846,7 +851,7 @@ El propietario de un edificio está obligado a construir sus tejados azoteas de 
 
 Lo dispuesto en los artículos anteriores se entiende salvo pacto en contrario que celebren los interesados en los términos establecidos por la ley.
 
-#### Capítulo SEGUNDO · MEDIOS DE ADQUIRIR LA PROPIEDAD
+#### CAPÍTULO SEGUNDO · MEDIOS DE ADQUIRIR LA PROPIEDAD
 
 ###### Artículo 154.
 
@@ -894,11 +899,9 @@ Las trasmisiones por causa de muerte pueden revestir dos formas: la herencia leg
 
 IV. A título universal y a título particular.
 
-La trasmisión es a título universal cuando se refiere a la transferencia del patrimonio como conjunto de bienes, derechos y obligaciones apreciables en dinero, o a una parte alícuota del mismo.
+La trasmisión es a título universal cuando se refiere a la transferencia del patrimonio como conjunto de bienes, derechos y obligaciones apreciables en dinero, o a una parte alícuota del mismo. Esta trasmisión sólo se reconoce por el presente Código en los casos de herencia testamentaria o legítima. La trasmisión es a título particular cuando recae sobre bienes o derechos determinados, y puede realizarse por el contrato, el testamento en la institución de legado, el acto jurídico unilateral, la accesión, la adjudicación, la prescripción positiva y la ley.
 
-Esta trasmisión sólo se reconoce por el presente Código en los casos de herencia testamentaria o legítima. La trasmisión es a título particular cuando recae sobre bienes o derechos determinados, y puede realizarse por el contrato, el testamento en la institución de legado, el acto jurídico unilateral, la accesión, la adjudicación, la prescripción positiva y la ley.
-
-#### Capítulo TERCERO · DE LA APROPIACION DE LOS ANIMALES
+#### CAPÍTULO TERCERO · DE LA APROPIACIÓN DE LOS ANIMALES
 
 ###### Artículo 156.
 
@@ -980,7 +983,7 @@ Los animales feroces que se escaparen del encierro en que los tengan sus dueños
 
 La apropiación de los animales domésticos se rige por las disposiciones contenidas en el título relativo a los bienes mostrencos.
 
-#### Capítulo CUARTO · DE LA OCUPACION DE LOS TESOROS
+#### CAPÍTULO CUARTO · DE LA OCUPACIÓN DE LOS TESOROS
 
 ###### Artículo 176.
 
@@ -1026,7 +1029,7 @@ Cuando uno tuviere la propiedad y el otro el usufructo de una finca en que se ha
 
 Si el propietario encuentra el tesoro en la finca o terreno cuyo usufructo pertenece a otra persona, ésta no tendrá parte alguna en el tesoro, pero sí el derecho de exigir del propietario una indemnización por los daños y perjuicios que origine la interrupción del usufructo, en la parte ocupada o demolida para buscar el tesoro; la indemnización se pagará aún cuando no se encuentre el tesoro.
 
-#### Capítulo QUINTO · DE LA CAPTACION DE AGUAS
+#### CAPÍTULO QUINTO · DE LA CAPTACIÓN DE AGUAS
 
 ###### Artículo 187.
 
@@ -1052,7 +1055,7 @@ El curso y aprovechamiento de las aguas de dominio público se regirá por la le
 
 El propietario de un predio que sólo con muy costosos trabajos pueda proveerse del agua que necesita para utilizar convenientemente ese predio, tiene derecho de exigir de los dueños de los predios vecinos que tengan aguas sobrantes, que la proporcionen la necesaria, mediante el pago de una indemnización fijada por peritos.
 
-#### Capítulo SEXTO · DEL DERECHO DE ACCESION Y DE LA ADQUISICION DE LOS FRUTOS
+#### CAPÍTULO SEXTO · DEL DERECHO DE ACCESIÓN Y DE LA ADQUISICIÓN DE LOS FRUTOS
 
 ###### Artículo 193.
 
@@ -1262,9 +1265,9 @@ Si la especificación se hizo de mala fe, el dueño de la materia empleada tiene
 
 ###### Artículo 239.
 
-La mala fe en los casos de mezcla o confusión se calificará conforme a lo dispuesto en los artículos 211 y 212.
+La mala fe en los casos de mezcla o confusión se calificará conforme a Io dispuesto en los artículos 211 y 212.
 
-#### Capítulo SEPTIMO · DE LA COPROPIEDAD
+#### CAPÍTULO SÉPTIMO · DE LA COPROPIEDAD
 
 ###### Artículo 240.
 
@@ -1324,9 +1327,9 @@ Todo condueño tiene la propiedad de la parte alícuota que le corresponda y la 
 
 Cuando los diferentes pisos, departamentos, viviendas o locales de un inmueble construidos en forma vertical, horizontal o mixto, susceptibles de aprovechamiento independiente por tener salida propia a un elemento común de aquél o a la vía pública, pertenecieren a distintos condueños, cada uno de éstos tendrá un derecho singular y exclusivo de propiedad sobre su piso, departamento, vivienda o local y además un derecho de copropiedad sobre los elementos y partes comunes del edificio, necesarios para su adecuado uso o disfrute, tales como el suelo, cimientos, sótanos, muros de carga, fosos, patios, pozos, escaleras, elevadores, pasos, corredores, cubiertas, canalizaciones, desagües, servidumbres, etc.
 
-Cada condueño podrá enajenar, hipotecar o gravar en cualquier otra forma su departamento, vivienda, casa o local, sin necesidad de consentimiento de los demás condominos. En la enajenación, gravamen o embargo de un departamento, vivienda, casa o local se tendrán comprendidos invariablemente los derechos sobre los bienes comunes que le son anexos.
+Cada condueño podrá enajenar, hipotecar o gravar en cualquier otra forma su departamento, vivienda, casa o local, sin necesidad de consentimiento de los demás condóminos. En la enajenación, gravamen o embargo de un departamento, vivienda, casa o local se tendrán comprendidos invariablemente los derechos sobre los bienes comunes que le son anexos.
 
-En los casos de enajenación de un piso, departamento, vivienda o local de un inmueble en condominio los condominos no gozarán del derecho del tanto. Los inquilinos y las instituciones oficiales que hayan construido o financiado el condominio gozarán del derecho por el tanto en los términos que lo establezca el reglamento respectivo.
+En los casos de enajenación de un piso, departamento, vivienda o local de un inmueble en condominio los condóminos no gozarán del derecho del tanto. Los inquilinos y las instituciones oficiales que hayan construido o financiado el condominio gozarán del derecho por el tanto en los términos que lo establezca el reglamento respectivo.
 
 El derecho de copropiedad sobre los elementos comunes del edificio sólo será enajenable, gravable o embargable por terceros, conjuntamente con el piso, departamento, vivienda o local de propiedad exclusiva respecto del cual se considera anexo inseparable. La copropiedad sobre los elementos comunes del edificio no es susceptible de división.
 
@@ -1468,11 +1471,11 @@ Son aplicables a la división de herencia, las reglas señaladas en este Capítu
 
 ###### Artículo 282.
 
-Para todo lo no previsto en este Capítulo, se estará a lo dispuesto en las leyes de propiedad en condominio para el Estado, en cuanto no se opongan a lo perceptuado por este Código.
+Para todo lo no previsto en este Capítulo, se estará a lo dispuesto en las leyes de propiedad en condominio para el Estado, en cuanto no se opongan a lo preceptuado por este Código.
 
-### Título QUINTO · DEL USUFRUCTO, DEL USO Y DE LA HABITACION
+### TÍTULO QUINTO · DEL USUFRUCTO, DEL USO Y DE LA HABITACIÓN
 
-#### Capítulo PRIMERO · DEL USUFRUCTO EN GENERAL
+#### CAPÍTULO PRIMERO · DEL USUFRUCTO EN GENERAL
 
 ###### Artículo 283.
 
@@ -1516,7 +1519,7 @@ Las personas colectivas que no pueden adquirir, poseer, o administrar bienes ra�
 
 Sólo pueden dar en usufructo los que pueden enajenar y sólo se pueden dar en usufructo los bienes enajenables.
 
-#### Capítulo SEGUNDO · DE LOS DERECHOS DEL USUFRUCTUARIO
+#### CAPÍTULO SEGUNDO · DE LOS DERECHOS DEL USUFRUCTUARIO
 
 ###### Artículo 293.
 
@@ -1588,7 +1591,7 @@ El propietario de bienes en que otro tenga el usufructo puede enajenarlos, con l
 
 El usufructuario goza del derecho por el tanto. Es aplicable lo dispuesto en el artículo 275 de este ordenamiento, en lo que se refiere a dar aviso y la forma para hacerlo, respecto de la enajenación y al tiempo para hacer uso del derecho por el tanto.
 
-#### Capítulo TERCERO · DE LAS OBLIGACIONES DEL USUFRUCTUARIO
+#### CAPÍTULO TERCERO · DE LAS OBLIGACIONES DEL USUFRUCTUARIO
 
 ###### Artículo 310.
 
@@ -1724,7 +1727,7 @@ Si el pleito interesa al mismo tiempo al dueño y al usufructuario, contribuirá
 
 Si el usufructuario, sin citación del propietario, o éste sin la de aquél, han seguido un pleito, la sentencia favorable aprovecha al no citado, y la adversa no le perjudica.
 
-#### Capítulo CUARTO · DE LOS MODOS DE EXTINGUIRSE EL USUFRUCTO
+#### CAPÍTULO CUARTO · DE LOS MODOS DE EXTINGUIRSE EL USUFRUCTO
 
 ###### Artículo 342.
 
@@ -1788,7 +1791,7 @@ El usufructo no se extingue por el mal uso que haga el usufructuario del bien us
 
 Terminado el usufructo, los contratos que respecto de él haya celebrado el usufructuario no obligan al propietario y éste entrará en posesión del bien, sin que contra él tengan derecho los que contrataron con el usufructuario, para pedirle indemnización por la disolución de sus contratos, ni por las estipulaciones de éstos; que sólo pueden hacer valer en contra del usufructuario y sus herederos, salvo lo dispuesto en el artículo 295.
 
-#### Capítulo QUINTO · DEL USO Y DE LA HABITACION
+#### CAPÍTULO QUINTO · DEL USO Y DE LA HABITACIÓN
 
 ###### Artículo 353.
 
@@ -1804,7 +1807,7 @@ El usuario y el habituario de un edificio no pueden enajenar, gravar ni arrendar
 
 ###### Artículo 356.
 
-Los derechos y obligaciones del usuario y habituario y del que tiene el goce de habitación se arreglarán por los contratos respectivos y en su defecto, por las disposiciones siguientes:
+Los derechos y obligaciones del usuario y habituario y del que tiene el goce de habitación se arreglarán por los contratos respectivos y en su defecto, por las disposiciones siguientes.
 
 ###### Artículo 357.
 
@@ -1830,9 +1833,9 @@ El acto jurídico unilateral puede surtir sus efectos durante la vida del consti
 
 Las reglas anteriores rigen también para el usufructo y las servidumbres.
 
-### Título SEXTO · DE LAS SERVIDUMBRES
+### TÍTULO SEXTO · DE LAS SERVIDUMBRES
 
-#### Capítulo PRIMERO · DISPOSICIONES GENERALES
+#### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
 
 ###### Artículo 362.
 
@@ -1854,7 +1857,7 @@ Las servidumbres son continuas o discontinuas, aparentes o no aparentes.
 
 ###### Artículo 365.
 
-Son continuas aquellas cuyo uso es o puede ser incesante sin la intervención de algún hecho.
+Son continúas aquellas cuyo uso es o puede ser incesante sin la intervención de algún hecho.
 
 ###### Artículo 366.
 
@@ -1888,7 +1891,7 @@ Las servidumbres son indivisibles. Si el predio sirviente se divide entre muchos
 
 La existencia de las servidumbres no se presume, emanan de la ley o de la voluntad de las partes; por lo que, la propiedad se reputa libre de gravamen y ha de ser el que pretenda tener el derecho de servidumbre quien deba probarlo.
 
-#### Capítulo SEGUNDO · DE LAS SERVIDUMBRES LEGALES
+#### CAPÍTULO SEGUNDO · DE LAS SERVIDUMBRES LEGALES
 
 ###### Artículo 374.
 
@@ -1904,7 +1907,7 @@ Todo lo concerniente a las servidumbres establecidas por utilidad pública o com
 
 Las servidumbres legales concernientes a la utilidad privada se regirán por las disposiciones de este Código, sin perjuicio de lo que dispongan las leyes o reglamentos especiales.
 
-#### Capítulo TERCERO · DE LAS SERVIDUMBRES LEGALES DE AGUA
+#### CAPÍTULO TERCERO · DE LAS SERVIDUMBRES LEGALES DE AGUA
 
 ###### Artículo 377.
 
@@ -2024,7 +2027,7 @@ La servidumbre de acueducto no obsta para que el dueño del predio sirviente pue
 
 Cuando para el mejor aprovechamiento del agua de que se tiene derecho de disponer, fuere necesario construir una presa y el que haya de hacerlo no sea dueño del terreno en que se necesite apoyarla, puede pedir que se establezca la servidumbre de un estribo de presa, previa la indemnización correspondiente. Sin perjuicio de lo preceptuado por el artículo 380 de este Código.
 
-#### Capítulo CUARTO · DE LAS SERVIDUMBRES LEGALES DE PASO
+#### CAPÍTULO CUARTO · DE LAS SERVIDUMBRES LEGALES DE PASO
 
 ###### Artículo 403.
 
@@ -2086,7 +2089,7 @@ Cuando para establecer comunicaciones telefónicas, telegráficas, televisivas, 
 
 Al constituirse una servidumbre, se entienden concedidos todos los derechos necesarios para su uso; extinguida aquélla cesan también estos derechos accesorios.
 
-#### Capítulo QUINTO · DE LAS SERVIDUMBRES VOLUNTARIAS
+#### CAPÍTULO QUINTO · DE LAS SERVIDUMBRES VOLUNTARIAS
 
 ###### Artículo 416.
 
@@ -2104,7 +2107,7 @@ Si fueren varios los propietarios o poseedores de un predio, no se podrá impone
 
 Si siendo varios los propietarios o poseedores, uno solo de ellos adquiere una servidumbre sobre otro predio, a favor del común, de ella podrán aprovecharse todos los copartícipes, quedando obligados a los gravámenes naturales que traiga consigo.
 
-#### Capítulo SEXTO · DE COMO SE ADQUIEREN LAS SERVIDUMBRES VOLUNTARIAS
+#### CAPÍTULO SEXTO · DE CÓMO SE ADQUIEREN LAS SERVIDUMBRES VOLUNTARIAS
 
 ###### Artículo 420.
 
@@ -2112,7 +2115,7 @@ Las servidumbres se adquieren por cualquier causa legal, incluso la prescripció
 
 ###### Artículo 421.
 
-Las servidumbres continuas no aparentes, y las discontinuas, sean o no aparentes, podrán adquirirse por prescripción, pero deberá probarse plenamente el ejercicio continuo, pacifico, publico y cierto del derecho de servidumbre por el término de ley.
+Las servidumbres continuas no aparentes, y las discontinuas, sean o no aparentes, podrán adquirirse por prescripción, pero deberá probarse plenamente el ejercicio continuo, pacífico, público y cierto del derecho de servidumbre por el término de ley.
 
 ###### Artículo 422.
 
@@ -2126,7 +2129,7 @@ La existencia de un signo aparente de servidumbre entre dos fincas, establecido 
 
 Si el paso concedido a un inmueble enclavado entre otros de distintos dueños deja de ser necesario por haberlo reunido su dueño a otro que esté contiguo a camino público, el dueño o poseedor del predio sirviente podrá pedir que se extinga la servidumbre restituyendo la porción de la indemnización que hubiere pagado, a juicio de peritos. Lo mismo se entenderá en el caso de abrirse un nuevo camino que dé acceso al inmueble enclavado.
 
-#### Capítulo SEPTIMO · DERECHOS Y OBLIGACIONES DE LOS PROPIETARIOS DE LOS PREDIOS ENTRE LOS QUE ESTA CONSTITUIDA ALGUNA SERVIDUMBRE VOLUNTARIA
+#### CAPÍTULO SÉPTIMO · DERECHOS Y OBLIGACIONES DE LOS PROPIETARIOS DE LOS PREDIOS ENTRE LOS QUE ESTÁ CONSTITUÍDA ALGUNA SERVIDUMBRE VOLUNTARIA
 
 ###### Artículo 425.
 
@@ -2168,7 +2171,7 @@ Si el dueño o poseedor del predio dominante se opone a las obras de que trata e
 
 Cualquiera duda sobre el uso y extensión de la servidumbre se decidirá en el sentido menos gravoso para el predio sirviente, sin imposibilitar o hacer difícil el uso de la servidumbre.
 
-#### Capítulo OCTAVO · DE LA EXTINCION DE LAS SERVIDUMBRES
+#### CAPÍTULO OCTAVO · DE LA EXTINCIÓN DE LAS SERVIDUMBRES
 
 ###### Artículo 435.
 
@@ -2220,9 +2223,9 @@ Si entre los propietarios o poseedores hubiere alguno contra quien por leyes esp
 
 El modo de usar la servidumbre puede prescribir en el tiempo y de la manera que la servidumbre misma.
 
-### Título SEPTIMO · DE LA PRESCRIPCION
+### TÍTULO SÉPTIMO · DE LA PRESCRIPCIÓN
 
-#### Capítulo PRIMERO · DISPOSICIONES GENERALES
+#### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
 
 ###### Artículo 442.
 
@@ -2290,7 +2293,7 @@ El que prescriba puede completar el término necesario para su prescripción reu
 
 Las disposiciones de este título, relativas al tiempo y demás requisitos necesarios para la prescripción, sólo dejarán de observarse en los casos en que esta ley prevenga expresamente otra cosa.
 
-#### Capítulo SEGUNDO · DE LA PRESCRIPCION POSITIVA
+#### CAPÍTULO SEGUNDO · DE LA PRESCRIPCIÓN POSITIVA
 
 ###### Artículo 458.
 
@@ -2344,7 +2347,7 @@ El que hubiere poseído derechos reales sobre bienes muebles e inmuebles por el 
 
 La sentencia ejecutoria que declare procedente la acción de prescripción se inscribirá en el Registro Público y servirá de Título de propiedad al poseedor.
 
-#### Capítulo TERCERO · DE LA PRESCRIPCION NEGATIVA
+#### CAPÍTULO TERCERO · DE LA PRESCRIPCIÓN NEGATIVA
 
 ###### Artículo 465.
 
@@ -2394,7 +2397,7 @@ La responsabilidad civil proveniente de actos ilícitos que no constituyan delit
 
 Respecto de las obligaciones con pensión o renta, el tiempo de la prescripción del capital comienza a correr desde el día del vencimiento del plazo, a falta de éste se aplicará lo dispuesto en el artículo 1393 de este Código.
 
-#### Capítulo CUARTO · DE LA SUSPENSION DE LA PRESCRIPCION
+#### CAPÍTULO CUARTO · DE LA SUSPENSIÓN DE LA PRESCRIPCIÓN
 
 ###### Artículo 473.
 
@@ -2420,7 +2423,7 @@ VI. Contra los militares en servicio activo en tiempo de guerra, tanto fuera com
 
 VII. Entre las personas jurídicas colectivas y sus representantes.
 
-#### Capítulo QUINTO · DE LA INTERRUPCION DE LA PRESCRIPCION
+#### CAPÍTULO QUINTO · DE LA INTERRUPCIÓN DE LA PRESCRIPCIÓN
 
 ###### Artículo 475.
 
@@ -2466,7 +2469,7 @@ La interrupción de la prescripción a favor de alguno de los acreedores solidar
 
 El efecto de la interrupción es inutilizar para la prescripción, todo el tiempo corrido antes de ella.
 
-#### Capítulo SEXTO · DE LA MANERA DE CONTAR EL TIEMPO PARA LA PRESCRIPCION
+#### CAPÍTULO SEXTO · DE LA MANERA DE CONTAR EL TIEMPO PARA LA PRESCRIPCIÓN
 
 ###### Artículo 483.
 
@@ -2484,9 +2487,9 @@ El día en que comienza o termina la prescripción se cuenta siempre entero, aun
 
 Cuando el último día sea feriado no se tendrá por completo el término para la prescripción, sino cumplido el primero que siga, si fuere útil o hábil.
 
-## Libro CUARTO · DE LAS SUCESIONES
+## LIBRO CUARTO · DE LAS SUCESIONES
 
-### Título PRIMERO · DISPOSICIONES PRELIMINARES
+### TÍTULO PRIMERO · DISPOSICIONES PRELIMINARES
 
 ###### Artículo 486.
 
@@ -2510,7 +2513,7 @@ El heredero adquiere a titulo universal y responde de las obligaciones del autor
 
 ###### Artículo 490.
 
-El legatario adquiere a titulo particular y no reporta más obligaciones que las que expresamente le imponga el testador sin perjuicio de su responsabilidad subsidiaria con los herederos.
+El legatario adquiere a título particular y no reporta más obligaciones que las que expresamente le imponga el testador sin perjuicio de su responsabilidad subsidiaria con los herederos.
 
 ###### Artículo 491.
 
@@ -2542,7 +2545,7 @@ El heredero o legatario no puede enajenar sus posibles derechos sucesorios, sino
 
 ###### Artículo 498.
 
-El coheredero de parte de los bienes, que quiere vender a un extraño su derecho hereditario, debe notificar a sus coherederos, por medio de Notario o interpelación judicial, las bases o condiciones en que se ha concertado la venta, a fin de aquéllos dentro del término de treinta días, hagan uso del derecho del tanto; si los coherederos hacen uso de ese derecho, el vendedor esta obligado a consumar la venta a su favor, conforme a las bases concertadas.
+El coheredero de parte de los bienes, que quiere vender a un extraño su derecho hereditario, debe notificar a sus coherederos, por medio de Notario o interpelación judicial, las bases o condiciones en que se ha concertado la venta, a fin de aquéllos dentro del término de treinta días, hagan uso del derecho del tanto; si los coherederos hacen uso de ese derecho, el vendedor está obligado a consumar la venta a su favor, conforme a las bases concertadas.
 
 Por el solo lapso de los treinta días, se pierde el derecho del tanto. Si la venta se hace omitiéndose la notificación prescrita en este artículo, será nula.
 
@@ -2554,7 +2557,7 @@ Si dos o más coherederos quisieran hacer uso del derecho del tanto, se preferir
 
 El derecho concedido en el artículo 498 cesa si la enajenación se hace a un coheredero.
 
-### Título SEGUNDO · DE LA SUCESION POR TESTAMENTO DE LOS TESTAMENTOS EN GENERAL
+### TÍTULO SEGUNDO · DE LA SUCESIÓN POR TESTAMENTO - DE LOS TESTAMENTOS EN GENERAL (SIC)
 
 ###### Artículo 501.
 
@@ -2598,7 +2601,7 @@ Si un testamento se pierde por un evento ignorado por el testador o por haber si
 
 La expresión de una causa contraria a derecho, aunque fuere verdadera, se tendrá por no puesta.
 
-#### Capítulo SEGUNDO · DE LA CAPACIDAD PARA TESTAR
+#### CAPÍTULO SEGUNDO · DE LA CAPACIDAD PARA TESTAR
 
 ###### Artículo 511.
 
@@ -2632,7 +2635,7 @@ Se hará constar en acta formal el resultado del reconocimiento. Si éste fuere 
 
 Para juzgar de la capacidad del testador, se atenderá especialmente al estado mental en que se halle al hacer el testamento.
 
-#### Capítulo TERCERO · DE LA CAPACIDAD PARA HEREDAR
+#### CAPÍTULO TERCERO · DE LA CAPACIDAD PARA HEREDAR
 
 ###### Artículo 517.
 
@@ -2746,7 +2749,7 @@ Lo dispuesto en la primera parte del artículo anterior, no comprende a los que,
 
 ###### Artículo 536.
 
-Las personas llamadas por la ley para desempeñar la tutela legítima y que rehusen, sin causa justa, desempeñarla, no tienen derecho de heredar a los incapaces de quienes hubieren debido ser tutores.
+Las personas llamadas por la ley para desempeñar la tutela legítima y que rehúsen, sin causa justa, desempeñarla, no tienen derecho de heredar a los incapaces de quienes hubieren debido ser tutores.
 
 ###### Artículo 537.
 
@@ -2790,7 +2793,7 @@ Si el que entró en posesión de la herencia y la pierde después por declaraci�
 
 Lo dispuesto en este artículo también se aplicará al heredero aparente, cuando fuere privado de la herencia, así como respecto de los actos y contratos que celebre aplicándose al efecto las reglas establecidas en este Código para el enriquecimiento sin justa causa.
 
-#### Capítulo CUARTO · DE LAS CONDICIONES QUE PUEDEN PONERSE EN LOS TESTAMENTOS
+#### CAPÍTULO CUARTO · DE LAS CONDICIONES QUE PUEDEN PONERSE EN LOS TESTAMENTOS
 
 ###### Artículo 547.
 
@@ -2890,7 +2893,7 @@ Cuando el legado debe concluir en un día que es seguro que llegará, se entrega
 
 Si el legado consiste en prestación periódica, el legatario hará suyos todos los frutos derivados hasta el día señalado.
 
-#### Capítulo QUINTO · DE LOS BIENES DE QUE SE PUEDE DISPONER POR TESTAMENTO Y DE LOS TESTAMENTOS INOFICIOSOS
+#### CAPÍTULO QUINTO · DE LOS BIENES DE QUE SE PUEDE DISPONER POR TESTAMENTO Y DE LOS TESTAMENTOS INOFICIOSOS
 
 ###### Artículo 571.
 
@@ -2950,7 +2953,7 @@ La pensión alimenticia es a cargo de la masa hereditaria, excepto cuando el tes
 
 No obstante lo dispuesto en el artículo 578, el hijo póstumo tendrá derecho de percibir íntegra la porción que le correspondería como heredero legítimo si no hubiese testamento, a menos que el testador hubiese dispuesto expresamente otra cosa.
 
-#### Capítulo SEXTO · DE LA INSTITUCION DE HEREDERO
+#### CAPÍTULO SEXTO · DE LA INSTITUCIÓN DE HEREDERO
 
 ###### Artículo 581.
 
@@ -3006,7 +3009,7 @@ Si entre varios individuos del mismo nombre y circunstancias, no pudiere saberse
 
 Toda disposición en favor de persona incierta o sobre bien que no pueda ser identificado, no producirá efectos, a menos que debido a algún evento pueda transformarse en cierta la persona o identificarse el bien.
 
-#### Capítulo SEPTIMO · DE LOS LEGADOS
+#### CAPÍTULO SÉPTIMO · DE LOS LEGADOS
 
 ###### Artículo 594.
 
@@ -3042,7 +3045,7 @@ Si el legatario muere antes de aceptar un legado y deja varios herederos, el bie
 
 ###### Artículo 602.
 
-Si se dejaren dos o más legados y uno o varios fueren onerosos o gratuito, el legatarios no podrá renunciar a aquéllos y aceptar éstos. Si todos fueren onerosos o gratuitos, es libre para aceptar todos o repudiar el que quiera.
+Si se dejaren dos o más legados y uno o varios fueren onerosos o gratuito, el legatario no podrá renunciar a aquéllos y aceptar éstos. Si todos fueren onerosos o gratuitos, es libre para aceptar todos o repudiar el que quiera.
 
 ###### Artículo 603.
 
@@ -3212,7 +3215,7 @@ Si el testador ignoraba que el bien fuese propio del heredero o de un legatario,
 
 ###### Artículo 642.
 
-El legado que consiste en la devolución del bien recibido en prenda o en el título constitutivo de un (sic) hipoteca, sólo extingue el derecho de prenda o hipoteca pero no la deuda, a no ser que así se prevenga expresamente.
+El legado que consiste en la devolución del bien recibido en prenda o en el título constitutivo de un(sic) hipoteca, sólo extingue el derecho de prenda o hipoteca pero no la deuda, a no ser que así se prevenga expresamente.
 
 ###### Artículo 643.
 
@@ -3228,7 +3231,7 @@ Cualquiera otra carga, perpetua o temporal, a que se halle afecto el bien legado
 
 ###### Artículo 645.
 
-El legado de un (sic) deuda hecho al mismo deudor, extingue la obligación y el que debe cumplir el legado está obligado, no solamente a otorgar al deudor la constancia del pago, sino también a cancelar las prendas, las hipotecas y las fianzas, y a liberar al legatario de toda responsabilidad. Lo anterior se entiende sin perjuicio de la acción que tienen los acreedores que resultaron perjudicados, para pedir la revocación del legado, en caso de que por él quede insolvente la sucesión.
+El legado de un(sic) deuda hecho al mismo deudor, extingue la obligación y el que debe cumplir el legado está obligado, no solamente a otorgar al deudor la constancia del pago, sino también a cancelar las prendas, las hipotecas y las fianzas, y a liberar al legatario de toda responsabilidad. Lo anterior se entiende sin perjuicio de la acción que tienen los acreedores que resultaron perjudicados, para pedir la revocación del legado, en caso de que por él quede insolvente la sucesión.
 
 ###### Artículo 646.
 
@@ -3334,7 +3337,7 @@ Sólo durarán veinte años los legados de que trata el artículo anterior, si f
 
 Si el bien legado estuviere sujeto a usufructo, uso o habitación, el legatario deberá soportarlos hasta que legalmente se extingan, sin que el heredero tenga obligación de ninguna clase.
 
-#### Capítulo OCTAVO · DE LAS SUSTITUCIONES
+#### CAPÍTULO OCTAVO · DE LAS SUSTITUCIONES
 
 ###### Artículo 672.
 
@@ -3390,7 +3393,7 @@ Si la obligación fuere perpetua, el heredero o legatario podrán enajenar los i
 
 La enajenación e inversión de su producto, se hará interviniendo la autoridad correspondiente y con audiencia de los interesados y del Ministerio Público.
 
-#### Capítulo NOVENO · DE LA INEXISTENCIA, NULIDAD, REVOCACION Y CADUCIDAD DE LOS TESTAMENTOS
+#### CAPÍTULO NOVENO · DE LA INEXISTENCIA, NULIDAD, REVOCACIÓN Y CADUCIDAD DE LOS TESTAMENTOS
 
 ###### Artículo 684.
 
@@ -3458,9 +3461,9 @@ III. Si el heredero o legatario renuncia a su derecho.
 
 La disposición testamentaria que contenga condición de suceso pasado o presente desconocidos, no caduca aunque la noticia del hecho se adquiera después de la muerte del heredero o legatario, cuyos derechos se transmiten a sus respectivos herederos.
 
-### Título TERCERO · DE LA FORMA DE LOS TESTAMENTOS
+### TÍTULO TERCERO · DE LA FORMA DE LOS TESTAMENTOS
 
-#### Capítulo PRIMERO · DISPOSICIONES GENERALES
+#### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
 
 ###### Artículo 699.
 
@@ -3530,7 +3533,7 @@ Lo dispuesto en el artículo que precede, se observará también por cualquiera 
 
 Si los interesados están ausentes o son desconocidos, la noticia se dará al Juez de Primera Instancia del Distrito Judicial donde el depositario tenga su domicilio.
 
-#### Capítulo SEGUNDO · DEL TESTAMENTO PUBLICO ABIERTO
+#### CAPÍTULO SEGUNDO · DEL TESTAMENTO PÚBLICO ABIERTO
 
 ###### Artículo 711.
 
@@ -3578,7 +3581,7 @@ Al final del testamento, el Notario dará fe de haber cumplido con todas las sol
 
 Faltando alguna de las solemnidades o declaraciones a que se refiere el artículo anterior el testamento no producirá efectos; y el Notario será responsable de los daños y perjuicios que sobrevengan por su malicia, negligencia o ignorancia inexcusable e incurrirá, además, en la pérdida de su cargo.
 
-#### Capítulo TERCERO · TESTAMENTO PUBLICO CERRADO
+#### CAPÍTULO TERCERO · TESTAMENTO PÚBLICO CERRADO
 
 ###### Artículo 721.
 
@@ -3696,7 +3699,7 @@ El testamento público cerrado quedará sin efecto siempre que se encuentre roto
 
 Toda persona que tuviere en su poder un testamento público cerrado y no lo presente, como está prevenido en los artículos 708 y 709, o lo substraiga dolosamente del lugar donde lo tenían, el testador o la persona que lo conservaba en depósito, incurrirá en la pena, si fuere heredera legítima o testamentaria, de la pérdida del derecho que pudiera tener, sin perjuicio de la que le corresponda conforme al Código Penal. Igual sanción se aplicará a quien lo oculte, rompa, altere o inutilice de cualquier otro modo.
 
-#### Capítulo CUARTO · DEL TESTAMENTO OLOGRAFO
+#### CAPÍTULO CUARTO · DEL TESTAMENTO OLOGRAFO
 
 ###### Artículo 750.
 
@@ -3764,7 +3767,7 @@ El testamento ológrafo quedará sin efecto cuando el ejemplar depositado e insc
 
 El Oficial del Registro Público de la Propiedad no proporcionará informes acerca del testamento ológrafo depositado en su oficina, sino al mismo testador o a jueces competentes que oficialmente se lo pidan, so pena de ser destituido de su cargo.
 
-#### Capítulo QUINTO · DEL TESTAMENTO PRIVADO
+#### CAPÍTULO QUINTO · DEL TESTAMENTO PRIVADO
 
 ###### Artículo 765.
 
@@ -3838,15 +3841,15 @@ Lo dispuesto en el artículo anterior se observará también en el caso de ausen
 
 Sabiéndose el lugar donde se hallan los testigos, serán examinados por exhorto.
 
-#### Capítulo SEXTO · DE LOS TESTAMENTOS MILITAR, MARITIMO, AEREO Y HECHO EN PAIS EXTRANJERO
+#### CAPÍTULO SEXTO · DE LOS TESTAMENTOS MILITAR, MARÍTIMO, AÉREO Y HECHO EN PAÍS EXTRANJERO
 
 ###### Artículo 778.
 
 En el Estado de Zacatecas producen efectos jurídicos los Testamentos Militar, Marítimo, Aéreo y el hecho en país extranjero, si se ajustan a las disposiciones de este Código, del Código Civil de aplicación federal y a las disposiciones federales relativas.
 
-### Título CUARTO · DE LA SUCESION LEGITIMA
+### TÍTULO CUARTO · DE LA SUCESIÓN LEGÍTIMA
 
-#### Capítulo PRIMERO · DISPOSICIONES GENERALES
+#### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
 
 ###### Artículo 779.
 
@@ -3864,7 +3867,7 @@ V. Cuando el testamento no contiene institución de heredero o legatario.
 
 ###### Artículo 780.
 
-Cuando siendo válido el testamento no deba sustituir la institución de heredero o legatario, subsistirán sin embargo, las demás disposiciones hechas en él; y la sucesión legítima sólo comprenderá los bienes que debían corresponder al heredero o legatario instituido.
+Cuando siendo válido el testamento no deba sustituir la institución de heredero o legatario, subsistirán, sin embargo, las demás disposiciones hechas en él; y la sucesión legítima sólo comprenderá los bienes que debían corresponder al heredero o legatario instituido.
 
 ###### Artículo 781.
 
@@ -3874,9 +3877,11 @@ Si el testador dispone legalmente sólo de una parte de sus bienes, el resto de 
 
 Tienen derecho a heredar por sucesión legítima:
 
-*REFORMADA, P.O. 8 DE JULIO DE 2023*
-
 I. Los descendientes, cónyuges o concubinarios, adoptados y adoptantes, ascendientes y parientes colaterales dentro del cuarto grado;
+
+*Fracción reformada 29-03-2017*
+
+*Fracción reformada POG 08-07-2023*
 
 II. A falta de los anteriores, la Universidad Autónoma de Zacatecas, "Francisco García Salinas";
 
@@ -3894,7 +3899,7 @@ Los parientes más próximos excluyen a los más remotos, salvo lo dispuesto en 
 
 Los parientes que se hallaren en el mismo grado, heredarán por partes iguales.
 
-#### Capítulo SEGUNDO · DE LA SUCESION DE LOS DESCENDIENTES
+#### CAPÍTULO SEGUNDO · DE LA SUCESIÓN DE LOS DESCENDIENTES
 
 ###### Artículo 786.
 
@@ -3918,13 +3923,17 @@ Concurriendo hijos con ascendientes, éstos sólo tendrán derecho a alimentos, 
 
 ###### Artículo 791.
 
-(DEROGADO, P.O. 18 DE JULIO DE 2026)
+Se deroga.
+
+*Reformado POG 29-03-2017*
+
+*Artículo derogado POG 18-07-2026*
 
 ###### Artículo 792.
 
 Concurriendo padres adoptantes y descendientes del adoptado, los primeros sólo tendrán derecho a alimentos, siendo aplicable lo dispuesto en el artículo 790 de este ordenamiento.
 
-#### Capítulo TERCERO · DE LA SUCESION DE LOS ASCENDIENTES
+#### CAPÍTULO TERCERO · DE LA SUCESIÓN DE LOS ASCENDIENTES
 
 ###### Artículo 793.
 
@@ -3948,11 +3957,19 @@ Los miembros de cada línea y en el mismo grado, en el caso del artículo anteri
 
 ###### Artículo 798.
 
-(DEROGADO, P.O. 18 DE JULIO DE 2026)
+Se deroga.
+
+*Reformado POG 29-03-2017*
+
+*Artículo derogado POG 18-07-2026*
 
 ###### Artículo 799.
 
-(DEROGADO, P.O. 18 DE JULIO DE 2026)
+Se deroga.
+
+*Reformado POG 29-03-2017*
+
+*Artículo Derogado POG 18-07-2026*
 
 ###### Artículo 800.
 
@@ -3962,7 +3979,7 @@ Los ascendientes naturales tienen derecho de heredar a sus descendientes reconoc
 
 Si el reconocimiento se hace después de que el descendiente haya adquirido bienes cuya cuantía, teniendo en cuenta las circunstancias personales del que reconoce, haga suponer, fundadamente, que motivó el reconocimiento, ni el que reconoce, ni sus descendientes, tienen derecho a la herencia del reconocido. El que reconoce tiene derecho a alimentos, en el caso de que el reconocimiento lo haya hecho cuando el reconocido tenía derecho a percibir alimentos.
 
-#### Capítulo CUARTO · DE LA SUCESION DEL CONYUGE
+#### CAPÍTULO CUARTO · DE LA SUCESIÓN DEL CÓNYUGE
 
 ###### Artículo 802.
 
@@ -3980,7 +3997,7 @@ Si el cónyuge que sobrevive concurre con uno o más hermanos del autor de la su
 
 A falta de descendientes, ascendientes y hermanos, el cónyuge sucederá en todos los bienes.
 
-#### Capítulo QUINTO · DE LA SUCESION DE LOS COLATERALES
+#### CAPÍTULO QUINTO · DE LA SUCESIÓN DE LOS COLATERALES
 
 ###### Artículo 806.
 
@@ -3998,17 +4015,17 @@ A falta de hermanos sucederán sus descendientes dividiéndose la herencia por e
 
 A falta de los llamados en los artículos anteriores sucederán los parientes más próximos dentro del cuarto grado y heredarán por partes iguales.
 
-#### Capítulo SEXTO · DE LA SUCESION DE LOS CONCUBINOS
+#### CAPÍTULO SEXTO · DE LA SUCESIÓN DE LOS CONCUBINOS
 
 ###### Artículo 810.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 24 DE FEBRERO DE 2018*
-
 La persona con quien el autor de la herencia vivió como si fuera su cónyuge dentro de los dos años que precedieron inmediatamente a su muerte o con la que tuvo hijos, siempre que ambos hayan permanecido libres de matrimonio durante el concubinato, tiene derecho a heredar conforme a las reglas establecidas en el Capítulo IV de este Título.
+
+*Párrafo reformado POG 24-02-2018*
 
 Si al morir el autor de la herencia hacía vida marital con varias personas en las condiciones mencionadas en el artículo precedente, ninguna de ellas heredará.
 
-#### Capítulo SEPTIMO · DE LA SUCESION DE LA UNIVERSIDAD AUTONOMA DE ZACATECAS Y DEL ESTADO
+#### CAPÍTULO SÉPTIMO · DE LA SUCESIÓN DE LA UNIVERSIDAD AUTÓNOMA DE ZACATECAS Y DEL ESTADO
 
 ###### Artículo 811.
 
@@ -4018,9 +4035,9 @@ A falta de todos los herederos citados en la fracción I del artículo 782, here
 
 Cuando sea heredera la Universidad Autónoma de Zacatecas o el Estado mismo y en la masa de los bienes sucesorios existan bienes raíces que una y otra no puedan adquirir conforme al artículo 27 de la Constitución, se venderán los bienes en pública subasta, antes de hacerse la adjudicación, aplicándose el precio que se obtuviere.
 
-### Título QUINTO · DISPOSICIONES COMUNES A LAS SUCESIONES TESTAMENTARIA Y LEGITIMA
+### TÍTULO QUINTO · DISPOSICIONES COMUNES A LAS SUCESIONES TESTAMENTARIA Y LEGÍTIMA
 
-#### Capítulo PRIMERO · DE LAS PRECAUCIONES QUE DEBEN ADOPTARSE CUANDO LA VIUDA O CONCUBINA QUEDA ENCINTA
+#### CAPÍTULO PRIMERO · DE LAS PRECAUCIONES QUE DEBEN ADOPTARSE CUANDO LA VIUDA O CONCUBINA QUEDA ENCINTA
 
 ###### Artículo 813.
 
@@ -4068,7 +4085,7 @@ Para cualesquiera de las diligencias que se practiquen conforme a lo dispuesto e
 
 La división de la herencia se suspenderá hasta que se verifique el parto o hasta que transcurra el término máximo de la preñez; mas los acreedores podrán ser pagados por mandato judicial.
 
-#### Capítulo SEGUNDO · DE LA APERTURA Y TRANSMISION DE LAS HERENCIAS Y LEGADOS
+#### CAPÍTULO SEGUNDO · DE LA APERTURA Y TRANSMISIÓN DE LAS HERENCIAS Y LEGADOS
 
 ###### Artículo 824.
 
@@ -4086,7 +4103,7 @@ Habiendo albacea nombrado, él deberá promover la reclamación a que se refiere
 
 El derecho de reclamar la herencia o legado prescribe en diez años y es transmisible a los herederos.
 
-#### Capítulo TERCERO · DE LA ACEPTACION Y REPUDIACION DE LA HERENCIA Y LEGADOS
+#### CAPÍTULO TERCERO · DE LA ACEPTACIÓN Y REPUDIACIÓN DE LA HERENCIA Y LEGADOS
 
 ###### Artículo 828.
 
@@ -4194,7 +4211,7 @@ El que a instancias de un legatario o acreedor hereditario, haya sido declarado 
 
 La aceptación en ningún caso produce confusión de los bienes del autor de la herencia y de los herederos o legatarios, porque toda herencia o legado se entiende aceptada a beneficio de inventario, aunque no se exprese.
 
-#### Capítulo CUARTO · DE LOS ALBACEAS
+#### CAPÍTULO CUARTO · DE LOS ALBACEAS
 
 ###### Artículo 854.
 
@@ -4350,7 +4367,7 @@ VI. Elaborar el proyecto de partición y solicitar la adjudicación de los biene
 
 VII. La defensa en juicio y fuera de él, así de la herencia como de la validez del testamento;
 
-VIII. .- La de representar a la sucesión en todos los juicios que hubieren de promoverse en su nombre o que se promovieren contra ella;
+VIII. La de representar a la sucesión en todos los juicios que hubieren de promoverse en su nombre o que se promovieren contra ella;
 
 IX. Las demás que le imponga la ley
 
@@ -4584,7 +4601,7 @@ La remoción no tendrá lugar sino por sentencia firme pronunciada en el inciden
 
 El albacea que una vez haya ejercido el cargo y no haya concluido la sucesión durante el término, a que se refiere la fracción V del artículo 924, no podrá ser designado nuevamente para el mismo efecto sino por unanimidad de votos.
 
-#### Capítulo QUINTO · DEL INVENTARIO, AVALUO Y DE LA LIQUIDACION DE LA HERENCIA
+#### CAPÍTULO QUINTO · DEL INVENTARIO, AVALÚO Y DE LA LIQUIDACIÓN DE LA HERENCIA
 
 ###### Artículo 931.
 
@@ -4642,7 +4659,7 @@ El albacea, concluido el inventario y avalúo, no podrá pagar los legados sin h
 
 Los acreedores que se presenten después de pagados los legados, solamente tendrán acción contra los legatarios, cuando en la herencia no hubiere bienes bastantes para cubrir sus créditos.
 
-#### Capítulo SEXTO · DE LA PARTICION
+#### CAPÍTULO SEXTO · DE LA PARTICIÓN
 
 ###### Artículo 945.
 
@@ -4665,6 +4682,10 @@ Si el autor de la herencia dispone en su testamento que a algún heredero o lega
 Si el autor de la herencia hiciere la partición de los bienes en su testamento, a ella deberá estarse, salvo derecho de tercero.
 
 ###### Artículo 950.
+
+Si el autor de la sucesión no hubiese dispuesto cómo deben repartirse sus bienes y éstos forman una unidad agrícola, industrial, comercial o de cualquier otra especie, habiendo entre los herederos agricultores, industriales, comerciantes, o de la especie a que se refieren los bienes, a ellos se aplicarán, siempre que puedan entregar en dinero a los otros coherederos, la parte que les corresponda. El precio de los bienes, se fijará por peritos.
+
+Lo dispuesto en este artículo, no impide que los herederos celebren los convenios que estimen pertinentes.
 
 Si el autor de la sucesión no hubiese dispuesto cómo deben repartirse sus bienes y éstos forman una unidad agrícola, industrial, comercial o de cualquier otra especie, habiendo entre los herederos agricultores, industriales, comerciantes, o de la especie a que se refieren los bienes, a ellos se aplicarán, siempre que puedan entregar en dinero a los otros coherederos, la parte que les corresponda. El precio de los bienes, se fijará por peritos.
 
@@ -4700,7 +4721,7 @@ La partición constará siempre en instrumento público.
 
 Los gastos de la partición, se rebajarán del fondo común; los que se hagan por el interés particular de alguno de los herederos o legatarios, se imputarán a su haber.
 
-#### Capítulo SEPTIMO · DE LOS EFECTOS DE LA PARTICION
+#### CAPÍTULO SÉPTIMO · DE LOS EFECTOS DE LA PARTICIÓN
 
 ###### Artículo 958.
 
@@ -4744,7 +4765,7 @@ Por los créditos incobrables, no hay responsabilidad.
 
 El heredero cuyos bienes hereditarios fueren embargados, o contra quien se pronunciare sentencia en juicio por causa de ellos, tiene derecho de exigir a sus coherederos que caucionen la responsabilidad que pueda resultarles, y en caso contrario, que se les prohíba enajenar los bienes que recibieron.
 
-#### Capítulo OCTAVO · DE LA RESCISION Y NULIDAD DE LAS PARTICIONES
+#### CAPÍTULO OCTAVO · DE LA RESCISIÓN Y NULIDAD DE LAS PARTICIONES
 
 ###### Artículo 967.
 
@@ -4762,7 +4783,11 @@ La partición hecha con un heredero falso, es nula en cuanto tenga relación con
 
 Si hecha la partición, aparecieren algunos bienes omitidos en ella, se hará una división suplementaria, en la cual se observarán las disposiciones contenidas en este Título.
 
-## Libro QUINTO · DE LAS OBLIGACIONES PRIMERA PARTE DE LAS OBLIGACIONES EN GENERAL DISPOSICIONES GENERALES
+## LIBRO QUINTO · DE LAS OBLIGACIONES
+
+## PRIMERA PARTE · DE LAS OBLIGACIONES EN GENERAL
+
+DISPOSICIONES GENERALES
 
 ###### Artículo 971.
 
@@ -4788,9 +4813,9 @@ Son características jurídicas de las obligaciones reales, los siguientes princ
 
 La obligación real es la que afecta a un sujeto en su calidad de propietario o poseedor de un bien en tanto tenga tal carácter y se constituya en favor de aquél que tenga el derecho real sobre el mismo bien, a efecto de que pueda ejercer su facultad en toda la extensión y grado que la ley establezca. Esta obligación pasa al nuevo adquiriente o poseedor del bien, siguiendo a éste y obrando en consecuencia, en contra de aquél que lo tenga a Título de poseedor originario.
 
-### Título PRIMERO · FUENTE DE LAS OBLIGACIONES
+### TÍTULO PRIMERO · FUENTE DE LAS OBLIGACIONES
 
-#### Capítulo PRIMERO · DE LOS HECHOS JURIDICOS
+#### CAPÍTULO PRIMERO · DE LOS HECHOS JURÍDICOS
 
 ###### Artículo 974.
 
@@ -4844,7 +4869,7 @@ Salvo disposición expresa en contrario, cuando por hechos involuntarios o contr
 
 Se entiende que el hecho jurídico se ejecuta en contra de la voluntad del sujeto, cuando éste lo lleva a cabo por coacción irresistible, al hallarse privado de la libertad, o cuando se vea compelido por caso fortuito o de fuerza mayor.
 
-#### Capítulo SEGUNDO · DE LOS ACTOS JURIDICOS
+#### CAPÍTULO SEGUNDO · DE LOS ACTOS JURÍDICOS
 
 ###### Artículo 986.
 
@@ -4978,7 +5003,7 @@ El objeto, el fin, el motivo y la condición del acto jurídico, no deben ser co
 
 Es ilícito en general el acto jurídico que se ejecuta en contra de las leyes de orden público o de las buenas costumbres, violando normas prohibitivas.
 
-#### Capítulo TERCERO · DE LA INEXISTENCIA Y NULIDAD DE LOS ACTOS JURIDICOS
+#### CAPÍTULO TERCERO · DE LA INEXISTENCIA Y NULIDAD DE LOS ACTOS JURÍDICOS
 
 ###### Artículo 1015.
 
@@ -5078,7 +5103,7 @@ El cumplimiento voluntario por medio del pago, novación, o por cualquier otro m
 
 ###### Artículo 1035.
 
-La confirmación se retrotrae el día en que se verificó el acto nulo, pero ese efecto retroactivo no perjudicará a los derechos de tercero.
+La confirmación se retrotrae al día en que se verificó el acto nulo, pero ese efecto retroactivo no perjudicará a los derechos de tercero.
 
 ###### Artículo 1036.
 
@@ -5126,7 +5151,7 @@ V. La restitución es inoperante respecto de situaciones jurídicas consolidadas
 
 Los efectos restitutorios consignados en el artículo anterior, se aplicarán tanto en los casos de nulidad absoluta como de nulidad relativa, salvo que para la primera la ley prevenga expresamente que el acto no producirá efecto legal alguno.
 
-#### Capítulo CUARTO · DE LAS MODALIDADES DE LOS ACTOS JURIDICOS
+#### CAPÍTULO CUARTO · DE LAS MODALIDADES DE LOS ACTOS JURÍDICOS
 
 ###### Artículo 1045.
 
@@ -5188,7 +5213,7 @@ El término o plazo se reputa suspensivo cuando de su realización depende el cu
 
 El término es extintivo cuando, una vez cumplido, resuelve el acto jurídico, sin operar retroactivamente; quedando subsistentes, en consecuencia, los actos jurídicos realizados.
 
-#### Capítulo QUINTO · DE LA INTERPRETACION DE LOS ACTOS JURIDICOS
+#### CAPÍTULO QUINTO · DE LA INTERPRETACIÓN DE LOS ACTOS JURÍDICOS
 
 ###### Artículo 1060.
 
@@ -5218,11 +5243,13 @@ El uso o la costumbre del país y del Estado se tendrán en cuenta para interpre
 
 Cuando absolutamente fuere imposible resolver las dudas por las reglas establecidas en los artículos precedentes, si aquéllas recaen sobre circunstancias accidentales del acto jurídico, y éste fuere gratuito, se resolverán en favor de la menor transmisión de derechos e intereses, salvo lo dispuesto para los testamentos; si el acto fuere oneroso se resolverá la duda en favor de la mayor reciprocidad de intereses.
 
-Si las dudas de cuya resolución se trata en este artículo recayesen sobre el objeto principal del acto jurídico, de suerte que no pueda venirse en conocimiento de cual fue la intención o la voluntad del autor o autores del acto, éste será nulo.
+Si las dudas de cuya resolución se trata en este artículo recayesen sobre el objeto principal del acto jurídico, de suerte que no pueda venirse en conocimiento de cuál fue la intención o la voluntad del autor o autores del acto, éste será nulo.
 
-### Título PRIMERO · (SIC)
+### TÍTULO PRIMERO · (SIC)
 
-#### Capítulo PRIMERO · DISPOSICIONES GENERALES
+FUENTES DE LAS OBLIGACIONES
+
+#### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
 
 ###### Artículo 1067.
 
@@ -5464,11 +5491,11 @@ II. Porque se realice una condición resolutoria;
 
 III. Porque el bien perezca o se pierda por caso fortuito o fuerza mayor, salvo que la ley disponga otra cosa;
 
-IV. Por que el bien padezca de vicios o defectos ocultos, sin perjuicio de que la ley confiera otra acción además de la rescisoria al perjudicado;
+IV. Porque el bien padezca de vicios o defectos ocultos, sin perjuicio de que la ley confiera otra acción además de la rescisoria al perjudicado;
 
-IV. Cuando el contrato sea a título gratuito y origine o agrave la insolvencia del contratante que transmita bienes o valores o renuncie derechos, en perjuicio de sus acreedores;
+V. Cuando el contrato sea a título gratuito y origine o agrave la insolvencia del contratante que transmita bienes o valores o renuncie derechos, en perjuicio de sus acreedores;
 
-V. En los demás casos expresamente previstos por la ley.
+VI. En los demás casos expresamente previstos por la ley.
 
 ###### Artículo 1114.
 
@@ -5564,7 +5591,7 @@ Los contratos que no estén especialmente reglamentados en este Código se regir
 
 Los elementos o características esenciales de un contrato, no pueden ser modificados por voluntad de las partes.
 
-#### Capítulo SEGUNDO · DE LA DECLARACION UNILATERAL DE LA VOLUNTAD
+#### CAPÍTULO SEGUNDO · DE LA DECLARACIÓN UNILATERAL DE LA VOLUNTAD
 
 ###### Artículo 1136.
 
@@ -5630,7 +5657,7 @@ El derecho de tercero nace en el momento de perfeccionarse el contrato, salvo la
 
 ###### Artículo 1149.
 
-La estipulación puede ser revocada mientras que el tercero no haya manifestado su voluntad de querer aprovecharla. En tal caso, o cuando el tercero rehuse la prestación estipulada a su favor, el derecho se considera como no nacido.
+La estipulación puede ser revocada mientras que el tercero no haya manifestado su voluntad de querer aprovecharla. En tal caso, o cuando el tercero rehúse la prestación estipulada a su favor, el derecho se considera como no nacido.
 
 ###### Artículo 1150.
 
@@ -5672,7 +5699,7 @@ El suscriptor del título al portador no puede oponer más excepciones que las q
 
 La persona que ha sido desposeída injustamente de títulos al portador, sólo con orden judicial puede impedir que se paguen al detentador que los presente al cobro.
 
-#### Capítulo TERCERO · DEL ENRIQUECIMIENTO ILEGITIMO O SIN CAUSA
+#### CAPÍTULO TERCERO · DEL ENRIQUECIMIENTO ILEGÍTIMO O SIN CAUSA
 
 ###### Artículo 1160.
 
@@ -5770,7 +5797,7 @@ El que ha pagado para cumplir una deuda prescrita o para cumplir un deber moral,
 
 Lo que se hubiere entregado para la realización de un fin que sea ilícito o contrario a las buenas costumbres, no quedará en poder del que lo recibió. El cincuenta por ciento se destinará a la beneficencia pública, y el otro cincuenta por ciento tiene derecho de recuperarlo el que lo entregó.
 
-#### Capítulo CUARTO · DE LA GESTION DE NEGOCIOS
+#### CAPÍTULO CUARTO · DE LA GESTIÓN DE NEGOCIOS
 
 ###### Artículo 1179.
 
@@ -5834,7 +5861,7 @@ Cuando sin consentimiento del obligado a prestar alimentos los diese un extraño
 
 Los gastos funerarios proporcionados a la condición de la persona y a los usos de la localidad, deberán ser satisfechos al que los haga aunque el difunto no hubiere dejado bienes, por aquellos que hubieren tenido la obligación de alimentarlo en vida.
 
-#### Capítulo QUINTO · DE LAS OBLIGACIONES QUE NACEN DE LOS ACTOS ILICITOS
+#### CAPÍTULO QUINTO · DE LAS OBLIGACIONES QUE NACEN DE LOS ACTOS ILÍCITOS
 
 ###### Artículo 1194.
 
@@ -5886,8 +5913,6 @@ Independientemente de los daños y perjuicios, el Juez puede acordar, en favor d
 
 ###### Artículo 1201 Bis.
 
-*ADICIONADO, P.O. 6 DE FEBRERO DE 2021*
-
 La violación de cualquiera de los derechos de personalidad produce el daño moral, que es independiente del daño material. El responsable del mismo tendrá la obligación de repararlo mediante una indemnización pecuniaria.
 
 Por daño moral se entiende la afectación que una persona sufre en sus sentimientos, afectos, creencias, decoro, honor, reputación, vida privada, configuración y aspecto físico o sexual, o bien, en la consideración que de sí misma tienen los demás. Se presumirá que hubo daño moral cuando se vulnere o menoscabe ilegítimamente la libertad o la integridad física o psíquica de las personas.
@@ -5918,9 +5943,9 @@ IX. Imprescriptibles, porque no se pierden por el transcurso del tiempo; y
 
 X. Irrenunciables, porque la voluntad de su titular no basta para privar su eficacia.
 
-###### Artículo 1201 Ter.
+*Artículo adicionado POG 06-02-2021*
 
-*ADICIONADO, P.O. 6 DE FEBRERO DE 2021*
+###### Artículo 1201 Ter.
 
 No se considerará daño moral el causado por el ejercicio de los derechos de opinión, crítica, expresión e información, cuando se realice en los términos y con las limitaciones que establece la Constitución Política de los Estados Unidos Mexicanos.
 
@@ -5928,15 +5953,15 @@ La reproducción fiel de información no da lugar al daño moral, puesto que no 
 
 En ningún caso se considerarán ofensas al honor las opiniones desfavorables de la crítica literaria, artística, histórica, científica o profesional, ni las que versen sobre acontecimientos privados divulgados públicamente por el propio afectado.
 
-###### Artículo 1201 Quáter.
+*Artículo adicionado POG 06-02-2021*
 
-*ADICIONADO, P.O. 6 DE FEBRERO DE 2021*
+###### Artículo 1201 Quáter.
 
 Cuando un acto, hecho u omisión ilícitos produzcan un daño moral, el responsable del mismo tendrá la obligación de repararlo mediante una indemnización en dinero, con independencia de que se haya causado daño material, tanto en responsabilidad contractual como extracontractual.
 
-###### Artículo 1201 Quinquies.
+*Artículo adicionado POG 06-02-2021*
 
-*ADICIONADO, P.O. 6 DE FEBRERO DE 2021*
+###### Artículo 1201 Quinquies.
 
 El monto de la indemnización será determinado por el juez tomando en cuenta las siguientes circunstancias:
 
@@ -5956,15 +5981,15 @@ VII. En su caso, la pertenencia a un grupo vulnerable.
 
 La indemnización deberá ser apropiada y proporcional a la gravedad del hecho que causó el daño, ponderada bajo criterios de razonabilidad.
 
-###### Artículo 1201 Sexies.
+*Artículo adicionado POG 06-02-2021*
 
-*ADICIONADO, P.O. 6 DE FEBRERO DE 2021*
+###### Artículo 1201 Sexies.
 
 Cuando el daño moral haya afectado a la víctima en su decoro, honor, prestigio personal o profesional, reputación o consideración, el juez independientemente de lo dispuesto en el artículo anterior ordenará, y en ejecución de sentencia a petición expresa del afectado y con cargo al responsable, la publicación de un extracto de la sentencia, de la que se desprenda con toda claridad las circunstancias y el alcance de la misma, a través de los medios informativos que considere convenientes; pero en los casos en que el daño se produzca por medio de un acto que haya sido difundido por los medios informativos o de difusión masiva, el juez ordenará que los mismos den publicidad al extracto de la sentencia con la misma importancia, relevancia y consideración que hubiere tenido la difusión original.
 
-###### Artículo 1201 Septies.
+*Artículo adicionado POG 06-02-2021*
 
-*ADICIONADO, P.O. 6 DE FEBRERO DE 2021*
+###### Artículo 1201 Septies.
 
 Se presumirá que existe daño moral y se considerarán como hechos ilícitos, quedando sujetas a la reparación establecida en el artículo anterior, cuando se presenten las siguientes conductas:
 
@@ -5982,25 +6007,27 @@ VI. Cuando una persona sea víctima del abuso de un derecho, o
 
 VII. A quien por cualquier red social impute a otra persona física o moral de un hecho cierto o falso, determinado o indeterminado, lesionándole o a través de una acción o una expresión, que afecte el honor, la dignidad, reputación o atentando contra su propia estima.
 
-###### Artículo 1201 Octies.
+*Artículo adicionado POG 06-02-2021*
 
-*ADICIONADO, P.O. 6 DE FEBRERO DE 2021*
+###### Artículo 1201 Octies.
 
 En el caso del contenido publicado en redes sociales, si no fuese posible la localización de responsable del daño moral, la autoridad competente ordenará a la empresa encargada de dicha red social retirar inmediatamente el contenido causante del daño.
 
 En el caso de que la empresa responsable de la red social no retire de su plataforma digital el contenido causante del daño moral una vez que le haya sido ordenado, será responsable directa y la víctima del daño tendrá derecho de proceder en su contra ante la autoridad competente.
 
-###### Artículo 1201 Nonies.
+*Artículo adicionado POG 06-02-2021*
 
-*ADICIONADO, P.O. 6 DE FEBRERO DE 2021*
+###### Artículo 1201 Nonies.
 
 En todo caso, quien demande la reparación del daño moral por responsabilidad contractual o extracontractual deberá acreditar plenamente la ilicitud de la conducta del demandado y el daño que directamente le hubiera causado tal conducta.
 
+*Artículo adicionado POG 06-02-2021*
+
 ###### Artículo 1201 Decies.
 
-*ADICIONADO, P.O. 6 DE FEBRERO DE 2021*
-
 La acción de reparación no es transmisible a terceros por acto entre vivos y sólo pasa a los herederos de la víctima cuando ésta haya intentado la acción en vida.
+
+*Artículo adicionado POG 06-02-2021*
 
 ###### Artículo 1202.
 
@@ -6096,7 +6123,7 @@ Los jefes de familia que habiten una casa o parte de ella son responsables de lo
 
 La acción para exigir la reparación de los daños causados en los términos del presente Capítulo, prescribe en dos años contados a partir del día en que se haya causado el daño.
 
-#### Capítulo SEXTO · DEL RIESGO PROFESIONAL
+#### CAPÍTULO SEXTO · DEL RIESGO PROFESIONAL
 
 ###### Artículo 1220.
 
@@ -6112,9 +6139,9 @@ Incumbe por lo tanto, a los patrones, el pago de la responsabilidad que nace de 
 
 El patrón no responderá de los accidentes del trabajo, ni de las enfermedades profesionales, cuando el trabajador dolosamente los haya producido o las haya contraído.
 
-### Título SEGUNDO · MODALIDADES DE LAS OBLIGACIONES
+### TÍTULO SEGUNDO · MODALIDADES DE LAS OBLIGACIONES
 
-#### Capítulo PRIMERO · DE LAS OBLIGACIONES CONDICIONALES
+#### CAPÍTULO PRIMERO · DE LAS OBLIGACIONES CONDICIONALES
 
 ###### Artículo 1223.
 
@@ -6220,7 +6247,7 @@ Respecto de bienes muebles no tendrá lugar la rescisión, salvo lo previsto par
 
 Si la rescisión del contrato dependiere de un tercero y éste fuere dolosamente inducido a rescindirlo, se tendrá por no rescindido.
 
-#### Capítulo SEGUNDO · DE LAS OBLIGACIONES A PLAZO
+#### CAPÍTULO SEGUNDO · DE LAS OBLIGACIONES A PLAZO
 
 ###### Artículo 1243.
 
@@ -6270,7 +6297,7 @@ Al deudor concursado, al que se hallare en notoria insolvencia o en peligro de q
 
 Salvo el caso del concursado, el deudor podrá gozar de plazo si asegura el cumplimiento de la obligación con garantía real suficiente.
 
-#### Capítulo TERCERO · DE LAS OBLIGACIONES FACULTATIVAS, CONJUNTATIVAS Y ALTERNATIVAS
+#### CAPÍTULO TERCERO · DE LAS OBLIGACIONES FACULTATIVAS, CONJUNTATIVAS Y ALTERNATIVAS
 
 ###### Artículo 1253.
 
@@ -6346,7 +6373,7 @@ Si los dos bienes se perdieren por culpa del acreedor, y es de éste la elecció
 
 ###### Artículo 1270.
 
-En el caso del artículo anterior si la elección es del deudor, esté designará el bien cuyo precio debe pagar, y este precio se probará conforme a derecho en caso de desacuerdo.
+En el caso del artículo anterior si la elección es del deudor, éste designará el bien cuyo precio debe pagar, y este precio se probará conforme a derecho en caso de desacuerdo.
 
 ###### Artículo 1271.
 
@@ -6376,7 +6403,7 @@ Si el bien se pierde o el hecho deja de prestarse por culpa del acreedor, se tie
 
 La falta de prestación del hecho se regirá por lo dispuesto en el Capítulo relativo a las obligaciones de hacer o de no hacer.
 
-#### Capítulo CUARTO · DE LAS OBLIGACIONES MANCOMUNADAS
+#### CAPÍTULO CUARTO · DE LAS OBLIGACIONES MANCOMUNADAS
 
 ###### Artículo 1278.
 
@@ -6406,11 +6433,11 @@ El pago hecho a uno de los acreedores solidarios extingue totalmente la deuda.
 
 ###### Artículo 1284.
 
-La novación compensación, confusión o rescisión hecha por cualquiera de los acreedores solidarios, con cualquiera de los deudores de la misma clase, extingue la obligación.
+La novación, compensación, confusión o rescisión hecha por cualquiera de los acreedores solidarios, con cualquiera de los deudores de la misma clase, extingue la obligación.
 
 ###### Artículo 1285.
 
-El acreedor que hubiese recibido todo o parte de la deuda, o que hubiese hecho quita o remisión de ella, queda responsable a los otros acreedores de la parte que a éstos corresponda, dividido el crédito entre ellos.
+El acreedor que hubiese recibido todo o parte de la deuda, o que hubiese hecho quita o remisión de ella, queda responsable a los otros acreedores de la parte que a estos corresponda, dividido el crédito entre ellos.
 
 ###### Artículo 1286.
 
@@ -6500,7 +6527,7 @@ I. Si para que se produzca esa conversión hubo culpa de parte de todos los deud
 
 II. Si sólo algunos fueron culpables, únicamente ellos responderán de los daños y perjuicios.
 
-#### Capítulo QUINTO · DE LAS OBLIGACIONES DE DAR
+#### CAPÍTULO QUINTO · DE LAS OBLIGACIONES DE DAR
 
 ###### Artículo 1304.
 
@@ -6610,7 +6637,7 @@ III. Cuando la obligación sea indivisible;
 
 IV. Cuando por contrato se ha determinado otra cosa.
 
-#### Capítulo SEXTO · DE LAS OBLIGACIONES DE HACER O DE NO HACER
+#### CAPÍTULO SEXTO · DE LAS OBLIGACIONES DE HACER O DE NO HACER
 
 ###### Artículo 1322.
 
@@ -6622,9 +6649,9 @@ Esto mismo se observará si no lo hiciere de la manera convenida. En este caso e
 
 El que estuviere obligado a no hacer alguna cosa, quedará sujeto al pago de daños y perjuicios en caso de contravención. Si hubiere obra material, podrá exigir el acreedor que sea destruida a costa del obligado.
 
-### Título TERCERO · DE LA TRANSMISION DE LAS OBLIGACIONES
+### TÍTULO TERCERO · DE LA TRANSMISIÓN DE LAS OBLIGACIONES
 
-#### Capítulo PRIMERO · DE LA CESION DE CREDITOS
+#### CAPÍTULO PRIMERO · DE LA CESIÓN DE CRÉDITOS
 
 ###### Artículo 1324.
 
@@ -6758,7 +6785,7 @@ El cesionario debe, por su parte, satisfacer al cedente todo lo que haya pagado 
 
 Si la cesión fuere gratuita, el cedente no será responsable para con el cesionario, por la existencia del crédito, ni por la solvencia del deudor.
 
-#### Capítulo SEGUNDO · DE LA CESION DE DEUDAS
+#### CAPÍTULO SEGUNDO · DE LA CESIÓN DE DEUDAS
 
 ###### Artículo 1352.
 
@@ -6774,7 +6801,7 @@ El acreedor que exonera al antiguo deudor, aceptando otro en su lugar, no puede 
 
 ###### Artículo 1355.
 
-Cuando el deudor y el que pretenda sustituirlo fijen un plazo al acreedor para que manifieste su conformidad con la sustitución, pasado ese plazo sin que el acreedor haya hecho conocer su determinación, se presume que rehusa.
+Cuando el deudor y el que pretenda sustituirlo fijen un plazo al acreedor para que manifieste su conformidad con la sustitución, pasado ese plazo sin que el acreedor haya hecho conocer su determinación, se presume que rehúsa.
 
 ###### Artículo 1356.
 
@@ -6788,7 +6815,7 @@ El deudor sustituto puede oponer al acreedor las excepciones que se originen de 
 
 Cuando se declara nula la sustitución de deudor, la antigua deuda renace con todos sus accesorios, pero con la reserva de derechos que pertenezcan a tercero de buena fe.
 
-#### Capítulo TERCERO · DE LA SUBROGACION
+#### CAPÍTULO TERCERO · DE LA SUBROGACIÓN
 
 ###### Artículo 1359.
 
@@ -6860,9 +6887,13 @@ La regulación de los derechos correspondientes al dueño o poseedor y al titula
 
 Tratándose de hipoteca y prenda, el valor que sustituya al bien se aplicará preferentemente al pago del crédito garantizado.
 
-### Título CUARTO · EFECTOS DE LAS OBLIGACIONES EFECTOS DE LAS OBLIGACIONES ENTRE LAS PARTES CUMPLIMIENTO DE LAS OBLIGACIONES
+### TÍTULO CUARTO · EFECTOS DE LAS OBLIGACIONES
 
-#### Capítulo PRIMERO · DEL PAGO
+EFECTOS DE LAS OBLIGACIONES ENTRE LAS PARTES
+
+CUMPLIMIENTO DE LAS OBLIGACIONES
+
+#### CAPÍTULO PRIMERO · DEL PAGO
 
 ###### Artículo 1374.
 
@@ -6898,7 +6929,7 @@ Puede, por último, hacerse contra la voluntad del deudor.
 
 ###### Artículo 1382.
 
-En el caso de pago de un tercero se observarán las disposiciones relativas al mandato.
+En el caso del pago de un tercero se observarán las disposiciones relativas al mandato.
 
 ###### Artículo 1383.
 
@@ -6922,7 +6953,7 @@ El pago hecho a un tercero extinguirá la obligación, si así se hubiere estipu
 
 ###### Artículo 1388.
 
-El pago hecho a una persona incapacitada para administrar sus bienes, será valido en cuanto se hubiere convertido en su utilidad.
+El pago hecho a una persona incapacitada para administrar sus bienes, será válido en cuanto se hubiere convertido en su utilidad.
 
 También será válido el pago hecho a un tercero en cuanto se hubiere convertido en utilidad del acreedor.
 
@@ -7004,9 +7035,9 @@ Si el deudor no hiciere la referida declaración se entenderá hecho el pago por
 
 ###### Artículo 1407.
 
-*REFORMADO, P.O. 14 DE SEPTIEMBRE DE 1996*
-
 Las cantidades pagadas a cuenta de deudas con interés, se aplicarán: cincuenta por ciento a capital y cincuenta por ciento a intereses vencidos si los hubiere, salvo pacto en contrario. Si el pago parcial se hiciere cuando el deudor ya ha sido demandado en la vía judicial, y si no hubiere condena líquida en el pago de intereses, éste se aplicará a capital.
+
+*Reformado POG 14-09-1996*
 
 ###### Artículo 1408.
 
@@ -7016,7 +7047,7 @@ La obligación queda extinguida cuando el acreedor recibe en pago un bien distin
 
 Si el acreedor sufre la evicción del bien que recibe en pago, renacerá la obligación primitiva, quedando sin efecto la dación en pago.
 
-#### Capítulo SEGUNDO · DEL OFRECIMIENTO DEL PAGO Y DE LA CONSIGNACION
+#### CAPÍTULO SEGUNDO · DEL OFRECIMIENTO DEL PAGO Y DE LA CONSIGNACIÓN
 
 ###### Artículo 1410.
 
@@ -7050,7 +7081,7 @@ Si el ofrecimiento y la consignación se han hecho legalmente, todos los gastos 
 
 Mientras el acreedor no acepte la consignación, o no se pronuncie sentencia sobre ella, podrá el deudor retirar del depósito el bien; pero en este caso la obligación conserva su fuerza.
 
-#### Capítulo TERCERO · DE LA REPETICION DE LA PRESTACION HECHA A TITULO DE PAGO
+#### CAPÍTULO TERCERO · DE LA REPETICIÓN DE LA PRESTACIÓN HECHA A TÍTULO DE PAGO
 
 ###### Artículo 1418.
 
@@ -7118,9 +7149,9 @@ La acción para repetir lo pagado indebidamente, prescribe en seis meses contado
 
 No puede repetirse lo que se ha entregado como pago, ajustándose a la propia conciencia y a sabiendas de que no se está jurídicamente obligado.
 
-### Título QUINTO · INCUMPLIMIENTO DE LAS OBLIGACIONES
+### TÍTULO QUINTO · INCUMPLIMIENTO DE LAS OBLIGACIONES
 
-#### Capítulo PRIMERO · CONSECUENCIAS DEL INCUMPLIMIENTO DE LAS OBLIGACIONES
+#### CAPÍTULO PRIMERO · CONSECUENCIAS DEL INCUMPLIMIENTO DE LAS OBLIGACIONES
 
 ###### Artículo 1433.
 
@@ -7192,7 +7223,7 @@ Si la prestación consiste en el pago de cierta cantidad de dinero, los daños y
 
 El pago de los gastos judiciales será a cargo del que faltare al cumplimiento de la obligación y se hará en los términos que establezca el Código de Procedimientos Civiles.
 
-#### Capítulo SEGUNDO · DE LA EVICCION Y SANEAMIENTO
+#### CAPÍTULO SEGUNDO · DE LA EVICCIÓN Y SANEAMIENTO
 
 ###### Artículo 1448.
 
@@ -7238,7 +7269,7 @@ IV. El valor de las mejoras útiles y necesarias, siempre que en la sentencia no
 
 ###### Artículo 1456.
 
-Si el que enajena hubiere procedido de mala fe tendrá las obligaciones que se exprese el artículo anterior, con las agravantes siguientes:
+Si el que enajena hubiere procedido de mala fe tendrá las obligaciones que exprese el artículo anterior, con las agravantes siguientes:
 
 I. Devolverá, a elección del adquiriente, el precio que la cosa tenía al tiempo de la adquisición, o el que tenga al tiempo en que sufra la evicción;
 
@@ -7406,9 +7437,9 @@ El adquiriente del bien remitido de otro lugar que alegare que tiene vicios redh
 
 El enajenante no tiene obligación de responder de los vicios redhibitorios, si el adquiriente obtuvo el bien por remate o por adjudicación judicial.
 
-### Título SEXTO · EFECTOS DE LAS OBLIGACIONES CON RELACION A TERCEROS
+### TÍTULO SEXTO · EFECTOS DE LAS OBLIGACIONES CON RELACIÓN A TERCEROS
 
-#### Capítulo PRIMERO · DE LOS ACTOS CELEBRADOS EN FRAUDE DE LOS ACREEDORES
+#### CAPÍTULO PRIMERO · DE LOS ACTOS CELEBRADOS EN FRAUDE DE LOS ACREEDORES
 
 ###### Artículo 1493.
 
@@ -7478,7 +7509,7 @@ Si el acreedor que pide nulidad, para acreditar la insolvencia del deudor, prueb
 
 Se presumen fraudulentas las enajenaciones a título oneroso hechas por aquellas personas contra quienes se hubiese pronunciado antes sentencia condenatoria en cualquiera instancia, o expedido mandamiento de embargo de bienes, cuando estas enajenaciones perjudican los derechos de sus acreedores.
 
-#### Capítulo SEGUNDO · DE LA SIMULACION DE LOS ACTOS JURIDICOS
+#### CAPÍTULO SEGUNDO · DE LA SIMULACIÓN DE LOS ACTOS JURÍDICOS
 
 ###### Artículo 1510.
 
@@ -7493,6 +7524,10 @@ La simulación es absoluta cuando el acto simulado nada tiene de real; es relati
 Cuando la simulación comprenda sólo una o más cláusulas del acto, correspondiendo las demás a lo efectivamente convenido por las partes, es relativa, así como cuando el acto se celebre por medio de testaferro.
 
 ###### Artículo 1513.
+
+La simulación absoluta origina la inexistencia del acto y lo priva de efectos jurídicos. De ella puede prevalerse todo interesado y no desaparece por la prescripción ni por la confirmación del acto.
+
+Artículo 1513
 
 La simulación absoluta origina la inexistencia del acto y lo priva de efectos jurídicos. De ella puede prevalerse todo interesado y no desaparece por la prescripción ni por la confirmación del acto.
 
@@ -7520,9 +7555,9 @@ II. Que el acto se realice entre parientes, consortes, concubina y concubinario,
 
 III. Que el acto se haya realizado dentro del plazo de treinta días anterior a la declaración judicial del concurso del deudor.
 
-### Título SEPTIMO · EXTINCION DE LAS OBLIGACIONES
+### TÍTULO SÉPTIMO · EXTINCIÓN DE LAS OBLIGACIONES
 
-#### Capítulo PRIMERO · DE LA COMPENSACION
+#### CAPÍTULO PRIMERO · DE LA COMPENSACIÓN
 
 ###### Artículo 1518.
 
@@ -7624,7 +7659,7 @@ Las deudas pagaderas en diferente lugar, pueden compensarse mediante indemnizaci
 
 La compensación no puede tener lugar en perjuicio de los derechos de tercero legítimamente adquiridos.
 
-#### Capítulo SEGUNDO · DE LA CONFUSION DE DERECHOS
+#### CAPÍTULO SEGUNDO · DE LA CONFUSIÓN DE DERECHOS
 
 ###### Artículo 1539.
 
@@ -7674,7 +7709,7 @@ I. Si la condición fuere suspensiva, la confusión no se verificará sino cuand
 
 II. Si la condición fuere resolutoria, la confusión que se hubiere hecho cesará realizándose la condición.
 
-#### Capítulo TERCERO · DE LA REMISION DE LA DEUDA
+#### CAPÍTULO TERCERO · DE LA REMISIÓN DE LA DEUDA
 
 ###### Artículo 1550.
 
@@ -7704,7 +7739,7 @@ Por la remisión de la prenda no se presume la remisión de la deuda.
 
 Son aplicables a la remisión de la deuda, las causas de revocación de la donación por ingratitud, cuando el deudor incurra en los actos de ingratitud que señala este Código respecto al donatario.
 
-#### Capítulo CUARTO · DE LA NOVACION
+#### CAPÍTULO CUARTO · DE LA NOVACIÓN
 
 ###### Artículo 1557.
 
@@ -7754,11 +7789,9 @@ Cuando la novación se efectúa entre el acreedor y algún deudor solidario, los
 
 Por la novación hecha entre el acreedor y alguno de los deudores solidarios, quedan exonerados todos los demás codeudores, sin perjuicio de los derechos que tiene el deudor solidario que paga por entero para exigir a sus coherederos la parte que les corresponda.
 
-SEGUNDA PARTE
+## SEGUNDA PARTE · DE LAS DIVERSAS ESPECIES DE CONTRATOS
 
-DE LAS DIVERSAS ESPECIES DE CONTRATOS
-
-### Título PRIMERO · DEL PRECONTRATO LA PROMESA
+### TÍTULO PRIMERO · DEL PRECONTRATO.- LA PROMESA
 
 ###### Artículo 1569.
 
@@ -7798,13 +7831,13 @@ En el segundo de los supuestos previstos en el párrafo anterior, cualquiera de 
 
 ###### Artículo 1574.
 
-Si el promitente rehusa firmar los documentos necesarios para dar forma legal al contrato concertado, en su rebeldía los firmará el Juez, salvo el caso de que el bien ofrecido haya pasado por título oneroso a la propiedad de tercero de buena fe, pues entonces la promesa quedará sin efecto, siendo responsable el que la hizo de todos los daños y perjuicios que se hayan causado a la otra parte.
+Si el promitente rehúsa firmar los documentos necesarios para dar forma legal al contrato concertado, en su rebeldía los firmará el Juez, salvo el caso de que el bien ofrecido haya pasado por título oneroso a la propiedad de tercero de buena fe, pues entonces la promesa quedará sin efecto, siendo responsable el que la hizo de todos los daños y perjuicios que se hayan causado a la otra parte.
 
 ###### Artículo 1575.
 
 Si terminado el plazo para el otorgamiento no se hubiere cumplido la obligación de hacer, el perjudicado podrá pedir el cumplimiento de la promesa o la rescisión del precontrato.
 
-### Título SEGUNDO · ESTIPULACION EN FAVOR DE TERCERO
+### TÍTULO SEGUNDO · ESTIPULACIÓN EN FAVOR DE TERCERO
 
 ###### Artículo 1576.
 
@@ -7822,7 +7855,7 @@ La estipulación puede ser revocada mientras el tercero no haya manifestado en f
 
 ###### Artículo 1579.
 
-La estipulación se tendrá por revocada y se considerará como no nacido el derecho del tercero, si éste rehusa la prestación estipulada en su favor.
+La estipulación se tendrá por revocada y se considerará como no nacido el derecho del tercero, si éste rehúsa la prestación estipulada en su favor.
 
 ###### Artículo 1580.
 
@@ -7842,9 +7875,9 @@ Podrá también el promitente, salvo pacto en contrario, oponer al estipulante, 
 
 Si la estipulación se revocare, el estipulante y el promitente deberán devolverse lo que se hayan dado respectivamente, con motivo de la estipulación.
 
-### Título TERCERO · DE LA COMPRAVENTA
+### TÍTULO TERCERO · DE LA COMPRAVENTA
 
-#### Capítulo PRIMERO · DISPOSICIONES GENERALES
+#### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
 
 ###### Artículo 1584.
 
@@ -7958,7 +7991,7 @@ Si la cosa vendida fuere mueble, prevalecerá la venta primera en fecha; si no f
 
 Si la cosa vendida fuere inmueble, prevalecerá la venta que primero se haya registrado; y si ninguna lo ha sido, se observará lo dispuesto en el artículo anterior.
 
-#### Capítulo SEGUNDO · DE LA MATERIA DE LA COMPRAVENTA
+#### CAPÍTULO SEGUNDO · DE LA MATERIA DE LA COMPRAVENTA
 
 ###### Artículo 1609.
 
@@ -8004,13 +8037,13 @@ Tratándose de la venta de determinados bienes, como los pertenecientes a incapa
 
 La venta de cosa o derechos litigiosos no está prohibida; pero el vendedor que no declare la circunstancia de hallarse la cosa en litigio, es responsable de los daños y perjuicios si el comprador sufre la evicción, quedando, además, sujeto a las penas respectivas.
 
-#### Capítulo TERCERO · DE LOS QUE PUEDEN VENDER Y COMPRAR
+#### CAPÍTULO TERCERO · DE LOS QUE PUEDEN VENDER Y COMPRAR
 
 ###### Artículo 1620.
 
-*REFORMADO, P.O. 19 DE DICIEMBRE DE 2009*
-
 Los consortes pueden celebrar entre sí contratos de compraventa, en los términos de lo establecido en el Código Familiar del Estado, siempre y cuando no se realicen en fraude de acreedores.
+
+*Reformado POG 19-12-2009*
 
 ###### Artículo 1621.
 
@@ -8022,7 +8055,7 @@ Los Magistrados, los Jueces, el Ministerio Público, los Defensores Oficiales, l
 
 ###### Artículo 1623.
 
-Se exceptúa de lo dispuesto en el artículo anterior, la venta o cesión de acciones hereditarias cuando sean coheredores (sic) de las personas mencionadas, o de derechos a que estén afectos bienes de su propiedad.
+Se exceptúa de lo dispuesto en el artículo anterior, la venta o cesión de acciones hereditarias cuando sean coheredores(sic) de las personas mencionadas, o de derechos a que estén afectos bienes de su propiedad.
 
 ###### Artículo 1624.
 
@@ -8032,7 +8065,7 @@ Los hijos sujetos a patria potestad solamente pueden vender a sus padres los bie
 
 Los propietarios de cosa indivisa no pueden vender su parte respectiva a extraños, si no se cumple con las reglas señaladas para la venta de bienes a los copropietarios señalados en el Capítulo respectivo de este Código.
 
-#### Capítulo CUARTO · DE LAS OBLIGACIONES DEL VENDEDOR
+#### CAPÍTULO CUARTO · DE LAS OBLIGACIONES DEL VENDEDOR
 
 ###### Artículo 1626.
 
@@ -8044,7 +8077,7 @@ II. A conservar y custodiar el bien con la diligencia propia de un buen padre de
 
 III. A entregar al comprador el bien vendido.
 
-#### Capítulo QUINTO · DE LA ENTREGA DEL BIEN VENDIDO
+#### CAPÍTULO QUINTO · DE LA ENTREGA DEL BIEN VENDIDO
 
 ###### Artículo 1627.
 
@@ -8118,7 +8151,7 @@ III. Una acción de cumplimiento, con el pago de daños y perjuicios, si el comp
 
 IV. Una acción de rescisión con el pago de daños y perjuicios en caso de incumplimiento, si no optare por la acción que antecede.
 
-#### Capítulo SEXTO · DE LAS OBLIGACIONES DEL COMPRADOR
+#### CAPÍTULO SEXTO · DE LAS OBLIGACIONES DEL COMPRADOR
 
 ###### Artículo 1642.
 
@@ -8178,7 +8211,7 @@ Cuando el comprador a plazo o con espera del precio fuere perturbado en su poses
 
 La falta de pago del precio da derecho, salvo en los casos en que este Código disponga lo contrario, para pedir la rescisión del contrato, aunque la venta se haya hecho a plazo; pero si el bien ha sido enajenado a un tercero no procederá ésta, sino la indemnización correspondiente a daños y perjuicios.
 
-#### Capítulo SEPTIMO · DE ALGUNAS MODALIDADES DEL CONTRATO DE COMPRAVENTA
+#### CAPÍTULO SÉPTIMO · DE ALGUNAS MODALIDADES DEL CONTRATO DE COMPRAVENTA
 
 ###### Artículo 1652.
 
@@ -8280,7 +8313,7 @@ III. Que si se trata de una casa su precio no exceda de cinco mil cuatrocientos 
 
 Las convenciones que impongan al comprador obligaciones más onerosas que las expresadas en este Capítulo serán nulas.
 
-#### Capítulo OCTAVO · DE LA FORMA DEL CONTRATO DE COMPRAVENTA
+#### CAPÍTULO OCTAVO · DE LA FORMA DEL CONTRATO DE COMPRAVENTA
 
 ###### Artículo 1666.
 
@@ -8302,15 +8335,23 @@ De dicho instrumento se formularán cinco tantos para distribuirse entre los int
 
 Si el valor del inmueble excede del equivalente a cien días del salario mínimo vigente en la época de la celebración del contrato, su venta se otorgará en escritura pública.
 
-*REFORMADO, P.O. 21 DE FEBRERO DE 2018*
-
 Cuando se trate de operaciones o contratos otorgados por la Secretaría de Desarrollo Urbano, Vivienda y Ordenamiento Territorial del Gobierno del Estado, independientemente del valor del inmueble, se hará constar en escritura pública, en ejercicio de sus atribuciones legales y reglamentarias.
+
+*Párrafo adicionado POG 01-05-1991*
+
+*Párrafo reformado POG 04-07-2001*
+
+*Párrafo reformado POG 18-05-2013*
+
+*Párrafo reformado POG 03-12-2014*
+
+*Párrafo reformado POG 21-02-2018*
 
 ###### Artículo 1671.
 
 La venta de bienes raíces no producirá efectos contra terceros sino después de registrado en los términos prescritos por este Código.
 
-#### Capítulo NOVENO · DE LAS VENTAS JUDICIALES
+#### CAPÍTULO NOVENO · DE LAS VENTAS JUDICIALES
 
 ###### Artículo 1672.
 
@@ -8342,7 +8383,7 @@ En los remates de inmuebles, éstos pasarán al adquirente libres de todo gravam
 
 En las enajenaciones judiciales que hayan de verificarse para dividir el bien común, se observará lo dispuesto para la partición entre herederos.
 
-### Título CUARTO · DE LA PERMUTA
+### TÍTULO CUARTO · DE LA PERMUTA
 
 ###### Artículo 1678.
 
@@ -8360,9 +8401,9 @@ El permutante que sufra evicción de la cosa que recibió en cambio, podrá reiv
 
 Lo dispuesto en el artículo anterior no perjudica los derechos que a título oneroso haya adquirido un tercero de buena fe sobre la cosa que reclama el que sufrió la evicción.
 
-### Título QUINTO · DE LAS DONACIONES
+### TÍTULO QUINTO · DE LAS DONACIONES
 
-#### Capítulo PRIMERO · REGLAS GENERALES
+#### CAPÍTULO PRIMERO · REGLAS GENERALES
 
 ###### Artículo 1682.
 
@@ -8472,7 +8513,7 @@ Si el donatario resultare insolvente, por hechos posteriores a la donación, sin
 
 Salvo que el donador dispusiere otra cosa, las donaciones que consisten en prestaciones periódicas se extinguen con la muerte del donante.
 
-#### Capítulo SEGUNDO · DE LAS PERSONAS QUE PUEDEN HACER Y RECIBIR DONACIONES
+#### CAPÍTULO SEGUNDO · DE LAS PERSONAS QUE PUEDEN HACER Y RECIBIR DONACIONES
 
 ###### Artículo 1708.
 
@@ -8490,7 +8531,7 @@ Las donaciones hechas simulando otro contrato, a personas que, conforme a la ley
 
 Los no nacidos pueden adquirir por donación, con tal que hayan estado concebidos al tiempo en que aquélla se hizo y sean viables conforme a lo dispuesto por este Código.
 
-#### Capítulo TERCERO · DE LA REVOCACION Y REDUCCION DE LAS DONACIONES
+#### CAPÍTULO TERCERO · DE LA REVOCACIÓN Y REDUCCIÓN DE LAS DONACIONES
 
 ###### Artículo 1712.
 
@@ -8556,7 +8597,7 @@ La donación puede ser revocada por ingratitud:
 
 I. Si el donatario comete algún delito contra la persona, la honra, o los bienes del donante o de los ascendientes, descendientes, cónyuge o concubino de éste;
 
-II. Si el donatario rehusa socorrer, según el valor de la donación, al donante que ha venido a pobreza.
+II. Si el donatario rehúsa socorrer, según el valor de la donación, al donante que ha venido a pobreza.
 
 ###### Artículo 1724.
 
@@ -8614,9 +8655,9 @@ Cuando la reducción no exceda de la mitad del valor del inmueble, el donatario 
 
 Revocada o reducida una donación por inoficiosa, el donatario sólo responderá de los frutos desde que fuere demandado.
 
-### Título SEXTO · DEL MUTUO
+### TÍTULO SEXTO · DEL MUTUO
 
-#### Capítulo PRIMERO · DEL PRESTAMO SIMPLE
+#### CAPÍTULO PRIMERO · DEL PRÉSTAMO SIMPLE
 
 ###### Artículo 1738.
 
@@ -8670,7 +8711,7 @@ No se declararán nulas las deudas contraídas por el menor para proporcionarse 
 
 Si se probare, en el caso del artículo anterior, que el menor, en atención a su edad o falta de experiencia, resultó perjudicado al invertir el importe recibido en calidad de préstamo, el prestador sólo tendrá derecho de exigir la restitución en la medida que hubiere sido útil para el citado menor, cuando sea éste el responsable de la deuda; pero si de ella responde el representante del menor, puede el prestador exigirle el total.
 
-#### Capítulo SEGUNDO · DEL MUTUO CON INTERESES
+#### CAPÍTULO SEGUNDO · DEL MUTUO CON INTERESES
 
 ###### Artículo 1749.
 
@@ -8682,9 +8723,9 @@ El interés es legal o convencional.
 
 ###### Artículo 1751.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2014*
-
 El interés legal es el nueve por ciento anual.
+
+*Reformado POG 31-12-2014*
 
 ###### Artículo 1752.
 
@@ -8704,9 +8745,9 @@ Las partes no pueden, bajo pena de nulidad absoluta, convenir que los intereses 
 
 En todo caso en que se pacten intereses y prestaciones a cargo del prestatario, superiores en un cincuenta por ciento de los que se fijen por las instituciones de crédito a las operaciones de la misma especie, habrá lesión; y el prestatario podrá optar entre la nulidad del contrato o esperar a que, por Ministerio de la Ley, se produzca la compensación que operará aplicándose las cantidades que se paguen al prestador, en primer término, a la amortización del capital y, redimido éste, al pago de intereses sobre saldos insolutos, al tanto y medio de lo que se estipula en los préstamos a que se hizo referencia, de las instituciones de crédito. Este artículo es irrenunciable.
 
-### Título SEPTIMO · DEL ARRENDAMIENTO
+### TÍTULO SÉPTIMO · DEL ARRENDAMIENTO
 
-#### Capítulo PRIMERO · DISPOSICIONES GENERALES
+#### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
 
 ###### Artículo 1756.
 
@@ -8744,9 +8785,9 @@ La renta o precio del arrendamiento puede consistir en una suma de dinero o cual
 
 ###### Artículo 1764.
 
-*REFORMADO, P.O. 4 DE MAYO DE 2021*
-
 El arrendamiento debe otorgarse por escrito cuando se trate de bienes inmuebles, en cuyo caso se inscribirá ante la autoridad municipal facultada para llevar a cabo dicha inscripción, conforme a lo establecido en el Apartado G, del artículo 1810 de este Código. En caso de que el monto del arrendamiento supere el valor diario de trescientas ocho unidades de medida y actualización vigente en el lugar de la ubicación del inmueble, ya sea rústico o urbano, el contrato deberá otorgarse en escritura pública.
+
+*Artículo reformado POG 04-05-2022*
 
 ###### Artículo 1765.
 
@@ -8760,7 +8801,7 @@ El contrato de arrendamiento no se rescinde por la muerte del arrendador ni del 
 
 Si durante la vigencia del contrato de arrendamiento, por cualquier motivo se verificare la transmisión de la propiedad del predio arrendado y en éste habita el arrendador y fue ese su objeto, el arrendamiento subsistirá en los términos del contrato.
 
-Respecto al pago de las rentas, el arrendatario tendrá obligación de pagar al nuevo propietario la renta estipulada en el contrato, desde la fecha que se le notifique judicial o extrajudicialmente ante Notario o ante dos testigos haberse otorgado el correspondiente título de propiedad, aún cuando alegue haber pagado el primer propietario, a no ser que el adelanto de rentas aparezca expresamente estipulado en el mismo contrato de arrendamiento. Este artículo es irrenunciable.
+Respecto al pago de las rentas, el arrendatario tendrá obligación de pagar al nuevo propietario la renta estipulada en el contrato, desde la fecha que se le notifique judicial o extrajudicialmente ante Notario o ante dos testigos haberse otorgado el correspondiente título de propiedad, aun cuando alegue haber pagado al primer propietario, a no ser que el adelanto de rentas aparezca expresamente estipulado en el mismo contrato de arrendamiento. Este artículo es irrenunciable.
 
 ###### Artículo 1768.
 
@@ -8778,7 +8819,7 @@ Los arrendamientos de bienes del Estado, Municipales o de establecimientos públ
 
 No son renunciables los beneficios que deriven de la ley a favor de los arrendatarios. Las estipulaciones de los contratos que consignen dichas renuncias serán nulas.
 
-#### Capítulo SEGUNDO · DE LOS DERECHOS Y OBLIGACIONES DEL ARRENDADOR
+#### CAPÍTULO SEGUNDO · DE LOS DERECHOS Y OBLIGACIONES DEL ARRENDADOR
 
 ###### Artículo 1772.
 
@@ -8848,7 +8889,7 @@ Si al terminar el arrendamiento hubiese algún saldo a favor del arrendatario, e
 
 Lo dispuesto en el párrafo anterior respecto del arrendador, regirá en su caso respecto del arrendatario.
 
-#### Capítulo TERCERO · DE LOS DERECHOS Y OBLIGACIONES DEL ARRENDATARIO
+#### CAPÍTULO TERCERO · DE LOS DERECHOS Y OBLIGACIONES DEL ARRENDATARIO
 
 ###### Artículo 1784.
 
@@ -8892,7 +8933,7 @@ Si sólo se impidiere en parte el uso del bien, podrá el arrendatario pedir red
 
 ###### Artículo 1792.
 
-Si la privación del uso proviene de evicción del predio se observará lo dispuesto en el artículo anteprecedente y si el arrendador es poseedor de mala fe, responderá también de los daños y perjuicios.
+Si la privación del uso proviene de evicción del predio se observará lo dispuesto en el artículo ante-precedente y si el arrendador es poseedor de mala fe, responderá también de los daños y perjuicios.
 
 ###### Artículo 1793.
 
@@ -8962,27 +9003,27 @@ El arrendatario que durante la vigencia del contrato no incurrió en mora o que 
 
 El arrendatario gozará del derecho del tanto si el propietario quiere vender la finca arrendada.
 
-#### Capítulo CUARTO · DEL ARRENDAMIENTO DE FINCAS URBANAS DESTINADAS A CASA HABITACION
+#### CAPÍTULO CUARTO · DEL ARRENDAMIENTO DE FINCAS URBANAS DESTINADAS A CASA HABITACIÓN
 
 ###### Artículo 1810.
 
 Las disposiciones de este Capítulo son de orden público e interés social. Por tanto son irrenunciables y en consecuencia, cualquier estipulación en contrario se tendrá por no puesta:
 
-A) No deberá darse en arrendamiento una finca urbana que no reúna las condiciones de higiene y salubridad exigidas por la ley de la materia;
+A. No deberá darse en arrendamiento una finca urbana que no reúna las condiciones de higiene y salubridad exigidas por la ley de la materia;
 
-B) El arrendador que no haga las obras que ordene la autoridad sanitaria correspondiente como necesarias para que una finca sea habitable e higiénica es responsable de los daños y perjuicios que los inquilinos sufran por esa causa;
+B. El arrendador que no haga las obras que ordene la autoridad sanitaria correspondiente como necesarias para que una finca sea habitable e higiénica es responsable de los daños y perjuicios que los inquilinos sufran por esa causa;
 
-C) La duración mínima de todo contrato de arrendamiento de fincas urbanas destinadas a la habitación será de un año forzoso para arrendador y arrendatario, que será prorrogable, a voluntad del arrendatario, hasta por un año más siempre y cuando se encuentre al corriente en el pago de las rentas;
+C. La duración mínima de todo contrato de arrendamiento de fincas urbanas destinadas a la habitación será de un año forzoso para arrendador y arrendatario, que será prorrogable, a voluntad del arrendatario, hasta por un año más siempre y cuando se encuentre al corriente en el pago de las rentas;
 
-D) Para los efectos de este Capítulo la renta deberá estipularse en moneda nacional.
+D. Para los efectos de este Capítulo la renta deberá estipularse en moneda nacional.
 
 La renta sólo podrá ser incrementada anualmente; en su caso el aumento no podrá exceder del cien por ciento del incremento porcentual vigente al salario mínimo general en el lugar de la ubicación del inmueble, en el año calendario en que el contrato se renueve o se prorrogue;
 
-E) La renta debe pagarse en los plazos convenidos, y a falta de convenio por meses vencidos.
+E. La renta debe pagarse en los plazos convenidos, y a falta de convenio por meses vencidos.
 
 El arrendatario no está obligado a pagar la renta sino desde el día en que reciba el inmueble objeto del contrato;
 
-F) Para los efectos de este Capítulo el contrato de arrendamiento debe otorgarse por escrito, la falta de esta formalidad se imputará al arrendador.
+F. Para los efectos de este Capítulo el contrato de arrendamiento debe otorgarse por escrito, la falta de esta formalidad se imputará al arrendador.
 
 El contrato deberá contener, cuando menos las siguientes estipulaciones:
 
@@ -9002,21 +9043,21 @@ VII. El término del contrato;
 
 VIII. Las obligaciones que arrendador y arrendatario contraigan adicionalmente a las establecidas en la ley;
 
-G) El arrendador deberá registrar el contrato de arrendamiento ante la autoridad competente del Municipio en que se encuentre ubicado el inmueble. Una vez cumplido este requisito, entregará al arrendatario una copia registrada del contrato.
+G. El arrendador deberá registrar el contrato de arrendamiento ante la autoridad competente del Municipio en que se encuentre ubicado el inmueble. Una vez cumplido este requisito, entregará al arrendatario una copia registrada del contrato.
 
 El arrendatario tendrá acción para demandar el registro mencionado y la entrega de la copia del contrato.
 
 Igualmente tendrá derecho para registrar su copia del contrato de arrendamiento ante la autoridad competente del Municipio en que se encuentre ubicado el inmueble;
 
-H) El arrendamiento de fincas urbanas destinadas a la habitación no termina por la muerte del arrendador ni por la del arrendatario, sino sólo por los motivos establecidos en las leyes.
+H. El arrendamiento de fincas urbanas destinadas a la habitación no termina por la muerte del arrendador ni por la del arrendatario, sino sólo por los motivos establecidos en las leyes.
 
 Con exclusión de cualquier otra persona, el cónyuge, el concubinario o la concubina, los hijos, los ascendientes en línea consanguínea o por afinidad del arrendatario fallecido se subrogarán en los derechos y obligaciones de éste, en los mismos términos del contrato, siempre y cuando hubieren habitado real y permanentemente el inmueble en vida del arrendatario.
 
-No es aplicable lo dispuesto en el párrafo anterior a las personas que ocupen el inmueble como subarrendarias, cesionarias o por otro título semejante que no sea la situación prevista en este artículo;
+No es aplicable lo dispuesto en el párrafo anterior a las personas que ocupen el inmueble como subarrendatarias, cesionarias o por otro título semejante que no sea la situación prevista en este artículo;
 
-I) Para los efectos de este Capítulo, el arrendatario, si está al corriente en el pago de la renta tendrá derecho a que, en igualdad de condiciones, se le prefiera a otro interesado en el nuevo arrendamiento del inmueble. Asimismo tendrá el derecho del tanto en caso de que el propietario quiera vender la finca arrendada;
+I. Para los efectos de este Capítulo, el arrendatario, si está al corriente en el pago de la renta tendrá derecho a que, en igualdad de condiciones, se le prefiera a otro interesado en el nuevo arrendamiento del inmueble. Asimismo tendrá el derecho del tanto en caso de que el propietario quiera vender la finca arrendada;
 
-J) El ejercicio del derecho del tanto se sujetará a las siguientes reglas:
+J. El ejercicio del derecho del tanto se sujetará a las siguientes reglas:
 
 I. En todos los casos el propietario deberá dar aviso en forma indubitable al arrendatario de su deseo de vender el inmueble, precisando el precio, términos, condiciones y modalidades de la compraventa.
 
@@ -9032,11 +9073,11 @@ VI. La compraventa y su escrituración realizada en contravención de lo dispues
 
 En caso de que el arrendatario no dé el aviso a que se refieren las fracciones I y III de este artículo precluirá su derecho;
 
-K) El propietario no puede rehusar como fiador a una persona que reúna los requisitos exigidos por la ley para que sea fiador.
+K. El propietario no puede rehusar como fiador a una persona que reúna los requisitos exigidos por la ley para que sea fiador.
 
 Tratándose del arrendamiento de viviendas de interés social, es potestativo para el arrendatario dar fianza o substituir esa garantía con el depósito de tres meses de renta;
 
-L) En todo contrato de arrendamiento para habitación deberán transcribirse íntegras las disposiciones de este Capítulo.
+L. En todo contrato de arrendamiento para habitación deberán transcribirse íntegras las disposiciones de este Capítulo.
 
 ###### Artículo 1811.
 
@@ -9046,7 +9087,7 @@ No se inscribirán las escrituras en las que se transmita la propiedad de un inm
 
 Son aplicables a los arrendamientos de inmuebles que sean destinados a habitación las reglas establecidas en los artículos precedentes respecto a las condiciones de higiene y seguridad, y a los derechos y obligaciones que la ley señala al arrendador y arrendatario en este Título.
 
-#### Capítulo QUINTO · DEL ARRENDAMIENTO DE FINCAS RUSTICAS
+#### CAPÍTULO QUINTO · DEL ARRENDAMIENTO DE FINCAS RÚSTICAS
 
 ###### Artículo 1813.
 
@@ -9060,7 +9101,7 @@ La renta debe pagarse en los plazos convenidos, y a falta de convenio por semest
 
 El arrendatario no tendrá derecho a la rebaja de la renta por esterilidad de la tierra arrendada o por pérdida de frutos provenientes de casos fortuitos ordinarios; pero sí en caso de pérdida de más de la mitad de los frutos por casos extraordinarios.
 
-Entiéndese por casos fortuitos extraordinarios: incendio, guerra, peste, inundación insólita, langosta, terremoto u otro acontecimiento igualmente desacostumbrado y que los contratantes no hayan podido razonablemente prever.
+Entiéndese (sic) por casos fortuitos extraordinarios: incendio, guerra, peste, inundación insólita, langosta, terremoto u otro acontecimiento igualmente desacostumbrado y que los contratantes no hayan podido razonablemente prever.
 
 En estos casos el precio del arrendamiento se rebajará proporcionalmente al monto de las pérdidas sufridas. Las disposiciones de este artículo no son renunciables.
 
@@ -9076,7 +9117,7 @@ El permiso a que se refiere el artículo que precede no será obligatorio sino e
 
 Terminado el arrendamiento tendrá a su vez el arrendatario saliente, derecho para usar de las tierras y edificios por el tiempo absolutamente indispensable para la recolección y aprovechamiento de los frutos pendientes al terminar el contrato.
 
-#### Capítulo SEXTO · DEL SUBARRIENDO
+#### CAPÍTULO SEXTO · DEL SUBARRIENDO
 
 ###### Artículo 1819.
 
@@ -9096,7 +9137,7 @@ En el caso del artículo anterior, además de la responsabilidad del arrendatari
 
 ###### Artículo 1823.
 
-Si no hubiere autorización para subarrendar, el contrato de subarrendamiento será valido, pero el arrendador podrá pedir la rescisión tanto del arrendamiento cuanto del subarrendamiento. Asimismo, está facultado para exigir, solidariamente al arrendatario y al subarrendatario, el pago de los daños y perjuicios que se le causen.
+Si no hubiere autorización para subarrendar, el contrato de subarrendamiento será válido, pero el arrendador podrá pedir la rescisión tanto del arrendamiento cuanto del subarrendamiento. Asimismo, está facultado para exigir, solidariamente al arrendatario y al subarrendatario, el pago de los daños y perjuicios que se le causen.
 
 ###### Artículo 1824.
 
@@ -9110,7 +9151,7 @@ La autorización especial para subarrendar a determinada persona puede otorgarse
 
 El subarrendamiento debe otorgarse con las mismas formalidades requeridas por la ley para el arrendamiento, tanto en los casos de autorización general cuanto en los de autorización expresa.
 
-#### Capítulo SEPTIMO · DEL ARRENDAMIENTO O ALQUILER DE BIENES MUEBLES
+#### CAPÍTULO SÉPTIMO · DEL ARRENDAMIENTO O ALQUILER DE BIENES MUEBLES
 
 ###### Artículo 1827.
 
@@ -9162,7 +9203,7 @@ La pérdida o deterioro del bien alquilado se presume siempre a cargo del arrend
 
 ###### Artículo 1839.
 
-Aún cuando la pérdida o deterioro sobrevengan por caso fortuito, serán a cargo del arrendatario, si éste usó el bien de un modo no conforme con el contrato, de manera que sin ese uso no habría sobrevenido el caso fortuito.
+Aun cuando la pérdida o deterioro sobrevengan por caso fortuito, serán a cargo del arrendatario, si éste usó el bien de un modo no conforme con el contrato, de manera que sin ese uso no habría sobrevenido el caso fortuito.
 
 ###### Artículo 1840.
 
@@ -9200,7 +9241,7 @@ Lo dispuesto en el artículo que antecede, también se aplicará al arrendamient
 
 El arrendamiento de fincas rústicas no implica el arrendamiento de los aperos correspondientes a dicha finca, salvo que se estipule lo contrario en el contrato respectivo.
 
-#### Capítulo OCTAVO · DISPOSICIONES ESPECIALES RESPECTO DE LOS ARRENDAMIENTOS POR TIEMPO INDETERMINADO
+#### CAPÍTULO OCTAVO · DISPOSICIONES ESPECIALES RESPECTO DE LOS ARRENDAMIENTOS POR TIEMPO INDETERMINADO
 
 ###### Artículo 1849.
 
@@ -9214,7 +9255,7 @@ II. Si el arrendatario quien desea terminar el contrato deberá dar el aviso al 
 
 Dado el aviso a que se refiere el artículo anterior el arrendatario del predio urbano está obligado a poner cédula y a mostrar el interior de la casa a los que pretendan verla. Si se tratare de un predio rústico debe permitir a su dueño o sucesor barbechar las tierras que tenga desocupadas, el uso de los edificios que fuere necesario para las labores preparatorias del año siguiente.
 
-#### Capítulo NOVENO · DEL MODO DE TERMINAR EL ARRENDAMIENTO
+#### CAPÍTULO NOVENO · DEL MODO DE TERMINAR EL ARRENDAMIENTO
 
 ###### Artículo 1851.
 
@@ -9232,13 +9273,13 @@ V. Por confusión;
 
 VI. Por pérdida o destrucción del bien arrendado, debida a caso fortuito o fuerza mayor;
 
-VII. Por expropiación del bien arrendado hecha por causa de autoridad pública;
+VII. Por expropiación del bien arrendado hecha por causa de utilidad pública;
 
 VIII. Por evicción del bien dado en arrendamiento.
 
 ###### Artículo 1852.
 
-Si el arrendamiento se ha hecho por tiempo determinado, concluye el día prefijado sin necesidad de desahucio. Si no se ha señalado tiempo, se observará lo que disponen los dos artículos siguientes:
+Si el arrendamiento se ha hecho por tiempo determinado, concluye el día prefijado sin necesidad de desahucio. Si no se ha señalado tiempo, se observará lo que disponen los dos artículos siguientes.
 
 ###### Artículo 1853.
 
@@ -9328,7 +9369,7 @@ Si la transmisión tuviere lugar por ejecución judicial, se observarán las reg
 
 Respecto al pago de rentas, regirán las reglas siguientes:
 
-I. El arrendatario tiene obligación de pagar al nuevo propietario la renta estipulada en el contrato, desde la fecha en que éste hubiere sido puesto en posesión del bien y le hubiere notificado la adquisición judicialmente o mediante Notario, aún cuando alegue haber pagado al primer propietario;
+I. El arrendatario tiene obligación de pagar al nuevo propietario la renta estipulada en el contrato, desde la fecha en que éste hubiere sido puesto en posesión del bien y le hubiere notificado la adquisición judicialmente o mediante Notario, aun cuando alegue haber pagado al primer propietario;
 
 II. Se exceptúa de lo dispuesto en la fracción anterior al arrendatario que hubiere adelantado rentas al primer propietario cuando el adelanto aparezca expresamente estipulado en el contrato;
 
@@ -9338,7 +9379,7 @@ III. El arrendatario que, habiendo hecho adelanto de rentas, sea obligado a segu
 
 En los casos de expropiación y de ejecución judicial, tendrá el arrendatario los derechos que se le señalan en el Capítulo respectivo.
 
-### Título OCTAVO · DEL COMODATO
+### TÍTULO OCTAVO · DEL COMODATO
 
 ###### Artículo 1872.
 
@@ -9370,7 +9411,7 @@ Si el deterioro es tal que el bien no sea susceptible de emplearse en su uso ord
 
 ###### Artículo 1879.
 
-El comodatario responde de la pérdida del bien si lo emplea en uso diverso o por más tiempo del convenido, aún cuando aquél sobrevenga por caso fortuito.
+El comodatario responde de la pérdida del bien si lo emplea en uso diverso o por más tiempo del convenido, aun cuando aquél sobrevenga por caso fortuito.
 
 ###### Artículo 1880.
 
@@ -9378,7 +9419,7 @@ Si el bien perece por caso fortuito, de que el comodatario haya podido garantiza
 
 ###### Artículo 1881.
 
-Si el bien ha sido estimado al prestarlo, su pérdida, aún cuando sobrevenga por caso fortuito, es de cuenta del comodatario, quien deberá entregar el precio si no hay convenio expreso en contrario.
+Si el bien ha sido estimado al prestarlo, su pérdida, aun cuando sobrevenga por caso fortuito, es de cuenta del comodatario, quien deberá entregar el precio si no hay convenio expreso en contrario.
 
 ###### Artículo 1882.
 
@@ -9424,9 +9465,9 @@ En la restitución del bien, el comodatario será responsable de los vicios o de
 
 El comodato termina por la muerte del comodatario.
 
-### Título NOVENO · DEL DEPOSITO Y DEL SECUESTRO
+### TÍTULO NOVENO · DEL DEPÓSITO Y DEL SECUESTRO
 
-#### Capítulo PRIMERO · DEL DEPOSITO
+#### CAPÍTULO PRIMERO · DEL DEPÓSITO
 
 ###### Artículo 1893.
 
@@ -9442,7 +9483,7 @@ Los depositarios de títulos, valores, efectos o documentos que devengan interes
 
 ###### Artículo 1896.
 
-El incapaz que acepte el depósito, puede, si se le demanda por daños y perjuicios, o poner como excepción la nulidad del contrato, mas no podrá eximirse de restituir el bien depositado si se conserva aún en su poder, o el provecho que hubiere recibido de su enajenación.
+El incapaz que acepte el depósito, puede, si se le demanda por daños y perjuicios, oponer como excepción la nulidad del contrato, mas no podrá eximirse de restituir el bien depositado si se conserva aún en su poder, o el provecho que hubiere recibido de su enajenación.
 
 ###### Artículo 1897.
 
@@ -9518,11 +9559,11 @@ Si el depósito es a título gratuito, el depositante está obligado a indemniza
 
 El depositario está obligado a indemnizar al depositante de todos los perjuicios que le cause el bien depositado. Esta obligación existe tanto en el depósito a título gratuito como en el depósito a título oneroso.
 
-Si los perjuicios causados al depositario se deben a vicios o defectos del bien depositado, debe el depositante indemnizar los perjuicios aún cuando no conociera los vicios o defectos.
+Si los perjuicios causados al depositario se deben a vicios o defectos del bien depositado, debe el depositante indemnizar los perjuicios aun cuando no conociera los vicios o defectos.
 
 ###### Artículo 1913.
 
-El depositario no puede retener el bien, aún cuando al pedírsele no haya recibido el importe de la retribución que le corresponde, ni los gastos que haya hecho ni la indemnización de los perjuicios prevista en el artículo anterior; pero sí podrá, si el pago no se le asegura, pedir judicialmente la retención del depósito.
+El depositario no puede retener el bien, aun cuando al pedírsele no haya recibido el importe de la retribución que le corresponde, ni los gastos que haya hecho ni la indemnización de los perjuicios prevista en el artículo anterior; pero sí podrá, si el pago no se le asegura, pedir judicialmente la retención del depósito.
 
 Tampoco puede el depositario retener el bien como prenda que garantice otro crédito que tenga contra el depositante.
 
@@ -9548,7 +9589,7 @@ El posadero no se exime de la responsabilidad que le imponen los dos artículos 
 
 Las fondas, cafés, casas de baño y otros establecimientos semejantes no responden de los efectos que introduzcan los parroquianos, a menos que los pongan bajo el cuidado de los empleados del establecimiento.
 
-#### Capítulo SEGUNDO · DEL SECUESTRO
+#### CAPÍTULO SEGUNDO · DEL SECUESTRO
 
 ###### Artículo 1919.
 
@@ -9576,7 +9617,7 @@ El secuestro judicial es un acto de autoridad que se constituye por resolución 
 
 ###### Artículo 1925.
 
-Por el secuestro judicial sólo pueden asegurarse bienes a que su fecha pertenezca al deudor de la persona en favor de la cual se decretó aquél.
+Por el secuestro judicial sólo pueden asegurarse bienes que a su fecha pertenezcan al deudor de la persona en favor de la cual se decretó aquél.
 
 ###### Artículo 1926.
 
@@ -9590,9 +9631,9 @@ Es tercero el causahabiente del deudor ejecutado, que hubiese adquirido de éste
 
 El secuestro judicial se rige además, por las disposiciones del Código de Procedimientos Civiles.
 
-### Título DECIMO · DEL MANDATO
+### TÍTULO DÉCIMO · DEL MANDATO
 
-#### Capítulo PRIMERO · DISPOSICIONES GENERALES
+#### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
 
 ###### Artículo 1929.
 
@@ -9604,7 +9645,7 @@ El contrato de mandato se perfecciona por la aceptación del mandatario.
 
 ###### Artículo 1931.
 
-El mandato que implica el ejercicio de una profesión se presume aceptado, cuando es conferido a personas que ofrecen al público ese ejercicio, por el solo hecho de que no lo rehusen dentro de los tres días siguientes.
+El mandato que implica el ejercicio de una profesión se presume aceptado, cuando es conferido a personas que ofrecen al público ese ejercicio, por el solo hecho de que no lo rehúsen dentro de los tres días siguientes.
 
 ###### Artículo 1932.
 
@@ -9614,11 +9655,11 @@ Hay aceptación tácita en el caso del artículo anterior y también cuando se r
 
 ###### Artículo 1933.
 
-*REFORMADO, P.O. 30 DE AGOSTO DE 2008*
-
 Pueden ser objeto de mandato todos los actos lícitos para los que la ley no exige la intervención personal del interesado.
 
-El mandato habrá de subsistir aún cuando el mandante devenga incapaz si éste así lo dispuso en su otorgamiento, asimismo el mandatario podrá tomar decisiones sobre el tratamiento médico y el cuidado de la salud del mandante, aún cuando éste hubiere quedado incapaz, si para ello hubiere sido expresamente autorizado por el mandante. Este poder será revocado por el mandante capaz en todo momento. Igualmente podrá ser revocado por el tutor en caso de que el mandante devenga incapaz, con las formalidades previstas por la ley.
+El mandato habrá de subsistir aun cuando el mandante devenga incapaz si éste así lo dispuso en su otorgamiento, asimismo el mandatario podrá tomar decisiones sobre el tratamiento médico y el cuidado de la salud del mandante, aun cuando éste hubiere quedado incapaz, si para ello hubiere sido expresamente autorizado por el mandante. Este poder será revocado por el mandante capaz en todo momento. Igualmente podrá ser revocado por el tutor en caso de que el mandante devenga incapaz, con las formalidades previstas por la ley.
+
+*Párrafo adicionado POG 30-08-2008*
 
 ###### Artículo 1934.
 
@@ -9650,9 +9691,13 @@ Cuando el mandato haya sido verbal debe ratificarse por escrito antes de que con
 
 El mandato puede ser general o especial: son generales los contenidos en los tres primeros párrafos del artículo siguiente; cualquiera otro mandato tendrá el carácter de especial.
 
-*REFORMADO, P.O. 27 DE AGOSTO DE 2022*
-
 El mandato deberá contener el plazo por el que se confiere, de no hacerlo se presume que ha sido otorgado por tres años, salvo que antes de que se cumpla ese tiempo, el mandante lo revoque.
+
+*Párrafo adicionado POG 13-09-2017*
+
+*Párrafo reformado POG 08-09-2021*
+
+*Párrafo reformado POG 27-08-2022*
 
 ###### Artículo 1939.
 
@@ -9662,9 +9707,9 @@ En los poderes generales para administrar bienes bastará expresar que se dan co
 
 En los poderes generales, para ejercer actos de dominio, bastará que se den con ese carácter para que el apoderado tenga todas las facultades de dueño, tanto en lo relativo a los bienes, como para hacer toda clase de gestiones a fin de defenderlos.
 
-Cuando se quisieren limitar; en los tres caso antes mencionados, las facultades de los apoderados, se consignarán las limitaciones, o los poderes serán especiales.
+Cuando se quisieren limitar; en los tres casos antes mencionados, las facultades de los apoderados, se consignarán las limitaciones, o los poderes serán especiales.
 
-Los Notarios insertarán este artículo en los testimonios de los poderes, que expidan.
+Los Notarios arán este artículo en los testimonios de los poderes, que expidan.
 
 ###### Artículo 1940.
 
@@ -9676,19 +9721,19 @@ El mandato podrá otorgarse en carta poder firmada ante dos testigos, sin que se
 
 ###### Artículo 1942.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE AGOSTO DE 2008*
-
 El mandato debe otorgarse ante Notario Público:
+
+*Párrafo reformado POG 30-08-2008*
 
 I. Cuando el interés del negocio para el que se confiere exceda de cincuenta cuotas del valor del salario mínimo vigente;
 
-II. Cuando sea general; y
+II. Cuando sea general; y (sic)
 
 III. Cuando en virtud de él haya de ejecutar el mandatario a nombre del mandante, algún acto que conforme a la ley deba constar en instrumento público;
 
-*ADICIONADA, P.O. 30 DE AGOSTO DE 2008*
-
 IV. En el supuesto del segundo párrafo del artículo 1933.
+
+*Fracción adicionada POG 30-08-2008*
 
 ###### Artículo 1943.
 
@@ -9712,7 +9757,7 @@ Lo dispuesto en este artículo se entiende sin perjuicio de las acciones entre m
 
 En el caso de los tres preceptos anteriores, el mandatario deberá transferir al mandante los bienes o derechos que hubiere adquirido por su cuenta, y firmar los documentos o contratos necesarios para que pueda el mandante ser titular de esos bienes o derechos.
 
-#### Capítulo SEGUNDO · DE LAS OBLIGACIONES DEL MANDATARIO CON RESPECTO AL MANDANTE
+#### CAPÍTULO SEGUNDO · DE LAS OBLIGACIONES DEL MANDATARIO CON RESPECTO AL MANDANTE
 
 ###### Artículo 1947.
 
@@ -9752,7 +9797,7 @@ El mandatario tiene obligación de entregar al mandante todo lo que haya recibid
 
 ###### Artículo 1955.
 
-Lo dispuesto en el artículo anterior se observará aún cuando lo que el mandatario recibió no fuere debido al mandante.
+Lo dispuesto en el artículo anterior se observará aun cuando lo que el mandatario recibió no fuere debido al mandante.
 
 ###### Artículo 1956.
 
@@ -9778,7 +9823,7 @@ Si se le designó el substituto, no podrá nombrar a otro; si no se le designó,
 
 El sustituto tiene para con el mandante los mismos derechos y obligaciones que el mandatario.
 
-#### Capítulo TERCERO · DE LAS OBLIGACIONES DEL MANDANTE CON RELACION AL MANDATARIO
+#### CAPÍTULO TERCERO · DE LAS OBLIGACIONES DEL MANDANTE CON RELACIÓN AL MANDATARIO
 
 ###### Artículo 1961.
 
@@ -9804,7 +9849,7 @@ El mandatario podrá retener en prenda los bienes que son objeto del mandato has
 
 Si varias personas hubiesen nombrado a un solo mandatario para algún negocio común, le quedan obligadas solidariamente para todos los efectos del mandato.
 
-#### Capítulo CUARTO · DE LAS OBLIGACIONES DEL MANDANTE Y MANDATARIO CON RELACION A TERCERO
+#### CAPÍTULO CUARTO · DE LAS OBLIGACIONES DEL MANDANTE Y MANDATARIO CON RELACIÓN A TERCERO
 
 ###### Artículo 1967.
 
@@ -9812,7 +9857,7 @@ El mandante debe cumplir todas las obligaciones que el mandatario haya contraíd
 
 ###### Artículo 1968.
 
-El mandatario no tendrá acción para exigir el cumplimiento de las obligaciones contraídas a nombre del mandante; a no ser que esta facultad se haya concluido también en el poder.
+El mandatario no tendrá acción para exigir el cumplimiento de las obligaciones contraídas a nombre del mandante; a no ser que esta facultad se haya incluido también en el poder.
 
 ###### Artículo 1969.
 
@@ -9822,7 +9867,7 @@ Los actos que el mandatario practique a nombre del mandante, pero traspasando lo
 
 El tercero que hubiere contratado con el mandatario que se excedió en sus facultades, no tendrá acción contra éste, si le hubiere dado a conocer cuáles fueron aquéllas y no se hubiere obligado personalmente por el mandante.
 
-#### Capítulo QUINTO · DEL MANDATO JUDICIAL
+#### CAPÍTULO QUINTO · DEL MANDATO JUDICIAL
 
 ###### Artículo 1971.
 
@@ -9850,7 +9895,7 @@ VII. Para recibir pagos;
 
 VIII. Para los demás actos que expresamente determine la ley.
 
-Cuando los poderes generales se desee conferir alguna o algunas de las facultades acabadas de enumerar, bastará que se diga cuál de estas facultades se otorga, así como las especiales que requieran cláusula conforme a la ley.
+Cuando en los poderes generales se desee conferir alguna o algunas de las facultades acabadas de enumerar, bastará que se diga cuál de estas facultades se otorga, así como las especiales que requieran cláusula conforme a la ley.
 
 ###### Artículo 1973.
 
@@ -9896,7 +9941,7 @@ El Procurador que ha sustituido un poder puede revocar la sustitución si tiene 
 
 La parte puede ratificar, antes de la sentencia que cause ejecutoria, lo que el procurador hubiere hecho excediéndose del poder.
 
-#### Capítulo SEXTO · DE LOS DIVERSOS MODOS DE TERMINAR EL MANDATO
+#### CAPÍTULO SEXTO · DE LOS DIVERSOS MODOS DE TERMINAR EL MANDATO
 
 ###### Artículo 1980.
 
@@ -9908,9 +9953,9 @@ II. Por la renuncia del mandatario;
 
 III. Por la muerte del mandante o del mandatario;
 
-*REFORMADA, P.O. 30 DE AGOSTO DE 2008*
+IV. Por la interdicción de uno u otro; excepto que hubiere sido otorgado en los términos del segundo párrafo del artículo 1933 y cuando el mandato se hubiere otorgado con la mención expresa de que habría de subsistir, aun cuando el mandante se devengue incapaz;
 
-IV. Por la interdicción de uno u otro; excepto que hubiere sido otorgado en los términos del segundo párrafo del artículo 1933 y cuando el mandato se hubiere otorgado con la mención expresa de que habría de subsistir, aún cuando el mandante se devengue incapaz;
+*Fracción reformada POG 30-08-2008*
 
 V. Por el vencimiento del plazo y por la conclusión del negocio para el que le fue concedido;
 
@@ -9922,7 +9967,7 @@ El mandante puede revocar el mandato cuándo y cómo le parezca.
 
 Asimismo el mandatario puede renunciar al mandato cuando y como le parezca.
 
-La parte que revoque o renuncia el mandato en tiempo inoportuno debe indemnizar a la otra o a un tercero de los daños y perjuicios que le cause la revocación o renuncia.
+La parte que revoque o renuncia el mandato en tiempo inoportuno debe indemnizar a la otra o a un tercero, de los daños y perjuicios que le cause la revocación o renuncia.
 
 ###### Artículo 1982.
 
@@ -9982,9 +10027,9 @@ El mandatario que renuncie tiene obligación de seguir el negocio mientras el ma
 
 Lo que el mandatario, sabiendo que ha cesado el mandato, hiciere con un tercero que ignore el término de la procuración, obliga al mandante y al mandatario personalmente con el tercero; pero el mandatario es responsable al mandante de todos los daños y perjuicios que sobrevengan, aún por caso fortuito.
 
-### Título DECIMO PRIMERO · DEL CONTRATO DE PRESTACION DE SERVICIOS
+### TÍTULO DÉCIMO PRIMERO · DEL CONTRATO DE PRESTACIÓN DE SERVICIOS
 
-#### Capítulo PRIMERO · DE LA PRESTACION DE SERVICIOS PROFESIONALES
+#### CAPÍTULO PRIMERO · DE LA PRESTACIÓN DE SERVICIOS PROFESIONALES
 
 ###### Artículo 1996.
 
@@ -10032,7 +10077,7 @@ El que preste servicios profesionales y su obligación no sea de resultado, sól
 
 También es responsable el que presta los servicios profesionales, cuando siendo su obligación de resultado no se obtenga éste.
 
-#### Capítulo SEGUNDO · CONTRATO DE OBRAS A PRECIO ALZADO
+#### CAPÍTULO SEGUNDO · CONTRATO DE OBRAS A PRECIO ALZADO
 
 ###### Artículo 2006.
 
@@ -10060,7 +10105,7 @@ En el caso del artículo anterior, podrá el autor del plano, diseño o presupue
 
 ###### Artículo 2012.
 
-Es causa de responsabilidad civil ejecutar una obra conforme a un plano, diseño o presupuesto por otra persona distinta del autor de estos y que no le hubieren sido aceptados. Esta responsabilidad existe aún cuando se hayan hecho modificaciones en los detalles.
+Es causa de responsabilidad civil ejecutar una obra conforme a un plano, diseño o presupuesto por otra persona distinta del autor de estos y que no le hubieren sido aceptados. Esta responsabilidad existe aun cuando se hayan hecho modificaciones en los detalles.
 
 ###### Artículo 2013.
 
@@ -10068,7 +10113,7 @@ Cuando al encargarse una obra se ha fijado el precio, se tendrá por tal; si los
 
 ###### Artículo 2014.
 
-el precio de lo obra se pagará al entregarse ésta, salvo convenio en contrario.
+El precio de la obra se pagará al entregarse ésta, salvo convenio en contrario.
 
 ###### Artículo 2015.
 
@@ -10116,7 +10161,7 @@ Cuando la obra fue ajustada por peso o medida, sin designación del número de p
 
 ###### Artículo 2026.
 
-Pagado al empresario de lo que le corresponde, según los dos artículos anteriores, el dueño queda en libertad de continuar la obra, empleando a otras personas, aún cuando aquélla siga conforme al mismo plano, diseño o presupuesto.
+Pagado al empresario de lo que le corresponde, según los dos artículos anteriores, el dueño queda en libertad de continuar la obra, empleando a otras personas, aun cuando aquélla siga conforme al mismo plano, diseño o presupuesto.
 
 ###### Artículo 2027.
 
@@ -10138,7 +10183,7 @@ Si muere el dueño de la obra, no se rescindirá el contrato, y sus herederos se
 
 ###### Artículo 2031.
 
-Los que por cuenta de empresario realicen, a su vez, parte de la obra, a virtud de un contrato que no sea laboral o que le ministren material para ese objeto, no tendrán acción contra el dueño, sino hasta por la cantidad que alcance el empresario.
+Los que por cuenta del empresario realicen, a su vez, parte de la obra, a virtud de un contrato que no sea laboral o que le ministren material para ese objeto, no tendrán acción contra el dueño, sino hasta por la cantidad que alcance el empresario.
 
 ###### Artículo 2032.
 
@@ -10156,7 +10201,7 @@ El constructor de cualquiera obra mueble tiene derecho de retenerla mientras no 
 
 Los empresarios constructores son responsables, por la inobservancia de las disposiciones legales que rijan esta materia y por todo daño que causen.
 
-#### Capítulo TERCERO · DE LOS PORTEADORES Y ALQUILADORES
+#### CAPÍTULO TERCERO · DE LOS PORTEADORES Y ALQUILADORES
 
 ###### Artículo 2036.
 
@@ -10262,7 +10307,7 @@ El contrato de transporte se rescindirá de hecho antes de emprenderse el viaje,
 
 En el caso previsto en el artículo anterior, cada uno de los interesados perderá los gastos que hubiere hecho si el viaje no se ha realizado; si está en curso, el porteador tendrá derecho a que se le pague del porte la parte proporcional al camino recorrido y la obligación de prestar los efectos para su depósito, a la autoridad judicial del punto en que ya no le sea posible continuarlo, comprobando y recabando la constancia relativa de hallarse en el estado consignado en la carta de porte, de cuyo hecho dará conocimiento oportuno al cargador, a cuya disposición deben quedar.
 
-#### Capítulo CUARTO · DEL CONTRATO DE HOSPEDAJE
+#### CAPÍTULO CUARTO · DEL CONTRATO DE HOSPEDAJE
 
 ###### Artículo 2057.
 
@@ -10280,7 +10325,7 @@ El hospedaje se rige por las condiciones estipuladas por escrito, y el tácito p
 
 Los dueños de establecimientos en que se reciben huéspedes son responsables del deterioro, destrucción o pérdida de los efectos introducidos en el establecimiento con su consentimiento o el de sus empleados autorizados, por las personas que allí se alojen; a menos que prueben que el daño sufrido es imputable a estas personas, a sus acompañantes, a sus superiores o a los que los visiten, o que proviene de caso fortuito, fuerza mayor o vicios del mismo efecto.
 
-La responbilidad (sic) de que habla el párrafo anterior no excederá de la suma de cinco cuotas del salario mínimo, cuando no se pueda imputar culpa al hotelero o a su personal.
+La responbilidad(sic) de que habla el párrafo anterior no excederá de la suma de cinco cuotas del salario mínimo, cuando no se pueda imputar culpa al hotelero o a su personal.
 
 ###### Artículo 2061.
 
@@ -10296,9 +10341,9 @@ Cualquier pacto que celebre, limitando o modificando esa responsabilidad, será 
 
 Los equipajes de los pasajeros responden preferentemente del importe del hospedaje; a ese efecto los dueños de los establecimientos donde se hospedan tienen el derecho de retención sobre tales equipajes hasta que obtengan el pago de lo adeudado.
 
-### Título DECIMO SEGUNDO · DE LAS ASOCIACIONES Y DE LAS SOCIEDADES
+### TÍTULO DÉCIMO SEGUNDO · DE LAS ASOCIACIONES Y DE LAS SOCIEDADES
 
-#### Capítulo PRIMERO · DE LAS ASOCIACIONES
+#### CAPÍTULO PRIMERO · DE LAS ASOCIACIONES
 
 ###### Artículo 2064.
 
@@ -10330,7 +10375,7 @@ La asociación puede admitir y excluir asociados.
 
 ###### Artículo 2068.
 
-Las asociaciones se regirán por las bases que se establecen en los siguientes artículos y por su estatutos, los que deberán ser inscritos en el Registro Público para que produzcan efectos contra tercero.
+Las asociaciones se regirán por las bases que se establecen en los siguientes artículos y por sus estatutos, los que deberán ser inscritos en el Registro Público para que produzcan efectos contra tercero.
 
 ###### Artículo 2069.
 
@@ -10402,7 +10447,9 @@ En caso de disolución, los bienes de la asociación se aplicarán conforme a lo
 
 Las asociaciones de beneficencia se regirán por las leyes correspondientes.
 
-#### Capítulo SEGUNDO · DE LAS SOCIEDADES DISPOSICIONES GENERALES
+#### CAPÍTULO SEGUNDO · DE LAS SOCIEDADES
+
+DISPOSICIONES GENERALES
 
 ###### Artículo 2082.
 
@@ -10452,7 +10499,7 @@ Antes de que se inscriba en el Registro Público el acta constitutiva de la soci
 
 ###### Artículo 2090.
 
-Los terceros podrán aprovecharse de la existencia de la sociedad, y de los términos del acta que la constituyó, aún cuando no haya sido registrada, pero no se les podrá oponer ese acto en su perjuicio.
+Los terceros podrán aprovecharse de la existencia de la sociedad, y de los términos del acta que la constituyó, aun cuando no haya sido registrada, pero no se les podrá oponer ese acto en su perjuicio.
 
 ###### Artículo 2091.
 
@@ -10482,7 +10529,7 @@ No quedan comprendidas en este Título las sociedades mutualistas.
 
 La liquidación de las relaciones jurídicas de contenido económico existentes entre el concubinario y la concubina, se regirán en lo aplicable por las disposiciones de este Código y especialmente en lo estipulado por el Código de la Familia, respecto de las relaciones jurídico económicas entre los concubinarios.
 
-#### Capítulo TERCERO · DE LOS SOCIOS
+#### CAPÍTULO TERCERO · DE LOS SOCIOS
 
 ###### Artículo 2098.
 
@@ -10508,7 +10555,7 @@ Ningún socio puede ser excluido de la sociedad sino por el acuerdo unánime de 
 
 El socio excluido es responsable de la parte de pérdidas que le corresponda, y los otros socios pueden retener la parte del capital y utilidades de aquél, hasta concluir las operaciones pendientes al tiempo de la exclusión, debiendo hacerse hasta entonces la liquidación correspondiente.
 
-#### Capítulo CUARTO · DE LA ADMINISTRACION DE LA SOCIEDAD
+#### CAPÍTULO CUARTO · DE LA ADMINISTRACIÓN DE LA SOCIEDAD
 
 ###### Artículo 2104.
 
@@ -10554,17 +10601,17 @@ Los compromisos contraídos por los socios administradores en nombre de la socie
 
 ###### Artículo 2112.
 
-Las obligaciones que se contraigan por la mayoría de los socios encargados de la administración, sin conocimiento de la minoría, o contra su voluntad expresa, serán validas; pero los que las hayan contraído serán personalmente responsables, a la sociedad, de los perjuicios que por ellas se causen.
+Las obligaciones que se contraigan por la mayoría de los socios encargados de la administración, sin conocimiento de la minoría, o contra su voluntad expresa, serán válidas; pero los que las hayan contraído serán personalmente responsables, a la sociedad, de los perjuicios que por ellas se causen.
 
 ###### Artículo 2113.
 
-El socio o socios administradores están obligados a rendir cuentas siempre que lo pida la mayoría de los socios, aún cuando no sea la época fijada en el contrato de sociedad.
+El socio o socios administradores están obligados a rendir cuentas siempre que lo pida la mayoría de los socios, aun cuando no sea la época fijada en el contrato de sociedad.
 
 ###### Artículo 2114.
 
-Cuando la administración no se hubiere limitado a alguno de los socios, todos tendrán derecho de concurrir a la dirección y manejo de los negocios comunes. Las decisiones serán tomadas por mayoría, teniendo todos derecho de examinar los libros de contabilidad y demás papeles de ésta.
+Cuando la administración no se hubiere limitado a alguno de los socios, todos tendrán derecho de concurrir a la dirección y manejo de los negocios comunes. Las decisiones serán tomadas por mayoría, tendiendo todos derecho de examinar los libros de contabilidad y demás papeles de ésta.
 
-#### Capítulo QUINTO · DE LA DISOLUCION DE LA SOCIEDAD
+#### CAPÍTULO QUINTO · DE LA DISOLUCIÓN DE LA SOCIEDAD
 
 ###### Artículo 2115.
 
@@ -10584,7 +10631,7 @@ VI. Por la renuncia de uno de los socios, cuando se trate de sociedades de durac
 
 VII. Por resolución judicial.
 
-VIII. Para que la disolución de la sociedad surta efectos contra tercero, es necesario que se haga constar en el Registro de Sociedades.
+Para que la disolución de la sociedad surta efectos contra tercero, es necesario que se haga constar en el Registro de Sociedades.
 
 ###### Artículo 2116.
 
@@ -10606,7 +10653,7 @@ Se dice extemporánea la renuncia, si al hacerla, las cosas no se hallen en su e
 
 La disolución de la sociedad no modifica los compromisos contraídos con terceros.
 
-#### Capítulo SEXTO · DE LA LIQUIDACION DE LA SOCIEDAD
+#### CAPÍTULO SEXTO · DE LA LIQUIDACIÓN DE LA SOCIEDAD
 
 ###### Artículo 2121.
 
@@ -10658,11 +10705,11 @@ Si al terminar la sociedad en que hubiere socios capitalistas e industriales, re
 
 Salvo lo dispuesto en el acta constitutiva de la sociedad, los socios industriales no responderán de las pérdidas.
 
-#### Capítulo SEPTIMO · DE LOS GRUPOS DE PERSONAS FISICAS UNIDAS POR INTERESES COMUNES
+#### CAPÍTULO SÉPTIMO · DE LOS GRUPOS DE PERSONAS FÍSICAS UNIDAS POR INTERESES COMUNES
 
 ###### Artículo 2131.
 
-Cuando dos o más personas tienen interés en un mismos fin, y éste es lícito y susceptible de realizarse con la participación de ellos, forman un grupo con capacidad jurídica, si la ley en atención a la realización de ese fin, concede derechos e impone deberes jurídicos tanto al grupo, como a sus componentes.
+Cuando dos o más personas tienen interés en un mismo fin, y éste es lícito y susceptible de realizarse con la participación de ellos, forman un grupo con capacidad jurídica, si la ley en atención a la realización de ese fin, concede derechos e impone deberes jurídicos tanto al grupo, como a sus componentes.
 
 ###### Artículo 2132.
 
@@ -10682,7 +10729,7 @@ Cesa la capacidad jurídica de estos grupos en los casos señalados por la ley, 
 
 Además de lo dispuesto por la ley, los grupos de personas físicas unidos por un interés común se rigen por las reglas establecidas en ese Código y en el de la Familia.
 
-#### Capítulo OCTAVO · DE LAS ASOCIACIONES Y DE LAS SOCIEDADES EXTRANJERAS
+#### CAPÍTULO OCTAVO · DE LAS ASOCIACIONES Y DE LAS SOCIEDADES EXTRANJERAS
 
 ###### Artículo 2136.
 
@@ -10690,9 +10737,9 @@ Para que las asociaciones y las sociedades extranjeras de carácter civil puedan
 
 ###### Artículo 2137.
 
-Concedida la autorización por la Secretaría de Relaciones Exteriores, se inscribirán en el Registro Público de la Propiedad y de Sociedades: Los estatutos de la (sic) asociaciones y sociedades extranjeras.
+Concedida la autorización por la Secretaría de Relaciones Exteriores, se inscribirán en el Registro Público de la Propiedad y de Sociedades: Los estatutos de la(sic) asociaciones y sociedades extranjeras.
 
-#### Capítulo NOVENO · DE LA APARCERIA RURAL
+#### CAPÍTULO NOVENO · DE LA APARCERÍA RURAL
 
 ###### Artículo 2138.
 
@@ -10774,7 +10821,7 @@ El aparcero de ganados está obligado a emplear en la guarda y tratamiento de lo
 
 ###### Artículo 2156.
 
-El propietario está obligado garantizar a su aparcero la posesión y el uso del ganado y a substituir por otros, en caso de evicción, los animales perdidos; de lo contrario, es responsable de los daños y perjuicios a que diere lugar por la falta de cumplimiento del contrato.
+El propietario está obligado a garantizar a su aparcero la posesión y el uso del ganado y a substituir por otros, en caso de evicción, los animales perdidos; de lo contrario, es responsable de los daños y perjuicios a que diere lugar por la falta de cumplimiento del contrato.
 
 ###### Artículo 2157.
 
@@ -10808,9 +10855,9 @@ En el caso de venta de los animales, antes de que termine el contrato de aparcer
 
 Las disposiciones de los Artículos precedentes se aplicarán sin perjuicio de lo que dispongan las leyes sobre cultivo y aprovechamiento de tierras propias para la ganadería y la agricultura, que se hayan expedido o se expidieren en el Estado.
 
-### Título DECIMO TERCERO · DE LOS CONTRATOS ALEATORIOS
+### TÍTULO DÉCIMO TERCERO · DE LOS CONTRATOS ALEATORIOS
 
-#### Capítulo PRIMERO · DEL JUEGO Y DE LA APUESTA
+#### CAPÍTULO PRIMERO · DEL JUEGO Y DE LA APUESTA
 
 ###### Artículo 2165.
 
@@ -10852,7 +10899,7 @@ Las loterías o rifas, cuando se permitan, serán regidas, las primeras, por las
 
 El contrato celebrado entre los compradores de billetes y las loterías autorizadas en país extranjero, no será válido en el Estado de Zacatecas, a menos que la venta de esos billetes haya sido permitida por la autoridad correspondiente.
 
-#### Capítulo SEGUNDO · DE LA RENTA VITALICIA
+#### CAPÍTULO SEGUNDO · DE LA RENTA VITALICIA
 
 ###### Artículo 2175.
 
@@ -10872,7 +10919,7 @@ El contrato de renta vitalicia puede constituirse sobre la vida del que da el ca
 
 ###### Artículo 2179.
 
-Aún cuando la renta se constituya a favor de una persona que no ha puesto el capital, debe considerarse como una donación, no se sujeta a los preceptos que arreglan ese contrato, salvo los casos en que deba ser reducida por inoficiosa o anulada por incapacidad del que deba recibirla.
+Aun cuando la renta se constituya a favor de una persona que no ha puesto el capital, debe considerarse como una donación, no se sujeta a los preceptos que arreglan ese contrato, salvo los casos en que deba ser reducida por inoficiosa o anulada por incapacidad del que deba recibirla.
 
 ###### Artículo 2180.
 
@@ -10930,7 +10977,7 @@ Si el que paga la renta vitalicia ha causado la muerte del acreedor o la de aqu�
 
 El constituyente no puede librarse del pago de la renta, ofreciendo el reembolso del capital y renunciando a la repetición de las pensiones pagadas, sino que debe cumplir el contrato en la forma y términos convenidos, por onerosos que fueren, salvo que el reembolso fuere aceptado voluntariamente.
 
-#### Capítulo TERCERO · DE LA COMPRA DE ESPERANZA
+#### CAPÍTULO TERCERO · DE LA COMPRA DE ESPERANZA
 
 ###### Artículo 2194.
 
@@ -10942,7 +10989,7 @@ El vendedor tiene derecho al precio aunque no lleguen a existir los frutos compr
 
 ###### Artículo 2196.
 
-El vendedor debe ejecutar el hecho dando aviso previo al comprador quien podrá vigilar la ejecución del hecho. El vendedor tiene derecho a cobrar el precio, obténgase o no el producto, siempre que la ejecución del hecho se hayan verificado en los términos convenidos.
+El vendedor debe ejecutar el hecho dando aviso previo al comprador quien podrá vigilar la ejecución del hecho. El vendedor tiene derecho a cobrar el precio, obténgase o no el producto, siempre que la ejecución del hecho se haya verificado en los términos convenidos.
 
 ###### Artículo 2197.
 
@@ -10952,7 +10999,7 @@ El vendedor que ejecuta por sí solo y sin dar aviso al comprador, el hecho cuyo
 
 Los demás derechos y obligaciones de las partes en la compra de esperanza, se regirán por las prescripciones generales aplicables al comprador y al vendedor.
 
-### Título DECIMO CUARTO · DE LAS TRANSACCIONES
+### TÍTULO DÉCIMO CUARTO · DE LAS TRANSACCIONES
 
 ###### Artículo 2199.
 
@@ -11054,7 +11101,7 @@ III. Establecer la certidumbre en cuanto a derechos dudosos o inciertos, determi
 
 La declaración o reconocimiento de los derechos a que se refiere la fracción II del artículo anterior, no obliga al que lo hace, a garantizarlo, ni le impone responsabilidad alguna en el caso de evicción, salvo pacto en contrario.
 
-Dicha declaración tampoco implica un título propio para fundar la prescripción o la usucapión en perjuicio de terceros, pero sí en contra del que la haga.
+Dicha declaración tampoco implica un título propio para fundar la prescripción o la usucapión en perjuicio de tercero, pero sí en contra del que la haga.
 
 ###### Artículo 2219.
 
@@ -11064,9 +11111,9 @@ Las transacciones deben interpretarse estrictamente y sus cláusulas son indivis
 
 No podrá intentarse demanda contra el valor o subsistencia de una transacción, sin que, previamente se haya asegurado la devolución de todo lo recibido, a virtud del convenio que se quiera impugnar.
 
-### Título DECIMO QUINTO · DE LA FIANZA EN GENERAL
+### TÍTULO DÉCIMO QUINTO · DE LA FIANZA EN GENERAL
 
-#### Capítulo PRIMERO · DE LA FIANZA EN GENERAL
+#### CAPÍTULO PRIMERO · DE LA FIANZA EN GENERAL
 
 ###### Artículo 2221.
 
@@ -11118,11 +11165,11 @@ No incurrirá en la responsabilidad establecida por el artículo anterior, el qu
 
 ###### Artículo 2233.
 
-En las obligaciones a plazo o de prestación periódica, el acreedor podrá exigir fianza, aún cuando en el contrato no se haya constituido, si después de celebrado, el deudor sufre menoscabo en sus bienes, o pretende ausentarse del lugar en que debe hacerse el pago.
+En las obligaciones a plazo o de prestación periódica, el acreedor podrá exigir fianza, aun cuando en el contrato no se haya constituido, si después de celebrado, el deudor sufre menoscabo en sus bienes, o pretende ausentarse del lugar en que debe hacerse el pago.
 
 ###### Artículo 2234.
 
-Si el fiador viniere a estado de insolvencia, puede el acreedor pedir otro que reúna las cualidades exigidas por el artículo siguiente:
+Si el fiador viniere a estado de insolvencia, puede el acreedor pedir otro que reúna las cualidades exigidas por el artículo siguiente.
 
 ###### Artículo 2235.
 
@@ -11150,7 +11197,7 @@ La fianza no puede existir sin una obligación válida. No obstante es válida l
 
 ###### Artículo 2241.
 
-La ilícitud en el objeto, motivo o fin de la obligación principal, originará la nulidad absoluta de la fianza.
+La ilicitud en el objeto, motivo o fin de la obligación principal, originará la nulidad absoluta de la fianza.
 
 ###### Artículo 2242.
 
@@ -11174,7 +11221,7 @@ Las modalidades que se estipulen directamente respecto a la fianza, no afectan a
 
 ###### Artículo 2247.
 
-Es nulo el pacto por virtud del cual se establezca que la fianza será exigible aún cuando no lo sea la obligación principal, o antes de que venza el término señalado para el cumplimiento, de la misma.
+Es nulo el pacto por virtud del cual se establezca que la fianza será exigible aun cuando no lo sea la obligación principal, o antes de que venza el término señalado para el cumplimiento de la misma.
 
 ###### Artículo 2248.
 
@@ -11228,7 +11275,7 @@ En el caso del artículo anterior, el fiador se libera de su obligación pagando
 
 La responsabilidad de los herederos del fiador se rige por lo dispuesto en este Código para la solidaridad pasiva, novación y demás reglas de la mancomunidad y de la solidaridad.
 
-#### Capítulo SEGUNDO · DE LOS EFECTOS DE LA FIANZA ENTRE EL FIADOR Y EL ACREEDOR
+#### CAPÍTULO SEGUNDO · DE LOS EFECTOS DE LA FIANZA ENTRE EL FIADOR Y EL ACREEDOR
 
 ###### Artículo 2261.
 
@@ -11300,11 +11347,11 @@ El acreedor que cumpla con los requisitos que para los beneficios de orden y exc
 
 ###### Artículo 2273.
 
-Cuando el fiador haya renunciado el beneficio de orden, pero no el de excusión, el acreedor puede perseguir en un mismo juicio al deudor principal y al fiador; mas éste conservará el beneficio de excusión, aún cuando se dé sentencia contra los dos.
+Cuando el fiador haya renunciado el beneficio de orden, pero no el de excusión, el acreedor puede perseguir en un mismo juicio al deudor principal y al fiador; mas éste conservará el beneficio de excusión, aun cuando se dé sentencia contra los dos.
 
 ###### Artículo 2274.
 
-Si hubiere renunciado a los beneficios de orden y excusión, el fiador, al ser demandado por el acreedor, debe renunciar (sic) el pleito al deudor principal, para que éste rinda las pruebas que crea conveniente; y en caso de que no salga al juicio para el indicado objeto, le perjudicará la sentencia que se pronuncie contra el fiador.
+Si hubiere renunciado a los beneficios de orden y excusión, el fiador, al ser demandado por el acreedor, debe renunciar el pleito al deudor principal, para que éste rinda las pruebas que crea conveniente; y en caso de que no salga al juicio para el indicado objeto, le perjudicará la sentencia que se pronuncie contra el fiador.
 
 ###### Artículo 2275.
 
@@ -11326,7 +11373,7 @@ Si son varios los fiadores de un deudor por una sola deuda, responderá cada uno
 
 Los efectos del bien juzgado en contra del deudor, por sentencia obtenida en juicio seguido por el acreedor, no perjudican al fiador, quien puede oponer las excepciones que sean inherentes a la obligación principal o a la fianza, exceptuando las que sean personales del deudor.
 
-#### Capítulo TERCERO · DE LOS EFECTOS DE LA FIANZA ENTRE EL FIADOR Y EL DEUDOR
+#### CAPÍTULO TERCERO · DE LOS EFECTOS DE LA FIANZA ENTRE EL FIADOR Y EL DEUDOR
 
 ###### Artículo 2280.
 
@@ -11348,7 +11395,7 @@ El fiador que paga por el deudor, debe ser indemnizado por éste:
 
 I. De la deuda principal;
 
-II. De los intereses respectivos, desde que haya hecho saber el pago al deudor, aún cuando éste no estuviere obligado por razón del contrato a pagarlos al acreedor;
+II. De los intereses respectivos, desde que haya hecho saber el pago al deudor, aun cuando éste no estuviere obligado por razón del contrato a pagarlos al acreedor;
 
 III. De los gastos que ha hecho desde que dio noticia al deudor de haber sido requerido de pago; y
 
@@ -11388,7 +11435,7 @@ Si la deuda fuere a plazo o bajo condición, y el fiador la pagare antes de que 
 
 ###### Artículo 2291.
 
-El fiador puede, aún antes de haber pagado, exigir que el deudor asegure el pago o lo releve de la fianza:
+El fiador puede, aun antes de haber pagado, exigir que el deudor asegure el pago o lo releve de la fianza:
 
 I. Si fuere demandado judicialmente por el pago;
 
@@ -11410,7 +11457,7 @@ El fiador, para hacer efectivos los derechos que le otorga el artículo 2290, pu
 
 El aseguramiento quedará sin efecto, cuando se extingan la deuda o la fianza.
 
-#### Capítulo CUARTO · EFECTOS DE LA FIANZA ENTRE LOS COFIADORES
+#### CAPÍTULO CUARTO · EFECTOS DE LA FIANZA ENTRE LOS COFIADORES
 
 ###### Artículo 2294.
 
@@ -11444,7 +11491,7 @@ IV. Cuando el negocio para el cual se prestó la fianza sea propio de uno de los
 
 V. Cuando alguno o algunos de los fiadores no puedan ser judicialmente demandados dentro del territorio del Estado, o se ignore su paradero, siempre que llamados por edictos, no comparezcan, ni tengan bienes embargables en el lugar donde deba cumplirse la obligación.
 
-#### Capítulo QUINTO · DE LA EXTINCION DE LA FIANZA
+#### CAPÍTULO QUINTO · DE LA EXTINCIÓN DE LA FIANZA
 
 ###### Artículo 2298.
 
@@ -11452,7 +11499,7 @@ La obligación del fiador se extingue al mismo tiempo que la del deudor y por la
 
 ###### Artículo 2299.
 
-Si la obligación del deudor y la del fiador se confunden, por que uno herede al otro, no se extingue la obligación del que fió al fiador.
+Si la obligación del deudor y la del fiador se confunden, porque uno herede al otro, no se extingue la obligación del que fio al fiador.
 
 ###### Artículo 2300.
 
@@ -11460,7 +11507,7 @@ La liberación hecha por el acreedor a uno de los fiadores, sin el consentimient
 
 ###### Artículo 2301.
 
-Los fiadores, aún cuando sean solidarios, quedan libres de su obligación, si por culpa o negligencia del acreedor no pueden subrogarse en los derechos, privilegios o hipotecas del mismo acreedor.
+Los fiadores, aun cuando sean solidarios, quedan libres de su obligación, si por culpa o negligencia del acreedor no pueden subrogarse en los derechos, privilegios o hipotecas del mismo acreedor.
 
 ###### Artículo 2302.
 
@@ -11472,7 +11519,7 @@ Cuando la subrogación respecto de los derechos del acreedor se haya hecho impos
 
 ###### Artículo 2304.
 
-Si el acreedor acepta en pago de la deuda otro bien distinto al que era objeto de ella, queda liberado el fiador aún cuando el acreedor pierda después por evicción el bien que se le dio en pago.
+Si el acreedor acepta en pago de la deuda otro bien distinto al que era objeto de ella, queda liberado el fiador aun cuando el acreedor pierda después por evicción el bien que se le dio en pago.
 
 ###### Artículo 2305.
 
@@ -11496,7 +11543,7 @@ Si la fianza se ha otorgado por tiempo indeterminado, tiene derecho el fiador, c
 
 Lo dispuesto en los dos artículos anteriores, sólo se aplicará en el caso de que el fiador no haya renunciado al beneficio de orden, pues si lo hizo, el acreedor no estará obligado a demandar previamente al deudor.
 
-#### Capítulo SEXTO · DE LA FIANZA LEGAL O JUDICIAL
+#### CAPÍTULO SEXTO · DE LA FIANZA LEGAL O JUDICIAL
 
 ###### Artículo 2310.
 
@@ -11530,7 +11577,7 @@ Si el fiador enajena o grava los bienes raíces cuyas inscripciones de propiedad
 
 El fiador legal o judicial no puede pedir la excusión de los bienes del deudor principal; ni los que fían a esos fiadores pueden pedir la excusión de éstos, así como tampoco la del deudor.
 
-### Título DECIMO SEXTO · DE LA PRENDA
+### TÍTULO DÉCIMO SEXTO · DE LA PRENDA
 
 ###### Artículo 2318.
 
@@ -11606,7 +11653,7 @@ Si no se convino que el bien empeñado quedare en poder del deudor principal o d
 
 ###### Artículo 2330.
 
-La prenda debe constar por escrito; y el instrumento público siempre que el valor de la obligación principal pase del equivalente a cincuenta días de salario mínimo vigente. Si se otorga en documento privado se dará un ejemplar a cada uno de los contratantes.
+La prenda debe constar por escrito; y en instrumento público siempre que el valor de la obligación principal pase del equivalente a cincuenta días de salario mínimo vigente. Si se otorga en documento privado se dará un ejemplar a cada uno de los contratantes.
 
 ###### Artículo 2331.
 
@@ -11712,7 +11759,7 @@ Si el producto de la venta excede a la deuda, se entregará el exceso al deudor;
 
 Es nula toda cláusula que autoriza al acreedor a apropiarse de la prenda, aunque ésta sea de menor valor que la deuda, o a disponer de ella fuera de la manera establecida en los artículos que preceden.
 
-Es igualmente nula la cláusula que prohibe al acreedor solicitar la venta del bien dado en prenda.
+Es igualmente nula la cláusula que prohíbe al acreedor solicitar la venta del bien dado en prenda.
 
 ###### Artículo 2352.
 
@@ -11736,7 +11783,9 @@ Extinguida la obligación principal, sea por el pago, o por cualquiera otra caus
 
 Respecto de los montes de piedad, que con autorización legal presten dinero sobre prenda, se observarán las leyes y reglamentos que les conciernen, y supletoriamente las disposiciones de este Título.
 
-#### Capítulo SEGUNDO · (SIC)
+#### CAPÍTULO SEGUNDO · (SIC)
+
+RELACIONES JURÍDICAS QUE ORIGINA LA PRENDA
 
 ###### Artículo 2356.
 
@@ -11760,9 +11809,9 @@ Si el deudor prendario no dio aviso de pago al deudor principal, y éste paga de
 
 La prenda constituida por un tercero contra la voluntad del deudor, faculta a aquél para cobrar a este último lo que le hubiere beneficiado el pago, por el remate de la garantía. El deudor podrá oponer las excepciones que en cada una de las hipótesis previstas en los artículos anteriores, establecen dichos preceptos para cada caso.
 
-### Título DECIMO SEPTIMO · Título DECIMO SEPTIMO
+### TÍTULO DÉCIMO SÉPTIMO
 
-#### Capítulo PRIMERO · DE LA HIPOTECA EN GENERAL
+#### CAPÍTULO PRIMERO · DE LA HIPOTECA EN GENERAL
 
 ###### Artículo 2360.
 
@@ -11778,7 +11827,7 @@ Los bienes hipotecados quedan sujetos al gravamen impuesto, aunque pasen a poder
 
 ###### Artículo 2363.
 
-La hipoteca se extiende, aún cuando no se exprese:
+La hipoteca se extiende, aun cuando no se exprese:
 
 I. A las accesiones del inmueble hipotecado;
 
@@ -11908,7 +11957,7 @@ La hipoteca sólo puede otorgarse en escritura pública.
 
 ###### Artículo 2386.
 
-La acción hipotecaria prescribe en igual tiempo que la obligación principal. El plazo se contará desde que pueda ejercitarse los derechos que aquélla obligación y esta acción confieren al acreedor.
+La acción hipotecaria prescribe en igual tiempo que la obligación principal. El plazo se contará desde que pueda ejercitarse los derechos que aquélla obligación y ésta acción confieren al acreedor.
 
 ###### Artículo 2387.
 
@@ -11922,7 +11971,7 @@ La hipoteca puede constituirse por contrato, testamento o declaración unilatera
 
 La acción hipotecaria prescribirá a los diez años, contados desde que pueda ejercitarse con arreglo al título inscrito.
 
-#### Capítulo SEGUNDO · DE LA HIPOTECA VOLUNTARIA
+#### CAPÍTULO SEGUNDO · DE LA HIPOTECA VOLUNTARIA
 
 ###### Artículo 2390.
 
@@ -11936,11 +11985,11 @@ III. El primer testimonio de la escritura de constitución se inscribirá en el 
 
 IV. Una vez hecha la inscripción, el propietario podrá:
 
-1º Transmitir total o parcialmente su derecho real hipotecario, a una o más personas, en garantía de las obligaciones que adquiera en su favor de éstas; o
+1\. Transmitir total o parcialmente su derecho real hipotecario, a una o más personas, en garantía de las obligaciones que adquiera en su favor de éstas; o
 
-2º Cancelar dicha hipoteca si no la ha transmitido a otra persona ni total ni parcialmente;
+2\. Cancelar dicha hipoteca si no la ha transmitido a otra persona ni total ni parcialmente;
 
-V. La transmisión total o las transmisiones parciales se harán constar en escritura pública y se inscribirán en el Registro Público para que surtan efectos contra tercero. En estas escrituras se insertará la escritura constitutiva de la hipoteca y la razón de su registro;
+V. La transmisión total o las transmisiones parciales se harán constar en escritura pública y se inscribirán en el Registro Público para que surtan efectos contra tercero. En estas escrituras se ará la escritura constitutiva de la hipoteca y la razón de su registro;
 
 VI. El adquiriente o adquirientes de este derecho real hipotecario no podrán tener más derechos que los establecidos en la escritura que constituyó la hipoteca;
 
@@ -11998,9 +12047,9 @@ Todo hecho o convenio entre las partes, que pueda modificar o destruir la eficac
 
 El crédito puede cederse, en todo o en parte, siempre que la cesión se haga en escritura pública, se dé conocimiento al deudor y sea inscrita en el Registro Público.
 
-*ADICIONADO, P.O. 23 DE NOVIEMBRE DE 1994*
-
 Las entidades financieras podrán ceder créditos con garantía hipotecaria sin necesidad de notificación al deudor, ni de inscripción en el Registro Público de la Propiedad, cuando los mismos sean cedidos a una entidad financiera actuando a nombre propio o como fiduciaria y el propósito de la cesión sea la emisión y colocación de valores, siempre que el cedente mantenga la administración de los créditos. En caso de que la entidad cedente deje de llevar la administración de los créditos deberá únicamente notificarlo al deudor.
+
+*Párrafo adicionado POG 23-11-1994*
 
 ###### Artículo 2399.
 
@@ -12022,7 +12071,7 @@ La hipoteca prorrogada por segunda o más veces, sólo conservará la preferenci
 
 Lo mismo se observará en el caso de que el acreedor conceda un nuevo plazo para que se le pague el crédito.
 
-#### Capítulo TERCERO · DE LA HIPOTECA NECESARIA
+#### CAPÍTULO TERCERO · DE LA HIPOTECA NECESARIA
 
 ###### Artículo 2403.
 
@@ -12060,7 +12109,7 @@ VI. El Estado, los municipios y los establecimientos Públicos, sobre los bienes
 
 ###### Artículo 2408.
 
-La constitución de la hipoteca, en los casos a que se refieren las fracción II y III del artículo anterior, puede ser pedida por el curador del incapacitado por los parientes de éste sin limitación de grado o por el Ministerio Público.
+La constitución de la hipoteca, en los casos a que se refieren las fracción(sic) ll y III del artículo anterior, puede ser pedida por el curador del incapacitado, por los parientes de éste sin limitación de grado o por el Ministerio Público.
 
 ###### Artículo 2409.
 
@@ -12070,11 +12119,11 @@ Los que tienen derecho de exigir la constitución de hipoteca necesaria, tienen 
 
 Si el responsable de otorgar la hipoteca necesaria, no tuviere inmuebles, el acreedor será considerado como de segunda clase, salvo disposición legal en contrario.
 
-#### Capítulo CUARTO · DISPOSICIONES COMUNES A LAS DIVERSAS CLASES DE HIPOTECAS
+#### CAPÍTULO CUARTO · DISPOSICIONES COMUNES A LAS DIVERSAS CLASES DE HIPOTECAS
 
 ###### Artículo 2411.
 
-La hipoteca constituida por el propietario aparente será válida, aún cuando se declare la nulidad del título de propiedad o la falta del mismo, siempre que el acreedor sea de buena fe, no se desprendan los vicios del título de dominio del mismo Registro Público de la Propiedad y la obligación que garantice tenga su origen en un acto a título oneroso.
+La hipoteca constituida por el propietario aparente será válida, aun cuando se declare la nulidad del título de propiedad o la falta del mismo, siempre que el acreedor sea de buena fe, no se desprendan los vicios del título de dominio del mismo Registro Público de la Propiedad y la obligación que garantice tenga su origen en un acto a título oneroso.
 
 En los casos de mala fe del acreedor hipotecario, cuando los vicios resulten del mismo Registro Público de la Propiedad o cuando el acto que haya dado origen a la obligación principal sea gratuito, la hipoteca será nula. Esta nulidad podrá ser invocada por todo aquél que tenga interés en ella; será imprescriptible y sólo podrá ser convalidada cuando el constituyente de la misma adquiera la propiedad por un título legítimo, antes de que exista evicción.
 
@@ -12136,7 +12185,7 @@ Si todos los deudores de una obligación mancomunada constituyeren hipotecas sob
 
 Se llaman hipotecas indivisibles las constituidas para garantizar una obligación indivisible. Las mismas facultan al acreedor para hacer efectivo su crédito sobre todos los bienes gravados.
 
-#### Capítulo QUINTO · DE LA EXTINCION DE LAS HIPOTECAS
+#### CAPÍTULO QUINTO · DE LA EXTINCIÓN DE LAS HIPOTECAS
 
 ###### Artículo 2426.
 
@@ -12192,11 +12241,11 @@ La hipoteca extinguida por dación en pago revivirá, si el pago queda sin efect
 
 En los casos del artículo anterior, si el registro hubiere sido ya cancelado, revivirá solamente desde la fecha de la nueva inscripción, quedando siempre a salvo al acreedor el derecho para ser indemnizado por el deudor, de los daños y perjuicios que se le hayan seguido.
 
-TERCERA PARTE
+## TERCERA PARTE
 
-### Título PRIMERO · DE LA CONCURRENCIA Y PRELACION DE CREDITOS
+### TÍTULO PRIMERO · DE LA CONCURRENCIA Y PRELACIÓN DE CRÉDITOS
 
-#### Capítulo PRIMERO · DISPOSICIONES GENERALES
+#### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
 
 ###### Artículo 2434.
 
@@ -12250,7 +12299,7 @@ V. La inexactitud fraudulenta en el inventario de los bienes del deudor o en los
 
 ###### Artículo 2442.
 
-Aprobado el convenio por el Juez, será obligatorio para el concursado y para todos los acreedores cuyos créditos daten de época anterior a la declaración, si hubieren sido citados en forma legal, o si habiéndoles notificado la aprobación del convenio no hubieren reclamado contra éste en los términos prevenidos en el Código de Procedimientos Civiles, aun que estos acreedores no estén comprendidos, en la lista correspondiente, ni hayan sido parte en el procedimiento.
+Aprobado el convenio por el Juez, será obligatorio para el concursado y para todos los acreedores cuyos créditos daten de época anterior a la declaración, si hubieren sido citados en forma legal, o si habiéndoles notificado la aprobación del convenio no hubieren reclamado contra éste en los términos prevenidos en el Código de Procedimientos Civiles, aunque estos acreedores no estén comprendidos, en la lista correspondiente, ni hayan sido parte en el procedimiento.
 
 ###### Artículo 2443.
 
@@ -12282,7 +12331,7 @@ Los gastos judiciales hechos por un acreedor en lo particular, serán pagados en
 
 El acreedor cuyo crédito sea preferente a virtud de convenio fraudulento entre él y el deudor, pierde el crédito a favor de la masa, a no ser que el dolo provenga sólo del deudor, quien en este caso será responsable además de los daños y perjuicios que se sigan a los otros acreedores.
 
-#### Capítulo SEGUNDO · DE LOS CREDITOS HIPOTECARIOS Y PIGNORATICIOS Y DE ALGUNOS OTROS PRIVILEGIOS
+#### CAPÍTULO SEGUNDO · DE LOS CRÉDITOS HIPOTECARIOS Y PIGNORATICIOS Y DE ALGUNOS OTROS PRIVILEGIOS
 
 ###### Artículo 2450.
 
@@ -12294,7 +12343,7 @@ Los acreedores hipotecarios y los pignoraticios no necesitan entrar en concurso 
 
 ###### Artículo 2452.
 
-Si hubieren varios acreedores hipotecarios garantizados con los mismos bienes, pueden formar un concurso especial con ellos, y serán pagados por el orden de fechas en que se otorgaron las hipotecas, si éstas se registraron dentro del término legal, o según el orden en que se hayan registrado los gravámenes, si la inscripción se hizo fuera del término de ley.
+Si hubiere varios acreedores hipotecarios garantizados con los mismos bienes, pueden formar un concurso especial con ellos, y serán pagados por el orden de fechas en que se otorgaron las hipotecas, si éstas se registraron dentro del término legal, o según el orden en que se hayan registrado los gravámenes, si la inscripción se hizo fuera del término de ley.
 
 ###### Artículo 2453.
 
@@ -12348,7 +12397,7 @@ II. Si los acreedores hubieren hecho novación de la deuda o de cualquier otro m
 
 Los acreedores que obtuvieren la separación de bienes no podrán entrar al concurso del heredero, aunque aquéllos no alcancen a cubrir sus créditos.
 
-#### Capítulo TERCERO · DE ALGUNOS ACREEDORES PREFERENTES SOBRE DETERMINADOS BIENES
+#### CAPÍTULO TERCERO · DE ALGUNOS ACREEDORES PREFERENTES SOBRE DETERMINADOS BIENES
 
 ###### Artículo 2463.
 
@@ -12382,7 +12431,7 @@ IX. El crédito en favor de quien reparó un bien y por el importe de la reparac
 
 X. Los créditos anotados en el Registro Público de la Propiedad, en virtud de mandamiento judicial, por embargos, secuestros o ejecución de sentencia, sobre los bienes anotados; la preferencia existe solamente en cuanto a los créditos posteriores.
 
-#### Capítulo CUARTO · ACREEDORES DE PRIMERA CLASE
+#### CAPÍTULO CUARTO · ACREEDORES DE PRIMERA CLASE
 
 ###### Artículo 2464.
 
@@ -12400,7 +12449,7 @@ V. El crédito por alimentos fiados al deudor para su subsistencia y la de su fa
 
 VI. La responsabilidad civil en la parte que comprende el pago de los gastos de curación o de los funerales del ofendido. En lo que se refiere a la obligación de restituir, por tratarse de devoluciones del bien ajeno, no entra en concurso, y por lo que toca a las otras indemnizaciones que se deban por el ilícito, se pagarán como si se tratara de acreedores comunes de cuarta clase.
 
-#### Capítulo QUINTO · ACREEDORES DE SEGUNDA CLASE
+#### CAPÍTULO QUINTO · ACREEDORES DE SEGUNDA CLASE
 
 ###### Artículo 2465.
 
@@ -12412,13 +12461,13 @@ II. Los créditos del erario, los créditos de la herencia, si en la misma exist
 
 III. Los créditos de los establecimientos de Beneficencia Pública o Privada.
 
-#### Capítulo SEXTO · ACREEDORES DE TERCERA CLASE
+#### CAPÍTULO SEXTO · ACREEDORES DE TERCERA CLASE
 
 ###### Artículo 2466.
 
 Satisfechos los créditos de que se ha hablado anteriormente, se pagarán los créditos que consten en escritura pública o en cualquier otro documento auténtico.
 
-#### Capítulo SEPTIMO · ACREEDORES DE CUARTA CLASE
+#### CAPÍTULO SÉPTIMO · ACREEDORES DE CUARTA CLASE
 
 ###### Artículo 2467.
 
@@ -12428,9 +12477,9 @@ Pagados los créditos enumerados en los Capítulos que preceden se pagarán los 
 
 Con los bienes restantes serán pagados lo demás créditos que no estén comprendidos en las disposiciones anteriores. El pago se hará a prorrata y sin atender a las fechas ni al origen de los créditos.
 
-### Título SEGUNDO · DEL REGISTRO PUBLICO
+### TÍTULO SEGUNDO · DEL REGISTRO PÚBLICO
 
-#### Capítulo PRIMERO · DE LA ORGANIZACION DE LA OFICINA
+#### CAPÍTULO PRIMERO · DE LA ORGANIZACIÓN DE LA OFICINA
 
 ###### Artículo 2469.
 
@@ -12452,9 +12501,9 @@ El Reglamento establecerá los requisitos necesarios para desempeñar los cargos
 
 El Director, los Registradores y los empleados del Registro, además de las penas en que pueden incurrir, responderán civilmente de los daños y perjuicios a que dieren lugar:
 
-I. Si rehusan admitir el título o si no extienden el asiento de presentación por el orden de entrada del documento o del aviso a que se refiere el artículo 2484;
+I. Si rehúsan admitir el título o si no extienden el asiento de presentación por el orden de entrada del documento o del aviso a que se refiere el artículo 2484;
 
-II. Si extienden algún documento indebidamente o rehusan extenderlos sin motivo fundado.
+II. Si extienden algún documento indebidamente o rehúsan extenderlos sin motivo fundado.
 
 III. Si retardan sin causa justificada la extinción del asiento a que dé lugar el documento inscribible;
 
@@ -12466,7 +12515,7 @@ V. Si cometen errores, inexactitudes u omisiones en los certificados que expidan
 
 El Registrador que fuere condenado, por sentencia firme a la indemnización de daños y perjuicios, quedará suspenso del cargo hasta que asegure a los reclamantes las resultas del juicio.
 
-#### Capítulo SEGUNDO · DISPOSICIONES COMUNES DE LOS DOCUMENTOS REGISTRABLES
+#### CAPÍTULO SEGUNDO · DISPOSICIONES COMUNES DE LOS DOCUMENTOS REGISTRABLES
 
 ###### Artículo 2475.
 
@@ -12482,11 +12531,11 @@ III. Los documentos privados que impliquen actos u operaciones jurídicas reputa
 
 Los actos ejecutados, los contratos otorgados y las resoluciones judiciales pronunciadas en país extranjero, sólo se inscribirán concurriendo las circunstancias siguientes:
 
-I. Que si los actos o contratos hubiesen sido celebrados o las resoluciones pronunciadas en el Estado de Zacatecas habrían sido inscribible;
+I. Que si los actos o contratos hubiesen sido celebrados o las resoluciones pronunciadas en el Estado de Zacatecas habrían sido inscribibles;
 
 II. Que los actos o contratos cuya inscripción se pretenda, no estén en desacuerdo con las leyes mexicanas prohibitivas o de interés público;
 
-III. Que estén debidamente legalizados y que hayan sido protocolizados ante Notario mediante orden judicial. Para que se ordene la protocolización de los documentos redactados en idioma extranjero, deberán ser previamente traducidos por el perito que el Juez designen;
+III. Que estén debidamente legalizados y que hayan sido protocolizados ante Notario mediante orden judicial. Para que se ordene la protocolización de los documentos redactados en idioma extranjero, deberán ser previamente traducidos por el perito que el Juez designe;
 
 IV. Que si fueren resoluciones judiciales, se ordene su ejecución por la autoridad judicial nacional que corresponda.
 
@@ -12518,13 +12567,13 @@ Tratándose de inmuebles, derechos reales sobre los mismos u otros derechos insc
 
 Cualquiera de los cónyuges u otros interesados tienen derecho a pedir la rectificación del asiento respectivo, cuando alguno de esos bienes pertenezca a la sociedad conyugal y aparezca inscrito a nombre de uno sólo de aquéllos.
 
-DE LA PRELACION
+DE LA PRELACIÓN
 
 ###### Artículo 2482.
 
-La preferencia entre derechos reales sobre una misma finca o derechos, se determinará por la prioridad de su inscripción en el Registro, cualquiera que sea la fecha de su constitución. El derecho real adquirido con anterioridad a la fecha de una anotación preventiva será preferente aún cuando la inscripción sea posterior siempre que se dé el aviso que previene el artículo 2484.
+La preferencia entre derechos reales sobre una misma finca o derechos, se determinará por la prioridad de su inscripción en el Registro, cualquiera que sea la fecha de su constitución. El derecho real adquirido con anterioridad a la fecha de una anotación preventiva será preferente aun cuando la inscripción sea posterior siempre que se dé el aviso que previene el artículo 2484.
 
-Si la anotación preventiva se hiciere con posterioridad a la presentación del aviso preventivo, el derecho real motivo de ésta será preferente, aún cuando tal aviso se hubiese dado extemporáneamente.
+Si la anotación preventiva se hiciere con posterioridad a la presentación del aviso preventivo, el derecho real motivo de ésta será preferente, aun cuando tal aviso se hubiese dado extemporáneamente.
 
 ###### Artículo 2483.
 
@@ -12532,39 +12581,39 @@ Los asientos del Registro, producen todos sus efectos mientras no sean cancelado
 
 ###### Artículo 2484.
 
-El registro producirá sus efectos desde el día y hora en que el documento se hubiere presentado en la oficina registradora, salvo lo dispuesto en el artículo siguiente:
+El registro producirá sus efectos desde el día y hora en que el documento se hubiere presentado en la oficina registradora, salvo lo dispuesto en el artículo siguiente.
 
 ###### Artículo 2485.
 
-*ADICIONADO PRIMER PÁRRAFO, P.O. 5 DE JULIO DE 2014*
-
 En los casos de trámites para adquisición, transmisión, modificación o extinción de la propiedad o posesión originaria de bienes raíces o cualquier derecho real sobre los mismos o que sin serlo sean inscribibles, o para que se haga constar un crédito que tenga preferencia desde que se ha registrado, únicamente el Notario Público, ante quien se celebren dichos trámites, bajo su más estricta responsabilidad, incluirá en la solicitud que haga para esos efectos, del certificado de gravámenes o de libertad de estos, la expresión "con carácter de aviso pre-preventivo", señalando los datos esenciales y los nombres de las personas entre quienes se propala la operación, lo que bastará para que el Registrador Público, sin cobro de derecho alguno, haga inmediatamente la anotación al margen de la inscripción de la propiedad misma que surtirá efectos durante treinta días naturales.
 
-*ADICIONADO, P.O. 5 DE JULIO DE 2014*
+*Párrafo adicionado POG 05-07-2014*
 
 Si antes de transcurrir los treinta días, los propagantes de la operación suprimen definitivamente los trámites, el Notario Público está obligado a comunicarlo de inmediato al Registrador, para que este cancele la anotación pre-preventiva.
 
-*ADICIONADO, P.O. 5 DE JULIO DE 2014*
+*Párrafo adicionado POG 05-07-2014*
 
 Cuando quede debidamente comprobado que el aviso pre-preventivo se presentó sin darse los supuestos anteriores y se origine en consecuencia la simulación de un acto que acarree perjuicios a terceros, el Notario Público será responsable de los mismos.
 
-*REFORMADO, P.O. 5 DE JULIO DE 2014*
+*Párrafo adicionado POG 05-07-2014*
 
 Una vez que se firme la escritura, en los casos a que se refiere el primer párrafo de este artículo, el Notario Público que la autorice dará al Registro el aviso preventivo en el que conste el inmueble de que se trate, la indicación de que se ha transmitido o modificado su dominio o se ha constituido, transmitido, modificado o extinguido el derecho real sobre él, los nombres de los interesados en la operación, la fecha de la escritura y la de su firma e indicación del número, folio, libro o sección en que estuviere inscrita la propiedad en el Registro. El Registrador, sin el pago de derecho alguno asentará inmediatamente de recibido el aviso, la anotación preventiva al margen de la inscripción de propiedad.
 
-*REFORMADO, P.O. 5 DE JULIO DE 2014*
+*Párrafo reformado POG 05-07-2014*
 
 Si dentro de los sesenta días naturales siguientes a la fecha en que se hubiere firmado la escritura se presentare el testimonio respectivo, su inscripción surtirá efecto contra tercero desde la fecha de la anotación pre-preventiva, la cual se citará en el registro definitivo. Si el testimonio se presenta después, su registro sólo surtirá efectos desde la fecha de su presentación.
 
-*REFORMADO, P.O. 5 DE JULIO DE 2014*
+*Párrafo reformado POG 05-07-2014*
 
 Si fuere privado el documento en que conste alguna de las citadas operaciones, deberán dar el aviso a que se refiere el cuarto párrafo del presente artículo, las instituciones que se mencionan en el artículo 1670, y el mencionado aviso producirá los mismos efectos que el dado por el Notario.
+
+*Párrafo reformado POG 05-07-2014*
 
 ###### Artículo 2486.
 
 La inscripción definitiva de un derecho que haya sido anotado preventivamente, surtirá sus efectos desde la fecha de dicha anotación preventiva.
 
-DE QUIENES PUEDEN PEDIR EL REGISTRO Y DE LA CALIFICACION REGISTRAL
+DE QUIENES PUEDEN PEDIR EL REGISTRO Y DE LA CALIFICACIÓN REGISTRAL
 
 ###### Artículo 2487.
 
@@ -12640,7 +12689,7 @@ En ningún caso la rectificación perjudicará los derechos adquiridos por terce
 
 El concepto rectificado surtirá efectos desde la fecha de la rectificación.
 
-DE LA EXTINCION DE ASIENTOS
+DE LA EXTINCIÓN DE ASIENTOS
 
 ###### Artículo 2497.
 
@@ -12724,7 +12773,9 @@ Podrán cancelarse parcialmente las inscripciones hipotecarias de que se trata, 
 
 Podrá también cancelarse total o parcialmente la hipoteca que garantice tanto títulos nominativos como al portador, por consentimiento de representante común de los tenedores de los títulos, siempre que esté autorizado para ello y declare bajo su responsabilidad que ha recibido el importe por el que cancela.
 
-#### Capítulo TERCERO · DEL REGISTRO DE LA PROPIEDAD INMUEBLE DE LOS TITULOS INSCRIBIBLES Y DE LOS ANOTABLES.
+#### CAPÍTULO TERCERO · DEL REGISTRO DE LA PROPIEDAD INMUEBLE
+
+DE LOS TÍTULOS INSCRIBIBLES Y DE LOS ANOTABLES
 
 ###### Artículo 2511.
 
@@ -12792,7 +12843,7 @@ La inscripción definitiva se efectuará cuando concluya el procedimiento exprop
 
 Salvo los casos en que la anotación cierre el registro, los bienes inmuebles o derechos reales anotados podrán enajenarse y gravarse, pero sin perjuicio del derecho de la persona a cuyo favor se haya hecho la anotación.
 
-DE LA INMATRICULACION
+DE LA INMATRICULACIÓN
 
 ###### Artículo 2515.
 
@@ -12810,41 +12861,77 @@ V. Mediante la inscripción del contrato privado de compraventa autenticado en l
 
 ###### Artículo 2516.
 
-*REFORMADO, P.O. 21 DE ABRIL DE 2001*
-
 El que haya poseído bienes inmuebles por el tiempo y con las condiciones exigidas para prescribirlos y no tenga documento de propiedad o teniéndolo no sea inscribible por defectuoso, si no está en el caso de deducir la acción de prescripción positiva, por no estar inscrita en el Registro Público de la Propiedad del lugar de ubicación de los bienes a favor de persona alguna, podrá demostrar ante juez competente, que ha tenido esa posesión, rindiendo la información testimonial respectiva, suficiente para comprobar la causa generadora de la posesión, conforme lo establece el Código de Procedimientos Civiles.
 
-La información se recibirá con citación del Ministerio Público, al cual se le notificará el auto inicial del procedimiento; de la autoridad municipal; del respectivo registrador de la propiedad; de los colindantes y de las personas a cuyo nombre se expidan las boletas del impuesto predial. Los testigos deberán ser cuando menos tres, de notorio arraigo en el lugar de la ubicación de los bienes a que la información se refiere. Cualquiera de las personas indicadas podrá oponerse, con pruebas idóneas, al trámite del procedimiento.
+*Párrafo reformado POG 14-09-1988*
+
+*Párrafo reformado POG 07-06-1995*
+
+*Párrafo reformado POG 21-04-2001*
+
+La información se recibirá con citación del Ministerio Público, al cual se le notificará el auto inicial del procedimiento; de la autoridad municipal; del respectivo registrador de la propiedad; de los colindantes y de las personas a cuyo nombre se expidan las boletas del impuesto predial. Los testigos deberán ser cuando menos tres, de notorio arraigo en el lugar de la ubicación de los bienes a que la información se refiere. Cualquiera de las personas indicadas podrá oponerse, con pruebas idóneas al trámite del procedimiento.
+
+*Párrafo adicionado POG 07-06-1995*
+
+*Párrafo reformado POG 21-04-2001*
 
 A la información se le acompañarán los siguientes documentos:
 
 I. Certificado del Registro Público que demuestre que los bienes no están inscritos;
 
+*Fracción reformada POG 21-04-2001*
+
 II. Certificados del estado actual del inmueble en los registros fiscales de las oficinas rentísticas del Estado;
 
-*REFORMADA, P.O. 21 DE FEBRERO DE 2018*
+*Fracción reformada POG 21-04-2001*
 
 III. Dictamen de la Secretaría de Desarrollo Urbano, Vivienda y Ordenamiento Territorial del Gobierno del Estado, declarando procedente la solicitud en lo que a ésta le corresponda;
 
-IV. Un plano de ubicación y localización del bien expedido y aprobado por las autoridades catastrales estatales y municipales;
+*Fracción reformada POG 21-04-2001*
+
+*Fracción reformada POG 21-02-2018*
+
+IV. Un plano de la ubicación y localización del bien expedido y aprobado por las autoridades catastrales estatales y municipales;
+
+*Fracción adicionada POG 21-04-2001*
 
 V. Opinión del H. Ayuntamiento Municipal de la ubicación del inmueble; y
 
+*Fracción adicionada POG 21-04-2001*
+
 VI. Si se trata de predios rústicos, se acompañarán además, certificados del Registro Agrario Nacional y de la Dirección de Fraccionamientos Rurales del Gobierno del Estado, en las que se acredite que él o los inmuebles no se encuentran sujetos a las leyes correspondientes.
+
+*Párrafo con sus fracciones adicionado POG 14-09-1988*
+
+*Fracción reformada POG 21-04-2001*
 
 El Dictamen y Certificados a que se refieren las fracciones III y IV, los solicitará directamente el Juez que conozca del asunto y las autoridades involucradas lo expedirán en un término no mayor de 30 días naturales contados a partir del día siguiente en que conste que fue recibido el oficio de solicitud. Transcurrido el término sin que se haya expedido, se tendrá por contestado en sentido negativo.
 
+*Párrafo reformado POG 14-09-1988*
+
+*Párrafo reformado POG 07-06-1995*
+
+*Párrafo reformado POG 21-04-2001*
+
 El Juez o Secretario de Acuerdos correspondiente, deberán practicar antes de recibir la información testimonial, inspección de los inmuebles de que se trate citando posteriormente a los colindantes.
 
+*Párrafo adicionado POG 07-06-1995*
+
+*Párrafo reformado POG 21-04-2001*
+
 Una vez debidamente comprobada la posesión, el Juez declarará que el poseedor se ha convertido en propietario, en virtud de la prescripción, y tal declaración se tendrá como título de propiedad y será inscrita en el Registro Público de la Propiedad.
+
+*Párrafo adicionado POG 07-06-1995*
+
+*Párrafo reformado POG 21-04-2001*
 
 ###### Artículo 2517.
 
 El que tenga una posesión apta para prescribir, de bienes inmuebles no inscritos en el Registro en favor de persona alguna, aún antes de que transcurra el tiempo necesario para prescribir, puede registrar su posesión mediante resolución judicial que dicte el Juez competente ante quien la acredite del modo que fije el Código de Procedimientos Civiles.
 
-*REFORMADO, P.O. 14 DE SEPTIEMBRE DE 1988*
-
 A la solicitud acompañará los documentos que se mencionan en el Artículo anterior.
+
+*Párrafo reformado POG 14-09-1988*
 
 Las declaraciones de los testigos versarán sobre el hecho de la posesión, sobre los requisitos que deben tener para servir de base a la prescripción adquisitiva y sobre el origen de la posesión.
 
@@ -12854,9 +12941,9 @@ Las inscripciones de posesión expresarán las circunstancias exigidas para las 
 
 ###### Artículo 2517 Bis.
 
-*ADICIONADO, P.O. 21 DE FEBRERO DE 2018*
-
 Cuando se trate de bienes inmuebles destinados a la prestación de servicios públicos, así como a la infraestructura de los Entes Públicos estatales o municipales no inscritos en el registro en favor de persona alguna, no será necesario registrar la posesión como apta para producir la prescripción.
+
+*Adicionado POG 21-02-2018*
 
 ###### Artículo 2518.
 
@@ -12884,7 +12971,7 @@ A) Un certificado del Registro Público de la Propiedad que acredite que el bien
 
 B) Las boletas que comprueben que el predio está al corriente en el pago del impuesto predial;
 
-C) Un informe de las Oficinas Rentísiticas del Estado en que conste el nombre de la persona que tiene registrado en el padrón correspondiente el predio;
+C) Un informe de las Oficinas Rentísticas del Estado en que conste el nombre de la persona que tiene registrado en el padrón correspondiente el predio;
 
 II. Que en tal promoción manifieste bajo protesta de decir verdad, si está poseyendo el predio o el nombre del poseedor en su caso;
 
@@ -12930,7 +13017,7 @@ V. Los nombres de las personas físicas o morales a cuyo favor se haga la inscri
 
 VI. La Naturaleza del hecho o negocio jurídico; y
 
-VI. La fecha del título, número, si lo tuviere, y el funcionario que lo haya autorizado.
+VII. La fecha del título, número, si lo tuviere, y el funcionario que lo haya autorizado.
 
 ###### Artículo 2525.
 
@@ -12974,7 +13061,7 @@ Los asientos podrán anularse por resolución judicial con audiencia de los inte
 
 La nulidad de los asientos de que se trata en el artículo anterior no perjudicará el derecho anteriormente adquirido por un tercero protegido con arreglo al artículo 2478.
 
-#### Capítulo CUARTO · DEL REGISTRO DE OPERACIONES SOBRE MUEBLES
+#### CAPÍTULO CUARTO · DEL REGISTRO DE OPERACIONES SOBRE MUEBLES
 
 ###### Artículo 2532.
 
@@ -13000,7 +13087,7 @@ IV. El precio y la forma de pago estipulados en el contrato, y en su caso, el im
 
 V. La fecha en que se extienda y la firma del Registrador.
 
-#### Capítulo QUINTO · DEL REGISTRO DE PERSONAS JURIDICAS COLECTIVAS
+#### CAPÍTULO QUINTO · DEL REGISTRO DE PERSONAS JURIDÍCAS COLECTIVAS
 
 ###### Artículo 2534.
 

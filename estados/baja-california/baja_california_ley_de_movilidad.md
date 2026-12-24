@@ -7,18 +7,18 @@ jurisdiction: Baja California
 published: '2020-03-27'
 last_reform: '2025-10-03'
 articles: 260
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=142411&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
+source: https://www.congresobc.gob.mx/Documentos/ProcesoParlamentario/Leyes/TOMO_VII/20251003_LEYMOVILIDAD.DOC
+publisher: H. Congreso del Estado de Baja California
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Ley de Movilidad Sustentable y Transporte del Estado de Baja California
 
-### Título I · DISPOSICIONES GENERALES
+### TÍTULO I · DISPOSICIONES GENERALES
 
-#### Capítulo I · GENERALIDADES
+#### CAPÍTULO I · GENERALIDADES
 
 ###### Artículo 1.
 
@@ -42,7 +42,7 @@ II. Aforo: Es el conteo de vehículos, usuarios o mercancías realizado durante 
 
 III. Alimentador Complementario: Es el concesionario y/o permisionario del transporte público que opera y presta el servicio en sus rutas autorizadas, mismas que sin ser parte integrante de un subsistema, convergen con el mismo con la finalidad de generar una movilidad efectiva para el público usuario; para lo cual deberá celebrar los acuerdos y/o convenios necesarios con los Sistemas Integrados de Transporte y con los operadores autorizados para la prestación del servicio público en el Subsistema que corresponda. Los acuerdos y/o convenios celebrados entre los operadores autorizados y quien pretende colaborar bajo la figura de alimentador complementario deberán ser autorizados expresamente por el Instituto;
 
-IV. Algoritmos electrónicos: Es un conjunto de instrucciones o reglas definidas y no ambiguas, ordenas (sic) y finitas que permiten solucionar un problema, realizar un cómputo, procesar datos y llevar a cabo otras tareas o actividades conexas o relacionas (sic) a la movilidad y el transporte;
+IV. Algoritmos electrónicos: Es un conjunto de instrucciones o reglas definidas y no ambiguas, ordenas y finitas que permiten solucionar un problema, realizar un cómputo, procesar datos y llevar a cabo otras tareas o actividades conexas o relacionas a la movilidad y el transporte;
 
 V. Amonestación de Supervisión Mecánica: Prevención que se hace, en la hoja de revisión mecánica, a los concesionarios y permisionarios, para que procedan a efectuar las reparaciones o mejorar las condiciones físicas del vehículo revisado;
 
@@ -80,7 +80,7 @@ XXI. Conductor: Es la persona física encargada de conducir o manejar un vehícu
 
 XXII. Ciclista: Al conductor de vehículo de tracción humana a pedales o asistido por tracción eléctrica;
 
-XXIII. Cierre de Circuito: Son los espacios físicos permitidos en los que, sin realizar base, se efectúa el despacho de los vehículos destinadas (sic) al servicio público de transporte de pasajeros para iniciar o terminar su itinerario, incluyen maniobras de ascenso y descenso y en el que se controla el intervalo de salidas entre una y otra (sic) vehículo;
+XXIII. Cierre de Circuito: Son los espacios físicos permitidos en los que, sin realizar base, se efectúa el despacho de los vehículos destinadas al servicio público de transporte de pasajeros para iniciar o terminar su itinerario, incluyen maniobras de ascenso y descenso y en el que se controla el intervalo de salidas entre una y otra vehículo;
 
 XXIV. Competencia desleal o ruinosa: Se considera competencia desleal y ruinosa la práctica ilegal de cualquier persona física o moral que oferte, promocione, comercialice, explote o preste el servicio de transporte, sin contar con permiso o concesión expedida por el Instituto. O bien cuando un prestador de servicio de transporte afecte indebidamente de manera directa en la prestación del servicio con consecuencias negativamente a su aforo a otro concesionario, permisionario o autorizado y que contravenga la presente Ley, su Reglamento o disposiciones aplicables;
 
@@ -90,9 +90,9 @@ XXVI. Consejo: El Consejo Consultivo de Movilidad y Transporte;
 
 XXVII. Derecho de vía: Zona afecta a una vía pública en ambos lados de ésta, con las medidas que determine el Reglamento de la presente Ley;
 
-XXVIII. Elementos de Identificación Vehicular: Los aditamentos, documentos, gafetes o medios electrónicos expedidos por la Secretaría de Hacienda a través de la Oficina Recaudadora y en coordinación con el Instituto autorizadas (sic) para ello en los que constan la autorización, permisos, concesión e identificaciones para la movilidad sustentable que comprenden las calcomanías, placas y tarjetas de circulación, siempre y cuando se cumplan los requisitos establecidos en la presente Ley y la normatividad aplicable;
+XXVIII. Elementos de Identificación Vehicular: Los aditamentos, documentos, gafetes o medios electrónicos expedidos por la Secretaría de Hacienda a través de la Oficina Recaudadora y en coordinación con el Instituto autorizadas para ello en los que constan la autorización, permisos, concesión e identificaciones para la movilidad sustentable que comprenden las calcomanías, placas y tarjetas de circulación, siempre y cuando se cumplan los requisitos establecidos en la presente Ley y la normatividad aplicable;
 
-XXIX. Empresas de redes de transporte: Empresas de Redes de Transporte (sic): Son aquellas personas físicas o morales cuyo servicio se limita exclusivamente a intermediar vía electrónica la oferta, contratación y pago de servicios de transporte público o privado, vinculando a través de dicha aplicación a usuarios con prestadores del servicio en cualquiera de sus modalidades autorizados y registrados por la autoridad competente;
+XXIX. Empresas de redes de transporte: Empresas de Redes de Transporte: Son aquellas personas físicas o morales cuyo servicio se limita exclusivamente a intermediar vía electrónica la oferta, contratación y pago de servicios de transporte público o privado, vinculando a través de dicha aplicación a usuarios con prestadores del servicio en cualquiera de sus modalidades autorizados y registrados por la autoridad competente;
 
 XXX. Equipamiento vial o de transporte: El conjunto de espacios y edificaciones de uso predominantemente público donde se proporciona un servicio de movilidad y transporte a la población, que contribuye a su bienestar y a su desarrollo económico, social y cultural;
 
@@ -112,7 +112,7 @@ XXXVII. Infraestructura vial: Todos los sistemas de comunicación y transporte d
 
 XXXVIII. Instituto: El Instituto de Movilidad Sustentable del Estado de Baja California;
 
-XXXIX. Intermodalidad: La característica de un sistema de transporte en la (sic) cual se utilizan de forma integrada al menos dos modos de transporte diferentes para completar la cadena de traslado puerta a puerta;
+XXXIX. Intermodalidad: La característica de un sistema de transporte en la cual se utilizan de forma integrada al menos dos modos de transporte diferentes para completar la cadena de traslado puerta a puerta;
 
 XL. Ley: Ley de Movilidad Sustentable y Transporte del Estado de Baja California;
 
@@ -120,7 +120,7 @@ XLI. Maquinaria agrícola, de construcción o industrial: Es aquella autopropuls
 
 XLII. Menor de Edad: El conductor de vehículo o motocicleta, respectivamente, distinto a los reservados para operadores, con edad de 16 o 17 años;
 
-XLIII. Minibús: Vehículo automotor diseñado y equipado para transporte público o privado de pasajeros con diseño de fábrica, el cual cuentan (sic) con capacidad que determinará el Reglamento de esta Ley;
+XLIII. Minibús: Vehículo automotor diseñado y equipado para transporte público o privado de pasajeros con diseño de fábrica, el cual cuentan con capacidad que determinará el Reglamento de esta Ley;
 
 XLIV. Mobiliario urbano: Los elementos complementarios al equipamiento urbano, ya sean fijos, móviles, permanentes o temporales, ubicados en la vía pública o en espacios públicos formando parte de la imagen de las comunidades del Estado, los que, según su función, se aplican para el descanso, esparcimiento, deporte, comunicación, información, necesidades fisiológicas, comercio, seguridad, higiene, servicio, jardinería, así como aquellos otros muebles que determinen la Secretaría de Infraestructura, Desarrollo Urbano y Reordenamiento Territorial;
 
@@ -156,7 +156,7 @@ LIX. Prácticas restrictivas del comercio aplicado a la movilidad y el transport
 
 LX. Prestadores del servicio de transporte bajo demanda mediante aplicaciones móviles: Propietarios del vehículo autorizado por el Instituto para prestar el servicio de transporte a través de una plataforma tecnológica operada por una empresa de redes de transporte en los términos de la presente Ley y su Reglamento;
 
-LXI. Radio Taxi: Son los vehículos automotores de alquiler sin itinerario fijo que se contrata para viajes pactados consensualmente, equipados para el transporte de personas con capacidad conforme las disposiciones de esta Ley y su Reglamento, el cual está conectado con una central de radio que comunica al operador con su usuario. La tarifa a pagar por el servicio prestado se determina atendiendo a la tarifa autorizada mediante el taxímetro o con algoritmos electrónicos administradas (sic) mediante plataformas de tecnologías; que tendrán una antigüedad menor a 6 años de su fecha de fabricación;
+LXI. Radio Taxi: Son los vehículos automotores de alquiler sin itinerario fijo que se contrata para viajes pactados consensualmente, equipados para el transporte de personas con capacidad conforme las disposiciones de esta Ley y su Reglamento, el cual está conectado con una central de radio que comunica al operador con su usuario. La tarifa a pagar por el servicio prestado se determina atendiendo a la tarifa autorizada mediante el taxímetro o con algoritmos electrónicos administradas mediante plataformas de tecnologías; que tendrán una antigüedad menor a 6 años de su fecha de fabricación;
 
 LXII. Recorrido: Descripción detallada de las vialidades por las que transitan los vehículos del servicio de transporte de personal;
 
@@ -164,11 +164,11 @@ LXIII. Reglamento: El Reglamento de la presente Ley;
 
 LXIV. Responsabilidad civil del pasajero: Cláusula o cobertura amparada en un contrato de seguro mediante la cual el concesionario, permisionario o autorizado se encuentra asegurado mediante póliza de seguro por la cual se obliga a indemnizar hasta por un monto determinado a los pasajeros, por las lesiones, muerte o daños ocasionados al momento de un siniestro o accidente y con motivo de los servicios de transporte prestados;
 
-LXV. Responsabilidad civil de daños a tercero (sic): Cláusula o cobertura contenida en un contrato de seguro mediante la cual la empresa o institución aseguradora se obliga en nombre del asegurado y hasta por un monto determinado a responder por el pago de la responsabilidad civil en que incurra, con el consentimiento expreso o tácito del concesionario o permisionario, quien use el vehículo y que a consecuencia de dicho uso cause daños a terceros en sus bienes, lesiones corporales o la muerte;
+LXV. Responsabilidad civil de daños a tercero: Cláusula o cobertura contenida en un contrato de seguro mediante la cual la empresa o institución aseguradora se obliga en nombre del asegurado y hasta por un monto determinado a responder por el pago de la responsabilidad civil en que incurra, con el consentimiento expreso o tácito del concesionario o permisionario, quien use el vehículo y que a consecuencia de dicho uso cause daños a terceros en sus bienes, lesiones corporales o la muerte;
 
 LXVI. Responsabilidad civil complementaria: Cláusula o cobertura de un contrato de seguro que cubre los costos que superan los límites de otras coberturas de seguro, en este caso opera en exceso de la cobertura de responsabilidad civil por daños a terceros y ampara la responsabilidad civil en que incurra el asegurado con cualquier persona que con su consentimiento expreso o tácito use el vehículo y que a consecuencia de dicho uso cause lesiones corporales o la muerte a terceros;
 
-LXVII. Ruta: El trayecto con origen y destino que podrá ser troncal, alimentadora, integrada a un corredor o formar parte de un sistema integrado de transporte o no, autorizadas o concesionadas (sic) por el Instituto;
+LXVII. Ruta: El trayecto con origen y destino que podrá ser troncal, alimentadora, integrada a un corredor o formar parte de un sistema integrado de transporte o no, autorizadas o concesionadas por el Instituto;
 
 LXVIII. Servicios conexos: Los servicios vinculados a la operación de los Sistemas Integrados de Transporte en el Estado, y que son necesarios para garantizar su calidad, confiabilidad, continuidad y seguridad, entre los que se podrán incluir: servicios de pre y post pago mediante tarjeta electrónica, monitoreo por sistemas de posicionamiento global o GPS, sistemas de semaforización inteligente, entre otros, que se definirán en la presente Ley y su Reglamento;
 
@@ -196,13 +196,13 @@ LXXIX. Terminal: Es la estación vehicular autorizada por el Instituto para inic
 
 LXXX. Transporte escolar: Servicio de transporte público o privado destinado al transporte de estudiantes de las instituciones educativas y que opera en términos del permiso otorgado bajo esta modalidad. Este servicio se presta en autobuses y minibuses de distinta capacidad, diseñados de origen especialmente para tal fin;
 
-LXXXI. Transporte de personal: Servicio de transporte público o privado destinado principalmente al traslado de trabajadores, dependientes o personas vinculadas a las empresas, industrias o fuentes de trabajo en que laboran, prestan sus servicios o mantienen relación comercial o profesional; con horario, precio, recorrido, origen y destino variables y dinámicos de acuerdo con las necesidades del cliente o usuario, y que opera en los términos del título (sic) concesión otorgado;
-
-*REFORMADA, P.O. 16 DE FEBRERO DE 2024*
+LXXXI. Transporte de personal: Servicio de transporte público o privado destinado principalmente al traslado de trabajadores, dependientes o personas vinculadas a las empresas, industrias o fuentes de trabajo en que laboran, prestan sus servicios o mantienen relación comercial o profesional; con horario, precio, recorrido, origen y destino variables y dinámicos de acuerdo con las necesidades del cliente o usuario, y que opera en los términos del título concesión otorgado;
 
 LXXXII. Transporte turístico: Servicio de transporte público destinado al transporte de personas a lugares de interés turístico o cultural en general; no está sujeto a horario y tarifa fija. Este servicio se presta en autobús y microbús de distinta capacidad o en su caso en vehículos automotor y de propulsión humana acondicionados especialmente para tal fin;
 
-LXXXIII. Trasbordo: La transferencia de bienes o personas de un vehículo de transporte a otra (sic), dentro de un sistema integrado de transporte o de movilidad, los cuales deberán de compartir servicios conexos según lo disponga el Reglamento de esta Ley;
+*Fracción Reformada*
+
+LXXXIII. Trasbordo: La transferencia de bienes o personas de un vehículo de transporte a otra, dentro de un sistema integrado de transporte o de movilidad, los cuales deberán de compartir servicios conexos según lo disponga el Reglamento de esta Ley;
 
 LXXXIV. UMA: La Unidad de Medida y Actualización (UMA);
 
@@ -215,6 +215,8 @@ LXXXVII. Vías Públicas: Las banquetas, ciclovías, calles, calzadas, avenidas,
 a) Los predios destinados a los fines públicos del tránsito peatonal, vehicular y al transporte masivo, así como para las diferentes modalidades de taxi;
 
 b) Los caminos públicos de jurisdicción estatal y municipal destinados temporal o permanentemente al tránsito de personas y vehículos, incluyendo el área del derecho de vía de los mismos; así como las vialidades de uso común de los condóminos, cuando su ubicación geográfica permitan el libre tránsito peatonal, vehicular o de transporte, sea necesario para la unión entre dos o más puntos de intersección con zonas urbanas y metropolitanas.
+
+*Artículo Reformado*
 
 ###### Artículo 3.
 
@@ -250,15 +252,13 @@ Las acciones relativas a la movilidad y el transporte se regulan mediante actos 
 
 ###### Artículo 5.
 
-*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 26 DE MAYO DE 2023*
-
 Las disposiciones de la presente Ley regularán entre otros aspectos, de manera enunciativa y no limitativa, lo siguiente:
 
 I. Las acciones tendientes para garantizar que la movilidad y el transporte de las personas se realicen en condiciones que satisfagan la libertad de tránsito, la seguridad, el libre acceso, así como los requisitos de calidad apropiados a cada tipo de servicio, de manera que no afecten el orden de las vías públicas de circulación local y la circulación vial respetando el medio ambiente;
 
-*REFORMADA, P.O. 26 DE MAYO DE 2023*
-
 II. Que los servicios de transporte público se presten garantizando puntualidad, higiene, orden, seguridad, generalidad, accesibilidad, uniformidad, continuidad, adaptabilidad, permanencia, oportunidad, eficacia, eficiencia, sustentabilidad, medio ambiente sano y económico, conforme a lo dispuesto en la presente Ley y su Reglamento;
+
+*Fracción Reformada*
 
 III. Que las acciones relativas a la construcción, administración y aprovechamiento de las obras de infraestructura previstas en esta Ley se orienten a facilitar la movilidad motorizada, no motorizada y medios de transporte sustentables;
 
@@ -280,6 +280,8 @@ XI. Los esquemas de coordinación institucional que deben ejecutar el Estado y l
 
 XII. La promoción y fomento en la población para la adopción de nuevos hábitos de movilidad urbana sostenible y la prevención de accidentes que coadyuven a mejorar las condiciones en que se realizan los desplazamientos de la población, lograr una sana convivencia en las calles, respetar el desplazamiento del peatón y su preferencia, prevenir conflictos de tránsito, desestimular el uso del automóvil particular e impulsar el uso intensivo del transporte público y no motorizado.
 
+*Artículo Reformado*
+
 ###### Artículo 6.
 
 En el Estado de Baja California se considera de utilidad pública en materia de movilidad:
@@ -292,7 +294,7 @@ III. Los derechos de los usuarios.
 
 Los demás que se establezcan en la presente Ley, su Reglamento y demás normatividad jurídica aplicable.
 
-#### Capítulo II · DERECHOS DE LAS PERSONAS EN MATERIA DE MOVILIDAD
+#### CAPÍTULO II · DERECHOS DE LAS PERSONAS EN MATERIA DE MOVILIDAD
 
 ###### Artículo 7.
 
@@ -300,7 +302,7 @@ Para efectos de salvaguardar los derechos de las personas a la movilidad, se deb
 
 I. El derecho de preferencia a los peatones, personas con discapacidad y sus perros guías, adultos mayores, mujeres embarazadas o con infantes, ciclistas y los usuarios del transporte público, quienes gozarán de preferencia sobre los vehículos en todos los cruceros o zonas de paso peatonal y se les brindarán obligatoriamente las facilidades necesarias para abordar el vehículo del transporte público en todas sus modalidades,
 
-II. Establecer las medidas necesarias, que garanticen al usuario el derecho el (sic) servicio público de transporte en forma regular, continua, uniforme, permanente e ininterrumpida y en las mejores condiciones de seguridad, comodidad, higiene y eficiencia en apego a la normatividad aplicable;
+II. Establecer las medidas necesarias, que garanticen al usuario el derecho el servicio público de transporte en forma regular, continua, uniforme, permanente e ininterrumpida y en las mejores condiciones de seguridad, comodidad, higiene y eficiencia en apego a la normatividad aplicable;
 
 III. Establecer los mecanismos de recepción de quejas y denuncias de los usuarios del servicio ante el Instituto de cualquier irregularidad en la prestación del servicio de transporte público o cualquier tema inherente a la movilidad en el Estado;
 
@@ -309,8 +311,6 @@ IV. Realizar las acciones necesarias a fin de que el sistema de movilidad no dis
 V. Las demás que se establezcan en la normatividad aplicable.
 
 ###### Artículo 8.
-
-*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 26 DE MAYO DE 2023*
 
 Los usuarios del transporte público tendrán los siguientes derechos:
 
@@ -330,13 +330,15 @@ VII. Recibir boleto con seguro de pasajero el cual podrá ser de manera física 
 
 VIII. El ascenso y descenso en las paradas autorizadas;
 
-IX. Ser indemnizado en el caso de cualquier accidente o imprevisto durante el uso del transporte por el prestador del servicio de transporte mediante póliza de seguros (sic) emitida por una sociedad mutualista debidamente acreditadas y certificadas (sic) por la Comisión Nacional de Seguros y Fianzas, en los términos de la normatividad aplicable;
-
-*REFORMADA, P.O. 26 DE MAYO DE 2023*
+IX. Ser indemnizado en el caso de cualquier accidente o imprevisto durante el uso del transporte por el prestador del servicio de transporte mediante póliza de seguros emitida por una sociedad mutualista debidamente acreditadas y certificadas por la Comisión Nacional de Seguros y Fianzas, en los términos de la normatividad aplicable;
 
 X. A la prestación del servicio público de transporte en forma regular, continúa, uniforme, permanente e ininterrumpida y en las mejores condiciones, comodidad, eficiencia y condiciones óptimas medioambientales; y,
 
+*Fracción Reformada*
+
 XI. Conocer y escoger la ruta o recorrido que considere más adecuado para su destino. Si el usuario no opta por decidir el recorrido concreto, el servicio siempre será aquel que siga la ruta previsiblemente más corta, señalando el conductor al usuario la distancia y el tiempo estimados de duración del servicio.
+
+*Artículo Reformado*
 
 ###### Artículo 9.
 
@@ -352,7 +354,7 @@ A efecto de garantizar la movilidad de los adultos mayores se promoverán conven
 
 Las aceras de las vías públicas, sólo deberán ser utilizadas para el tránsito de las personas con discapacidad y por los peatones, con las excepciones que determinen las autoridades dentro de su respectiva competencia y para dar espacio a la infraestructura ciclista, exceptuando aquella destinada para la circulación.
 
-Para efecto de lo anterior, el Instituto tendrá la facultad de regular los colores en las guarniciones de las banquetas que prohíben o delimitan el estacionamiento, conforme a lo dispuesto en el Reglamento de la presente esta (sic) Ley.
+Para efecto de lo anterior, el Instituto tendrá la facultad de regular los colores en las guarniciones de las banquetas que prohíben o delimitan el estacionamiento, conforme a lo dispuesto en el Reglamento de la presente esta Ley.
 
 ###### Artículo 12.
 
@@ -360,11 +362,11 @@ Adicionalmente a los derechos que corresponden a los peatones en general, ciclis
 
 Las autoridades y concesionarios deberán otorgar las facilidades necesarias para el abordaje de los vehículos de transporte público en los términos de la presente Ley.
 
-##### Sección I · DE LOS DERECHOS DE LAS PERSONAS CON DISCAPACIDAD
+##### SECCIÓN I · DE LOS DERECHOS DE LAS PERSONAS CON DISCAPACIDAD
 
 ###### Artículo 13.
 
-Los operadores del servicio público de transporte, tienen la obligación de auxiliar en el ascenso, transportación y descenso, a los usuarios que padezcan alguna discapacidad temporal o permanente y personas adultas mayores, por lo que el Instituto promoverá el derecho de las personas con discapacidad, sin discriminación de ningún tipo, al acceso al transporte, los sistemas y servicios conexos de pago y prepago, particularmente aquellas (sic) que contribuyan a su independencia y desarrollo integral, para efecto de lo anterior se llevarán a cabo las siguientes acciones:
+Los operadores del servicio público de transporte, tienen la obligación de auxiliar en el ascenso, transportación y descenso, a los usuarios que padezcan alguna discapacidad temporal o permanente y personas adultas mayores, por lo que el Instituto promoverá el derecho de las personas con discapacidad, sin discriminación de ningún tipo, al acceso al transporte, los sistemas y servicios conexos de pago y prepago, particularmente aquellas que contribuyan a su independencia y desarrollo integral, para efecto de lo anterior se llevarán a cabo las siguientes acciones:
 
 I. Establecer mecanismos de coordinación con autoridades competentes y empresas privadas, a fin de elaborar normas y programas que garanticen a las personas con discapacidad, la accesibilidad, seguridad, comodidad, calidad y funcionalidad en los medios de transporte de competencia estatal;
 
@@ -372,23 +374,25 @@ II. Promover que, en la concesión del servicio de transporte público, los veh�
 
 III. Promover en el ámbito de su competencia programas y campañas de educación vial, y respeto hacia las personas con discapacidad en su tránsito por la vía y lugares públicos, así como para evitar cualquier tipo de discriminación en el uso del transporte público;
 
-*REFORMADA, P.O. 3 DE OCTUBRE DE 2025*
-
 IV. Promover la suscripción de convenios con los concesionarios y permisionarios, para difundir una imagen de las personas con discapacidad que sea compatible con el propósito de esta Ley y los derechos humanos;
 
-*REFORMADA, P.O. 3 DE OCTUBRE DE 2025*
+*Fracción Reformada*
 
 V. Promover convenios con los concesionarios del transporte público a fin de que las personas con discapacidad gocen de descuentos en las tarifas de los servicios de transporte público; y,
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 3 DE OCTUBRE DE 2025*
+*Fracción Reformada*
 
 VI. Promover la capacitación de las personas que operan los servicios de transporte público en Lengua de Señas Mexicana, la cual consiste en una serie de signos gestuales articulados con las manos y acompañados de expresiones faciales, mirada intencional y movimiento corporal, que posee su propia sintaxis, gramática y léxico.
+
+*Fracción Adicionada*
+
+*Artículo Reformado*
 
 ###### Artículo 14.
 
 Los servicios públicos de transporte implementarán el uso de tecnología y aditamentos auxiliares que permitan a la comunidad con discapacidad visual o auditiva a ejercer sus derechos de movilidad.
 
-#### Capítulo III · OBLIGACIONES DE LAS PERSONAS EN MATERIA DE MOVILIDAD
+#### CAPÍTULO III · OBLIGACIONES DE LAS PERSONAS EN MATERIA DE MOVILIDAD
 
 ###### Artículo 15.
 
@@ -396,7 +400,7 @@ Todas las personas que transiten por las vías públicas están obligadas a cump
 
 ###### Artículo 16.
 
-Los operadores, conductores, motociclistas, ciclistas, peatones y usuarios del sistema de transporte estarán obligados a vigilar y cumplir los lineamientos de (sic) establecen esta Ley y su Reglamento, así como las disposiciones establecidas en planes, programas y normatividad aplicable.
+Los operadores, conductores, motociclistas, ciclistas, peatones y usuarios del sistema de transporte estarán obligados a vigilar y cumplir los lineamientos de establecen esta Ley y su Reglamento, así como las disposiciones establecidas en planes, programas y normatividad aplicable.
 
 ###### Artículo 17.
 
@@ -422,9 +426,9 @@ VII. Queda prohibido el uso de bocinas que reproduzcan sonidos estridentes; y,
 
 VIII. No hacer uso de los asientos reservados para personas con discapacidad, mujeres embarazadas o adultos mayores, cuando algunas de estas personas viajen de pie.
 
-### Título II · DE LA COMPETENCIA DE LAS AUTORIDADES EN MATERIA DE MOVILIDAD
+### TÍTULO II · DE LA COMPETENCIA DE LAS AUTORIDADES EN MATERIA DE MOVILIDAD
 
-#### Capítulo I · DISPOSICIONES GENERALES
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 19.
 
@@ -468,27 +472,29 @@ Para el debido cumplimiento de la presente Ley, corresponde a la Secretaría de 
 
 Para el debido cumplimiento de la presente Ley corresponde a la Secretaría de Infraestructura, Desarrollo Urbano y Reordenación Territorial, las atribuciones previstas en la Ley de Movilidad Sustentable y Transporte del Estado de Baja California, Ley de Desarrollo Urbano del Estado de Baja California y la Ley Orgánica de la Administración Pública del Estado de Baja California y demás disposiciones aplicables.
 
-#### Capítulo II · DEL INSTITUTO
+#### CAPÍTULO II · DEL INSTITUTO
 
 ###### Artículo 26.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE MARZO DE 2023*
-
 El Instituto, es un organismo público descentralizado, con personalidad jurídica y patrimonio propio, el cual tiene por objeto planificar, regular, controlar, administrar y gestionar la movilidad y el transporte público de personas y bienes en todas sus modalidades, garantizando las condiciones y derechos para el desplazamiento de las personas de manera segura, igualitaria, sustentable, eficiente, así como el combate a la contaminación.
+
+*Párrafo Reformado*
 
 Para la eficiente atención de sus asuntos, el Instituto contará con la estructura, administrativa, ejecutiva y operativa que considere necesaria, para el cumplimiento de las atribuciones señaladas en la presente Ley y su Reglamento, coordinándose con los diferentes órdenes de Gobierno.
 
 La vigilancia del Instituto quedará a cargo de un Órgano Interno de Control en los términos de la Ley aplicable.
 
+*Artículo Reformado*
+
 ###### Artículo 27.
 
-Además de las atribuciones previstas en su Decreto de Creación, el Instituto de Movilidad Sustentable del Estado de Baja California, contará con las atribuciones que disponga la presente Ley, su Reglamento y más (sic) disposiciones aplicables.
+Además de las atribuciones previstas en su Decreto de Creación, el Instituto de Movilidad Sustentable del Estado de Baja California, contará con las atribuciones que disponga la presente Ley, su Reglamento y más disposiciones aplicables.
 
 ###### Artículo 28.
 
 El Instituto se regirá por una Junta de Gobierno la cual será la autoridad administrativa superior del Instituto, que quedará integrada por un presidente que será el Secretario General de Gobierno, como coordinador del sector correspondiente; un Secretario Técnico que será el Director General del Instituto y cinco vocales titulares de las siguientes dependencias:
 
-I. Secretaría General (sic) Gobierno;
+I. Secretaría General Gobierno;
 
 II. Secretaría de Hacienda del Estado;
 
@@ -502,7 +508,7 @@ La Junta de Gobierno podrá invitar a instituciones, organizaciones sociales y p
 
 ###### Artículo 29.
 
-Además de las atribuciones y obligaciones previstas en su Decreto de Creación, el Director General del Instituto contará con las atribuciones dispuestas en la presente Ley, su Reglamento y más (sic) disposiciones aplicables.
+Además de las atribuciones y obligaciones previstas en su Decreto de Creación, el Director General del Instituto contará con las atribuciones dispuestas en la presente Ley, su Reglamento y más disposiciones aplicables.
 
 ###### Artículo 30.
 
@@ -512,7 +518,7 @@ Al frente del Instituto habrá un Director General, quién será nombrado y remo
 
 El Director General es mandatario con representación, investido de atribuciones ejecutivas y administrativas por lo que será responsable del funcionamiento del Instituto, conforme lo dispuesto en el Decreto de Creación del Instituto, la presente Ley, su Reglamento y demás disposiciones aplicables.
 
-#### Capítulo III · DE LA COMPETENCIA Y ATRIBUCIONES DE LOS MUNICIPIOS
+#### CAPÍTULO III · DE LA COMPETENCIA Y ATRIBUCIONES DE LOS MUNICIPIOS
 
 ###### Artículo 32.
 
@@ -526,7 +532,7 @@ III. Vigilar en el ámbito de su competencia, el cumplimiento de esta Ley, su Re
 
 IV. Celebrar convenios con el Instituto a efecto de coordinarse y cooperar para hacer eficiente y sustentable la movilidad, los servicios de transporte, y el tránsito;
 
-V. Ordenar, regular y administrar los servicios y obras de vialidad y tránsito en los centros de población ubicados en su territorio y en las vías públicas de jurisdicción municipal, conforme a las disposiciones de esta Ley (sic) en sus reglamentos respectivos;
+V. Ordenar, regular y administrar los servicios y obras de vialidad y tránsito en los centros de población ubicados en su territorio y en las vías públicas de jurisdicción municipal, conforme a las disposiciones de esta Ley en sus reglamentos respectivos;
 
 VI. Dictar medidas para mejorar la infraestructura vial y los sistemas de control de tránsito de jurisdicción municipal en términos de esta Ley;
 
@@ -548,29 +554,31 @@ XIV. Determinar y solicitar, en su jurisdicción territorial, la instalación de
 
 XV. Solicitar al Instituto asesoría y apoyo para realizar los estudios técnicos y acciones en materia de movilidad urbana, vialidad y tránsito;
 
-*REFORMADA, P.O. 26 DE ENERO DE 2024*
-
 XVI. En el ámbito de su respectiva competencia, determinar, aplicar y ejecutar las sanciones correspondientes a quienes incurran en infracciones a esta Ley y a su Reglamento;
 
-*REFORMADA, P.O. 26 DE ENERO DE 2024*
+*Fracción Reformada*
 
 XVII. Promover en el ámbito de su respectiva competencia las acciones para el uso racional del espacio vial, de conformidad con la jerarquía de movilidad, establecida en la Ley General de Movilidad y Seguridad Vial; y,
 
-*ADICIONADA, P.O. 26 DE ENERO DE 2024*
+*Fracción Reformada*
 
 XVIII. Fomentar el uso de la bicicleta y garantizar la seguridad vial de las personas que utilizan medios no motorizados; así como garantizar espacios delimitados para la guarda de bicicletas y similares.
 
-*[N. DE E. ESTE PÁRRAFO PERTENECE A LA FRACCIÓN XVIII, P.O. 26 DE ENERO DE 2024.]*
+*Fracción Adicionada*
 
 Los Municipios en el ámbito de su competencia podrán restringir la circulación de vehículos automotores, para garantizar la seguridad vial de las personas.
+
+*Párrafo Adicionado*
+
+*Artículo Reformado*
 
 ###### Artículo 33.
 
 Los Municipios ejercerán sus atribuciones técnicas y administrativas en materia de vialidad y tránsito, e intervendrán en la formulación y aplicación efectiva de los programas de movilidad y transporte.
 
-### Título III · DE LA POLÍTICA DE MOVILIDAD, PLANEACIÓN E INFRAESTRUCTURA
+### TÍTULO III · DE LA POLÍTICA DE MOVILIDAD, PLANEACIÓN E INFRAESTRUCTURA
 
-#### Capítulo I · POLÍTICA DE LA MOVILIDAD
+#### CAPÍTULO I · POLÍTICA DE LA MOVILIDAD
 
 ###### Artículo 34.
 
@@ -596,7 +604,7 @@ VIII. Personas que usan el transporte particular automotor.
 
 La prelación contenida en el artículo anterior debe ser observada en cualquier acción de las autoridades estatales o municipales, relacionada directamente con la movilidad de las personas, bienes y mercancías o que esté vinculada con el objeto de la presente Ley.
 
-#### Capítulo II · DE LA PLANEACIÓN EN MATERIA DE MOVILIDAD
+#### CAPÍTULO II · DE LA PLANEACIÓN EN MATERIA DE MOVILIDAD
 
 ###### Artículo 36.
 
@@ -676,7 +684,7 @@ VI. Los demás que establezca el Reglamento.
 
 Los Programas especiales y Programas Municipales de Movilidad, deberán incluir los elementos que se establezcan en el Reglamento de esta Ley.
 
-#### Capítulo III · DE LA COORDINACIÓN DEL ESTADO CON LOS MUNICIPIOS
+#### CAPÍTULO III · DE LA COORDINACIÓN DEL ESTADO CON LOS MUNICIPIOS
 
 ###### Artículo 42.
 
@@ -692,13 +700,13 @@ Los programas y proyectos de movilidad y transporte de alcance intermunicipal en
 
 El Estado y los Municipios, podrán celebrar convenios de coordinación en materia de vialidad y tránsito a efecto de que:
 
-I. Asesoría (sic) y apoye para realizar acciones y estudios técnicos en materia de movilidad, tránsito y seguridad vial;
+I. Asesoría y apoye para realizar acciones y estudios técnicos en materia de movilidad, tránsito y seguridad vial;
 
 II. Promoción de una movilidad sustentable, adopción de nuevas tecnologías para el control y administración del tránsito y modos de transporte no motorizados, equipamientos y servicios conexos; y,
 
-III. Las (sic) demás que sean necesarios para el cumplimiento de la presente Ley y la garantía de (sic) al derecho de la movilidad y el transporte.
+III. Las demás que sean necesarios para el cumplimiento de la presente Ley y la garantía de al derecho de la movilidad y el transporte.
 
-#### Capítulo IV · INFRAESTRUCTURA E IMPACTO DE MOVILIDAD
+#### CAPÍTULO IV · INFRAESTRUCTURA E IMPACTO DE MOVILIDAD
 
 ###### Artículo 44.
 
@@ -714,7 +722,7 @@ Los proyectos para la construcción de vialidades en el Estado deberán consider
 
 ###### Artículo 47.
 
-Toda autorización para la realización de obras que por su naturaleza generen un impacto negativo a la movilidad, deben (sic) de estar sustentado con sus estudios de impacto ambiental y movilidad validados por las autoridades competentes.
+Toda autorización para la realización de obras que por su naturaleza generen un impacto negativo a la movilidad, deben de estar sustentado con sus estudios de impacto ambiental y movilidad validados por las autoridades competentes.
 
 ###### Artículo 48.
 
@@ -728,9 +736,9 @@ El Instituto en coordinación con los Municipios autorizará y establecerá la u
 
 El Instituto en coordinación con los Municipios, determinará los lugares donde los vehículos del servicio público de transporte deban realizar ascensos y descensos de los usuarios de acuerdo a las modalidades y necesidades del servicio.
 
-En el caso de los Municipios donde operen sistemas integrados de transporte, los recorridos de las rutas suburbanas podrán realizarlo (sic) según la ubicación de las estaciones de transferencia que sean determinadas por la zona correspondiente, la cual podrá contar con diversas modalidades de transporte.
+En el caso de los Municipios donde operen sistemas integrados de transporte, los recorridos de las rutas suburbanas podrán realizarlo según la ubicación de las estaciones de transferencia que sean determinadas por la zona correspondiente, la cual podrá contar con diversas modalidades de transporte.
 
-#### Capítulo V · DE LA PROMOCIÓN DE LA CULTURA DE LA MOVILIDAD
+#### CAPÍTULO V · DE LA PROMOCIÓN DE LA CULTURA DE LA MOVILIDAD
 
 ###### Artículo 51.
 
@@ -748,7 +756,7 @@ El Instituto promoverá ante las autoridades educativas la incorporación a los 
 
 Las personas físicas o morales que pretendan dedicarse a impartir cursos y clases de manejo, deberán obtener ante el Instituto el registro correspondiente, previo al cumplimiento de los requisitos establecidos por este.
 
-#### Capítulo VI · DE LA PARTICIPACIÓN SOCIAL EN LA MOVILIDAD SUSTENTABLE
+#### CAPÍTULO VI · DE LA PARTICIPACIÓN SOCIAL EN LA MOVILIDAD SUSTENTABLE
 
 ###### Artículo 55.
 
@@ -758,9 +766,9 @@ El Instituto contará con un Consejo de Movilidad Sustentable y Transporte, de c
 
 El Consejo de Movilidad Sustentable y Transporte podrá contar con consejos locales para consultar las particularidades de cada demarcación territorial en materia de movilidad sustentable y transporte por lo que los presidentes municipales del Estado podrán formar parte de dichos consejos locales.
 
-### Título IV · SISTEMAS DE MOVILIDAD
+### TÍTULO IV · SISTEMAS DE MOVILIDAD
 
-#### Capítulo I · GENERALIDADES
+#### CAPÍTULO I · GENERALIDADES
 
 ###### Artículo 57.
 
@@ -782,7 +790,9 @@ Cualquier vehículo registrado en el Estado, otra entidad federativa o en el ext
 
 Los vehículos con matrículas o placas extranjeras podrán circular en el Estado, siempre y cuando sus conductores acrediten tener licencia vigente de manejo del país donde este matriculado el vehículo y cuenten con identificación con la que acrediten su nacionalidad o residencia; en caso de prestar servicios de turismo o carga deberán de obtener las autorizaciones correspondientes conforme a lo establecido por el Reglamento de esta Ley y disposiciones aplicables, para estos casos, la autoridad correspondiente podrá solicitar a los conductores que acrediten la documentación para su legal circulación.
 
-#### Capítulo II · DE LA COORDINACIÓN DEL INSTITUTO Y LA SECRETARIA DE HACIENDA
+#### CAPÍTULO II · DE LA COORDINACIÓN DEL INSTITUTO Y
+
+LA SECRETARIA DE HACIENDA
 
 ###### Artículo 62.
 
@@ -812,9 +822,9 @@ Las personas que porten una licencia o permiso para conducir expedido en el extr
 
 Las licencias vigentes que se expidan en otra entidad federativa o en el extranjero, tendrán la validez plena dentro de la jurisdicción estatal, siempre y cuando correspondan al tipo de vehículo particular de que se trate.
 
-#### Capítulo III · DEL SISTEMA DE INFORMACIÓN PARA LA MOVILIDAD Y EL PADRÓN
+#### CAPÍTULO III · DEL SISTEMA DE INFORMACIÓN PARA LA MOVILIDAD Y EL PADRÓN
 
-##### Sección I · GENERALIDADES
+##### SECCIÓN I · GENERALIDADES
 
 ###### Artículo 69.
 
@@ -822,7 +832,7 @@ El Sistema de Información de Movilidad y el Padrón de Movilidad estarán a car
 
 El Sistema de Información de Movilidad y el Padrón de Movilidad, serán fuentes de consulta legal para las autoridades administrativas, judiciales y fiscales en el Estado de Baja California, respecto a los derechos de propiedad o de tenencia de los vehículos, y que estos cumplen con todas las obligaciones que le impone la presente Ley.
 
-##### Sección II · EL SISTEMA DE INFORMACIÓN PARA LA MOVILIDAD
+##### SECCIÓN II · EL SISTEMA DE INFORMACIÓN PARA LA MOVILIDAD
 
 ###### Artículo 70.
 
@@ -874,7 +884,9 @@ La inscripción en el Padrón para vehículos de transporte de seguridad privada
 
 Los operadores activos y conductores del servicio público de transporte en sus diferentes modalidades deberán presentarse ante el Instituto cada seis meses, con la finalidad de mantener vigente y actualizado el Padrón de Movilidad y Transporte en los términos del Reglamento de esta Ley.
 
-##### Sección III · DE LA CLASIFICACIÓN DE LOS VEHÍCULOS EN EL PADRÓN DE MOVILIDAD Y TRANSPORTE
+##### SECCIÓN III · DE LA CLASIFICACIÓN DE LOS VEHÍCULOS EN
+
+EL PADRÓN DE MOVILIDAD Y TRANSPORTE
 
 ###### Artículo 74.
 
@@ -966,13 +978,13 @@ IV. El transporte que realicen los particulares de carga ligera en vehículos de
 
 En lo que respecta al peso, dimensiones y capacidad los vehículos de transporte de pasajeros, turismo y carga que transiten en el Estado, se deberán sujetar a lo establecido en el Reglamento de esta Ley, y de manera supletoria se aplicarán las disposiciones jurídicas y administrativas correspondientes.
 
-##### Sección IV · DE LA CIRCULACIÓN VEHICULAR
+##### SECCIÓN IV · DE LA CIRCULACIÓN VEHICULAR
 
 ###### Artículo 80.
 
-*REFORMADO, P.O. 26 DE MAYO DE 2023*
-
 Para circular en las vías públicas de comunicación, las personas propietarias o personas conductoras de vehículos, deberán atender lo dispuesto por esta Ley y Reglamento, así como las normas, lineamientos especificaciones, prohibiciones y demás disposiciones aplicables.
+
+*Artículo Reformado*
 
 ###### Artículo 81.
 
@@ -994,9 +1006,9 @@ Queda prohibido llevar en un vehículo un número mayor de personas al que espec
 
 ###### Artículo 84 BIS.
 
-*ADICIONADO, P.O. 16 DE FEBRERO DE 2024*
-
 Queda prohibido prestar el servicio de transporte en cualquiera de sus modalidades utilizando como medio de propulsión, tracción o arrastre a animales.
+
+*Artículo Reformado*
 
 ###### Artículo 85.
 
@@ -1014,9 +1026,9 @@ Por razones de interés público y seguridad vial, todas las configuraciones de 
 
 Los permisionarios o concesionarios de autotransporte federal cuando utilicen vías de jurisdicción estatal, deberán solicitar al Instituto los permisos para realizar ascenso y descenso de pasajeros, carga o descarga de materiales, servicio de arrastre o para establecer terminales, sin menoscabo de lo dispuesto por la normatividad federal. El Instituto dispondrá la expedición de estos permisos, cuidando la no afectación de las concesiones o permisos estatales, en términos de lo dispuesto por el Reglamento de esta Ley.
 
-#### Capítulo IV · DE LOS SISTEMAS DE TRANSPORTE
+#### CAPÍTULO IV · DE LOS SISTEMAS DE TRANSPORTE
 
-##### Sección I · GENERALIDADES
+##### SECCIÓN I · GENERALIDADES
 
 ###### Artículo 89.
 
@@ -1038,7 +1050,7 @@ Los servicios de transporte en motocicleta podrán prestarse en todas sus modali
 
 El Instituto podrá emitir una autorización temporal de alta por única vez, de un vehículo del servicio de transporte público con un plazo de hasta 60 días hábiles siguientes a la adquisición correspondiente cuando se trate de vehículo del año modelo en curso y 30 días para vehículos de otro año modelo.
 
-##### Sección II · DE LOS SISTEMAS INTEGRADOS DE TRANSPORTE DE CIUDAD O MUNICIPIO
+##### SECCIÓN II · DE LOS SISTEMAS INTEGRADOS DE TRANSPORTE DE CIUDAD O MUNICIPIO
 
 ###### Artículo 94.
 
@@ -1060,7 +1072,7 @@ El Instituto en conjunto con el Consejo de Movilidad Sustentable y Transporte, e
 
 Asimismo, el Instituto emitirá lineamientos y procesos para la integración de soluciones y sistemas tecnológicos en el pago electrónico de la prestación del servicio, así como la dispersión de las contraprestaciones.
 
-##### Sección III · DE LOS SISTEMAS METROPOLITANOS DE TRANSPORTE
+##### SECCIÓN III · DE LOS SISTEMAS METROPOLITANOS DE TRANSPORTE
 
 ###### Artículo 98.
 
@@ -1088,7 +1100,7 @@ El sistema y cada uno de los componentes, en caso de declaratoria de imposibilid
 
 La inspección y vigilancia de los Sistemas Metropolitanos de Transporte, corresponde al Instituto en los términos de la Ley y el Reglamento.
 
-#### Capítulo V · DE LAS CONCESIONES
+#### CAPÍTULO V · DE LAS CONCESIONES
 
 ###### Artículo 101.
 
@@ -1130,7 +1142,7 @@ IV. Los lineamientos generales para la prestación del servicio que corresponda.
 
 Una vez emitida la declaratoria, en un plazo no mayor a diez días hábiles, se deberá publicar en el Periódico Oficial del Estado y en dos de los diarios de mayor circulación en la entidad, y en el Municipio y/o Zona Metropolitana en donde tenga efectos la declaratoria, anexando la convocatoria pública para la licitación de la concesión del servicio de transporte público, la cual deberá contener lo previsto por el Reglamento de la presente Ley.
 
-##### Sección I · DE LAS BASES GENERALES PARA EL OTORGAMIENTO DE CONCESIONES PARA LA PRESTACIÓN DEL SERVICIO PÚBLICO DE TRANSPORTE
+##### SECCIÓN I · DE LAS BASES GENERALES PARA EL OTORGAMIENTO DE CONCESIONES PARA LA PRESTACIÓN DEL SERVICIO PÚBLICO DE TRANSPORTE
 
 ###### Artículo 109.
 
@@ -1184,7 +1196,7 @@ Asimismo, por causa justificada, el Instituto podrá declarar desierto el proced
 
 ###### Artículo 120.
 
-En el acto de presentación y apertura de propuestas, o en el proceso de revisión y evaluación, el Instituto estará facultada (sic) para descalificar a los interesados participantes que incurran en uno o varios de los siguientes supuestos:
+En el acto de presentación y apertura de propuestas, o en el proceso de revisión y evaluación, el Instituto estará facultada para descalificar a los interesados participantes que incurran en uno o varios de los siguientes supuestos:
 
 I. Por incumplir con los requisitos especificados en las bases de la convocatoria;
 
@@ -1198,7 +1210,7 @@ V. Proponer alternativas distintas a las condiciones establecidas en las bases c
 
 ###### Artículo 121.
 
-En el supuesto del artículo anterior, se asentará en un acta circunstanciada de hechos los motivos que generaron la descalificación y posteriormente se hará mención y anexará al fallo del Comité de Concesiones y Permisos cuya integración y atribuciones (sic) señaladas en el Reglamento de esta Ley.
+En el supuesto del artículo anterior, se asentará en un acta circunstanciada de hechos los motivos que generaron la descalificación y posteriormente se hará mención y anexará al fallo del Comité de Concesiones y Permisos cuya integración y atribuciones señaladas en el Reglamento de esta Ley.
 
 ###### Artículo 122.
 
@@ -1252,7 +1264,7 @@ Los derechos derivados de las concesiones para la prestación del servicio de tr
 
 Sólo se podrán constituir garantías o gravámenes sobre los vehículos y demás bienes propiedad de la concesionaria por un término que en ningún caso comprenderán la última décima parte del total del tiempo por el que se haya otorgado la concesión y previo acuerdo del Instituto.
 
-##### Sección II · SERVICIO PÚBLICO DE TRANSPORTE DE PASAJEROS
+##### SECCIÓN II · SERVICIO PÚBLICO DE TRANSPORTE DE PASAJEROS
 
 ###### Artículo 132.
 
@@ -1260,7 +1272,7 @@ El servicio público de transporte masivo de personas es el que opera sujeto a i
 
 ###### Artículo 133.
 
-Previa autorización del Instituto, los concesionarios y permisionarios podrán celebrar, entre sí o con terceros, los convenios y/o acuerdos de enlace, fusión, combinación de equipos y cualquier otro que tenga por objeto mejorar el servicio público de transporte tales como servicios conexos de pago o prepago compatibles en todo momento con los sistemas integrados de transporte, siempre y cuando comprueben en forma técnica, social y jurídica que dichos convenios sean transparentes, viables y sustentables, conforme la presentes (sic) Ley, su reglamento y disposiciones aplicables.
+Previa autorización del Instituto, los concesionarios y permisionarios podrán celebrar, entre sí o con terceros, los convenios y/o acuerdos de enlace, fusión, combinación de equipos y cualquier otro que tenga por objeto mejorar el servicio público de transporte tales como servicios conexos de pago o prepago compatibles en todo momento con los sistemas integrados de transporte, siempre y cuando comprueben en forma técnica, social y jurídica que dichos convenios sean transparentes, viables y sustentables, conforme la presentes Ley, su reglamento y disposiciones aplicables.
 
 ###### Artículo 134.
 
@@ -1296,7 +1308,7 @@ A efecto de garantizar la movilidad a personas con discapacidad, los vehículos 
 
 Las autoridades municipales y estatales en materia de movilidad deberán de garantizar la infraestructura mínima para el cumplimiento de la presente disposición.
 
-##### Sección III · TRANSPORTE DE PERSONAL
+##### SECCIÓN III · TRANSPORTE DE PERSONAL
 
 ###### Artículo 139.
 
@@ -1346,7 +1358,7 @@ b. Multa de 4000 a 5000 UMAS;
 
 c. Decomiso de los bienes utilizados; y,
 
-d. El pago de daños y perjuicios que ocasiones (sic) a terceros, así como al erario estatal y/o municipal.
+d. El pago de daños y perjuicios que ocasiones a terceros, así como al erario estatal y/o municipal.
 
 ###### Artículo 146.
 
@@ -1360,15 +1372,17 @@ III. Decomiso de los bienes utilizados; y,
 
 IV. El pago de los daños y perjuicios que ocasionen a terceros, así como al erario estatal.
 
-##### Sección IV · DEL SERVICIO DE TRANSPORTE TURÍSTICO
+##### SECCIÓN IV · DEL SERVICIO DE TRANSPORTE TURÍSTICO
 
 ###### Artículo 147.
 
-El Servicio de Transporte Turístico, es el destinado al traslado de personas a lugares de esparcimiento, excursión o de recreo con interés turístico y esparcimiento en general, mediante renta por tiempo, distancia o viaje. Se concederán (sic) concesión por un término de 6 años y los vehículos podrán tener una antigüedad máxima de 10 años y de 2 años para el alta.
-
-*REFORMADO, P.O. 16 DE FEBRERO DE 2024*
+El Servicio de Transporte Turístico, es el destinado al traslado de personas a lugares de esparcimiento, excursión o de recreo con interés turístico y esparcimiento en general, mediante renta por tiempo, distancia o viaje. Se concederán concesión por un término de 6 años y los vehículos podrán tener una antigüedad máxima de 10 años y de 2 años para el alta.
 
 Se presta en vehículos microbús, minibús y autobús de distintas capacidades de pasajeros, también puede ser prestado en vehículos de tracción humana acondicionados especialmente para brindar comodidad y seguridad a los usuarios de este servicio.
+
+*Párrafo Reformado*
+
+*Artículo Reformado*
 
 ###### Artículo 148.
 
@@ -1386,7 +1400,7 @@ III. Trasladar pasajeros de pie o fuera de su asiento o pasajeros que no cuenten
 
 ###### Artículo 150.
 
-Los operadores de los vehículos deberán presentar la constancia emitida por (sic) autoridad estatal en materia de turismo que acredite ante la Secretaria de Economía Sustentable y Turismo que cuenta con la capacitación que se requiere para la adecuada prestación del servicio.
+Los operadores de los vehículos deberán presentar la constancia emitida por autoridad estatal en materia de turismo que acredite ante la Secretaria de Economía Sustentable y Turismo que cuenta con la capacitación que se requiere para la adecuada prestación del servicio.
 
 El sistema de cobro deberá amparar la totalidad del recorrido y en sitio de ascenso y descenso del pasaje o usuario en los diferentes puntos de interés señalados en la concesión correspondiente.
 
@@ -1394,7 +1408,7 @@ El sistema de cobro deberá amparar la totalidad del recorrido y en sitio de asc
 
 Los vehículos que prestan el servicio de transporte turístico deberán cumplir con los requisitos previstos en el Reglamento de la presente Ley.
 
-##### Sección V · DE LOS DERECHOS Y OBLIGACIONES DE LOS CONCESIONARIOS
+##### SECCIÓN V · DE LOS DERECHOS Y OBLIGACIONES DE LOS CONCESIONARIOS
 
 ###### Artículo 152.
 
@@ -1418,13 +1432,15 @@ II. Aportar los datos técnicos e información específica que se requiera, para
 
 III. Proporcionar y registrar ante el Instituto un correo electrónico oficial, a efecto de recibir todo tipo de notificaciones;
 
-IV. Efectuar el servicio con los vehículos autorizadas (sic), no debiendo destinarlas (sic) a otros fines distintos a su modalidad;
+IV. Efectuar el servicio con los vehículos autorizadas, no debiendo destinarlas a otros fines distintos a su modalidad;
 
 V. Presentar al Instituto el padrón de operadores con sus actualizaciones correspondientes cada que lo requiera el mismo, o por lo menos cada 6 meses de manera obligatoria;
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 26 DE ENERO DE 2024*
-
 Además tendrán que acreditar que las personas conductoras y choferes cuenten con los cursos de capacitación que imparta el Instituto, así como los que al efecto establezca la presente ley en materia de perspectiva de género y derechos humanos.
+
+*Párrafo Adicionado*
+
+*Fracción Reformada*
 
 VI. Someter a los vehículos a que se refiera la concesión a una revisión física mecánica semestral de conformidad a los programas que el Instituto establezca al efecto, con objeto de garantizar la seguridad de los usuarios y evitar la contaminación ambiental;
 
@@ -1458,9 +1474,9 @@ XX. Responder ante el Instituto, por los actos u omisiones del personal de su em
 
 XXI. Proporcionar al Instituto toda la información que se requiera sobre la explotación de la concesión, debiendo brindar las facilidades necesarias para el desempeño de sus funciones;
 
-*REFORMADA, P.O. 26 DE ENERO DE 2024*
+XXII. Contratar y mantener siempre vigente para cada vehículo la póliza de seguro, misma que deberá contener por lo menos de Responsabilidad civil del pasajero y Responsabilidad civil de daños a tercero, para proteger a las y los pasajeros en su integridad física y contra daños a terceros, cuyo monto sea suficiente para cubrir cualquier siniestro que afecte a las personas usuarias, que garantice la atención médica y hospitalaria de todas las y los pasajeros, dicho seguro expedido por una empresa aseguradora o de una Sociedad Mutualista debidamente acreditadas y certificadas por la Comisión Nacional de Seguros y Fianzas, en los términos de la normatividad aplicable vigente;
 
-XXII. Contratar y mantener siempre vigente para cada vehículo la póliza de seguro, misma que deberá contener por lo menos de Responsabilidad civil del pasajero y Responsabilidad civil de daños a tercero, para proteger a las y los pasajeros en su integridad física y contra daños a terceros, cuyo monto sea suficiente para cubrir cualquier siniestro que afecte a las personas usuarias, que garantice la atención médica y hospitalaria de todas las y los pasajeros, dicho seguro expedido por una empresa aseguradora o de una Sociedad Mutualista debidamente acreditadas y certificadas (sic) por la Comisión Nacional de Seguros y Fianzas, en los términos de la normatividad aplicable vigente;
+*Fracción Reformada*
 
 XXIII. Tener instalado un sistema de monitoreo y seguimiento de posición global, también conocido como GPS por sus siglas en inglés. El sistema de monitoreo deberá estar enlazado en todo momento con el sistema del Instituto y por los mecanismos idóneos contemplados en la normatividad aplicable;
 
@@ -1470,23 +1486,21 @@ XXV. Transferir al Instituto los datos provenientes de sus sistemas de control d
 
 XXVI. Transferir al Instituto la información generada en el GPS instalado en cada vehículo y en cada una de las rutas concesionadas por lo menos respecto a número de vehículos y rutas en operación, velocidad, horarios, paradas, frecuencias de paso entre los vehículos, puntos específicos de ascensos y descensos, además de lo que le sea solicitado específicamente, conforme a la normatividad aplicable;
 
-*REFORMADA, P.O. 26 DE ENERO DE 2024*
-
 XXVII. Pagar las contribuciones que correspondan por los derechos derivados de su concesión;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 26 DE ENERO DE 2024*
+*Fracción Reformada*
 
-XXVIII. A contar con asientos y espacios exclusivos para mujeres por unidad de transporte de pasajeros, señalados de color rosa con la finalidad de prevenir y combatir el acoso sexual; y,
+XXVIII.- A contar con asientos y espacios exclusivos para mujeres por unidad de transporte de pasajeros, señalados de color rosa con la finalidad de prevenir y combatir el acoso sexual; y,
 
-*REFORMADA [N. DE E. REUBICADA], P.O. 26 DE ENERO DE 2024*
+Fracción Adicionada, recorriéndose la subsecuente
 
 XXIX. Las demás que establezca la presente Ley y su Reglamento.
 
-Al servicio público de transporte de personal no le aplicarán las fracciones IX, XVI, XXII, XXIV y XXV.
+*Artículo Reformado*
 
 ###### Artículo 154.
 
-Las personas morales titulares de concesión (sic) o las que se lleguen a constituir, así como los miembros de la sociedad, serán los sujetos obligados, para vigilar el cumplimiento de las obligaciones que impone la presente Ley y Reglamento.
+Las personas morales titulares de concesión o las que se lleguen a constituir, así como los miembros de la sociedad, serán los sujetos obligados, para vigilar el cumplimiento de las obligaciones que impone la presente Ley y Reglamento.
 
 ###### Artículo 155.
 
@@ -1504,15 +1518,15 @@ V. Realizar las paradas de ascenso y descenso de pasajeros, exclusivamente en lo
 
 VI. Proporcionar a los usuarios los boletos correspondientes que acrediten el pago en efectivo del servicio del transporte;
 
-VII. Abstenerse de fumar, tomar bebidas alcohólicas o estupefacientes, leer, platicar y utilizar radios, teléfonos celulares u objetos de cualquier tipo que pueda (sic) distraer su atención durante la prestación del servicio;
+VII. Abstenerse de fumar, tomar bebidas alcohólicas o estupefacientes, leer, platicar y utilizar radios, teléfonos celulares u objetos de cualquier tipo que pueda distraer su atención durante la prestación del servicio;
 
 VIII. No podrán llevar el aparato de sonido encendido con un volumen mayor a 60 decibeles, de tal forma que le permita escuchar el timbre e indicaciones diversas de los pasajeros, así como de la circulación del tránsito, quedando prohibido el transmitir o reproducir material discográfico musical que promueva la cultura de la violencia o haga apología al delito;
 
 IX. Mantener el vehículo libre de adornos que distraigan, dificulten o impidan la visibilidad del conductor y los usuarios;
 
-*NOTA: EL 7 DE MARZO DE 2023, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VII Y VIII, ASÍ COMO EN EL RESOLUTIVO CUARTO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 194/2020, DECLARÓ LA INVALIDEZ DE LA PORCIÓN NORMATIVA DE LA FRACCIÓN X DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 28 DE MARZO DE 2020, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 55, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
+X. Atender a los pasajeros con respeto y cortesía[, así como cuidar el uso del lenguaje, evitando proferir palabras obscenas u ofensivas];
 
-X. Atender a los pasajeros con respeto y cortesía, ASÍ COMO CUIDAR EL USO DEL LENGUAJE, EVITANDO PROFERIR PALABRAS OBSCENAS U OFENSIVAS;
+Sentencia de Acción de Inconstitucionalidad 194/2020
 
 XI. Realizar el servicio debidamente uniformado y en condiciones adecuadas de higiene, apariencia y presentación en todo momento durante su jornada laboral;
 
@@ -1530,13 +1544,15 @@ XVII. Cumplir con las disposiciones que señala la presente Ley y su Reglamento,
 
 XVIII. Los operadores de los vehículos del servicio de transporte público deberán someterse por lo menos de manera semestral y en forma extraordinaria al examen antidopaje aplicado por el Instituto;
 
-XIX. Los operadores de los vehículos deberán impedir el ascenso a personas en estado notable de ebriedad o que se encuentren bajo el influjo de estupefacientes. Asimismo, se prohíbe que permanezcan abordo (sic) personas que, con palabras soeces, actos inmorales o que de alguna u otra forma alteren el orden público o causen molestias al pasaje;
+XIX. Los operadores de los vehículos deberán impedir el ascenso a personas en estado notable de ebriedad o que se encuentren bajo el influjo de estupefacientes. Asimismo, se prohíbe que permanezcan abordo personas que, con palabras soeces, actos inmorales o que de alguna u otra forma alteren el orden público o causen molestias al pasaje;
 
 XX. En el ejercicio de sus labores, los conductores serán directamente responsables de las infracciones que cometan; y,
 
 XXI. Dar cumplimiento a todas las disposiciones que establezca el Reglamento de esta Ley.
 
-##### Sección VI · DE LOS HORARIOS E ITINERARIOS
+*NOTA: EL 7 DE MARZO DE 2023, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VII Y VIII, ASÍ COMO EN EL RESOLUTIVO CUARTO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 194/2020, DECLARÓ LA INVALIDEZ DE LA PORCIÓN NORMATIVA DE LA FRACCIÓN X DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 28 DE MARZO DE 2020, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 55, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
+
+##### SECCIÓN VI · DE LOS HORARIOS E ITINERARIOS
 
 ###### Artículo 156.
 
@@ -1544,9 +1560,9 @@ Los horarios e itinerarios y, cuando aplique, las paradas y las frecuencias, ser
 
 El Instituto deberá incluir a estos itinerarios la implementación de transporte público nocturno, estableciendo para estos efectos un horario y una frecuencia que cubran las necesidades de los usuarios del servicio, en este turno.
 
-#### Capítulo VI · DE LOS PERMISOS DE TRANSPORTE
+#### CAPÍTULO VI · DE LOS PERMISOS DE TRANSPORTE
 
-##### Sección I · DE LAS BASES GENERALES PARA OTORGAR PERMISOS PARA LA PRESTACIÓN DEL SERVICIO PÚBLICO DE TRANSPORTE
+##### SECCIÓN I · DE LAS BASES GENERALES PARA OTORGAR PERMISOS PARA LA PRESTACIÓN DEL SERVICIO PÚBLICO DE TRANSPORTE
 
 ###### Artículo 157.
 
@@ -1588,19 +1604,19 @@ Una vez que, de acuerdo con los estudios técnicos y operativos, se determine la
 
 Este acuerdo deberá publicarse en el Periódico Oficial del Estado y en un diario de mayor circulación en los municipios de que se trate.
 
-##### Sección II · DE LAS CONDICIONES Y REQUISITOS PARA LA OBTENCIÓN DE UN PERMISO PARA PRESTAR EL SERVICIO DE TRANSPORTE PÚBLICO
+##### SECCIÓN II · DE LAS CONDICIONES Y REQUISITOS PARA LA OBTENCIÓN DE UN PERMISO PARA PRESTAR EL SERVICIO DE TRANSPORTE PÚBLICO
 
 ###### Artículo 161.
 
 Los interesados en obtener un permiso en cualquiera de sus modalidades, solo podrán presentar solicitud cuando exista convocatoria expresa emitida por el Instituto, debiendo pagar los derechos correspondientes y reunir además de lo establecido en la misma los requisitos que establece la presente Ley y normatividad aplicable.
 
-La solicitud mencionada en el presente artículo deberá ir acompañado (sic) de la última declaratoria de impuestos ante el Servicio de Administración Tributaria, así como la opinión de cumplimiento positivo de obligaciones fiscales.
+La solicitud mencionada en el presente artículo deberá ir acompañado de la última declaratoria de impuestos ante el Servicio de Administración Tributaria, así como la opinión de cumplimiento positivo de obligaciones fiscales.
 
 ###### Artículo 162.
 
 El permiso para prestar el servicio público de pasajeros en la modalidad de taxi es personal y tendrá la naturaleza de patrimonio familiar, cuando se proceda con lo establecido por el Código Civil del Estado de Baja California, así como lo dispuesto por la presente Ley y su Reglamento. La naturaleza de patrimonio familiar solo aplicará para un solo permiso por titular, mismo que será inalienable, imprescriptible, irrenunciable e inembargable.
 
-A un (sic) siendo personal el permiso se podrá aprovechar el mismo mediante un operador sustituto del permisionario que cuente con tarjetón otorgado por el Instituto, con el objeto de prestar el servicio de una manera continua conforme al Reglamento y normatividad aplicable.
+A un siendo personal el permiso se podrá aprovechar el mismo mediante un operador sustituto del permisionario que cuente con tarjetón otorgado por el Instituto, con el objeto de prestar el servicio de una manera continua conforme al Reglamento y normatividad aplicable.
 
 ###### Artículo 163.
 
@@ -1624,9 +1640,11 @@ II. Cuando se declare saturado el servicio de que se trate, o se pueda generar u
 
 III. Cuando al solicitante ya se le hubieren otorgado hasta tres permisos de taxi en cualquiera de sus modalidades; y,
 
-*NOTA: EL 7 DE MARZO DE 2023, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VII Y VIII, ASÍ COMO EN EL RESOLUTIVO QUINTO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 194/2020, DECLARÓ LA INVALIDEZ DE LA FRACCIÓN IV DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 8 DE MARZO DE 2023 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
+IV. [Cuando el solicitante sea un servidor público de la administración pública, así como sus cónyuges, parientes consanguíneos en línea recta, sin limitación de grado.]
 
-IV. CUANDO EL SOLICITANTE SEA UN SERVIDOR PÚBLICO DE LA ADMINISTRACIÓN PÚBLICA, ASÍ COMO SUS CÓNYUGES, PARIENTES CONSANGUÍNEOS EN LÍNEA RECTA, SIN LIMITACIÓN DE GRADO.
+Sentencia de Acción de Inconstitucionalidad 194/2020
+
+*NOTA: EL 7 DE MARZO DE 2023, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VII Y VIII, ASÍ COMO EN EL RESOLUTIVO QUINTO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 194/2020, DECLARÓ LA INVALIDEZ DE LA FRACCIÓN IV DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 8 DE MARZO DE 2023 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
 
 ###### Artículo 167.
 
@@ -1666,7 +1684,7 @@ El Director, propondrá a la Junta de Gobierno la modificación de las condicion
 
 ###### Artículo 175.
 
-Los permisionarios del servicio de transporte podrán asociarse, convenir, pactar, acordar o realizar una actividad análoga, con la finalidad de proteger sus intereses de grupo en beneficio de la prestación del servicio público por lo (sic) el Instituto deberá de reconocer la asociación, gremio o sindicato, así como su representación legal conforme al Reglamento de esta Ley, por lo que quedara prohibido en todo momento realizar prácticas restrictivas de comercio a efecto de observar la Ley Federal de Competencia Económica.
+Los permisionarios del servicio de transporte podrán asociarse, convenir, pactar, acordar o realizar una actividad análoga, con la finalidad de proteger sus intereses de grupo en beneficio de la prestación del servicio público por lo el Instituto deberá de reconocer la asociación, gremio o sindicato, así como su representación legal conforme al Reglamento de esta Ley, por lo que quedara prohibido en todo momento realizar prácticas restrictivas de comercio a efecto de observar la Ley Federal de Competencia Económica.
 
 ###### Artículo 176.
 
@@ -1684,7 +1702,7 @@ III. Aportar los datos técnicos e información específica que se requiera, par
 
 IV. Solicitar al Instituto, la revisión de tarifas, el establecimiento de nuevas rutas y en su caso, la ampliación o modificación de las ya existentes; y,
 
-V. Así como otros derechos dispuestos (sic) la presente Ley y su Reglamento.
+V. Así como otros derechos dispuestos la presente Ley y su Reglamento.
 
 Los derechos inherentes y derivados de los permisos solo podrán ser transferidos con la autorización del Instituto, debiendo ser mediante comparecencia de los interesados ante el propio Instituto en los términos y condiciones que fije su Reglamento.
 
@@ -1692,83 +1710,55 @@ Los derechos inherentes y derivados de los permisos solo podrán ser transferido
 
 Son obligaciones de los permisionarios del servicio público de transporte:
 
-*REFORMADA, P.O. 26 DE ENERO DE 2024*
+I.- Prestar el servicio exclusivamente en los vehículos autorizados por el Instituto de Movilidad Sustentable y presentar al Instituto el padrón de operadores;
 
-I. Prestar el servicio exclusivamente en los vehículos autorizados por el Instituto de Movilidad Sustentable y presentar al Instituto el padrón de operadores;
-
-*REFORMADA [N. DE E. ADICIONADA], P.O. 26 DE ENERO DE 2024*
+*Fracción Reformada*
 
 II. Acreditar que las personas conductoras y choferes cuenten con los cursos de capacitación que imparta el Instituto, así como los que al efecto establezca la presente ley en materia de perspectiva de género y derechos humanos;
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 26 DE ENERO DE 2024*
+Fracción Adicionada, recorriéndose las subsecuentes
 
 III. Contar con asientos y espacios exclusivos para mujeres por unidad de transporte de pasajeros, señalados de color rosa, con la finalidad de prevenir y combatir el acoso sexual;
 
-*REFORMADA [N. DE E. REUBICADA], P.O. 26 DE ENERO DE 2024*
+Fracción Adicionada, recorriéndose las subsecuentes
 
 IV. Inscribirse en el padrón vehicular del Instituto de Movilidad Sustentable, conforme a lo dispuesto en este ordenamiento;
 
-*REFORMADA [N. DE E. REUBICADA], P.O. 26 DE ENERO DE 2024*
-
 V. Prestar el servicio a cualquier persona que lo requiera, con excepción de los supuestos señalados en la presente ley y su reglamento;
-
-*REFORMADA, P.O. 26 DE ENERO DE 2024*
 
 VI. Tener siempre vigente la póliza de seguro misma que deberá contener por lo menos de Responsabilidad civil del pasajero y Responsabilidad civil de daños a tercero o constancia expedida por una o de una Sociedad Mutualista debidamente acreditada y certificada por la Comisión Nacional de Seguros y Fianzas, que garanticen daños materiales que se causen a terceros, la indemnización por muerte o lesiones, así como la reparación de daños a personas usuarias en su persona y patrimonio, conforme lo establece la ley y su reglamento;
 
-*REFORMADA [N. DE E. REUBICADA], P.O. 26 DE ENERO DE 2024*
+*Fracción Reformada*
 
 VII. Conservar los vehículos, equipos e instalaciones en óptimas condiciones para dar un servicio eficiente y apropiado, evitar adornos y aditamentos que distraigan, dificulten o impidan la visibilidad del conductor y los usuarios; así como leyendas o calcomanías, salvo las autorizadas por el Instituto de Movilidad Sustentable y en su caso, incorporar las modificaciones que sobre aspectos técnicos y de seguridad se establezcan en los manuales autorizados;
 
-*REFORMADA [N. DE E. REUBICADA], P.O. 26 DE ENERO DE 2024*
-
-VIII. Tratar con amabilidad y respeto a los usuarios, dando un trato preferencial en el servicio, a las personas con capacidad (sic) diferentes, de la tercera edad y mujeres en estado de embarazo o con menores en brazos;
-
-*REFORMADA [N. DE E. REUBICADA], P.O. 26 DE ENERO DE 2024*
+VIII. Tratar con amabilidad y respeto a los usuarios, dando un trato preferencial en el servicio, a las personas con capacidad diferentes, de la tercera edad y mujeres en estado de embarazo o con menores en brazos;
 
 IX. Presentar los vehículos a la revisión mecánica, dentro del periodo establecido en la presente ley y su reglamento;
 
-*REFORMADA [N. DE E. REUBICADA], P.O. 26 DE ENERO DE 2024*
-
 X. No destinar los vehículos a otros fines de lucro, distintos a la modalidad autorizada en el permiso;
-
-*REFORMADA [N. DE E. REUBICADA], P.O. 26 DE ENERO DE 2024*
 
 XI. Contar con el equipamiento auxiliar de transporte que garantice la adecuada prestación del servicio;
 
-*REFORMADA [N. DE E. REUBICADA], P.O. 26 DE ENERO DE 2024*
-
 XII. Observar las disposiciones contenidas en los demás ordenamientos jurídicos y administrativos aplicables que tengan injerencia en el servicio público de transporte;
-
-*REFORMADA [N. DE E. REUBICADA], P.O. 26 DE ENERO DE 2024*
 
 XIII. Portar el uniforme obligatorio, durante la prestación del servicio;
 
-*REFORMADA [N. DE E. REUBICADA], P.O. 26 DE ENERO DE 2024*
-
 XIV. Mostrar en lugar visible del interior de los vehículos en los que se preste el servicio, el tarjetón vigente, el número económico, teléfonos de quejas, las tarifas autorizadas; y en los casos de radio taxis y taxis de sitio que se encuentren prestando el servicio, deberá de encontrarse en todo momento activo el taxímetro;
-
-*REFORMADA [N. DE E. REUBICADA], P.O. 26 DE ENERO DE 2024*
 
 XV. Recibir la capacitación por la institución educativa que el Instituto valide, para la prestación del servicio de transporte público;
 
-*REFORMADA [N. DE E. REUBICADA], P.O. 26 DE ENERO DE 2024*
-
 XVI. Aceptar la intervención del Instituto en la administración del servicio en todos aquellos casos que existan amenazas de suspensión del propio servicio;
-
-*REFORMADA [N. DE E. REUBICADA], P.O. 26 DE ENERO DE 2024*
 
 XVII. No permitir la conducción de vehículos del servicio público de transporte a los operadores que no cuenten o no porten la licencia de la clasificación correspondiente, así como con el tarjetón, ambos vigentes;
 
-*REFORMADA [N. DE E. REUBICADA], P.O. 26 DE ENERO DE 2024*
-
 XVIII. El vehículo autorizado deberá contar con GPS registrado en el padrón del Instituto, funcionando en todo momento y transmitiendo los datos requeridos por el reglamento de esta Ley; y,
-
-*REFORMADA [N. DE E. REUBICADA], P.O. 26 DE ENERO DE 2024*
 
 XIX. Las demás que establezca la presente ley y su reglamento.
 
-##### Sección III · DE LOS TAXIS
+*Artículo Reformado*
+
+##### SECCIÓN III · DE LOS TAXIS
 
 ###### Artículo 179.
 
@@ -1780,7 +1770,7 @@ El transporte de taxi comprenderá las modalidades de taxi de ruta, taxi de siti
 
 ###### Artículo 181.
 
-Toda autorización que se otorgue para la ocupación, uso y aprovechamiento de las vías públicas o cualquier otro bien de uso común o destinado a un servicio público, no crean (sic) ningún derecho real o posesorio de dominio sobre el (sic) mismos; tendrá (sic) la vigencia que en el documento señale, serán revocables y en ningún caso podrán otorgarse con perjuicio del libre, seguro y expedito tránsito de acceso a los predios colindantes, de los servicios públicos instalados y en general, de cualquiera de los fines a que estén destinadas las vías públicas y los bienes mencionados.
+Toda autorización que se otorgue para la ocupación, uso y aprovechamiento de las vías públicas o cualquier otro bien de uso común o destinado a un servicio público, no crean ningún derecho real o posesorio de dominio sobre el mismos; tendrá la vigencia que en el documento señale, serán revocables y en ningún caso podrán otorgarse con perjuicio del libre, seguro y expedito tránsito de acceso a los predios colindantes, de los servicios públicos instalados y en general, de cualquiera de los fines a que estén destinadas las vías públicas y los bienes mencionados.
 
 Quien ocupe con obras o instalaciones la vía pública estará obligado a retirarlas por su cuenta, cuando la autoridad competente lo requiera, asimismo deberá mantener señales para evitar accidentes, con las características apropiadas al efecto.
 
@@ -1816,7 +1806,7 @@ II. Cuando no se solicite la revalidación del permiso dentro del plazo establec
 
 III. Cuando se alteren las tarifas previamente autorizadas.
 
-##### Sección IV · DEL SERVICIO DE TRANSPORTE ESCOLAR
+##### SECCIÓN IV · DEL SERVICIO DE TRANSPORTE ESCOLAR
 
 ###### Artículo 185.
 
@@ -1838,11 +1828,11 @@ Los vehículos no deberán nunca utilizarse para un fin distinto al otorgado en 
 
 Los vehículos deberán de contar con las medidas de seguridad necesarias tales como el localizador GPS, un sistema tecnológico de seguridad que pueda monitorear que los estudiantes se encuentren en el vehículo, así como las demás disposiciones establecidas en el Reglamento de esta Ley.
 
-##### Sección V · DEL TRANSPORTE DE CARGA
+##### SECCIÓN V · DEL TRANSPORTE DE CARGA
 
 ###### Artículo 190.
 
-Servicio de transporte de carga público o privado es el que se presta en vehículos que reúnen las características adecuadas para transportar todo tipo de artículos, mercancías o productos en los términos del Reglamento de la presente Ley, propiedad de personas físicas o moral (sic), y se podrá prestar en las modalidades siguientes:
+Servicio de transporte de carga público o privado es el que se presta en vehículos que reúnen las características adecuadas para transportar todo tipo de artículos, mercancías o productos en los términos del Reglamento de la presente Ley, propiedad de personas físicas o moral, y se podrá prestar en las modalidades siguientes:
 
 I. Servicio de transporte de carga en general;
 
@@ -1858,7 +1848,7 @@ Una vez que éste le haya sido otorgado deberá presentar póliza de seguro que 
 
 Los permisos para transporte de carga deberán contener los datos establecidos en el Reglamento de esta Ley.
 
-##### Sección VI · DEL SERVICIO DE CARGA EN GENERAL, CARGA ESPECIALIZADA Y GRÚAS
+##### SECCIÓN VI · DEL SERVICIO DE CARGA EN GENERAL, CARGA ESPECIALIZADA Y GRÚAS
 
 ###### Artículo 192.
 
@@ -1876,15 +1866,15 @@ El Instituto con la finalidad de garantizar la salud pública, seguridad vial, c
 
 El Instituto regulará el servicio de transporte de carga de sustancias, materiales y residuos peligrosos, y podrá prestarse siempre y cuando quien lo realice cuente con el permiso correspondiente de las autoridades federales y estatales competentes, para tal efecto deberá de cumplir también con lo que establezca el Reglamento de la presente Ley.
 
-##### Sección VII · DEL SERVICIO DE TRANSPORTE DE CARGA PRIVADO
+##### SECCIÓN VII · DEL SERVICIO DE TRANSPORTE DE CARGA PRIVADO
 
 ###### Artículo 196.
 
-El Transporte de Carga Particular, es aquel que se presta en vehículos y/o remolques que son propiedad de personas físicas o morales que transportan sus propios bienes, mercancías y objetos en general. Por ningún motivo estos vehículos podrán utilizarse para dar servicio a terceros, en cuyo caso estarán sujetas (sic) a las sanciones que establecen la presente Ley y su Reglamento.
+El Transporte de Carga Particular, es aquel que se presta en vehículos y/o remolques que son propiedad de personas físicas o morales que transportan sus propios bienes, mercancías y objetos en general. Por ningún motivo estos vehículos podrán utilizarse para dar servicio a terceros, en cuyo caso estarán sujetas a las sanciones que establecen la presente Ley y su Reglamento.
 
 ###### Artículo 197.
 
-Las modalidades del transporte de carga se clasifica (sic) en las siguientes: empresarial o comercial y privado.
+Las modalidades del transporte de carga se clasifica en las siguientes: empresarial o comercial y privado.
 
 ###### Artículo 198.
 
@@ -1898,7 +1888,7 @@ Queda prohibida la utilización como vehículos de carga aquellos vehículos no 
 
 El Instituto podrá realizar inspecciones de verificación de los vehículos de carga, mismos que portarán en los costados del vehículo la información relativa al servicio que prestan, de acuerdo con las disposiciones que señala el Reglamento.
 
-#### Capítulo VII · DE LA REVOCACIÓN DE CONCESIONES Y CANCELACION DE PERMISOS Y AUTORIZACIONES
+#### CAPÍTULO VII · DE LA REVOCACIÓN DE CONCESIONES Y CANCELACION DE PERMISOS Y AUTORIZACIONES
 
 ###### Artículo 201.
 
@@ -1918,7 +1908,7 @@ a) La concesión, vehículo o vehículos materia de la concesión;
 
 b) El permiso o empadronamiento;
 
-c) Tratándose de persona moral que sin previa autorización del Instituto realice fusiones, escisiones, sea (sic) sujetas a concurso mercantil y extinción de dominio;
+c) Tratándose de persona moral que sin previa autorización del Instituto realice fusiones, escisiones, sea sujetas a concurso mercantil y extinción de dominio;
 
 d) Cuando el concesionario suspenda el servicio sin autorización del Instituto, por más de 7 (siete) días sin justificación alguna;
 
@@ -1970,7 +1960,7 @@ VI. Por presentar documentación falsa o que haya sufrido modificación; y,
 
 VII. Los demás que establezca la presente Ley y su Reglamento.
 
-#### Capítulo VIII · DE LAS TARIFAS DEL TRANSPORTE PÚBLICO
+#### CAPÍTULO VIII · DE LAS TARIFAS DEL TRANSPORTE PÚBLICO
 
 ###### Artículo 204.
 
@@ -2000,7 +1990,7 @@ En los vehículos que prestan el servicio de transporte público masivo en todas
 
 En los vehículos viajarán sin costo alguno agentes de la policía estatal, municipal o inspectores de movilidad debidamente uniformados y en servicio, cuando no excedan de dos por vehículo y debidamente identificados.
 
-#### Capítulo IX · DE LAS AUTORIZACIONES A SERVICIOS ESPECIALIZADOS
+#### CAPÍTULO IX · DE LAS AUTORIZACIONES A SERVICIOS ESPECIALIZADOS
 
 ###### Artículo 211.
 
@@ -2012,7 +2002,7 @@ II. Servicio de transporte funerario;
 
 III. Servicio de ambulancia;
 
-IV. Servicio de limosina (sic); y,
+IV. Servicio de limosina; y,
 
 V. Vehículos autoescuela para el aprendizaje de manejo.
 
@@ -2020,9 +2010,9 @@ V. Vehículos autoescuela para el aprendizaje de manejo.
 
 Las personas físicas o morales que presten los servicios mencionados en el artículo anterior, deberán solicitar la autorización respectiva ante el Instituto, previo pago de los derechos correspondientes, para la prestación del servicio en los términos del Reglamento de esta Ley.
 
-#### Capítulo X · DE LOS SISTEMAS DE TRANSPORTE POR MEDIOS ELECTRÓNICOS (ERT)
+#### CAPÍTULO X · DE LOS SISTEMAS DE TRANSPORTE POR MEDIOS ELECTRÓNICOS (ERT)
 
-##### Sección I · GENERALIDADES
+##### SECCIÓN I · GENERALIDADES
 
 ###### Artículo 213.
 
@@ -2034,7 +2024,7 @@ Para el traslado de pasajeros, este servicio no tendrá ruta, ni paradas estable
 
 Por ningún motivo podrá hacer sitio, pudiendo únicamente detener su marcha en la vía pública el tiempo indispensable para permitir el ascenso y descenso de los pasajeros del vehículo, observando lo establecido en el Reglamento de esta Ley.
 
-##### Sección II · DE LAS EMPRESAS DE REDES DE TRANSPORTE
+##### SECCIÓN II · DE LAS EMPRESAS DE REDES DE TRANSPORTE
 
 ###### Artículo 214.
 
@@ -2042,11 +2032,13 @@ Son aquellas personas físicas o morales cuyo servicio se limita exclusivamente 
 
 También podrán ser consideradas como Empresas de Redes de Transporte aquellas sociedades mercantiles nacionales o extranjeras que, por virtud de acuerdos comerciales vigentes, promuevan el uso de tecnologías o aplicaciones tecnológicas, propias o de terceros que permitan a usuarios en el Estado acceder al servicio de transporte bajo demanda mediante aplicaciones móviles.
 
-*REFORMADO, P.O. 26 DE ENERO DE 2024*
-
 Las Empresas de Redes de Transporte tendrán prohibido ofrecer o contratar sus servicios a través de medios diversos a los previstos por esta Ley y su Reglamento. En cualquier caso, las y los conductores y/o las Empresas de Redes de Transporte deberán contar con una póliza de seguro vigente, misma que deberá contener por lo menos Responsabilidad civil del pasajero y Responsabilidad civil de daños a tercero, con una compañía de seguros autorizada para operar en México, respecto de todos los viajes que se realizan a través de la plataforma que promuevan o administren.
 
+*Párrafo Reformado*
+
 En caso de que dicha póliza no se encuentre vigente o no otorgue cobertura, las Empresas de Redes de Transporte serán consideradas obligados subsidiarios de los propietarios y conductores de los vehículos afectos al servicio de transporte, hasta por el monto de la póliza de seguro que debieron haber contratado según lo establecido por esta ley y reglamento.
+
+*Artículo Reformado*
 
 ###### Artículo 215.
 
@@ -2062,7 +2054,7 @@ Las Empresas de Redes de Transporte deberán contar con autorización del Instit
 
 Asimismo, son obligaciones de las Empresas ante el Instituto las siguientes:
 
-I. Presentar de manera mensual las bases de datos actualizadas o padrón que contengan la información de los propietarios o conductores y vehículos afiliados a la aplicación móvil que promuevan, intermedien o administren, que realizaron viajes con la aplicación durante el mes inmediato anterior el número de vehículos que tiene cada uno, así como la (sic) que se (sic) señalen las disposiciones aplicables;
+I. Presentar de manera mensual las bases de datos actualizadas o padrón que contengan la información de los propietarios o conductores y vehículos afiliados a la aplicación móvil que promuevan, intermedien o administren, que realizaron viajes con la aplicación durante el mes inmediato anterior el número de vehículos que tiene cada uno, así como la que se señalen las disposiciones aplicables;
 
 II. De manera mensual, dentro los primeros diez días de cada mes, la información relacionada con los viajes realizados en los términos de esta ley y las disposiciones aplicables; y,
 
@@ -2070,7 +2062,7 @@ III. Suscribir con el Instituto un convenio de colaboración mediante el cual se
 
 ###### Artículo 217.
 
-La autorización como Empresa de Redes de Transporte será personalísimo (sic) e intransferible y no generará derechos reales o personales a favor de la Empresa de Redes de Transporte. Los actos mediante los cuales pretendan gravarse o enajenarse los registros de las Empresas de Redes de Transporte serán nulos y no producirán efecto legal alguno.
+La autorización como Empresa de Redes de Transporte será personalísimo e intransferible y no generará derechos reales o personales a favor de la Empresa de Redes de Transporte. Los actos mediante los cuales pretendan gravarse o enajenarse los registros de las Empresas de Redes de Transporte serán nulos y no producirán efecto legal alguno.
 
 ###### Artículo 218.
 
@@ -2080,7 +2072,7 @@ La falta de solicitud de la renovación en el plazo de 30 días posteriores a su
 
 ###### Artículo 219.
 
-La solicitud de renovación deberá incluir una declaración bajo protesta de decir verdad respecto a la veracidad y actualización de la información presentada al momento de obtener la autorización original, en caso de haber modificaciones se deberán notificar a la (sic) Instituto.
+La solicitud de renovación deberá incluir una declaración bajo protesta de decir verdad respecto a la veracidad y actualización de la información presentada al momento de obtener la autorización original, en caso de haber modificaciones se deberán notificar a la Instituto.
 
 En caso de que la solicitud de renovación estuviere incompleta, el Instituto otorgará a la Empresa de Redes de Transporte un plazo improrrogable de 15 días naturales para que subsane su incumplimiento. En caso contrario la solicitud se tendrá por no presentada y se desechará.
 
@@ -2104,7 +2096,9 @@ VI. En coordinación con el Instituto impartirán sesiones informativas a los co
 
 Los servicios de gestión de transporte y plataformas tecnológicas o sistemas electrónicos para contratación, pago y prepago que implemente el Estado, tendientes a la mejora del servicio de transporte en todas sus modalidades, no serán considerados como una empresa de redes de transporte en cualquiera de sus modalidades.
 
-##### Sección III · DE LA AUTORIZACIÓN PARA CONDUCTORES AFILIADOS O REGISTRADOS EN EMPRESAS DE REDES DE TRANSPORTE
+##### SECCIÓN III · DE LA AUTORIZACIÓN PARA CONDUCTORES AFILIADOS O
+
+REGISTRADOS EN EMPRESAS DE REDES DE TRANSPORTE
 
 ###### Artículo 222.
 
@@ -2122,11 +2116,13 @@ Para efecto de que se analice la posibilidad por parte del Instituto de otorgar 
 
 ###### Artículo 224.
 
-*REFORMADO, P.O. 21 DE MARZO DE 2025*
-
 El vehículo registrado para la prestación del servicio no podrá tener una antigüedad mayor a seis años a partir de su fecha de fabricación, debiendo presentar además la verificación física mecánica y ambiental que el Instituto le solicite.
 
 Así mismo, deberá contar con un distintivo el cual será emitido por el Instituto. Este distintivo debe ser visible desde el exterior del vehículo siempre que se encuentre activo prestando servicios, identificando que se trata de un servicio de transporte intermediado por plataforma digital. Queda prohibido la utilización del distintivo sin el uso de la aplicación móvil.
+
+*Párrafo Adicionado*
+
+*Artículo Reformado*
 
 ###### Artículo 225.
 
@@ -2152,7 +2148,7 @@ VII. Ofertar otra modalidad distinta; y,
 
 VIII. Cuando se oferte el servicio fuera de aplicación, o simulando su uso, realicen sitio o base, o realizar ascenso dentro de las instalaciones o establecimientos donde se encuentren autorizados por el Instituto Sitio de Taxis, así como en terminales de transporte masivo u ofrecer el servicio de Transporte Colectivo.
 
-##### Sección IV · DEL PADRÓN DE EMPRESAS DE REDES DE TRANSPORTE
+##### SECCIÓN IV · DEL PADRÓN DE EMPRESAS DE REDES DE TRANSPORTE
 
 ###### Artículo 227.
 
@@ -2178,11 +2174,13 @@ Los conductores del transporte de pasajeros bajo demanda mediante aplicaciones m
 
 Son derechos de los usuarios del transporte de pasajeros bajo demanda mediante aplicaciones móviles todos los dispuestos por el Reglamento de esta Ley.
 
-#### Capítulo XI · DE LAS CONCESIONES DE ARRASTRE, GRÚAS, Y DEPÓSITO DE VEHÍCULOS DEL INSTITUTO
+#### CAPÍTULO XI · DE LAS CONCESIONES DE ARRASTRE, GRÚAS,
+
+Y DEPÓSITO DE VEHÍCULOS DEL INSTITUTO
 
 ###### Artículo 231.
 
-Exclusivamente para el desarrollo de las funciones propias (sic) Instituto en materia de grúas, arrastre y depósito de vehículos, podrá concesionar este servicio a terceros a efecto de que estos se encuentren siempre a disposición del Instituto por lo que este deberá proceder de la manera siguiente:
+Exclusivamente para el desarrollo de las funciones propias Instituto en materia de grúas, arrastre y depósito de vehículos, podrá concesionar este servicio a terceros a efecto de que estos se encuentren siempre a disposición del Instituto por lo que este deberá proceder de la manera siguiente:
 
 I. Convocar mediante licitación pública las concesiones del servicio público de grúas, arrastre y almacenamiento de vehículos;
 
@@ -2214,9 +2212,9 @@ VII. Las condiciones generales para la prestación del servicio; y,
 
 VIII. Los demás datos que, a juicio de las autoridades, sean necesarios.
 
-### Título V · DE LA VIGILANCIA Y APLICACIÓN DE LA LEY
+### TÍTULO V · DE LA VIGILANCIA Y APLICACIÓN DE LA LEY
 
-#### Capítulo I · DE LA INSPECCIÓN Y VIGILANCIA
+#### CAPÍTULO I · DE LA INSPECCIÓN Y VIGILANCIA
 
 ###### Artículo 233.
 
@@ -2262,7 +2260,9 @@ II. Por escrito, dentro de un plazo de cinco días hábiles, contado a partir de
 
 El Instituto al practicar la inspección, deberá comunicar al sujeto obligado el resultado de esta en un plazo no mayor de quince días hábiles siguientes contados a partir de la fecha en que se hubiere practicado la visita de inspección.
 
-#### Capítulo II · DE LA COADYUVANCIA Y COORDINACIÓN CON LAS INSTITUCIONES POLICIALES DEL ESTADO Y LOS MUNICIPIOS
+#### CAPITULO II · DE LA COADYUVANCIA Y COORDINACIÓN CON LAS INSTITUCIONES
+
+POLICIALES DEL ESTADO Y LOS MUNICIPIOS
 
 ###### Artículo 239.
 
@@ -2282,7 +2282,9 @@ V. Las demás que se establezcan en esta Ley, su Reglamento, convenios, acuerdos
 
 El Instituto podrá celebrar convenios de coordinación y colaboración con los Municipios del Estado para la coadyuvancia en el ejercicio de sus funciones de administración, control, supervisión, peritaje y en su caso, sanción del tránsito y el transporte en general.
 
-#### Capítulo III · DE LOS PROCEDIMIENTOS ADMINISTRATIVOS RELACIONADOS CON LA MOVILIDAD Y EL TRANSPORTE
+#### CAPITULO III · DE LOS PROCEDIMIENTOS ADMINISTRATIVOS
+
+RELACIONADOS CON LA MOVILIDAD Y EL TRANSPORTE
 
 ###### Artículo 241.
 
@@ -2298,7 +2300,7 @@ A fin de comprobar que la infraestructura y elementos incorporados a la vialidad
 
 ###### Artículo 244.
 
-El Instituto, para la emisión y ejecución de la visita de inspección y verificación, se sujetará a lo dispuesto por la Ley del Procedimiento para los Actos de la Administración Pública del (sic) Baja California y demás disposiciones jurídicas y administrativas aplicables.
+El Instituto, para la emisión y ejecución de la visita de inspección y verificación, se sujetará a lo dispuesto por la Ley del Procedimiento para los Actos de la Administración Pública del Baja California y demás disposiciones jurídicas y administrativas aplicables.
 
 ###### Artículo 245.
 
@@ -2308,9 +2310,9 @@ El Instituto implementará en su caso las medidas cautelares y de seguridad a ef
 
 Como resultado del desahogo del procedimiento de las visitas de inspección y verificación, en el ámbito de su competencia, el Instituto en su caso, aplicará las sanciones previstas en la presente Ley y su Reglamento.
 
-### Título VI · DE LAS MEDIDAS DE SEGURIDAD, SANCIONES, MEDIOS DE DEFENSA Y NOTIFICACIONES
+### TÍTULO VI · DE LAS MEDIDAS DE SEGURIDAD, SANCIONES, MEDIOS DE DEFENSA Y NOTIFICACIONES
 
-#### Capítulo I · DE LAS MEDIDAS DE SEGURIDAD
+#### CAPÍTULO I · DE LAS MEDIDAS DE SEGURIDAD
 
 ###### Artículo 247.
 
@@ -2326,7 +2328,9 @@ II. La suspensión temporal o definitiva, parcial o total, del servicio público
 
 III. El aseguramiento de vehículos, instalaciones, equipamiento y mobiliario urbano que no se encuentren autorizados o cualquier otro de elemento que impida la movilidad, la prestación del servicio público de transporte o provoquen distracción de los conductores o inseguridad en la operación. El Instituto podrá retirarlos conforme lo dispuesto en el Reglamento de esta Ley.
 
-#### Capítulo II · DE LAS SANCIONES ADMINISTRATIVAS DE MOVILIDAD, TRANSPORTE Y DEL SERVICIO PÚBLICO DE TRANSPORTE
+#### CAPÍTULO II · DE LAS SANCIONES ADMINISTRATIVAS DE MOVILIDAD, TRANSPORTE Y
+
+DEL SERVICIO PÚBLICO DE TRANSPORTE
 
 ###### Artículo 249.
 
@@ -2338,31 +2342,33 @@ Podrán imponerse, en materia de transporte y movilidad, y en los términos de e
 
 I. Apercibimiento;
 
-*REFORMADO [N. DE E. REPUBLICADO ESTE PÁRRAFO], P.O. 16 DE FEBRERO DE 2024*
-
 II. Multa:
 
 a) Multa con el equivalente de 2 a 500 veces la Unidad de Medida y Actualización en el caso del servicio de taxi y a conductores de empresas de redes de transporte en los términos específicos que establezca el reglamento de esta ley;
 
 b) Multa con el equivalente de 2 a 6000 veces la Unidad de Medida y Actualización, para el transporte de pasajeros como el escolar, de personal, especializado y seguridad privada, así como el transporte público en su modalidad de transporte masivo, de personal, escolar, y servicios de turismo, así como empresas de redes de transporte, y servicios conexos del transporte a excepción del taxi;
 
-*REFORMADO, P.O. 16 DE FEBRERO DE 2024*
-
 c) Multa con el equivalente de 2 a 6000 veces la Unidad de Medida y Actualización, para el transporte de carga en sus modalidades de carga en general, grúas de arrastre o salvamento, el transporte mercantil, específicamente en sus modalidades de transporte de valores, transporte de mensajería, carga de sustancias toxicas o peligrosas, grúas de arrastre o salvamento y carga especializada;
 
-*REFORMADO, P.O. 16 DE FEBRERO DE 2024*
+*Inciso Reformado*
 
 d) Multa con el equivalente de 2 a 6000 veces la Unidad de Medida y Actualización, para el transporte de carga privada para el servicio de un negocio o empresa, de valores y mensajería, carga de sustancias toxicas o peligrosas, grúas de arrastre o salvamento y carga especializada, así como las empresas de redes de transporte de carga, paquetería o entrega al menudeo; y,
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 16 DE FEBRERO DE 2024*
+*Inciso Reformado*
 
 e) Multa con el equivalente de 2 a 6000 veces la Unidad de Medida y Actualización, por prestar el servicio de transporte en cualquiera de sus modalidades utilizando como medio de propulsión, tracción o arrastre a animales.
+
+*Inciso Adicionado*
+
+*Fracción Reformada*
 
 III. Cancelación, suspensión o revocación de concesiones, permisos y autorizaciones; y,
 
 IV. Arrastre, depósito o aseguramiento conforme a la presente Ley y otras disposiciones aplicables.
 
 Independientemente de la imposición de cualquiera de las medidas de seguridad, dichas sanciones serán impuestas mediante boleta de infracción física o de manera electrónica, por el Instituto a través del Director General o los servidores públicos a los que le delegue de conformidad a la normatividad aplicable las funciones de inspección, vigilancia o policía administrativa, estos estarán autorizados para imponer sanciones a los infractores de la presente Ley, su Reglamento o demás disposiciones normativas aplicables, así como los procesos para la notificación de dichos procedimientos, medidas de seguridad y sanciones.
+
+*Artículo Reformado*
 
 ###### Artículo 251.
 
@@ -2382,224 +2388,480 @@ En el caso de reincidencia, el monto de la multa podrá ser hasta por dos veces 
 
 Los concesionarios o permisionarios serán responsables solidarios por sus operadores o conductores, únicamente por los daños y perjuicios que se cometan con motivo de la prestación del servicio de transporte público.
 
-#### Capítulo III · DEL RECURSO DE INCONFORMIDAD
+#### CAPÍTULO III · DEL RECURSO DE INCONFORMIDAD
 
 ###### Artículo 255.
 
 Contra cualquiera de los actos y resoluciones administrativas que emita el Instituto, incluyendo la imposición de cualquiera de las medidas de seguridad y sanciones, que se prevén en la presente Ley y su Reglamento, los afectados podrán interponer el recurso de inconformidad ante el mismo, cuyo efecto será revisar y en su caso confirmar, modificar o revocar los actos administrativos impugnados, cuyo procedimiento se sustanciara conforme al Reglamento de esta Ley.
 
-#### Capítulo IV · DE LAS NOTIFICACIONES Y DE LOS PROCEDIMIENTOS
+#### CAPÍTULO IV · DE LAS NOTIFICACIONES Y DE LOS PROCEDIMIENTOS
 
 ###### Artículo 256.
 
 Las notificaciones, citatorios, requerimientos, solicitudes de informes o documentos, así como todo procedimiento, acuerdos o resoluciones, serán dictados de conformidad a esta Ley y su Reglamento y serán normas supletorias la Ley de Procedimientos de Actos Administrativos y el Código de Procedimientos Civiles para el Estado de Baja California.
 
-### Título VII · VEHICULOS NO MOTORIZADOS
+### TÍTULO VII · VEHICULOS NO MOTORIZADOS
 
 ###### Artículo 257.
 
-*REFORMADO, P.O. 16 DE FEBRERO DE 2024*
+Los vehículos no motorizados para la movilidad son las bicicletas, patinetas o “scooters” eléctricos, “segways”, otros dispositivos de tracción eléctrica análogos o de tracción humana que se utilicen como medio para transportar a personas de un sitio determinado de origen a otro determinado o determinable por el usuario o el beneficiario del servicio de transporte.
 
-Los vehículos no motorizados para la movilidad son las bicicletas, patinetas o "scooters" eléctricos, "segways", otros dispositivos de tracción eléctrica análogos o de tracción humana que se utilicen como medio para transportar a personas de un sitio determinado de origen a otro determinado o determinable por el usuario o el beneficiario del servicio de transporte.
+*Artículo Reformado*
 
 ###### Artículo 258.
 
 Las empresas que deseen instalar bases para prestar el servicio de alquiler de estos vehículos no motorizados de la movilidad al público en general o a sus suscriptores, deberán registrarse en el Padrón del Instituto de Movilidad, así como tendrán que obtener el permiso respectivo y suscribir un Convenio con el Instituto para el cumplimiento de las distintas obligaciones contenidas en la presente Ley y la normatividad aplicable en materia de movilidad sustentable.
 
-Los propietarios, promotores, intermediarios o comisionistas de estas (sic) estos servicios no motorizados de movilidad registraran el tipo de vehículo no motorizado a ser utilizado con sus colores, marcas registradas, siluetas o características que le sean distintivas y entregar al Instituto, los medios de identificación vehicular que los caractericen describan los medios de control y monitoreo y los talleres o pernoctas para su depósito temporal para mantenimiento o resguardo.
+Los propietarios, promotores, intermediarios o comisionistas de estas estos servicios no motorizados de movilidad registraran el tipo de vehículo no motorizado a ser utilizado con sus colores, marcas registradas, siluetas o características que le sean distintivas y entregar al Instituto, los medios de identificación vehicular que los caractericen describan los medios de control y monitoreo y los talleres o pernoctas para su depósito temporal para mantenimiento o resguardo.
 
 ###### Artículo 259.
 
-Los propietarios, promotores, intermediarios o comisionistas de estas (sic) estos servicios no motorizados de movilidad obtendrán un permiso para establecer una o distintas bases en el Estado de acuerdo con la presente Ley y demás disposiciones aplicables.
+Los propietarios, promotores, intermediarios o comisionistas de estas estos servicios no motorizados de movilidad obtendrán un permiso para establecer una o distintas bases en el Estado de acuerdo con la presente Ley y demás disposiciones aplicables.
 
-Los servicios no motorizados de movilidad se podrán contratar mediante contrato de alquiler suscrito por convenio privado, o mediante convenios de prestación de servicios de movilidad no motorizada por tiempo determinado o determinable aunque este sea promovido, intermediado, comisionado mediante la utilización o no de aplicaciones móviles de telefonía inteligente, u otros medios innovadores a través de sistemas computacionales, sea vía redes de internet "Wifi" o mediante internet de las cosas, conocidos en como "IoT", independientemente de que se empleen otros medios de acumulación o transmisión de datos para la gestión y uso de este tipo de vehículos.
+Los servicios no motorizados de movilidad se podrán contratar mediante contrato de alquiler suscrito por convenio privado, o mediante convenios de prestación de servicios de movilidad no motorizada por tiempo determinado o determinable aunque este sea promovido, intermediado, comisionado mediante la utilización o no de aplicaciones móviles de telefonía inteligente, u otros medios innovadores a través de sistemas computacionales, sea vía redes de internet “Wifi” o mediante internet de las cosas, conocidos en como “IoT”, independientemente de que se empleen otros medios de acumulación o transmisión de datos para la gestión y uso de este tipo de vehículos.
 
 Cuando el vehículo no motorizado sea del tipo bicicleta sin medios de propulsión eléctrica, esta actividad se regirá de acuerdo con la Ley de Fomento para el uso de la Bicicleta y Protección al Ciclista para el Estado. Las empresas que alquilen bicicletas e instalen los Bicipuertos deberán cumplir con los lineamientos del Reglamento de la Ley de la materia.
 
 ## TRANSITORIOS
 
-**Transitorio PRIMERO.**
+PRIMERO. - La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California, sin perjuicio de lo previsto en los transitorios siguientes.
 
-La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California, sin perjuicio de lo previsto en los transitorios siguientes.
+SEGUNDO. - A la entrada en vigor de la presente Ley, queda abrogada la Ley General de Transporte Público del Estado de Baja California, publicada en el Periódico Oficial del Estado número 49. Sección I, Tomo CVIII del día 9 de noviembre de 2001, con sus reformas y adiciones.
 
-**Transitorio SEGUNDO.**
+TERCERO. - Se derogan todas las disposiciones legales, reglamentarias y administrativas que contravengan o se opongan a la presente Ley.
 
-A la entrada en vigor de la presente Ley, queda abrogada la Ley General de Transporte Público del Estado de Baja California, publicada en el Periódico Oficial del Estado número 49. Sección I, Tomo CVIII del día 9 de noviembre de 2001, con sus reformas y adiciones.
+CUARTO. - A la fecha de entrada en vigor de la presente Ley, todas las menciones referentes a la Ley General de Transporte Público del Estado de Baja California, en otras leyes del Estado, o disposición jurídica concurrente, se entenderán referidas a la Ley de Movilidad Sustentable y Transporte del Estado de Baja California.
 
-**Transitorio TERCERO.**
+QUINTO.- El Ejecutivo del Estado deberá expedir el Reglamento de la Ley de Movilidad Sustentable y Transporte del Estado de Baja California, en un plazo de hasta 180 días naturales, a partir de la entrada en vigor de la presente Ley.
 
-Se derogan todas las disposiciones legales, reglamentarias y administrativas que contravengan o se opongan a la presente Ley.
+SEXTO.- Los procedimientos administrativos relacionados con concesiones y permisos de transporte público que se encuentren en trámite o pendientes de resolución a la entrada en vigor de la presente Ley, se sustanciarán y concluirán conforme a la normatividad que se encontraba vigente en el momento de su inicio y serán resueltos por el Instituto conforme a las facultades conferidas en la presente Ley y demás disposiciones aplicables.
 
-**Transitorio CUARTO.**
+SÉPTIMO.- Se establece un plazo de hasta 100 días naturales a partir de la publicación de la presente Ley en el Periódico Oficial del Estado, para que los Ayuntamientos de los Municipios realicen las adecuaciones administrativas, modificaciones reglamentarias, programáticas, presupuestales y de políticas públicas a efecto de adaptar sus atribuciones conforme al texto de este nuevo ordenamiento, en el ámbito de sus respectivas competencias. Al mismo tiempo acordando con el Instituto los programas de desarrollo urbano, vialidad y tránsito que serán motivo de cooperación conjunta.
 
-A la fecha de entrada en vigor de la presente Ley, todas las menciones referentes a la Ley General de Transporte Público del Estado de Baja California, en otras leyes del Estado, o disposición jurídica concurrente, se entenderán referidas a la Ley de Movilidad Sustentable y Transporte del Estado de Baja California.
+OCTAVO.- En el caso del Municipio de Mexicali, en un plazo de 180 días naturales contados a partir de la fecha de publicación de la presente Ley, el Instituto podrá regularizar el transporte público en la modalidad de personal, previa acreditación de las empresas que prestan este servicio, demostrando estas su capacidad de operación, la existencia previa de contratos legalmente celebrados con empresas con anterioridad al 11 de diciembre de 2019, así como el cumplimiento de los requisitos establecidos en la presente Ley y demás disposiciones aplicables.
 
-**Transitorio QUINTO.**
+NOVENO.- En todos los procedimientos judiciales y de justicia administrativa, en los que sean parte los Municipios, los Ayuntamientos, las secretarías y dependencias municipales, así como los organismos descentralizados de las administraciones públicas municipales que operan sistemas o subsistemas, integrados o no, de transporte público de pasajeros, ya sea en su carácter de autoridad o como parte celebrante de contratos, convenios u obligaciones extracontractuales; se deberán sustanciar por las autoridades antes referidas conforme a la normatividad que se encontraba vigente en el momento de su inicio.
 
-El Ejecutivo del Estado deberá expedir el Reglamento de la Ley de Movilidad Sustentable y Transporte del Estado de Baja California, en un plazo de hasta 180 días naturales, a partir de la entrada en vigor de la presente Ley.
-
-**Transitorio SEXTO.**
-
-Los procedimientos administrativos relacionados con concesiones y permisos de transporte público que se encuentren en trámite o pendientes de resolución a la entrada en vigor de la presente Ley, se sustanciarán y concluirán conforme a la normatividad que se encontraba vigente en el momento de su inicio y serán resueltos por el Instituto conforme a las facultades conferidas en la presente Ley y demás disposiciones aplicables.
-
-**Transitorio SÉPTIMO.**
-
-Se establece un plazo de hasta 100 días naturales a partir de la publicación de la presente Ley en el Periódico Oficial del Estado, para que los Ayuntamientos de los Municipios realicen las adecuaciones administrativas, modificaciones reglamentarias, programáticas, presupuestales y de políticas públicas a efecto de adaptar sus atribuciones conforme al texto de este nuevo ordenamiento, en el ámbito de sus respectivas competencias. Al mismo tiempo acordando con el Instituto los programas de desarrollo urbano, vialidad y tránsito que serán motivo de cooperación conjunta.
-
-**Transitorio OCTAVO.**
-
-En el caso del Municipio de Mexicali, en un plazo de 180 días naturales contados a partir de la fecha de publicación de la presente Ley, el Instituto podrá regularizar el transporte público en la modalidad de personal, previa acreditación de las empresas que prestan este servicio, demostrando estas su capacidad de operación, la existencia previa de contratos legalmente celebrados con empresas con anterioridad al 11 de diciembre de 2019, así como el cumplimiento de los requisitos establecidos en la presente Ley y demás disposiciones aplicables.
-
-**Transitorio NOVENO.**
-
-En todos los procedimientos judiciales y de justicia administrativa, en los que sean parte los Municipios, los Ayuntamientos, las secretarías y dependencias municipales, así como los organismos descentralizados de las administraciones públicas municipales que operan sistemas o subsistemas, integrados o no, de transporte público de pasajeros, ya sea en su carácter de autoridad o como parte celebrante de contratos, convenios u obligaciones extracontractuales; se deberán sustanciar por las autoridades antes referidas conforme a la normatividad que se encontraba vigente en el momento de su inicio.
-
-**Transitorio DÉCIMO.**
-
-El Instituto de Movilidad Sustentable del Estado de Baja California solo tendrá por válidos los permisos, autorizaciones, recorridos o rutas y concesiones otorgados a permisionarios de taxis o concesiones de transporte masivo legalmente otorgados por la autoridad competente con anterioridad al 11 de diciembre de 2019, si estos fueren sometidos al Instituto para su empadronamiento legal en los términos de la presente Ley.
+DÉCIMO. - El Instituto de Movilidad Sustentable del Estado de Baja California solo tendrá por válidos los permisos, autorizaciones, recorridos o rutas y concesiones otorgados a permisionarios de taxis o concesiones de transporte masivo legalmente otorgados por la autoridad competente con anterioridad al 11 de diciembre de 2019, si estos fueren sometidos al Instituto para su empadronamiento legal en los términos de la presente Ley.
 
 Por lo anterior, en un término improrrogable de 180 días posteriores a la entrada en vigor de la presente Ley, todos los titulares de concesiones, permisos, autorizaciones, convenios y contratos de todas las modalidades del servicio de transporte público, legalmente expedidos o autorizados por los Ayuntamientos, que operan sistemas o subsistemas de transporte público; deberán de presentar ante el Instituto los originales de todos los títulos, contratos, convenios, autorizaciones y todos aquellos documentos que les otorguen derechos y obligaciones para su debido empadronamiento, cotejo, digitalización y captura de los datos que señale el Reglamento o la norma técnica emitida por el Instituto para este fin.
 
 Para tal efecto, deberán señalar domicilio y/o correo electrónico para oír y recibir todo tipo de notificaciones y documentos dentro de la circunscripción territorial que le corresponde, así como aquellos para acreditar la personalidad y representación respectiva, a fin de que el Instituto integre el Padrón de Movilidad conforme a la nueva legislación. Lo anterior, sin perjuicio de las acciones de entrega recepción que realicen los Municipios al Instituto. Salvo caso fortuito o de fuerza mayor, los permisos y concesiones que no sean empadronados, cotejados, digitalizados y capturados dentro del término establecido en el párrafo anterior dejarán de tener validez y se procederá a su cancelación sin mayor trámite.
 
-**Transitorio DÉCIMO PRIMERO.**
+DÉCIMO PRIMERO.- Las autorizaciones, permisos y concesiones de transporte público emitidos antes del 11 de diciembre de 2019 por los Ayuntamientos del Estado, que no se empadronen ante el Instituto de Movilidad Sustentable del Estado de Baja California en los términos del artículo Décimo Transitorio anterior, serán considerados nulos.
 
-Las autorizaciones, permisos y concesiones de transporte público emitidos antes del 11 de diciembre de 2019 por los Ayuntamientos del Estado, que no se empadronen ante el Instituto de Movilidad Sustentable del Estado de Baja California en los términos del artículo Décimo Transitorio anterior, serán considerados nulos.
+DÉCIMO SEGUNDO. - El Instituto de Movilidad Sustentable del Estado de Baja California no podrá bajo ni una situación o circunstancia expedir nuevas concesiones o permisos del servicio público de transporte en la modalidad de taxis, masivo y de personal durante los próximos 10 años contados a partir de la entrada en vigor de la presente Ley, excepto en aquellos supuestos en los que el Instituto realice el reordenamiento e implementación de los sistemas integrados de transporte público del Estado con base en los planes y programas de movilidad sustentable y el Plan Estatal de Desarrollo, que resulte necesaria su expedición por lo que al concluir este periodo se estará a lo dispuesto por la presente Ley y su Reglamento.
 
-**Transitorio DÉCIMO SEGUNDO.**
+DÉCIMO TERCERO.- El Instituto de Movilidad Sustentable del Estado de Baja California, no podrá autorizar modalidad del servicio público de transporte distintas a las ya autorizadas previamente en cada uno de los municipios del Estado de Baja California, durante los próximos 10 años siguientes a la entrada en vigor de la presente ley, excepto en aquellos supuestos en los que el Instituto realice el reordenamiento e implementación de los sistemas integrados de transporte público del Estado con base en los planes y programas de movilidad sustentable y el Plan Estatal de Desarrollo, que resulte necesaria su expedición, por lo que al concluir este periodo se estará a lo dispuesto por la presente Ley y demás disposiciones aplicables.
 
-El Instituto de Movilidad Sustentable del Estado de Baja California no podrá bajo ni una situación o circunstancia expedir nuevas concesiones o permisos del servicio público de transporte en la modalidad de taxis, masivo y de personal durante los próximos 10 años contados a partir de la entrada en vigor de la presente Ley, excepto en aquellos supuestos en los que el Instituto realice el reordenamiento e implementación de los sistemas integrados de transporte público del Estado con base en los planes y programas de movilidad sustentable y el Plan Estatal de Desarrollo, (sic) que resulte necesaria su expedición por lo que al concluir este periodo se estará a lo dispuesto por la presente Ley y su Reglamento.
-
-**Transitorio DÉCIMO TERCERO.**
-
-El Instituto de Movilidad Sustentable del Estado de Baja California, no podrá autorizar modalidad (sic) del servicio público de transporte distintas a las ya autorizadas previamente en cada uno de los municipios del Estado de Baja California, durante los próximos 10 años siguientes a la entrada en vigor de la presente ley, excepto en aquellos supuestos en los que el Instituto realice el reordenamiento e implementación de los sistemas integrados de transporte público del Estado con base en los planes y programas de movilidad sustentable y el Plan Estatal de Desarrollo, (sic) que resulte necesaria su expedición, por lo que al concluir este periodo se estará a lo dispuesto por la presente Ley y demás disposiciones aplicables.
-
-**Transitorio DÉCIMO CUARTO.**
-
-Para los efectos legales y de funcionamiento del Organismo Municipal para la Operación del Sistema Integral de Transporte Masivo Urbano de Pasajeros de Tijuana (SITT), quedarán vigentes los contratos, fideicomisos, empréstitos, acuerdos, convenios y cada uno de los instrumentos jurídicos que existan y se deriven de los antes mencionados.
+DÉCIMO CUARTO.- Para los efectos legales y de funcionamiento del Organismo Municipal para la Operación del Sistema Integral de Transporte Masivo Urbano de Pasajeros de Tijuana (SITT), quedarán vigentes los contratos, fideicomisos, empréstitos, acuerdos, convenios y cada uno de los instrumentos jurídicos que existan y se deriven de los antes mencionados.
 
 El Municipio de Tijuana, Baja California tendrá la administración del mismo en tanto no se suscriban los convenios de transferencia al Instituto de Movilidad Sustentable del Estado de Baja California, quedando vigentes los acuerdos de pago de créditos adquiridos por la paramunicipal quien tiene como aval al Municipio de la ciudad de Tijuana, Baja California.
 
-Para el traslado de garantías de bancos al Instituto de Movilidad Sustentable del Estado de Baja California, o a empresas de transporte, el Municipio de Tijuana, Baja California dentro de sus facultades podrá invertir recurso público (sic) para pago de subsidios, becas, apoyos, así como la contratación de pago por kilómetro recorrido con el fin de poder entregar al Gobierno del Estado, el Organismo Municipal para la Operación del Sistema de Transporte Masivo Urbano de Pasajeros de Tijuana, Baja California (SITT) en condiciones óptimas de operación.
+Para el traslado de garantías de bancos al Instituto de Movilidad Sustentable del Estado de Baja California, o a empresas de transporte, el Municipio de Tijuana, Baja California dentro de sus facultades podrá invertir recurso público para pago de subsidios, becas, apoyos, así como la contratación de pago por kilómetro recorrido con el fin de poder entregar al Gobierno del Estado, el Organismo Municipal para la Operación del Sistema de Transporte Masivo Urbano de Pasajeros de Tijuana, Baja California (SITT) en condiciones óptimas de operación.
 
-**Transitorio DÉCIMO QUINTO.**
+DÉCIMO QUINTO.- Se concede un término de 30 días naturales contados a partir del día siguiente de la entrada en vigor de la presente Ley, para que el Instituto celebre los convenios con las Empresas de Redes de Transporte para la transferencia de información prevista, así como el registro de vehículos y conductores sin perjuicio ni excepción alguna para la prestación del servicio en los términos de esta Ley y demás disposiciones aplicables, siempre y cuando acrediten fehacientemente que se encuentran afiliados a estas, a la fecha de entrada en vigor de la presente Ley.
 
-Se concede un término de 30 días naturales contados a partir del día siguiente de la entrada en vigor de la presente Ley, para que el Instituto celebre los convenios con las Empresas de Redes de Transporte para la transferencia de información prevista, así como el registro de vehículos y conductores sin perjuicio ni excepción alguna para la prestación del servicio en los términos de esta Ley y demás disposiciones aplicables, siempre y cuando acrediten fehacientemente que se encuentran afiliados a estas, a la fecha de entrada en vigor de la presente Ley.
+DÉCIMO SEXTO.- Se concede un término de 90 días hábiles contados a partir del día siguiente de la entrada en vigor de la presente Ley, para que los conductores que prestan sus servicios a través de Empresas de Redes de Transporte obtengan las autorizaciones correspondientes.
 
-**Transitorio DÉCIMO SEXTO.**
+DÉCIMO SÉPTIMO.- Continúan vigentes las disposiciones en materia de sanciones de los reglamentos de transporte público de los Municipios del Estado hasta en tanto no se publique el Reglamento de la Ley de Movilidad Sustentable y Transporte del Estado de Baja California.
 
-Se concede un término de 90 días hábiles contados a partir del día siguiente de la entrada en vigor de la presente Ley, para que los conductores que prestan sus servicios a través de Empresas de Redes de Transporte obtengan las autorizaciones correspondientes.
+DÉCIMO OCTAVO.- Se concede un plazo de tres años contados a partir del día siguiente de la entrada en vigor de la presente Ley, a efecto de que las escuelas particulares deban implementar o contar con el servicio de transporte escolar conforme lo dispuesto en la presente Ley y su Reglamento.
 
-**Transitorio DÉCIMO SÉPTIMO.**
+DÉCIMO NOVENO.- La Secretaría de Hacienda, realizará las acciones necesarias para proporcionar los recursos presupuestales necesarios al Instituto de Movilidad Sustentable del Estado de Baja California para el cumplimiento cabal de las atribuciones conferidas en la presente Ley.
 
-Continúan vigentes las disposiciones en materia de sanciones de los reglamentos de transporte público de los Municipios del Estado hasta en tanto no se publique el Reglamento de la Ley de Movilidad Sustentable y Transporte del Estado de Baja California.
+VIGÉSIMO.- A efecto de garantizar la movilidad a personas con discapacidad, el Instituto realizará un diagnóstico de las necesidades de rutas e infraestructura dentro de los 160 días naturales contados a partir de la entrada en vigor de la presente Ley, para efecto de implementar un plan de infraestructura y equipamiento por Municipio, así como para determinar el porcentaje de unidades rutas e infraestructura así como los tiempos de implementación y compromisos de las autoridades en materia de movilidad y transporte a nivel Estatal y Municipal.
 
-**Transitorio DÉCIMO OCTAVO.**
-
-Se concede un plazo de tres años contados a partir del día siguiente de la entrada en vigor de la presente Ley, a efecto de que las escuelas particulares deban implementar o contar con el servicio de transporte escolar conforme lo dispuesto en la presente Ley y su Reglamento.
-
-**Transitorio DÉCIMO NOVENO.**
-
-La Secretaría de Hacienda, realizará las acciones necesarias para proporcionar los recursos presupuestales necesarios al Instituto de Movilidad Sustentable del Estado de Baja California para el cumplimiento cabal de las atribuciones conferidas en la presente Ley.
-
-**Transitorio VIGÉSIMO.**
-
-A efecto de garantizar la movilidad a personas con discapacidad, el Instituto realizará un diagnóstico de las necesidades de rutas e infraestructura dentro de los 160 días naturales contados a partir de la entrada en vigor de la presente Ley, para efecto de implementar un plan de infraestructura y equipamiento por Municipio, así como para determinar el porcentaje de unidades rutas e infraestructura así como los tiempos de implementación y compromisos de las autoridades en materia de movilidad y transporte a nivel Estatal y Municipal.
-
-DADO en el Salón de Sesiones "Lic. Benito Juárez García" del H. Poder Legislativo del Estado de Baja California, en la Ciudad de Mexicali, B.C., a los veinticinco días del mes de marzo del año dos mil veinte.
+DADO en el Salón de Sesiones “Lic. Benito Juárez García” del H. Poder Legislativo del Estado de Baja California, en la Ciudad de Mexicali, B.C., a los veinticinco días del mes de marzo del año dos mil veinte.
 
 DIP. VÍCTOR MANUEL MORÁN HERNÁNDEZ
 
-Presidente
+PRESIDENTE
+
+(RÚBRICA)
 
 DIP. CARMEN LETICIA HERNÁNDEZ CARMONA
 
-Secretaria
+SECRETARIA
 
-DE CONFORMIDAD CON LO DISPUESTO POR LA FRACCIÓN I DEL ARTÍCULO 49 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA, IMPRÍMASE Y PUBLÍQUESE.
+(RÚBRICA)
 
-MEXICALI, BAJA CALIFORNIA A LOS VEINTISIETE DÍAS DEL MES DE MARZO DEL AÑO DOS MIL VEINTE.
+DE CONFORMIDAD CON LO DISPUESTO POR LA FRACCIÓN I DEL ARTÍCULO 49 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO, IMPRÍMASE Y PUBLÍQUESE.
+
+MEXICALI, BAJA CALIFORNIA, A LOS VEITISIETE DÍAS DEL MES DE MARZO DEL AÑO DOS MIL VEITE.
 
 JAIME BONILLA VALDEZ
 
 GOBERNADOR DEL ESTADO
 
+(RÚBRICA)
+
 AMADOR RODRÍGUEZ LOZANO
 
 SECRETARIO GENERAL DE GOBIERNO
 
-*[N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.]*
+(RÚBRICA)
 
-P.O. 3 DE MARZO DE 2023.
+ARTÍCULO 2.- Fue reformado por Decreto No. 385, publicado en el Periódico Oficial No. 9, de fecha 16 de febrero de 2024, Sección II, Tomo CXXXI, expedido por la H. XXIV Legislatura, siendo Gobernadora Constitucional la C. Marina del Pilar Ávila Olmeda, 2021-2027;
 
-*[N. DE E. TRANSITORIO DEL "DECRETO No. 211 POR EL QUE SE REFORMA EL ARTÍCULO 26, DE LA LEY DE MOVILIDAD SUSTENTABLE Y TRANSPORTE DEL ESTADO DE BAJA CALIFORNIA; ASÍ COMO EL ARTÍCULO 32, FRACCIÓN XXIX, DE LA LEY ORGÁNICA DEL PODER EJECUTIVO DEL ESTADO DE BAJA CALIFORNIA; Y SE ABROGA LA LEY QUE CREA EL INSTITUTO DE IDENTIDAD VEHICULAR Y COMBATE A LA CONTAMINACIÓN DEL ESTADO DE BAJA CALIFORNIA, PUBLICADA EN (SIC) PERIÓDICO OFICIAL No. 13, SECCIÓN I, DE FECHA 06 DE MARZO DE 2020".]*
+ARTÍCULO 5.- Fue reformado por Decreto No. 232, publicado en el Periódico Oficial No. 30, de fecha 26 de mayo de 2023, Índice, Tomo CXXX, expedido por la H. XXIV Legislatura, siendo Gobernadora Constitucional la C. Marina del Pilar Ávila Olmeda, 2021-2027;
 
-**Transitorio ÚNICO.**
+ARTÍCULO 8.- Fue reformado por Decreto No. 232, publicado en el Periódico Oficial No. 30, de fecha 26 de mayo de 2023, Índice, Tomo CXXX, expedido por la H. XXIV Legislatura, siendo Gobernadora Constitucional la C. Marina del Pilar Ávila Olmeda, 2021-2027;
 
-Las presentes reformas entrarán en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
+ARTÍCULO 13.- Fue reformado por Decreto No. 142, publicado en el Periódico Oficial No. 60, Índice, de fecha 03 de octubre de 2025, Tomo CXXXII, expedido por la H. XXV Legislatura, siendo Gobernadora Constitucional la C. Marina del Pilar Ávila Olmeda, 2021-2027;
 
-P.O. 26 DE MAYO DE 2023.
+ARTÍCULO 26.- Fue reformado mediante el Decreto 211, publicado en el Periódico Oficial No. 11, Índice, Tomo CXXX, de fecha 03 de marzo de 2023, expedido por la H. XXIV Legislatura, siendo Gobernadora Constitucional la C. Marina del Pilar Ávila Olmeda 2021-2027;
 
-*[N. DE E. TRANSITORIO DEL “DECRETO NO. 232 MEDIANTE EL CUAL, SE APRUEBAN LAS REFORMAS A LOS ARTÍCULOS 5, 8 Y 80 DE LA LEY DE MOVILIDAD SUSTENTABLE Y TRANSPORTE DEL ESTADO DE BAJA CALIFORNIA”.]*
+ARTÍCULO 32.- Fue reformado por Decreto No. 373, publicado en el Periódico Oficial No.5, de fecha 26 de enero de 2024, Índice, Tomo CXXXI, expedido por la H. XXIV Legislatura, siendo Gobernadora Constitucional la C. Marina del Pilar Ávila Olmeda 2021-2027;
 
-**Transitorio ÚNICO.**
+ARTÍCULO 80.- Fue reformado por Decreto No. 232, publicado en el Periódico Oficial No. 30, de fecha 26 de mayo de 2023, Índice, Tomo CXXX, expedido por la H. XXIV Legislatura, siendo Gobernadora Constitucional la C. Marina del Pilar Ávila Olmeda, 2021-2027;
 
-El presente decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO 84 BIS.- Fue adicionado por Decreto No. 385, publicado en el Periódico Oficial No. 9, de fecha 16 de febrero de 2024, Sección II, Tomo CXXXI, expedido por la H. XXIV Legislatura, siendo Gobernadora Constitucional la C. Marina del Pilar Ávila Olmeda, 2021-2027;
 
-P.O. 26 DE ENERO DE 2024.
+ARTÍCULO 147.- Fue reformado por Decreto No. 385, publicado en el Periódico Oficial No. 9, de fecha 16 de febrero de 2024, Sección II, Tomo CXXXI, expedido por la H. XXIV Legislatura, siendo Gobernadora Constitucional la C. Marina del Pilar Ávila Olmeda, 2021-2027;
 
-*[N. DE E. TRANSITORIO DEL “DECRETO NO. 370 MEDIANTE EL CUAL SE APRUEBAN LAS REFORMAS A LOS ARTÍCULOS 153, 178 Y 214 DE LA LEY DE MOVILIDAD SUSTENTABLE Y TRANSPORTE DEL ESTADO DE BAJA CALIFORNIA”.]*
+ARTÍCULO 153.- Fue reformado por Decreto No. 370, publicado en el Periódico Oficial No.5, de fecha 26 de enero de 2024, Índice, Tomo CXXXI, expedido por la H. XXIV Legislatura, siendo Gobernadora Constitucional la C. Marina del Pilar Ávila Olmeda 2021-2027;
 
-**Transitorio UNICO.**
+ARTÍCULO 155.- Por sentencia de Acción de Inconstitucionalidad 194/2020, notificada al Congreso del Estado de Baja California en fecha 08 de marzo de 2023, y de acuerdo a su punto resolutivo CUARTO, se invalidó una porción normativa de la fracción X, de este artículo.
 
-La presente reforma entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO 166.- Por sentencia de Acción de Inconstitucionalidad 194/2020, notificada al Congreso del Estado de Baja California en fecha 08 de marzo de 2023, y de acuerdo a su punto resolutivo QUINTO, se invalidó la fracción IV, de este artículo.
 
-P.O. 26 DE ENERO DE 2024.
+ARTÍCULO 178.- Fue reformado por Decreto No. 370, publicado en el Periódico Oficial No.5, de fecha 26 de enero de 2024, Índice, Tomo CXXXI, expedido por la H. XXIV Legislatura, siendo Gobernadora Constitucional la C. Marina del Pilar Ávila Olmeda 2021-2027;
 
-*[N. DE E. TRANSITORIO DEL “DECRETO NO. 373 MEDIANTE EL CUAL SE APRUEBA LA REFORMA AL ARTÍCULO 32 FRACCIONES XVII Y ADICIÓN DE LA FRACCIÓN XVIII DE LA LEY DE MOVILIDAD SUSTENTABLE Y TRANSPORTE DEL ESTADO DE BAJA CALIFORNIA”.]*
+ARTÍCULO 214.- Fue reformado por Decreto No. 370, publicado en el Periódico Oficial No.5, de fecha 26 de enero de 2024, Índice, Tomo CXXXI, expedido por la H. XXIV Legislatura, siendo Gobernadora Constitucional la C. Marina del Pilar Ávila Olmeda 2021-2027;
 
-**Transitorio ÚNICO.**
+ARTÍCULO 224.- Fue reformado por Decreto No. 55, publicado en el Periódico Oficial No.17, de fecha 21 de marzo de 2025, Sección II, Tomo CXXXII, expedido por la H. XXV Legislatura, siendo Gobernadora Constitucional la C. Marina del Pilar Ávila Olmeda 2021-2027;
 
-Las presentes reformas entrarán en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO 250.- Fue reformado por Decreto No. 385, publicado en el Periódico Oficial No. 9, de fecha 16 de febrero de 2024, Sección II, Tomo CXXXI, expedido por la H. XXIV Legislatura, siendo Gobernadora Constitucional la C. Marina del Pilar Ávila Olmeda, 2021-2027;
 
-P.O. 16 DE FEBRERO DE 2024.
+ARTÍCULO 257.- Fue reformado por Decreto No. 385, publicado en el Periódico Oficial No. 9, de fecha 16 de febrero de 2024, Sección II, Tomo CXXXI, expedido por la H. XXIV Legislatura, siendo Gobernadora Constitucional la C. Marina del Pilar Ávila Olmeda, 2021-2027;
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO N.° 385 MEDIANTE EL CUAL, SE APRUEBA LAS REFORMA (SIC) A LOS ARTÍCULOS 2, 147, 250, 257 Y SE ADICIONA EL ARTÍCULO 84 BIS; TODOS DE LA LEY DE MOVILIDAD SUSTENTABLE Y TRANSPORTE DEL ESTADO DE BAJA CALIFORNIA; ASÍ MISMO SE REFORMAN LOS ARTÍCULOS 32, 33, 35, 36 Y SE DEROGAN LOS ARTÍCULOS 37, 38, 39 Y 40; TODOS DE LA LEY DE PROTECCIÓN A LOS ANIMALES DOMÉSTICOS DEL ESTADO DE BAJA CALIFORNIA”.]*
+ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO No. 211, POR EL QUE SE REFORMA EL ARTÍCULO 26; PUBLICADO EN PERIÓDICO OFICIAL No. 11, DE FECHA 03 DE MARZO DE 2023, ÍNDICE, TOMO CXXX, EXPEDIDO POR LA H. XXIV LEGISLATURA, SIENDO GOBERNADORA CONSTITUCIONAL LA C. MARINA DEL PILAR ÁVILA OLMEDA 2021-2027.
 
-**Transitorio PRIMERO.**
+**TRANSITORIOS**
 
-Las presentes reformas entrarán en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
+ÚNICO.- Las presentes reformas entrarán en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
 
-**Transitorio SEGUNDO.**
+DADO en Sesión Ordinaria de la XXIV Legislatura en la Ciudad de Mexicali, B.C., a los dieciséis días del mes de febrero del año dos mil veintitrés.
 
-El Instituto de Movilidad Sustentable en coordinación con las dependencias y entidades competentes, emitirá un programa de modernización al servicio de transporte turístico que instrumente la prestación de dicho servicio conforme a las presentes reformas en un plazo no mayor a treinta días siguientes a la entrada en vigor de las mismas.
+DIP. MARÍA DEL ROCÍO ADAME MUÑOZ
+
+PRESIDENTA
+
+(RÚBRICA)
+
+DIP. DUNNIA MONTSERRAT MURILLO LÓPEZ
+
+SECRETARIA
+
+(RÚBRICA)
+
+DE CONFORMIDAD CON LO DISPUESTO POR LA FRACCIÓN I DEL ARTÍCULO 49 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA, IMPRÍMASE Y PUBLÍQUESE.
+
+MEXICALI, BAJA CALIFORNIA A LOS DIECISIETE DÍAS DEL MES DE FEBRERO DEL AÑO DOS MIL VEINTITRÉS.
+
+MARINA DEL PILAR ÁVILA OLMEDA
+
+GOBERNADORA CONSTITUCIONAL
+
+DEL ESTADO DE BAJA CALIFORNIA
+
+CATALINO ZAVALA MÁRQUEZ
+
+SECRETARIO GENERAL DE GOBIERNO
+
+DEL ESTADO DE BAJA CALIFORNIA
+
+PUNTOS RESOLUTIVOS DE LA SENTENCIA DE LA ACCIÓN DE INCONSTITUCIONALIDAD 194/2020, NOTIFICADA AL CONGRESO DEL ESTADO DE BAJA CALIFORNIA EL DÍA 08 DE MARZO DE 2023.
+
+SECRETARÍA GENERAL DE ACUERDOS
+
+OFICIO NÚM. SGA/HMS/101/2023
+
+SEÑOR LICENCIADO EDUARDO ARANDA MARTÍNEZ
+
+SECRETARIO DE LA SECCIÓN DE TRÁMITE DE
+
+CONTROVERSIAS CONSTITUCIONALES Y DE
+
+ACCIONES DE INCONSTITUCIONALIDAD DE LA
+
+SUPREMA CORTE DE JUSTICIA DE LA NACIÓN
+
+PRESENTE
+
+El Tribunal Pleno, en su sesión celebrada el siete de marzo de dos mil veintitrés, resolvió la acción de inconstitucionalidad 194/2020, promovida por la Comisión Nacional de los Derechos Humanos, en los términos siguientes:
+
+“PRIMERO. Es procedente y parcialmente fundada la presente acción de inconstitucionalidad.
+
+SEGUNDO. Se desestima en la presente acción de inconstitucionalidad respecto del artículo 155, fracción XIX, en su porción normativa “el ascenso a personas en estado notable de ebriedad o que se encuentren bajo el influjo de estupefacientes. Asimismo, se prohíbe”, de la Ley de Movilidad Sustentable y Transporte del Estado de Baja California, expedida mediante el Decreto número 55, publicado en el Periódico Oficial de dicha entidad federativa el veintisiete de marzo de dos mil veinte.
+
+TERCERO. Se reconoce la validez del artículo 155, fracción VIII, en su porción normativa “quedando prohibido el transmitir o reproducir material discográfico musical que promueva la cultura de la violencia o haga apología al delito”, de la Ley de Movilidad Sustentable y Transporte del Estado de Baja California, expedida mediante el Decreto número 55, publicado en el Periódico Oficial de dicha entidad federativa el veintisiete de marzo de dos mil veinte, en los términos del apartado VII de esta decisión.
+
+CUARTA. Se declara la invalidez del artículo 155, fracción X, en su porción normativa “, así como cuidar el uso del lenguaje evitando proferir palabras obscenas u ofensivas”, de la Ley de Movilidad Sustentable y Transporte del Estado de Baja California, expedida mediante el Decreto número 55, publicado en el Periódico Oficial de dicha entidad federativa el veintisiete de marzo de dos mil veinte, la cual surtirá sus efectos retroactivos al veintiocho de marzo de dos mil veinte, a partir de la notificación de estos puntos resolutivos al Congreso del Estado de Baja California, de conformidad con sus apartados VII y VIII.
+
+QUINTO. Se declara la Invalidez del artículo 166, fracción IV, de la Ley de Movilidad Sustentable y Transporte del Estado de Baja California, expedida mediante el Decreto número 55, publicado en el Periódico Oficial de dicha entidad federativa el veintisiete de marzo de dos mil veinte, la cual surtirá sus efectos a partir de la notificación de estos puntos resolutivos al Congreso del Estado de Baja California, como se puntualiza en lo apartados VII y VIII de esta determinación.
+
+SEXTO. Publíquese esta sentencia en el Diario Oficial de la Federación, en el Periódico Oficial del Estado de Baja California, así como en el Semanario Judicial de la Federación y su Gaceta.”
+
+Cabe señalar que el Tribunal Pleno determinó que la declaratoria de invalidez respecto del artículo 155, fracción X, en su porción normativa “, así como cuidar el uso del lenguaje, evitando proferir palabras obscenas u ofensivas”, surtirá sus efectos retroactivos al veintiocho de marzo de dos mil veinte, a partir de la notificación de estos puntos resolutivos al Congreso del Estado de Baja California; y, la del diverso 166, fracción IV, a partir de la notificación de los referidos puntos resolutivos al Congreso local por la que le solicito que gire instrucciones para que, a la brevedad, se practique la citada notificación, inclusive al Titular del Poder Ejecutivo de dicha entidad federativa.
+
+Asimismo, con el objeto de dar cumplimiento a lo determinado por el Tribunal Pleno en su sesión privada celebrada el doce de abril de dos mil diez le solicito que remita a esta Secretaría General de Acuerdos únicamente copia certificada del documento en el que conste la notificación que se realice al Congreso del Estado de Baja California.
+
+Atentamente
+
+Ciudad de México; 7 de marzo de 2023
+
+LICENCIADO RAFAEL COELLO CETINA
+
+(RÚBRICA)
+
+ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 232, POR EL QUE SE REFORMAN LOS ARTÍCULOS 5, 8 Y 80; PUBLICADO EN EL PERIÓDICO OFICIAL No. 30, ÍNDICE, TOMO CXXX, DE FECHA 26 DE MAYO DE 2023, EXPEDIDO POR LA H. XXIV LEGISLATURA, SIENDO GOBERNADORA CONSTITUCIONAL LA C. MARINA DEL PILAR ÁVILA OLMEDA 2021-2027.
+
+**ARTÍCULOS TRANSITORIOS**
+
+ÚNICO.- El presente decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
+
+DADO en Sesión Ordinaria de la XXIV Legislatura en la Ciudad de Mexicali, B.C., a los once días del mes de mayo del año dos mil veintitrés.
+
+DIP. MANUEL GUERRERO LUNA
+
+PRESIDENTE
+
+(RÚBRICA)
+
+DIP. ALEJANDRA MARÍA ANG HERNÁNDEZ
+
+SECRETARIA
+
+(RÚBRICA)
+
+DE CONFORMIDAD CON LO DISPUESTO POR LA FRACCIÓN I DEL ARTÍCULO 49 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DEL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA, IMPRÍMASE Y PUBLÍQUESE.
+
+MEXICALI, BAJA CALIFORNIA, A LOS DIECISÉIS DÍAS DEL MES DE MAYO DEL AÑO DOS MIL VEINTITRÉS.
+
+MARINA DEL PILAR ÁVILA OLMEDA
+
+GOBERNADOR DEL ESTADO
+
+DE BAJA CALIFORNIA
+
+(RÚBRICA)
+
+CATALINO ZAVALA MÁRQUEZ
+
+SECRETARIO GENERAL DE GOBIERNO
+
+DEL ESTADO DE BAJA CALIFORNIA
+
+(RÚBRICA)
+
+ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 370, POR EL QUE SE APRUEBA LA REFORMA A LOS ARTÍCULOS 153, 178 Y 214; PUBLICADO EN EL PERIÓDICO OFICIAL No. 5, DE FECHA 26 DE ENERO DE 2024, ÍNDICE, TOMO CXXXI, EXPEDIDO POR LA H. XXIV LEGISLATURA, SIENDO GOBERNADORA CONSTITUCIONAL LA C. MARINA DEL PILAR ÁVILA OLMEDA 2021-2027.
+
+**TRANSITORIO**
+
+ÚNICO.- La presente reforma entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+
+DADO en Sesión Ordinaria de la XXIV Legislatura en la Ciudad de Mexicali, B.C., a los once días del mes de enero del año dos mil veinticuatro.
+
+DIP. ARACELI GERALDO NÚÑEZ
+
+PRESIDENTA
+
+(RÚBRICA)
+
+DIP. MANUEL GUERRERO LUNA
+
+SECRETARIO
+
+(RÚBRICA)
+
+DE CONFORMIDAD CON LO DISPUESTO POR LA FRACCIÓN I DEL ARTÍCULO 49 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA, IMPRÍMASE Y PUBLÍQUESE.
+
+MEXICALI, BAJA CALIFORNIA, A LOS DOCE DÍAS DEL MES DE ENERO DEL AÑO DOS MIL VEINTICUATRO.
+
+MARINA DEL PILAR ÁVILA OLMEDA
+
+GOBERNADORA DEL ESTADO
+
+DE BAJA CALIFORNIA
+
+(RÚBRICA)
+
+ALFREDO ÁLVAREZ CÁRDENAS
+
+SECRETARIO GENERAL DE GOBIERNO
+
+DEL ESTADO DE BAJA CALIFORNIA
+
+(RÚBRICA)
+
+ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 373, POR EL QUE SE APRUEBA LA REFORMA AL ARTÍCULO 32 FRACCIONES XVII Y ADICIÓN DE LA FRACCIÓN XVIII; PUBLICADO EN EL PERIÓDICO OFICIAL No. 5, DE FECHA 26 DE ENERO DE 2024, ÍNDICE, TOMO CXXXI, EXPEDIDO POR LA H. XXIV LEGISLATURA, SIENDO GOBERNADORA CONSTITUCIONAL LA C. MARINA DEL PILAR ÁVILA OLMEDA 2021-2027.
+
+**TRANSITORIO**
+
+ÚNICO.- Las presentes reformas entrarán en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+
+DADO en Sesión Ordinaria de la XXIV Legislatura en la Ciudad de Mexicali, B.C., a los once días del mes de enero del año dos mil veinticuatro.
+
+DIP. ARACELI GERALDO NÚÑEZ
+
+PRESIDENTA
+
+(RÚBRICA)
+
+DIP. MANUEL GUERRERO LUNA
+
+SECRETARIO
+
+(RÚBRICA)
+
+DE CONFORMIDAD CON LO DISPUESTO POR LA FRACCIÓN I DEL ARTÍCULO 49 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA, IMPRÍMASE Y PUBLÍQUESE.
+
+MEXICALI, BAJA CALIFORNIA, A LOS DOCE DÍAS DEL MES DE ENERO DEL AÑO DOS MIL VEINTICUATRO.
+
+MARINA DEL PILAR ÁVILA OLMEDA
+
+GOBERNADORA DEL ESTADO
+
+DE BAJA CALIFORNIA
+
+(RÚBRICA)
+
+ALFREDO ÁLVAREZ CÁRDENAS
+
+SECRETARIO GENERAL DE GOBIERNO
+
+DEL ESTADO DE BAJA CALIFORNIA
+
+(RÚBRICA)
+
+ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO No. 385, POR EL QUE SE APRUEBA LA REFORMA A LOS ARTÍCULOS 2, 147, 250, Y 257, Y SE ADICIONA EL ARTÍCULO 84 BIS; PUBLICADO EN EL PERIÓDICO OFICIAL No. 9, DE FECHA 16 DE FEBRERO DE 2024, SECCIÓN II, TOMO CXXXI, EXPEDIDO POR LA H. XXIV LEGISLATURA, SIENDO GOBERNADORA CONSTITUCIONAL LA C. MARINA DEL PILAR ÁVILA OLMEDA 2021-2027.
+
+**ARTÍCULOS TRANSITORIOS**
+
+PRIMERO.- Las presentes reformas entrarán en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
+
+SEGUNDO.- El Instituto de Movilidad Sustentable en coordinación con las dependencias y entidades competentes, emitirá un programa de modernización al servicio de transporte turístico que instrumente la prestación de dicho servicio conforme a las presentes reformas en un plazo no mayor a treinta días siguientes a la entrada en vigor de las mismas.
 
 El programa a que se refiere este artículo establecerá entre otros aspectos, los términos para la incorporación y acompañamiento a concesionarios y permisionarios de transporte publico turístico en la modernización de sus vehículos, así como las condiciones para quienes se incorporen al programa.
 
-**Transitorio TERCERO.**
+TERCERO.- Dentro del plazo de treinta días siguientes a la emisión del programa a que se refiere el Artículo Transitorio Segundo, los concesionarios y permisionarios del servicio de transporte en todas las modalidades que presten el servicio por vehículos de tracción o propulsión animal deberán gestionar la actualización de las concesiones y permisos, y en su caso, promover las acciones necesarias para el cumplimiento de las presentes reformas.
 
-Dentro del plazo de treinta días siguientes a la emisión del programa a que se refiere el Artículo Transitorio Segundo, los concesionarios y permisionarios del servicio de transporte en todas las modalidades que presten el servicio por vehículos de tracción o propulsión animal deberán gestionar la actualización de las concesiones y permisos, y en su caso, promover las acciones necesarias para el cumplimiento de las presentes reformas.
+DADO en Sesión Extraordinaria de la XXIV Legislatura en la Ciudad de Mexicali, B.C., a los nueve días del mes de febrero del año dos mil veinticuatro.
 
-P.O. 21 DE MARZO DE 2025.
+DIP. ARACELI GERALDO NÚÑEZ
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NO. 55, MEDIANTE EL CUAL SE APRUEBA LA REFORMA AL ARTÍCULO 224 DE LA LEY DE MOVILIDAD SUSTENTABLE Y TRANSPORTE DEL ESTADO DE BAJA CALIFORNIA”.]*
+PRESIDENTA
 
-**Transitorio PRIMERO.**
+(RÚBRICA)
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+DIP. MANUEL GUERRERO LUNA
 
-**Transitorio SEGUNDO.**
+SECRETARIO
 
-El Instituto de Movilidad Sustentable, emitirá la norma técnica que defina las especificaciones, lineamientos y obligaciones de la utilización de los distintivos conforme a la presente reforma.
+(RÚBRICA)
 
-**Transitorio TERCERO.**
+DE CONFORMIDAD CON LO DISPUESTO POR LA FRACCIÓN I DEL ARTÍCULO 49 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA, IMPRÍMASE Y PUBLÍQUESE.
 
-Las personas conductoras afiliadas o registradas en empresas de redes de transporte, contarán con un plazo de ciento ochenta días a partir del inicio de vigencia del presente Decreto, a fin de que utilicen el distintivo a que se refiere el artículo 224 de la Ley.
+MEXICALI, BAJA CALIFORNIA, A LOS QUINCE DÍAS DEL MES DE FEBRERO DEL AÑO DOS MIL VEINTICUATRO.
 
-P.O. 3 DE OCTUBRE DE 2025.
+MARINA DEL PILAR ÁVILA OLMEDA
 
-*[N. DE E. TRANSITORIO DEL "DECRETO NO. 142 MEDIANTE EL CUAL SE APRUEBA LA REFORMA AL ARTÍCULO 13 DE LA LEY DE MOVILIDAD SUSTENTABLE Y TRANSPORTE DEL ESTADO DE BAJA CALIFORNIA".]*
+GOBERNADORA DEL ESTADO
 
-**Transitorio ÚNICO.**
+DE BAJA CALIFORNIA
 
-La presente reforma entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Estado.
+(RÚBRICA)
+
+ALFREDO ÁLVAREZ CÁRDENAS
+
+SECRETARIO GENERAL DE GOBIERNO
+
+DEL ESTADO DE BAJA CALIFORNIA
+
+(RÚBRICA)
+
+ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 55, POR EL QUE SE APRUEBA LA REFORMA AL ARTÍCULO 224; PUBLICADO EN EL PERIÓDICO OFICIAL No. 17, DE FECHA 21 DE MARZO DE 2025, SECCIÓN II, TOMO CXXXII, EXPEDIDO POR LA H. XXV LEGISLATURA, SIENDO GOBERNADORA CONSTITUCIONAL LA C. MARINA DEL PILAR ÁVILA OLMEDA 2021-2027.
+
+**TRANSITORIO**
+
+PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+
+SEGUNDO.- El Instituto de Movilidad Sustentable, emitirá la norma técnica que defina las especificaciones, lineamientos y obligaciones de la utilización de los distintivos conforme a la presente reforma.
+
+TERCERO.- Las personas conductoras afiliadas o registradas en empresas de redes de transporte, contarán con un plazo de ciento ochenta días a partir del inicio de vigencia del presente Decreto, a fin de que utilicen el distintivo a que se refiere el artículo 224 de la Ley.
+
+DADO en Sesión Ordinaria de la XXV Legislatura en la Ciudad de Mexicali, B.C., a los trece días del mes de marzo del año dos mil veinticinco.
+
+DIP. EVELYN SÁNCHEZ SÁNCHEZ
+
+PRESIDENTA
+
+(RÚBRICA)
+
+DIP. MICHELLE ALEJANDRA TEJEDA MEDINA
+
+SECRETARIA
+
+(RÚBRICA)
+
+DE CONFORMIDAD CON LO DISPUESTO POR LA FRACCIÓN I DEL ARTÍCULO 49 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA, IMPRÍMASE Y PUBLÍQUESE.
+
+MEXICALI, BAJA CALIFORNIA, A LOS VEINTE DÍAS DEL MES DE MARZO DEL AÑO DOS MIL VEINTICINCO.
+
+MARINA DEL PILAR ÁVILA OLMEDA
+
+GOBERNADORA DEL ESTADO
+
+DE BAJA CALIFORNIA
+
+(RÚBRICA)
+
+ALFREDO ÁLVAREZ CÁRDENAS
+
+SECRETARIO GENERAL DE GOBIERNO
+
+DEL ESTADO DE BAJA CALIFORNIA
+
+(RÚBRICA)
+
+ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 142, POR EL QUE SE APRUEBA LA REFORMA AL ARTÍCULO 13; PUBLICADO EN EL PERIÓDICO OFICIAL No. 60, ÍNDICE; DE FECHA 03 DE OCTUBRE DE 2025, TOMO CXXXII, EXPEDIDO POR LA H. XXV LEGISLATURA, SIENDO GOBERNADORA CONSTITUCIONAL LA C. MARINA DEL PILAR ÁVILA OLMEDA 2021-2027.
+
+**TRANSITORIO**
+
+ÚNICO. La presente reforma entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Estado.
+
+DADO en Sesión Ordinaria de la XXV Legislatura en la Ciudad de Mexicali, B.C., a los once días del mes de septiembre del año dos mil veinticinco.
+
+DIP. JAIME EDUARDO CANTÓN ROCHA
+
+PRESIDENTE
+
+(RÚBRICA)
+
+DIP. MICHELLE ALEJANDRA TEJEDA MEDINA
+
+SECRETARIA
+
+(RÚBRICA)
+
+DE CONFORMIDAD CON LO DISPUESTO POR LA FRACCIÓN I DEL ARTÍCULO 49 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE BAJA CALIFORNIA, IMPRÍMASE Y PUBLÍQUESE.
+
+MEXICALI, BAJA CALIFORNIA, A LOS 17 DÍAS DEL MES DE SEPTIEMBRE DEL AÑO DOS MIL VEINTICINCO.
+
+MARINA DEL PILAR ÁVILA OLMEDA
+
+GOBERNADORA DEL ESTADO
+
+DE BAJA CALIFORNIA
+
+(RÚBRICA)
+
+ALFREDO ÁLVAREZ CÁRDENAS
+
+SECRETARIO GENERAL DE GOBIERNO
+
+DEL ESTADO DE BAJA CALIFORNIA
+
+(RÚBRICA)

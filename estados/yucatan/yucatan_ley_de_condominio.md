@@ -7,11 +7,11 @@ jurisdiction: Yucatán
 published: '2014-10-21'
 last_reform: '2025-04-17'
 articles: 68
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=102901&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-10'
+source: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/826657_LEY%20DE%20R%C3%89GIMEN%20DE%20PROPIEDAD%20EN%20CONDOMINIO%20(%C3%BAltima%20ref%2017-04-2025).docx
+publisher: H. Congreso del Estado de Yucatán
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Ley sobre el Régimen de Propiedad en Condominio del Estado de Yucatán
@@ -34,13 +34,13 @@ I. Acta constitutiva: el instrumento jurídico otorgado ante notario público en
 
 II. Administrador: la persona física o moral designada por la asamblea para desempeñar las funciones de administración del condominio.
 
-*REFORMADA, D.O. 3 DE ENERO DE 2024*
-
 III. Áreas y bienes de uso común: las áreas y los bienes que pertenecen en forma proindiviso a los condóminos y que se utilizan y comparten para satisfacer sus necesidades de acuerdo al destino y uso de los inmuebles, incluyendo las destinadas a infraestructura y equipamiento urbano; su uso estará regulado por esta ley, así como por el acta constitutiva, estatutos y reglamentos interiores que correspondan.
 
-*REFORMADA, D.O. 3 DE ENERO DE 2024*
+*Fracción reformada DO 03-01-2024*
 
 IV. Asamblea: el órgano supremo de decisión del condominio, que constituye la máxima instancia encargada de regir la organización y funcionamiento de los mecanismos para la discusión y toma de acuerdos respecto de asuntos de interés para los condóminos, en términos de esta ley.
+
+*Fracción reformada DO 03-01-2024*
 
 V. Condominio: el inmueble sujeto al régimen de propiedad en condominio, en los términos de esta ley.
 
@@ -50,23 +50,29 @@ VII. Cuota de administración: la que se determina anualmente para cada condómi
 
 VIII. Cuota de participación: la que determina el porcentaje que le corresponde a cada condómino con respecto al total del inmueble y que sirve de base para determinar la participación en las cargas y beneficios del condominio.
 
-*ADICIONADA, D.O. 3 DE ENERO DE 2024*
-
 IX. Equipamiento urbano: el conjunto de inmuebles, instalaciones, construcciones y mobiliario utilizado para prestar a la población los servicios urbanos para desarrollar actividades económicas, sociales, culturales, deportivas, educativas, de traslado y de abasto.
+
+*Fracción adicionada DO 03-01-2024*
 
 X. Estatutos: el documento normativo que regula aspectos referentes al gobierno del condominio y a su régimen jurídico real.
 
-*ADICIONADA, D.O. 3 DE ENERO DE 2024*
+*Fracción recorrida DO 03-01-2024*
 
 XI. Infraestructura urbana: los sistemas, redes e instalaciones para la organización y distribución de bienes y servicios en los centros de población.
 
-*ADICIONADA, D.O. 3 DE ENERO DE 2024*
+*Fracción adicionada DO 03-01-2024*
 
 XII. Poseedor: la persona que tiene el uso, goce y disfrute de una unidad de propiedad exclusiva, a través de un hecho o acto jurídico, y no tiene la calidad de condómino.
 
+*Fracción adicionada DO 03-01-2024*
+
 XIII. Subcondominio: el régimen de propiedad en el cual un condominio es constituido al interior de otro condominio.
 
+*Fracción recorrida DO 03-01-2024*
+
 XIV. Unidades de propiedad exclusiva: los lotes de terreno, departamentos, viviendas, casas, locales o naves que integran el condominio, susceptibles de aprovechamiento independiente por tener salida propia a un elemento común de aquel, y que pertenecen de manera exclusiva a determinados condóminos.
+
+*Fracción recorrida DO 03-01-2024*
 
 ###### Artículo 3.
 
@@ -78,11 +84,11 @@ En este régimen los condóminos tienen un derecho de propiedad sobre sus unidad
 
 ###### Artículo 4.
 
-*REFORMADO, D.O. 3 DE ENERO DE 2024*
-
 Supletoriedad
 
 Son supletorias de esta ley, las disposiciones del Código Civil del Estado de Yucatán, la Ley de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano del Estado de Yucatán y la Ley de Desarrollos Inmobiliarios del Estado de Yucatán.
+
+*Párrafo reformado DO 03-01-2024*
 
 #### Capítulo II · Constitución, modificación y extinción del régimen de propiedad en condominio
 
@@ -112,25 +118,23 @@ V. Los estatutos del condominio.
 
 VI. La previsión, si procede, sobre la formación presente o futura de subcondominios.
 
-*ADICIONADA, D.O. 3 DE ENERO DE 2024*
-
 VII. Copia del plano general del condominio.
 
-*REFORMADO, D.O. 3 DE ENERO DE 2024*
+*Fracción adicionada DO 03-01-2024*
 
 Al apéndice de la escritura se agregarán, debidamente certificados por el notario público, el plano general; los planos correspondientes a cada una de las unidades de propiedad exclusiva; los planos de las áreas comunes; la autorización de constitución de desarrollo inmobiliario privado, emitida por la autoridad municipal competente en materia de desarrollo urbano en términos de lo dispuesto en la Ley de Desarrollos Inmobiliarios del Estado de Yucatán; así como cualquier otro elemento que dicho notario considere conveniente para la mejor identificación del inmueble en condominio.
+
+*Párrafo reformado DO 03-01-2024*
 
 ###### Artículo 7.
 
 Inscripción del acta constitutiva
 
-*REFORMADO, D.O. 3 DE ENERO DE 2024*
-
 El primer testimonio de la escritura pública y su apéndice, en la que consten el acta constitutiva y la documentación a la que se refiere el artículo anterior, deberá inscribirse en el Registro Público de la Propiedad y del Comercio del Instituto de Seguridad Jurídica Patrimonial de Yucatán.
 
-*ADICIONADO, D.O. 3 DE ENERO DE 2024*
-
 Los registradores denegarán la inscripción si el apéndice referido no contiene la documentación prevista en el párrafo segundo del artículo anterior de esta ley, en atención a lo dispuesto en la Ley que crea el Instituto de Seguridad Jurídica Patrimonial de Yucatán.
+
+*Artículo reformado DO 03-01-2024*
 
 ###### Artículo 8.
 
@@ -208,7 +212,7 @@ IV. Los criterios para el uso y disfrute de los bienes de uso común.
 
 V. La tenencia de animales en las unidades de propiedad exclusiva, así como en las áreas y bienes de uso común.
 
-VI. Los demás aspectos que los condóminos consideren necesarias (sic) para el desarrollo armónico de la vida en común.
+VI. Los demás aspectos que los condóminos consideren necesarias para el desarrollo armónico de la vida en común.
 
 #### Capítulo IV · Condóminos
 
@@ -352,9 +356,9 @@ Tratándose de los bienes muebles que se consuman por su simple uso, corresponde
 
 Es responsabilidad del administrador presentar un informe anual a la asamblea respecto del estado que guarden los bienes muebles ubicados en las áreas de uso común, precisando los que deban de ser dados de baja por ya no ser apropiados para su uso y aquellos que hayan sido objeto de robo o extravío.
 
-*REFORMADO, D.O. 3 DE ENERO DE 2024*
-
 El inventario de bienes podrá ser consultado en cualquier momento por cualquiera de los condóminos, previa solicitud al administrador por escrito o por la vía que establezca el reglamento interior.
+
+*Párrafo reformado DO 03-01-2024*
 
 #### Capítulo VII · Administración del condominio
 
@@ -590,7 +594,7 @@ IX. Cuidar y vigilar los exteriores de las unidades de propiedad exclusiva y las
 
 X. Presentar a la asamblea un informe anual de actividades y el estado de cuentas del ejercicio anual precedente.
 
-XI. Elaborar la prepuesta de presupuesto para el año inmediato siguiente.
+XI. Elaborar la propuesta de presupuesto para el año inmediato siguiente.
 
 XII. Recabar y conservar la documentación relacionada con el condominio, así como ponerla a disposición de cualquier condómino que así lo solicite, salvo la que de acuerdo a los estatutos o esta ley deban ser conservados por otra persona.
 
@@ -604,7 +608,7 @@ XVI. Recaudar, de cada uno de los condóminos, las aportaciones correspondientes
 
 XVII. Efectuar los gastos necesarios para el mantenimiento, reparación, reposición, operación y administración del condominio, con cargo al fondo de administración, y según lo establecido por la ley, el acta constitutiva y los estatutos del condominio.
 
-XVIII. Entregar, con la periodicidad que señalen los estatutos, o mensualmente en su defecto, a cada condómino, el estado de cuenta que contenga la relación pormenorizada de ingresos y egresos del período correspondiente; los montos de las cuotas de administración pendientes de cubrirse; el saldo resultante de los fondos y fines a los que se destinarán los recursos en el período siguiente; las altas y bajas del inventario respecto de los bienes muebles ubicados en las áreas de uso común; y el señalamiento del plazo para formular observaciones y objeciones; en los términos del artículo 43 de esta ley.
+XVIII. Entregar, con la periodicidad que señalen los estatutos, o mensualmente en su defecto, a cada condómino, el estado de cuenta que contenga la relación pormenorizada de ingresos y egresos del período correspondiente; los montos de las cuotas de administración pendientes de cubrirse; el saldo resultante de los fondos y fines a los que se destinarán los recursos en el período siguiente; las altas y bajas del inventario respecto de los bienes muebles ubicados en las áreas de uso común; y el señalamiento del plazo para formular observaciones y objeciones, en los términos del artículo 43 de esta ley.
 
 XIX. Acudir ante notario público, o verificar que la persona designada para ello, lo haga, para obtener la protocolización del acta de asamblea en la que se aprueben modificaciones al acta constitutiva o a los estatutos, y verificar que se inscriba en el Registro Público de la Propiedad y del Comercio del Instituto de Seguridad Jurídica Patrimonial de Yucatán.
 
@@ -676,7 +680,7 @@ Presupuesto
 
 La asamblea deberá aprobar, preferentemente, en los dos últimos meses del año, el presupuesto del condominio para el año siguiente, que contendrá, al menos, los siguientes rubros:
 
-I. Los honorados del administrador, en su caso.
+I. Los honorarios del administrador, en su caso.
 
 II. El pago de la prima del seguro a que se refiere el artículo 60 de esta ley.
 
@@ -738,7 +742,7 @@ Cuotas de administración extraordinarias
 
 La asamblea, en términos de lo dispuesto por los estatutos del condominio, o por causas especiales, podrá acordar el establecimiento de cuotas de administración extraordinarias, no presupuestadas, cuando surjan necesidades o conveniencias para el condominio que no puedan ser cubiertas con lo recaudado en el fondo de administración.
 
-En ningún caso la suma de las cuotas extraordinarias de los condóminos podrá superar el 20% del presupuesto autorizado en el año; a menos que sean aprobadas por el voto de los condóminos que representen, al menos, el 75% de la cuota de participación.
+En ningún caso la suma de las cuotas extraordinarias de los condóminos podrá superar el 20% del presupuesto autorizado en el año, a menos que sean aprobadas por el voto de los condóminos que representen, al menos, el 75% de la cuota de participación.
 
 ###### Artículo 56.
 
@@ -840,160 +844,212 @@ Obligación de cumplir con la reconstrucción del condominio
 
 Los condóminos que se nieguen a llevar a cabo la reconstrucción señalada en el artículo anterior deberán enajenar sus derechos de propiedad exclusiva respetando el derecho del tanto, en un plazo que no exceda de seis meses y al valor del avalúo practicado por persona autorizada por la ley.
 
+## OTRAS DISPOSICIONES DEL DECRETO
+
+Artículo segundo. Se reforma el artículo 699 del Código Civil del Estado de Yucatán, para quedar de la siguiente manera:
+
+Artículo 699.- En los bienes inmuebles podrá constituirse el régimen de propiedad en condominio, bajo el cual dichos bienes se dividen en unidades de propiedad exclusiva y áreas y bienes de uso común, siempre que aquellas tengan acceso a estas. En este régimen los condóminos tienen un derecho de propiedad sobre sus unidades de propiedad exclusiva y un derecho de copropiedad sobre las áreas y bienes de uso común.
+
+Los propietarios que deseen constituir sus bienes bajo este régimen deberán observar las disposiciones establecidas en la Ley sobre el Régimen de Propiedad en Condominio para el Estado de Yucatán.
+
+Artículo tercero. Se reforma la fracción V del artículo 2 y el artículo 8 de la Ley de Desarrollos Inmobiliarios del Estado de Yucatán, para quedar de la siguiente manera:
+
+Artículo 2.- …
+
+I. a la IV. …
+
+V. Desarrollo Inmobiliario: el bien inmueble que por sus características físicas o el régimen de propiedad se constituye como Fraccionamiento o División de Lotes;
+
+VI. a la XIX. …
+
+Artículo 8.- Los desarrollos inmobiliarios se clasifican en División de Lotes y Fraccionamientos.
+
 ## TRANSITORIOS
 
-**Artículo Primero.**
-
-Entrada en vigor
+Artículo Primero. Entrada en vigor
 
 Este decreto entrará en vigor a los noventa días naturales siguientes al de su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 
-**Artículo Segundo.**
-
-Armonización conceptual
+Artículo Segundo. Armonización conceptual
 
 Para efectos de los instrumentos constitutivos y normatividad interna de los regímenes de propiedad en condominio constituidos con anterioridad a la entrada en vigor de este decreto, se entenderá por indiviso o proindiviso a la cuota de participación, por reglamento interior a los estatutos, por cuota de mantenimiento a la cuota de administración.
 
-**Artículo Tercero.**
-
-Abrogación de la ley
+Artículo Tercero. Abrogación de la ley
 
 A partir de la entrada en vigor de este decreto quedará abrogada la Ley sobre el Régimen de Propiedad y Condominio Inmobiliario del Estado de Yucatán, publicada en el Diario Oficial del Gobierno del Estado de Yucatán el 22 de noviembre de 1962.
 
-**Artículo Cuarto.**
-
-Obligaciones registrales
+Artículo Cuarto. Obligaciones registrales
 
 El Instituto de Seguridad Jurídica Patrimonial del Estado de Yucatán deberá realizar las gestiones necesarias para dar cumplimiento a lo dispuesto en este decreto.
 
-**Artículo Quinto.**
-
-Derogación tácita
+Artículo Quinto. Derogación tácita
 
 Se derogan las disposiciones de igual o menor jerarquía que se opongan a lo establecido en este decreto.
 
-DADO EN LA SEDE DEL RECINTO DEL PODER LEGISLATIVO EN LA CIUDAD DE MÉRIDA, YUCATÁN, ESTADOS UNIDOS MEXICANOS A LOS DIECISEIS DÍAS DEL MES DE OCTUBRE DEL AÑO DOS MIL CATORCE.- PRESIDENTE DIPUTADO RAFAEL CHAN MAGAÑA.- SECRETARIA DIPUTADA FLOR ISABEL DÍAZ CASTILLO.- SECRETARIO DIPUTADO VÍCTOR HUGO LOZANO POVEDA. RÚBRICA.”
+DADO EN LA SEDE DEL RECINTO DEL PODER LEGISLATIVO EN LA CIUDAD DE MÉRIDA, YUCATÁN, ESTADOS UNIDOS MEXICANOS A LOS DIECISEIS DÍAS DEL MES DE OCTUBRE DEL AÑO DOS MIL CATORCE.- PRESIDENTE DIPUTADO RAFAEL CHAN MAGAÑA.- SECRETARIA DIPUTADA FLOR ISABEL DÍAZ CASTILLO.- SECRETARIO DIPUTADO VÍCTOR HUGO LOZANO POVEDA. RÚBRICA.
 
-Y, por tanto, mando se imprima, publique y circule para su conocimiento y debido cumplimiento.
+Y, POR TANTO, MANDO SE IMPRIMA, PUBLIQUE Y CIRCULE PARA SU CONOCIMIENTO Y DEBIDO CUMPLIMIENTO.
 
-Se expide este decreto en la sede del Poder Ejecutivo, en la ciudad de Mérida, a 17 de octubre de 2014.
+SE EXPIDE ESTE DECRETO EN LA SEDE DEL PODER EJECUTIVO, EN LA CIUDAD DE MÉRIDA, A 17 DE OCTUBRE DE 2014.
 
-(RÚBRICA)
+( RÚBRICA )
 
 Rolando Rodrigo Zapata Bello
 
 Gobernador del Estado de Yucatán
 
-(RÚBRICA)
+( RÚBRICA )
 
 Víctor Edmundo Caballero Durán
 
 Secretario General de Gobierno
 
-*[N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.]*
+Decreto 721/2023
 
-D. O. 3 DE ENERO DE 2024.
+Publicado en el Diario Oficial del Gobierno del Estado de Yucatán
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 721/2023 POR EL QUE SE MODIFICA LA LEY DE GOBIERNO DE LOS MUNICIPIOS DEL ESTADO DE YUCATÁN, LA LEY DE DESARROLLOS INMOBILIARIOS DEL ESTADO DE YUCATÁN, LA LEY DE VIVIENDA DEL ESTADO DE YUCATÁN Y LA LEY SOBRE EL RÉGIMEN DE PROPIEDAD EN CONDOMINIO DEL ESTADO DE YUCATÁN, EN MATERIA DE ASENTAMIENTOS HUMANOS Y DESARROLLO URBANO”.]*
+el 03 de enero de 2024
+
+DECRETO
+
+Que modifica la Ley de Gobierno de los Municipios del Estado de Yucatán, la Ley de Desarrollos Inmobiliarios del Estado de Yucatán, la Ley de Vivienda del Estado de Yucatán y la Ley sobre el Régimen de Propiedad en Condominio del Estado de Yucatán, en materia de asentamientos humanos y desarrollo urbano
+
+Artículo primero. Se reforma el párrafo primero del artículo 2; se reforma el artículo 12; se reforma el párrafo primero, se adicionan los párrafos segundo y tercero, recorriéndose el actual párrafo segundo para quedar como párrafo cuarto del artículo 14; se reforma el párrafo primero del artículo 15; se reforma el párrafo primero y la fracción I del artículo 17; se reforma el párrafo primero y la fracción I del artículo 19; se reforma la fracción XXI del inciso A) y se adiciona la fracción III Bis al inciso B) del artículo 41; se reforma la fracción X del artículo 89; se reforma el inciso b) de la fracción II del artículo 95; se reforma el artículo 110, se reforma el párrafo segundo del artículo 111 y se reforma la fracción III del artículo 133-D, todos de la Ley de Gobierno de los Municipios del Estado de Yucatán, para quedar como sigue:
+
+Artículo segundo. Se reforman los artículos 1 y 2; se deroga el Capítulo II “De las autoridades competentes” del Título I; se deroga el artículo 4; se reforman los artículos 5, 6 y 8; se adiciona el artículo 8 Bis; se reforma el artículo 9; se deroga el artículo 10; se reforma la denominación del Capítulo II del Título II para quedar como “De la división de lotes, y los desarrollos inmobiliarios públicos y privados”; se reforman los artículos 11 y 12; se reforma el párrafo segundo del artículo 13; se deroga el Capítulo III del Título Segundo; se derogan los artículos 14 y 15; se reforman los artículos 16, 17, 18, 19 y 20; se adiciona el artículo 20 Bis; se reforma la denominación del Título Tercero para quedar como “De la Constitución, Urbanización, Construcción y Habitabilidad”; se reforma la denominación del Capítulo I del Título Tercero para quedar como “De la constitución”; se reforma el artículo 21; se adicionan los artículos 21 Bis, 21 Ter y 21 Quater; se reforman los artículos 22, 23 y 24; se adiciona el Capítulo II al Título Tercero para quedar como “De la licencia de urbanización”; se reforman los artículos 25 y 26; se adicionan los artículos 26 Bis, 26 Ter y 26 Quater; se adiciona el Capítulo III al Título Tercero para quedar como “De la habitabilidad”; se adiciona el artículo 26 Quinquies; se adiciona el Título IV para quedar como “Nulidad, Sanciones y Recursos” y su Capítulo Único denominado “De la nulidad, las infracciones y sanciones”; se adiciona el artículo 26 Sexies; se reforman los artículos 27 y 28; se adiciona el artículo 28 Bis; se reforman los artículos 29 y 30, y se reforma el párrafo tercero del artículo 32, todos de la Ley de Desarrollos Inmobiliarios del Estado de Yucatán, para quedar como sigue:
+
+Artículo tercero. Se reforman los artículos 1, 3, 4 y 5; se adiciona el artículo 5 bis; se deroga la fracción II del artículo 6; se reforman las fracciones II, IV, V, VII, VIII, y se adicionan las fracciones IX, X, XI, XII, XIII y XIV, del artículo 8; se reforma el artículo 9; se adiciona el artículo 10 bis; se reforma el párrafo primero del artículo 11; el párrafo primero y las fracciones IV, V del artículo 12; se adiciona el artículo 13 bis; se reforma el artículo 16; se adiciona el Capítulo I Bis denominado “Del Sistema Estatal de Información e Indicadores de Vivienda” al Título Tercero denominado “Autoridades Estatales en Materia de Vivienda”; conteniendo los artículos 16 bis y 16 ter; se reforma el artículo 17; se reforma la fracción V, del artículo 18; se deroga el Capítulo III denominado “Del Instituto de Movilidad y Desarrollo Urbano Territorial, del Título Tercero denominado “Autoridades Estatales en Materia de Vivienda”; se deroga el artículo 20; se reforma el artículo 21; se reforman las fracciones I, III, IV, V, VI, VII, VIII, IX y X, se deroga la fracción II, y se adicionan las fracciones XI, XII, XIII y XIV, recorriéndose en su numeración la actual fracción XI para pasar a ser la fracción XV, del artículo 22; se deroga el inciso h), de la fracción III, del artículo 23; se reforma el artículo 24; las fracciones III, IV y V del artículo 27; asimismo, se reforman los artículos 28, 29 y 30; el párrafo primero y las fracciones I y IV, del artículo 31; los artículos 36, 37, 40, 41 y 44; la fracción I del artículo 47; el artículo 48; se adiciona el artículo 50 bis; se reforma el párrafo primero y la fracción II, del artículo 51; se reforma la fracción IV y el párrafo segundo, del artículo 52; de igual manera, se reforman los artículos, 53 y 55; la fracción V del artículo 56; la fracción III del artículo 57; el artículo 59; la fracción II, del artículo 61; el artículo 64; se reforma la denominación del Título Séptimo “Concertación con los Sectores Privado y Social” para quedar como “Coordinación y Concertación con los Sectores Público, Privado y Social”; se reforma la denominación del Capítulo Único “Disposiciones Generales de la Concertación con los Sectores Privado y Social” para quedar como “Disposiciones Generales”; los artículos 71 y 72; las fracciones II y V, del artículo 73; la fracción II del artículo 76; el artículo 77; el primer párrafo y la fracción V, del artículo 78; todos de la Ley de Vivienda del Estado de Yucatán, para quedar como sigue:
+
+Artículo cuarto. Se reforman las fracciones III y IV del artículo 2, al cual se le adicionan las fracciones IX, XI y XII, recorriéndose en su numeración las actuales fracciones IX, X y XI para pasar a ser las fracciones X, XIII y XIV del mismo; se reforma el artículo 4; el párrafo segundo del artículo 6 y a su vez se le adiciona la fracción VII; se reforma el artículo 7, así como el párrafo cuarto del artículo 25, todos de la Ley sobre el Régimen de Propiedad en Condominio del Estado de Yucatán, para quedar como sigue:
+
+**Transitorios**
 
 Entrada en vigor
 
-**Artículo primero.**
-
-Este decreto entrará en vigor a los ciento veinte días naturales siguientes al día de su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
+Artículo primero. Este decreto entrará en vigor a los ciento veinte días naturales siguientes al día de su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 
 Excepciones de la vigencia
 
-*REFORMADO PRIMER PÁRRAFO, D.O. 17 DE ABRIL DE 2025*
+Artículo segundo. Se exceptúan de la entrada en vigor las disposiciones legales contenidas en este decreto que se refieran a las atribuciones, facultades y obligaciones de la Procuraduría de Justicia Ambiental y Urbana del Estado de Yucatán, las cuáles entrarán en vigor el día 20 de abril del 2026, para tal efecto, el Poder Ejecutivo del Estado deberá tomar las previsiones presupuestales correspondientes.
 
-**Artículo segundo.**
-
-Se exceptúan de la entrada en vigor las disposiciones legales contenidas en este decreto que se refieran a las atribuciones, facultades y obligaciones de la Procuraduría de Justicia Ambiental y Urbana del Estado de Yucatán, las cuáles entrarán en vigor el día 20 de abril del 2026, para tal efecto, el Poder Ejecutivo del Estado deberá tomar las previsiones presupuestales correspondientes.
+*Párrafo reformado D.O. 17-04-2025*
 
 Se exceptúan las disposiciones legales contenidas en este decreto que hagan referencia a la emisión de la factibilidad urbana-ambiental a cargo del Instituto de Movilidad y Desarrollo Urbano Territorial, que entrarán en vigor en un plazo de noventa días naturales, contado a partir de la entrada en vigor de este mismo decreto. Entre tanto, la Secretaría de Desarrollo Sustentable seguirá siendo la autoridad competente para recibir las solicitudes relacionadas con la factibilidad urbana-ambiental, así como para tramitarlas, substanciarlas y resolverlas, de conformidad con el artículo décimo quinto.
 
 De igual manera, se exceptúa de la entrada en vigor lo dispuesto en el artículo 5, fracción I, inciso b), numeral 3 de este decreto, referente al Padrón de Asesores Inmobiliarios, que entrará en vigor al momento en que lo hagan las reformas legales que lo regulen.
 
-*REFORMADO, D.O. 17 DE ABRIL DE 2025*
+Obligación normativa
+
+Artículo tercero. El Congreso del Estado de Yucatán deberá realizar las adecuaciones normativas necesarias a la legislación secundaria, para armonizarla a las disposiciones contenidas en este decreto.
+
+*Artículo reformado D.O. 17-04-2025*
 
 Obligación normativa
 
-**Artículo tercero.**
-
-El Congreso del Estado de Yucatán deberá realizar las adecuaciones normativas necesarias a la legislación secundaria, para armonizarla a las disposiciones contenidas en este decreto.
+Artículo cuarto. El Poder Ejecutivo del estado, en un plazo máximo de ciento ochenta días naturales, contado a partir de la entrada en vigor de este decreto, deberá expedir o modificar las disposiciones normativas y reglamentarias que fuesen necesarias para armonizar el marco jurídico estatal con las disposiciones contenidas en este decreto.
 
 Obligación normativa
 
-**Artículo cuarto.**
-
-El Poder Ejecutivo del estado, en un plazo máximo de ciento ochenta días naturales, contado a partir de la entrada en vigor de este decreto, deberá expedir o modificar las disposiciones normativas y reglamentarias que fuesen necesarias para armonizar el marco jurídico estatal con las disposiciones contenidas en este decreto.
-
-Obligación normativa
-
-**Artículo quinto.**
-
-Los ayuntamientos de los municipios del estado de Yucatán deberán adecuar sus disposiciones reglamentarias en términos de lo dispuesto en este decreto dentro de un plazo de ciento ochenta días naturales contado a partir de su entrada en vigor.
+Artículo quinto. Los ayuntamientos de los municipios del estado de Yucatán deberán adecuar sus disposiciones reglamentarias en términos de lo dispuesto en este decreto dentro de un plazo de ciento ochenta días naturales contado a partir de su entrada en vigor.
 
 Expedición de instrumentos de planeación territorial
 
-**Artículo sexto.**
-
-La persona titular del Poder Ejecutivo del estado y los ayuntamientos de los municipios del estado de Yucatán deberán expedir o adecuar los instrumentos de planeación territorial que corresponda en el ámbito de su competencia, en términos de lo dispuesto en este decreto dentro de un plazo de dos años, contado a partir de su entrada en vigor.
+Artículo sexto. La persona titular del Poder Ejecutivo del estado y los ayuntamientos de los municipios del estado de Yucatán deberán expedir o adecuar los instrumentos de planeación territorial que corresponda en el ámbito de su competencia, en términos de lo dispuesto en este decreto dentro de un plazo de dos años, contado a partir de su entrada en vigor.
 
 Adecuación de instrumentos de planeación territorial
 
-**Artículo séptimo.**
-
-Los instrumentos de planeación territorial que, a la entrada en vigor de este decreto se encuentren en proceso de elaboración, deberán adecuarse a lo previsto en este y obtener dictamen de congruencia favorable emitido por el Instituto, quien deberá evaluar la armonización con las nuevas disposiciones legales, con base en los procedimientos y plazos establecidos en las disposiciones vigentes previas a la entrada en vigor de este decreto dentro de un plazo de dos años, contado a partir de la entrada en vigor de este decreto
+Artículo séptimo. Los instrumentos de planeación territorial que, a la entrada en vigor de este decreto se encuentren en proceso de elaboración, deberán adecuarse a lo previsto en este y obtener dictamen de congruencia favorable emitido por el Instituto, quien deberá evaluar la armonización con las nuevas disposiciones legales, con base en los procedimientos y plazos establecidos en las disposiciones vigentes previas a la entrada en vigor de este decreto dentro de un plazo de dos años, contado a partir de la entrada en vigor de este decreto
 
 Declaratorias de centros de población
 
-**Artículo octavo.**
-
-Los municipios del estado contarán con un plazo de trescientos sesenta y cinco días naturales, contado a partir de la entrada en vigor de este decreto, para presentar al Congreso sus propuestas de fundación de centros de población, conforme a lo previsto en este decreto.
+Artículo octavo. Los municipios del estado contarán con un plazo de trescientos sesenta y cinco días naturales, contado a partir de la entrada en vigor de este decreto, para presentar al Congreso sus propuestas de fundación de centros de población, conforme a lo previsto en este decreto.
 
 Adecuaciones presupuestales, financieras, de bienes y recursos humanos
 
-**Artículo noveno.**
-
-La Secretaría de Administración y Finanzas deberá realizar, de conformidad con las disposiciones jurídicas aplicables, las adecuaciones presupuestales, financieras, de bienes y recursos humanos que resulten necesarias para la aplicación de este decreto.
+Artículo noveno. La Secretaría de Administración y Finanzas deberá realizar, de conformidad con las disposiciones jurídicas aplicables, las adecuaciones presupuestales, financieras, de bienes y recursos humanos que resulten necesarias para la aplicación de este decreto.
 
 Procedimientos y asuntos en trámite
 
-**Artículo décimo.**
-
-Los procedimientos, así como los demás asuntos que se encuentren en trámite a la entrada en vigor de este decreto, se sustanciarán y resolverán hasta su total conclusión conforme a las disposiciones anteriores que les sean aplicables.
+Artículo décimo. Los procedimientos, así como los demás asuntos que se encuentren en trámite a la entrada en vigor de este decreto, se sustanciarán y resolverán hasta su total conclusión conforme a las disposiciones anteriores que les sean aplicables.
 
 Cláusula derogatoria
 
-**Artículo décimo primero.**
-
-Se derogan todas aquellas disposiciones normativas de igual o menor rango jerárquico en lo que se opongan a lo señalado en este Decreto.
+Artículo décimo primero. Se derogan todas aquellas disposiciones normativas de igual o menor rango jerárquico en lo que se opongan a lo señalado en este Decreto.
 
 Exención de la vigencia
 
-**Artículo décimo segundo.**
+Artículo décimo segundo. Los proyectos de desarrollos inmobiliarios que, a la entrada en vigor de este decreto, se encuentren aprobados por la autoridad municipal competente, no serán sujetos de la acreditación de los requisitos de habitabilidad que deban señalarse en el avalúo.
 
-Los proyectos de desarrollos inmobiliarios que, a la entrada en vigor de este decreto, se encuentren aprobados por la autoridad municipal competente, no serán sujetos de la acreditación de los requisitos de habitabilidad que deban señalarse en el avalúo.
+DADO EN LA SEDE DEL RECINTO DEL PODER LEGISLATIVO EN LA CIUDAD DE MÉRIDA, YUCATÁN, ESTADOS UNIDOS MEXICANOS A LOS VEINTINUEVE DÍAS DEL MES DE NOVIEMBRE DEL AÑO DOS MIL VEINTITRÉS.- PRESIDENTA DIPUTADA KARLA REYNA FRANCO BLANCO.- SECRETARIA DIPUTADA KARLA VANESSA SALAZAR GONZÁLEZ.- SECRETARIO DIPUTADO RAFAEL ALEJANDRO ECHAZARRETA TORRES.- RÚBRICAS.”
 
-D. O. 17 DE ABRIL DE 2025.
+Y, por tanto, mando se imprima, publique y circule para su conocimiento y debido cumplimiento.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 67/2025 POR EL QUE SE MODIFICAN LOS DECRETOS 702/2023 POR EL QUE SE EXPIDE LA LEY DE ASENTAMIENTOS HUMANOS, ORDENAMIENTO TERRITORIAL Y DESARROLLO URBANO DEL ESTADO DE YUCATÁN Y LA LEY DE PROCURACIÓN DE JUSTICIA AMBIENTAL Y URBANA DEL ESTADO DE YUCATÁN, Y 721/2023 POR EL QUE SE MODIFICA LA LEY DE GOBIERNO DE LOS MUNICIPIOS DEL ESTADO DE YUCATÁN, LA LEY DE DESARROLLOS INMOBILIARIOS DEL ESTADO DE YUCATÁN, LA LEY DE VIVIENDA DEL ESTADO DE YUCATÁN Y LA LEY SOBRE EL RÉGIMEN DE PROPIEDAD EN CONDOMINIO DEL ESTADO DE YUCATÁN, EN MATERIA DE ASENTAMIENTOS HUMANOS Y DESARROLLO URBANO”.]*
+Se expide este decreto en la sede del Poder Ejecutivo, en Mérida, Yucatán, a 28 de diciembre de 2023.
+
+( RÚBRICA )
+
+Lic. Mauricio Vila Dosal
+
+Gobernador del Estado de Yucatán
+
+( RÚBRICA )
+
+Abog. María Dolores Fritz Sierra
+
+Secretaria general de Gobierno
+
+Decreto 67/2025
+
+Publicado en el Diario Oficial del Gobierno del Estado de Yucatán
+
+el 17 de abril de 2025
+
+Que modifica los decretos 702/2023 por el que se expide la Ley de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano del Estado de Yucatán y la Ley de Procuración de Justicia Ambiental y Urbana del Estado de Yucatán, y 721/2023 que modifica la Ley de Gobierno de los Municipios del Estado de Yucatán, la Ley de Desarrollos Inmobiliarios del Estado de Yucatán, la Ley de Vivienda del Estado de Yucatán y la Ley sobre el Régimen de Propiedad en Condominio del Estado de Yucatán, en materia de asentamientos humanos y desarrollo urbano.
+
+Artículo primero. Se reforman el párrafo primero del artículo segundo transitorio, y el artículo tercero transitorio, ambos contenidos en el Decreto 702/2023 por el que se expide la Ley de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano del Estado de Yucatán y la Ley de Procuración de Justicia Ambiental y Urbana del Estado de Yucatán, publicado en el Diario Oficial del Gobierno del Estado de Yucatán en fecha 22 de diciembre de 2023, para quedar como sigue:
+
+Artículo segundo. Se reforman el párrafo primero del artículo segundo transitorio, y el artículo tercero transitorio, ambos contenidos en el Decreto 721/2023 que modifica la Ley de Gobierno de los Municipios del Estado de Yucatán, la Ley de Desarrollos Inmobiliarios del Estado de Yucatán, la Ley de Vivienda del Estado de Yucatán y la Ley sobre el Régimen de Propiedad en Condominio del Estado de Yucatán, en materia de asentamientos humanos y desarrollo urbano, publicado en el Diario Oficial del Gobierno del Estado de Yucatán en fecha 3 de enero de 2024, para quedar como sigue:
+
+**Transitorios**
 
 Entrada en vigor
 
-**Artículo primero.**
-
-Este decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
+Artículo primero. Este decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 
 Ejercicio de atribuciones
 
-**Artículo segundo.**
-
-Las dependencias y entidades correspondientes continuarán ejerciendo las atribuciones en materia de control, inspección, vigilancia y sanción en materia ambiental, que les conferían las leyes vigentes previo a la entrada en vigor del Decreto 702/2023 que expide la Ley de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano del Estado de Yucatán y la Ley de Procuración de Justicia Ambiental y Urbana del Estado de Yucatán, hasta en tanto entre en funciones la Procuraduría de Justicia Ambiental y Urbana del Estado de Yucatán, conforme a la Ley de Procuración de Justicia Ambiental y Urbana del Estado de Yucatán; así como también lo dispuesto en el Decreto 721/2023 que modifica la Ley de Gobierno de los Municipios del Estado de Yucatán, la Ley de Desarrollos Inmobiliarios del Estado de Yucatán, la Ley de Vivienda del Estado de Yucatán y la Ley sobre el Régimen de Propiedad en Condominio del Estado de Yucatán, en materia de asentamientos humanos y desarrollo urbano, hasta en tanto entre en funciones la Procuraduría de Justicia Ambiental y Urbana.
+Artículo segundo. Las dependencias y entidades correspondientes continuarán ejerciendo las atribuciones en materia de control, inspección, vigilancia y sanción en materia ambiental, que les conferían las leyes vigentes previo a la entrada en vigor del Decreto 702/2023 que expide la Ley de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano del Estado de Yucatán y la Ley de Procuración de Justicia Ambiental y Urbana del Estado de Yucatán, hasta en tanto entre en funciones la Procuraduría de Justicia Ambiental y Urbana del Estado de Yucatán, conforme a la Ley de Procuración de Justicia Ambiental y Urbana del Estado de Yucatán; así como también lo dispuesto en el Decreto 721/2023 que modifica la Ley de Gobierno de los Municipios del Estado de Yucatán, la Ley de Desarrollos Inmobiliarios del Estado de Yucatán, la Ley de Vivienda del Estado de Yucatán y la Ley sobre el Régimen de Propiedad en Condominio del Estado de Yucatán, en materia de asentamientos humanos y desarrollo urbano, hasta en tanto entre en funciones la Procuraduría de Justicia Ambiental y Urbana.
 
 Cláusula derogatoria
 
-**Artículo tercero.**
+Artículo tercero. Se derogan todas aquellas disposiciones normativas de igual o menor rango jerárquico en lo que se opongan a lo señalado en este Decreto.
 
-Se derogan todas aquellas disposiciones normativas de igual o menor rango jerárquico en lo que se opongan a lo señalado en este Decreto.
+DADO EN EL SALÓN DE SESIONES ‘‘CONSTITUYENTES DE 1918’’ DEL RECINTO DEL PODER LEGISLATIVO, EN LA CIUDAD DE MÉRIDA, YUCATÁN, A LOS CATORCE DÍAS DEL MES DE ABRIL DEL AÑO DOS MIL VEINTICINCO.- PRESIDENTA DIPUTADA CLAUDIA ESTEFANÍA BAEZA MARTÍNEZ.- SECRETARIO DIPUTADO ÁLVARO CETINA PUERTO.- SECRETARIO DIPUTADO FRANCISCO ROSAS VILLAVICENCIO.- RÚBRICAS.”
+
+Y, por tanto, mando se imprima, publique y circule para su conocimiento y debido cumplimiento.
+
+Se expide este decreto en la sede del Poder Ejecutivo, en Mérida, Yucatán, a 14 de abril de 2025.
+
+( RÚBRICA )
+
+Mtro. Joaquín Jesús Díaz Mena
+
+Gobernador del Estado de Yucatán
+
+( RÚBRICA )
+
+Mtro. Omar David Pérez Avilés
+
+Secretario General de Gobierno
+
+APÉNDICE
+
+Listado de los decretos que derogaron, adicionaron o reformaron diversos artículos de la Ley sobre el Régimen de Propiedad en Condominio del Estado de Yucatán.
+
+\| DECRETO No. | FECHA DE PUBLICACIÓN EN EL DIARIO OFICIAL DEL GOBIERNO DEL ESTADO.
+
+Ley sobre el Régimen de Propiedad en Condominio del Estado de Yucatán. | 221 | 21/10/2014
+
+Artículo tercero. Se reforman los artículos 1, 3, 4 y 5; se adiciona el artículo 5 bis; se deroga la fracción II del artículo 6; se reforman las fracciones II, IV, V, VII, VIII, y se adicionan las fracciones IX, X, XI, XII, XIII y XIV, del artículo 8; se reforma el artículo 9; se adiciona el artículo 10 bis; se reforma el párrafo primero del artículo 11; el párrafo primero y las fracciones IV, V del artículo 12; se adiciona el artículo 13 bis; se reforma el artículo 16; se adiciona el Capítulo I Bis denominado “Del Sistema Estatal de Información e Indicadores de Vivienda” al Título Tercero denominado “Autoridades Estatales en Materia de Vivienda”; conteniendo los artículos 16 bis y 16 ter; se reforma el artículo 17; se reforma la fracción V, del artículo 18; se deroga el Capítulo III denominado “Del Instituto de Movilidad y Desarrollo Urbano Territorial, del Título Tercero denominado “Autoridades Estatales en Materia de Vivienda”; se deroga el artículo 20; se reforma el artículo 21; se reforman las fracciones I, III, IV, V, VI, VII, VIII, IX y X, se deroga la fracción II, y se adicionan las fracciones XI, XII, XIII y XIV, recorriéndose en su numeración la actual fracción XI para pasar a ser la fracción XV, del artículo 22; se deroga el inciso h), de la fracción III, del artículo 23; se reforma el artículo 24; las fracciones III, IV y V del artículo 27; asimismo, se reforman los artículos 28, 29 y 30; el párrafo primero y las fracciones I y IV, del artículo 31; los artículos 36, 37, 40, 41 y 44; la fracción I del artículo 47; el artículo 48; se adiciona el artículo 50 bis; se reforma el párrafo primero y la fracción II, del artículo 51; se reforma la fracción IV y el párrafo segundo, del artículo 52; de igual manera, se reforman los artículos, 53 y 55; la fracción V del artículo 56; la fracción III del artículo 57; el artículo 59; la fracción II, del artículo 61; el artículo 64; se reforma la denominación del Título Séptimo “Concertación con los Sectores Privado y Social” para quedar como “Coordinación y Concertación con los Sectores Público, Privado y Social”; se reforma la denominación del Capítulo Único “Disposiciones Generales de la Concertación con los Sectores Privado y Social” para quedar como “Disposiciones Generales”; los artículos 71 y 72; las fracciones II y V, del artículo 73; la fracción II del artículo 76; el artículo 77; el primer párrafo y la fracción V, del artículo 78; todos de la Ley de Vivienda del Estado de Yucatán. | 721 | 03/01/2024
+
+Se reforman el párrafo primero del artículo segundo transitorio, y el artículo tercero transitorio, ambos contenidos en el Decreto 721/2023 que modifica la Ley de Gobierno de los Municipios del Estado de Yucatán, la Ley de Desarrollos Inmobiliarios del Estado de Yucatán, la Ley de Vivienda del Estado de Yucatán y la Ley sobre el Régimen de Propiedad en Condominio del Estado de Yucatán, en materia de asentamientos humanos y desarrollo urbano, publicado en el Diario Oficial del Gobierno del Estado de Yucatán en fecha 3 de enero de 2024. | 67 | 17/04/2025

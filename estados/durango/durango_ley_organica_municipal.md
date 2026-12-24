@@ -5,43 +5,26 @@ slug: durango_ley_organica_municipal
 kind: ley
 jurisdiction: Durango
 published: '2014-07-06'
-last_reform: '2026-06-02'
-articles: 247
+last_reform: '2026-10-29'
+articles: 248
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=102041&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-10'
-audit: atrasado
-audit_date: '2026-12-22'
+publisher: Suprema Corte de Justicia de la Nación y actualizado con el que publica el congreso del estado
+captured: '2026-12-23'
+audit: coincide
+audit_date: '2026-12-23'
 congress_source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20ORGANICA%20DEL%20MUNICIPIO%20LIBRE.docx
 corrected_articles:
 - 36bis
-pending_reforms:
-- published: '2026-10-29'
-  gazette: Periódico Oficial del Estado de Durango
-  decree: '457'
-  in_force: '2026-10-30'
-  articles:
-  - '32'
-  - '33'
-  - '36'
-  - 36 Bis
-  - '42'
-  - '85'
-  - '147'
-  - '148'
-- published: '2026-10-29'
-  gazette: Periódico Oficial del Estado de Durango
-  decree: '459'
-  in_force: '2026-10-30'
-  articles:
-  - 33 Bis
-- published: '2026-10-29'
-  gazette: Periódico Oficial del Estado de Durango
-  decree: '461'
-  in_force: '2026-10-30'
-  articles:
-  - '33'
-  - '208'
+updated_articles:
+- Artículo 32
+- Artículo 33
+- Artículo 33 BIS
+- Artículo 36
+- Artículo 42
+- Artículo 85
+- Artículo 147
+- Artículo 148
+- Artículo 208
 ---
 
 # Ley Orgánica del Municipio Libre del Estado de Durango
@@ -418,17 +401,17 @@ Cuando el Presidente Municipal saliente o quien legalmente deba sustituirlo no a
 
 ###### Artículo 32.
 
-*REFORMADO, P.O. 4 DE DICIEMBRE DE 2025*
+Al concluir la sesión pública a que se refiere el artículo 29 de esta Ley, el Presidente Municipal saliente, ante la presencia de los síndicos municipales entrante y saliente, entregará al nuevo Ayuntamiento un informe por escrito, del manejo de los recursos económicos de los ocho meses del último año del mandato así como el inventario de bienes muebles e inmuebles del municipio, los programas de trabajo y libros de actas del Ayuntamiento, las actas deberán estar asentadas de manera textual, firmándose por ambas partes la correspondiente acta de entrega recepción. En este acto, se le dará participación a la Auditoría Superior del Estado y al Diputado o diputados del distrito electoral local que corresponda.
 
-Al concluir la sesión pública a que se refiere el artículo 29 de esta Ley, el Presidente Municipal saliente, ante la presencia de los síndicos municipales entrante y saliente, entregará al nuevo Ayuntamiento un informe por escrito, del manejo de los recursos económicos de los ocho meses del último año del mandato así como el inventario de bienes muebles e inmuebles del municipio, los programas de trabajo y libros de actas del Ayuntamiento, firmándose por ambas partes la correspondiente acta de entrega-recepción. En este acto, se le dará participación a la Auditoría Superior del Estado y al Diputado o diputados del distrito electoral local que corresponda.
+*PÁRRAFO REFORMADO POR DEC. 457, P.O. 87 DE FECHA 29 DE OCTUBRE DE 2026.*
 
 Independientemente de lo estipulado en el párrafo anterior, la entrega-recepción de la administración municipal deberá quedar concluida, a más tardar, dentro de los treinta días hábiles siguientes, contados a partir de la instalación del nuevo Ayuntamiento. La Auditoría Superior del Estado, en el ejercicio de sus atribuciones, fincará las responsabilidades correspondientes por el incumplimiento a lo dispuesto por este artículo.
+
+*ARTÍCULO REFORMADO POR DEC. 283, P.O. 97 DEL 04 DE DICIEMBRE DE 2025.*
 
 #### Capítulo III · De las Facultades y Obligaciones del Ayuntamiento
 
 ###### Artículo 33.
-
-*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 4 DE DICIEMBRE DE 2025*
 
 Son atribuciones y responsabilidades de los ayuntamientos:
 
@@ -442,15 +425,19 @@ III. Someter los servicios de seguridad pública a las disposiciones que sobre l
 
 IV. Analizar el informe anual que debe rendir el Presidente Municipal, en lo referente al estado que guarda la administración pública municipal, incluyendo lo relativo al avance de los programas de obras y servicios.
 
-*REFORMADA, P.O. 4 DE DICIEMBRE DE 2025*
-
 V. Ratificar los nombramientos y remociones del secretario del Ayuntamiento, del tesorero municipal o su equivalente, y del juez cívico, propuestos por el Presidente Municipal.
+
+*FRACCIÓN REFORMADA POR DEC. 284, P.O. 97 DEL 04 DE DICIEMBRE DE 2025.*
 
 VI. Solicitar a los Gobiernos Federal o Estatal, según sea el caso, la expropiación de bienes por causa de utilidad pública.
 
 VII. Autorizar al Presidente Municipal para que pueda ausentarse del municipio cuando requiera de más de diez y hasta por quince días.
 
 VIII. Revisar los actos ejecutados por sus miembros en ejercicio de sus funciones.
+
+El Bando y la reglamentación que apruebe el Ayuntamiento, podrá ser reformada, adicionada, derogada o abrogada en todo tiempo, en base a los principios señalados en la Ley de Mejora Regulatoria del Estado de Durango.
+
+*REFORMADA POR DEC. 72, P.O. 103 BIS DEL 26 DE DICIEMBRE DE 2021.*
 
 IX. Autorizar al Presidente Municipal para que delegue o sustituya la representación jurídica del Ayuntamiento en negocios judiciales concretos.
 
@@ -460,13 +447,15 @@ XI. Conceder licencia para separarse de su cargo por un tiempo no mayor de sesen
 
 XII. Aprobar la intervención del Presidente Municipal ante toda clase de autoridades cuando se afecten intereses municipales.
 
-*ADICIONADA, P.O. 16 DE JUNIO DE 2024*
+XIII.- Conocer de la licencia para separarse de sus cargos al Presidente Municipal, Síndicos y Regidores.
 
-XIII. Conocer de la licencia para separarse de sus cargos al Presidente Municipal, Síndicos y Regidores.
+*FRACCIÓN ADICIONADA POR DEC. 574, P.O. 48 DEL 16 DE JUNIO DE 2024.*
 
 B). EN MATERIA DE ADMINISTRACIÓN PÚBLICA:
 
-I. Elaborar, presentar y publicar en el curso de los tres primeros meses a partir de la fecha de instalación del Ayuntamiento, el Plan Municipal de Desarrollo correspondiente a su periodo constitucional de Gobierno, y derivado de éste, los programas de obras y servicios públicos de su competencia.
+I. Elaborar, presentar y publicar en el curso de los cuatro primeros meses a partir de la fecha de instalación del Ayuntamiento, el Plan Municipal de Desarrollo correspondiente a su periodo constitucional de Gobierno, y derivado de éste, los programas de obras y servicios públicos de su competencia, mismo que se presentará ante el Congreso del Estado para su conocimiento.
+
+*FRACCIÓN REFORMADA POR DEC. 461, P.O. 87 DEL 29 DE OCTUBRE DE 2026.*
 
 II. Constituir y consolidar los comités de planeación para el desarrollo municipal, ajustándose a las leyes de la planeación estatal y federal relativas.
 
@@ -482,25 +471,23 @@ VII. Proponer ante el Congreso del Estado, iniciativas en materia de administrac
 
 VIII. Formular y aprobar el Bando de Policía y Gobierno con arreglo a las bases normativas que establezca la Legislatura del Estado o prorrogar el anterior, lo cual deberá realizarse durante el primer trimestre de su gestión, así como solicitar su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2021*
-
-El Bando y la reglamentación que apruebe el Ayuntamiento, podrá ser reformada, adicionada, derogada o abrogada en todo tiempo, en base a los principios señalados en la Ley de Mejora Regulatoria del Estado de Durango.
+Tanto el Bando como la reglamentación que apruebe el Ayuntamiento, podrá ser reformada, adicionada, derogada o abrogada en todo tiempo.
 
 IX. Conceder y expedir licencias para el funcionamiento de espectáculos, establecimientos con venta de bebidas con contenido alcohólico, bailes y diversiones públicas en general.
 
-*ADICIONADA, P.O. 12 DE JUNIO DE 2016*
+X.- Expedir cartas de origen, atendiendo a las prevenciones de esta Ley así como a los requisitos que se establezcan en la normatividad de cada Ayuntamiento.
 
-X. Expedir cartas de origen, atendiendo a las prevenciones de esta Ley así como a los requisitos que se establezcan en la normatividad de cada Ayuntamiento.
-
-*ADICIONADA, P.O. 19 DE MAYO DE 2022*
+*REFORMADO POR DEC. 555 P.O.47 DE 12 DE JUNIO DE 2016.*
 
 XI. La promoción, difusión y efectiva implementación de la perspectiva de género en los procesos de planeación, programación, elaboración de presupuestos, diseño de acciones y políticas públicas y evaluación de la administración pública municipal.
 
-*ADICIONADA, P.O. 23 DE MARZO DE 2023) (F. DE E., P.O. 28 DE MAYO DE 2023*
+*FRACCIÓN ADICIONADA POR DEC. 124 P.O. 40 DE FECHA 19 DE MAYO DE 2022.*
 
-XII. Autorizar al presidente o presidenta municipal para que suscriba, en caso de considerarlo adecuado, convenios de colaboración con el Instituto de Evaluación de Políticas Públicas, en materia de evaluaciones del desempeño municipal en su política pública de desarrollo social, que orienten al gobierno municipal para mejorar sus acciones y estrategias.
+XII. SE DEROGA.
 
-*REFORMADO [N. DE E. REPUBLICADO ESTE PÁRRAFO], P.O. 4 DE DICIEMBRE DE 2025*
+*FRACCIÓN ADICIONADA POR DEC. 336 P.O. 24 DE FECHA 23 DE MARZO DE 2023.*
+
+*FRACCIÓN DEROGADA POR DEC. 457, P.O. 87 DE FECHA 29 DE OCTUBRE DE 2026.*
 
 C). EN MATERIA DE HACIENDA PÚBLICA MUNICIPAL:
 
@@ -510,9 +497,9 @@ II. Aprobar libremente su proyecto de presupuesto anual de egresos en los térmi
 
 III. Discutir y aprobar, en su caso, la cuenta pública de gasto anual que deberá presentar al Congreso del Estado para su revisión.
 
-*REFORMADA, P.O. 4 DE DICIEMBRE DE 2025*
-
 IV. Publicar en el Periódico Oficial del Gobierno del Estado de Durango, en la Gaceta Municipal, o en los sitios públicos de costumbre, el informe preliminar que, respecto a los movimientos financieros, debe presentar a la Auditoría Superior del Estado, para la glosa correspondiente.
+
+*FRACCIÓN REFORMADA POR DEC. 283, P.O. 97 DEL 04 DE DICIEMBRE DE 2025.*
 
 V. Aprobar las transferencias, modificaciones presupuestales y la creación de nuevas partidas del presupuesto de egresos en vigor.
 
@@ -520,11 +507,13 @@ VI. Aprobar por mayoría calificada los actos relativos a la traslación de domi
 
 VII. Aprobar la desincorporación de los bienes inmuebles de dominio público cuando dejen de ser útiles a los fines del servicio público, de conformidad con los requisitos establecidos en la presente Ley y su reglamento.
 
-VIII. Celebrar contratos y empréstitos; cualquier acto jurídico que afecte el patrimonio del municipio, cuando dichos actos no excedan del término de la administración se realizarán ante el Ayuntamiento; si el cumplimiento de las obligaciones contraídas excede el período constitucional del Ayuntamiento respectivo se requiere la aprobación del Congreso del Estado.
+VIII. Celebrar contratos, empréstitos y en general las deudas, cualquier acto jurídico que afecte el patrimonio del municipio, cuando dichos actos no excedan del término de la administración se realizarán ante el Ayuntamiento mediante la aprobación de la mayoría de sus integrantes; si el cumplimiento de las obligaciones contraídas excede el período constitucional del Ayuntamiento respectivo se requiere la aprobación del Congreso del Estado.
 
-*REFORMADA, P.O. 4 DE DICIEMBRE DE 2025*
+*FRACCIÓN REFORMADA POR DEC. 457, P.O. 87 DE FECHA 29 DE OCTUBRE DE 2026.*
 
 IX. Tratándose de la aplicación de multas impuestas al Ayuntamiento por incumplimiento de sus obligaciones con la Auditoría Superior del Estado, acordará que el servidor público municipal que haya dado causa a la imposición de la multa, reintegre al erario municipal el importe de la misma, sin perjuicio de la responsabilidad en que hubiere incurrido.
+
+*FRACCIÓN REFORMADA POR DEC. 283, P.O. 97 DEL 04 DE DICIEMBRE DE 2025.*
 
 X. Elaborar, reformar o ratificar el reglamento interior de la Contraloría Municipal.
 
@@ -534,13 +523,11 @@ XII. Solicitar, en cualquier tiempo al tesorero municipal o su equivalente, que 
 
 XIII. Aprobar el nombramiento del titular de la contraloría municipal.
 
-*REFORMADA, P.O. 3 DE MAYO DE 2020*
-
-XIV. Administrar libremente su hacienda y los bienes destinados al servicio público municipal; y
-
-*ADICIONADA, P.O. 3 DE MAYO DE 2020*
+XIV. Administrar libremente su hacienda y los bienes destinados al servicio público municipal.
 
 XV. Establecer programas y acciones para la prevención y atención de conflictos laborales en el que el municipio sea parte, de conformidad con las disposiciones reglamentarias de cada Ayuntamiento.
+
+*PARRAFO ADICIONADO POR DEC. 300 P.O. 36 DEL 3 DE MAYO DE 2020.*
 
 D). EN MATERIA DE DESARROLLO ECONÓMICO Y SOCIAL:
 
@@ -566,45 +553,51 @@ X. Acordar la organización de un Instituto del servicio civil de carrera, que t
 
 XI. Intervenir en la formulación y aplicación de programas de transporte público de pasajeros, cuando aquellos afecten su ámbito territorial, en los términos de las leyes federales y estatales relativas.
 
-XII. Proporcionar a los servidores públicos, en coordinación con la Comisión Estatal de Derechos Humanos del Estado de Durango, al inicio de la administración y cuando así se requiera, en forma general ó por áreas de adscripción, capacitación en materia de derechos humanos.
+XII. Proporcionar a los servidores públicos, en coordinación con la Comisión Estatal de Derechos Humanos del Estado de Durango, al inicio de la administración y cuando así se requiera, en forma general o por áreas de adscripción, capacitación en materia de derechos humanos.
 
 XIII. Mantener permanente comunicación y un trabajo coordinado e institucional con la Comisión Estatal de Derechos Humanos de Durango, para la atención de los asuntos que correspondan a su competencia.
 
 XIV. Cumplir con las recomendaciones que emita la Comisión Estatal de Derechos Humanos de Durango, en base a lo dispuesto por la Ley Orgánica de la Comisión Estatal de Derechos Humanos del Estado de Durango.
 
-En lo conducente y de conformidad a los fines señalados en el párrafo tercero, del artículo 27 de la Constitución Federal, expedirá los reglamentos y disposiciones administrativas que fueren necesarios.
+XV. Promover entre sus habitantes el uso y aprovechamiento de agua de lluvia, a través de sistemas de captación, conducción, almacenamiento y tratamiento, por medio de construcción o instalación de tanques, canaletas, o cisternas pluviales;
 
-Y las demás que le confiere la Constitución Política de los Estados Unidos Mexicanos, la particular del Estado y las demás leyes.
+XVI. Implementar políticas y programas que fomenten e incentiven la creación de empresas, velando por la promoción del empleo y el crecimiento económico de la población, además de procurar acciones de emprendimiento sobre proyectos de producción en las zonas rurales para el máximo aprovechamiento del campo Duranguense, dirigidas a las mujeres de dichas zonas.
 
-*ADICIONADA, P.O. 30 DE MAYO DE 2019*
+XVII. Ampliar la cobertura de programas orientados a la promoción de las micro, pequeñas y medianas empresas;
 
-XV. Promover entre sus habitantes el uso y aprovechamiento de agua de lluvia, a través de sistemas de captación, conducción, almacenamiento y tratamiento, por medio de construcción o instalación de tanques o cisternas pluviales, y
+XVIII. Regular las actividades económicas de los particulares de conformidad con los principios de la mejora regulatoria.
 
-*[N. DE E. SE ADVIERTE QUE EL CONTENIDO DE LA PRESENTE FRACCIÓN ES SIMILAR AL CONTENIDO DEL TERCER PÁRRAFO DE LA FRACCIÓN XIV.]*
+XIX. Impulsar la transversalidad de la perspectiva de género en el desarrollo e implementación de los procesos de planeación, programación, elaboración de presupuestos, diseño de acciones y políticas públicas y evaluación dentro de la administración pública municipal.
 
-*ADICIONADA, P.O. 30 DE MAYO DE 2019*
+XX. Generar la coordinación entre el municipio y las asociaciones de migrantes duranguenses para la realización de obra pública y social, así como propiciar la participación de las dependencias e instancias estatales y federales para dicho efecto.
 
-XVI. Las demás que le confiere la Constitución Política de los Estados Unidos Mexicanos, la particular del Estado y las demás leyes.
+XXI. En lo conducente y de conformidad a los fines señalados en el párrafo tercero, del artículo 27 de la Constitución Federal, expedirá los reglamentos y disposiciones administrativas que fueren necesarios, y
 
-*REFORMADA, P.O. 14 DE MAYO DE 2023) (F. DE E., 28 DE MAYO DE 2023*
+XXII. Las demás que le confiere la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política Local y las demás leyes aplicables.
 
-XVII. Implementar políticas y programas que fomenten e incentiven la creación de empresas, velando por la promoción del empleo y el crecimiento económico de la población, además de procurar acciones de emprendimiento sobre proyectos de producción en las zonas rurales para el máximo aprovechamiento del campo Duranguense, dirigidas a las mujeres de dichas zonas.
+*ARTÍCULO REFORMADO POR DEC. 93 P.O. 43 DEL 30 DE MAYO DE 2019*
 
-*ADICIONADA, P.O. 3 DE MAYO DE 2020*
+*ARTÍCULO REFORMADO POR DEC. 301 P.O. 36 DEL 3 DE MAYO DE 2020.*
 
-XVIII. Ampliar la cobertura de programas orientados a la promoción de las micro, pequeñas y medianas empresas; y
+*ARTÍCULO REFORMADO POR DEC. 124 P.O 40 DE FECHA 19 DE MAYO 2022.*
 
-*ADICIONADA, P.O. 3 DE MAYO DE 2020*
+*FE DE ERRATAS, AL DECRETO 367, P.O. 43 BIS DEL 28 DE MAYO DE 2023.*
 
-XIX. Regular las actividades económicas de los particulares de conformidad con los principios de la mejora regulatoria.
+*ARTÍCULO REFORMADO POR DEC. 458 P.O 93 BIS DE FECHA 19 DE NOVIEMBRE 2023.*
 
-*ADICIONADA, P.O. 19 DE MAYO DE 2022*
+*ARTÍCULO REFORMADO POR DEC. 457, P.O. 87 DE FECHA 29 DE OCTUBRE DE 2026.*
 
-XX. Impulsar la transversalidad de la perspectiva de género en el desarrollo e implementación de los procesos de planeación, programación, elaboración de presupuestos, diseño de acciones y políticas públicas y evaluación dentro de la administración pública municipal.
+###### Artículo 33 BIS.
 
-*ADICIONADA, P.O. 19 DE NOVIEMBRE DE 2023*
+Los municipios, con la finalidad de prevenir riesgos sanitarios y desastres ambientales, así como para fortalecer las acciones en materia de protección civil y de conservación de la imagen urbana, implementarán al menos una vez al mes jornadas de retiro, acopio y recolección de residuos voluminosos u objetos de recolección especial, las cuales se harán del conocimiento público.
 
-XXI. Generar la coordinación entre el municipio y las asociaciones de migrantes duranguenses para la realización de obra pública y social, así como propiciar la participación de las dependencias e instancias estatales y federales para dicho efecto.
+Se entenderá por residuos voluminosos aquellos que, por su peso, dimensiones o características, se dificulte o haga imposible su acopio mediante el servicio ordinario de recolección de basura.
+
+Los municipios deberán precisar cuáles objetos se consideran como de recolección especial y son diversos a los residuos voluminosos, conforme a la normativa aplicable. En caso de ser necesario, los municipios podrán establecer mecanismos de coordinación con las autoridades o dependencias estatales, según las características de los residuos.
+
+Se implementará un régimen de sanciones especiales con motivo del desecho de estos residuos u objetos en la vía pública, lotes baldíos, barrancas o cualquier otro espacio que no esté destinado para tal fin, lo cual también se hará del conocimiento público durante las jornadas descritas en este mismo artículo.
+
+*ARTÍCULO ADICIONADO POR DEC. 459, P.O. 87 DE FECHA 29 DE OCTUBRE DE 2026.*
 
 ###### Artículo 34.
 
@@ -634,15 +627,17 @@ IV. En los ayuntamientos que cuenten con acceso mediante medios electrónicos, l
 
 Para que las sesiones ordinarias a que se refiere la fracción I del artículo anterior sean válidas, se requiere que los integrantes de los ayuntamientos sean citados por escrito o en otra forma indubitable, con un mínimo de 48 horas de anticipación para los municipios considerados en el primer caso, y de 72 horas como mínimo para los restantes dos casos, además de que deberá existir el quórum legal.
 
-En caso de que el Presidente o el Secretario, no convoquen a las sesiones a que se refiere el párrafo anterior, sin que exista causa justificada, se procederá de conformidad con lo que dispone el Título Tercero de la Ley de Responsabilidades de los Servidores Públicos del Estado y sus Municipios.
+De igual manera, en la convocatoria emitida para la sesión de Cabildo, se deberá dar a conocer el o los asuntos al resto de los integrantes del ayuntamiento a fin de que conozcan los puntos a tratar en dicha sesión.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 23 DE MARZO DE 2023*
+En caso de que el Presidente o el Secretario, no convoquen a las sesiones a que se refiere este artículo, sin que exista causa justificada, se procederá de conformidad con lo establecido en la Ley General de Responsabilidades Administrativas y la Ley de Responsabilidades de los Servidores Públicos del Estado y sus Municipios en materia de juicio político, declaración de procedencia y el Ejercicio de Facultades Legislativas en Materia de Enjuiciamiento por Responsabilidades Públicas.
 
 Para que las sesiones extraordinarias que se refiere la fracción II del artículo anterior sean válidas, se requiere que los integrantes del ayuntamiento sean citados por escrito o en otra forma indubitable, en cualquier momento y las veces que sea necesario, pudiendo incluso sesionar de manera sucesiva, además de que deberá existir el quórum legal.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 23 DE MARZO DE 2023*
-
 Para que las sesiones solemnes que se refiere la fracción III del artículo anterior sean válidas, se requiere que los integrantes de los ayuntamientos sean citados por escrito o en otra forma indubitable, con un mínimo de 48 horas de anticipación, además de que deberá existir el quórum legal.
+
+*ARTÍCULO REFORMADO POR DEC. 335, P.O. 24 DE FECHA 23 DE MARZO DE 2023*
+
+*ARTÍCULO REFORMADO POR DEC. 457, P.O. 87 DE FECHA 29 DE OCTUBRE DE 2026.*
 
 ###### Artículo 36 Bis.
 
@@ -695,6 +690,10 @@ Por razones de interés público, plenamente justificadas y con estricto apego a
 ###### Artículo 42.
 
 El contenido de las sesiones del Ayuntamiento y los acuerdos aprobados, se registrarán en los libros de actas, original y duplicado, y serán firmados por los miembros que hayan estado presentes. El secretario del Ayuntamiento deberá expedir copias certificadas de las actas y los acuerdos asentados en el libro a los miembros del Ayuntamiento que lo soliciten.
+
+En las actas se deberán contener los asuntos tratados, los acuerdos tomados, los resultados de las votaciones, y el sentido del voto de cada integrante del Cabildo, salvo en aquellos casos que la votación se establezca como secreta o por cedula.
+
+*PÁRRAFO ADICIONADO POR DEC. 457, P.O. 87 DE FECHA 29 DE OCTUBRE DE 2026.*
 
 ###### Artículo 43.
 
@@ -1104,13 +1103,15 @@ VI. Colaborar en las acciones de inspección y vigilancia que lleve a cabo la ad
 
 VII. Coordinar las acciones de las juntas municipales y demás representantes del Ayuntamiento en la división política territorial del municipio.
 
-*REFORMADA, P.O. 25 DE DICIEMBRE DE 2018*
-
 VIII. Expedir certificaciones; tratándose de cartas de origen se procurará que estas contengan, por lo menos, el nombre, lugar y fecha de nacimiento, la Clave Única de Registro de Población, así como una fotografía reciente del interesado, incluyendo la fecha de expedición del documento.
 
-*ADICIONADO, P.O. 25 DE DICIEMBRE DE 2018*
+*REFORMADO POR DEC. 555 P.O.47 DE 12 DE JUNIO DE 2016.*
+
+*REFORMADO POR DEC. 62 P.O. 42 EXT. DE FECHA 25 DE DICIEMBRE DE 2018.*
 
 Las cartas de origen serán expedidas al interesado mismo, y en caso de imposibilidad por parte de éste, dicho documento podrá expedirse, preferentemente, a alguno de sus familiares consanguíneos hasta el tercer grado o por afinidad hasta el segundo grado, una vez que éstos hayan acreditado fehacientemente su identidad mediante documento oficial y el parentesco respectivo.
+
+*REFORMADO POR DEC. 62 P.O. 42 EXT. DE FECHA 25 DE DICIEMBRE DE 2018.*
 
 IX. Coordinar la elaboración de los informes anuales del presidente municipal.
 
@@ -1118,7 +1119,11 @@ X. Acordar directamente con el presidente municipal los asuntos de su competenci
 
 XI. Citar oportunamente y por escrito a las sesiones del Ayuntamiento, previo acuerdo del Presidente Municipal y acudir a ellas con derecho a voz y sin voto.
 
-XII. Formular las actas de sesiones del Ayuntamiento y asentarlas en los libros correspondientes.
+XII. Formular las actas de las sesiones del Ayuntamiento, en términos de lo dispuesto en el artículo 42 de esta Ley y asentarlas en los libros correspondientes.
+
+Cuando se aprueben la iniciativa de Ley de Ingresos y la Cuenta Pública anual, se presentarán al Congreso del Estado, acompañadas con copia certificada de dichas actas;
+
+*FRACCIÓN REFORMADA POR DEC. 457, P.O. 87 DE FECHA 29 DE OCTUBRE DE 2026.*
 
 XIII. Vigilar el cumplimiento de los acuerdos del Ayuntamiento e informar oportunamente de ello, al Presidente Municipal.
 
@@ -1128,17 +1133,13 @@ XV. Coordinar las funciones de los titulares de las dependencias administrativas
 
 XVI. Refrendar con su firma las iniciativas de ley o decreto, documentos, correspondencia, acuerdos y comunicaciones del Ayuntamiento y del Presidente Municipal, en su caso.
 
-*REFORMADA [N. DE E. ADICIONADA], P.O. 26 DE ABRIL DE 2026*
-
-XVII. Dar lectura para su trámite correspondiente, a la correspondencia oficial recibida dirigida al Cabildo, en la Sesión inmediate (sic) posterior a su recepción;
-
-*REFORMADA, P.O. 26 DE ABRIL DE 2026*
+XVII. Dar lectura para su trámite correspondiente, a la correspondencia oficial recibida dirigida al Cabildo, en la Sesión inmediata posterior a su recepción;
 
 XVIII. Proponer el nombramiento o remoción de los servidores públicos subalternos de la secretaría del Ayuntamiento; y
 
-*REFORMADA [N. DE E. REUBICADA ANTES FRACCIÓN XVIII], P.O. 26 DE ABRIL DE 2026*
-
 XIX. Las demás que le señale esta Ley, el Bando de Policía y Gobierno, los reglamentos de la administración municipal y las demás disposiciones legales relativas.
+
+*ARTÍCULO REFORMADO POR DEC. 380, P.O. 34 DEL 26 DE ABRIL DE 2026.*
 
 #### Capítulo III · Del Tesorero Municipal o su Equivalente
 
@@ -1844,7 +1845,9 @@ Las leyes de ingresos municipales, tendrán vigencia anual y regirán el ejercic
 
 Los ayuntamientos formularán y aprobarán durante la segunda quincena del mes de octubre de cada año sus iniciativas de leyes de ingresos para el siguiente ejercicio fiscal y las remitirán al Congreso del Estado a más tardar el último día del citado mes, dicha iniciativa deberá contener las cuotas y tarifas para el cobro de las contribuciones municipales, para el citado ejercicio fiscal, a la misma iniciativa se deberá anexar la siguiente documentación debidamente certificada:
 
-I. Acta de cabildo donde conste la votación de la iniciativa;
+I. Acta de cabildo donde conste que fue aprobada por mayoría de sus integrantes;
+
+*FRACCIÓN REFORMADA POR DEC. 457, P.O. 87 DE FECHA 29 DE OCTUBRE DE 2026.*
 
 II. El Presupuesto de egresos aprobado por el Cabildo, para el ejercicio fiscal siguiente;
 
@@ -1856,9 +1859,15 @@ V. El padrón actualizado que sirve de base para el cobro de impuesto predial; y
 
 VI. El padrón actualizado que sirve de base para el cobro de Derecho por servicio de agua potable, alcantarillado y saneamiento.
 
+Las iniciativas de leyes de ingresos y los presupuestos de egresos se deberán presentar cumpliendo con las disposiciones y requisitos establecidos en la Ley General de Contabilidad Gubernamental, la Ley de Disciplina Financiera y de Responsabilidad Hacendaria del Estado de Durango y sus Municipios, la Ley de Deuda Pública del Estado de Durango y sus Municipios, la Ley de Hacienda para los Municipios del Estado de Durango, así como las normas que para tal efecto emita el Consejo Nacional de Armonización Contable.
+
+*PÁRRAFO ADICIONADO POR DEC. 457, P.O. 87 DE FECHA 29 DE OCTUBRE DE 2026.*
+
 ###### Artículo 148.
 
-Las iniciativas de leyes de ingresos y los presupuestos de egresos se deberán de formular por los ayuntamientos con estricto apego a las disposiciones contenidas en las leyes y decretos fiscales federales, estatales y municipales y en base, además, a los convenios respectivos.
+Tratándose de la obligación de presentar ante el Congreso la iniciativa de ley de ingresos correspondiente, en caso de no hacerlo en el tiempo determinado, se estará a lo dispuesto en el art 82 de la Constitución Política del Estado Libre y Soberano de Durango.
+
+*REFORMADO POR DEC. 457, P.O. 87 DE FECHA 29 DE OCTUBRE DE 2026.*
 
 ###### Artículo 149.
 
@@ -2332,11 +2341,13 @@ Cumplido el plazo por el que se haya otorgado la concesión, y no habiendo prór
 
 ###### Artículo 208.
 
-Los planes municipales de desarrollo de los municipios del Estado de Durango deben elaborarse, aprobarse y publicarse dentro de un período de tres meses contados a partir de la fecha de instalación de los ayuntamientos. Su vigencia será por el período de tres años que corresponda. Para este efecto, los ayuntamientos podrán solicitar cuando lo consideren necesario, la asesoría del Gobierno del Estado y de las dependencias federales correspondientes.
-
-*ADICIONADO, P.O. 13 DE OCTUBRE DE 2019*
+Los planes municipales de desarrollo de los municipios del Estado de Durango deben elaborarse, aprobarse y publicarse dentro de un período de cuatro meses contados a partir de la fecha de instalación de los ayuntamientos. Su vigencia será por el período de tres años que corresponda. Para este efecto, los ayuntamientos podrán solicitar cuando lo consideren necesario, la asesoría del Gobierno del Estado y de las dependencias federales correspondientes.
 
 Para la elaboración de los Planes Municipales de Desarrollo, los Ayuntamientos deberán organizar consultas públicas con el propósito de que la población formule opiniones para la elaboración, reajuste y cumplimiento de los Planes.
+
+*ADICIONADO POR DEC. 128 P.O. 82 BIS DEL 13 DE OCTUBRE DE 2019.*
+
+*ARTÍCULO REFORMADO POR DEC. 461, P.O. 87 DEL 29 DE OCTUBRE DE 2026.*
 
 ###### Artículo 208 Bis.
 
@@ -3193,3 +3204,51 @@ P.O. 2 DE JUNIO DE 2026.
 **Transitorio SÉPTIMO.**
 
 : Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+DECRETO 457, LXX LEGISLATURA, PERIODICO OFICIAL No. 87 DE FECHA 29 DE OCTUBRE DE 2026.
+
+ARTÍCULO ÚNICO.- Se reforman el primer párrafo del artículo 32, las fracciones VIII del apartado C), las XIV, XV, así mismo, de la XVII a la XXI se recorren de manera ascendente y pasan a ser las fracciones de la XVI a la XX, el segundo y tercer párrafos de la fracción XIV pasan a ser fracciones XXI y XXII, del apartado D), del artículo 33, el segundo párrafo del artículo 36, la fracción XII del artículo 85, y la fracción I del artículo 147; se adicionan, un segundo párrafo recorriéndose el anterior y los siguientes de manera subsecuente, todos del artículo 36, un párrafo segundo al artículo 42, un párrafo al artículo 147, y un segundo párrafo al artículo 148; y se derogan la fracción XII del apartado B) del artículo 33 y el artículo 36 BIS, todos de la Ley Orgánica del Municipio Libre del Estado de Durango.
+
+**ARTÍCULOS TRANSITORIOS**
+
+PRIMERO. La presente reforma entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+
+SEGUNDO. Se derogan todas las disposiciones que se opongan al presente decreto.
+
+El ciudadano Gobernador del Estado, sancionará promulgará y dispondrá se publique, circule y observe.
+
+Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (21) veintiún días del mes de octubre del año (2026) dos mil veintiséis.
+
+DIP. OTNIEL GARCÍA NAVARRO, PRESIDENTE. DIP. JULIÁN CÉSAR RIVAS B NEVÁREZ, SECRETARIO. DIP. IVÁN SOTO MENDÍA.
+
+DECRETO 459, LXX LEGISLATURA, PERIODICO OFICIAL No. 87 DE FECHA 29 DE OCTUBRE DE 2026.
+
+ARTÍCULO ÚNICO: Se adiciona el artículo 33 bis, a la Ley Orgánica del Municipio Libre del Estado de Durango.
+
+**ARTÍCULOS TRANSITORIOS**
+
+PRIMERO. La presente reforma entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+
+SEGUNDO. Se derogan todas las disposiciones que se opongan al presente decreto.
+
+El ciudadano Gobernador del Estado, sancionará promulgará y dispondrá se publique, circule y observe.
+
+Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (21) veintiún días del mes de octubre del año (2026) dos mil veintiséis.
+
+DIP. OTNIEL GARCÍA NAVARRO, PRESIDENTE. DIP. JULIÁN CÉSAR RIVAS B NEVÁREZ, SECRETARIO. DIP. IVÁN SOTO MENDÍA.
+
+DECRETO 461, LXX LEGISLATURA, PERIODICO OFICIAL No. 87 DE FECHA 29 DE OCTUBRE DE 2026.
+
+ARTÍCULO ÚNICO: Se reforma la fracción I del Apartado B) del artículo 33 y el artículo 208 de la Ley Orgánica del Municipio Libre del Estado de Durango.
+
+**ARTÍCULOS TRANSITORIOS**
+
+PRIMERO. El presente decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+
+SEGUNDO. Se derogan todas las disposiciones que se opongan al contenido del presente decreto.
+
+El ciudadano Gobernador del Estado, sancionará promulgará y dispondrá se publique, circule y observe.
+
+Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (21) veintiún días del mes de octubre del año (2026) dos mil veintiséis.
+
+DIP. OTNIEL GARCÍA NAVARRO, PRESIDENTE. DIP. JULIÁN CÉSAR RIVAS B NEVÁREZ, SECRETARIO. DIP. IVÁN SOTO MENDÍA.

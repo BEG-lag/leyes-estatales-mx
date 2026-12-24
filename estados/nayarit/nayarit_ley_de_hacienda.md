@@ -7,20 +7,16 @@ jurisdiction: Nayarit
 published: '2012-12-22'
 last_reform: '2025-12-26'
 articles: 143
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=90652&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
+source: https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/leyes/hacienda_del_estado_de_nayarit_ley_de.docx
+publisher: H. Congreso del Estado de Nayarit
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Ley de Hacienda del Estado de Nayarit
 
-### Título PRIMERO · SOBRE LOS INGRESOS
-
-#### Capítulo I · DEL IMPUESTO SOBRE JUEGOS Y APUESTAS PERMITIDAS Y SOBRE RIFAS, LOTERÍAS Y SORTEOS.
-
-##### Sección PRIMERA · Del Objeto
+##### SECCIÓN PRIMERA · Del Objeto
 
 ###### Artículo 1.
 
@@ -34,7 +30,7 @@ a) Aquellos en los que el premio se pueda obtener por el azar o la destreza del 
 
 b) Los que en su desarrollo utilicen imágenes visuales electrónicas como números, cartas, símbolos, figuras u otros similares.
 
-c) Las apuestas remotas de eventos, competencias deportivas o cualquier juego permitido, efectuado en territorio nacional o en el extranjero, transmitidos en tiempo real y de forma simultánea en video o audio, o ambos.
+c) Las apuestas remotas de eventos, competencias deportivas o cualquier juego permitido, efectuado en territorio nacional o en el extranjero, transmitidos en tiempo real y de forma simultánea en video o audio, o ambos;
 
 *REFORMADA, P.O. 2 DE DICIEMBRE DE 2022*
 
@@ -48,7 +44,7 @@ III. Los ingresos percibidos por la obtención de premios, derivados de la parti
 
 IV. Las erogaciones que realicen las personas físicas dentro del territorio del Estado, para participar en juegos con apuestas.
 
-##### Sección SEGUNDA · De los Sujetos
+##### SECCIÓN SEGUNDA · De los Sujetos
 
 ###### Artículo 2.
 
@@ -72,7 +68,9 @@ V. Las personas físicas que realicen erogaciones para participar en juegos con 
 
 El impuesto que resulte conforme a esta fracción, será retenido por las personas que hagan los pagos de los premios, debiendo enterarlo en los términos del presente capítulo
 
-##### Sección TERCERA · De la Base y las Tasas
+##### SECCIÓN TERCERA · De la Base y las Tasas
+
+*REFORMADA SU DENOMINACIÓN, P.O. 2 DE DICIEMBRE DE 2022*
 
 ###### Artículo 3.
 
@@ -102,7 +100,7 @@ III. Sobre los premios obtenidos la tasa a aplicar será del 6%, y
 
 IV. Referente a las erogaciones para participar en juegos con apuestas se le aplicará una tasa del 10%.
 
-##### Sección CUARTA · Del Pago
+##### SECCIÓN CUARTA · Del Pago
 
 ###### Artículo 4.
 
@@ -120,15 +118,15 @@ II. El impuesto sobre la venta total de billetes o boletos para participar en ri
 
 III. El impuesto por la obtención de premios derivados de rifas, loterías, sorteos y concursos, en un término no mayor de 15 días a partir de la fecha en que se haya realizado la rifa, lotería, sorteo o concurso de que se trate, y
 
-*ADICIONADA, P.O. 2 DE DICIEMBRE DE 2022*
+*ADICIONADO, P.O. 2 DE DICIEMBRE DE 2022*
 
-IV. Referente al Impuesto a las Erogaciones que se realicen en juegos con apuestas, el operador del establecimiento en el que se realicen los juegos con apuestas, deberá retener el impuesto al momento de recibir el pago o contraprestación correspondiente, debiendo enterarlo ante las oficinas recaudadora (sic) a más tardar el día 10 del mes siguiente a aquel al que corresponda su retención.
+IV. Referente al Impuesto a las Erogaciones que se realicen en juegos con apuestas, el operador del establecimiento en el que se realicen los juegos con apuestas, deberá retener el impuesto al momento de recibir el pago o contraprestación correspondiente, debiendo enterarlo ante las oficinas recaudadora a más tardar el día 10 del mes siguiente a aquel al que corresponda su retención.
 
 *ADICIONADO, P.O. 2 DE DICIEMBRE DE 2022*
 
 Los operadores de los establecimientos en los que se realicen juegos con apuestas, están obligados a expedir comprobantes por las retenciones realizadas, en los que conste expresamente y por separado el importe retenido.
 
-##### Sección QUINTA · De las Obligaciones
+##### SECCIÓN QUINTA · De las Obligaciones
 
 ###### Artículo 5.
 
@@ -144,9 +142,9 @@ Las personas que accidentalmente organicen o exploten las operaciones objeto de 
 
 No quedan comprendidos en las disposiciones precedentes, los juegos que se celebren en domicilios particulares, con el único propósito de diversión o pasatiempo ocasional, y que en ninguna forma se practiquen habitualmente, siempre que además no se admitan en los mismos a personas que no tengan relaciones de familia o trato social cercano y cotidiano con los dueños o moradores.
 
-#### Capítulo II · DE LOS IMPUESTOS CEDULARES SOBRE LOS INGRESOS DE LAS PERSONAS
+#### CAPÍTULO II · DE LOS IMPUESTOS CEDULARES SOBRE LOS INGRESOS DE LAS PERSONAS
 
-##### Sección PRIMERA · Disposiciones Generales
+##### SECCIÓN PRIMERA · Disposiciones Generales
 
 ###### Artículo 7.
 
@@ -159,6 +157,8 @@ II. Por Arrendamiento y/o el otorgamiento, uso vitalicio o temporal y en general
 *ADICIONADO, P.O. 21 DE DICIEMBRE DE 2013*
 
 Las Personas Morales que reciban la prestación de un servicio profesional o arrenden un bien inmueble en territorio del Estado de Nayarit, estarán obligadas a la retención del Impuesto Cedular a la tasa del 1.5% sobre el monto pagado antes de impuestos, siempre y cuando la persona moral cuente con un domicilio fiscal dentro del Estado de Nayarit, pudiendo ser, sucursal, oficina, almacén, bodega o cualquier otro similar o análogo.
+
+*ADICIONADO, P.O. 21 DE DICIEMBRE DE 2013*
 
 También están obligadas al pago de este impuesto, las personas físicas no residentes en el Estado, que presten servicios profesionales en el Estado, a través de establecimientos permanentes, por los ingresos atribuibles a éstos.
 
@@ -182,7 +182,7 @@ Para los efectos de este artículo, se consideran erogaciones, los gastos, las a
 
 Para los efectos de la presente Sección, a falta de disposición expresa se aplicará supletoriamente, adicionalmente a la legislación fiscal del Estado y en su defecto la Ley del Impuesto sobre la Renta, siempre y cuando la disposición de dicho ordenamiento de carácter federal, no contravenga a esta Ley.
 
-##### Sección SEGUNDA · Del impuesto cedular por la prestación de servicios profesionales
+##### SECCIÓN SEGUNDA · Del impuesto cedular por la prestación de servicios profesionales
 
 ###### Artículo 10.
 
@@ -196,13 +196,13 @@ Para los efectos de esta Sección se consideran ingresos por la prestación de s
 
 ###### Artículo 12.
 
-*REFORMADA, P.O. 2 DE DICIEMBRE DE 2022*
+*REFORMADO, P.O. 2 DE DICIEMBRE DE 2022*
 
 En lo relativo a los ingresos y a las deducciones de este impuesto se atenderá en lo que corresponda, adicionalmente a lo previsto en esta Ley, lo establecido en el apartado correspondiente a Disposiciones Generales y al Título IV Capítulo II, Sección I de la Ley del Impuesto Sobre la Renta.
 
 ###### Artículo 13.
 
-*REFORMADA, P.O. 2 DE DICIEMBRE DE 2022*
+*REFORMADO, P.O. 2 DE DICIEMBRE DE 2022*
 
 Los contribuyentes a que se refiere esta Sección, efectuarán pagos provisionales mensuales a cuenta del impuesto del ejercicio, a más tardar el día 10 del mes inmediato posterior a aquél al que corresponda el pago, mediante declaración que presentarán ante las oficinas e instituciones de crédito autorizadas por la Secretaría de Administración y Finanzas.
 
@@ -214,7 +214,7 @@ El impuesto del ejercicio se calculará disminuyendo a la totalidad de los ingre
 
 ###### Artículo 14.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 2 DE DICIEMBRE DE 2022*
+*REFORMADO, P.O. 2 DE DICIEMBRE DE 2022*
 
 Quienes en el ejercicio obtengan en forma esporádica ingresos derivados de la prestación de servicios profesionales, cubrirán como pago provisional a cuenta del impuesto anual, el monto que resulte de aplicar la tasa del 3%, sobre los ingresos percibidos, sin deducción alguna.
 
@@ -256,7 +256,7 @@ III. Conservar los recibos de honorarios que acrediten la prestación del servic
 
 IV. Enterar de forma mensual las retenciones efectuadas como lo establece el artículo 13 párrafo tercero de esta Ley, en los formatos establecidos por la Secretaría de Administración y Finanzas, asimismo tendrán la obligación de presentar declaración en ceros cuando en el mes a declarar no existiera retención alguna.
 
-##### Sección TERCERA · Del impuesto cedular por el goce temporal de bienes inmuebles
+##### SECCION TERCERA · Del impuesto cedular por el goce temporal de bienes inmuebles
 
 ###### Artículo 16.
 
@@ -274,7 +274,7 @@ Los ingresos en crédito se declararán y se calculará para efectos del pago de
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 2 DE DICIEMBRE DE 2022*
 
-Las personas que obtengan ingresos por los conceptos a que se refiere esta Sección, podrán efectuar las deducciones, que corresponda, a lo establecido en el apartado relativo a la (sic) Disposiciones Generales y al Título IV, Capítulo III, Sección I y IV de la Ley del Impuesto Sobre la Renta.
+Las personas que obtengan ingresos por los conceptos a que se refiere esta Sección, podrán efectuar las deducciones, que corresponda, a lo establecido en el apartado relativo a la Disposiciones Generales y al Título IV, Capítulo III, Sección I y IV de la Ley del Impuesto Sobre la Renta.
 
 Los contribuyentes que otorguen el uso o goce temporal de bienes inmuebles podrán optar por deducir el 35% de los ingresos a que se refiere este capítulo, en substitución de las deducciones a que este artículo se refiere. Quienes ejerzan esta opción podrán deducir, además, el monto de las erogaciones por concepto del impuesto predial de dichos inmuebles correspondiente al año de calendario o al periodo durante el cual se obtuvieron los ingresos según corresponda.
 
@@ -348,15 +348,17 @@ Cuando una persona física realice en el año calendario erogaciones superiores 
 
 Cuando el contribuyente obtenga ingresos de los previstos en esta Ley y no presente declaración anual estando obligado a ello, se aplicará este precepto como si la hubiera presentado sin ingresos. Tratándose de contribuyentes que no estén obligados a presentar declaración del ejercicio, se considerarán, para los efectos del presente artículo, los ingresos que los retenedores manifiesten haber pagado al contribuyente de que se trate.
 
-### Título SEGUNDO · SOBRE EL PATRIMONIO
+### TÍTULO SEGUNDO · SOBRE EL PATRIMONIO
 
-#### Capítulo I · DEL IMPUESTO SOBRE LA ADQUISICIÓN DE VEHÍCULOS USADOS
+#### CAPÍTULO I · DEL IMPUESTO SOBRE LA ADQUISICION DE VEHICULOS USADOS
 
-##### Sección PRIMERA · Del Objeto
+*REFORMADA SU DENOMINACIÓN, P.O. 6 DE DICIEMBRE DE 2023*
+
+##### SECCIÓN PRIMERA · Del Objeto
 
 ###### Artículo 25.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE DICIEMBRE DE 2023*
+*REFORMADO, P.O. 6 DE DICIEMBRE DE 2023*
 
 Es objeto de este impuesto la adquisición por compra-venta, donación, sucesión, permuta, aportación a una sociedad o por cualquier otra causa o título, de vehículos usados ya sean automotores, eléctricos, remolques y semirremolques.
 
@@ -364,11 +366,11 @@ Es objeto de este impuesto la adquisición por compra-venta, donación, sucesió
 
 También será objeto de este impuesto la adquisición de vehículos obtenida por premios en rifas y sorteos.
 
-##### Sección SEGUNDA · Del Sujeto
+##### SECCIÓN SEGUNDA · Del Sujeto
 
 ###### Artículo 26.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE DICIEMBRE DE 2023*
+*REFORMADO. P.O. 6 DE DICIEMBRE DE 2023*
 
 Son sujetos de este impuesto las personas físicas y morales que adquieran vehículos usados ya sean automotores, eléctricos, remolques y semirremolques, así como los obtenidos por premios en rifas y sorteos, dentro del territorio del Estado.
 
@@ -378,9 +380,9 @@ Se considera que la adquisición se realizó en el Estado de Nayarit, cuando el 
 
 *ADICIONADO, P.O. 6 DE DICIEMBRE DE 2023*
 
-Cuando la adquisición sea obtenida por premios en rifas y sorteos, se considera que la adquisición se realizó en el Estado de Nayarit, cuando el adquirente lleve a cabo los trámites de alta al padrón vehicular, ante la Secretaria de Administración y Finanzas.
+Cuando la adquisición sea obtenida por premios en rifas y sorteos, se considera que la adquisición se realizó en el Estado de Nayarit, cuando el adquirente lleve a cabo los trámites de alta al padrón vehicular, ante la Secretaría de Administración y Finanzas.
 
-##### Sección TERCERA · De la Base
+##### SECCIÓN TERCERA · De la Base.
 
 ###### Artículo 27.
 
@@ -392,27 +394,27 @@ I. Respecto de los vehículos usados cuyo modelo sea del año en curso o del sig
 
 II. Tratándose de vehículos usados de uno a diez años de antigüedad, se considerará el valor total del vehículo establecido en la factura inicial de adquisición que hubiese expedido el fabricante, ensamblador o agencia distribuidora autorizada, sin incluir el Impuesto al Valor Agregado, siempre que se encuentre desglosado. El valor del vehículo se multiplicará por el factor correspondiente, de acuerdo al año modelo del vehículo de conformidad con la siguiente tabla:
 
-Años de antigüedad Factor
+Años de antigüedad | Factor
 
-1 0.8687
+1 | 0.8687
 
-2 0.7844
+2 | 0.7844
 
-3 0.7257
+3 | 0.7257
 
-4 0.6704
+4 | 0.6704
 
-5 0.6542
+5 | 0.6542
 
-6 0.6019
+6 | 0.6019
 
-7 0.5558
+7 | 0.5558
 
-8 0.5229
+8 | 0.5229
 
-9 0.4938
+9 | 0.4938
 
-10 0.4585
+10 | 0.4585
 
 El resultado se actualizará en los términos del artículo 31 del Código Fiscal del Estado de Nayarit, dividiendo el Índice Nacional de Precios al Consumidor, del mes anterior a aquél en que se realice el pago del impuesto, entre el citado índice correspondiente al mes anterior a la fecha de la factura inicial de adquisición, del vehículo de que se trate.
 
@@ -428,7 +430,7 @@ El valor en aduana antes señalado, se actualizará en los términos del artícu
 
 VII. Cuando se trate de vehículos usados de procedencia extranjera de uno a diez años de antigüedad regularizados al amparo de los diversos decretos publicados en el Diario Oficial de la Federación; que no cuenten con factura inicial de adquisición, pagarán una cuota fija equivalente a veinte veces el valor diario de la Unidad de Medida y Actualización.
 
-##### Sección CUARTA · De la Cuota
+##### SECCIÓN CUARTA · De la Cuota
 
 ###### Artículo 28.
 
@@ -436,11 +438,11 @@ VII. Cuando se trate de vehículos usados de procedencia extranjera de uno a die
 
 Este impuesto se causará y pagará a la tasa del 2%.
 
-##### Sección QUINTA · Del Pago
+##### SECCIÓN QUINTA · Del Pago.
 
 ###### Artículo 29.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE DICIEMBRE DE 2025*
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2025*
 
 El impuesto se pagará ante la Oficina Recaudadora de Rentas correspondiente, dentro de los treinta días siguientes a la adquisición, cumpliendo con los requisitos que para tal efecto se establezcan.
 
@@ -458,7 +460,9 @@ Para este efecto se considerará como fecha de la adquisición la que aparezca e
 
 Las personas físicas o morales dedicadas a la compra y venta de vehículos usados, que reciban a comisión o consignación vehículos para su enajenación, son solidariamente responsables del pago de este impuesto.
 
-##### Sección SEXTA · De las Obligaciones de los Contribuyentes
+##### SECCIÓN SEXTA · De las Obligaciones de los Contribuyentes
+
+*REFORMADA [ADICIONADA], P.O. 6 DE DICIEMBRE DE 2023*
 
 ###### Artículo 29 Bis.
 
@@ -470,7 +474,7 @@ I. Acreditar la Propiedad del Vehículo ante la Recaudación de Rentas correspon
 
 II. Acreditar con copias simples de las facturas correspondientes, la secuencia de cambios de propietario anteriores, pudiendo ser mediante endosos o refacturas;
 
-III. Tratándose de vehículos de procedencia extranjera, además de lo señalado en las fracciones I y II del presente artículo, deberá acreditar la legal estancia en el país, mediante el pedimento de importación o constancia de regularización correspondiente;
+III. Tratándose de vehículos de procedencia extranjera, además de lo señalado en las fracciones I y II, deberá acreditar la legal estancia en el país, mediante el pedimento de importación o constancia de regularización correspondiente;
 
 IV. Acreditar el pago de las contribuciones en materia de control vehicular hasta por cinco ejercicios fiscales anteriores al actual;
 
@@ -486,7 +490,7 @@ VIII. Comprobante de domicilio del propietario.
 
 *ADICIONADO, P.O. 6 DE DICIEMBRE DE 2023*
 
-Las personas físicas o morales dedicadas a la compra y venta de vehículos usados deberán cumplir con los siguientes requisitos:
+Las personas físicas o morales dedicadas a la compra y venta de vehículos deberán cumplir con los siguientes requisitos:
 
 I. Inscribirse en el padrón estatal de contribuyentes dedicados a la compra y venta de vehículos usados;
 
@@ -506,7 +510,7 @@ V. Acreditar la Propiedad del Vehículo ante la Recaudación de Rentas correspon
 
 VI. Acreditar con copias simples de las facturas correspondientes, la secuencia de cambios de propietario anteriores, pudiendo ser mediante endosos o refacturas;
 
-VII. Tratándose de vehículos de procedencia extranjera, además de lo señalado en las fracciones IV, V y VI del presente artículo, deberá acreditar la legal estancia en el país, mediante el pedimento de importación o constancia de regularización correspondiente;
+VII. Tratándose de vehículos de procedencia extranjera, además de lo señalado en las fracciones IV, V y VI, deberá acreditar la legal estancia en el país, mediante el pedimento de importación o constancia de regularización correspondiente;
 
 VIII. Acreditar el pago de las contribuciones en materia de control vehicular hasta por cinco ejercicios fiscales anteriores al actual;
 
@@ -516,7 +520,9 @@ X. Identificación oficial del adquirente del vehículo, y
 
 XI. Comprobante de domicilio del adquirente del vehículo.
 
-##### Sección SÉPTIMA · De las Exenciones
+(ADICONADA [ANTES SECCIÓN SEXTA], P.O. 6 DE DICIEMBRE DE 2023)
+
+##### SECCIÓN SÉPTIMA · De las Exenciones
 
 ###### Artículo 30.
 
@@ -526,147 +532,153 @@ Están exentas del pago de este impuesto, las operaciones de adquisición de veh
 
 ###### Artículo 30 Bis.
 
-*ADICIONADO, P.O. 6 DE DICIEMBRE DE 2023*
+*ADICIONADO, P.O.6 DE DICIEMBRE DE 2023*
 
 Las personas físicas o morales dedicadas a la compra y venta de vehículos usados, están exentas del pago de la multa establecida en el párrafo tercero del Artículo 29 de esta Ley, por las adquisiciones que realice en ejercicio de sus actividades comerciales.
 
-#### Capítulo II · DEL IMPUESTO ESTATAL SOBRE TENENCIA O USO DE VEHÍCULOS.
+#### CAPÍTULO II · DEL IMPUESTO ESTATAL SOBRE TENENCIA O USO DE VEHÍCULOS.
 
 ###### Artículo 31.
 
-(DEROGADO, P.O. 12 DE NOVIEMBRE DE 2016)
+DEROGADO, P.O. 12 DE NOVIEMBRE DE 2016
 
-##### Sección PRIMERA · Del Padrón Vehicular del Estado de Nayarit
+##### SECCIÓN PRIMERA · Del Padrón Vehicular del Estado de Nayarit
 
 ###### Artículo 32.
 
-(DEROGADO, P.O. 12 DE NOVIEMBRE DE 2016)
+DEROGADO, P.O. 12 DE NOVIEMBRE DE 2016
 
 ###### Artículo 33.
 
-(DEROGADO, P.O. 12 DE NOVIEMBRE DE 2016)
+DEROGADO, P.O. 12 DE NOVIEMBRE DE 2016
 
 APARTADO A
 
-DEL IMPUESTO SOBRE TENENCIA O USO DE VEHÍCULOS DE 10 AÑOS O MÁS DE MODELO ANTERIOR
+DEL IMPUESTO SOBRE TENENCIA O USO
 
-##### Sección PRIMERA · Del Objeto
+DE VEHÍCULOS DE 10 AÑOS O MÁS DE MODELO ANTERIOR
+
+##### SECCIÓN PRIMERA · Del Objeto
 
 ###### Artículo 34.
 
-(DEROGADO, P.O. 12 DE NOVIEMBRE DE 2016)
+DEROGADO, P.O. 12 DE NOVIEMBRE DE 2016
 
-##### Sección SEGUNDA · De los Sujetos
+##### SECCIÓN SEGUNDA · De los Sujetos
 
 ###### Artículo 35.
 
-(DEROGADO, P.O. 12 DE NOVIEMBRE DE 2016)
+DEROGADO, P.O. 12 DE NOVIEMBRE DE 2016
 
-##### Sección TERCERA · De la Base
+##### SECCIÓN TERCERA · De la Base
 
 ###### Artículo 36.
 
-(DEROGADO, P.O. 12 DE NOVIEMBRE DE 2016)
+DEROGADO, P.O. 12 DE NOVIEMBRE DE 2016
 
-##### Sección CUARTA · Del pago
+##### SECCIÓN CUARTA · Del pago
 
 ###### Artículo 37.
 
-(DEROGADO, P.O. 12 DE NOVIEMBRE DE 2016)
+DEROGADO, P.O. 12 DE NOVIEMBRE DE 2016
 
-APARTADO B
+APARTADO “B”
 
-DEL IMPUESTO SOBRE TENENCIA O USO DE VEHÍCULOS NUEVOS Y DE HASTA 9 AÑOS MODELO ANTERIOR
+DEL IMPUESTO SOBRE TENENCIA O USO DE VEHÍCULOS NUEVOS
 
-##### Sección PRIMERA · De los sujetos
+Y DE HASTA 9 AÑOS MODELO ANTERIOR
+
+##### SECCIÓN PRIMERA · De los sujetos
 
 ###### Artículo 38.
 
-(DEROGADO, P.O. 12 DE NOVIEMBRE DE 2016)
+DEROGADO, P.O. 12 DE NOVIEMBRE DE 2016
 
 ###### Artículo 39.
 
-(DEROGADO, P.O. 12 DE NOVIEMBRE DE 2016)
+DEROGADO, P.O. 12 DE NOVIEMBRE DE 2016
 
 ###### Artículo 40.
 
-(DEROGADO, P.O. 12 DE NOVIEMBRE DE 2016)
+DEROGADO, P.O. 12 DE NOVIEMBRE DE 2016
 
 ###### Artículo 41.
 
-(DEROGADO, P.O. 12 DE NOVIEMBRE DE 2016)
+DEROGADO, P.O. 12 DE NOVIEMBRE DE 2016
 
 ###### Artículo 42.
 
-(DEROGADO, P.O. 12 DE NOVIEMBRE DE 2016)
+DEROGADO, P.O. 12 DE NOVIEMBRE DE 2016
 
-##### Sección SEGUNDA · Del Objeto
+##### SECCIÓN SEGUNDA · Del Objeto
 
 ###### Artículo 43.
 
-(DEROGADO, P.O. 12 DE NOVIEMBRE DE 2016)
+DEROGADO, P.O. 12 DE NOVIEMBRE DE 2016
 
-##### Sección TERCERA · De la Base
+##### SECCIÓN TERCERA · De la Base
 
 ###### Artículo 44.
 
-(DEROGADO, P.O. 12 DE NOVIEMBRE DE 2016)
+DEROGADO, P.O. 12 DE NOVIEMBRE DE 2016
 
-##### Sección CUARTA · Del Pago
+##### SECCIÓN CUARTA · Del Pago
 
 ###### Artículo 45.
 
-(DEROGADO, P.O. 12 DE NOVIEMBRE DE 2016)
+DEROGADO, P.O. 12 DE NOVIEMBRE DE 2016
 
 ###### Artículo 46.
 
-(DEROGADO, P.O. 12 DE NOVIEMBRE DE 2016)
+DEROGADO, P.O. 12 DE NOVIEMBRE DE 2016
 
 ###### Artículo 47.
 
-(DEROGADO, P.O. 12 DE NOVIEMBRE DE 2016)
+DEROGADO, P.O. 12 DE NOVIEMBRE DE 2016
 
 ###### Artículo 48.
 
-(DEROGADO, P.O. 12 DE NOVIEMBRE DE 2016)
+DEROGADO, P.O. 12 DE NOVIEMBRE DE 2016
 
 ###### Artículo 49.
 
-(DEROGADO, P.O. 12 DE NOVIEMBRE DE 2016)
+DEROGADO, P.O. 12 DE NOVIEMBRE DE 2016
 
 ###### Artículo 50.
 
-(DEROGADO, P.O. 12 DE NOVIEMBRE DE 2016)
+DEROGADO, P.O. 12 DE NOVIEMBRE DE 2016
 
 ###### Artículo 51.
 
-(DEROGADO, P.O. 12 DE NOVIEMBRE DE 2016)
+DEROGADO, P.O. 12 DE NOVIEMBRE DE 2016
 
 ###### Artículo 52.
 
-(DEROGADO, P.O. 12 DE NOVIEMBRE DE 2016)
+DEROGADO, P.O. 12 DE NOVIEMBRE DE 2016
 
 APARTADO C
 
-DISPOSICIONES COMUNES APLICABLES Al IMPUESTO DE TENENCIA O USO DE VEHÍCULOS
+DISPOSICIONES COMUNES APLICABLES AL IMPUESTO DE TENENCIA O USO DE VEHÍCULOS
 
-##### Sección PRIMERA · Exenciones
+##### SECCIÓN PRIMERA · Exenciones
 
 ###### Artículo 53.
 
-(DEROGADO, P.O. 12 DE NOVIEMBRE DE 2016)
+DEROGADO, P.O. 12 DE NOVIEMBRE DE 2016
 
-##### Sección SEGUNDA · De la Responsabilidad Solidaria
+##### SECCIÓN SEGUNDA · De la Responsabilidad Solidaria
 
 ###### Artículo 54.
 
-(DEROGADO, P.O. 12 DE NOVIEMBRE DE 2016)
+DEROGADO, P.O. 12 DE NOVIEMBRE DE 2016
 
-### Título TERCERO · SOBRE LA PRODUCCION, AL CONSUMO Y LAS TRANSACCIONES
+### TÍTULO TERCERO · SOBRE LA PRODUCCION, AL CONSUMO Y LAS TRANSACCIONES
 
-#### Capítulo I · DEL IMPUESTO SOBRE HOSPEDAJE
+#### CAPÍTULO I · DEL IMPUESTO SOBRE HOSPEDAJE
 
-##### Sección PRIMERA · Del Objeto
+*REFORMADA SU DENOMINACIÓN, P.O. 22 DE MARZO DE 2019*
+
+##### SECCIÓN PRIMERA · Del Objeto
 
 ###### Artículo 55.
 
@@ -674,15 +686,11 @@ DISPOSICIONES COMUNES APLICABLES Al IMPUESTO DE TENENCIA O USO DE VEHÍCULOS
 
 El objeto de este impuesto lo constituyen las erogaciones realizadas por concepto de servicios de hospedaje recibidos en el Estado de Nayarit. Se considera servicio de hospedaje la prestación de alojamiento o albergue temporal de personas a cambio de una contraprestación, incluidos los servicios de hospedaje que se oferten a través de plataformas digitales, independientemente de su temporalidad, dentro de los que quedan comprendidos los servicios prestados en:
 
-*REFORMADA, P.O. 8 DE DICIEMBRE DE 2021*
+*REFORMADO, P.O. 8 DE DICIEMBRE DE 2021*
 
 I. Hoteles, moteles, tiempo compartido, multipropiedad, campamentos, hosterías, posadas, mesones, paraderos de casas rodantes, casas de huéspedes, suites, villas, bungalows, cabañas, y
 
-*REFORMADA, P.O. 22 DE MARZO DE 2019*
-
 II. Casas o departamentos, amueblados con fines de hospedaje para fines turísticos y otros establecimientos que brinden servicios de hospedaje de naturaleza turística.
-
-*REFORMADO, P.O. 22 DE MARZO DE 2019*
 
 En los supuestos previstos en las fracciones anteriores de este artículo, cuando intervenga una persona física o moral en su carácter de facilitador en el cobro de las contraprestaciones por servicios de hospedaje y en caso de que se cubra a través de ella lo correspondiente al Impuesto sobre Hospedaje, ésta deberá ser quien entere el pago del impuesto correspondiente a la autoridad fiscal.
 
@@ -696,7 +704,7 @@ Tratándose de servicios prestados bajo el régimen de tiempo compartido o de cu
 
 El impuesto al que se refiere este capítulo se causará en el momento en que se efectúen las erogaciones gravadas.
 
-##### Sección SEGUNDA · De los Sujetos
+##### SECCIÓN SEGUNDA · De los Sujetos
 
 ###### Artículo 58.
 
@@ -708,6 +716,8 @@ Están obligadas al pago de este impuesto las personas físicas y morales que re
 
 Son responsables solidarios de este impuesto los retenedores del mismo, así como los administradores, encargados o cualquiera otra denominación que se utilice, para aquellas personas que se encarguen de otorgar el acceso o acondicionen para su uso, el lugar en que se presten los servicios de hospedaje a que se refiere este Capítulo.
 
+*REUBICADO [ANTES PÁRRAFO SEGUNDO], P.O. 8 DE DICIEMBRE DE 2021*
+
 Cuando intervenga una persona física o moral en su carácter de intermediario, promotor o facilitador, por medio de plataformas electrónicas, en el cobro de las erogaciones por el servicio de hospedaje, previsto en el Artículo 55 de esta Ley, estará obligada a enterar el pago del impuesto sobre hospedaje a la autoridad fiscal, cuando este se cubra a través de ella.
 
 ###### Artículo 59.
@@ -716,7 +726,7 @@ Cuando intervenga una persona física o moral en su carácter de intermediario, 
 
 El contribuyente trasladará el impuesto, en forma expresa y por separado, a las personas que reciban los servicios objeto de esta contribución. Se entenderá por traslado del impuesto el cobro o cargo que el contribuyente debe hacer a las personas que reciban los servicios de hospedaje en dinero o especie por un monto equivalente al impuesto establecido en este capítulo.
 
-##### Sección TERCERA · De la Base
+##### SECCIÓN TERCERA · De la Base
 
 ###### Artículo 60.
 
@@ -736,19 +746,17 @@ En el caso de tiempos compartidos, la base para el pago de este impuesto se inte
 
 Los servicios prestados bajo el sistema "todo incluido" por el cual se realicen las erogaciones que contemplen servicios adicionales al de hospedaje tales como alimentación, transportación y otros similares, considerarán como base gravable únicamente las erogaciones correspondientes al albergue. En caso de que no se desglosen y demuestren la prestación de los servicios accesorios, se entenderá que el valor de la contraprestación respectiva corresponde a servicios de hospedaje.
 
-*REFORMADO, P.O. 22 DE MARZO DE 2019*
+En ningún caso, la base del impuesto sobre hospedaje dentro del sistema "todo incluido" podrá ser inferior al 40% del total de las erogaciones realizadas por la contraprestación de esos servicios.
 
-En ningún caso, la base del impuesto sobre hospedaje dentro del sistema ''todo incluido" podrá ser inferior al 40% del total de las erogaciones realizadas por la contraprestación de esos servicios.
-
-##### Sección CUARTA · De la Cuota
+##### SECCIÓN CUARTA · De la Cuota
 
 ###### Artículo 62.
 
-*REFORMADO, P.O. 8 DE DICIEMBRE DE 2021*
+*REFORMADO, P.O. 8 DE DICIEMBRE DE 2021) NOTA DE EDITOR: DE CONFORMIDAD CON EL ARTÍCULO TERCERO TRANSITORIO DE LA PRESENTE REFORMA, EL AUMENTO EN LA TASA PARA EL COBRO DEL IMPUESTO SOBRE HOSPEDAJE, SE LLEVARÁ A CABO DE MANERA PROGRESIVA EN LOS SIGUIENTES DOS AÑOS, ES DECIR, PARA EL EJERCICIO FISCAL 2022 EL AUMENTO SERÁ DEL 3% AL 4%, POR LO QUE, HASTA EL EJERCICIO FISCAL 2023 LA TASA DEL IMPUESTO SERÁ DEL 5%.*
 
 El Impuesto sobre Hospedaje se calculará y liquidará aplicando la tasa del 5% a la base señalada para este impuesto.
 
-##### Sección QUINTA · Del Pago
+##### SECCIÓN QUINTA · Del Pago
 
 ###### Artículo 63.
 
@@ -762,33 +770,23 @@ I. El impuesto se calculará por ejercicios fiscales, presentando la declaració
 
 II. Los retenedores deberán realizar pagos mensuales provisionales a cuenta del impuesto anual a pagar, dentro de los primeros 10 días de calendario del mes siguiente a aquel en que se causó o se retuvo, mediante una declaración que contenga los datos relativos a los pagos objeto de este impuesto realizados en el mes inmediato anterior. La obligación de presentar declaración mensual subsistirá aun cuando no hubiese cantidad a pagar.
 
-###### Artículo 63 Bis.
+###### Artículo 63 bis.
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 8 DE DICIEMBRE DE 2021*
 
 Las personas físicas, morales, asociación en participación y análogas que en su carácter de intermediarias, promotoras o facilitadoras que intervengan a través de plataformas digitales en el cobro de las erogaciones por servicios de hospedaje y en caso de que se cubra a través de ellas el Impuesto sobre Hospedaje, estarán obligadas a lo siguiente:
 
-*ADICIONADA, P.O. 22 DE MARZO DE 2019*
-
 I. Inscribirse al Registro Estatal de Contribuyentes en su carácter de intermediario, promotor o facilitador a efecto de coadyuvar en el cumplimiento de lo establecido en el Artículo 58 de esta Ley;
-
-*ADICIONADA, P.O. 22 DE MARZO DE 2019*
 
 II. Enterar el impuesto sobre hospedaje que se haya pagado a través de las plataformas tecnológicas en las oficinas autorizadas por la Secretaría de Administración y Finanzas, y
 
-*ADICIONADA, P.O. 22 DE MARZO DE 2019*
-
 III. Presentar declaraciones de manera agregada hasta en tanto no presente el aviso de baja al registro o de suspensión temporal de actividades.
-
-*ADICIONADO, P.O. 22 DE MARZO DE 2019*
 
 Se entiende por plataforma digital, a la aplicación de servicios de hospedaje que la persona física o moral administradora del programa informático, opera en su carácter de gestor, intermediario, promotor, facilitador o cualquier otra actividad análoga, para permitir a los usuarios contratar servicios de hospedaje en inmuebles con terceros.
 
-*ADICIONADO, P.O. 22 DE MARZO DE 2019*
-
 Cuando la persona física o moral en su carácter de intermediario, promotor o facilitador, por medio de plataformas tecnológicas, entere el pago del impuesto sobre hospedaje, liberará al prestador del servicio de hospedaje de las obligaciones establecidas en este Artículo.
 
-##### Sección SEXTA · De las Exenciones
+##### SECCIÓN SEXTA · De las Exenciones
 
 ###### Artículo 64.
 
@@ -806,7 +804,7 @@ E) Seminarios
 
 F) Internados
 
-##### Sección SÉPTIMA · De la Estimación de las Erogaciones
+##### SECCIÓN SÉPTIMA · De la Estimación de las Erogaciones
 
 ###### Artículo 65.
 
@@ -818,7 +816,9 @@ I. Cuando no presenten sus declaraciones, o no lleven los libros y registros con
 
 II. Cuando por los informes que se obtengan se ponga de manifiesto que entre la tributación pagada y la que debió enterarse, exista discrepancia.
 
-##### Sección OCTAVA · De las Obligaciones de los Prestadores de Servicios de Hospedaje
+##### SECCIÓN OCTAVA · De las Obligaciones de los Prestadores de Servicios de Hospedaje
+
+*REFORMADA SU DENOMINACIÓN, P.O. 22 DE MARZO DE 2019*
 
 ###### Artículo 66.
 
@@ -828,7 +828,7 @@ Son obligaciones de los prestadores de servicios de hospedaje:
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2021*
 
-I. Solicitar su inscripción en el Registro Estatal de Contribuyentes ante la oficina recaudadora que corresponda a su domicilio, mediante la forma oficial aprobada para ello por la Secretaría de Administración y Finanzas del Estado, proporcionando la información relacionada con su identidad, su domicilio y aquella que le sea solicitada, dentro de los veinte días hábiles siguientes, al día en que se inicien sus obligaciones de enterar a (sic) los pagos de este impuesto;
+I. Solicitar su inscripción en el Registro Estatal de Contribuyentes ante la oficina recaudadora que corresponda a su domicilio, mediante la forma oficial aprobada para ello por la Secretaría de Administración y Finanzas del Estado, proporcionando la información relacionada con su identidad, su domicilio y aquella que le sea solicitada, dentro de los veinte días hábiles siguientes, al día en que se inicien sus obligaciones de enterar a los pagos de este impuesto;
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2021*
 
@@ -860,9 +860,11 @@ VII. Llevar y conservar los registros contables o administrativos exigidos por l
 
 VIII. Proporcionar a la autoridad fiscal, cuando así lo solicite, la contabilidad, los avisos, declaraciones, datos, documentos e informes relacionados con este impuesto, dentro de los plazos y en los lugares señalados para ese efecto.
 
-#### Capítulo II · DEL IMPUESTO A LA VENTA DE BEBIDAS CON CONTENIDO ALCOHÓLICO
+#### CAPITULO II · DEL IMPUESTO A LA VENTA DE BEBIDAS CON CONTENIDO ALCOHÓLICO
 
-##### Sección PRIMERA · Del Objeto
+*REFORMADA SU DENOMINACIÓN, P.O. 21 DE DICIEMBRE DE 2013*
+
+##### SECCION PRIMERA · Del Objeto
 
 ###### Artículo 67.
 
@@ -880,7 +882,7 @@ Venta, la enajenación que realice cualquier persona física o moral de los bien
 
 Se entiende que la venta se efectúa en territorio del Estado, si en él se lleva a cabo la entrega material de la bebida.
 
-##### Sección SEGUNDA · De los Sujetos
+##### SECCION SEGUNDA · De los Sujetos
 
 ###### Artículo 68.
 
@@ -888,7 +890,7 @@ Se entiende que la venta se efectúa en territorio del Estado, si en él se llev
 
 Son sujetos de este impuesto, las personas físicas y morales que realicen en territorio del Estado de Nayarit, la venta de los bienes a que se refiere el artículo anterior.
 
-##### Sección TERCERA · De la Base y Tasa
+##### SECCION TERCERA · De la Base y Tasa
 
 ###### Artículo 69.
 
@@ -906,13 +908,13 @@ Este impuesto se calculará aplicando al valor que señala el artículo anterior
 
 El impuesto no será acreditable contra otros impuestos locales o federales.
 
-##### Sección CUARTA · Del pago
+##### SECCION CUARTA · Del pago
 
 ###### Artículo 71.
 
 El impuesto se calculará mensualmente y se pagará a más tardar el día diez del mes siguiente a aquel en que corresponda el pago, a través de los formatos que para tales efectos establezca la Secretaría de Administración y Finanzas.
 
-*DEROGADO SEGUNDO PÁRRAFO, P.O. 8 DE DICIEMBRE DE 2021*
+*DEROGADO, P.O. 8 DE DICIEMBRE DE 2021*
 
 Cuando la contraprestación que perciba el contribuyente por la venta de las bebidas no sea en dinero, sino total o parcialmente en otros bienes o servicios, se considerará como valor de estos el de mercado o, en su defecto, el de avalúo. Los mismos valores se tomarán en cuenta en caso de donación, cuando por ella se deba pagar el impuesto establecido en este capítulo.
 
@@ -922,15 +924,9 @@ Cuando la contraprestación que perciba el contribuyente por la venta de las beb
 
 Los distribuidores o comerciantes que enajenen las bebidas a que se refiere el artículo 67 de esta Ley, a quienes a su vez venderán las citadas bebidas, estarán obligados a retener el 4.5% y a llevar un registro mensual de ventas a estas personas, debiendo recabar de ellos y conservar una copia del registro ante el Estado de la obligación a que se refiere el artículo 75 fracción II de esta Ley.
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2013*
-
 Dicha retención, deberán enterarla en las mismas fechas que establece el artículo 71 de esta Ley, en las formas oficiales autorizadas por la Secretaría de Administración y Finanzas.
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2013*
-
 También deberán entregar constancia de la retención realizada a las personas que enajenaron las bebidas, para dar validez al acreditamiento que estos tienen derecho a realizar.
-
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2013*
 
 Quienes no cumplan con el registro mensual a que se refiere el primer párrafo de este artículo, serán responsables solidarios del impuesto que se dejare de pagar respecto de las bebidas enajenadas por ellos.
 
@@ -946,21 +942,19 @@ El impuesto se causa en el momento en el que se perciban los ingresos derivados 
 
 ###### Artículo 74-A.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE DICIEMBRE DE 2021*
+*REFORMADO PRIMER PÁRRAFO, 8 DE DICIEMBRE DE 2021*
 
 Cuando la venta se realice en hoteles bajo el sistema “todo incluido”, en el que la contraprestación contempla el cobro de varios servicios, tales como hospedaje, alimentación, bebidas y otros similares; los contribuyentes considerarán como base gravable únicamente el importe correspondiente a las bebidas con contenido alcohólico. El contribuyente deberá estimar el importe relativo a las bebidas con contenido alcohólico dentro del sistema “todo incluido”.
 
-*ADICIONADO, P.O. 21 DE DICIEMBRE DE 2013*
-
 Los contribuyentes deberán exhibir los documentos y registros que acrediten dicha estimación, cuando la Autoridad se los requiera.
 
-##### Sección QUINTA · De las obligaciones de los contribuyentes
+##### SECCION QUINTA · De las obligaciones de los contribuyentes
 
 ###### Artículo 75.
 
 Los contribuyentes a que se refiere este capítulo, tienen, además de las obligaciones señaladas en los otros artículos del mismo y en las demás disposiciones fiscales, las siguientes:
 
-I. Empadronarse para los efectos de este impuesto, ante la Secretaria de Administración y Finanzas, mediante aviso que será presentado en las formas y ante las oficinas de Recaudación de Rentas del Estado dentro de los 15 días siguientes a que inicie operaciones o a que empiece a enajenar las bebidas señaladas en el articulo 67;
+I. Empadronarse para los efectos de este impuesto, ante la Secretaría de Administración y Finanzas, mediante aviso que será presentado en las formas y ante las oficinas de Recaudación de Rentas del Estado dentro de los 15 días siguientes a que inicie operaciones o a que empiece a enajenar las bebidas señaladas en el artículo 67;
 
 II. Llevar un registro pormenorizado de las ventas que realice respecto de los bienes a que se refiere el artículo 67 de esta ley, por cada establecimiento, local, agencia o sucursal en que se efectúen, identificando los montos de cada una de dichas operaciones y las cantidades que integran la base de impuesto;
 
@@ -976,59 +970,43 @@ IV. Proporcionar la información que en relación con este impuesto se les solic
 
 V. Expedir comprobante por cada una de las operaciones, sin que el impuesto establecido en este Capítulo se traslade en forma expresa y por separado.
 
-#### Capítulo III · DE LOS IMPUESTOS ADICIONALES
-
-##### Sección PRIMERA · Del Objeto
+#### CAPÍTULO III · DE LOS IMPUESTOS ADICIONALES
 
 ###### Artículo 76.
 
-(DEROGADO, P.O. 6 DE DICIEMBRE DE 2023)
-
-##### Sección SEGUNDA · De los Sujetos
+DEROGADO, P.O. 6 DE DICIEMBRE DE 2023
 
 ###### Artículo 77.
 
-(DEROGADO, P.O. 6 DE DICIEMBRE DE 2023)
-
-##### Sección TERCERA · De la Base
+DEROGADO, P.O. 6 DE DICIEMBRE DE 2023
 
 ###### Artículo 78.
 
-(DEROGADO, P.O. 6 DE DICIEMBRE DE 2023)
-
-##### Sección CUARTA · Del Pago
+DEROGADO, P.O. 6 DE DICIEMBRE DE 2023
 
 ###### Artículo 79.
 
-(DEROGADO, P.O. 6 DE DICIEMBRE DE 2023)
-
-##### Sección QUINTA · Para el Fomento de la Educación
+DEROGADO, P.O. 6 DE DICIEMBRE DE 2023
 
 ###### Artículo 80.
 
-(DEROGADO, P.O. 6 DE DICIEMBRE DE 2023)
-
-##### Sección SEXTA · Para la Asistencia Social
+DEROGADO, P.O. 6 DE DICIEMBRE DE 2023
 
 ###### Artículo 81.
 
-(DEROGADO, P.O. 6 DE DICIEMBRE DE 2023)
-
-##### Sección SÉPTIMA · Para la Universidad Autónoma de Nayarit
+DEROGADO, P.O. 6 DE DICIEMBRE DE 2023
 
 ###### Artículo 82.
 
-(DEROGADO, P.O. 6 DE DICIEMBRE DE 2023)
-
-##### Sección OCTAVA · De las Exenciones
+DEROGADO, P.O. 6 DE DICIEMBRE DE 2023
 
 ###### Artículo 83.
 
-(DEROGADO, P.O. 6 DE DICIEMBRE DE 2023)
+DEROGADO, P.O. 6 DE DICIEMBRE DE 2023
 
-#### Capítulo IV · DEL IMPUESTO SOBRE NÓMINAS
+#### CAPÍTULO IV · DEL IMPUESTO SOBRE NÓMINAS
 
-##### Sección PRIMERA · Del Objeto
+##### SECCIÓN PRIMERA · Del Objeto
 
 ###### Artículo 84.
 
@@ -1036,7 +1014,7 @@ V. Expedir comprobante por cada una de las operaciones, sin que el impuesto esta
 
 Son objeto de este impuesto, las erogaciones en efectivo o en especie por concepto de remuneraciones al trabajo personal subordinado, honorarios asimilados a salarios, prestado dentro del Estado de Nayarit, independientemente de la denominación que se le otorgue, bajo la dirección y/o dependencia de un patrón, contratista, intermediario o terceros.
 
-##### Sección SEGUNDA · De los Sujetos
+##### SECCIÓN SEGUNDA · De los Sujetos
 
 ###### Artículo 85.
 
@@ -1046,9 +1024,9 @@ Están obligadas al pago de este impuesto las personas físicas y morales, las a
 
 *REFORMADO, P.O. 22 DE MARZO DE 2019*
 
-Están obligadas a retener y enterar este impuesto, las personas físicas o morales que contraten bajo cualquier esquema jurídico la prestación de servicios de contribuyentes domiciliados dentro o fuera del Estado, cuya realización genere la prestación de trabajo personal subordinado dentro del territorio del Estado. La retención del impuesto se efectuará al contribuyente que preste los servicios contratados, debiendo entregarle la constancia de retención correspondiente durante los quince días siguientes al periodo respectivo.
+Están obligadas a retener y enterar este impuesto, las personas físicas o morales que contraten bajo cualquier esquema jurídico la prestación de servicios de contribuyentes domiciliados dentro o fuera del Estado, cuya realización genere la prestación de trabajo personal subordinado dentro del territorio del Estado. La retención del impuesto se efectuará al contribuyente que preste los servicios contratados, debiendo entregarle la constancia de retención correspondiente durante los quince días siguientes al periodo respectivo
 
-*REFORMADO, P.O. 8 DE DICIEMBRE DE 2021*
+*REFORMADO, 8 DE DICIEMBRE DE 2021*
 
 Cuando para la determinación de la retención del impuesto se desconozca el monto de las remuneraciones al trabajo personal realizadas por el contribuyente de que se trate, la retención deberá determinarse aplicando la tasa del 3.0% al valor total de las contraprestaciones efectivamente pagadas por los servicios contratados en el mes que corresponda, sin incluir el Impuesto al Valor Agregado e independientemente de la denominación con que se designen.
 
@@ -1060,7 +1038,7 @@ Quedan incluidas las personas físicas, morales y unidades económicas que sin e
 
 Serán responsables solidarios del pago de este impuesto las personas físicas o morales que contraten y reciban la prestación del trabajo personal subordinado, aun cuando el pago del salario se realice por otra persona.
 
-##### Sección TERCERA · De la Base
+##### SECCIÓN TERCERA · De la Base
 
 ###### Artículo 86.
 
@@ -1070,19 +1048,19 @@ Es base del Impuesto Sobre Nómina el monto total de las erogaciones realizadas 
 
 Para efectos de este impuesto se consideran remuneraciones al trabajo personal, los pagos que se hagan en efectivo por cuota diaria, gratificaciones, percepciones, habitación, primas, comisiones, prestaciones en especie y cualquier otra cantidad o prestación que se entregue al trabajador por su trabajo.
 
-##### Sección CUARTA · De la Cuota
+##### SECCIÓN CUARTA · De la Cuota
 
 ###### Artículo 87.
 
-*REFORMADO, P.O. 8 DE DICIEMBRE DE 2021*
+*REFORMADO, 8 DE DICIEMBRE DE 2021*
 
 El impuesto sobre nóminas se liquidará aplicando la tasa del 3.0% a la base señalada para este impuesto.
 
-##### Sección QUINTA · Del Pago
+##### SECCIÓN QUINTA · Del Pago
 
 ###### Artículo 88.
 
-*REFORMADO, P.O. 8 DE DICIEMBRE DE 2021*
+*REFORMADO, 8 DE DICIEMBRE DE 2021*
 
 El impuesto se causará o retendrá en el momento en que se realicen las erogaciones por remuneraciones al trabajo personal a que se refiere el artículo 84 de esta ley.
 
@@ -1090,7 +1068,7 @@ El pago del impuesto deberá efectuarse, dentro de los primeros 10 días de cale
 
 La obligación de presentar declaración subsistirá, aunque no se hayan efectuado erogaciones gravadas.
 
-##### Sección SEXTA · De las Exenciones
+##### SECCIÓN SEXTA · De las Exenciones
 
 ###### Artículo 89.
 
@@ -1098,51 +1076,35 @@ Están exentas del pago de este Impuesto:
 
 I. Las erogaciones que se cubran por concepto de:
 
-*REFORMADO [N. DE E. REPUBLICADO], P.O. 8 DE DICIEMBRE DE 2021*
+*REFORMADO LOS INCISOS SUBSECUENTES, P.O. 8 DE DICIEMBRE DE 2021*
 
 a) Participaciones de los trabajadores en las utilidades de las empresas;
 
-*REFORMADO [N. DE E. REUBICADO], P.O. 8 DE DICIEMBRE DE 2021*
-
 b) Gastos de Previsión Social, en los términos de la Ley del Impuesto Sobre la Renta;
-
-*REFORMADO, P.O. 8 DE DICIEMBRE DE 2021*
 
 c) Aportaciones de seguridad social, fondos de ahorro para el retiro constituidos de acuerdo a las leyes de la materia, a cargo del patrón;
 
-*REFORMADO, P.O. 8 DE DICIEMBRE DE 2021*
-
 d) Aguinaldos;
-
-*REFORMADO, P.O. 8 DE DICIEMBRE DE 2021*
 
 e) Indemnizaciones por riesgos o enfermedades profesionales, que se concedan de acuerdo con las leyes o contratos respectivos;
 
-*REFORMADO, P.O. 8 DE DICIEMBRE DE 2021*
-
 f) Pensiones y jubilaciones en los casos de invalidez, vejez, cesantía y muerte;
-
-*REFORMADO [N. DE E. REUBICADO], P.O. 8 DE DICIEMBRE DE 2021*
 
 g) Pagos por gastos funerarios;
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 8 DE DICIEMBRE DE 2021*
+*ADICIONADO, P.O. 8 DE DICIEMBRE DE 2021*
 
 h) Becas educacionales y deportivas para los trabajadores;
 
-*REFORMADO, P.O. 8 DE DICIEMBRE DE 2021*
-
 i) Indemnización por despido o terminación laboral, y
-
-*REFORMADO, P.O. 8 DE DICIEMBRE DE 2021*
 
 j) Pagos realizados a personas físicas por la prestación de su trabajo personal independiente por el cual se deba pagar y en su caso retener el Impuesto al Valor Agregado.
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2021*
 
-II. Las erogaciones que efectúen las instituciones públicas o privadas cuyo objeto de creación sea la realización de la asistencia social en cualquiera de sus formas así previstas en la ley estatal de la materia, siempre que se preste de forma regular y gratuita o sujeta a una cuota de recuperación, y sus ingresos provenga (sic) únicamente de donaciones u aportaciones voluntarias.
+II. Las erogaciones que efectúen las instituciones públicas o privadas cuyo objeto de creación sea la realización de la asistencia social en cualquiera de sus formas así previstas en la ley estatal de la materia, siempre que se preste de forma regular y gratuita o sujeta a una cuota de recuperación, y sus ingresos provenga únicamente de donaciones u aportaciones voluntarias.
 
-##### Sección SÉPTIMA · De la Estimación de Erogaciones
+##### SECCIÓN SÉPTIMA · De la Estimación de Erogaciones
 
 ###### Artículo 90.
 
@@ -1168,13 +1130,13 @@ IV. Cuando el contribuyente no entregue la información solicitada o no atienda 
 
 V. Cuando no se cuente con registro en el padrón estatal de contribuyentes, no se presenten declaraciones o no se pague oportunamente el importe del Impuesto Sobre Nóminas, o se pague el impuesto de forma incorrecta, respecto de las remuneraciones al trabajo personal subordinado relacionado con el ramo de la construcción de bienes inmuebles, se estimarán las erogaciones de conformidad a los costos de mano de obra por metro cuadrado para la obra privada, así como los factores de mano de obra de los contratos de obra pública que rigen las diversas leyes sobre la materia, acorde con la determinación de salarios mínimos que mediante resolución emite el H. Consejo de Representantes de la Comisión Nacional de Salarios Mínimos la cual fija los salarios mínimos generales y profesionales.
 
-##### Sección OCTAVA · De las Obligaciones de los Contribuyentes de este Impuesto
+##### SECCIÓN OCTAVA · De las Obligaciones de los Contribuyentes de este Impuesto
 
 ###### Artículo 91.
 
 Son obligaciones de los contribuyentes de este impuesto:
 
-I. Presentar su aviso de inscripción ante la recaudación de rentas correspondiente a su domicilio fiscal, dentro del mes siguiente a la fecha en que se realicen os (sic) pagos objeto del impuesto;
+I. Presentar su aviso de inscripción ante la recaudación de rentas correspondiente a su domicilio fiscal, dentro del mes siguiente a la fecha en que se realicen os pagos objeto del impuesto;
 
 II. Presentar ante las mismas autoridades, dentro del plazo que señala la fracción anterior, los avisos de cambio de domicilio, nombre, razón social o suspensión de actividades;
 
@@ -1196,89 +1158,77 @@ VI. Conservar la documentación comprobatoria del pago de las remuneraciones obj
 
 VII. Las personas físicas y jurídico colectivas que reciban las prestaciones del trabajo personal y que no hagan erogaciones objeto de este impuesto, deberán de presentar su aviso de inscripción para efectos de control, exhibiendo copia del contrato de prestación de servicio ante la oficina recaudadora que corresponda a su domicilio y proporcionar los datos que identifiquen a la persona física o jurídica colectiva que haga dichas erogaciones, así como el número total de personas que presten el trabajo.
 
-#### Capítulo V · DEL IMPUESTO A LA INDUSTRIA DE EXTRACCIÓN DE MATERIALES PÉTREOS EN TRANSPORTE DE VEHÍCULOS O CAMIONES DE VOLTEO
+#### CAPÍTULO V · DEL IMPUESTO A LA INDUSTRIA DE EXTRACCIÓN DE MATERIALES PÉTREOS EN TRANSPORTE DE VEHÍCULOS O CAMIONES DE VOLTEO
 
-##### Sección PRIMERA · Del Objeto
+*ADICIONADO CON LAS SECCIONES Y ARTÍCULOS QUE LO INTEGRAN, P.O. 2 DE DICIEMBRE DE 2022*
+
+##### SECCIÓN PRIMERA · Del Objeto
 
 ###### Artículo 91 Bis.
 
-*ADICIONADO, P.O. 2 DE DICIEMBRE DE 2022*
-
 Es objeto de este impuesto el transporte de materiales pétreos, desde su origen, es decir, desde el Banco de Materiales Pétreos legalmente autorizado, independientemente de su destino final.
 
-Se consideran materiales pétreos aquellos que por su naturaleza semejante a los componentes del terreno, tales como roca, o productos de descomposición, arena, grava, jal, tepetate, tezontle, arcilla, o cualquier otro material derivado de rocas que sea susceptible de ser utilizado como material de construcción, como agregado para la fabricación de estos como elementos (sic) ornamental, siempre que no sean preciosas conforme a lo señalado en el artículo 4 de la Ley Minera, mezclas de minerales no metálicos y las sustancias terrosas, y demás minerales o metálicos, así como los agregados pétreos, las piedras y sustrato o capa fértil, el caolín, las rocas y el material en greña.
+Se consideran materiales pétreos aquellos que por su naturaleza semejante a los componentes del terreno, tales como roca, o productos de descomposición, arena, grava, jal, tepetate, tezontle, arcilla, o cualquier otro material derivado de rocas que sea susceptible de ser utilizado como material de construcción, como agregado para la fabricación de estos como elementos ornamental, siempre que no sean preciosas conforme a lo señalado en el artículo 4 de la Ley Minera, mezclas de minerales no metálicos y las sustancias terrosas, y demás minerales o metálicos, así como los agregados pétreos, las piedras y sustrato o capa fértil, el caolín, las rocas y el material en greña.
 
 Cuando el contribuyente omita registrar los ingresos a que se refiere este impuesto, estos podrán ser determinados por la autoridad fiscal.
 
-##### Sección SEGUNDA · De los Sujetos
+##### SECCIÓN SEGUNDA · De los Sujetos
 
 ###### Artículo 91 Ter.
 
-*ADICIONADO, P.O. 2 DE DICIEMBRE DE 2022*
-
 Son sujetos del pago de este impuesto las personas físicas y morales o unidades económicas que dentro del territorio del Estado transporten materiales pétreos y los derivados a que se refiere el artículo anterior.
 
-##### Sección TERCERA · De la Base
+##### SECCIÓN TERCERA · De la Base
 
 ###### Artículo 91 Quater.
 
-*ADICIONADO, P.O. 2 DE DICIEMBRE DE 2022*
-
 Es base de este impuesto el volumen de materiales pétreos o de los derivados a que se refiere este capítulo, que se trasladen en territorio del Estado, y que se determinará conforme al volumen transportado
 
-##### Sección CUARTA · De la Tasa
+##### SECCIÓN CUARTA · De la Tasa
 
 ###### Artículo 91 Quinquies.
 
-*ADICIONADO, P.O. 2 DE DICIEMBRE DE 2022*
-
 El impuesto a que se refiere este capítulo se causará por cada metro cúbico que se transporte de los materiales objeto de este impuesto, conforme a lo siguiente:
 
-MATERIAL PÉTREO CUOTA
+MATERIAL PÉTREO | CUOTA
 
-Rocas o productos de descomposición. 0.20 UMA
+Rocas o productos de descomposición. | 0.20 UMA
 
-Arenas. 0.20 UMA
+Arenas. | 0.20 UMA
 
-Gravas. 0.20 UMA
+Gravas. | 0.20 UMA
 
-MATERIAL PÉTREO CUOTA
+Jal. | 0.20 UMA
 
-Jal. 0.20 UMA
+Tepatete. | 0.20 UMA
 
-Tepetate. 0.20 UMA
+Arcillas. | 0.20 UMA
 
-Arcillas. 0.20 UMA
+Tezontle. | 0.20 UMA
 
-Tezontle. 0.20 UMA
+Rocas. | 0.20 UMA
 
-Rocas. 0.20 UMA
+Agregados Pétreos. | 0.20 UMA
 
-Agregados Pétreos. 0.20 UMA
+Piedra. | 0.20 UMA
 
-Piedra. 0.20 UMA
+Material en Greña. | 0.20 UMA
 
-Material en Greña. 0.20 UMA
+El destino de lo recaudado por este impuesto será aplicado a la restauración, mantenimiento y rehabilitación de los caminos rurales y carreteras estatales, y con el fin de fomentar la protección al medio ambiente y promover que las empresas extraccioncitas sean socialmente responsables.
 
-El destino de lo recaudado por este impuesto será aplicado a la restauración, mantenimiento y rehabilitación de los caminos rurales y carreteras estatales, y con el fin de fomentar la protección al medio ambiente y promover que las empresas extraccioncitas (sic) sean socialmente responsables.
+##### SECCIÓN QUINTA · Del Pago
 
-##### Sección QUINTA · Del Pago
+###### Artículo 91 Sexties.
 
-###### Artículo 91 Sexies.
-
-*ADICIONADO, P.O. 2 DE DICIEMBRE DE 2022*
-
-El pago de este impuesto deberá efectuarse dentro de los primeros 10 días del mes siguiente en que ocurran las actividades a que se refiere el Artículo 91 Bis de este Capítulo, mediante declaración que presentarán en las formas autorizadas por las (sic) Secretaría de Administración y Finanzas.
+El pago de este impuesto deberá efectuarse dentro de los primeros 10 días del mes siguiente en que ocurran las actividades a que se refiere el Artículo 91 Bis de este Capítulo, mediante declaración que presentarán en las formas autorizadas por las Secretaría de Administración y Finanzas.
 
 Cuando los contribuyentes cuenten con sucursales en diversos municipios del Estado, deberán presentar declaración por cada una de las sucursales.
 
 Las personas físicas o morales que tengan su domicilio fiscal en otro Estado, deberán pagar conforme a lo establecido en esta Ley y en el artículo 1° del Código Fiscal del Estado de Nayarit, el Impuesto por traslado de Materiales Pétreos que se cause por los actos o actividades realizadas dentro del territorio del Estado de Nayarit.
 
-##### Sección SEXTA · De las Obligaciones de los Contribuyentes
+##### SECCIÓN SEXTA · De las Obligaciones de los Contribuyentes
 
 ###### Artículo 91 Septies.
-
-*ADICIONADO, P.O. 2 DE DICIEMBRE DE 2022*
 
 Son obligaciones de los contribuyentes de este impuesto las siguientes:
 
@@ -1290,23 +1240,21 @@ III. Llevar un libro de registros de transportación de Materiales Pétreos, en 
 
 ###### Artículo 91 Octies.
 
-*ADICIONADO, P.O. 2 DE DICIEMBRE DE 2022*
+La Secretaría de Administración y Finanzas podrá establecer procedimientos para que los contribuyentes de este impuesto, opten por pagar el mismo mediante una cuota fija mensual, la que será determinada por una estimativa que practiquen las autoridades fiscales. Para ello, las autoridades obtendrán el valor estimado mensual de las actividades por el que el contribuyente este obligado al pago de esto impuesto, pudiendo considerar el valor estimado de dichas actividades durante un año calendario, en cuyo caso dicho valor se dividirá entre doce para obtener el valor de las actividades estimadas.
 
-La Secretaría de Administración y Finanzas podrá establecer procedimientos para que los contribuyentes de este impuesto, opten por pagar el mismo mediante una cuota fija mensual, la que será determinada por una estimativa que practiquen las autoridades fiscales. Para ello, las autoridades obtendrán el valor estimado mensual de las actividades por el que el contribuyente este obligado al pago de esto (sic) impuesto, pudiendo considerar el valor estimado de dichas actividades durante un año calendario, en cuyo caso dicho valor se dividirá entre doce para obtener el valor de las actividades estimadas.
+### TÍTULO CUARTO · DERECHOS
 
-### Título CUARTO · DERECHOS
-
-#### Capítulo ÚNICO · DE LOS DERECHOS
+#### CAPÍTULO ÚNICO · DE LOS DERECHOS
 
 ###### Artículo 92.
 
 Los derechos por la prestación de servicios públicos en el Estado, se causarán en el momento en que el sujeto reciba la prestación del servicio o en el momento en que se provoque por parte del Estado, el gasto que deba ser remunerado por aquél, salvo el caso que la disposición que fije el derecho señale cosa distinta.
 
-*ADICIONADO, P.O. 20 DE SEPTIEMBRE DE 2023*
+*ADICIONADO [ANTES DEROGADO] P.O. 20 DE SEPTIEMBRE DE 2023*
 
 Tratándose del derecho por servicios de vigilancia, inspección y control de la obra pública y servicios relacionados con las mismas; la dependencia o entidad contratante retendrá al contratista que ejecute obra con recursos públicos estatales, lo que corresponda de aplicar el cinco al millar del monto de cada una de las estimaciones pagadas.
 
-*ADICIONADO, P.O. 20 DE SEPTIEMBRE DE 2023*
+*ADICIONADO [ANTES DEROGADO] P.O. 20 DE SEPTIEMBRE DE 2023*
 
 El recurso será destinado a la Secretaría de Administración y Finanzas; y deberá enterarse por la dependencia o entidad contratante o pagadora, durante los primeros quince días del mes siguiente al que se recauden, de acuerdo al procedimiento que establezca la propia Secretaría.
 
@@ -1328,23 +1276,15 @@ Los derechos se pagarán de conformidad con las tasas y cuotas que establezca la
 
 El Padrón de Vehículos del Estado de Nayarit, estará a cargo de la Secretaría de Administración y Finanzas, en el cual se inscribirán los vehículos que, por mandato de la Ley de Movilidad del Estado de Nayarit, deban de estar registrados, portar placas y tarjetas de circulación asignadas por el Gobierno del Estado.
 
-*ADICIONADO, P.O. 12 DE NOVIEMBRE DE 2016*
-
 Los propietarios de los vehículos refrendarán su registro y pagarán los derechos de control vehicular a más tardar el 31 de marzo de cada año.
-
-*ADICIONADO, P.O. 12 DE NOVIEMBRE DE 2016*
 
 En el Padrón a que se refiere el primer párrafo, sólo procederá el registro de los trámites por Inscripción, Cambios, Rectificaciones y Bajas, para lo cual los contribuyentes deberán acreditar la propiedad del vehículo, la residencia o domicilio en el Estado, así como no tener adeudos por contribuciones estatales derivadas por la tenencia o uso de dicho vehículo ya sea en esta o en cualquier otra Entidad Federativa.
 
-*ADICIONADO, P.O. 12 DE NOVIEMBRE DE 2016*
-
 La Secretaría de Administración y Finanzas mantendrá actualizado el Padrón Vehicular, para lo cual verificará y comprobará la veracidad de los documentos aportados para los diversos trámites que deberán efectuarse ante las oficinas recaudadoras de rentas.
-
-*ADICIONADO, P.O. 12 DE NOVIEMBRE DE 2016*
 
 Los propietarios de los vehículos deberán pagar los derechos correspondientes por cualquiera de los siguientes trámites:
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2025*
+*REFORMADA, P.O. 26 DE DICIEMBRE DE 2025*
 
 a) Dotación de Placas de Circulación por alta al padrón de vehículos nuevos o usados, por cambio de propietario o Reemplacamiento por canje total de placas de circulación.
 
@@ -1356,13 +1296,11 @@ d) Cambio de Numero de Motor y/o color
 
 e) Baja de vehículos con registro estatal o foráneo
 
-*REFORMADO, P.O. 26 DE DICIEMBRE DE 2025*
+*REFORMADA, P.O. 26 DE DICIEMBRE DE 2025*
 
 f) Verificación de Documentos de vehículos de procedencia extranjera, con los cuales se pretenda acreditar su legal estancia en el país.
 
 g) Verificación de adeudos pendientes de vehículos procedentes de otros Estados, nacionales o extranjeros
-
-*ADICIONADO, P.O. 12 DE NOVIEMBRE DE 2016*
 
 Para dar de alta un vehículo de procedencia extranjera se deberá acreditar la legal estancia del mismo, en los términos previstos en la Ley Aduanera y otras disposiciones aplicables.
 
@@ -1382,9 +1320,11 @@ Cuando por alguna circunstancia no se lleve a cabo Reemplacamiento por canje tot
 
 El plazo para que los propietarios de los vehículos efectúen el Reemplacamiento por canje total de placas de circulación, se establecerá en la Ley de Ingresos del Estado Libre y Soberano de Nayarit del ejercicio fiscal correspondiente.
 
-### Título QUINTO · DE LAS CONTRIBUCIONES POR MEJORAS
+### TÍTULO QUINTO · DE LAS CONTRIBUCIONES POR MEJORAS
 
-#### Capítulo ÚNICO · DE LA CONTRIBUCIÓN POR MEJORAS POR OBRAS DE INFRAESTRUCTURA PUBLICA
+#### CAPITULO ÚNICO · DE LA CONTRIBUCIÓN POR MEJORAS POR OBRAS
+
+DE INFRAESTRUCTURA PUBLICA
 
 ###### Artículo 96.
 
@@ -1482,9 +1422,9 @@ I. Naturaleza de la obra, y
 
 II. Deducciones, tales como:
 
-a). - Aportaciones de los Gobiernos Federal, Estatal y Municipal, y
+a).- Aportaciones de los Gobiernos Federal, Estatal y Municipal, y
 
-b). - Costo neto.
+b).- Costo neto.
 
 ###### Artículo 109.
 
@@ -1514,13 +1454,13 @@ Los Notarios Públicos no autorizarán, ni los Registradores Públicos de la Pro
 
 Las obras públicas pueden ser realizadas a iniciativa del Ejecutivo del Estado o de vecinos que tengan interés en su realización.
 
-###### Artículo 111 Bis.
+###### Artículo 111 bis.
 
 *ADICIONADO, P.O. 8 DE DICIEMBRE DE 2021*
 
 Están obligadas al pago de contribuciones por mejoras para Obras de Impacto Vial, las personas físicas o jurídicas colectivas, que en términos de la legislación aplicable, requieran de la evaluación técnica de impacto en materia urbana y/o evaluación de impacto estatal, que en territorio del Estado construyan, amplíen y/o modifiquen el uso o aprovechamiento de bienes inmuebles, con un uso de suelo industrial, comercial, servicios, educación y cultura, servicios para recreación, comunicaciones, conjuntos urbanos y parques industriales, debidamente autorizados y que regionalmente se vean beneficiados con las obras.
 
-###### Artículo 111 Ter.
+###### Artículo 111 ter.
 
 *ADICIONADO, P.O. 8 DE DICIEMBRE DE 2021*
 
@@ -1528,19 +1468,19 @@ Para determinar el monto de la contribución para obras de impacto vial que deba
 
 El factor de uso de suelo se aplicará ubicando el rango correspondiente tomando en cuenta el uso general de suelo, el uso específico de suelo y la zona que corresponda al municipio en que se localice el inmueble.
 
-###### Artículo 111 Quater.
+###### Artículo 111 quater.
 
 *ADICIONADO, P.O. 8 DE DICIEMBRE DE 2021*
 
 Para establecer el número de cajones de estacionamiento requeridos por el inmueble y el factor de uso de suelo a que se refiere el artículo 111 ter, se ubicará el rango que corresponda de acuerdo al uso general del suelo, el uso específico del suelo y la zona en que se localice el inmueble, conforme a lo establecido en las reglas de carácter general.
 
-###### Artículo 111 Quinquies.
+###### Artículo 111 quinquies.
 
 *ADICIONADO, P.O. 8 DE DICIEMBRE DE 2021*
 
 Tratándose de conjuntos urbanos habitacionales en el Estado, para la determinación de la contribución que por cada vivienda corresponda, se aplicarán las tarifas establecidas en las reglas de carácter general.
 
-###### Artículo 111 Sexies.
+###### Artículo 111 sexties.
 
 *ADICIONADO, P.O. 8 DE DICIEMBRE DE 2021*
 
@@ -1556,7 +1496,7 @@ En el caso de que la construcción, ampliación o modificación se haya iniciado
 
 El pago de estas contribuciones podrá realizarse a plazos, ya sea diferido o en parcialidades, con otorgamiento de la garantía del interés fiscal en los términos del Código Fiscal del Estado de Nayarit. Los ingresos generados por las contribuciones de mejoras para obras de impacto vial, se depositarán en la cuenta autorizada para tal efecto por la Secretaría de Administración y Finanzas.
 
-###### Artículo 111 Septies.
+###### Artículo 111 septies.
 
 *ADICIONADO, P.O. 8 DE DICIEMBRE DE 2021*
 
@@ -1572,7 +1512,7 @@ IV. Un representante de la Secretaría de Infraestructura, y
 
 V. Dos representantes de los Municipios de la entidad.
 
-###### Artículo 111 Octies.
+###### Artículo 111 octies.
 
 *ADICIONADO, P.O. 8 DE DICIEMBRE DE 2021*
 
@@ -1584,7 +1524,7 @@ II. Vigilar el comportamiento de estas contribuciones de impacto vial y sus repe
 
 III. Vigilar que el ingreso que se obtenga por estas contribuciones se destine a la realización de obras para infraestructura vial en el territorio del o los municipios en que se hubieren causado.
 
-###### Artículo 111 Nonies.
+###### Artículo 111 nonies.
 
 *ADICIONADO, P.O. 8 DE DICIEMBRE DE 2021*
 
@@ -1604,15 +1544,15 @@ VI. Los inmuebles destinados a actividades agrícolas, ganaderas, silvícolas o 
 
 VII. Los estacionamientos, terminales de autobuses urbanos y foráneos, torres o sitios celulares denominados radio bases.
 
-###### Artículo 111 Decies.
+###### Artículo 111 decies.
 
 *ADICIONADO, P.O. 8 DE DICIEMBRE DE 2021*
 
 El ingreso que se perciba por este concepto, será destinado para el desarrollo de obras de infraestructura vial que tienda a mitigar el impacto vial en la zona de influencia. El proyecto de obra y su ejecución se dará de manera coordinada, entre las Secretarías de Desarrollo Sustentable, Infraestructura, Movilidad y el municipio o municipios afectados, conforme lo dispuesto en las reglas generales.
 
-### Título SEXTO · PRODUCTOS
+### TÍTULO SEXTO · PRODUCTOS
 
-#### Capítulo ÚNICO · DE LOS PRODUCTOS DIVERSOS
+#### CAPÍTULO ÚNICO · DE LOS PRODUCTOS DIVERSOS
 
 ###### Artículo 112.
 
@@ -1622,9 +1562,9 @@ Quedan comprendidos como productos, los ingresos que obtiene el Estado por activ
 
 Los productos que perciba el Estado se regularán por los contratos o convenios que se elaboren y su importe deberá enterarse en la recaudación de rentas correspondiente, en los plazos, términos y condiciones que en los mismos se establezcan o por disposiciones que al respecto señala la Ley de Ingresos del Estado.
 
-### Título SÉPTIMO · DE OTROS INGRESOS
+### TÍTULO SÉPTIMO · DE OTROS INGRESOS
 
-##### Sección PRIMERA · Diversos Aprovechamientos
+##### SECCIÓN PRIMERA · Diversos Aprovechamientos
 
 ###### Artículo 114.
 
@@ -1646,7 +1586,7 @@ F) Gastos de Ejecución;
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2013*
 
-G) Indemnización por cheques recibidos de particulares y devueltos por las instituciones bancarias, y
+G) Indemnización por cheques recibidos de particulares y devueltos por las Instituciones bancarias, y
 
 *ADICIONADO, P.O. 21 DE DICIEMBRE DE 2013*
 
@@ -1660,7 +1600,7 @@ Los ingresos que el Estado obtenga por los Conceptos señalados en los incisos B
 
 También participará de dicho estímulo indirectamente el personal de la Secretaría de Administración y Finanzas, que para tal efecto determine el Secretario en los lineamientos que se emitan anualmente.
 
-##### Sección SEGUNDA · De Las Participaciones Federales
+##### SECCIÓN SEGUNDA · De Las Participaciones Federales
 
 ###### Artículo 116.
 
@@ -1668,15 +1608,15 @@ Quedan comprendidas dentro de esta clasificación, los ingresos que obtenga el E
 
 Quedan comprendidos también en este Capítulo, otros ingresos que el gobierno del Estado obtenga de la federación, por concepto de participación, proveniente de otras fuentes que, en su caso, se establezca.
 
-##### Sección TERCERA · Ingresos Extraordinarios
+##### SECCIÓN TERCERA · Ingresos Extraordinarios
 
 ###### Artículo 117.
 
 Son ingresos extraordinarios aquellos que la Hacienda Pública del Estado, perciba cuando por las circunstancias especiales el Estado se coloque en la situación de hecho o de derecho para obtenerlos.
 
-### Título OCTAVO · DEL PROCEDIMIENTO CONTENCIOSO ADMINISTRATIVO
+### TÍTULO OCTAVO · DEL PROCEDIMIENTO CONTENCIOSO ADMINISTRATIVO
 
-#### Capítulo ÚNICO · DISPOSICIONES APLICABLES AL PROCEDIMIENTO
+#### CAPÍTULO ÚNICO · DISPOSICIONES APLICABLES AL PROCEDIMIENTO
 
 ###### Artículo 118.
 
@@ -1684,113 +1624,69 @@ Contra las resoluciones y actos administrativos de las autoridades que contraven
 
 ## TRANSITORIOS
 
-**Artículo Primero.**
+Artículo Primero.- La presente Ley entrará en vigor a partir del día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
 
-La presente Ley entrará en vigor a partir del día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
+Artículo Segundo.- Se abroga la Ley de Hacienda publicada por Decreto 7367, sus posteriores modificaciones, reformas y adiciones, así como todas las disposiciones fiscales que contravengan lo dispuesto por la presente Ley
 
-**Artículo Segundo.**
+D A D O en la Sala de Sesiones “Lic. Benito Juárez García” recinto oficial del Honorable Congreso del Estado Libre y Soberano de Nayarit, en Tepic, su Capital, a los dieciocho días del mes de diciembre del año dos mil doce.
 
-Se abroga la Ley de Hacienda publicada por Decreto 7367, sus posteriores modificaciones, reformas y adiciones, así como todas las disposiciones fiscales que contravengan lo dispuesto por la presente Ley
+Dip. Armando García Jiménez, Presidente.- Rúbrica.- Dip. Fátima del Sol Gómez Montero, Secretaria.- Rúbrica.- Dip. María Dolores Porras Domínguez, Secretaria.- Rúbrica.
 
-D A D O en la Sala de Sesiones "Lic. Benito Juárez García" recinto oficial del Honorable Congreso del Estado Libre y Soberano de Nayarit, en Tepic, su Capital, a los dieciocho días del mes de diciembre del año dos mil doce.
+Y en cumplimiento a lo dispuesto en la Fracción II del Artículo 69 de la Constitución Política del Estado y para su debida observancia, promulgo el presente Decreto en la Residencia del Poder Ejecutivo de Nayarit en Tepic su capital, a los veintidós días del mes de diciembre del año dos mil doce.- ROBERTO SANDOVAL CASTAÑEDA.- Rúbrica.- El Secretario General de Gobierno, Lic. José Trinidad Espinoza Varga.- Rúbrica.
 
-Dip. Armando García Jiménez, Presidente.
+*NOTA DE EDITOR: A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE ENMIENDAS A LA PRESENTE LEY.*
 
-Rúbrica.
+P.O. 21 DE DICIEMBRE DE 2013
 
-Dip. Fátima del Sol Gómez Montero, Secretaria.
+Artículo único.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit.
 
-Rúbrica.
+P.O. 2 DE DICIEMBRE DE 2014
 
-Dip. María Dolores Porras Domínguez, Secretaria.
+ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
 
-Rúbrica.
+P.O. 8 DE NOVIEMBRE DE 2016
 
-Y en cumplimiento a lo dispuesto en la Fracción II del Artículo 69 de la Constitución Política del Estado y para su debida observancia, promulgo el presente Decreto en la Residencia del Poder Ejecutivo de Nayarit en Tepic su capital, a los veintidós días del mes de diciembre del año dos mil doce.- ROBERTO SANDOVAL CASTAÑEDA.- Rúbrica.- El Secretario General de Gobierno, Lic. José Trinidad Espinoza Vargas.- Rúbrica.
+Único.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit.
 
-N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.
+P.O. 12 DE NOVIEMBRE DE 2016
 
-P.O. 21 DE DICIEMBRE DE 2013.
+ARTICULO PRIMERO.- El presente Decreto entrará en vigor a partir del primero de enero de dos mil diecisiete, previa publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit.
 
-**Artículo único.**
+ARTICULO SEGUNDO.- DEROGADO, P.O. 27 DE JULIO DE 2017
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit.
+P.O. 27 DE JULIO DE 2017
 
-P.O. 2 DE DICIEMBRE DE 2014.
+Primero.- El presente Decreto entrará en vigor el primero de octubre del dos mil diecisiete, previa publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit.
 
-**Transitorio ÚNICO.**
-
-El presente decreto entrará en vigor al dial siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
-
-P.O. 8 DE NOVIEMBRE DE 2016.
-
-*[N. DE E. TRANSITORIO DEL "DECRETO QUE REFORMA EL PÁRRAFO TERCERO DEL ARTÍCULO 29 DE LA LEY DE HACIENDA DEL ESTADO DE NAYARIT".]*
-
-**Transitorio Único.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit.
-
-P.O. 12 DE NOVIEMBRE DE 2016.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO QUE ADICIONA Y DEROGA DIVERSOS ARTÍCULOS DE LA LEY DE HACIENDA DEL ESTADO DE NAYARIT”.]*
-
-**Artículo PRIMERO.**
-
-El presente Decreto entrará en vigor a partir del primero de enero de dos mil diecisiete, previa publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit.
-
-**Artículo SEGUNDO.**
-
-(DEROGADO, P.O. 27 DE JULIO DE 2017)
-
-P.O. 27 DE JULIO DE 2017.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO QUE DEROGA EL ARTÍCULO SEGUNDO TRANSITORIO DEL DECRETO QUE ADICIONA Y DEROGA DIVERSOS ARTÍCULOS DE LA LEY DE HACIENDA DEL ESTADO DE NAYARIT, PUBLICADO EN EL PERIÓDICO OFICIAL, EL 12 DE NOVIEMBRE DE 2016”.]*
-
-**Transitorio Primero.**
-
-El presente Decreto entrará en vigor el primero de octubre del dos mil diecisiete, previa publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit.
-
-**Transitorio Segundo.**
-
-El patrimonio del Fideicomiso de Promoción Turística del Estado de Nayarit se integrará por la recaudación total del Impuesto al Hospedaje.
+Segundo.- El patrimonio del Fideicomiso de Promoción Turística del Estado de Nayarit se integrará por la recaudación total del Impuesto al Hospedaje.
 
 De ser necesario, el Fideicomitente Único del Gobierno del Estado de Nayarit deberá proceder a modificar el Contrato de Fideicomiso de Promoción Turística del Estado de Nayarit.
 
-P.O. 16 DE DICIEMBRE DE 2017.
+P.O. 16 DE DICIEMBRE DE 2017
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO QUE REFORMA Y ADICIONA DIVERSOS ARTÍCULOS DE LA LEY DE HACIENDA DEL ESTADO DE NAYARIT".]*
+Primero.- El presente Decreto entrará en vigor el día primero de enero del 2018 previa publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit.
 
-**Transitorio Primero.**
+Segundo.- Con el objetivo de otorgar eficacia a las modificaciones contenidas en este decreto, la Secretaria de Administración y Finanzas, realizará las acciones necesarias tendientes a garantizar el pago del impuesto por prestación de servicio de hospedaje.
 
-El presente Decreto entrará en vigor el día primero de enero del 2018 previa publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit.
+P.O. 22 DE MARZO DE 2019
 
-**Transitorio Segundo.**
+ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
 
-Con el objetivo de otorgar eficacia a las modificaciones contenidas en este decreto, la Secretaria de Administración y Finanzas, realizará las acciones necesarias tendientes a garantizar el pago del impuesto por prestación de servicio de hospedaje.
+P.O. 2 DE DICIEMBRE DE 2022
 
-P.O. 22 DE MARZO DE 2019.
+PRIMERO. El Presente Decreto entrará en vigor el día primero de enero de 2023, previa su publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit.
 
-*[N. DE E. TRANSITORIO DEL "DECRETO QUE REFORMA Y ADICIONA DIVERSOS ARTÍCULOS DE LA LEY DE HACIENDA DEL ESTADO DE NAYARIT".]*
+SEGUNDO. Para la implementación del cobro del Impuesto a la Industria de Extracción de Materiales Pétreos en Transporte de Vehículos o Camiones de Volteo, el Titular del Poder Ejecutivo del Estado, dentro de los 90 días contados a partir de la entrada en vigor del presente Decreto, emitirá las Reglas de Carácter General que regulen el cobro, procedimientos, administración y destino del ingreso recaudado por este concepto.
 
-**Transitorio ÚNICO.**
+P.O. 8 DE DICIEMBRE DE 2021
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
+*FE DE ERRATAS, P.O. 10 DE DICIEMBRE DE 2021*
 
-P.O. 8 DE DICIEMBRE DE 2021.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO QUE REFORMA, ADICIONA Y DEROGA DIVERSOS ARTÍCULOS DE LA LEY DE HACIENDA DEL ESTADO DE NAYARIT”.]*
-
-(F. DE E., P.O. 10 DE DICIEMBRE DE 2021)
-
-**Transitorio PRIMERO.**
-
-El presente Decreto entrará en vigor el día primero de enero de 2022, previa su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
+PRIMERO.- El presente Decreto entrará en vigor el día primero de enero de 2022, previa su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
 
 *REFORMADO, P.O. 20 DE SEPTIEMBRE DE 2023*
 
-**Transitorio SEGUNDO.**
-
-Se modifica de 50 a 40 por ciento la aportación otorgada al Fideicomiso de Promoción Turística del Estado de Nayarit, señalada en la Cláusula Segunda punto 1 del Contrato de Fideicomiso de fecha 30 de Abril de 1997, constituido en virtud del Decreto número 8002, emitido por el H. Congreso del Estado Libre y Soberano de Nayarit, publicado en el Periódico Oficial Órgano del Gobierno del Estado con fecha 14 de Diciembre de 1996, el cual contiene reformas, adiciones y modificaciones a diversas disposiciones de la Ley de Hacienda del Estado de Nayarit, entre las que se encuentra la creación del Impuesto al Hospedaje y la obligación de constituir un Fideicomiso para el Fomento al Turismo del Estado.
+SEGUNDO.- Se modifica de 50 a 40 por ciento la aportación otorgada al Fideicomiso de Promoción Turística del Estado de Nayarit, señalada en la Cláusula Segunda punto 1 del Contrato de Fideicomiso de fecha 30 de Abril de 1997, constituido en virtud del Decreto número 8002, emitido por el H. Congreso del Estado Libre y Soberano de Nayarit, publicado en el Periódico Oficial Órgano del Gobierno del Estado con fecha 14 de Diciembre de 1996, el cual contiene reformas, adiciones y modificaciones a diversas disposiciones de la Ley de Hacienda del Estado de Nayarit, entre las que se encuentra la creación del Impuesto al Hospedaje y la obligación de constituir un Fideicomiso para el Fomento al Turismo del Estado.
 
 El porcentaje descontado conforme al párrafo anterior, será destinado para pago de deuda, gasto corriente y de inversión del Gobierno del Estado.
 
@@ -1798,66 +1694,28 @@ Los ingresos excedentes a lo presupuestado en la Ley de Ingresos del Estado Libr
 
 Lo establecido en el presente artículo surtirá efectos a partir del mes de octubre de 2023, con el importe recaudado por concepto del Impuesto sobre Hospedaje, por lo que se autoriza al fideicomitente a modificar el contrato con la fiduciaria y sus modificatorios.
 
-**Transitorio TERCERO.**
+TERCERO.- El aumento en la tasa para el cobro del Impuesto sobre Hospedaje, se llevará a cabo de manera progresiva en los siguientes dos años, es decir, para el ejercicio fiscal 2022 el aumento será del 3% al 4%, por lo que, hasta el ejercicio fiscal 2023 la tasa del impuesto será del 5%.
 
-El aumento en la tasa para el cobro del Impuesto sobre Hospedaje, se llevará a cabo de manera progresiva en los siguientes dos años, es decir, para el ejercicio fiscal 2022 el aumento será del 3% al 4%, por lo que, hasta el ejercicio fiscal 2023 la tasa del impuesto será del 5%.
+CUARTO.- Para la implementación del cobro de Contribuciones por Mejoras para Obras de Impacto Vial, el Titular del Poder Ejecutivo del Estado, dentro de los 90 días contados a partir de la entrada en vigor de la presente Ley emitirá las reglas de carácter general que regulen el cobro, procedimientos, administración y destino del ingreso recaudado por este concepto en general.
 
-**Transitorio CUARTO.**
+*FE DE ERRATAS, P.O. 10 DE DICIEMBRE DE 2021*
 
-Para la implementación del cobro de Contribuciones por Mejoras para Obras de Impacto Vial, el Titular del Poder Ejecutivo del Estado, dentro de los 90 días contados a partir de la entrada en vigor de la presente Ley emitirá las reglas de carácter general que regulen el cobro, procedimientos, administración y destino del ingreso recaudado por este concepto en general.
+P.O. 20 DE SEPTIEMBRE DE 2023
 
-P.O. 2 DE DICIEMBRE DE 2022.
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DE LA LEY DE HACIENDA DEL ESTADO DE NAYARIT”.]*
+SEGUNDO. Con relación al artículo 92, la Secretaría de Administración y Finanzas, deberá emitir los instrumentos normativos para el ejercicio, control y transparencia de los recursos establecidos en el presente Decreto, en un plazo que no podrá ser superior a los sesenta días hábiles posteriores a la entrada en vigor del presente Decreto.
 
-**Transitorio PRIMERO.**
+TERCERO. Los recursos del cinco al millar que a la entrada en vigor del presente decreto, se encuentren retenidos por la dependencia o entidad contratante o pagadora, deberán ser enterados a la Secretaría de Administración y Finanzas, en un plazo de treinta días hábiles posteriores a la publicación del presente Decreto, de conformidad con el procedimiento que para el efecto establezca la propia Secretaría.
 
-El Presente Decreto entrará en vigor el día primero de enero de 2023, previa su publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit.
+CUARTO. Se derogan todas aquellas disposiciones que se opongan a lo establecido en el presente decreto.
 
-**Transitorio SEGUNDO.**
+P.O. 6 DE DICIEMBRE DE 2023
 
-Para la implementación del cobro del Impuesto a la Industria de Extracción de Materiales Pétreos en Transporte de Vehículos o Camiones de Volteo, el Titular del Poder Ejecutivo del Estado, dentro de los 90 días contados a partir de la entrada en vigor del presente Decreto, emitirá las Reglas de Carácter General que regulen el cobro, procedimientos, administración y destino del ingreso recaudado por este concepto.
+ÚNICO. El presente decreto entrará en vigor el día primero de enero del año dos mil veinticuatro, previa su publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit.
 
-P.O. 20 DE SEPTIEMBRE DE 2023.
+P.O. 26 DE DICIEMBRE DE 2025
 
-*[N. DE E. TRANSITORIO DEL "DECRETO QUE REFORMA EL ARTÍCULO SEGUNDO TRANSITORIO DEL DECRETO QUE REFORMA, ADICIONA Y DEROGA DIVERSOS ARTÍCULOS DE LA LEY DE HACIENDA DEL ESTADO DE NAYARIT, PUBLICADO EL 8 DE DICIEMBRE DE 2021 EN EL PERIÓDICO OFICIAL, ÓRGANO DEL GOBIERNO DEL ESTADO DE NAYARIT".]*
+ÚNICO. El presente decreto entrará en vigor el día 1º de enero del año dos mil veintiséis, previa su publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit.
 
-**Transitorio ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit.
-
-P.O. 20 DE SEPTIEMBRE DE 2023.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO QUE REFORMA Y ADICIONA DIVERSOS ARTICULOS DE LA LEY DE HACIENDA DEL ESTADO DE NAYARIT”.]*
-
-**Transitorio PRIMERO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit.
-
-**Transitorio SEGUNDO.**
-
-Con relación al artículo 92, la Secretaría de Administración y Finanzas, deberá emitir los instrumentos normativos para el ejercicio, control y transparencia de los recursos establecidos en el presente Decreto, en un plazo que no podrá ser superior a los sesenta días hábiles posteriores a la entrada en vigor del presente Decreto.
-
-**Transitorio TERCERO.**
-
-Los recursos del cinco al millar que a la entrada en vigor del presente decreto, se encuentren retenidos por la dependencia o entidad contratante o pagadora, deberán ser enterados a la Secretaría de Administración y Finanzas, en un plazo de treinta días hábiles posteriores a la publicación del presente Decreto, de conformidad con el procedimiento que para el efecto establezca la propia Secretaría.
-
-**Transitorio CUARTO.**
-
-Se derogan todas aquellas disposiciones que se opongan a lo establecido en el presente decreto.
-
-P.O. 6 DE DICIEMBRE DE 2023.
-
-*[N. DE E. TRANSITORIO DEL “DECRETO QUE REFORMA, ADICIONA Y DEROGA DIVERSOS ARTÍCULOS DE LA LEY DE HACIENDA DEL ESTADO DE NAYARIT, EN MATERIA DEL IMPUESTO SOBRE COMPRAVENTA VEHÍCULAR E IMPUESTOS ADICIONALES”.]*
-
-**Transitorio Único.**
-
-El presente decreto entrará en vigor el día primero de enero del año dos mil veinticuatro, previa su publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit.
-
-P.O. 26 DE DICIEMBRE DE 2025.
-
-*[N. DE E. TRANSITORIO DEL “DECRETO QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DE LOS ARTÍCULOS 27, 29 Y 95-A DE LA LEY DE HACIENDA DEL ESTADO DE NAYARIT”.]*
-
-**Transitorio ÚNICO.**
-
-El presente decreto entrará en vigor el día 1° de enero del año dos mil veintiséis, previa su publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit.
+Contenido

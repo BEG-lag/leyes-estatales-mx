@@ -7,18 +7,18 @@ jurisdiction: Tlaxcala
 published: '2016-12-08'
 last_reform: '2016-12-08'
 articles: 88
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=118227&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-10'
+source: https://congresodetlaxcala.gob.mx/archivo/leyes2020/doc/138_Ley_que_regula.docx
+publisher: H. Congreso del Estado de Tlaxcala
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Ley que Regula el Régimen de Propiedad en Condominio de Bienes Inmuebles para el Estado de Tlaxcala
 
-### Título PRIMERO · DE LAS DISPOSICIONES GENERALES
+### TÍTULO PRIMERO · DE LAS DISPOSICIONES GENERALES
 
-#### Capítulo ÚNICO · Capítulo ÚNICO
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 1.
 
@@ -84,9 +84,9 @@ XXVII. Sesiones del Consejo: Mecanismo de toma de decisiones, conforme a las fac
 
 XXVIII. Dirección de Notarias: Instituto del Gobierno del Estado de Tlaxcala, encargado de realizar la inscripción y registro, de los Regímenes de Propiedad en Condominio de los Inmuebles, que se asienten en esta entidad y soliciten su registro, siendo este la Dirección de Notarias y Registros Públicos del Estado de Tlaxcala.
 
-### Título SEGUNDO · DEL RÉGIMEN DE PROPIEDAD EN CONDOMINIO
+### TÍTULO SEGUNDO · DEL RÉGIMEN DE PROPIEDAD EN CONDOMINIO
 
-#### Capítulo I · DE SU CONSTITUCIÓN, MODALIDADES Y EXTINCIÓN.
+#### CAPÍTULO I · DE SU CONSTITUCIÓN, MODALIDADES Y EXTINCIÓN.
 
 ###### Artículo 3.
 
@@ -202,7 +202,7 @@ En todo contrato para la adquisición de derechos sobre los departamentos, vivie
 
 La extinción voluntaria del régimen de propiedad en condominio, requerirá el acuerdo unánime de los condóminos. La extinción del régimen de propiedad en condominio deberá constar en escritura pública, inscribirse ante la Dirección de Notarias y Registros Públicos del Estado de Tlaxcala y notificarse a la autoridad correspondiente, según el caso.
 
-#### Capítulo II · DE LA CALIDAD DEL CONDOMINIO Y DE LOS BIENES DE PROPIEDAD EXCLUSIVA Y LOS DE USO COMÚN
+#### CAPÍTULO II · DE LA CALIDAD DEL CONDOMINIO Y DE LOS BIENES DE PROPIEDAD EXCLUSIVA Y LOS DE USO COMÚN
 
 ###### Artículo 15.
 
@@ -276,7 +276,7 @@ La realización de las obras que requieran los entrepisos, suelos, pavimentos u 
 
 En los condominios de construcción vertical, las obras que requieran los techos en su parte exterior y los sótanos serán por cuenta de todos los condóminos.
 
-#### Capítulo III · DE LOS BIENES CONSIDERADOS DE PROPIEDAD COMÚN
+#### CAPÍTULO III · DE LOS BIENES CONSIDERADOS DE PROPIEDAD COMÚN
 
 ###### Artículo 23.
 
@@ -364,7 +364,7 @@ VIII. Se podrán celebrar convenios con las autoridades competentes para estable
 
 IX. Cuando por necesidades del desarrollo urbano se requiera la apertura de una vialidad pública, jardines, parques, equipamiento urbano y servicios en un área del condominio, la administración pública deberá celebrar convenio con el condominio para el uso y disfrute de áreas comunes, sin menoscabo de su propiedad, requiriéndose la autorización de la Asamblea General a la que asistan la mayoría simple de los condóminos y la aprobación de un mínimo de votos que representen por lo menos el 75% del valor total del condominio y la mayoría simple del total de condóminos.
 
-#### Capítulo IV · DE LAS PREVENTAS
+#### CAPÍTULO IV · DE LAS PREVENTAS
 
 ###### Artículo 27.
 
@@ -382,7 +382,7 @@ III. Que se otorgue a satisfacción de la Tesorería Municipal correspondiente, 
 
 IV. Que se cuente con permiso por escrito, expedido por el órgano municipal competente.
 
-#### Capítulo V · DE LOS CONDOMINIOS DESTINADOS A LA VIVIENDA DE INTERÉS SOCIAL
+#### CAPÍTULO V · DE LOS CONDOMINIOS DESTINADOS A LA VIVIENDA DE INTERÉS SOCIAL
 
 ###### Artículo 29.
 
@@ -410,7 +410,7 @@ II. La notificación de enajenación al inquilino, o en su caso, a los organismo
 
 III. Si el departamento, vivienda, casa o local, se enajenare con infracción a lo dispuesto en las fracciones anteriores, el inquilino o los organismos públicos, podrán subrogarse en los derechos del adquirente con las mismas condiciones estipuladas en el contrato de compraventa, siempre que hagan uso del derecho de retracto, con exhibición del precio, dentro de los quince días siguientes al que hayan tenido conocimiento de la enajenación. Los notarios o quienes hagan sus veces, se abstendrán de autorizar una escritura de compraventa, si antes no se cercioran de que el vendedor ha respetado el derecho del tanto, en caso de que la notificación se haya hecho por el administrador del condominio, el mismo deberá comprobar ante el notorio (sic) o funcionario autorizado para dar fe en forma indubitable, el día y hora en que hizo la notificación a que se refiere la fracción anterior.
 
-#### Capítulo VI · DE LA DESTRUCCIÓN, RUINA Y RECONSTRUCCIÓN DEL CONDOMINIO
+#### CAPÍTULO VI · DE LA DESTRUCCIÓN, RUINA Y RECONSTRUCCIÓN DEL CONDOMINIO
 
 ###### Artículo 34.
 
@@ -430,7 +430,7 @@ La extinción voluntaria del Régimen de Propiedad en Condominio requerirá el a
 
 Si se optare por la extinción total del régimen de conformidad con las disposiciones de este Capítulo, se deberá asimismo decidir sobre la división de los bienes comunes o su venta.
 
-#### Capítulo VII · DE LOS GRAVÁMENES
+#### CAPÍTULO VII · DE LOS GRAVÁMENES
 
 ###### Artículo 38.
 
@@ -440,9 +440,9 @@ Los gravámenes del condominio son divisibles entre las diferentes unidades de p
 
 Los créditos que se originen por las obligaciones contenidas en la escritura constitutiva, las de traslación de dominio, por el reglamento, por esta Ley y demás disposiciones legales aplicables, gozan de garantía real sobre los departamentos, viviendas, casas o locales, aun cuando se transmitan a terceros; La inscripción de este gravamen en la Dirección de Notarias, da derecho a todo interesado para obtener del administrador y de cualquier acreedor una liquidación de los adeudos pendientes; la liquidación del administrador solo surtirá efectos legales si va suscrita por el presidente del Comité de Vigilancia o quien lo sustituya.
 
-### Título TERCERO · DE LOS CONDÓMINOS
+### TÍTULO TERCERO · DE LOS CONDÓMINOS
 
-#### Capítulo I · DE LAS ASAMBLEAS, SUS FACULTADES, TIPO DE ORGANIZACIÓN Y DE SU ADMINISTRACIÓN.
+#### CAPÍTULO I · DE LAS ASAMBLEAS, SUS FACULTADES, TIPO DE ORGANIZACIÓN Y DE SU ADMINISTRACIÓN.
 
 ###### Artículo 40.
 
@@ -616,7 +616,7 @@ I. Las sesiones del Consejo, que se celebrarán en el caso de un conjunto condom
 
 II. Las de sección o grupo, que se celebrarán cuando el condominio se haya subdividido para su mejor organización edificios, alas, secciones, zonas, manzanas, entradas y en donde se tratarán asuntos de áreas internas en común, que sólo dan servicio o sirven a las mismas; serán convocadas de acuerdo a lo establecido en el Artículo 44 de esta Ley y sus determinaciones en ningún caso podrán contravenir o afectar las decisiones de la Asamblea General del condominio.
 
-#### Capítulo II · DEL REGLAMENTO
+#### CAPÍTULO II · DEL REGLAMENTO
 
 ###### Artículo 50.
 
@@ -672,7 +672,7 @@ Para modificar el reglamento de condominio, en la convocatoria a la celebración
 
 Toda modificación deberá ser inscrita ante la Dirección de Notarías y Registros Públicos del Estado de Tlaxcala.
 
-#### Capítulo III · DE LAS APORTACIONES, GASTOS Y OBLIGACIONES
+#### CAPÍTULO III · DE LAS APORTACIONES, GASTOS Y OBLIGACIONES
 
 ###### Artículo 54.
 
@@ -720,7 +720,7 @@ Cuando se celebre un contrato traslativo de dominio en relación a una unidad de
 
 Los condóminos pagarán las contribuciones locales y federales a que estén obligados, tanto por lo que hace a su propiedad exclusiva, como a la parte proporcional que le corresponda sobre los bienes y áreas comunes.
 
-#### Capítulo IV · DEL NOMBRAMIENTO Y FACULTADES DEL ADMINISTRADOR
+#### CAPÍTULO IV · DEL NOMBRAMIENTO Y FACULTADES DEL ADMINISTRADOR
 
 ###### Artículo 62.
 
@@ -790,7 +790,7 @@ XIII. Cumplir con las obligaciones inherentes a su cargo y vigilar la debida obs
 
 Cuando la asamblea de condóminos designe una nueva administración, la saliente deberá entregar, en un término que no exceda de siete días naturales al día de la designación, todos los documentos incluyendo los estados de cuenta, valores, muebles, inmuebles y demás bienes que tuviera bajo su resguardo y responsabilidad; dicha entrega sólo podrá posponerse por resolución judicial. Para hacer constar la entrega-recepción se deberá levantar un acta circunstanciada de la misma ante fedatario público o representación de la sindicatura municipal del lugar donde se encuentre asentado el condominio.
 
-#### Capítulo V · DEL COMITÉ DE VIGILANCIA
+#### CAPÍTULO V · DEL COMITÉ DE VIGILANCIA
 
 ###### Artículo 68.
 
@@ -822,13 +822,13 @@ VIII. Informar a la Asamblea General de las irregularidades en que haya incurrid
 
 IX. Las demás que deriven de esta ley, la escritura y el reglamento.
 
-### Título CUARTO · DE LAS CONTROVERSIAS Y SU SUSTANCIACIÓN
+### TÍTULO CUARTO · DE LAS CONTROVERSIAS Y SU SUSTANCIACIÓN
 
 ###### Artículo 71.
 
 Las controversias que se susciten con motivo de la interpretación de esta Ley, de la escritura constitutiva, de la traslativa de dominio, del reglamento, así como de las demás disposiciones legales aplicables, serán sometidas a arbitraje en primera instancia ante el Centro Estatal de Justicia Alternativa del Estado de Tlaxcala y en segunda instancia a la Autoridad competente según sea el caso.
 
-#### Capítulo I · DEL PROCEDIMIENTO DE ARBITRAJE
+#### CAPÍTULO I · DEL PROCEDIMIENTO DE ARBITRAJE
 
 ###### Artículo 72.
 
@@ -860,7 +860,7 @@ III. Convenio celebrado vía mediación Judicial, o ante las Mesas Calificadoras
 
 Terminada la instrucción del procedimiento, la autoridad, dictará el acuerdo que resuelva la controversia. En caso de que alguna de las partes o ambas consideren que el acuerdo no es claro en alguno de sus contenidos, solicitarán ante la Autoridad, dentro de los tres días siguientes de la notificación, se aclare o corrija. La interpretación que emita la mesa de arbitraje formará parte del resolutivo.
 
-#### Capítulo II · DE LA MEDIACIÓN Y CONCILIACIÓN
+#### CAPÍTULO II · DE LA MEDIACIÓN Y CONCILIACIÓN
 
 ###### Artículo 78.
 
@@ -870,7 +870,7 @@ La mediación o conciliación tienen el carácter de voluntarias y suspenden el 
 
 Los convenios suscritos en vía de mediación o conciliación, gozarán de las características que la misma ley les envista.
 
-#### Capítulo III · DE LAS SANCIONES y MEDIOS DE DEFENSA
+#### CAPÍTULO III · DE LAS SANCIONES y MEDIOS DE DEFENSA
 
 ###### Artículo 80.
 
@@ -902,9 +902,9 @@ Para la imposición de las sanciones y para emitir sus resoluciones, las autorid
 
 En contra de las resoluciones y actos administrativos que dicten o ejecuten las autoridades en la aplicación del presente ordenamiento, los particulares afectados podrán interponer el recurso administrativo ante la propia autoridad recurrir dichos actos ante los Tribunales Competentes del Estado de Tlaxcala y leyes aplicables.
 
-### Título QUINTO · DE LA CULTURA CONDOMINAL
+### TÍTULO QUINTO · DE LA CULTURA CONDOMINAL
 
-#### Capítulo ÚNICO · IMPLEMENTACIÓN DE LA CULTURA CONDOMINAL
+#### CAPÍTULO ÚNICO · IMPLEMENTACIÓN DE LA CULTURA CONDOMINAL
 
 ###### Artículo 85.
 
@@ -940,17 +940,11 @@ En el tema de residuos sólidos, la Asamblea fomentará que exista el número su
 
 ## TRANSITORIOS
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO. La presente Ley entrará en vigencia el uno de enero de dos mil diecisiete, previa publicación en el Periódico Oficial del Gobierno del Estado.
 
-La presente Ley entrará en vigencia el uno de enero de dos mil diecisiete, previa publicación en el Periódico Oficial del Gobierno del Estado.
+ARTÍCULO SEGUNDO. A partir de la entrada en vigor de la presente Ley, se derogan las demás disposiciones que contravengan al mismo.
 
-**Artículo SEGUNDO.**
-
-A partir de la entrada en vigor de la presente Ley, se derogan las demás disposiciones que contravengan al mismo.
-
-**Artículo TERCERO.**
-
-El Ejecutivo del Estado deberá emitir en un plazo de noventa días naturales contados a la entrada en vigor de la presente Ley, el Reglamento de la misma y los lineamientos conducentes para la aplicación de este ordenamiento legal.
+ARTÍCULO TERCERO. El Ejecutivo del Estado deberá emitir en un plazo de noventa días naturales contados a la entrada en vigor de la presente Ley, el Reglamento de la misma y los lineamientos conducentes para la aplicación de este ordenamiento legal.
 
 AL EJECUTIVO PARA QUE LO SANCIONE Y MANDE PUBLICAR.
 

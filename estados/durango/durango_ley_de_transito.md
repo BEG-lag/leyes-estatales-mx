@@ -7,20 +7,20 @@ jurisdiction: Durango
 published: '1996-12-22'
 last_reform: '2025-10-23'
 articles: 60
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=10418&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
+source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20TRANSITO.docx
+publisher: H. Congreso del Estado de Durango
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Ley de Tránsito para los Municipios del Estado de Durango
 
-#### Capítulo PRIMERO · DISPOSICIONES GENERALES
+#### CAPITULO PRIMERO · DISPOSICIONES GENERALES
 
 ###### Artículo 1.
 
-Las disposiciones establecidas en la presente Ley, son de orden público, interés social y observancia general en todo el Estado de Durango.
+Las disposiciones establecidas en la presente Ley, son de orden público, interés social y observancia general en todo el estado de Durango.
 
 ###### Artículo 2.
 
@@ -28,15 +28,15 @@ El objetivo primordial de la presente Ley, es brindar protección y seguridad a 
 
 ###### Artículo 3.
 
-*REFORMADO, P.O. 20 DE DICIEMBRE DE 2015*
-
 Para lograr lo previsto en el artículo anterior, será necesaria la planeación, ordenación, organización y operación del servicio de tránsito y vialidad dentro de la jurisdicción de cada municipio del Estado de Durango, ajustándose a lo dispuesto en la Constitución Política de los Estados Unidos Mexicanos, a la Constitución Política del Estado Libre y Soberano de Durango, a la presente ley, a lo establecido en los reglamentos que se expiden para tal efecto, y demás ordenamientos aplicables, así como a los convenios que se suscriban como consecuencia de la transferencia del Servicio Público de Tránsito.
+
+*ARTICULO REFORMADO POR DECRETO No. 498, P. O. No. 102 BIS, DE FECHA 20 DE DICIEMBRE DE 2015.*
 
 ###### Artículo 4.
 
-*REFORMADO, P.O. 20 DE DICIEMBRE DE 2015*
-
 Los ayuntamientos tendrán a su cargo el Servicio Público de Tránsito, en los términos que marca la Constitución Política de los Estados Unidos Mexicanos en su artículo 115 Fracción III inciso H), así como el artículo 153 fracción VIII de la Constitución Política del Estado Libre y Soberano de Durango.
+
+*ARTICULO REFORMADO POR DECRETO No. 498, P. O. No. 102 BIS, DE FECHA 20 DE DICIEMBRE DE 2015.*
 
 ###### Artículo 5.
 
@@ -46,7 +46,7 @@ Los Ayuntamientos del Estado de Durango, por conducto de los CC. Presidentes Mun
 
 Los Ayuntamientos, dentro de su jurisdicción, podrán expedir los Reglamentos que estimen pertinentes para una mejor prestación del Servicio de Tránsito, ajustándose en todo momento a lo dispuesto en sus propios ordenamientos y procurando que cada uno de ellos se ajusten a las características de tránsito y vialidad, propias de su Municipio; respetando en todo momento, los principios, reglas y las señales de tránsito aceptados en el país e internacionalmente.
 
-#### Capítulo SEGUNDO · DE LOS ORDENAMIENTOS JURIDICOS Y DE SU APLICACION
+#### CAPITULO SEGUNDO · DE LOS ORDENAMIENTOS JURIDICOS Y DE SU APLICACION
 
 ###### Artículo 7.
 
@@ -54,9 +54,9 @@ Cada Ayuntamiento creará, organizará y pondrá en funcionamiento la dependenci
 
 ###### Artículo 8.
 
-*REFORMADO, P.O. 20 DE DICIEMBRE DE 2015*
-
 Las autoridades municipales de tránsito, en los términos de esta ley, están facultadas para dictar las disposiciones necesarias a efecto de regular y planear el tránsito de peatones y de vehículos en las vías públicas de su jurisdicción territorial, a excepción de las vías públicas estatales y federales.
+
+*ARTICULO REFORMADO POR DECRETO No. 498, P. O. No. 102 BIS, DE FECHA 20 DE DICIEMBRE DE 2015.*
 
 ###### Artículo 9.
 
@@ -88,9 +88,9 @@ Las disposiciones reglamentarias derivadas de la presente Ley, tendrán aplicaci
 
 ###### Artículo 14.
 
-El Estado y los Ayuntamientos podrán celebrar Convenios en cuanto a la aplicación de esta Ley y de la supervisión, inspección y sanción, relativos a la prestación del Servicio Público de Transporte, concesionado por el Estado a los particulares.
+El Estado y los Ayuntamientos podrán celebrar Convenios en cuanto a la aplicación de esta Ley y de la supervisión, inspección y sanción, relativos a la prestación del Servicio Público de Transporte, concesionado por el Estado a los Particulares.
 
-#### Capítulo TERCERO · DE LAS AUTORIDADES DE TRANSITO Y SUS ATRIBUCIONES
+#### CAPITULO TERCERO · DE LAS AUTORIDADES DE TRANSITO Y SUS ATRIBUCIONES
 
 ###### Artículo 15.
 
@@ -102,8 +102,6 @@ II. Los Ayuntamientos de los Municipios;
 
 III. Los Directores, y en su caso, los Subdirectores de la dependencia respectiva, cualesquiera que sea la denominación que les den los Ayuntamientos; y
 
-*REFORMADA, P.O. 9 DE DICIEMBRE DE 2010*
-
 IV. Los Jefes de Servicios, comandantes, oficiales y policía vial.
 
 ###### Artículo 16.
@@ -114,7 +112,7 @@ Se consideran autoridades auxiliares en materia de tránsito, a los peritos, ins
 
 Compete al Titular del Poder Ejecutivo del Estado:
 
-I. Celebrar Convenios de Coordinación, a través de las dependencias del ramo con la Federación y los Municipios, para la mejor prestación del Servicio de Tránsito del Estado.
+I. Celebrar Convenios de Coordinación, a través de las dependencias del ramo con la Federación y los Municipios, para la mejor prestación del Servicio de Tránsito del Estado;
 
 II. Analizar la problemática de tránsito y vialidad en el Estado, proponiendo los planes y programas de la materia y los objetivos y políticas para su adecuada solución;
 
@@ -152,15 +150,13 @@ XI. Diseñar y aplicar mecanismos de educación en materia de vialidad y segurid
 
 XII. Estimular la creación y el uso de vehículos de tecnología alternativa, diferente a los automotores actuales, que representan un beneficio social;
 
-*REFORMADA, P.O. 20 DE DICIEMBRE DE 2015*
-
 XIII. Instrumentar las medidas necesarias para proteger a los peatones, a los menores de edad, a las personas con discapacidad y a los adultos mayores, en su carácter de usuarios de la vía pública; y
+
+*FRACCION REFORMADA POR DECRETO No. 498, P. O. No. 102 BIS, DE FECHA 20 DE DICIEMBRE DE 2015.*
 
 XIV. Proteger la salud, la seguridad individual y el patrimonio de la ciudadanía frente a los riesgos producidos por la conducción de vehículos automotores.
 
 ###### Artículo 18 BIS.
-
-*ADICIONADO, P.O. 29 DE DICIEMBRE DE 2019*
 
 Los peatones gozarán de los siguientes derechos:
 
@@ -180,9 +176,9 @@ VII. Derecho de orientación, entendido como la obligación a cargo de los agent
 
 VIII. Derecho de asistencia o auxilio, es decir, la obligación de los ciudadanos y agentes de tránsito de ayudar a los peatones menores de diez años, a los ancianos y a quienes no se encuentren en uso de sus facultades físicas o mentales para cruzar las calles, gozando de prioridad en el paso; en estos casos los agentes de tránsito, deberán acompañar a los menores y personas con movilidad limitada, hasta que se complemente el cruzamiento.
 
-###### Artículo 18 TER.
+*ARTICULO ADICIONADO POR DECRETO 241, P.O. 104 BIS DEL 29 DE DICIEMBRE DE 2019.*
 
-*ADICIONADO, P.O. 29 DE DICIEMBRE DE 2019*
+###### Artículo 18 TER.
 
 Al transitar por la vía pública, los peatones tienen la obligación de cumplir las disposiciones siguientes:
 
@@ -198,9 +194,9 @@ V. Cuando no existan banquetas en las vialidades, deberá circular por el acotam
 
 VI. Al abordar o descender de un vehículo, no deberán obstaculizar la circulación, hasta el momento que se acerque el vehículo a la orilla de la banqueta y puedan hacerlo con toda seguridad.
 
-###### Artículo 18 Quater.
+*ARTICULO ADICIONADO POR DECRETO 241, P.O. 104 BIS DEL 29 DE DICIEMBRE DE 2019.*
 
-*ADICIONADO, P.O. 23 DE OCTUBRE DE 2025*
+###### Artículo 18 QUATER.
 
 Los conductores de motocicletas tendrán las siguientes obligaciones:
 
@@ -216,7 +212,7 @@ V. Deberán circular por el carril destinado a vehículos automotores, quedando 
 
 VI. Para rebasar un vehículo de motor, deberán utilizar el carril de la izquierda;
 
-VII. Deberán usar el sistema de alumbrado delantero y trasero durante (sic) noche o cuando no haya suficiente visibilidad durante el día;
+VII. Deberán usar el sistema de alumbrado delantero y trasero durante noche o cuando no haya suficiente visibilidad durante el día;
 
 VIII. El conductor y en su caso, el acompañante, deberán portar el equipo de protección mínima, como casco, chaleco reflejante y anteojos protectores;
 
@@ -231,6 +227,8 @@ XII. Podrán transportar carga únicamente cuando la motocicleta esté especialm
 XIII. Las demás que disponga la normatividad aplicable.
 
 Los Ayuntamientos sancionaran en los reglamentos que correspondan la violación a estas disposiciones.
+
+*ARTÍCULO ADICIONADO POR DECRETO 197 P.O. 85 DEL 23 DE OCTUBRE DE 2025.*
 
 ###### Artículo 19.
 
@@ -276,17 +274,15 @@ XVIII. Las demás que les confiera esta Ley, el Reglamento o disposiciones aplic
 
 Son atribuciones del Subdirector de Tránsito y Seguridad vial:
 
-*REFORMADA, P.O. 20 DE DICIEMBRE DE 2015*
-
 I. Coadyuvar en las funciones del Director;
+
+*FRACCION REFORMADA POR DECRETO No. 498, P. O. No. 102 BIS, DE FECHA 20 DE DICIEMBRE DE 2015.*
 
 II. Substituir al Director en sus ausencias y asumir sus funciones; y
 
 III. Las demás que confieren la Ley y sus Reglamentos Internos.
 
 ###### Artículo 21.
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 2 DE JUNIO DE 2022*
 
 Son funciones del personal operativo de la corporación; como son los jefes de servicios, comandantes, oficiales y policía vial:
 
@@ -298,11 +294,11 @@ III. Ejecutar programas y acciones diseñadas para garantizar la fluidez y segur
 
 IV. Realizar acciones de auxilio a la población en caso de siniestros o accidentes, en coordinación con los responsables de la ejecución de los programas de protección civil;
 
-V. Ejercer las funciones de vialidad y tránsito, que son:
-
-*REFORMADO, P.O. 20 DE DICIEMBRE DE 2015*
+V. Ejercer las funciones de vialidad y tránsito, que son :
 
 a) DE EDUCACIÓN: Instruyendo, durante el desempeño de sus funciones, a los usuarios sobre el uso apropiado de la vía pública, el respeto a los peatones y las consideraciones especiales a las niñas, niños, adolescentes, adultos mayores y personas con discapacidad;
+
+*FRACCION REFORMADA POR DECRETO No. 498, P. O. No. 102 BIS, DE FECHA 20 DE DICIEMBRE DE 2015.*
 
 b) DE PREVENCION: Ejecutando medidas tendientes a evitar infracciones y accidentes de tránsito en la vía pública;
 
@@ -310,9 +306,9 @@ c) DE INSPECCION: Vigilando el cumplimiento de esta Ley y de sus disposiciones r
 
 d) DE ASISTENCIA: Dando auxilio oportuno a los lesionados en accidentes de tránsito, tomando las medidas de emergencia que aseguren la vida y la integridad física de las personas y que logren el desalojo de las vías en caso de obstrucción de las mismas o del congestionamiento del tránsito.
 
-*ADICIONADO, P.O. 2 DE JUNIO DE 2022*
-
 e) DE INFRACCIÓN: Elaborar las actas de infracción por las violaciones en materia de tránsito y vialidad que se contemplen en las leyes y la reglamentación municipal.
+
+*ARTICULO REFORMADO POR DEC. 133 P.O 44. DE 2 DE JUNIO DE 2022.*
 
 VI. Obedecer las medidas de orden y disciplina que se indiquen en esta Ley y el Reglamento respectivo para la prestación del Servicio de Tránsito;
 
@@ -328,7 +324,7 @@ XI. Proporcionar a los turistas y población en general toda clase de auxilio, o
 
 XII. Las demás que le confieran esta ley y los ordenamientos relativos.
 
-#### Capítulo CUARTO · DE LA ORGANIZACION DE LAS DIRECCIONES MUNICIPALES DE TRANSITO Y SEGURIDAD VIAL
+#### CAPITULO CUARTO · DE LA ORGANIZACIÓN DE LAS DIRECCIONES MUNICIPALES DE TRANSITO Y SEGURIDAD VIAL
 
 ###### Artículo 22.
 
@@ -338,7 +334,7 @@ La situación orgánica de las Direcciones Municipales de Tránsito y Seguridad 
 
 El domicilio oficial de las Direcciones Municipales de Tránsito y Seguridad Vial, será la Cabecera Municipal, pero tendrá las Delegaciones necesarias en su jurisdicción de acuerdo a las necesidades de atención de los asuntos de tránsito y vialidad de la población.
 
-#### Capítulo QUINTO · PROHIBICIONES Y SANCIONES AL PERSONAL OPERATIVO
+#### CAPITULO QUINTO · PROHIBICIONES Y SANCIONES AL PERSONAL OPERATIVO
 
 ###### Artículo 24.
 
@@ -376,9 +372,9 @@ V. Baja;
 
 VI. Las demás que determinen las disposiciones legales; y
 
-VII. Las previstas en los Reglamentos de Tránsito y Vialidad aplicables de los Municipios del Estado
+VII. Las previstas en los Reglamentos de Tránsito y Vialidad aplicables de los Municipios del Estado.
 
-#### Capítulo SEXTO · ASPECTOS DISCIPLINARIOS, DE SALARIOS, ESTIMULOS Y CARRERA
+#### CAPITULO SEXTO · ASPECTOS DISCIPLINARIOS, DE SALARIOS, ESTIMULOS Y CARRERA
 
 ###### Artículo 28.
 
@@ -390,7 +386,7 @@ Al personal se le procurará un salario justo y remunerativo; los estímulos, re
 
 ###### Artículo 30.
 
-En los casos de infracción a la disciplina por los miembros de los cuerpos de tránsito, se aplicará lo señalado en los Artículo (sic) 26 y 27 del Capítulo anterior, así como lo establecido en los Reglamentos aplicables.
+En los casos de infracción a la disciplina por los miembros de los cuerpos de tránsito, se aplicará lo señalado en los Artículo 26 y 27 del CAPITULO anterior, así como lo establecido en los Reglamentos aplicables.
 
 ###### Artículo 31.
 
@@ -404,17 +400,17 @@ La Comisión de Honor estará integrada por un Presidente que será el Director 
 
 La Comisión de Honor se reunirá periódicamente y decidirá que empleados y funcionarios de la Dirección de Tránsito se harán acreedores a un ascenso o compensación económica, la cual se establecerá de acuerdo al presupuesto de egresos de la dependencia, evaluando los aspectos de asistencia, puntualidad, honestidad, cumplimiento de su deber y servicio a la ciudadanía en general.
 
-#### Capítulo SEPTIMO · DEL CONTROL Y REGISTRO DE VEHICULOS Y DEL SEGURO DE RESPONSABILIDAD CIVIL
+#### CAPITULO SEPTIMO · DEL CONTROL Y REGISTRO DE VEHÍCULOS Y DEL SEGURO DE RESPONSABILIDAD CIVIL
+
+*REFORMADO POR DEC. 475 P.O. 105 BIS DEL 24 DE DICIEMBRE DE 2020.*
 
 ###### Artículo 34.
 
-*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020) (F. DE E., P.O. 3 DE ENERO DE 2021*
-
 Todo vehículo para poder transitar dentro del Estado, deberá estar provisto de placas, tarjeta de circulación y calcomanías respectivas en vigor, expedidas por el Gobierno del Estado, y si son del extranjero, que hayan sido autorizadas de acuerdo con las leyes de su país de origen y no contravengan las normas estatales y municipales y se hayan internado legalmente en el país, de igual forma deberán portar la póliza de seguro de responsabilidad civil vigente de daños a terceros. Tanto las placas como los demás documentos a que se hace referencia en este artículo, serán la única forma legal de identificación de los vehículos; por lo que, en ningún caso y por ningún motivo, podrá establecerse otro medio de control de vehículos por parte de los Municipios.
 
-###### Artículo 34 BIS.
+*REFORMADO POR DEC. 475 P.O. 105 BIS DEL 24 DE DICIEMBRE DE 2020.*
 
-*ADICIONADO, P.O. 17 DE MARZO DE 2011*
+###### Artículo 34 BIS.
 
 El vidrio parabrisas frontal de los vehículos a motor que circulen de manera permanente o habitual en el territorio del Estado, deberá permanecer libre de cualquier obstáculo que dificulte o impida la visibilidad hacia el exterior o interior de los mismos, por lo que se prohíbe su oscurecimiento a través de cualquier medio.
 
@@ -422,19 +418,19 @@ Se prohíbe la circulación de vehículos con todos los vidrios oscurecidos por 
 
 La Secretaría de Seguridad Pública del Gobierno del Estado se coordinará y colaborará con los ayuntamientos, a través de las Direcciones Municipales de Tránsito y Vialidad y de Seguridad Pública, para dar cumplimiento a lo establecido en este artículo.
 
-*DEROGADO ÚLTIMO PÁRRAFO, P.O. 23 DE OCTUBRE DE 2025*
+Se deroga
+
+*REFORMADO POR DEC. 242, P.O. 104 BIS DEL 29 DE DICIEMBRE DE 2019.*
+
+*PÁRRAFO CUARTO DEROGADO POR DECRETO 197, P.O. 85 DEL 23 DE OCTUBRE DE 2025.*
 
 ###### Artículo 35.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2020) (F. DE E., P.O. 3 DE ENERO DE 2021*
-
 Los vehículos requieren, para su tránsito en el Municipio, del registro correspondiente del Gobierno del Estado. Dicho registro se comprobará mediante la exhibición de las placas, de la calcomanía vigente a éstas, de la tarjeta de circulación, y de la copia vigente de la póliza del seguro de responsabilidad civil, instrumentos que deberán llevarse en el vehículo, de conformidad a lo dispuesto en los Reglamentos de Tránsito Municipales.
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 17 DE MARZO DE 2011*
+*REFORMADO POR DEC. 475 P.O. 105 BIS DEL 24 DE DICIEMBRE DE 2020.*
 
 Los ayuntamientos, a través de las Direcciones Municipales de Tránsito y Vialidad y de Seguridad Pública, se coordinarán y colaborarán con la Secretaría de Seguridad Pública del Gobierno del Estado, en el retiro de la circulación de los vehículos que no cuenten con el registro ante esta última.
-
-*REFORMADO [N. DE E. ADICIONADO], P.O. 17 DE MARZO DE 2011*
 
 Los vehículos que sean retirados de la circulación, de acuerdo a lo establecido por el párrafo anterior del presente artículo por las autoridades municipales, deberán ser puestos a disposición de la Secretaría de Seguridad Pública del Estado de manera inmediata.
 
@@ -454,19 +450,15 @@ Para la realización del trámite para dar de baja las placas de un vehículo, s
 
 ###### Artículo 36 BIS.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE DICIEMBRE DE 2015*
-
 Sin perjuicio de lo dispuesto por los artículos 34, 35 y 36 de esta Ley, las direcciones municipales de seguridad pública, vialidad o las dependencias equivalentes de los ayuntamientos, podrán expedir permisos temporales para el uso de espacios, rampas y estacionamientos de uso exclusivo para personas con discapacidad, en los siguientes supuestos:
 
-*ADICIONADA, P.O. 16 DE FEBRERO DE 2014*
+*PÁRRAFO REFORMADO POR DECRETO No.498, P. O. No. 102 BIS, DE FECHA 20 DE DICIEMBRE DE 2015.*
 
 I. A los automovilistas que de manera temporal presenten una discapacidad parcial o total.
 
-*REFORMADA, P.O. 20 DE DICIEMBRE DE 2015*
-
 II. A las personas con discapacidad temporal, que sin ser propietarios o poseedores de un vehículo automotor, sean transportados por automovilistas que no cuenten con placas para personas con discapacidad.
 
-*ADICIONADO, P.O. 16 DE FEBRERO DE 2014*
+*FRACCIÓN REFORMADA POR DECRETO No.498, P. O. No. 102 BIS, DE FECHA 20 DE DICIEMBRE DE 2015.*
 
 Para efectos de las fracciones anteriores, los permisos temporales deberán contener como mínimo los siguientes datos:
 
@@ -482,13 +474,13 @@ V. La vigencia que corresponderá a la incapacidad temporal que señale el dicta
 
 VI. Los datos del vehículo debiendo de estar completamente visible el número de placas en que se trasladará a la persona discapacitada temporalmente; y
 
-VII. La leyenda: "El presente permiso temporal es utilizado por la persona con discapacidad temporal, para que el vehículo que lo transporte pueda hacer uso de los espacios destinados para personas con discapacidad. Solicitando a las autoridades correspondientes, brindar la (sic) facilidades necesarias, para el correcto uso del presente permiso temporal."
-
-*ADICIONADO, P.O. 16 DE FEBRERO DE 2014*
+VII. La leyenda: “El presente permiso temporal es utilizado por la persona con discapacidad temporal, para que el vehículo que lo transporte pueda hacer uso de los espacios destinados para personas con discapacidad. Solicitando a las autoridades correspondientes, brindar la facilidades necesarias, para el correcto uso del presente permiso temporal.”
 
 El permiso temporal deberá portarse en el vidrio parabrisas frontal del vehículo a motor, el cual deberá de estar totalmente visible hacia el exterior del mismo.
 
-#### Capítulo OCTAVO · DE LAS LICENCIAS PARA CONDUCIR
+*ARTICULO ADICIONADO POR DECRETO No. 116, P. O. No. 14, DE FECHA 16 DE FEBRERO DE 2014.*
+
+#### CAPITULO OCTAVO · DE LAS LICENCIAS PARA CONDUCIR
 
 ###### Artículo 37.
 
@@ -496,9 +488,9 @@ El conductor de un vehículo deberá llevar consigo la licencia expedida por el 
 
 Es obligación de los conductores, presentar su licencia al personal de la Dirección Municipal cuando se cometa una infracción a la Ley o Reglamentos aplicables.
 
-*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2020) (F. DE E., P.O. 3 DE ENERO DE 2021*
-
 Todos los vehículos que transiten en vías, caminos y puentes del Estado deberán contar con un seguro de responsabilidad civil que garantice a terceros los daños que pudieren ocasionarse en sus bienes y personas por la conducción del vehículo. La contratación del seguro será responsabilidad del propietario del vehículo y por ningún motivo se podrá obligar a los propietarios de vehículos a que contraten el seguro con alguna institución en específico.
+
+*ADICIONADO POR DEC. 475 P.O. 105 BIS DEL 24 DE DICIEMBRE DE 2020.*
 
 ###### Artículo 38.
 
@@ -508,33 +500,27 @@ En los Municipios se reconocerá la validez de las licencias de conducir vigente
 
 De acuerdo a la categoría de vehículos, para cuyo manejo es necesaria la licencia, los conductores se clasificarán en las siguientes categorías:
 
-I. Automovilista
+I.- AUTOMOVILISTA: La persona que conduce vehículos de servicio particular, sin percibir retribución de terceros por dicha actividad.
 
-La persona que conduce vehículos de servicio particular, sin percibir retribución de terceros por dicha actividad.
+II.- CHOFER: El conductor de toda clase de vehículos automotores de Servicio Público de Transporte de Pasajeros y de Carga, así como los Mercantiles de Servicio de Carga.
 
-II. CHOFER
-
-El conductor de toda clase de vehículos automotores de Servicio Público de Transporte de Pasajeros y de Carga, así como los Mercantiles de Servicio de Carga.
-
-III. MOTOCICLISTA
-
-La persona que conduce este tipo de vehículos.
+III.- MOTOCICLISTA: La persona que conduce este tipo de vehículos.
 
 ###### Artículo 40.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 6 DE JULIO DE 2025*
-
 Las licencias para automovilistas, choferes y motociclistas, serán expedidas y renovadas por el Gobierno del Estado de Durango, previa la constancia de aprobación del Examen de Manejo de la Dirección Municipal, el certificado de No Deudor Alimentario Moroso expedido por el Registro Nacional de Obligaciones Alimentarias, así como el llenado y revisión de la documentación correspondiente.
 
-*REFORMADO, P.O. 30 DE MAYO DE 2013*
+*PÁRRAFO REFORMADO POR DECRETO No. 178 P. O. 54, DE FECHA 06 DE JULIO DE 2025.*
 
 Las licencias deberán contener la información suficiente para la identificación del interesado, así como su manifestación sobre ser o no donador de órganos, ello de acuerdo al formato que al efecto haga entrega la Secretaría de Salud a través de los entes correspondientes y el cual deberá ser llenado al momento de la solicitud.
+
+*ARTICULO REFORMADO POR DECRETO No. 503, P. O. No. 43, DE FECHA 30 DE MAYO DE 2013.*
 
 ###### Artículo 41.
 
 Para obtener o renovar licencia de conducción de vehículos, previo pago de los derechos correspondientes, el interesado presentará la solicitud a la Dirección Municipal respectiva, debiendo cumplir los requisitos que a continuación se enlistan, atendiendo al tipo solicitado, y a lo dispuesto en el artículo anterior.
 
-I. De Automovilista
+I.- DE AUTOMOVILISTA
 
 a) Acreditar haber cumplido dieciséis años, con copia certificada del acta de nacimiento;
 
@@ -544,9 +530,9 @@ c) Comprobar domicilio actual;
 
 d) Presentar examen médico de agudeza audiovisual y de integridad física ante la Dirección, o constancia de que dicho examen fue efectuado por alguna institución médica en fecha reciente.
 
-*REFORMADO, P.O. 20 DE DICIEMBRE DE 2015*
-
 En el caso de las personas con discapacidad, el reconocimiento médico deberá tomar en cuenta el tipo de incapacidad del solicitante, su habilidad para superarla, y el acondicionamiento de su vehículo.
+
+*INCISO REFORMADO POR DECRETO No.498, P. O. No. 102 BIS, DE FECHA 20 DE DICIEMBRE DE 2015.*
 
 e) Aprobar examen teórico sobre el conocimiento de esta Ley y del reglamento Municipal de la materia;
 
@@ -556,7 +542,7 @@ Los requisitos indicados en los incisos e) y f) que anteceden, quedarán satisfe
 
 g) Manifestación del grupo sanguíneo y factor RH.
 
-II. De Chofer del Servicio Público
+II.- DE CHOFER DEL SERVICIO PÚBLICO
 
 a) Acreditar haber cumplido dieciocho años, con copia certificada del acta de nacimiento;
 
@@ -580,13 +566,11 @@ i) No estar suspendido o privado por sentencia ejecutoria, para ejercer como cho
 
 j) Para solicitar la reposición de la licencia, deberá presentarse el examen de conservación de aptitudes de manejo.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 23 DE OCTUBRE DE 2025*
-
-III. DE MOTOCICLISTA
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE OCTUBRE DE 2025*
+III.- DE MOTOCICLISTA
 
 Los motociclistas deberán satisfacer los mismos requisitos que los automovilistas, pero el examen de manejo será de motocicleta. La licencia para conducir motocicletas podrá expedirse a personas de dieciséis años en adelante, a criterio de la Dirección.
+
+*PÁRRAFO REFORMADO POR DECRETO 197 P. O. 85 DE FECHA 23 DE OCTUBRE DE 2025.*
 
 Tratándose de menores de dieciocho años, deberán exhibir autorización del padre o tutor, para tramitar cualquier tipo de licencia. Los padres o tutores manifestarán su responsabilidad solidaria con los daños que sus hijos o pupilos puedan causar a terceros.
 
@@ -608,75 +592,41 @@ Si durante la vigencia de la licencia sobreviene disminución en las aptitudes f
 
 ###### Artículo 44.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE OCTUBRE DE 2025*
-
 Los padres o tutores de los menores que tengan entre 16 años cumplidos y menos de 18, podrán solicitar para estos, licencia para conducir vehículos de motor de servicio particular o de motociclista, previo pago de derechos correspondientes. Los menores interesados, para realizar el trámite respectivo se harán acompañar por los padres o tutores, debiendo cumplir los requisitos siguientes, además de los establecidos en los reglamentos correspondientes:
 
-*REFORMADA, P.O. 12 DE MAYO DE 2011*
+*PÁRRAFO REFORMADO POR DECRETO 197 P. O. 85 DE FECHA 23 DE OCTUBRE DE 2025.*
 
 I. Presentar solicitud en la forma que proporcione la Dirección Municipal de Tránsito y Seguridad Vial o sus equivalentes, firmada por uno de los padres o tutores, quien manifestará su responsabilidad civil con los daños que sus hijos o pupilos puedan causar a terceros;
 
-*REFORMADA, P.O. 12 DE MAYO DE 2011*
-
 II. Entregar carta responsiva firmada por el padre, la madre o el tutor en donde declare bajo protesta de decir verdad que el menor sabe leer y escribir y que tiene capacidad física para conducir el vehículo conforme al permiso solicitado;
-
-*REFORMADA, P.O. 12 DE MAYO DE 2011*
 
 III. Comprobar la edad con la respectiva acta de nacimiento, y acreditar la identidad del menor;
 
-*REFORMADA, P.O. 12 DE MAYO DE 2011*
-
 IV. Presentar identificación del padre o tutor del menor, acreditando su domicilio con un comprobante que tenga una antigüedad mayor a tres meses;
-
-*REFORMADA, P.O. 12 DE MAYO DE 2011*
 
 V. Aprobar examen de manejo y conocimiento de la ley y el reglamento de la materia.
 
-*REFORMADO, P.O. 12 DE MAYO DE 2011*
-
 Estos requisitos quedarán satisfechos con la constancia de aprobación expedida por la Dirección Municipal de Tránsito y Seguridad Vial o sus equivalentes;
-
-*REFORMADA, P.O. 12 DE MAYO DE 2011*
 
 VI. Presentar examen médico de agudeza audiovisual efectuado por la autoridad competente en materia de vialidad;
 
-*REFORMADA, P.O. 12 DE MAYO DE 2011*
-
 VII. Presentar identificación vigente, carta de buena conducta y copia de calificaciones expedidas por la institución educativa en la que curse sus estudios o del lugar donde labora;
-
-*REFORMADA, P.O. 12 DE MAYO DE 2011*
 
 VIII. Entregar copia de la póliza del seguro vigente con cobertura de daños a terceros del vehículo que conducirá; y
 
-*REFORMADA, P.O. 12 DE MAYO DE 2011*
-
 IX. En caso de tutela, deberá ser demostrada documentalmente.
-
-*REFORMADO, P.O. 12 DE MAYO DE 2011*
 
 En caso de los emancipados deberán acreditarlo con los documentos correspondientes.
 
-*REFORMADO, P.O. 12 DE MAYO DE 2011*
-
 La Dirección Municipal de Tránsito y Seguridad Vial o sus equivalentes podrán impartir cursos de capacitación sobre manejo a los menores de edad, o a mayores, según se estime conveniente; igualmente expedirán un holograma fluorescente, para identificación pública de los vehículos respectivos, como los autorizados para ser conducidos por el menor de edad, el cual deberá portarse en un lugar visible del parabrisas trasero; las medidas de dicho holograma serán establecidos en los reglamentos correspondientes.
-
-*REFORMADO, P.O. 12 DE MAYO DE 2011*
 
 Las licencias de conducir que se expidan a personas menores de 18 años y mayores de 16 años de edad, exclusivamente se autorizarán para conducir vehículos de motor en un horario diario de 6:00 a 23:00 horas, de lunes a viernes.
 
-*REFORMADO, P.O. 12 DE MAYO DE 2011*
-
 Los sábados y los domingos el horario permitido será de las 06:00 a las 20:00 horas.
-
-*REFORMADO, P.O. 12 DE MAYO DE 2011*
 
 Las disposiciones del párrafo anterior no serán aplicadas a aquellas personas que acrediten ser emancipados o trabajadores.
 
-*REFORMADO, P.O. 12 DE MAYO DE 2011*
-
 El propietario del vehículo manejado por un menor de edad que no haya obtenido la licencia correspondiente o que lo haga fuera del horario autorizado, será sancionado por la autoridad municipal de conformidad con las disposiciones reglamentarias y para garantizar la protección de los ciudadanos, esta deberá impedir la circulación del vehículo y solamente le será entregado a quien sea legalmente su propietario y previo el pago de la sanción que corresponda.
-
-*REFORMADO, P.O. 12 DE MAYO DE 2011*
 
 Cuando un menor de edad con licencia cometa alguna infracción en estado de ebriedad o bajo influjo de estupefacientes, sicotrópicos y otras sustancias tóxicas, la autoridad municipal deberá impedir la circulación del vehículo. En estos casos, la autoridad competente deberá observar las siguientes prevenciones:
 
@@ -688,11 +638,13 @@ III. Impondrá las sanciones que procedan, sin perjuicios de la responsabilidad 
 
 IV. Retirar el vehículo.
 
+*ARTICULO REFORMADO POR DECRETO No. 96, P. O. No. 38, DE FECHA 12 DE MAYO DE 2011.*
+
 ###### Artículo 45.
 
-*REFORMADO, P.O. 20 DE DICIEMBRE DE 2015*
-
 A toda persona con discapacidad para la conducción normal de vehículos de motor, se le podrá expedir licencia de conducción cuando cuente, según la deficiencia, con anteojos, prótesis u otros aparatos, o el vehículo que pretenda conducir esté provisto de mecanismos y otros medios auxiliares que, previa demostración, le capaciten para conducir.
+
+*ARTICULO REFORMADO POR DECRETO No. 498, P. O. No. 102 BIS, DE FECHA 20 DE DICIEMBRE DE 2015.*
 
 ###### Artículo 46.
 
@@ -730,55 +682,47 @@ I. Cuando el titular sea sancionado por segunda vez en un año, por cometer algu
 
 II. Cuando el titular cometa por segunda vez en un año alguna infracción a la presente Ley o al reglamento municipal bajo la influencia, legalmente comprobada, de estupefacientes, psicotrópicos u otras sustancias tóxicas;
 
-*REFORMADA, P.O. 19 DE MAYO DE 2024*
-
 III. Cuando al titular se le sancione en dos ocasiones con la suspensión de la licencia;
 
-*REFORMADA, P.O. 19 DE MAYO DE 2024*
-
 IV. Cuando se compruebe que la información proporcionada para su expedición sea falsa, o alguno de los documentos o constancias exhibidas sean falsas o apócrifas, y
-
-*ADICIONADA, P.O. 19 DE MAYO DE 2024*
 
 V. Por resolución judicial firme que así lo determine.
 
 Estos hechos serán puestos del conocimiento de la autoridad competente, en su caso.
 
+*ARTÍCULO REFORMADO POR DECRETO No. 568, P. O. 40 DE FECHA 19 DE MAYO DE 2024.*
+
 ###### Artículo 49.
 
 En los casos de suspensión o de cancelación de licencias se procederá como sigue:
 
-I. Suspensión:
+I. - Suspensión: El Titular deberá reintegrar la licencia a la Dirección Municipal en un término de cinco días, contados a partir de la notificación de suspensión. La Dirección Municipal retendrá la licencia y comunicará tal hecho a la autoridad competente del Gobierno del Estado de Durango, señalando el término de suspensión.
 
-El Titular deberá reintegrar la licencia a la Dirección Municipal en un término de cinco días, contados a partir de la notificación de suspensión. La Dirección Municipal retendrá la licencia y comunicará tal hecho a la autoridad competente del Gobierno del Estado de Durango, señalando el término de suspensión.
-
-II. Cancelación:
-
-El Titular deberá reintegrar la licencia a la Dirección Municipal en un término de cinco días, contados a partir de la notificación de cancelación. La Dirección Municipal registrará la cancelación en el registro que al efecto lleve y comunicará tal hecho a la autoridad competente del Gobierno del Estado de Durango, para evitar sea expedida una nueva licencia al referido Titular.
+II.- Cancelación: El Titular deberá reintegrar la licencia a la Dirección Municipal en un término de cinco días, contados a partir de la notificación de cancelación. La Dirección Municipal registrará la cancelación en el registro que al efecto lleve y comunicará tal hecho a la autoridad competente del Gobierno del Estado de Durango, para evitar sea expedida una nueva licencia al referido Titular.
 
 La Dirección Municipal deberá boletinar los casos de suspensión o cancelación de licencias de conducir, mediante oficio dirigido a las compañías aseguradoras y a los demás municipios de la Entidad, para los fines legales que estimen conveniente aplicar.
 
 ###### Artículo 50.
 
-*REFORMADO, P.O. 25 DE DICIEMBRE DE 2016*
-
 Para circular sin placas y/o sin tarjeta de circulación, se requerirá permiso, el cual será expedido única y exclusivamente por el Gobierno del Estado, por conducto de la Secretaría General de Gobierno en coordinación con la Secretaría de Finanzas y de Administración, o por las recaudaciones de Rentas en los Municipios; o en su caso por las Tesorerías municipales o su equivalente, cuando se haya celebrado convenio entre el Estado y el Municipio; dichos permisos no se darán por un lapso mayor de quince días.
+
+*ARTICULO REFORMADO POR DEC. 49, LXVII, P. O. No. 103, DE FECHA 25 DE DICIEMBRE DE 2016.*
 
 ###### Artículo 51.
 
-Los Municipios deberán dar aviso al Gobierno del Estado, por conducto de la Dirección correspondiente, de la violación a la Ley o a los Reglamentos de la materia en lo que se refiere al Servicio Público de Trásporte (sic), poniendo a su disposición, si el caso lo amerita, a los infractores o a las unidades para que el Gobierno del Estado proceda a la aplicación de las sanciones a que se hagan acreedores acorde a las disposiciones legales respectivas.
+Los Municipios deberán dar aviso al Gobierno del Estado, por conducto de la Dirección correspondiente, de la violación a la Ley o a los Reglamentos de la materia en lo que se refiere al Servicio Público de Trasporte, poniendo a su disposición, si el caso lo amerita, a los infractores o a las unidades para que el Gobierno del Estado proceda a la aplicación de las sanciones a que se hagan acreedores acorde a las disposiciones legales respectivas.
 
 ###### Artículo 52.
 
-*REFORMADO, P.O. 20 DE DICIEMBRE DE 2015*
-
 Los Municipios están obligados a colaborar de manera eficiente con el Gobierno del Estado, para el caso de que se cometa una violación al usuario por el permisionario de un servicio público de transporte, dando aviso de inmediato al Gobierno del Estado. Los Municipios procederán a coadyuvar en la ejecución de las órdenes emitidas por la Dirección General de Transportes en el Estado, siempre y cuando no contravengan disposiciones de orden público contenidas en la Ley y los Reglamentos aplicables.
 
-#### Capítulo NOVENO · DE LOS MEDIOS DE DEFENSA
+*ARTICULO REFORMADO POR DECRETO No. 498, P. O. No. 102 BIS, DE FECHA 20 DE DICIEMBRE DE 2015.*
+
+#### CAPITULO NOVENO · DE LOS MEDIOS DE DEFENSA
 
 ###### Artículo 53.
 
-Los Municipios del Estado de Durango, dispondrán en la normatividad municipal correspondiente, los medios de defensa, mediante los cuales los particulares puedan oponerse a los procedimientos de cancelación o suspensión contenidas en el Capítulo Octavo de esta Ley.
+Los Municipios del Estado de Durango, dispondrán en la normatividad municipal correspondiente, los medios de defensa, mediante los cuales los particulares puedan oponerse a los procedimientos de cancelación o suspensión contenidas en el CAPITULO Octavo de esta Ley.
 
 ###### Artículo 54.
 
@@ -790,89 +734,61 @@ Contra la resolución que emita la autoridad competente, no procederá recurso a
 
 ## TRANSITORIOS
 
-**Transitorio PRIMERO.**
+PRIMERO. La presente Ley entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado de Durango.
 
-La presente Ley entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado de Durango.
+SEGUNDO. Se deroga la Ley de Tránsito y Transporte del Estado de Durango contenida en el Decreto No. 202 de fecha 27 de diciembre de 1990, publicado en el Periódico Oficial del Estado de fecha 24 de enero de 1991, con la salvedad de lo estipulado en el Artículo Quinto Transitorio del presente Decreto, y asimismo, con excepción de lo relativo a TRANSPORTES, lo cual quedará vigente hasta en tanto se promulgue y publique la Ley correspondiente.
 
-**Transitorio SEGUNDO.**
+TERCERO. Queda sin efecto cualquier otra disposición o acuerdo que se oponga en cuanto a su contenido, términos y alcance a la presente Ley.
 
-Se deroga la Ley de Tránsito y Transporte del Estado de Durango contenida en el Decreto No. 202 de fecha 27 de diciembre de 1990, publicado en el Periódico Oficial del Estado de fecha 24 de enero de 1991, con la salvedad de lo estipulado en el Artículo Quinto Transitorio del presente Decreto, y asimismo, con excepción de lo relativo a TRANSPORTES, lo cual quedará vigente hasta en tanto se promulgue y publique la Ley correspondiente.
+CUARTO. Se faculta a cada municipio para que de acuerdo a sus características territoriales y de flujo vehicular, expida sus Reglamentos de Tránsito y Vialidad.
 
-**Transitorio TERCERO.**
+QUINTO. En tanto ocurre lo previsto en el artículo anterior, la ejecución y operación del servicio de tránsito en el ámbito de la jurisdicción de cada municipio, se aplicará en lo conducente la Ley de Tránsito y Transporte del 27 de diciembre de 1990, publicado según Decreto 202 de la LVIII Legislatura del Estado en el Periódico Oficial con fecha 24 de enero de 1991 que abroga la presente Ley, así como su Reglamento General, el Bando Municipal y demás disposiciones en vigor que resultan aplicables.
 
-Queda sin efecto cualquier otra disposición o acuerdo que se oponga en cuanto a su contenido, términos y alcance a la presente Ley.
-
-**Transitorio CUARTO.**
-
-Se faculta a cada municipio para que de acuerdo a sus características territoriales y de flujo vehicular, expida sus Reglamentos de Tránsito y Vialidad.
-
-**Transitorio QUINTO.**
-
-En tanto ocurre lo previsto en el artículo anterior, la ejecución y operación del servicio de tránsito en el ámbito de la jurisdicción de cada municipio, se aplicará en lo conducente la Ley de Tránsito y Transporte del 27 de diciembre de 1990, publicado según Decreto 202 de la LVIII Legislatura del Estado en el Periódico Oficial con fecha 24 de enero de 1991 que abroga la presente Ley, así como su Reglamento General, el Bando Municipal y demás disposiciones en vigor que resultan aplicables.
-
-**Transitorio SEXTO.**
-
-Los Ayuntamientos cuentan con 120 días hábiles a partir de la publicación de la presente Ley, para expedir sus Reglamentos respectivos.
+SEXTO. Los Ayuntamientos cuentan con 120 días hábiles a partir de la publicación de la presente Ley, para expedir sus Reglamentos respectivos.
 
 El Ciudadano Gobernador Constitucional del Estado, dispondrá se publique, circule y observe.
 
 Dado en el Salón de Sesiones del H. Congreso del Estado, en Victoria de Durango, Dgo., a los (4) cuatro días del mes de Diciembre del año de (1996) mil novecientos noventa y seis.
 
-DIP. JESUS RENE SOSA CURIEL, PRESIDENTE.- DIP. JAVIER COVARRUBIAS VAZQUEZ, SECRETARIO.- DIP. JAVIER CORRAL CORRAL, SECRETARIO.- Rúbricas
+Dip. Jesús Rene Sosa Curiel, Presidente.- Dip. Javier Covarrubias Vázquez, Secretario.- Dip. Javier Corral Corral, Secretario.- Rúbricas
 
 Por tanto mando se imprima, publique, circule y comuníquese a quienes corresponda para su exacta observancia.
 
-DADO EN EL PALACIO DEL PODER EJECUTIVO, en Victoria de Durango, Dgo., a los cuatro días del mes de Diciembre de mil novecientos noventa y seis.
+DADO EN EL PALACIO DEL PODER EJECUTIVO, EN VICTORIA DE DURANGO, DGO., A LOS CUATRO DÍAS DEL MES DE DICIEMBRE DE MIL NOVECIENTOS NOVENTA Y SEIS.
 
-EL GOBERNADOR CONSTITUCIONAL DEL ESTADO, LIC. MAXIMILIANO SILERIO ESPARZA.- EL SECRETARIO GENERAL DE GOBIERNO, LIC. ALFREDO BRACHO BARBOSA.- Rúbricas.
+El Gobernador Constitucional del Estado, Lic. Maximiliano Silerio Esparza.- El Secretario General de Gobierno, Lic. Alfredo Bracho Barbosa.- Rúbricas.
 
-N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS A LA PRESENTE LEY.
+DECRETO No. 208 DE LA LX LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL No. 50 DE FECHA 22 DE DICIEMBRE DE 1996.
 
-P.O. 13 DE JUNIO DE 2002.
+DECRETO No. 012, DE LA LXV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL No. 47 DE FECHA 9 DE DICIEMBRE DE 2010.
 
-**Transitorio PRIMERO.**
+ARTÍCULO ÚNICO.- Se reforma el artículo 15, fracción IV de la Ley de Tránsito para los Municipios del Estado de Durango.
 
-La presente Ley entrará en vigor al tercer día al de su publicación en el Periódico Oficial del Gobierno del Estado.
+**ARTÍCULOS TRANSITORIOS**
 
-**Transitorio SEGUNDO.**
+PRIMERO.La presente reforma entrará en vigor al día siguiente de su publicación, en el Periódico Oficial del Gobierno Constitucional del Estado de Durango.
 
-Se abroga la Ley de Transportes del Estado de Durango, cuya aprobación fue prevista en el decreto número 217 de fecha 10 de Diciembre de 1996, y que se publicó en el Periódico Oficial del Estado, signado con el número 50 de fecha 22 de Diciembre de 1996.
+SEGUNDO. Cuando dentro de la Ley de Tránsito para los Municipios del Estado de Durango, o en cualquier otro ordenamiento legal aplicable, se hable de Agentes de Tránsito, se entenderá que se refiere a Policía Vial.
 
-**Transitorio TERCERO.**
+TERCERO. Los ayuntamientos deberán adecuar sus reglamentos respectivos a los términos del presente decreto en un plazo máximo de 120 días, contados a partir del inicio de la vigencia del presente Decreto.
 
-El Reglamento relativo a esta Ley deberá ser expedido en un término que no excederá de 90 días contados a partir de la fecha de la vigencia del presente Decreto.
+CUARTO.-Se derogan todas las disposiciones que contravengan lo previsto en el presente decreto.
 
-**Transitorio CUARTO.**
+El Ciudadano Gobernador Constitucional del Estado, sancionará, promulgará y dispondrá se publique, circule y observe.
 
-Se derogan las disposiciones que se opongan a la presente ley en materia de autorización, expedición, renovación y reposición de licencias de chofer del servicio público, establecidas en la Ley de Tránsito para los Municipios del Estado de Durango.
+Dado en el Salón de Sesiones del Honorable Congreso del Estado en Victoria de Durango, Dgo., a los (23) veintitrés días del mes de noviembre de (2010) dos mil diez.
 
-P.O. 9 DE DICIEMBRE DE 2010.
+DIP. JOSÉ NIEVES GARCÍA CARO.-PRESIDENTE, DIP. ALEONSO PALACIO JAQUEZ.-SECRETARIO, DIP. FELIPE DE JESÚS GARZA GONZÁLEZ.-SECRETARIO. RÚBRICAS.
 
-**Transitorio PRIMERO.**
+DECRETO No. 082 DE LA LXV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL No. 22 DE FECHA 17 DE MARZO DE 2011.
 
-La presente reforma entrará en vigor al día siguiente de su publicación, en el Periódico Oficial del Gobierno Constitucional del Estado de Durango.
+ARTÍCULO PRIMERO.- Se adiciona el artículo 34 Bis y se reforma el artículo 35 de la Ley de Tránsito para los Municipios del Estado de Durango.
 
-**Transitorio SEGUNDO.**
+**ARTÍCULOS TRANSITORIOS**
 
-Cuando dentro de la Ley de Tránsito para los Municipios del Estado de Durango, o en cualquier otro ordenamiento legal aplicable, se hable de Agentes de Tránsito, se entenderá que se refiere a Policía Vial.
+PRIMERO.-El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno Constitucional del Estado de Durango.
 
-**Transitorio TERCERO.**
-
-Los ayuntamientos deberán adecuar sus reglamentos respectivos a los términos del presente decreto en un plazo máximo de 120 días, contados a partir del inicio de la vigencia del presente Decreto.
-
-**Transitorio CUARTO.**
-
-Se derogan todas las disposiciones que contravengan lo previsto en el presente decreto.
-
-P.O. 17 DE MARZO DE 2011.
-
-**Transitorio PRIMERO.**
-
-El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno Constitucional del Estado de Durango.
-
-**Transitorio SEGUNDO.**
-
-Dentro de los 30 días posteriores a la publicación del presente Decreto, el Ejecutivo del Estado, expedirá las disposiciones reglamentarias a que se refieren los artículos 128 quater, 128 quater1 y 128 quater2 del artículo segundo del presente decreto.
+SEGUNDO.- Dentro de los 30 días posteriores a la publicación del presente Decreto, el Ejecutivo del Estado, expedirá las disposiciones reglamentarias a que se refieren los artículos 128 quater, 128 quater1 y 128 quater2 del artículo segundo del presente decreto.
 
 El reglamento deberá contener entre otras disposiciones lo siguiente:
 
@@ -886,232 +802,260 @@ d) La obligación de establecer los supuestos en que deberán actualizarse el re
 
 e) En caso de que el Gobierno del Estado de Durango, considere necesario el cobro de algún aprovechamiento, en relación a la alta, actualización y/o operación del Registro Estatal de Vehículos, deberá establecerse dicho cobro en el Reglamento de esta Ley que, para el efecto emita la Secretaría de Seguridad Pública del Estado de Durango, con excepción de los vehículos a que se refiere el segundo párrafo del artículo 128 quater.
 
-**Transitorio TERCERO.**
+TERCERO. El Gobierno del Estado deberá difundir el contenido de las disposiciones reglamentarias y el presente decreto.
 
-El Gobierno del Estado deberá difundir el contenido de las disposiciones reglamentarias y el presente decreto.
+CUARTO.- Se derogan todas las disposiciones jurídicas que se opongan al presente decreto.
 
-**Transitorio CUARTO.**
+El Ciudadano Gobernador Constitucional del Estado, sancionará, promulgará y dispondrá se publique, circule y observe.
 
-Se derogan todas las disposiciones jurídicas que se opongan al presente decreto.
+Dado en el Salón de Sesiones del Honorable Congreso del Estado de Durango, a los (16) dieciséis días del mes de marzo de (2011) dos mil once.
 
-P.O. 12 DE MAYO DE 2011.
+DIP. ALEONSO PALACIO JAQUEZ.-PRESIDENTE, DIP. OTNIEL GARCÍA NAVARRO.-SECRETARIO, DIP. KARLA ALEJANDRA ZAMORA GARCÍA.-SECRETARIA. RÚBRICAS.
 
-**Transitorio PRIMERO.**
+DECRETO No. 096 DE LA LXV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL No. 38, DE FECHA 12 DE MAYO DE 2011.
 
-El presente Decreto entrará en vigor a partir del día siguiente al de su publicación en el Periódico Oficial del Gobierno Constitucional del Estado de Durango.
+ARTÍCULO ÚNICO.- Se reforma el artículo 44 de la Ley de Tránsito para los Municipios del Estado de Durango.
 
-**Transitorio SEGUNDO.**
+**TRANSITORIOS**
 
-Los ayuntamientos deberán realizar las adecuaciones necesarias a su marco reglamentario, en un plazo no mayor de treinta días hábiles contados a partir de la fecha en que inicie su vigencia el presente decreto.
+PRIMERO.- El presente Decreto entrará en vigor a partir del día siguiente al de su publicación en el Periódico Oficial del Gobierno Constitucional del Estado de Durango.
 
-P.O. 13 DE DICIEMBRE DE 2011.
+SEGUNDO.- Los ayuntamientos deberán realizar las adecuaciones necesarias a su marco reglamentario, en un plazo no mayor de treinta días hábiles contados a partir de la fecha en que inicie su vigencia el presente decreto.
 
-**Artículo PRIMERO.**
+El Ciudadano Gobernador Constitucional del Estado, sancionará, promulgará y dispondrá se publique, circule y observe.
 
-El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno Constitucional del Estado de Durango.
+Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (03) tres días del mes de mayo del año (2011) dos mil once.
 
-**Artículo SEGUNDO.**
+DIP. RODOLFO BENITO GUERRERO GARCÍA.- PRESIDENTE, DIP. JOSÉ ANTONIO OCHOA RODRÍGUEZ.-SECRETARIO, DIP. CARLOS AGUILERA ANDRADE.- SECRETARIO. RÚBRICAS.
 
-El Gobierno del Estado, a través de la Secretaría de Finanzas y de Administración, informará a los Ayuntamientos del contenido del presente decreto.
+DECRETO No. 240 DE LA LXV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL No. 17 DE FECHA 13 DE DICIEMBRE DE 2011.
 
-**Artículo TERCERO.**
+ARTÍCULO SEGUNDO.- Se reforma el artículo 50 de la Ley de Tránsito para los Municipios del Estado de Durango
 
-Se derogan los apartados relativos al cobro de derechos por la expedición de permisos para circular sin placas, contenidos en el Titulo Tercero de las Leyes de Ingresos para el Ejercicio Fiscal 2012 de los Municipios de Canatlán, Canelas, Coneto de Comonfort, Cuencamé, El Oro, General Simón Bolívar, Guanaceví, Hidalgo, Indé, Lerdo, Mapimí, El Mezquital, Nazas, Nombre de Dios, Nuevo Ideal, Ocampo, Otáez, Pánuco de Coronado, Peñón Blanco, Poanas, Pueblo Nuevo, Rodeo, San Bernardo, San Dimas, San Juan de Guadalupe, San Juan del Río, San Luis de Cordero, San Pedro del Gallo, Santa Clara, Santiago Papasquiaro, Súchil, Tamazula, Tepehuanes, Tlahualilo y Topia.
+**TRANSITORIOS**
+
+ARTÍCULO PRIMERO. El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno Constitucional del Estado de Durango.
+
+ARTÍCULO SEGUNDO. El Gobierno del Estado, a través de la Secretaría de Finanzas y de Administración, informará a los Ayuntamientos del contenido del presente decreto.
+
+ARTÍCULO TERCERO. Se derogan los apartados relativos al cobro de derechos por la expedición de permisos para circular sin placas, contenidos en el Titulo Tercero de las Leyes de Ingresos para el Ejercicio Fiscal 2012 de los Municipios de Canatlán, Canelas, Coneto de Comonfort, Cuencamé, El Oro, General Simón Bolívar, Guanaceví, Hidalgo, Indé, Lerdo, Mapimí, El Mezquital, Nazas, Nombre de Dios, Nuevo Ideal, Ocampo, Otáez, Pánuco de Coronado, Peñón Blanco, Poanas, Pueblo Nuevo, Rodeo, San Bernardo, San Dimas, San Juan de Guadalupe, San Juan del Río, San Luis de Cordero, San Pedro del Gallo, Santa Clara, Santiago Papasquiaro, Súchil, Tamazula, Tepehuanes, Tlahualilo y Topia.
 
 Los citados Municipios deberán realizar las adecuaciones numéricas que correspondan en sus Leyes de Ingresos en el Título señalado en el párrafo anterior.
 
-P.O. 30 DE MAYO DE 2013.
+El Ciudadano Gobernador Constitucional del Estado, sancionará, promulgará y dispondrá se publique, circule y observe.
 
-**Artículo PRIMERO.**
+Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (13) trece días del mes de diciembre del año (2011) dos mil once.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
+DIP. MIGUEL ÁNGEL OLVERA ESCALERA.- PRESIDENTE, DIP. SERGIO URIBE RODRÍGUEZ.- SECRETARIO, DIP. JOSE ANTONIO OCHOA RODRÍGUEZ.- SECRETARIO. RÚBRICAS.
 
-**Artículo SEGUNDO.**
+DECRETO No. 503 DE LA LXV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL No. 43, DE FECHA 30 DE MAYO DE 2013.
 
-Publíquese en el Periódico Oficial del Gobierno del Estado de Durango.
+ARTÍCULO ÚNICO: Se reforma el artículo 40, de la Ley de Tránsito para los Municipios del Estado de Durango.
 
-**Artículo TERCERO.**
+**TRANSITORIOS**
 
-La Secretaria de Salud a través del Centro Estatal de Trasplantes, contará con un plazo de 120 días a partir de la entrada en vigor del presente decreto, para distribuir el formato respectivo, el cual deberá enviar a los entes encargados de la expedición de licencias en los municipios del Estado.
+ARTÍCULO PRIMERO.- El presente Decretoentrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
-**Artículo CUARTO.**
+ARTICULO SEGUNDO.- Publíquese en el Periódico Oficial del Gobierno del Estado de Durango.
 
-Los entes encargados de la expedición de licencias o los Ayuntamientos, según corresponda, deberán enviar al Centro Estatal de Trasplantes, a más tardar 7 (siete) días, los formatos a que se refiere el artículo 40 de la presente Ley.
+ARTICULO TERCERO. La Secretaria de Salud a través del Centro Estatal de Trasplantes, contará con un plazo de 120 días a partir de la entrada en vigor del presente decreto, para distribuir el formato respectivo, el cual deberá enviar a los entes encargados de la expedición de licencias en los municipios del Estado.
 
-**Artículo QUINTO.**
+ARTICULO CUARTO. Los entes encargados de la expedición de licencias o los Ayuntamientos, según corresponda, deberán enviar al Centro Estatal de Trasplantes, a más tardar 7 (siete) días, los formatos a que se refiere el artículo 40 de la presente Ley.
 
-En caso de fallecimiento por cualquier tipo de accidente, la autoridad que tenga conocimiento del mismo deberá informar en el caso de que la licencia señale ser donador de órganos, al Centro Estatal de Trasplantes para los trámites correspondientes.
+ARTICULO QUINTO. En caso de fallecimiento por cualquier tipo de accidente, la autoridad que tenga conocimiento del mismo deberá informar en el caso de que la licencia señale ser donador de órganos, al Centro Estatal de Trasplantes para los trámites correspondientes.
 
-**Artículo SEXTO.**
+ARTICULO SEXTO. Se derogan todas las disposiciones que se opongan al presente decreto.
 
-Se derogan todas las disposiciones que se opongan al presente decreto.
+El Ciudadano Gobernador Constitucional del Estado, sancionará, promulgará y dispondrá se publique, circule y observe.
 
-P.O. 16 DE FEBRERO DE 2014.
+Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (21) veintiún días del mes de mayo del año (2013) dos mil trece.
 
-**Artículo PRIMERO.**
+DIP. KARLA ALEJANDRA ZAMORA GARCÍA.-PRESIDENTA, DIP. MA. DEL REFUGIO GALVÁN RODRÍGUEZ.-SECRETARIO, DIP. CECILIO CAMPOS JIMÉNEZ.-SECRETARIO. RÚBRICAS.
 
-El presente decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
+DECRETO No. 116 DE LA LXVI LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL No. 14 DE FECHA 16 DE FEBRERO DE 2014.
 
-**Artículo SEGUNDO.**
+ARTÍCULO ÚNICO.- Se adiciona un artículo 36 BIS a la Ley de Tránsito para los Municipios del Estado de Durango, para quedar como sigue:
 
-En un plazo no mayor a 120 días, los ayuntamientos deberán realizar las adecuaciones a su reglamentación, a fin de homologar sus disposiciones con el presente decreto.
+**TRANSITORIOS**
 
-**Artículo TERCERO.**
+ARTÍCULO PRIMERO.- El presente decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
-Se derogan todas las disposiciones que se opongan al presente decreto.
+ARTÍCULO SEGUNDO.- En un plazo no mayor a 120 días, los ayuntamientos deberán realizar las adecuaciones a su reglamentación, a fin de homologar sus disposiciones con el presente decreto.
 
-P.O. 20 DE DICIEMBRE DE 2015.
+ARTÍCULO TERCERO.- Se derogan todas las disposiciones que se opongan al presente decreto.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NO. 498 QUE CONTIENE REFORMAS Y ADICIONES A LA LEY DE TRANSITO PARA LOS MUNICIPIOS DEL ESTADO DE DURANGO”.]*
+El Ciudadano Gobernador Constitucional del Estado, sancionará, promulgará y dispondrá se publique, circule y observe.
 
-**Transitorio PRIMERO.**
+Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (28) veintiocho días del mes de Enero del año 2014 (dos mil catorce).
 
-El presente decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
+DIP. AGUSTÍN BERNARDO BONILLA SAUCEDO, PRESIDENTE; DIP. ISRAEL SOTO PEÑA, SECRETARIO; DIP. JOSÉ ÁNGEL BELTRÁN FELIX, SECRETARIO. RÚBRICAS.
 
-**Transitorio SEGUNDO.**
+DECRETO No. 498 DE LA LXVI LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL No. 102 BIS DE FECHA 20 DE DICIEMBRE DE 2015.
 
-Se derogan todas las disposiciones que se opongan al presente decreto.
+ARTÍCULO ÚNICO.- Se reforman los artículos 3, 4, 8, 18, 20, 21, 36 BIS, 41, 45 y 52, todos de la Ley de Tránsito para los Municipios del Estado de Durango, para quedar como sigue:
 
-P.O. 25 DE DICIEMBRE DE 2016.
+**TRANSITORIOS**
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NO. 49.- POR EL QUE SE REFORMA EL ARTICULO 50 DE LA LEY DE TRANSITO PARA LOS MUNICIPIOS DEL ESTADO DE DURANGO”.]*
+PRIMERO.- El presente decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
-**Artículo PRIMERO.**
+SEGUNDO.- Se derogan todas las disposiciones que se opongan al presente decreto.
 
-El presente decreto entrará en vigor el día 1 de enero de 2017.
+El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se publique, circule y observe.
 
-**Artículo SEGUNDO.**
+Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (03) tres días del mes de Diciembre del año (2015) dos mil quince.
 
-Solo aquellos municipios del Estado de Durango, que celebren convenio con el Gobierno Estatal, podrán cobrar el Derecho de Control Vehicular, específicamente el contenido en el inciso a) de la fracción III, apartado A del artículo 60 de la Ley de Hacienda del Estado de Durango; cuando así suceda, deberán adecuar sus leyes de ingresos en el apartado correspondiente.
+DIP. RAÚL VARGAS MARTÍNEZ, PRESIDENTE; DIP. FELIPE FRANCISCO AGUILAR OVIEDO, SECRETARIO; DIP. AGUSTÍN BERNARDO BONILLA SAUCEDO, SECRETARIO. RUBRICAS.
 
-**Artículo TERCERO.**
+DECRETO No. 049 DE LA LXVII LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL No. 103 DE FECHA 25 DE DICIEMBRE DE 2016.
 
-Se derogan todas las disposiciones que se opongan al contenido del presente decreto.
+ARTÍCULO PRIMERO. Se reforma el artículo 50 de la Ley de Tránsito para los Municipios del Estado de Durango, para quedar como sigue:
 
-P.O. 29 DE DICIEMBRE DE 2019.
+**TRANSITORIOS**
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NO. 241.- QUE CONTIENE ADICIONES A LA LEY DE TRÁNSITO PARA LOS MUNICIPIOS DEL ESTADO DE DURANGO".]*
+ARTÍCULO PRIMERO.- El presente decreto entrará en vigor el día 1 de enero de 2017.
 
-**Transitorio PRIMERO.**
+ARTÍCULO SEGUNDO.- Solo aquellos municipios del Estado de Durango, que celebren convenio con el Gobierno Estatal, podrán cobrar el Derecho de Control Vehicular, específicamente el contenido en el inciso a) de la fracción III, apartado A del artículo 60 de la Ley de Hacienda del Estado de Durango; cuando así suceda, deberán adecuar sus leyes de ingresos en el apartado correspondiente.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
+ARTÍCULO TERCERO.- Se derogan todas las disposiciones que se opongan al contenido del presente decreto.
 
-**Transitorio SEGUNDO.**
+El ciudadano Gobernador del Estado de Durango, sancionará, promulgará y dispondrá se publique circule y observe.
 
-Los ayuntamientos del Estado deberán expedir, dentro de los 90 días posteriores a la publicación del presente decreto las disposiciones reglamentarias a fin de dar cumplimiento al mismo.
+Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (13) trece días del mes de diciembre de (2016) dos mil dieciséis.
 
-P.O. 29 DE DICIEMBRE DE 2019.
+DIP. JORGE ALEJANDRO SALUM DEL PALACIO, PRESIDENTE; DIP. MARISOL PEÑA RODRÍGUEZ, SECRETARIA; DIP. SILVIA PATRICIA JIMÉNEZ DELGADO, SECRETARIA.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NO. 242.- QUE CONTIENE REFORMAS A LA LEY DE TRÁNSITO PARA LOS MUNICIPIOS DEL ESTADO DE DURANGO”.]*
+DECRETO 241, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 104 BIS DE FECHA 29 DE DICIEMBRE DE 2019.
 
-**Transitorio PRIMERO.**
+ARTÍCULO ÚNICO.- Se adicionan los artículos 18 bis y 18 ter a la Ley de Tránsito para los Municipios del Estado de Durango.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
+**ARTÍCULOS TRANSITORIOS**
 
-**Transitorio SEGUNDO.**
+PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
-En un plazo que no exceda de 45 días posteriores a la entrada en vigor del presente Decreto, los Ayuntamientos deberán expedir la reglamentación necesaria para dar cumplimiento a este decreto.
+SEGUNDO.- Los ayuntamientos del Estado deberán expedir, dentro de 90 días posteriores a la publicación del presente decreto las disposiciones reglamentarias a fin de dar cumplimiento al mismo.
 
-**Transitorio TERCERO.**
+El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se publique, circule y observe.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (11) once días del mes de diciembre del año (2019) dos mil diecinueve.
 
-(F. DE E., P.O. 3 DE ENERO DE 2021)
+DIP. Gabriela Hernández lópez, PRESIDENTA; DIP. ELIA DEL CARMEN TOVAR VALERO, SECRETARIA; DIP. MA. ELENA GONZÁLEZ RIVERA, SECRETARIA. RÚBRICAS.
 
-P.O. 31 DE DICIEMBRE DE 2020.
+DECRETO 242, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 104 BIS DE FECHA 29 DE DICIEMBRE DE 2019.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NO. 475.- QUE CONTIENE REFORMA LA DENOMINACIÓN DEL CAPÍTULO SÉPTIMO, SE REFORMA EL ARTÍCULO 34, SE REFORMA EL ARTÍCULO 35 Y SE ADICIONA UN TERCER PÁRRAFO AL ARTÍCULO 37 DE LA LEY DE TRÁNSITO PARA LOS MUNICIPIOS DEL ESTADO DE DURANGO”.]*
+ARTÍCULO ÚNICO: Se adiciona un párrafo cuarto al artículo 34 bis de la Ley de Tránsito para los Municipios del Estado de Durango.
 
-*REFORMADO, P.O. 20 DE DICIEMBRE DE 2022*
+**ARTÍCULOS TRANSITORIOS**
 
-**Transitorio PRIMERO.**
+PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
-El presente decreto entrará en vigor el 1 de enero del año 2024, previa publicación del presente en el Periódico Oficial del Gobierno del Estado de Durango.
+SEGUNDO. En un plazo que no exceda de 45 días posteriores a la entrada en vigor del presente Decreto, los Ayuntamientos deberán expedir la reglamentación necesaria para dar cumplimiento a este decreto.
 
-**Transitorio SEGUNDO.**
+TERCERO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-El Poder Ejecutivo del Estado deberá expedir, dentro de 90 días posteriores a la publicación del presente decreto, las disposiciones administrativas a fin de dar cumplimiento al mismo.
+El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se publique, circule y observe.
 
-**Transitorio TERCERO.**
+Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (11) once días del mes de diciembre del año (2019) dos mil diecinueve.
 
-Los ayuntamientos del Estado deberán expedir, dentro de 90 días posteriores a la publicación del presente decreto, las disposiciones reglamentarias a fin de dar cumplimiento al mismo.
+DIP. Gabriela Hernández lópez, PRESIDENTA; DIP. ELIA DEL CARMEN TOVAR VALERO, SECRETARIA; DIP. MA. ELENA GONZÁLEZ RIVERA, SECRETARIA. RÚBRICAS.
 
-P.O. 26 DE DICIEMBRE DE 2021.
+DECRETO 475, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 105 BIS DE FECHA 24 DE DICIEMBRE DE 2020.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO No. 070.- QUE CONTIENE REFORMA AL ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO 475, PUBLICADO EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE DURANGO, DE FECHA 24 DE DICIEMBRE DE 2020”.]*
+ARTÍCULO ÚNICO. - Se reforma la denominación del Capítulo Séptimo, se reforma el artículo 34, se reforma el artículo 35 y se adiciona un tercer párrafo al artículo 37 de la Ley de Tránsito para los Municipios del Estado de Durango.
 
-**Artículo PRIMERO.**
+**ARTÍCULOS TRANSITORIOS**
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
+PRIMERO. - El presente decreto entrará en vigor el 1 de enero del año 2022, previa publicación del presente en el Periódico Oficial del Gobierno del Estado de Durango.
 
-**Artículo SEGUNDO.**
+SEGUNDO. - El Poder Ejecutivo del Estado deberá expedir, dentro de 90 días posteriores a la publicación del presente decreto, las disposiciones administrativas a fin de dar cumplimiento al mismo.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+TERCERO. - Los ayuntamientos del Estado deberán expedir, dentro de 90 días posteriores a la publicación del presente decreto, las disposiciones reglamentarias a fin de dar cumplimiento al mismo.
 
-P.O. 2 DE JUNIO DE 2022.
+El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se publique, circule y observe.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NO. 133.- POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE TRÁNSITO PARA LOS MUNICIPIOS DEL ESTADO DE DURANGO”.]*
+Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (15) quince días del mes de diciembre del año (2020).
 
-**Transitorio PRIMERO.**
+DIP. RIGOBERTO QUIÑONEZ SAMANIEGO, PRESIDENTE; DIP. CLAUDIA JULIETA DOMÍNGUEZ ESPINOZA, SECRETARIA; DIP. RAMÓN ROMAN VÁZQUEZ, SECRETARIO. RÚBRICAS.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
+DECRETO 133, LXIX LEGISLATURA, PERIODICO OFICIAL No. 44 DE FECHA 02 DE JUNIO DE 2022.
 
-**Transitorio SEGUNDO.**
+ÚNICO: Se reforma el primer párrafo y se adiciona un inciso e) a la fracción V, ambas, del artículo 21 de la Ley de Tránsito para los Municipios del Estado de Durango.
 
-Se derogan todas las disposiciones legales y administrativas que contravengan al presente decreto.
+**ARTÍCULOS TRANSITORIOS**
 
-P.O. 20 DE DICIEMBRE DE 2022.
+PRIMERO. - El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO 291.- QUE CONTIENE REFORMA AL ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO 475, PUBLICADO EN EL PERIÓDICO OFICIAL NUMERO 103 BIS, DE FECHA 26 DE DICIEMBRE DE 2021 EN MATERIA DE SEGUROS DE DAÑOS CONTRA TERCEROS".]*
+SEGUNDO. - Se derogan todas las disposiciones legales y administrativas que contravengan al presente decreto.
 
-**Artículo PRIMERO.**
+El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se publique, circule y observe.
 
-El presente decreto entrará en vigor el 1 de enero del año 2024, previa publicación del presente en el Periódico Oficial del Gobierno del Estado de Durango.
+Dado en el Salón de Sesiones del Congreso del Estado, en Victoria de Durango, Dgo., a los (18) dieciocho días del mes de mayo del año (2022) dos mil veintidós.
 
-**Artículo SEGUNDO.**
+DIP. ALEJANDRO MOJICA NARVAEZ PRESIDENTE. DIP. SUGHEY ADRIANA TORRES RODRÍGUEZ SECRETARIA. DIP. ALEJANDRA DEL VALLE RAMÍREZ SECRETARIA.
 
-Queda sin efecto el Decreto número 70 y publicado en el Periódico Oficial No. 103 BIS, de fecha 26 de diciembre de 2021.
+DECRETO 291, LXIX LEGISLATURA, PERIODICO OFICIAL No. 23 EXT. DE FECHA 20 DE DICIEMBRE DE 2022.
 
-**Artículo TERCERO.**
+ARTÍCULO ÚNICO. - Se reforma el Artículo Primero Transitorio del Decreto 475, de la Ley de Tránsito para los Municipios del Estado de Durango, publicado en el Periódico Oficial No. 103 bis del Gobierno del Estado de Durango.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+**ARTÍCULOS TRANSITORIOS**
 
-P.O. 19 DE MAYO DE 2024.
+ARTÍCULO PRIMERO. El presente decreto entrará en vigor el 1 de enero del año 2024, previa publicación del presente en el Periódico Oficial del Gobierno del Estado de Durango.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NO. 568 QUE CONTIENE REFORMA AL ARTÍCULO 48 DE LA LEY DE TRÁNSITO PARA LOS MUNICIPIOS DEL ESTADO DE DURANGO”.]*
+ARTÍCULO SEGUNDO. - Queda sin efecto el Decreto número 70 y publicado en el Periódico Oficial No. 103 BIS, de fecha 26 de diciembre de 2021.
 
-**Transitorio PRIMERO.**
+ARTICULO TERCERO. - Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
+El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se publique, circule y observe.
 
-**Transitorio SEGUNDO.**
+Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (06) siete días del mes de diciembre del año (2022) dos mil veintidós.
 
-Se derogan todas aquellas disposiciones legales y reglamentarias que se opongan a las contenidas en el presente decreto.
+DIP. BERNABE AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
 
-P.O. 6 DE JULIO DE 2025.
+DECRETO 568, LXIX LEGISLATURA, PERIODICO OFICIAL No. 40 DE FECHA 19 DE MAYO DE 2024.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO 178 POR EL QUE SE REFORMA EL ARTÍCULO 40 DE LA LEY DE TRANSITO PARA LOS MUNICIPIOS DEL ESTADO DE DURANGO”.]*
+ÚNICO: Se reforman las fracciones III y IV y se adiciona una fracción V del artículo 48 de la Ley de Tránsito para los Municipios del Estado de Durango.
 
-**Transitorio PRIMERO.**
+**ARTÍCULOS TRANSITORIOS**
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
+PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
-**Transitorio SEGUNDO.**
+SEGUNDO. Se derogan todas aquellas disposiciones legales y reglamentarias que se opongan a las contenidas en el presente decreto.
 
-Se derogan todas las disposiciones legales y administrativas que contravengan al presente decreto.
+El Ciudadano Gobernador del Estado sancionará, promulgará y dispondrá se publique, circule y observe.
 
-P.O. 23 DE OCTUBRE DE 2025.
+Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (30) treinta días del mes de abril del año (2024) dos mil veinticuatro.
 
-*[N. DE E. ARTICULOS TRANSITORIOS DEL “DECRETO 197 QUE CONTIENE REFORMAS Y ADICIONES A LA LEY DE TRÁNSITO PARA LOS MUNICIPIOS DEL ESTADO DE DURANGO”.]*
+DIP. ricardo fidel pacheco rodríguez PRESIDENTE. DIP. marisol carrillo quiroga SECRETARIA. dip. francisco londres botello castro SECRETARIO.
 
-**Transitorio PRIMERO.**
+DECRETO 178, LXX LEGISLATURA, PERIODICO OFICIAL No. 54 DE FECHA 06 DE JULIO DE 2025.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
+ÚNICO: Se reforma el primer párrafo del artículo 40 de la Ley de Tránsito para los Municipios del Estado de Durango.
 
-**Transitorio SEGUNDO.**
+**ARTÍCULOS TRANSITORIOS**
 
-Los Ayuntamientos del Estado, deberán adecuar sus reglamentos de tránsito, en un plazo no mayor a 180 días a partir de la entrada en vigor del presente decreto.
+PRIMERO. - El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
-**Transitorio TERCERO.**
+SEGUNDO. - Se derogan todas las disposiciones legales y administrativas que contravengan al presente decreto.
 
-Se derogan todas las disposiciones legales y administrativas que contravengan al presente decreto.
+El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se publique, circule y observe.
+
+Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (27) veintisiete días del mes de mayo del año (2025) dos mil veinticinco.
+
+DIP. SUGHEY ADRIANA TORRES RODRÍGUEZ PRESIDENTA. DIP. DELIA LETICIA ENRÍQUEZ ARRIAGA SECRETARIA. DIP. VERÓNICA GONZÁLEZ OLGUÍN SECRETARIA.
+
+DECRETO 197, LXX LEGISLATURA, PERIODICO OFICIAL No. 85 DE FECHA 23 DE OCTUBRE DE 2025.
+
+ARTÍCULO ÚNICO: Se adiciona un artículo 18 Quater y se reforman el primer párrafo de la fracción III del artículo 41 y el primer párrafo del artículo 44, se deroga el último párrafo del artículo 34 BIS, todos de la Ley de Tránsito para los Municipios del Estado de Durango.
+
+**ARTICULOS TRANSITORIOS**
+
+PRIMERO. - El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
+
+SEGUNDO. - Los Ayuntamientos del Estado, deberán adecuar sus reglamentos de tránsito, en un plazo no mayor a 180 días a partir de la entrada en vigor del presente decreto.
+
+TERCERO. - Se derogan todas las disposiciones legales y administrativas que contravengan al presente decreto.
+
+El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se publique, circule y observe.
+
+Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los 07 (siete) días del mes de octubre del año 2025 (dos mil veinticinco).
+
+DIP. GABRIELA VÁZQUEZ CHACÓN PRESIDENTA. DIP. ANA MARÍA DURÓN PÉREZ SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO SECRETARIO.

@@ -7,11 +7,11 @@ jurisdiction: Chiapas
 published: '2025-06-18'
 last_reform: '2026-06-17'
 articles: 190
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=180494&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
+source: https://www.congresochiapas.gob.mx/new/Info-Parlamentaria/LEY_0084.pdf?v=MTM=
+publisher: H. Congreso del Estado de Chiapas
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Ley de Transparencia y Acceso a la Información Pública del Estado de Chiapas
@@ -28,7 +28,7 @@ La presente Ley es reglamentaria del artículo 5, fracción XV, de la Constituci
 
 La presente Ley tiene por objeto:
 
-*REFORMADA, P.O. 17 DE JUNIO DE 2026*
+*REFORMA PUBLICADA MEDIANTE P.O. NUM. 113 DE FECHA 17 DE JUNIO DEL 2026*
 
 I. Establecer los principios, bases generales y procedimientos para garantizar el derecho de acceso a la información pública en posesión de cualquier autoridad, dependencia, entidad, ente, institución, agencia, comisión, corporación, comité, órgano, organismo o equivalente de los poderes Ejecutivo, Legislativo, Judicial, así como de los Ayuntamientos, Concejos Municipales y organismos públicos descentralizados de los Municipios; Organismos u Órganos Constitucionales Autónomos; fideicomisos y fondos públicos, así como cualquier persona física o moral que reciba y ejerza recursos públicos o que realice o ejerza actos de autoridad en el Estado y sus Municipios;
 
@@ -60,7 +60,7 @@ II. Áreas u órganos administrativos: A las instancias que disponen o pueden di
 
 III. Autoridad Garante Local: Al Órgano Desconcentrado, jerárquicamente subordinado a la Secretaría Anticorrupción y Buen Gobierno, denominado Transparencia para el Pueblo de Chiapas, el cual conocerá de los asuntos en materia de transparencia y acceso a la información pública de los Sujetos Obligados del Poder Ejecutivo y de los Municipios, conforme a lo que establece la presente Ley;
 
-*REFORMADA, P.O. 17 DE JUNIO DE 2026*
+*REFORMA PUBLICADA MEDIANTE P.O. NUM. 113 DE FECHA 17 DE JUNIO DEL 2026*
 
 IV. Autoridades Garantes: Al Órgano Desconcentrado, jerárquicamente subordinado a la Secretaría Anticorrupción y Buen Gobierno y a los órganos encargados de la contraloría interna, homólogos o equivalentes de los poderes Legislativo y Judicial, así como de los Organismos u Órganos Constitucionales Autónomos;
 
@@ -116,7 +116,7 @@ XIX. Sistema Nacional: Al Sistema Nacional de Acceso a la Información Pública;
 
 XX. Subsistema Estatal: Al Subsistema de Transparencia del Estado de Chiapas;
 
-*REFORMADA, P.O. 17 DE JUNIO DE 2026*
+*REFORMA PUBLICADA MEDIANTE P.O. NUM. 113 DE FECHA 17 DE JUNIO DEL 2026*
 
 XXI. Sujetos Obligados: A cualquier autoridad, dependencia, entidad, ente, institución, agencia, comisión, corporación, comité, órgano, organismo o equivalente de los poderes Ejecutivo, Legislativo, Judicial, así como de los Ayuntamientos, Concejos Municipales y organismos públicos descentralizados de los Municipios; Organismos u Órganos Constitucionales Autónomos; fideicomisos y fondos públicos, así como cualquier persona física o moral que reciba y ejerza recursos públicos o que realice o ejerza actos de autoridad en el Estado y sus Municipios;
 
@@ -140,7 +140,7 @@ Ninguna persona podrá ser objeto de inquisición judicial o administrativa deri
 
 ###### Artículo 6.
 
-*REFORMADO, P.O. 17 DE JUNIO DE 2026*
+*REFORMA PUBLICADA MEDIANTE P.O. NUM. 113 DE FECHA 17 DE JUNIO DEL 2026*
 
 El Estado garantizará el efectivo acceso de toda persona a la información en posesión de cualquier autoridad, dependencia, entidad, ente, institución, agencia, comisión, corporación, comité, órgano, organismo o equivalente de los poderes Ejecutivo, Legislativo y Judicial; Organismos u Órganos Constitucionales Autónomos; fideicomisos y fondos públicos, así como cualquier persona física o moral que reciba y ejerza recursos públicos o que realice o ejerza actos de autoridad en el Estado y sus Municipios.
 
@@ -258,13 +258,17 @@ IV. Los Ayuntamientos, Concejos Municipales y organismos públicos descentraliza
 
 V. Los organismos u órganos autónomos del Estado;
 
-VI. (DEROGADA, P.O. 17 DE JUNIO DE 2026)
+(SE DEROGA MEDIANTE P.O. NUM. 113 DE FECHA 17 DE JUNIO DEL 2026)
+
+VI. Se deroga;
 
 VII. Las empresas de participación estatal y municipal;
 
 VIII. Los fideicomisos y fondos públicos;
 
-IX. (DEROGADA, P.O. 17 DE JUNIO DE 2026)
+( SE DEROGA MEDIANTE P.O. NUM. 113 DE FECHA 17 DE JUNIO DEL 2026)
+
+IX. Se deroga; y
 
 X. Cualquier persona física o moral que reciba y ejerza recursos públicos o que realice o ejerza actos de autoridad en los ámbitos estatal y municipal.
 
@@ -348,7 +352,7 @@ VI. Las demás que le confiera el Sistema Nacional.
 
 ###### Artículo 26.
 
-*REFORMADO, P.O. 17 DE JUNIO DE 2026*
+*REFORMA PUBLICADA MEDIANTE P.O. NUM. 113 DE FECHA 17 DE JUNIO DEL 2026*
 
 El Comité del Subsistema Estatal estará integrado por las personas titulares de los órganos internos de control o sus equivalentes de las siguientes autoridades:
 
@@ -406,7 +410,7 @@ Corresponde a la persona titular de la Presidencia del Comité Estatal, la facul
 
 ###### Artículo 34.
 
-*REFORMADO, P.O. 17 DE JUNIO DE 2026*
+*REFORMA PUBLICADA MEDIANTE P.O. NUM. 113 DE FECHA 17 DE JUNIO DEL 2026*
 
 Las Autoridades Garantes serán responsables de garantizar la transparencia y el ejercicio del derecho de acceso a la información en el ámbito de su competencia, conforme a los principios y bases establecidos en el apartado A del artículo 6o. de la Constitución Política de los Estados Unidos Mexicanos, así como de conformidad con lo previsto en la Ley General, en esta Ley y en las demás disposiciones jurídicas aplicables.
 
@@ -468,9 +472,9 @@ Para el ejercicio y desempeño de las atribuciones, facultades, competencias o f
 
 #### Capítulo IV · Transparencia para el Pueblo de Chiapas
 
-###### Artículo 37.
+*FE DE ERRATAS PUBLICADA EN EL PERIÓDICO OFICIAL NÚMERO 046, DE FECHA 25 DE JUNIO DE 2025*
 
-(F. DE E., P.O. 25 DE JUNIO DE 2025)
+###### Artículo 37.
 
 Transparencia para el Pueblo de Chiapas, es un Órgano Desconcentrado, jerárquicamente subordinado a la Secretaría de Anticorrupción y Buen Gobierno, con plena autonomía administrativa, técnica, de gestión y de ejecución, con facultades de decisión y promoción para el cumplimiento de las obligaciones de transparencia y el ejercicio de los derechos de acceso a la información pública y de protección de datos personales, mismo que atenderá los asuntos que su Decreto de Creación, Reglamento Interior y la normatividad aplicable le confieren.
 
@@ -714,7 +718,7 @@ La información publicada por los Sujetos Obligados, en términos del presente T
 
 ###### Artículo 64.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE JUNIO DE 2026*
+*REFORMA PUBLICADA MEDIANTE P.O. NUM. 113 DE FECHA 17 DE JUNIO DEL 2026*
 
 Los Sujetos Obligados y las personas particulares serán responsables de los datos personales que se encuentren en su posesión, de conformidad con las disposiciones jurídicas establecidas en la Ley de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Chiapas, y en la Ley Federal de Protección de Datos Personales en Posesión de los Particulares, respectivamente.
 
@@ -786,7 +790,7 @@ o) Vínculo a las reglas de operación o documento equivalente;
 
 p) Informes periódicos sobre la ejecución y los resultados de las evaluaciones realizadas, y
 
-q) Padrón de personas beneficiarías, mismo que deberá contener los siguientes datos: nombre de la persona física o denominación o razón social de las personas morales beneficiarlas (sic), así como el monto, recurso, beneficio o apoyo otorgado para cada una de ellas, unidad territorial, en su caso, edad y sexo.
+q) Padrón de personas beneficiarías, mismo que deberá contener los siguientes datos: nombre de la persona física o denominación o razón social de las personas morales beneficiarlas, así como el monto, recurso, beneficio o apoyo otorgado para cada una de ellas, unidad territorial, en su caso, edad y sexo.
 
 XV. Las condiciones generales de trabajo, contratos o convenios que regulen las relaciones laborales del personal de base o de confianza, así como los recursos públicos económicos, en especie o donativos, que sean entregados a los sindicatos y que estos ejerzan como recursos públicos;
 
@@ -1208,13 +1212,17 @@ IV. En su caso, las sentencias, ejecutorias o suspensiones judiciales que exista
 
 V. El número de recursos de revisión y denuncias presentadas en contra de cada uno de los Sujetos Obligados.
 
+(SE DEROGA MEDIANTE P.O. NUM. 113 DE FECHA 17 DE JUNIO DEL 2026)
+
 ###### Artículo 74.
 
-(DEROGADO, P.O. 17 DE JUNIO DE 2026)
+Se deroga.
+
+(SE DEROGA MEDIANTE P.O. NUM. 113 DE FECHA 17 DE JUNIO DEL 2026)
 
 ###### Artículo 75.
 
-(DEROGADO, P.O. 17 DE JUNIO DE 2026)
+Se deroga.
 
 ###### Artículo 76.
 
@@ -1274,9 +1282,11 @@ Las autoridades administrativas y jurisdiccionales en materia laboral deberán e
 
 Por lo que se refiere a los documentos que obran en el expediente de registro de las asociaciones, únicamente estará clasificada como información confidencial la información relativa a los domicilios de las personas trabajadoras señaladas en los padrones de socias y socios.
 
+(SE DEROGA MEDIANTE P.O. NUM. 113 DE FECHA 17 DE JUNIO DEL 2026)
+
 ###### Artículo 78.
 
-(DEROGADO, P.O. 17 DE JUNIO DE 2026)
+Se deroga.
 
 ###### Artículo 79.
 
@@ -1478,9 +1488,7 @@ Las personas titulares de las áreas u órganos administrativos de los Sujetos O
 
 Los Sujetos Obligados deberán aplicar, de manera restrictiva y limitada, las excepciones al derecho de acceso a la información previstas en el presente Título y deberán acreditar su procedencia, sin ampliar las excepciones o supuestos de reserva o confidencialidad previstos en las leyes, de conformidad con lo establecido en la Ley General y en esta Ley.
 
-Los Sujetos Obligados no podrán emitir acuerdos de carácter general ni particular que clasifiquen documentos o expedientes como reservados, ni clasificar documentos antes de que se generen o de dar respuesta a una solicitud de acceso a la información.
-
-La clasificación podrá establecerse de manera parcial o total de acuerdo al contenido de la información de los documentos o expedientes y deberá estar acorde con la actualización de los supuestos definidos en el presente Título como información clasificada.
+Los Sujetos Obligados no podrán emitir acuerdos de carácter general ni particular que clasifiquen documentos o expedientes como reservados, ni clasificar documentos antes de que se generen o de dar respuesta a una solicitud de acceso a la información. La clasificación podrá establecerse de manera parcial o total de acuerdo al contenido de la información de los documentos o expedientes y deberá estar acorde con la actualización de los supuestos definidos en el presente Título como información clasificada.
 
 La clasificación de información reservada se realizará conforme a un análisis caso por caso, mediante la aplicación de una prueba de daño.
 
@@ -1566,9 +1574,13 @@ Como información reservada podrá clasificarse aquella cuya publicación, apert
 
 I. Comprometa la seguridad pública, o la paz social;
 
-II. (DEROGADA, P.O. 17 DE JUNIO DE 2026)
+(SE DEROGA MEDIANTE P.O. NUM. 113 DE FECHA 17 DE JUNIO DEL 2026)
 
-III. (DEROGADA, P.O. 17 DE JUNIO DE 2026)
+II. Se deroga;
+
+(SE DEROGA MEDIANTE P.O. NUM. 113 DE FECHA 17 DE JUNIO DEL 2026)
+
+III. Se deroga;
 
 IV. Pueda poner en riesgo la vida, seguridad o salud de una persona física;
 
@@ -1590,9 +1602,13 @@ XII. El daño que pueda producirse con la publicación, apertura, difusión o di
 
 XIII. Cuando se trate de información sobre estudios y proyectos cuya divulgación pueda causar daños al interés del Estado o suponga un riesgo para su realización, siempre que esté directamente relacionada con procesos o procedimientos administrativos o judiciales que no hayan quedado firmes;
 
-XIV. (DEROGADA, P.O. 17 DE JUNIO DE 2026)
+(SE DEROGA MEDIANTE P.O. NUM. 113 DE FECHA 17 DE JUNIO DEL 2026)
 
-XV. (DEROGADA, P.O. 17 DE JUNIO DE 2026)
+XIV. Se deroga;
+
+(SE DEROGA P.O. NUM. 113 DE FECHA 17 DE JUNIO DEL 2026)
+
+XV. Se deroga;
 
 XVI. Las que por disposición expresa de una ley tengan tal carácter, siempre que sean acordes con las bases, principios y disposiciones establecidos en la Ley General y en la presente Ley y no las contravengan, así como las previstas en tratados internacionales, en las que el estado mexicano sea parte.
 
@@ -1718,9 +1734,7 @@ En todo caso se facilitará su copia simple o certificada, así como su reproduc
 
 Cuando los detalles proporcionados en la solicitud de acceso a información resulten insuficientes, incompletos o sean erróneos o inexactos, para localizar la información solicitada, la Unidad de Transparencia podrá prevenir o requerir a la persona solicitante, por una sola vez y dentro de un plazo que no podrá exceder de cinco días hábiles, contados a partir de la presentación de la solicitud, para que, en un término de hasta diez días hábiles, corrija los datos proporcionados o aporte más elementos o información adicional que permita clarificar su solicitud, a fin de que el Sujeto Obligado la pueda atender de forma adecuada.
 
-Este requerimiento o prevención interrumpirá el plazo de respuesta establecido en el artículo 134 de la presente Ley, por lo que comenzará a computarse nuevamente al día siguiente del desahogo por parte de la persona solicitante. En este caso, el Sujeto Obligado atenderá la solicitud en los términos en que fue desahogado el requerimiento.
-
-La solicitud se tendrá por no presentada cuando las personas solicitantes no atiendan el requerimiento. En el caso de requerimientos parciales no desahogados, se tendrá por presentada la solicitud por lo que respecta a los contenidos de información que no formaron parte del requerimiento.
+Este requerimiento o prevención interrumpirá el plazo de respuesta establecido en el artículo 134 de la presente Ley, por lo que comenzará a computarse nuevamente al día siguiente del desahogo por parte de la persona solicitante. En este caso, el Sujeto Obligado atenderá la solicitud en los términos en que fue desahogado el requerimiento. La solicitud se tendrá por no presentada cuando las personas solicitantes no atiendan el requerimiento. En el caso de requerimientos parciales no desahogados, se tendrá por presentada la solicitud por lo que respecta a los contenidos de información que no formaron parte del requerimiento.
 
 ###### Artículo 131.
 
@@ -2062,11 +2076,11 @@ Una vez que hayan causado ejecutoria las resoluciones dictadas con motivo de los
 
 ### Título Noveno · De las Medidas de Apremio y Sanciones
 
-#### Capítulo I · De las Medidas de Apremio
+#### Capítulo I
 
 ###### Artículo 166.
 
-*REFORMADO, P.O. 17 DE JUNIO DE 2026*
+*REFORMA PUBLICADA MEDIANTE P.O. NUM. 113 DE FECHA 17 DE JUNIO DEL 2026*
 
 Las Autoridades Garantes, en sus respectivos ámbitos de competencia, podrán imponer a la persona servidora pública encargada de cumplir con la resolución, o a la persona física o moral responsable, según corresponda, las siguientes medidas de apremio para asegurar el cumplimiento de sus determinaciones:
 
@@ -2088,9 +2102,7 @@ El incumplimiento de los Sujetos Obligados será difundido en la Plataforma Naci
 
 ###### Artículo 168.
 
-En caso de reincidencia, las Autoridades Garantes podrán imponer una multa equivalente hasta el doble de la que se hubiera determinado por las mismas.
-
-Se considerará reincidente al que habiendo incurrido en una infracción que haya sido sancionada, cometa otra del mismo tipo o naturaleza.
+En caso de reincidencia, las Autoridades Garantes podrán imponer una multa equivalente hasta el doble de la que se hubiera determinado por las mismas. Se considerará reincidente al que habiendo incurrido en una infracción que haya sido sancionada, cometa otra del mismo tipo o naturaleza.
 
 En caso de que el incumplimiento de las determinaciones de las Autoridades Garantes implique la presunta comisión de un delito o una de las conductas señaladas en el artículo 174 de esta Ley, la Autoridad Garante respectiva deberá denunciar los hechos ante la autoridad competente.
 
@@ -2188,7 +2200,7 @@ Para tales efectos, las Autoridades Garantes podrán denunciar ante las autorida
 
 ###### Artículo 179.
 
-*REFORMADO, P.O. 17 DE JUNIO DE 2026*
+*REFORMA PUBLICADA MEDIANTE P.O. NUM. 113 DE FECHA 17 DE JUNIO DEL 2026*
 
 En el caso de probables infracciones relacionadas con fideicomisos o fondos públicos o personas físicas o morales que reciban y ejerzan recursos públicos o que realicen o ejerzan actos de autoridad, las Autoridades Garantes deberán dar vista al órgano encargado de la contraloría interna, homólogo o equivalente del Sujeto Obligado relacionado con estos, cuando sean personas servidoras públicas, con el fin de que dicho órgano instrumente los procedimientos administrativos a que haya lugar.
 
@@ -2282,87 +2294,53 @@ IV. La demás normatividad que resulte aplicable.
 
 ## TRANSITORIOS
 
-**Artículo Primero.**
+Artículo Primero.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial.
-
-**Artículo Segundo.**
-
-A la entrada en vigor del presente Decreto se abrogan: la Ley de Transparencia y Acceso a la Información Pública del Estado de Chiapas, publicada en el Periódico Oficial Número 095, Tomo III, de fecha 01 de abril de 2020 y sus correspondientes modificaciones; así como la Ley de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Chiapas, publicada en el Periódico Oficial Número 315, Segunda Sección, Tomo III, de fecha 30 de agosto de 2017 y sus correspondientes modificaciones.
+Artículo Segundo.- A la entrada en vigor del presente Decreto se abrogan: la Ley de Transparencia y Acceso a la Información Pública del Estado de Chiapas, publicada en el Periódico Oficial Número 095, Tomo III, de fecha 01 de abril de 2020 y sus correspondientes modificaciones; así como la Ley de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Chiapas, publicada en el Periódico Oficial Número 315, Segunda Sección, Tomo III, de fecha 30 de agosto de 2017 y sus correspondientes modificaciones.
 
 Asimismo, se derogan todas las disposiciones de igual o menor jerarquía que se opongan o contravengan lo dispuesto en el presente Decreto.
 
-**Artículo Tercero.**
+Artículo Tercero.- Las personas que ostentan cargos de Comisionado o Comisionada del Instituto de Transparencia, Acceso a la Información y Protección de Datos Personales del Estado de Chiapas concluirán sus funciones a la entrada en vigor del presente Decreto.
 
-Las personas que ostentan cargos de Comisionado o Comisionada del Instituto de Transparencia, Acceso a la Información y Protección de Datos Personales del Estado de Chiapas concluirán sus funciones a la entrada en vigor del presente Decreto.
+Artículo Cuarto.- Las menciones, atribuciones o funciones contenidas en otras leyes, reglamentos y, en general, en cualquier disposición normativa, respecto al Instituto de Transparencia, Acceso a la Información y Protección de Datos Personales del Estado de Chiapas se entenderán hechas o conferidas a las Autoridades Garantes, según corresponda.
 
-**Artículo Cuarto.**
+Artículo Quinto.- La persona Titular del Poder Ejecutivo, en un término no mayor de 30 días naturales siguientes a la entrada en vigor del presente Decreto, deberá expedir el Decreto de creación del Órgano desconcentrado denominado Transparencia para el Pueblo de Chiapas.
 
-Las menciones, atribuciones o funciones contenidas en otras leyes, reglamentos y, en general, en cualquier disposición normativa, respecto al Instituto de Transparencia, Acceso a la Información y Protección de Datos Personales del Estado de Chiapas se entenderán hechas o conferidas a las Autoridades Garantes, según corresponda.
+Artículo Sexto.- Los recursos humanos, materiales y financieros que a la entrada en vigor del presente Decreto tenga asignados o le correspondan al Instituto de Transparencia, Acceso a la Información y Protección de Datos Personales del Estado de Chiapas que por este Decreto se extingue, serán transferidos a la Secretaría Anticorrupción y Buen Gobierno, en términos de la normatividad aplicable.
 
-**Artículo Quinto.**
-
-La persona Titular del Poder Ejecutivo, en un término no mayor de 30 días naturales siguientes a la entrada en vigor del presente Decreto, deberá expedir el Decreto de creación del Órgano desconcentrado denominado Transparencia para el Pueblo de Chiapas.
-
-**Artículo Sexto.**
-
-Los recursos humanos, materiales y financieros que a la entrada en vigor del presente Decreto tenga asignados o le correspondan al Instituto de Transparencia, Acceso a la Información y Protección de Datos Personales del Estado de Chiapas que por este Decreto se extingue, serán transferidos a la Secretaría Anticorrupción y Buen Gobierno, en términos de la normatividad aplicable.
-
-**Artículo Séptimo.**
-
-Las personas servidoras públicas del Instituto de Transparencia, Acceso a la Información y Protección de Datos Personales del Estado de Chiapas que dejen de prestar sus servicios en dicho Instituto y que estén obligadas a presentar declaración patrimonial y de intereses, de conformidad con las disposiciones jurídicas aplicables, lo realizarán en los sistemas de la Secretaría Anticorrupción y Buen Gobierno habilitados para tales efectos o en los medios que esta determine y conforme a la normativa aplicable a la Administración Pública Estatal.
+Artículo Séptimo.- Las personas servidoras públicas del Instituto de Transparencia, Acceso a la Información y Protección de Datos Personales del Estado de Chiapas que dejen de prestar sus servicios en dicho Instituto y que estén obligadas a presentar declaración patrimonial y de intereses, de conformidad con las disposiciones jurídicas aplicables, lo realizarán en los sistemas de la Secretaría Anticorrupción y Buen Gobierno habilitados para tales efectos o en los medios que esta determine y conforme a la normativa aplicable a la Administración Pública Estatal.
 
 Lo anterior también es aplicable a las personas que se hayan desempeñado como servidoras públicas en el referido Instituto y que a la fecha de entrada en vigor del presente Decreto aún tengan pendiente cumplir con dicha obligación.
 
 Las personas que dentro de los diez días hábiles previos a la entrada en vigor del presente Decreto se hayan desempeñado como personas servidoras públicas del Instituto de Transparencia, Acceso a la Información y Protección de Datos Personales del Estado de Chiapas, incluyendo a las y los Comisionados, deben realizar el proceso de entrega-recepción institucional e individual, según corresponda, a la persona servidora pública que la Secretaría Anticorrupción y Buen Gobierno del Estado designe, conforme a la normativa aplicable a la Administración Pública Estatal en los sistemas de la referida Dependencia habilitados para tales efectos o en los medios que esta determine, en el entendido que la entrega que se realice no implica liberación alguna de responsabilidades que pudieran llegarse a determinar por la autoridad competente con posterioridad.
 
-**Artículo Octavo.**
+Artículo Octavo.- Los registros y padrones correspondientes al Estado de Chiapas que integran la Plataforma Nacional de Transparencia con los que cuenta el Instituto de Transparencia, Acceso a la Información y Protección de Datos Personales del Estado de Chiapas, así como los sistemas informáticos utilizados por dicho Instituto, incluso los que ya no se utilicen pero contengan registros históricos, incluida su documentación y titularidad, serán transferidos a la Secretaría Anticorrupción y Buen Gobierno, dentro de los siete días naturales siguientes a la entrada en vigor del presente Decreto.
 
-Los registros y padrones correspondientes al Estado de Chiapas que integran la Plataforma Nacional de Transparencia con los que cuenta el Instituto de Transparencia, Acceso a la Información y Protección de Datos Personales del Estado de Chiapas, así como los sistemas informáticos utilizados por dicho Instituto, incluso los que ya no se utilicen pero contengan registros históricos, incluida su documentación y titularidad, serán transferidos a la Secretaría Anticorrupción y Buen Gobierno, dentro de los siete días naturales siguientes a la entrada en vigor del presente Decreto.
-
-**Artículo Noveno.**
-
-Los procedimientos iniciados con anterioridad a la entrada en vigor de este Decreto ante el Instituto de Transparencia, Acceso a la Información y Protección de Datos Personales del Estado de Chiapas, en materia de transparencia, acceso a la información pública y protección de datos personales o cualquier otra distinta, se sustanciarán ante las Autoridades Garantes que resulten competentes, conforme a las disposiciones aplicables vigentes al momento de su inicio.
+Artículo Noveno.- Los procedimientos iniciados con anterioridad a la entrada en vigor de este Decreto ante el Instituto de Transparencia, Acceso a la Información y Protección de Datos Personales del Estado de Chiapas, en materia de transparencia, acceso a la información pública y protección de datos personales o cualquier otra distinta, se sustanciarán ante las Autoridades Garantes que resulten competentes, conforme a las disposiciones aplicables vigentes al momento de su inicio.
 
 La defensa legal ante autoridades administrativas, jurisdiccionales y judiciales de los actos administrativos y jurídicos emitidos por el Instituto de Transparencia, Acceso a la Información y Protección de Datos Personales del Estado de Chiapas, en materia de transparencia, acceso a la información pública y protección de datos personales o cualquier otra distinta a la mencionada en el transitorio anterior, así como el seguimiento de los que se encuentren en trámite, incluso los procedimientos penales y laborales, se llevarán a cabo por la Secretaría Anticorrupción y Buen Gobierno.
 
 El Órgano Desconcentrado, jerárquicamente subordinado a la Secretaría Anticorrupción y Buen Gobierno, denominado Transparencia para el Pueblo de Chiapas, deberá remitir a las Autoridades Garantes competentes para su atención, los asuntos referidos en los párrafos anteriores que les correspondan, conforme al ámbito de sus respectivas atribuciones.
 
-**Artículo Décimo.**
+Artículo Décimo.- Las personas titulares de la Secretaría Anticorrupción y Buen Gobierno y del Órgano Desconcentrado jerárquicamente subordinado a la misma, al momento que se encuentre en funciones, deberán someter a consideración de la persona Titular del Poder Ejecutivo, las adecuaciones correspondientes a los reglamentos y demás disposiciones aplicables, en el ámbito de su respectiva competencia, dentro de los ciento veinte días naturales posteriores a la entrada en vigor del presente Decreto, con la finalidad de armonizarlos a las disposiciones del mismo.
 
-Las personas titulares de la Secretaría Anticorrupción y Buen Gobierno y del Órgano Desconcentrado jerárquicamente subordinado a la misma, al momento que se encuentre en funciones, deberán someter a consideración de la persona Titular del Poder Ejecutivo, las adecuaciones correspondientes a los reglamentos y demás disposiciones aplicables, en el ámbito de su respectiva competencia, dentro de los ciento veinte días naturales posteriores a la entrada en vigor del presente Decreto, con la finalidad de armonizarlos a las disposiciones del mismo.
-
-**Artículo Décimo Primero.**
-
-Los expedientes y archivos que a la entrada en vigor del presente Decreto estén a cargo del Instituto de Transparencia, Acceso a la Información y Protección de Datos Personales del Estado de Chiapas para el ejercicio de sus atribuciones, facultades o funciones sustantivas, de conformidad con la Ley de Archivos del Estado de Chiapas y demás disposiciones jurídicas aplicables, serán transferidos a la Secretaría Anticorrupción y Buen Gobierno, dentro de los diez días naturales siguientes a la entrada en vigor del presente Decreto.
+Artículo Décimo Primero.- Los expedientes y archivos que a la entrada en vigor del presente Decreto estén a cargo del Instituto de Transparencia, Acceso a la Información y Protección de Datos Personales del Estado de Chiapas para el ejercicio de sus atribuciones, facultades o funciones sustantivas, de conformidad con la Ley de Archivos del Estado de Chiapas y demás disposiciones jurídicas aplicables, serán transferidos a la Secretaría Anticorrupción y Buen Gobierno, dentro de los diez días naturales siguientes a la entrada en vigor del presente Decreto.
 
 Transparencia para el Pueblo de Chiapas, al momento que se encuentre en funciones, deberá transferir los expedientes y archivos, que se mencionan en el párrafo anterior, a la autoridad competente que corresponda, dentro de los treinta días naturales siguientes contados a partir de que se reciban los mismos.
 
-**Artículo Décimo Segundo.**
+Artículo Décimo Segundo.- A la entrada en vigor del presente Decreto, los asuntos y procedimientos, así como los expedientes y archivos que a la entrada en vigor del presente Decreto se encontraban asignados o en trámite ante el órgano de control interno del Instituto de Transparencia, Acceso a la Información y Protección de Datos Personales del Estado de Chiapas que se extingue, serán transferidos a la Secretaría Anticorrupción y Buen Gobierno, dentro de los diez días naturales siguientes y serán tramitados y resueltos por dicho Órgano Desconcentrado, conforme a las disposiciones jurídicas vigentes al momento de su inicio.
 
-A la entrada en vigor del presente Decreto, los asuntos y procedimientos, así como los expedientes y archivos que a la entrada en vigor del presente Decreto se encontraban asignados o en trámite ante el órgano de control interno del Instituto de Transparencia, Acceso a la Información y Protección de Datos Personales del Estado de Chiapas que se extingue, serán transferidos a la Secretaría Anticorrupción y Buen Gobierno, dentro de los diez días naturales siguientes y serán tramitados y resueltos por dicho Órgano Desconcentrado, conforme a las disposiciones jurídicas vigentes al momento de su inicio.
-
-**Artículo Décimo Tercero.**
-
-Para efectos de lo dispuesto en los transitorios sexto, séptimo, octavo, noveno y décimo primero del presente Decreto el Pleno del Instituto de Transparencia, Acceso a la Información y Protección de Datos Personales del Estado de Chiapas deberá integrar, en la fecha de publicación de este instrumento, un Comité de Transferencia conformado por las personas que se desempeñaban como Comisionados o Comisionadas y cinco personas servidoras públicas titulares de las direcciones del extinto Instituto, que tengan conocimiento o a su cargo los asuntos que se mencionan en los propios transitorios.
+Artículo Décimo Tercero.- Para efectos de lo dispuesto en los transitorios sexto, séptimo, octavo, noveno y décimo primero del presente Decreto el Pleno del Instituto de Transparencia, Acceso a la Información y Protección de Datos Personales del Estado de Chiapas deberá integrar, en la fecha de publicación de este instrumento, un Comité de Transferencia conformado por las personas que se desempeñaban como Comisionados o Comisionadas y cinco personas servidoras públicas titulares de las direcciones del extinto Instituto, que tengan conocimiento o a su cargo los asuntos que se mencionan en los propios transitorios.
 
 El Comité de Transferencia estará vigente por un periodo de diez días naturales, en el que sus integrantes participarán con el Órgano Desconcentrado, jerárquicamente subordinado a la Secretaría Anticorrupción y Buen Gobierno al momento que se encuentre en funciones, para recibir los asuntos que se señalan en los transitorios antes citados y realizar las demás acciones que se consideren necesarias para dichos efectos.
 
-**Artículo Décimo Cuarto.**
+Artículo Décimo Cuarto.- El Comité del Subsistema de Transparencia del Estado de Chiapas deberá instalarse a más tardar en noventa días naturales, a partir de la entrada en vigor del presente Decreto, previa convocatoria que al efecto emita la Secretaría Anticorrupción y Buen Gobierno a través de su Órgano Desconcentrado, jerárquicamente subordinado a la misma, al momento que se encuentre en funciones.
 
-El Comité del Subsistema de Transparencia del Estado de Chiapas deberá instalarse a más tardar en noventa días naturales, a partir de la entrada en vigor del presente Decreto, previa convocatoria que al efecto emita la Secretaría Anticorrupción y Buen Gobierno a través de su Órgano Desconcentrado, jerárquicamente subordinado a la misma, al momento que se encuentre en funciones.
+Artículo Décimo Quinto.- La persona titular de la Secretaría Técnica del Comité del Subsistema de Transparencia del Estado de Chiapas, propondrá las reglas de operación y funcionamiento de dicho órgano colegiado, a efecto de ser sometidas a la aprobación correspondiente.
 
-**Artículo Décimo Quinto.**
+Artículo Décimo Sexto.- El órgano de control interno, homólogo o equivalente de cada uno de los órganos de los Poderes Legislativo y Judicial, de los Organismos u Órganos Autónomos y de los Ayuntamientos, Concejos Municipales y Organismos Públicos Descentralizados de los Municipios, así como el Instituto de Elecciones y Participación Ciudadana, los Juzgados Especializados en Materia Burocrática y el Centro de Conciliación Laboral del Estado de Chiapas, en un plazo máximo de treinta días naturales contados a partir de la entrada en vigor del presente Decreto deberán realizar las adecuaciones necesarias a su normativa interna para dar cumplimiento a lo dispuesto en este instrumento.
 
-La persona titular de la Secretaría Técnica del Comité del Subsistema de Transparencia del Estado de Chiapas, propondrá las reglas de operación y funcionamiento de dicho órgano colegiado, a efecto de ser sometidas a la aprobación correspondiente.
-
-**Artículo Décimo Sexto.**
-
-El órgano de control interno, homólogo o equivalente de cada uno de los órganos de los Poderes Legislativo y Judicial, de los Organismos u Órganos Autónomos y de los Ayuntamientos, Concejos Municipales y Organismos Públicos Descentralizados de los Municipios, así como el Instituto de Elecciones y Participación Ciudadana, los Juzgados Especializados en Materia Burocrática y el Centro de Conciliación Laboral del Estado de Chiapas, en un plazo máximo de treinta días naturales contados a partir de la entrada en vigor del presente Decreto deberán realizar las adecuaciones necesarias a su normativa interna para dar cumplimiento a lo dispuesto en este instrumento.
-
-**Artículo Décimo Séptimo.**
-
-Para efectos de lo previsto en el presente Decreto, se suspenden por un plazo de noventa días naturales, contados a partir de su entrada en vigor, todos y cada uno de los trámites, procedimientos y medios de impugnación, establecidos en el presente Decreto y demás normativa aplicable, con excepción de la recepción y atención de las solicitudes de información pública y de ejercicio de Derechos ARCO que se tramitan a través de la Plataforma Nacional de Transparencia, así como el reporte de las obligaciones de transparencia, por parte de las Autoridades Garantes y Sujetos Obligados.
+Artículo Décimo Séptimo.- Para efectos de lo previsto en el presente Decreto, se suspenden por un plazo de noventa días naturales, contados a partir de su entrada en vigor, todos y cada uno de los trámites, procedimientos y medios de impugnación, establecidos en el presente Decreto y demás normativa aplicable, con excepción de la recepción y atención de las solicitudes de información pública y de ejercicio de Derechos ARCO que se tramitan a través de la Plataforma Nacional de Transparencia, así como el reporte de las obligaciones de transparencia, por parte de las Autoridades Garantes y Sujetos Obligados.
 
 El Ejecutivo del Estado dispondrá se publique, circule y se le dé el debido cumplimiento al presente Decreto.
 
@@ -2370,20 +2348,20 @@ Dado en el Salón de Sesiones “Sergio Armando Valls Hernández” del Honorabl
 
 De conformidad con la fracción I del artículo 59 de la Constitución Política Local y para su observancia, promulgo el presente Decreto en la Residencia del Poder Ejecutivo del Estado, en la Ciudad de Tuxtla Gutiérrez, Chiapas; a los dieciocho días del mes de junio del año dos mil veinticinco.- Óscar Eduardo Ramírez Aguilar, Gobernador del Estado de Chiapas.- Patricia del Carmen Conde Ruiz, Secretaria General de Gobierno y Mediación.- Rúbricas.
 
-*[N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.]*
+*REFORMA PUBLICADA MEDIANTE P.O. NUM. 113 DE FECHA 17 DE JUNIO DEL 2026*
 
-P.O. 17 DE JUNIO DE 2026.
+**Transitorios**
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NO. 258 POR EL QUE SE REFORMAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA DEL ESTADO DE CHIAPAS Y SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE PROTECCIÓN DE DATOS PERSONALES EN POSESIÓN DE SUJETOS OBLIGADOS DEL ESTADO DE CHIAPAS”.]*
+Artículo Primero.- El presente Decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial.
 
-**Artículo Primero.**
+Artículo Segundo.- Se derogan todas las disposiciones de igual o menor jerarquía que se opongan o contravengan a lo dispuesto en el presente Decreto.
 
-El presente Decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial.
+Artículo Tercero.- A la entada en vigor del presente Decreto, el Instituto de Elecciones y Participación Ciudadana, los Juzgados Especializados en Materia Burocrática y el Centro de Conciliación Laboral del Estado de Chiapas, en el caso de haber recibido expedientes físicos, digitales, electrónicos o en cualquier otra clase de expresión documental, referentes a asuntos relacionados con partidos políticos, agrupaciones políticas, personas morales constituidas en asociación civil creadas por las ciudadanas y los ciudadanos que pretendan postular su candidatura independiente, así como sindicatos, deberán, en un plazo no mayor a treinta días hábiles, remitir los mismos a las autoridades garantes federales que resulten competentes.
 
-**Artículo Segundo.**
+El Ejecutivo del Estado dispondrá se publique, circule y se dé el debido cumplimiento al presente Decreto.
 
-Se derogan todas las disposiciones de igual o menor jerarquía que se opongan o contravengan a lo dispuesto en el presente Decreto.
+Dado en el Salón de Sesiones “Sergio Armando Valls Hernández” del Honorable Congreso del Estado Libre y Soberano de Chiapas, en la Ciudad de Tuxtla Gutiérrez, Chiapas, a los 16 días del mes de junio del año dos mil veintiséis. D. P.
 
-**Artículo Tercero.**
+C. Alejandra Gómez Mendoza.- D. S.C. Juan Marcos Trinidad Palomares.- Rúbricas.-
 
-A la entada en vigor del presente Decreto, el Instituto de Elecciones y Participación Ciudadana, los Juzgados Especializados en Materia Burocrática y el Centro de Conciliación Laboral del Estado de Chiapas, en el caso de haber recibido expedientes físicos, digitales, electrónicos o en cualquier otra clase de expresión documental, referentes a asuntos relacionados con partidos políticos, agrupaciones políticas, personas morales constituidas en asociación civil creadas por las ciudadanas y los ciudadanos que pretendan postular su candidatura independiente, así como sindicatos, deberán, en un plazo no mayor a treinta días hábiles, remitir los mismos a las autoridades garantes federales que resulten competentes.
+De conformidad con la fracción I del artículo 59 de la Constitución Política Local y para su observancia, promulgo el presente Decreto en la Residencia del Poder Ejecutivo del Estado, en la Ciudad de Tuxtla Gutiérrez, Chiapas; a los diecisiete días del mes de junio del año dos mil veintiséis.- Óscar Eduardo Ramírez Aguilar, Gobernador del Estado de Chiapas.- Dulce María Rodríguez Ovando, Secretaria General de Gobierno y Mediación.- Rúbricas.

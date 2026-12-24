@@ -7,11 +7,11 @@ jurisdiction: Sinaloa
 published: '2013-02-06'
 last_reform: '2026-09-04'
 articles: 1214
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=92146&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
+source: https://gaceta.congresosinaloa.gob.mx:3001/pdfs/leyes/Leyword_4.doc
+publisher: H. Congreso del Estado de Sinaloa
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Código Familiar del Estado de Sinaloa
@@ -74,7 +74,7 @@ En caso de conflicto de intereses, deben privilegiarse los derechos siguientes:
 
 I. Acceso a la salud física y psicoemocional, alimentación y educación que fomente su desarrollo personal;
 
-II. Un ambiente de respeto, aceptación y afecto, libre de cualquier tipo de violencia familiar:
+II. Un ambiente de respeto, aceptación y afecto, libre de cualquier tipo de violencia familiar;
 
 III. El desarrollo de la personalidad, con una adecuada autoestima, libre de sobreprotección y excesos punitivos;
 
@@ -88,13 +88,13 @@ VII. Su Desarrollo pleno;
 
 VIII. Protección contra influencias peligrosas, los malos tratos y la explotación;
 
-IX. Plena participación en la vida familiar, cultual (sic) y social; y,
+IX. Plena participación en la vida familiar, cultural y social; y,
 
 X. Los demás derechos que a favor de los niños reconozcan la constitución Política de los Estados Unidos Mexicanos, los Tratados Internacionales aplicables y otras.
 
-## Libro PRIMERO · DE LAS PERSONAS FÍSICAS Y FAMILIA
+## LIBRO PRIMERO · DE LAS PERSONAS FÍSICAS Y FAMILIA
 
-### Título PRIMERO · DE LAS PERSONAS NATURALES
+### TÍTULO PRIMERO · DE LAS PERSONAS NATURALES
 
 #### Capítulo I · Disposiciones Generales
 
@@ -104,9 +104,9 @@ Para los efectos de este Código, se considera persona, a todo individuo que naz
 
 ###### Artículo 10.
 
-*REFORMADO, P.O. 11 DE MARZO DE 2022*
-
 La capacidad jurídica de las personas naturales es igual para todas las personas. Ésta se adquiere por el nacimiento y se extingue por la muerte.
+
+(Ref. Según Decreto 79, publicado en el P.O. No. 031, del 11 de marzo de 2022)
 
 ###### Artículo 11.
 
@@ -162,7 +162,9 @@ Siempre prevalecerá el interés por la subsistencia de la vida humana, sobre op
 
 Para el caso de una operación quirúrgica o de un tratamiento médico que sean indispensables para garantizar la salud o vida de los menores de edad, podrá el juez competente autorizarlo, aún contraviniendo la voluntad de los padres o tutores, siempre que prevalezca el interés superior del infante enfermo, y estuviere médicamente acreditado.
 
-#### Capítulo II · Derecho de la Persona a la Vida Privada, al Honor y a la Propia Imagen
+#### Capítulo II · Derecho de la Persona a la Vida Privada,
+
+al Honor y a la Propia Imagen
 
 ###### Artículo 18.
 
@@ -184,7 +186,7 @@ Pueden los herederos y familiares de una persona muerta, solicitar la resarcici�
 
 ###### Artículo 22.
 
-El honor es la valoración que las personas hacen de la personalidad ético-social de un sujeto y comprende las representaciones quela (sic) persona tiene de sí misma, que se identifica con la buena reputación y la fama. Es el bien jurídico constituido por las proyecciones psíquicas del sentimiento de estimación que la persona tiene de sí misma, atendiendo a lo que la colectividad en que actúa considera como sentimiento estimable.
+El honor es la valoración que las personas hacen de la personalidad ético-social de un sujeto y comprende las representaciones que la persona tiene de sí misma, que se identifica con la buena reputación y la fama. Es el bien jurídico constituido por las proyecciones psíquicas del sentimiento de estimación que la persona tiene de sí misma, atendiendo a lo que la colectividad en que actúa considera como sentimiento estimable.
 
 ###### Artículo 23.
 
@@ -204,9 +206,7 @@ VI. Su estado familiar;
 
 VII. El secreto epistolar, telefónico, profesional, de comunicación teleimpresa y el secreto testamentario;
 
-*ADICIONADA, P.O. 11 DE AGOSTO DE 2023*
-
-VII Bis. Los datos contenidos en sus dispositivos electrónicos personales, cualesquiera que se encuentren almacenados electrónicamente, salvo que se trate de niñas, niños, adolescentes o incapaces, en cuyo caso, quienes los tengan bajo la patria potestad, cuidado o custodia, podrán acceder a esos datos de manera responsable y solo para la protección de sus derechos esenciales.
+VII Bis. Los datos contenidos en sus dispositivos electrónicos personales, cualesquiera que se encuentren almacenados electrónicamente, salvo que se trate de niñas, niños, adolescentes o incapaces, en cuyo caso, quienes los tengan bajo la patria potestad, cuidado o custodia, podrán acceder a esos datos de manera responsable y solo para la protección de sus derechos esenciales. (Adic. Según Decreto No. 565, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 097, de fecha 11 de agosto de 2023).
 
 VIII. Su vida privada y familiar, y
 
@@ -278,9 +278,7 @@ La reparación del daño comprende la publicación o divulgación de la sentenci
 
 En los casos en que no se pudiere resarcir el daño, se fijará indemnización tomando en cuenta la mayor o menor divulgación que el acto ilícito hubiere tenido, las condiciones personales de la víctima y las demás circunstancias.
 
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2016*
-
-En ningún caso el monto por indemnización deberá exceder de trescientos cincuenta veces el valor diario de la Unidad de Medida y Actualización, lo anterior no incluye los gastos y costas que deberá sufragar y que podrán ser restituidos conforme lo que dispone en estos casos, el Código de Procedimientos Familiares del Estado de Sinaloa.
+En ningún caso el monto por indemnización deberá exceder de trescientos cincuenta veces el valor diario de la Unidad de Medida y Actualización, lo anterior no incluye los gastos y costas que deberá sufragar y que podrán ser restituidos conforme lo que dispone en estos casos, el Código de Procedimientos Familiares del Estado de Sinaloa. (Ref. Por Decreto No. 58, publicado en el P.O. No. 158 del 28 de diciembre de 2016).
 
 ###### Artículo 33.
 
@@ -292,29 +290,23 @@ Las acciones para exigir la reparación del daño, contenidas en el presente Cap
 
 ###### Artículo 34.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE AGOSTO DE 2023*
-
-El nombre es un atributo legal que individualiza a una persona en sus relaciones jurídicas. Se forma con el nombre propio que le impone libremente quien la presenta para su registro, seguido de los apellidos, los cuales serán el primero del padre, y como segundo, el primero de la madre; no obstante, los progenitores por mutuo acuerdo, tendrán la facultad de establecer el orden de los apellidos de sus hijos de manera libre e informada, sin que esta determinación pueda ser restringida por razones de género.
+El nombre es un atributo legal que individualiza a una persona en sus relaciones jurídicas. Se forma con el nombre propio que le impone libremente quien la presenta para su registro, seguido de los apellidos, los cuales serán el primero del padre, y como segundo, el primero de la madre; no obstante, los progenitores por mutuo acuerdo, tendrán la facultad de establecer el orden de los apellidos de sus hijos de manera libre e informada, sin que esta determinación pueda ser restringida por razones de género. (Ref. Según Decreto No. 565, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 097, de fecha 11 de agosto de 2023).
 
 No se admitirán cambios, agregaciones o rectificaciones del nombre, sino en las circunstancias y con las formalidades señaladas en este Código.
 
 El oficial del registro civil, exhortará a quien presente al menor de edad para que el nombre propio con el que se pretende registrar no sea peyorativo, discriminatorio, infamante, denigrante, carente de significado, o que constituya un signo, símbolo o siglas, o bien que exponga al registrado a ser objeto de burla.
 
-*ADICIONADO, P.O. 11 DE AGOSTO DE 2023*
+En el caso de que se trate de uno o varios nombres propios en lengua indígena, deberán preservarse en todo momento, tanto los nombres como los apellidos ancestrales y tradicionales. Para ello, el oficial del registro civil, deberá llevar el procedimiento en estricto
 
-En el caso de que se trate de uno o varios nombres propios en lengua indígena, deberán preservarse en todo momento, tanto los nombres como los apellidos ancestrales y tradicionales. Para ello, el oficial del registro civil, deberá llevar el procedimiento en estricto apego a las formas de comunicación pertenecientes a los pueblos indígenas para efecto de no vulnerar sus derechos.
+apego a las formas de comunicación pertenecientes a los pueblos indígenas para efecto de no vulnerar sus derechos. (Adic. Según Decreto No. 565, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 097, de fecha 11 de agosto de 2023).
 
 ###### Artículo 35.
 
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2016*
-
-Si al registrar a un niño no se sabe quiénes son sus padres, el nombre propio y los apellidos serán puestos por la Procuraduría de Protección de Niñas, Niños y Adolescentes, ante el oficial del registro civil que corresponda.
+Si al registrar a un niño no se sabe quiénes son sus padres, el nombre propio y los apellidos serán puestos por la Procuraduría de Protección de Niñas, Niños y Adolescentes, ante el oficial del registro civil que corresponda. (Ref. Según Decreto No. 59 del 22 de diciembre de 2016, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 158 del 28 de diciembre de 2016).
 
 ###### Artículo 36.
 
-*REFORMADO, P.O. 16 DE MARZO DE 2022*
-
-Las personas físicas podrán cambiar de nombre para modificar su identidad de género mediante resolución del Juez de lo familiar o mediante resolución administrativa que conceda la solicitud de reconocimiento de identidad de género, previa anotación correspondiente en su acta de nacimiento primigenia.
+Las personas físicas podrán cambiar de nombre para modificar su identidad de género mediante resolución del Juez de lo familiar o mediante resolución administrativa que conceda la solicitud de reconocimiento de identidad de género, previa anotación correspondiente en su acta de nacimiento primigenia. (Ref. Según Decreto No. 80 del 09 de marzo de 2022, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 033 del 16 de marzo de 2022).
 
 ###### Artículo 37.
 
@@ -326,19 +318,19 @@ El derecho a controvertir judicialmente el uso indebido por otra persona de un n
 
 #### Capítulo V · Del Domicilio de las Personas Físicas
 
+(Ref. Según Decreto No. 944 de 30 de julio de 2013, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 099 de 16 de agosto de 2013).
+
 ###### Artículo 39.
 
 Para los efectos de este Código, se considera domicilio de una persona física, el lugar donde reside con el propósito de establecerse en él; a falta de éste, el lugar en que tiene el principal asiento de sus negocios, en ausencia de ambos, el lugar donde simplemente resida y, en su defecto el sitio donde se halle.
 
-### Título SEGUNDO · DEL MATRIMONIO
+### TÍTULO SEGUNDO · DEL MATRIMONIO
 
 #### Capítulo I · Disposiciones Generales
 
 ###### Artículo 40.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2021*
-
-El matrimonio es una institución por medio de la cual se establece la unión voluntaria y jurídica de dos personas, con igualdad de derechos, deberes y obligaciones, en la que ambos se procuran respeto y ayuda mutua.
+El matrimonio es una institución por medio de la cual se establece la unión voluntaria y jurídica de dos personas, con igualdad de derechos, deberes y obligaciones, en la que ambos se procuran respeto y ayuda mutua. (Ref. Según Decreto No. 646 de fecha 15 de junio de 2021, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 078, Edición Extraordinaria de fecha 29 de junio de 2021).
 
 Cualquier condición contraria a estos fines, establecida por los cónyuges, se tendrá por no puesta.
 
@@ -352,25 +344,23 @@ El matrimonio es un acto solemne que debe celebrarse ante el oficial del registr
 
 ###### Artículo 43.
 
-*REFORMADO, P.O. 19 DE AGOSTO DE 2016*
-
-La edad mínima para contraer matrimonio es la de dieciocho años, de conformidad con lo dispuesto por el artículo 40 de la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado.
+La edad mínima para contraer matrimonio es la de dieciocho años, de conformidad con lo dispuesto por el artículo 40 de la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado. (Ref. Según Decreto No. 613 de 26 de julio de 2016, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 101 de 19 de agosto de 2016).
 
 ###### Artículo 44.
 
-(DEROGADO, P.O. 19 DE AGOSTO DE 2016)
+Derogado. (Según Decreto No. 613 de 26 de julio de 2016, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 101 de 19 de agosto de 2016).
 
 ###### Artículo 45.
 
-(DEROGADO, P.O. 19 DE AGOSTO DE 2016)
+Derogado. (Según Decreto No. 613 de 26 de julio de 2016, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 101 de 19 de agosto de 2016).
 
 ###### Artículo 46.
 
-(DEROGADO, P.O. 19 DE AGOSTO DE 2016)
+Derogado. (Según Decreto No. 613 de 26 de julio de 2016, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 101 de 19 de agosto de 2016).
 
 ###### Artículo 47.
 
-(DEROGADO, P.O. 19 DE AGOSTO DE 2016)
+Derogado. (Según Decreto No. 613 de 26 de julio de 2016, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 101 de 19 de agosto de 2016).
 
 #### Capítulo II · De los Requisitos para Contraer Matrimonio
 
@@ -392,33 +382,25 @@ Acompañarán al escrito a que se refiere en el artículo 48, los documentos sig
 
 I. Acta de nacimiento y constancia de identificación de los presuntos cónyuges;
 
-*REFORMADA, P.O. 21 DE JULIO DE 2023*
-
-II. Certificado médico sobre el estado de salud de los contrayentes expedido por una institución pública, especificando el estado de salud de las personas que pretenden contraer matrimonio;
+II. Certificado médico sobre el estado de salud de los contrayentes expedido por una institución pública, especificando el estado de salud de las personas que pretenden contraer matrimonio; (Ref. Según Decreto No. 516, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 088, del 21 de julio de 2023).
 
 III. Certificado de orientación prematrimonial;
 
 IV. Convenio con relación al régimen de bienes patrimoniales a que se sujetarán sus bienes presentes y los que se adquieran durante el matrimonio. En éste se expresará si el matrimonio se contrae bajo el régimen de sociedad conyugal o bajo el de separación de bienes.
 
-*DEROGADO SEGUNDO PÁRRAFO, P.O. 19 DE AGOSTO DE 2016*
+*Derogado. (Según Decreto No. 613 de 26 de julio de 2016, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 101 de 19 de agosto de 2016).*
 
 Si fuere necesario que las capitulaciones matrimoniales consten en escritura pública, se acompañará un testimonio de esa escritura;
 
 V. Copia certificada del acta de defunción del cónyuge fallecido, o de sentencia ejecutoriada de divorcio, de nulidad de matrimonio, de disolución del concubinato, si alguno de los pretendientes estuvo casado o tuvo otra relación de concubinato;
 
-VI. (DEROGADA, P.O. 16 DE AGOSTO DE 2013)
+VI. Derogada. (Según Decreto No. 944 de 30 de julio de 2013, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 099 de 16 de agosto de 2013).
 
-*REFORMADA, P.O. 16 DE MARZO DE 2022*
+VII. La manifestación, por escrito y bajo protesta de decir verdad, en el caso de que alguno de los contrayentes haya concluido el proceso para el reconocimiento de identidad de género, misma que tendrá el carácter de reservada; (Ref. Según Decreto No. 80 del 09 de marzo de 2022, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 033 del 16 de marzo de 2022).
 
-VII. La manifestación, por escrito y bajo protesta de decir verdad, en el caso de que alguno de los contrayentes haya concluido el proceso para el reconocimiento de identidad de género, misma que tendrá el carácter de reservada;
+VIII. Autorización de dispensa de impedimento si lo hay; y, (Ref. Según Decreto No. 04 publicado en el P.O. No. 152 de fecha 14 de Diciembre de 2016).
 
-*REFORMADA, P.O. 14 DE DICIEMBRE DE 2016*
-
-VIII. Autorización de dispensa de impedimento si lo hay; y,
-
-*REFORMADA, P.O. 4 DE SEPTIEMBRE DE 2026*
-
-IX. Certificado de no Inscripción en el Registro Nacional de Obligaciones Alimentarias de cada uno de los contrayentes.
+IX. Certificado de no Inscripción en el Registro Nacional de Obligaciones Alimentarias de cada uno de los contrayentes. (Ref. Según Decreto No. 447, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 106, de fecha 4 de septiembre de 2026.)
 
 #### Capítulo III · De las Formalidades para Contraer Matrimonio
 
@@ -450,9 +432,7 @@ VI. La firma y sello de las personas y autoridades que intervienen en su expedic
 
 En el lugar, día y hora señalados para la celebración del matrimonio deberán estar presentes ante el oficial del registro civil, los contrayentes o su tutor, y dos testigos por cada uno de ellos.
 
-Acto continuo, el oficial del registro civil, leerá en voz alta la solicitud de matrimonio, los documentos que con ella se hayan presentado y las diligencias practicadas e interrogará a los testigos acerca de si los contrayentes son las mismas personas a que se refiere la solicitud.
-
-En caso afirmativo, preguntará a cada uno de los contrayentes si es su voluntad unirse en matrimonio; y, si están conformes, los declarará unidos en nombre de la Ley y de la sociedad.
+Acto continuo, el oficial del registro civil, leerá en voz alta la solicitud de matrimonio, los documentos que con ella se hayan presentado y las diligencias practicadas e interrogará a los testigos acerca de si los contrayentes son las mismas personas a que se refiere la solicitud. En caso afirmativo, preguntará a cada uno de los contrayentes si es su voluntad unirse en matrimonio; y, si están conformes, los declarará unidos en nombre de la Ley y de la sociedad.
 
 Finalmente, dará lectura a una síntesis sobre los principales derechos y obligaciones que se derivan del matrimonio. Explicará los efectos jurídicos del régimen patrimonial elegido, y al término de la ceremonia, hará la declaración de que la pareja ha quedado unida en matrimonio y levantará luego el acta correspondiente.
 
@@ -468,17 +448,17 @@ II. Los nombres, apellidos, edad, ocupación, etnia, domicilio, nacionalidad y e
 
 III. Nombre, apellidos, ocupación y el domicilio de los padres de los contrayentes;
 
-IV. (DEROGADA, P.O. 19 DE AGOSTO DE 2016)
+IV. Derogada. (Según Decreto No. 613 de 26 de julio de 2016, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 101 de 19 de agosto de 2016).
 
-VI (SIC). Que no hubo impedimento o si lo hubo, éste se dispensó;
+V. Que no hubo impedimento o si lo hubo, éste se dispensó;
 
-VII. La declaración de los pretendientes de ser su voluntad unirse en matrimonio, y la de haber quedado unidos en nombre de la ley y de la sociedad;
+VI. La declaración de los pretendientes de ser su voluntad unirse en matrimonio, y la de haber quedado unidos en nombre de la ley y de la sociedad;
 
-VIII. El régimen de sociedad conyugal o el de separación de bienes;
+VII. El régimen de sociedad conyugal o el de separación de bienes;
 
-IX. Nombre, apellidos, edad, ocupación, nacionalidad y el domicilio de los testigos; y,
+VIII. Nombre, apellidos, edad, ocupación, nacionalidad y el domicilio de los testigos; y,
 
-X. Que se han cumplido las exigencias del artículo precedente.
+IX. Que se han cumplido las exigencias del artículo precedente.
 
 El acta será firmada por el oficial del registro civil, los esposos, los testigos y los que hubieren intervenido, asentándose si alguno no sabe o puede hacerlo. También se estamparán las huellas dactilares de los contrayentes.
 
@@ -506,11 +486,9 @@ El que autorice la celebración de un matrimonio cuando tenga conocimiento de al
 
 Son impedimentos para celebrar el matrimonio:
 
-*REFORMADA, P.O. 19 DE AGOSTO DE 2016*
+I. La falta de edad requerida por la ley; (Ref. Según Decreto No. 613 de 26 de julio de 2016, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 101 de 19 de agosto de 2016).
 
-I. La falta de edad requerida por la ley;
-
-II. (DEROGADA, P.O. 19 DE AGOSTO DE 2016)
+II. Derogada. (Según Decreto No. 613 de 26 de julio de 2016, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 101 de 19 de agosto de 2016).
 
 III. El parentesco de consanguinidad legítima o natural sin limitación de grado en la línea recta, ascendente o descendente. En la línea colateral igual, el impedimento se extiende a hermanos de padre y madre; en defecto de éstos, en los que fueran solo de madre o solo de padre. En la línea colateral desigual, el impedimento se extiende hasta los parientes que estén dentro del cuarto grado;
 
@@ -518,37 +496,31 @@ IV. El parentesco de afinidad en línea recta, sin limitación alguna;
 
 V. El atentado contra la vida de alguno de los casados para contraer matrimonio con el que quede libre;
 
-*REFORMADA, P.O. 21 DE FEBRERO DE 2018*
+VI. La fuerza o miedo graves; (Ref. Según Dec. 378, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 024 del 21 de febrero del 2018).
 
-VI. La fuerza o miedo graves;
+VII. Tener alguno de los padecimientos señalados en la fracción 11 del artículo 395 de este Código, sólo en los casos en que el contrayente no pueda manifestar en forma absoluta su voluntad, de manera libre;
 
-*REFORMADA, P.O. 21 DE JULIO DE 2023*
-
-VII. Tener alguno de los padecimientos señalados en la fracción II del artículo 395 de este Código, sólo en los casos en que el contrayente no pueda manifestar en forma absoluta su voluntad, de manera libre.
-
-Si el oficial del registro civil, observa que alguno de los contrayentes se encuentra en una situación que le impida expresar libremente su voluntad, le exigirá de inmediato un dictamen pericial que le permita determinar sobre su capacidad legal para otorgar el asentamiento.
+Si el oficial del registro civil, observa que alguno de los contrayentes se encuentra en una situación que le impida expresar libremente su voluntad, le exigirá de inmediato un dictamen pericial que le permita determinar sobre su capacidad legal para otorgar el asentimiento.
 
 En todo caso, los pretensos que así lo soliciten a las autoridades correspondientes, tendrán derecho a la prestación de las medidas de apoyo que resulten necesarias para ejercer su derecho a contraer matrimonio. El asentimiento emitido conforme a un plan personalizado, es considerado plenamente válido. El Oficial del Registro Civil, vigilará el efectivo y adecuado funcionamiento de estas medidas, de acuerdo con lo establecido en este Código, y las leyes de la materia;
+
+(Ref. Según Decreto No. 516, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 088, del 21 de julio de 2023).
 
 VIII. El matrimonio subsistente con persona distinta de aquélla con quien pretenda contraer; y,
 
 IX. La falta de orientación prematrimonial.
 
-*ADICIONADO, P.O. 21 DE JULIO DE 2023*
-
-No será impedimento para contraer matrimonio, padecer VIH, sida u otras enfermedades crónicas e incurables, contagiosas o hereditarias.
+No será impedimento para contraer matrimonio, padecer VIH, sida u otras enfermedades crónicas e incurables, contagiosas o hereditarias. (Adic. Según Decreto No. 516, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 088, del 21 de julio de 2023).
 
 ###### Artículo 58.
 
 Son impedimentos dispensables:
 
-I. (DEROGADA, P.O. 19 DE AGOSTO DE 2016)
+I. Derogada. (Según Decreto No. 613 de 26 de julio de 2016, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 101 de 19 de agosto de 2016).
 
-II. El parentesco de consanguinidad en línea colateral hasta el cuarto grado, y,
+II. El parentesco de consanguinidad en línea colateral hasta el cuarto grado; y,
 
-*REFORMADA, P.O. 19 DE AGOSTO DE 2016*
-
-III. No acreditar la orientación prematrimonial.
+III. No acreditar la orientación prematrimonial. (Ref. Según Decreto No. 613 de 26 de julio de 2016, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 101 de 19 de agosto de 2016).
 
 ###### Artículo 59.
 
@@ -580,7 +552,7 @@ El mandato para contraer matrimonio será válido, siempre y cuando no hayan tra
 
 ###### Artículo 65.
 
-Los mexicanos que se casen en el extranjero, se presentarán ante el Registro Civil para la inscripción de su acta de matrimonio dentro de los primeros tres meses de su radicación en el Estado
+Los mexicanos que se casen en el extranjero, se presentarán ante el Registro Civil para la inscripción de su acta de matrimonio dentro de los primeros tres meses de su radicación en el Estado.
 
 Los efectos jurídicos de los matrimonios celebrados en el extranjero por mexicanos y que lleguen a la República Mexicana, se regirán por lo dispuesto en los convenios internacionales y por lo señalado en los artículos 13, 14, 15 y 161 del Código Civil Federal.
 
@@ -606,21 +578,17 @@ Tienen derecho a decidir de manera libre, informada y responsable el número y e
 
 ###### Artículo 69.
 
-Los cónyuges contribuirán al sostenimiento del hogar en los términos que establezca la ley, sin perjuicio de distribuirse la carga en la forma y proporción que acuerden libremente, según sus posibilidades, libre de patrones de género
+Los cónyuges contribuirán al sostenimiento del hogar en los términos que establezca la ley, sin perjuicio de distribuirse la carga en la forma y proporción que acuerden libremente, según sus posibilidades, libre de patrones de género.
 
-*REFORMADO, P.O. 11 DE AGOSTO DE 2023*
-
-Los derechos y obligaciones en el matrimonio serán siempre iguales para los cónyuges, independientemente de su aportación económica en el sostenimiento del hogar.
+Los derechos y obligaciones en el matrimonio serán siempre iguales para los cónyuges, independientemente de su aportación económica en el sostenimiento del hogar. (Ref. Según Decreto No. 565, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 097, de fecha 11 de agosto de 2023).
 
 No estará obligado a contribuir económicamente el cónyuge que se encuentre imposibilitado para trabajar y careciere de bienes propios ni tampoco el que, por convenio expreso o tácito con el otro, se ocupe íntegramente del cuidado del hogar o de la atención de los menores de edad, labor que se contabilizará como contribución económica al sostenimiento familiar, en cuyos casos el otro responderá íntegramente de esos gastos.
 
-*ADICIONADO, P.O. 11 DE AGOSTO DE 2023*
-
-La contribución de cada uno de los cónyuges se dará en corresponsabilidad, lo que implica que las responsabilidades familiares y cuidado de los hijos entre los cónyuges serán compartidas de forma igualitaria o a través de un reparto equilibrado de las responsabilidades y tareas del hogar.
+La contribución de cada uno de los cónyuges se dará en corresponsabilidad, lo que implica que las responsabilidades familiares y cuidado de los hijos entre los cónyuges serán compartidas de forma igualitaria o a través de un reparto equilibrado de las responsabilidades y tareas del hogar. (Adic. Según Decreto No. 565, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 097, de fecha 11 de agosto de 2023).
 
 ###### Artículo 70.
 
-Los bienes de los cónyuges y sus productos, así como sus ingresos, quedan afectados preferentemente al pago de los alimentos. Para hacer efectivo este derecho, podrán los cónyuges y los descendientes o sus representantes, pedir el aseguramiento de aquellos bienes
+Los bienes de los cónyuges y sus productos, así como sus ingresos, quedan afectados preferentemente al pago de los alimentos. Para hacer efectivo este derecho, podrán los cónyuges y los descendientes o sus representantes, pedir el aseguramiento de aquellos bienes.
 
 ###### Artículo 71.
 
@@ -630,21 +598,15 @@ Los derechos y obligaciones que esta ley otorga e impone a la pareja conyugal, s
 
 ###### Artículo 72.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE AGOSTO DE 2013*
+El hombre y la mujer mayores de edad, tienen capacidad para administrar y disponer de sus bienes propios, ejercitar las acciones u oponer las excepciones que a ellos correspondan, sin necesidad de autorización del otro cónyuge. (Ref. Según Decreto No. 944 de 30 de julio de 2013, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 099 de 16 de agosto de 2013).
 
-El hombre y la mujer mayores de edad, tienen capacidad para administrar y disponer de sus bienes propios, ejercitar las acciones u oponer las excepciones que a ellos correspondan, sin necesidad de autorización del otro cónyuge.
-
-*REFORMADO, P.O. 16 DE AGOSTO DE 2013*
-
-Cuando el inmueble que sirva de casa-habitación a la familia sea bien propio de uno de los cónyuges, solamente podrá ser enajenado o gravado con autorización de ambos o aprobación judicial.
+Cuando el inmueble que sirva de casa-habitación a la familia sea bien propio de uno de los cónyuges, solamente podrá ser enajenado o gravado con autorización de ambos o aprobación judicial. (Ref. Según Decreto No. 944 de 30 de julio de 2013, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 099 de 16 de agosto de 2013).
 
 Cada uno podrá dedicarse a la profesión u oficio que posean, cuando no afecten la dirección y el cuidado del hogar. La formación, educación y el cuidado de la salud de los hijos, es prioridad sobre el anterior derecho.
 
 ###### Artículo 73.
 
-*REFORMADO, P.O. 19 DE AGOSTO DE 2016*
-
-Los cónyuges pueden celebrar entre sí cualquier contrato. Los de compraventa, dación en pago, permuta y donación, sólo serán válidos cuando el patrimonio esté sujeto al régimen de separación de bienes.
+Los cónyuges pueden celebrar entre sí cualquier contrato. Los de compraventa, dación en pago, permuta y donación, sólo serán válidos cuando el patrimonio esté sujeto al régimen de separación de bienes. (Ref. Según Decreto No. 613 de 26 de julio de 2016, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 101 de 19 de agosto de 2016).
 
 #### Capítulo VI · De las Donaciones Prenupciales
 
@@ -708,7 +670,7 @@ Las capitulaciones matrimoniales pueden otorgarse antes o durante la celebració
 
 ###### Artículo 85.
 
-(DEROGADO, P.O. 19 DE AGOSTO DE 2016)
+Derogado. (Según Decreto No. 613 de 26 de julio de 2016, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 101 de 19 de agosto de 2016).
 
 #### Capítulo IX · De la Sociedad Conyugal
 
@@ -724,7 +686,7 @@ Los bienes adquiridos durante el matrimonio formarán parte de la sociedad conyu
 
 Las capitulaciones matrimoniales en que se constituya la sociedad conyugal constarán en escritura pública cuando los esposos pacten hacerse copartícipes o transferirse la propiedad de bienes inmuebles o derechos reales propios, siempre que la ley requiera de este requisito para que la traslación sea válida.
 
-En este caso, la alteración que se haga de las capitulaciones deberá también otorgarse en escritura pública, haciendo la respectiva anotación en el protocolo en que se otorgaron las primeras y en la inscripción del Registro Público de la Propiedad. Sin llenar estos requisitos, las modificaciones no producirán efecto contra tercero
+En este caso, la alteración que se haga de las capitulaciones deberá también otorgarse en escritura pública, haciendo la respectiva anotación en el protocolo en que se otorgaron las primeras y en la inscripción del Registro Público de la Propiedad. Sin llenar estos requisitos, las modificaciones no producirán efecto contra tercero.
 
 ###### Artículo 88.
 
@@ -858,19 +820,17 @@ Cuando se solicite la suspensión de la sociedad conyugal, se procederá desde l
 
 La sociedad conyugal termina antes o con la disolución del matrimonio; a solicitud de ambos cónyuges durante la unión y por sentencia que declare la presunción de muerte del cónyuge ausente, pero siempre se requiere que el juez del domicilio conyugal, intervenga en la liquidación de los bienes comunes y autorice el cambio de régimen.
 
-*REFORMADO, P.O. 19 DE AGOSTO DE 2016*
-
-La sociedad conyugal puede terminar antes que se disuelva el matrimonio si así lo convienen los esposos.
+La sociedad conyugal puede terminar antes que se disuelva el matrimonio si así lo convienen los esposos. (Ref. Según Decreto No. 613 de 26 de julio de 2016, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 101 de 19 de agosto de 2016).
 
 ###### Artículo 106.
 
 Puede también terminar la sociedad conyugal durante el matrimonio, a petición de alguno de los cónyuges, por los siguientes motivos:
 
-I. Si el socio administrador, por su notoria negligencia o torpe administración, genera menoscabo económico a su consocio o disminuir considerablemente los bienes comunes; y
+I. Si el socio administrador, por su notoria negligencia o torpe administración, genera menoscabo economico a su consocio o disminuir considerablemente los bienes comunes; y
 
 II. Cuando el socio administrador hace cesión de bienes a sus acreedores o es declarado en quiebra.
 
-Al iniciarse el procedimiento relativo sumario, cesarán interinamente los efectos de la sociedad, sin perjuicio de los actos y obligaciones anteriores, estableciéndose un régimen de condominio respecto de los bienes sociales en los cuales cada cónyuge representará la proporción que corresponda conforme a las capitulaciones matrimoniales o cada uno la mitad si éstas nada prevén al respecto. La declaración respectiva se inscribirá en el Registro Público de la Propiedad y del Comercio; y establecerán las medidas judiciales necesarias para la identificación y conservación de los bienes.
+Al iniciarse el procedimiento relativo sumario, cesarán interinamente los efectos de la sociedad, sin perjuicio de los actos y obligaciones anteriores, estableciéndose un régimen de condominio respecto de los bienes sociales en los cuales cada cónyuge representará la proporción que corresponda conforme a las capitulaciones matrimoniales o cada uno la mitad si éstas nada prevén al respecto. La declaración respectiva se inscribirá en el Registro Público de la Propiedad y del Comercio; y estableceran las medidas judiciales necesarias para la identificación y conservación de los bienes.
 
 ###### Artículo 107.
 
@@ -952,7 +912,7 @@ La separación de bienes, comprende los que sean propiedad de los cónyuges y lo
 
 ###### Artículo 121.
 
-(DEROGADO, P.O. 19 DE AGOSTO DE 2016)
+Derogado. (Según Decreto No. 613 de 26 de julio de 2016, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 101 de 19 de agosto de 2016).
 
 ###### Artículo 122.
 
@@ -984,9 +944,9 @@ Los cónyuges no podrán cobrarse mutuamente retribución u honorario alguno por
 
 ###### Artículo 129.
 
-*REFORMADO, P.O. 11 DE AGOSTO DE 2023*
-
 Los que ejerzan la patria potestad se dividirán entre sí, por partes iguales, la mitad del usufructo que la ley les concede sobre los bienes de los hijos, pero deberán rendir cuentas de la administración y entregarles sus bienes, una vez que se dé cualquiera de las causas previstas en el artículo 374 de este Código.
+
+(Ref. Según Decreto No. 565, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 097, de fecha 11 de agosto de 2023).
 
 ###### Artículo 130.
 
@@ -1046,15 +1006,15 @@ La acción de nulidad que nace de error, sólo puede deducirse por el cónyuge e
 
 ###### Artículo 140.
 
-(DEROGADO, P.O. 19 DE AGOSTO DE 2016)
+Derogado. (Según Decreto No. 613 de 26 de julio de 2016, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 101 de 19 de agosto de 2016).
 
 ###### Artículo 141.
 
-(DEROGADO, P.O. 19 DE AGOSTO DE 2016)
+Derogado. (Según Decreto No. 613 de 26 de julio de 2016, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 101 de 19 de agosto de 2016).
 
 ###### Artículo 142.
 
-(DEROGADO, P.O. 19 DE AGOSTO DE 2016)
+Derogado. (Según Decreto No. 613 de 26 de julio de 2016, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 101 de 19 de agosto de 2016).
 
 ###### Artículo 143.
 
@@ -1090,7 +1050,7 @@ El vínculo de un matrimonio anterior, existente al tiempo de contraer el segund
 
 ###### Artículo 149.
 
-La nulidad que se funde en la falta de formalidades esenciales para la validez del matrimonio, puede alegarse por los cónyuges y por cualquiera que tenga interés en probar que no existe; así como a instancia del Ministerio Público.
+La nulidad que se funde en la falta de formalidades esenciales para la validez del matrimonio, puede alegarse por los cónyuges y por cualquiera que tenga interés en probar que no existe; asi como a instancia del Ministerio Público.
 
 ###### Artículo 150.
 
@@ -1118,9 +1078,11 @@ Los cónyuges no pueden celebrar ninguna transacción ni compromiso en árbitros
 
 ###### Artículo 155.
 
-*REFORMADO, P.O. 11 DE AGOSTO DE 2023*
+El matrimonio contraído de buena fe, aunque sea declarado nulo, produce todos sus efectos civiles a favor de los cónyuges y de los hijos nacidos antes de la celebración del
 
-El matrimonio contraído de buena fe, aunque sea declarado nulo, produce todos sus efectos civiles a favor de los cónyuges y de los hijos nacidos antes de la celebración del matrimonio, durante él y trescientos días después de la declaración de nulidad, si no hubiese separación de los cónyuges o al momento de su separación en caso contrario.
+matrimonio, durante él y trescientos días después de la declaración de nulidad, si no hubiese separación de los cónyuges o al momento de su separación en caso contrario.
+
+(Ref. Según Decreto No. 565, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 097, de fecha 11 de agosto de 2023).
 
 ###### Artículo 156.
 
@@ -1144,13 +1106,9 @@ Luego que la sentencia sobre nulidad cause ejecutoria, el padre y la madre propo
 
 ###### Artículo 161.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE AGOSTO DE 2023*
+El juez en todo tiempo podrá modificar la determinación a que se refiere el artículo anterior, atento a las nuevas circunstancias y a lo dispuesto en los artículos 358, 359 y la fracción III del artículo 380 de este Código, pero siempre y aun tratándose de divorcio, los menores de doce años deberán quedar al cuidado de la madre. (Ref. Según Decreto No. 565, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 097, de fecha 11 de agosto de 2023).
 
-El juez en todo tiempo podrá modificar la determinación a que se refiere el artículo anterior, atento a las nuevas circunstancias y a lo dispuesto en los artículos 358, 359 y la fracción III del artículo 380 de este Código, pero siempre y aun tratándose de divorcio, los menores de doce años deberán quedar al cuidado de la madre.
-
-*ADICIONADO, P.O. 11 DE AGOSTO DE 2023*
-
-En ningún caso la carencia de recursos económicos será un obstáculo para determinar quién ejercerá la guarda y custodia de los hijos, pero si alguno de los padres ejerciere violencia familiar o su conducta genere peligro grave para el desarrollo normal de estos últimos, la guarda y custodia de los mismos quedará en favor del otro progenitor.
+En ningún caso la carencia de recursos economicos será un obstáculo para determinar quién ejercerá la guarda y custodia de los hijos, pero si alguno de los padres ejerciere violencia familiar o su conducta genere peligro grave para el desarrollo normal de estos últimos, la guarda y custodia de los mismos quedará en favor del otro progenitor. (Adic. Según Decreto No. 565, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 097, de fecha 11 de agosto de 2023).
 
 ###### Artículo 162.
 
@@ -1172,15 +1130,13 @@ IV. Si los dos cónyuges procedieron de mala fe, las donaciones que se hayan hec
 
 Si al declararse la nulidad del matrimonio la mujer estuviere encinta, se tomarán las precauciones a que se refiere el Libro Segundo, Título Sexto, Capítulo Primero.
 
-### Título TERCERO · DEL CONCUBINATO
+### TÍTULO TERCERO · DEL CONCUBINATO
 
 #### Capítulo I · Disposiciones Generales
 
 ###### Artículo 165.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JUNIO DE 2021*
-
-El concubinato es la unión de dos personas, quienes sin impedimentos legales para contraer matrimonio, hacen vida en común de manera notoria y permanente durante dos años continuos o más.
+El concubinato es la unión de dos personas, quienes sin impedimentos legales para contraer matrimonio, hacen vida en común de manera notoria y permanente durante dos años continuos o más. (Ref. Según Decreto No. 646 de fecha 15 de junio de 2021, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 078, Edición Extraordinaria de fecha 29 de junio de 2021).
 
 El concubinato genera entre los concubinos derechos alimentarios y sucesorios, con independencia de los demás reconocidos en este Código o en otras leyes.
 
@@ -1216,7 +1172,7 @@ No estará obligado a contribuir económicamente, el concubino que se encuentre 
 
 Al cesar la vida en común, la concubina o el concubino que carezca de ingresos o bienes suficientes para su sostenimiento, tiene derecho a una pensión alimenticia por un tiempo igual al que haya durado el concubinato, a no ser que quien demande, haya demostrado ingratitud, o viva en concubinato o contraiga matrimonio.
 
-*DEROGADO SEGUNDO PÁRRAFO, P.O. 27 DE DICIEMBRE DE 2019*
+*Derogado. (Por Decreto No. 381, publicado en el P.O. de fecha 27 de diciembre de 2019).*
 
 ###### Artículo 172.
 
@@ -1266,7 +1222,7 @@ IV. Por muerte de alguno de los concubinos.
 
 Respecto del aspecto patrimonial, los bienes, derechos y obligaciones se liquidarán conforme a los artículos 174 y 175 de este Código.
 
-### Título CUARTO · DEL DIVORCIO
+### TÍTULO CUARTO · DEL DIVORCIO
 
 #### Capítulo I · Disposiciones Generales
 
@@ -1276,13 +1232,11 @@ Este Código reconoce a los cónyuges el derecho de solicitar la cesación de la
 
 La cesación de la cohabitación decretada por el juez, suspende la obligación de cohabitar entre los cónyuges, dejando subsistentes las demás obligaciones derivadas del matrimonio.
 
-#### Capítulo II · Del Divorcio
+#### CAPITULO II · Del Divorcio
 
 ###### Artículo 181.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 21 DE FEBRERO DE 2018*
-
-El divorcio disuelve el vínculo del matrimonio y deja a los cónyuges en aptitud de contraer otro. Podrá solicitarse por uno o ambos cónyuges cuando cualquiera de ellos lo reclame ante la autoridad judicial manifestando su voluntad de no querer continuar con el matrimonio, sin que se requiera señalar la causa por la cual se solicita.
+El divorcio disuelve el vínculo del matrimonio y deja a los cónyuges en aptitud de contraer otro. Podrá solicitarse por uno o ambos cónyuges cuando cualquiera de ellos lo reclame ante la autoridad judicial manifestando su voluntad de no querer continuar con el matrimonio, sin que se requiera señalar la causa por la cual se solicita. (Ref. Según Dec. 378, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 024 del 21 de febrero del 2018).
 
 Solo se decretará cuando se cumplan los requisitos exigidos por el siguiente artículo.
 
@@ -1292,23 +1246,17 @@ El cónyuge que unilateralmente desee promover el juicio de divorcio deberá aco
 
 I. La designación de la persona que tendrá la guarda y custodia de los hijos menores o incapaces;
 
-*REFORMADA, P.O. 11 DE AGOSTO DE 2023*
-
-II. Las modalidades bajo las cuales el progenitor, que no tenga la guarda y custodia, ejercerá el derecho de visitas, respetando los horarios de comidas, descanso y estudio de los hijos; priorizando la modalidad presencial; sin embargo, cuando ésta no sea posible, recurrir a la convivencia virtual a través de medios electrónicos y plataformas digitales;
+II. Las modalidades bajo las cuales el progenitor, que no tenga la guarda y custodia, ejercerá el derecho de visitas, respetando los horarios de comidas, descanso y estudio de los hijos; priorizando la modalidad presencial; sin embargo, cuando ésta no sea posible, recurrir a la convivencia virtual a través de medios electrónicos y plataformas digitales; (Ref. Según Decreto No. 565, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 097, de fecha 11 de agosto de 2023).
 
 III. El modo de atender las necesidades de los hijos y, en su caso, del cónyuge a quien deba darse alimentos, especificando la forma, lugar y fecha de pago de la obligación alimentaria, así como la garantía para asegurar su debido cumplimiento;
 
 IV. Designación del cónyuge al que corresponderá el uso del domicilio conyugal, en su caso, y del menaje;
 
-V. La manera de administrar los bienes de la sociedad conyugal durante el procedimiento y hasta que se liquide, así como la forma de liquidarla, exhibiendo para ese efecto, en su caso, las capitulaciones matrimoniales, el inventario, avalúo y el proyecto de partición y,
-
-*REFORMADA, P.O. 11 DE AGOSTO DE 2023*
+V. La manera de administrar los bienes de la sociedad conyugal durante el procedimiento y hasta que se liquide, así como la forma de liquidarla, exhibiendo para ese efecto, en su caso, las capitulaciones matrimoniales, el inventario, avalúo y el proyecto de partición; y,
 
 VI. En el caso de que los cónyuges hayan celebrado el matrimonio bajo el régimen de separación de bienes deberá señalarse la compensación, que no podrá ser superior al cincuenta por ciento del valor de los bienes que hubieren adquirido, a que tendrá derecho el cónyuge que, durante el matrimonio, se haya dedicado al desempeño del trabajo del hogar y, en su caso, al cuidado de los hijos o que no haya adquirido bienes propios o habiéndolos adquirido, sean notoriamente menores a los de la contraparte; derecho respecto del cual, no opera excepción alguna. El juez de lo Familiar resolverá atendiendo las circunstancias especiales de cada caso.
 
-*[N. DE E. PERTENECE A LA FRACCIÓN VI, P.O. 11 DE AGOSTO DE 2023]*
-
-Este derecho de compensación también será aplicable en favor del cónyuge que se hubiere dedicado a laborar y cuidar del hogar al mismo tiempo, o a cuidar de los hijos indistintamente, causándole por ese solo hecho un perjuicio en su desarrollo personal, profesional o patrimonial.
+Este derecho de compensación también será aplicable en favor del cónyuge que se hubiere dedicado a laborar y cuidar del hogar al mismo tiempo, o a cuidar de los hijos indistintamente, causándole por ese solo hecho un perjuicio en su desarrollo personal, profesional o patrimonial. (Ref. Según Decreto No. 565, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 097, de fecha 11 de agosto de 2023).
 
 ###### Artículo 183.
 
@@ -1318,9 +1266,7 @@ Las limitaciones formales de la prueba que rigen en la materia civil, no deben a
 
 ###### Artículo 184.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 21 DE FEBRERO DE 2018*
-
-Procede el divorcio administrativo cuando después de la celebración del matrimonio ambos cónyuges convengan en divorciarse, hayan liquidado la sociedad conyugal de bienes; si están casados bajo ese régimen patrimonial, la cónyuge no esté embarazada, no tengan hijos en común o teniéndolos, sean mayores de edad y estos no requieran alimentos o alguno de los cónyuges. El oficial del registro civil, previa identificación de los cónyuges, levantará un acta en que hará constar la solicitud de divorcio y citará a estos para que la ratifiquen a los quince días. Si los cónyuges lo hacen, el oficial del registro civil los declarará divorciados y hará la anotación correspondiente en la del matrimonio anterior.
+Procede el divorcio administrativo cuando después de la celebración del matrimonio ambos cónyuges convengan en divorciarse, hayan liquidado la sociedad conyugal de bienes; si están casados bajo ese régimen patrimonial, la cónyuge no esté embarazada, no tengan hijos en común o teniéndolos, sean mayores de edad y estos no requieran alimentos o alguno de los cónyuges. El oficial del registro civil, previa identificación de los cónyuges, levantará un acta en que hará constar la solicitud de divorcio y citará a estos para que la ratifiquen a los quince días. Si los cónyuges lo hacen, el oficial del registro civil los declarará divorciados y hará la anotación correspondiente en la del matrimonio anterior. (Ref. Según Dec. 378, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 024 del 21 de febrero del 2018).
 
 Si se comprueba que los cónyuges no cumplen con los supuestos exigidos, el divorcio así obtenido no producirá efectos, independientemente de las sanciones previstas en las leyes.
 
@@ -1362,11 +1308,11 @@ En defecto de ese acuerdo; el juez resolverá conforme al Código de Procedimien
 
 Los menores de doce años deberán quedar al cuidado de la madre, excepto en los casos de violencia familiar cuando ella sea la generadora o exista peligro grave para el normal desarrollo de los hijos. No será obstáculo para la preferencia maternal en la custodia, el hecho de que la madre carezca de recursos económicos;
 
-*REFORMADA, P.O. 11 DE AGOSTO DE 2023*
+III. El Juez de lo Familiar resolverá teniendo presente el interés superior de las niñas, niños y adolescentes, quienes serán escuchados, las modalidades del derecho de visita o convivencia con sus padres, priorizando la modalidad presencial; sin embargo,
 
-III. El Juez de lo Familiar resolverá teniendo presente el interés superior de las niñas, niños y adolescentes, quienes serán escuchados, las modalidades del derecho de visita o convivencia con sus padres, priorizando la modalidad presencial; sin embargo, cuando ésta no sea posible, recurrir a la convivencia virtual a través de medios electrónicos y plataformas digitales;
+cuando ésta no sea posible, recurrir a la convivencia virtual a través de medios electrónicos y plataformas digitales; (Ref. Según Decreto No. 565, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 097, de fecha 11 de agosto de 2023).
 
-IV. Requerirá a ambos cónyuges para que le exhiban, bajo protesta de decir verdad, un inventario de sus bienes y derechos, así como, de los que se encuentren bajo el régimen de sociedad conyugal, en su caso, especificando además el título bajo el cual se adquirieron o poseen, el valor que estime que tienen, las capitulaciones matrimoniales y un proyecto de partición. Durante el procedimiento, recabará la información complementaria y comprobación de datos que en su caso precise; y
+IV. Requerirá a ambos cónyuges para que le exhiban, bajo protesta de decir verdad, un inventario de sus bienes y derechos, así como, de los que se encuentren bajo el régimen de sociedad conyugal, en su caso, especificando además el título bajo el cual se adquirieron o poseen, el valor que estime que tienen, las capitulaciones matrimoniales y un proyecto de partición. Durante el procedimiento, recabará la información complementaria y comprobación de datos que en su caso precise; y,
 
 V. Las demás que considere necesarias.
 
@@ -1376,19 +1322,15 @@ La sentencia de divorcio fijará la situación de los hijos menores de edad para
 
 I. Todo lo relativo a los derechos y deberes inherentes a la patria potestad, su pérdida, suspensión o limitación; a la guarda y custodia, así como a las obligaciones de crianza y el derecho de los hijos a convivir con ambos progenitores;
 
-II. Todas las medidas necesarias para proteger a los hijos de actos de violencia familiar o cualquier otra circunstancia que lastime u obstaculice su desarrollo armónico ypleno (sic);
+II. Todas las medidas necesarias para proteger a los hijos de actos de violencia familiar o cualquier otra circunstancia que lastime u obstaculice su desarrollo armónico y pleno;
 
-*REFORMADA, P.O. 11 DE AGOSTO DE 2023*
-
-III. Las medidas necesarias para garantizar la convivencia de los hijos con sus padres, priorizando la modalidad presencial; sin embargo, cuando ésta no sea posible, se podrá recurrir a la convivencia virtual a través de medios electrónicos y plataformas digitales, mismas que sólo podrán ser limitadas o suspendidas cuando exista riesgo para los hijos.
+III. Las medidas necesarias para garantizar la convivencia de los hijos con sus padres, priorizando la modalidad presencial; sin embargo, cuando ésta no sea posible, se podrá recurrir a la convivencia virtual a través de medios electrónicos y plataformas digitales, mismas que sólo podrán ser limitadas o suspendidas cuando exista riesgo para los hijos; (Ref. Según Decreto No. 565, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 097, de fecha 11 de agosto de 2023).
 
 IV. Tomando en consideración, en su caso, los datos recabados en términos del artículo 187 de este Código, el juez fijará lo relativo a la división de los bienes y tomará las precauciones necesarias para asegurar las obligaciones que queden pendientes entre los cónyuges o con relación a los hijos. Los excónyuges tendrán obligación de contribuir, en proporción a sus bienes e ingresos, al pago de alimentos a favor de los hijos;
 
-*REFORMADA, P.O. 21 DE FEBRERO DE 2018*
+V. Las medidas de seguridad, seguimiento y las psicoterapias necesarias para corregir los actos de violencia familiar en términos de la Ley para la Prevención y Atención de la Violencia Familiar, y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia, ambas del Estado. Medidas que podrán ser suspendidas o modificadas en los términos previstos por el Código de Procedimientos Familiares del Estado; (Ref. Según Dec. 378, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 024 del 21 de febrero del 2018).
 
-V. Las medidas de seguridad, seguimiento y las psicoterapias necesarias para corregir los actos de violencia familiar en términos de la Ley para la Prevención y Atención de la Violencia Familiar, y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia, ambas del Estado. Medidas que podrán ser suspendidas o modificadas en los términos previstos por el Código de Procedimientos Familiares del Estado;
-
-VI. Para el caso de los mayores incapaces, sujetos a la tutela de alguno de los excónguyes (sic), en la sentencia de divorcio deberán establecerse las medidas a que se refiere este artículo para su protección;
+VI. Para el caso de los mayores incapaces, sujetos a la tutela de alguno de los excónguyes, en la sentencia de divorcio deberán establecerse las medidas a que se refiere este artículo para su protección;
 
 VII. En caso de desacuerdo, el juez de lo Familiar, en la sentencia de divorcio, habrá de resolver sobre la procedencia de la compensación que prevé el artículo 182 fracción VI de este Código, atendiendo a las circunstancias especiales de cada caso; y,
 
@@ -1420,15 +1362,13 @@ III. Duración del matrimonio y dedicación pasada y futura a la familia;
 
 IV. Colaboración con su trabajo en las actividades del cónyuge;
 
-V. Medios económicos de uno y otro cónyuge, así como de sus necesidades; y
+V. Medios económicos de uno y otro cónyuge, así como de sus necesidades; y,
 
 VI. Las demás obligaciones que tenga el cónyuge deudor.
 
 En la resolución se fijarán las bases para actualizar la pensión y las garantías para su efectividad. El derecho a los alimentos se extingue cuando el acreedor contraiga nuevas nupcias o se una en concubinato o haya transcurrido un término igual a la duración del matrimonio.
 
-*ADICIONADO, P.O. 11 DE AGOSTO DE 2023*
-
-En el supuesto a través del cual el cónyuge que se encuentre en una situación de discapacidad ya sea mental o física, parcial o permanente, o que por atención a su estado físico de salud o por razones concernientes a su edad, y que al menos alguna de ellas le ocasione un impedimento para obtener un trabajo o desempeñar una actividad que le genere algún ingreso propio, digno y decoroso que cubra las necesidades primordiales y básicas para su sostenimiento, prevalecerá el derecho a recibir alimentos.
+En el supuesto a través del cual el cónyuge que se encuentre en una situación de discapacidad ya sea mental o física, parcial o permanente, o que por atención a su estado físico de salud o por razones concernientes a su edad, y que al menos alguna de ellas le ocasione un impedimento para obtener un trabajo o desempeñar una actividad que le genere algún ingreso propio, digno y decoroso que cubra las necesidades primordiales y básicas para su sostenimiento, prevalecerá el derecho a recibir alimentos. (Adic. Según Decreto No. 565, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 097, de fecha 11 de agosto de 2023).
 
 ###### Artículo 193.
 
@@ -1442,7 +1382,7 @@ La muerte de uno de los cónyuges pone fin al juicio de divorcio, y los heredero
 
 Ejecutoriada una sentencia de divorcio, el Juez de lo Familiar, bajo su más estricta responsabilidad, remitirá copia de ella al Oficial del Registro Civil ante quien se celebró el matrimonio, para que levante el acta de divorcio, haga la anotación correspondiente en la del matrimonio disuelto, y además, para que publique un extracto de la resolución durante quince días, en las tablas destinadas al efecto.
 
-### Título QUINTO · DEL PARENTESCO
+### TÍTULO QUINTO · DEL PARENTESCO
 
 #### Capítulo I · De los Tipos de Parentesco
 
@@ -1468,9 +1408,9 @@ El parentesco de afinidad, es el que se adquiere por matrimonio o concubinato, e
 
 ###### Artículo 201.
 
-Cuando se trate de menores huérfanos, abandonados o entregados lícitamente por sus padres, acogidos por un matrimonio o concubinato y que voluntariamente acrediten a través de los medios establecidos por el Código de Procedimientos Familiares su condición ante el oficial del registro civil, tendrán derecho a ser alimentados en forma provisoria, siempre que la relación se prolongue por más de un año con todas las características y fines de la relación paternomaterno filial.
+Cuando se trate de menores huérfanos, abandonados o entregados lícitamente por sus padres, acogidos por un matrimonio o concubinato y que voluntariamente acrediten a través de los medios establecidos por el Código de Procedimientos Familiares su condición ante el oficial del registro civil, tendrán derecho a ser alimentados en forma provisoria, siempre que la relación se prolongue por más de un año con todas las características y fines de la relación paterno-materno filial.
 
-#### Capítulo II · De los Grados de Parentesco|
+#### Capítulo II · De los Grados de Parentesco
 
 ###### Artículo 202.
 
@@ -1488,7 +1428,7 @@ En la línea recta los grados se cuentan por el número de generaciones, o por e
 
 En la línea transversal o colateral, los grados se cuentan por el número de generaciones, subiendo por una de las líneas y descendiendo por la otra, o por el número de personas que hay de uno al otro de los extremos que se consideren, excluyendo la del progenitor o tronco común. Los derechos y obligaciones de carácter familiar, sólo alcanzan a los parientes colaterales hasta el cuarto grado, y sin limitación, en la línea recta.
 
-### Título SEXTO · DE LOS ALIMENTOS
+### TÍTULO SEXTO · DE LOS ALIMENTOS
 
 #### Capítulo I · Disposiciones Generales
 
@@ -1550,9 +1490,7 @@ Los alimentos no son objeto de compensación alguna, por lo que en caso de que e
 
 ###### Artículo 216.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE AGOSTO DE 2013*
-
-Tratándose de alimentos, los cónyuges, concubinos y los hijos menores de edad o mayores incapaces, gozan la presunción de la necesidad en materia de alimentos. Estos tendrán derecho preferente sobre los ingresos y los bienes de quien tenga a su cargo el sostenimiento económico de la familia, sin que se afecte la conservación de la fuente de ingresos.
+Tratándose de alimentos, los cónyuges, concubinos y los hijos menores de edad o mayores incapaces, gozan la presunción de la necesidad en materia de alimentos. Estos tendrán derecho preferente sobre los ingresos y los bienes de quien tenga a su cargo el sostenimiento económico de la familia, sin que se afecte la conservación de la fuente de ingresos. (Ref. según Decreto No. 944 de 30 de julio de 2013, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 099 de 16 de agosto de 2013).
 
 Se entiende que un ser humano tiene discapacidad, cuando padece temporal o permanentemente una disminución en sus facultades físicas, intelectuales o sensoriales que le impiden realizar una actividad normal, por lo que la satisfacción alimentaria debe darse con plena referencia a su ámbito personal, familiar, educativo y social, para lograr, en lo posible, su habilitación o rehabilitación y su desarrollo.
 
@@ -1598,17 +1536,11 @@ Determinado por convenio o sentencia, la pensión alimenticia tendrá un increme
 
 El obligado a proporcionar alimentos cumple su obligación, asignando una pensión adecuada a la posibilidad de quien debe de darlos y suficiente a la necesidad de quien debe de recibirlos, o incorporándolo a la familia. Cuando el deudor pida la incorporación, deberá hacerlo en demanda principal o reconvencional.
 
-*REFORMADO, P.O. 4 DE SEPTIEMBRE DE 2026*
+Quien incumpla de forma total o parcial de forma sucesiva con la obligación alimentaria ordenada por resolución o convenio judicial, por un periodo de sesenta días naturales, se constituirá en deudor alimentario moroso. (Ref. Según Decreto No. 447, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 106, de fecha 4 de septiembre de 2026.)
 
-Quien incumpla de forma total o parcial de forma sucesiva con la obligación alimentaria ordenada por resolución o convenio judicial, por un periodo de sesenta días naturales, se constituirá en deudor alimentario moroso.
+El Juez de lo Familiar ordenará al área responsable del Supremo Tribunal de Justicia del Estado su inmediata remisión al Registro Nacional de Obligaciones Alimentarias, proporcionando los datos de identificación de la persona deudora alimentaria, los cuales le serán proporcionados al Juez por el acreedor alimentario, para efectos de su inscripción. (Ref. Según Decreto No. 447, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 106, de fecha 4 de septiembre de 2026.)
 
-*REFORMADO, P.O. 4 DE SEPTIEMBRE DE 2026*
-
-El Juez de lo Familiar ordenará al área responsable del Supremo Tribunal de Justicia del Estado su inmediata remisión al Registro Nacional de Obligaciones Alimentarias, proporcionando los datos de identificación de la persona deudora alimentaria, los cuales le serán proporcionados al Juez por el acreedor alimentario, para efectos de su inscripción.
-
-*REFORMADO, P.O. 4 DE SEPTIEMBRE DE 2026*
-
-El deudor alimentario moroso que acredite ante el Juez de lo Familiar que han sido pagados en su totalidad los adeudos del pago de alimentos a que se refiere el segundo párrafo, podrá solicitar al mismo la remisión del expediente para efectos de la cancelación de la inscripción con dicho carácter. El área responsable del Supremo Tribunal de Justicia deberá remitir el expediente para la cancelación de las inscripciones a que se refiere el tercer párrafo de este artículo, previa orden judicial.
+El deudor alimentario moroso que acredite ante el Juez de lo Familiar que han sido pagados en su totalidad los adeudos del pago de alimentos a que se refiere el segundo párrafo, podrá solicitar al mismo la remisión del expediente para efectos de la cancelación de la inscripción con dicho carácter. El área responsable del Supremo Tribunal de Justicia deberá remitir el expediente para la cancelación de las inscripciones a que se refiere el tercer párrafo de este artículo, previa orden judicial. (Ref. Según Decreto No. 447, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 106, de fecha 4 de septiembre de 2026.)
 
 ###### Artículo 224.
 
@@ -1630,9 +1562,7 @@ V. El tutor;
 
 VI. El Ministerio Público, y
 
-*REFORMADA, P.O. 28 DE DICIEMBRE DE 2016*
-
-VII. La Procuraduría de Protección de Niñas, Niños y Adolescentes.
+VII. La Procuraduría de Protección de Niñas, Niños y Adolescentes. (Ref. Según Decreto No. 59 del 22 de diciembre de 2016, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 158 del 28 de diciembre de 2016).
 
 Si las personas a que se refieren las fracciones II, IV y V de este artículo, no puedan representar al acreedor alimentario en el juicio en que se pida el aseguramiento de alimentos, se nombrará por el juez, un tutor interino. El tutor así nombrado, dará garantía por el importe anual de los alimentos, y si administrare algún fondo destinado a ese objeto, por él dará la garantía legal.
 
@@ -1672,21 +1602,17 @@ Si dicha proporción no pudiera determinarse, el juez, según las circunstancias
 
 El acreedor alimentista, puede exigir el cumplimiento o la indemnización, de haberse causado algún daño.
 
-### Título SÉPTIMO · DE LA VIOLENCIA FAMILIAR
+### TÍTULO SÉPTIMO · DE LA VIOLENCIA FAMILIAR
 
 #### Capítulo I · Disposiciones Generales
 
 ###### Artículo 231.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 21 DE FEBRERO DE 2018*
-
-Los integrantes de la familia tienen derecho a desarrollarse en un ambiente de respeto a su integridad física, psicoemocional, económica, patrimonial y sexual, y tienen la obligación de evitar conductas que generen violencia familiar.
+Los integrantes de la familia tienen derecho a desarrollarse en un ambiente de respeto a su integridad física, psicoemocional, económica, patrimonial y sexual, y tienen la obligación de evitar conductas que generen violencia familiar. (Ref. Según Dec. 378, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 024 del 21 de febrero del 2018).
 
 A tal efecto, contarán con la asistencia y protección de las instituciones públicas, de acuerdo a las leyes para combatir y prevenir conductas de violencia familiar, mismas que garantizarán el cumplimiento de una vida libre de violencia.
 
 ###### Artículo 232.
-
-*REFORMADO, P.O. 21 DE FEBRERO DE 2018*
 
 La violencia familiar es un acto de poder u omisión intencional dirigido a dominar, someter, controlar o agredir física, verbal, psicoemocional, sexual, económica o patrimonial a cualquier integrante de la familia, dentro o fuera del domicilio familiar, por quien tenga o haya tenido algún parentesco por afinidad, civil, matrimonio, concubinato o a partir de una relación de hecho y que tenga por efecto causar un daño o sufrimiento. Puede manifestarse de la siguiente manera:
 
@@ -1696,27 +1622,21 @@ II. Violencia psicoemocional, es todo acto u omisión consistente en prohibicion
 
 III. Violencia económica, es toda acción u omisión que afecta la economía de la persona receptora, a través de limitaciones encaminadas a controlar el ingreso de sus percepciones económicas y puede consistir en la restricción o limitación de los recursos económicos;
 
-*ADICIONADA, P.O. 23 DE SEPTIEMBRE DE 2022*
-
-III Bis. Violencia Vicaria, Entiéndase por Violencia Vicaria, todo acto u omisión dolosa ejercida por parte de una persona que sea o haya sido cónyuge o concubino, mantenga o haya mantenido una relación de hecho, de afectividad o sentimental con la víctima directa, realizada por sí misma o a través de interpósita persona, y que se encuentra dirigida hacia una persona considerada víctima indirecta con quien la víctima directa tiene una relación de parentesco por consanguinidad en línea recta ascendente o descendente, sin limitación de grado, pariente colateral consanguíneo o por afinidad hasta el cuarto grado, adoptante o adoptado, concubina o concubinario, cónyuge o excónyuge, o con quien tenga o haya tenido una relación de hecho, con el objeto de causarle algún tipo de daño o afectación a la víctima directa ya sea física, psicológica, emocional o patrimonial.
+III. Bis. Violencia Vicaria, Entiéndase por Violencia Vicaria, todo acto u omisión dolosa ejercida por parte de una persona que sea o haya sido cónyuge o concubino, mantenga o haya mantenido una relación de hecho, de afectividad o sentimental con la víctima directa, realizada por sí misma o a través de interpósita persona, y que se encuentra dirigida hacia una persona considerada víctima indirecta con quien la víctima directa tiene una relación de parentesco por consanguinidad en línea recta ascendente o descendente, sin limitación de grado, pariente colateral consanguíneo o por afinidad hasta el cuarto grado, adoptante o adoptado, concubina o concubinario, cónyuge o excónyuge, o con quien tenga o haya tenido una relación de hecho, con el objeto de causarle algún tipo de daño o afectación a la víctima directa ya sea física, psicológica, emocional o patrimonial. (Adic. Según Decreto 259, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 115 del 23 de septiembre del 2022).
 
 IV. Violencia sexual, es toda acción u omisión que amenaza, pone en riesgo o lesiona la libertad, seguridad, integridad y desarrollo psicosexual de la persona; y
 
 V. Violencia patrimonial, es todo acto u omisión que ocasionen daño directo o indirecto, a bienes muebles o inmuebles, tales como perturbación en la propiedad o posesión, sustracción, destrucción, menoscabo, desaparición, ocultamiento o retención de objetos, documentos personales, bienes o valores, derechos patrimoniales o recursos económicos.
 
-*ADICIONADO, P.O. 11 DE AGOSTO DE 2023*
+(Ref. Según Dec. 378, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 024 del 21 de febrero del 2018).
 
-Serán consideradas un tipo de violencia familiar las conductas de acción u omisión de los progenitores que impidan u obstaculicen la convivencia de los descendientes con sus abuelos paternos o maternos, o de sus familiares contemplados hasta el cuarto grado, salvo que la acción u omisión tenga como fin evitar un daño o un riesgo grave al desarrollo normal del descendiente.
+Serán consideradas un tipo de violencia familiar las conductas de acción u omisión de los progenitores que impidan u obstaculicen la convivencia de los descendientes con sus abuelos paternos o maternos, o de sus familiares contemplados hasta el cuarto grado, salvo que la acción u omisión tenga como fin evitar un daño o un riesgo grave al desarrollo normal del descendiente. (Adic. Según Decreto No. 565, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 097, de fecha 11 de agosto de 2023).
 
 ###### Artículo 232 Bis.
 
-*ADICIONADO, P.O. 21 DE FEBRERO DE 2018*
+Ante cualquier indicio de violencia, cualquier integrante de la familia podrá solicitar al Estado las medidas de protección que se mencionan en el Título Cuarto de la Ley de Acceso a las Mujeres a una Vida Libre de Violencia para el Estado, y/o en el Capítulo VIII de la Ley para la Prevención y Atención de la Violencia Familiar del Estado. (Adic. Según Dec. 378, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 024 del 21 de febrero del 2018).
 
-Ante cualquier indicio de violencia, cualquier integrante de la familia podrá solicitar al Estado las medidas de protección que se mencionan en el Título Cuarto de la Ley de Acceso a las Mujeres a una Vida Libre de Violencia para el Estado, y/o en el Capítulo VIII de la Ley para la Prevención y Atención de la Violencia Familiar del Estado.
-
-*ADICIONADO, P.O. 24 DE MAYO DE 2023*
-
-En caso de niñas, niños y adolescentes, también se podrán solicitar las medidas de protección establecidas en el artículo 100 de la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Sinaloa y demás disposiciones aplicables.
+En caso de niñas, niños y adolescentes, también se podrán solicitar las medidas de protección establecidas en el artículo 100 de la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Sinaloa y demás disposiciones aplicables. (Adic. Según Dec. 434, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 063, del 24 de mayo del 2023).
 
 #### Capítulo II · De la Reparación del Daño
 
@@ -1732,9 +1652,7 @@ Estos gastos efectuados por las instituciones públicas, tendrán el carácter d
 
 ###### Artículo 235.
 
-*REFORMADO, P.O. 21 DE FEBRERO DE 2018*
-
-Las personas que sean víctimas de este tipo de violencia, podrán acogerse en el Programa para Prevenir y Atender la Violencia Familiar, a través del Sistema para el Desarrollo Integral de la Familia en el Estado de Sinaloa, que para estos propósitos sea presentado por el Consejo Estatal para la Prevención y Atención de la Violencia Familiar.
+Las personas que sean víctimas de este tipo de violencia, podrán acogerse en el Programa para Prevenir y Atender la Violencia Familiar, a través del Sistema para el Desarrollo Integral de la Familia en el Estado de Sinaloa, que para estos propósitos sea presentado por el Consejo Estatal para la Prevención y Atención de la Violencia Familiar. (Ref. Según Dec. 378, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 024 del 21 de febrero del 2018).
 
 #### Capítulo III · Del Tratamiento Institucional
 
@@ -1766,15 +1684,13 @@ El Sistema para el Desarrollo Integral de la Familia, establecerá los mecanismo
 
 El Consejo Local de Tutelas, conminará a las instituciones de asistencia familiar y social públicas, para que conjuntamente diseñen y operen programas educativos, en todos los niveles de escolaridad, introduciendo una temática que fomenten la cultura de la no violencia en la familia, la paternidad y la maternidad responsables, el compromiso compartido entre hombres y mujeres, así como el respeto a la dignidad de todas las personas integrantes del núcleo familiar.
 
-### Título OCTAVO · DE LA FILIACIÓN
+### TÍTULO OCTAVO · DE LA FILIACIÓN
 
 #### Capítulo I · Disposiciones Generales
 
 ###### Artículo 240.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE AGOSTO DE 2023*
-
-La filiación es la relación existente entre el hijo y sus progenitores. La filiación puede tener lugar por consanguinidad o por adopción y ambas surten los mismos efectos conforme a las disposiciones de este Código.
+La filiación es la relación existente entre el hijo y sus progenitores. La filiación puede tener lugar por consanguinidad o por adopción y ambas surten los mismos efectos conforme a las disposiciones de este Código. (Ref. Según Decreto No. 565, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 097, de fecha 11 de agosto de 2023).
 
 La filiación consanguínea es el vínculo de parentesco que surge de la relación genética entre dos personas, por el sólo hecho de la procreación, incluyendo la reproducción asistida consentida, con material genético de ambos padres.
 
@@ -1898,7 +1814,7 @@ III. Por escritura pública;
 
 IV. Por testamento;
 
-V. Por confesión judicial directa y expresa; y
+V. Por confesión judicial directa y expresa; y,
 
 VI. En el acta de matrimonio de los padres o en la solicitud para inscribir el concubinato, aunque el hijo haya fallecido si dejó descendientes.
 
@@ -1914,13 +1830,13 @@ El menor de edad sólo puede reconocer a un hijo con el consentimiento de los qu
 
 ###### Artículo 264.
 
-*REFORMADO, P.O. 16 DE AGOSTO DE 2013*
-
 El reconocimiento hecho por persona menor de edad, es anulable, si se prueba que sufrió error, engaño o violencia, pero aun así deberán realizarse de oficio las pruebas biológicas previstas por este código.
 
 Tal acción la deberá intentar hasta cuatro años después de haber alcanzado la mayoría de edad el reconociente.
 
 Puede reconocerse al hijo que no ha nacido, con tal de que esté concebido y al que ha muerto, siempre que haya dejado descendencia.
+
+(Ref. Según Decreto No. 944 de 30 de julio de 2013, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 099 de 16 de agosto de 2013).
 
 ###### Artículo 265.
 
@@ -1940,7 +1856,7 @@ El oficial del registro civil, el notario o cualquier otro funcionario autorizad
 
 ###### Artículo 269.
 
-La mujer casada o concubina, podrá reconocer sin el consentimiento del marido o concubino al hijo habido antes de su matrimonio o concubinato, y tendrá derecho a llevarlo a vivir al domicilio conyugal, a menos que el marido se oponga expresamente
+La mujer casada o concubina, podrá reconocer sin el consentimiento del marido o concubino al hijo habido antes de su matrimonio o concubinato, y tendrá derecho a llevarlo a vivir al domicilio conyugal, a menos que el marido se oponga expresamente.
 
 ###### Artículo 270.
 
@@ -1970,9 +1886,7 @@ No gozará de estas prerrogativas quienes tengan la custodia provisional del men
 
 ###### Artículo 276.
 
-*REFORMADO, P.O. 16 DE AGOSTO DE 2013*
-
-Cuando el padre y la madre que no vivan juntos reconozcan al hijo en el mismo acto, convendrán cuál de los dos ejercerá la custodia, fijando los derechos y obligaciones del otro progenitor. En caso de que no hicieren la designación, el juez de la competencia familiar, oyendo a los padres y al Ministerio Público, en su caso, resolverá lo más conveniente a los intereses del menor de edad, pero ambos padres conservarán la patria potestad.
+Cuando el padre y la madre que no vivan juntos reconozcan al hijo en el mismo acto, convendrán cuál de los dos ejercerá la custodia, fijando los derechos y obligaciones del otro progenitor. En caso de que no hicieren la designación, el juez de la competencia familiar, oyendo a los padres y al Ministerio Público, en su caso, resolverá lo más conveniente a los intereses del menor de edad, pero ambos padres conservarán la patria potestad. (Ref. Según Decreto No. 944 de 30 de julio de 2013, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 099 de 16 de agosto de 2013).
 
 ###### Artículo 277.
 
@@ -1984,17 +1898,13 @@ Se puede recurrir a las pruebas biológicas a cargo del Estado, cuando el presun
 
 ###### Artículo 279.
 
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2016*
-
-En caso de que el padre o la madre se opongan al reconocimiento, la Procuraduría de Protección de Niñas, Niños y Adolescentes o el Ministerio Público, en aquellos casos en donde no exista Procuraduría, este último podrá representar a la persona menor de edad en el juicio de investigación de la paternidad, siempre que el progenitor conocido lo autorice.
+En caso de que el padre o la madre se opongan al reconocimiento, la Procuraduría de Protección de Niñas, Niños y Adolescentes o el Ministerio Público, en aquellos casos en donde no exista Procuraduría, este último podrá representar a la persona menor de edad en el juicio de investigación de la paternidad, siempre que el progenitor conocido lo autorice. (Ref. Según Decreto No. 59 del 22 de diciembre de 2016, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 158 del 28 de diciembre de 2016).
 
 ###### Artículo 280.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE DICIEMBRE DE 2016*
+Tratándose de niños abandonados o expósitos, la Procuraduría de Protección de Niñas, Niños y Adolescentes y el Ministerio Público, según corresponda, iniciarán oficiosamente la investigación de la paternidad y, en su caso, podrá ejercer la acción de pérdida de la patria potestad, siguiendo las disposiciones de la legislación procesal correspondiente, y las siguientes: (Ref. Según Decreto No. 59 del 22 de diciembre de 2016, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 158 del 28 de diciembre de 2016).
 
-Tratándose de niños abandonados o expósitos, la Procuraduría de Protección de Niñas, Niños y Adolescentes y el Ministerio Público, según corresponda, iniciarán oficiosamente la investigación de la paternidad y, en su caso, podrá ejercer la acción de pérdida de la patria potestad, siguiendo las disposiciones de la legislación procesal correspondiente, y las siguientes:
-
-I. Dar vista al Ministerio Público y éste a su vez iniciar las investigaciones necesarias y la averiguación previa correspondiente, para que determine el origen, la edad aparente, y demás circunstancias relacionadas con el menor de edad; para lo anterior, se auxiliaran de la constancia expedida por el médico legista y las personas e instituciones que estimen conveniente; para ello, los resultados deberán rendirse ante la autoridad correspondiente en un plazo de noventa días;
+I. Dar vista al Ministerio Público, y éste a su vez iniciar las investigaciones necesarias y la averiguación previa correspondiente, para que determine el origen, la edad aparente, y demás circunstancias relacionadas con el menor de edad; para lo anterior, se auxiliaran de la constancia expedida por el médico legista y las personas e instituciones que estimen conveniente; para ello, los resultados deberán rendirse ante la autoridad correspondiente en un plazo de noventa días;
 
 II. Proveer transitoriamente la guarda y custodia de la persona menor expósita, quien quedará bajo la tutela del Sistema para el Desarrollo Integral de la Familia del Estado de Sinaloa, conforme a lo establecido en el artículo 418 de este Código; y,
 
@@ -2002,27 +1912,23 @@ III. Presentar al menor ante el oficial del registro civil, con los documentos q
 
 ###### Artículo 281.
 
-*REFORMADO, P.O. 24 DE MAYO DE 2023*
+Una vez transcurridos los sesenta días naturales establecidos para realizar las investigaciones necesarias y la averiguación previa o investigación correspondiente, y no habiendo encontrado quien pudiere ejercer la patria potestad de la niña, niño o adolescente, la Procuraduría de Protección de Niñas, Niños y Adolescentes o el Ministerio Público; de conocerse quiénes son los padres, promoverán ante el juez de la competencia, la pérdida de
 
-Una vez transcurridos los sesenta días naturales establecidos para realizar las investigaciones necesarias y la averiguación previa o investigación correspondiente, y no habiendo encontrado quien pudiere ejercer la patria potestad de la niña, niño o adolescente, la Procuraduría de Protección de Niñas, Niños y Adolescentes o el Ministerio Público; de conocerse quiénes son los padres, promoverán ante el juez de la competencia, la pérdida de patria potestad. De no encontrarse, se procederá como lo dispone la fracción III del artículo 280.
+patria potestad. De no encontrarse, se procederá como lo dispone la fracción 111 del artículo 280. (Ref. Según Dec. 434, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 063, del 24 de mayo del 2023).
 
 #### Capítulo V · De la Reproducción Humana Asistida y la Gestación Subrogada
 
 ###### Artículo 282.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE AGOSTO DE 2023*
+Se entiende por reproducción humana asistida, las prácticas clínicas y biológicas, para la creación de un nuevo ser humano, logrado mediante el conjunto de técnicas científicamente acreditadas y autorizadas por la Secretaría de Salud, y realizadas
 
-Se entiende por reproducción humana asistida, las prácticas clínicas y biológicas, para la creación de un nuevo ser humano, logrado mediante el conjunto de técnicas científicamente acreditadas y autorizadas por la Secretaría de Salud, y realizadas con la intervención del personal de la salud, constituidas por métodos de fertilización de células germinales, gametos, de uno o ambos sexos; además de la reproducción de cigotos, y embriones, que permita la procreación fuera del proceso natural, de la persona infértil o estéril.
+con la intervención del personal de la salud, constituidas por métodos de fertilización de células germinales, gametos, de uno o ambos sexos; además de la reproducción de cigotos, y embriones, que permita la procreación fuera del proceso natural, de la persona infértil o estéril. (Ref. Según Decreto No. 565, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 097, de fecha 11 de agosto de 2023).
 
-*REFORMADO, P.O. 11 DE AGOSTO DE 2023*
-
-Se permite a toda persona sin importar el sexo ni estado civil u orientación sexual, la inseminación o fecundación homóloga y heteróloga, cuando ambos aportantes han otorgado su consentimiento. Se entiende por fecundación homóloga aquella en la que los gametos son aportados por ambos solicitantes, cuando sea el caso; y fecundación heteróloga, aquella en que, por lo menos uno de los gametos, es donado por un tercero extraño al o los solicitantes.
+Se permite a toda persona sin importar el sexo ni estado civil u orientación sexual, la inseminación o fecundación homóloga y heteróloga, cuando ambos aportantes han otorgado su consentimiento. Se entiende por fecundación homóloga aquella en la que los gametos son aportados por ambos solicitantes, cuando sea el caso; y fecundación heteróloga, aquella en que, por lo menos uno de los gametos, es donado por un tercero extraño al o los solicitantes. (Ref. Según Decreto No. 565, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 097, de fecha 11 de agosto de 2023).
 
 Sólo será válido el consentimiento expresado en vida del disponente primario, con las formalidades que esta Ley exige, para efectos de inseminación post mortem.
 
-*ADICIONADO, P.O. 11 DE AGOSTO DE 2023*
-
-En los casos en que los matrimonios o concubinatos estuvieren compuestos por personas del mismo sexo, cualquiera podrá aportar su célula progenitora y, la faltante, será adquirida mediante instituciones especializadas en la donación de células reproductoras humanas. El mismo procedimiento podrá aplicarse a las parejas que realizando vida en común, no cumplan aún el requisito temporal para constituir el concubinato y decidan procrear.
+En los casos en que los matrimonios o concubinatos estuvieren compuestos por personas del mismo sexo, cualquiera podrá aportar su célula progenitora y, la faltante, será adquirida mediante instituciones especializadas en la donación de células reproductoras humanas. El mismo procedimiento podrá aplicarse a las parejas que realizando vida en común, no cumplan aún el requisito temporal para constituir el concubinato y decidan procrear. (Adic. Según Decreto No. 565, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 097, de fecha 11 de agosto de 2023).
 
 ###### Artículo 283.
 
@@ -2040,7 +1946,7 @@ II. Subrogación parcial, es la que se da, cuando la gestadora es contratada exc
 
 III. Subrogación onerosa, es la que se da cuando una mujer acepta embarazarse en lugar de otra, tal y como si se tratase de un servicio, por el cual se paga una cantidad cierta y determinada, además de los gastos de la gestación; y,
 
-IV. Subrogación altruista, es la que se da cuando una mujer acepta gestar por cuenta de otra de manera gratuita
+IV. Subrogación altruista, es la que se da cuando una mujer acepta gestar por cuenta de otra de manera gratuita.
 
 ###### Artículo 285.
 
@@ -2144,9 +2050,7 @@ Para justificar la filiación, son admisibles los medios de prueba biológicos, 
 
 En los juicios sobre investigación o impugnación de la paternidad, son admisibles todo tipo de pruebas de los grupos sanguíneos y otros marcadores genéticos, como el estudio del ácido desoxirribonucleico o análisis biológico molecular entre el hijo y el presunto padre o madre, con el objeto de probar la existencia o ausencia del vínculo, realizadas por instituciones o empresas legalmente autorizadas por la Secretaría de Salud o, en su caso, por laboratorios pertenecientes al Estado.
 
-*REFORMADO, P.O. 19 DE JUNIO DE 2026*
-
-El Juez o tribunal ordenará la realización de la pericial genética a costa de la Dependencia del Poder Ejecutivo que este designe, cuando la parte actora manifieste carecer de los recursos económicos para cubrir el costo de la prueba. Asimismo, se presumirá la filiación cuando el demandado se niegue, a someterse a dicha prueba. En el desconocimiento de paternidad o maternidad, la presunción anterior no aplica.
+El Juez o tribunal ordenará la realización de la pericial genética a costa de la Dependencia del Poder Ejecutivo que este designe, cuando la parte actora manifieste carecer de los recursos económicos para cubrir el costo de la prueba. Asimismo, se presumirá la filiación cuando el demandado se niegue, a someterse a dicha prueba. En el desconocimiento de paternidad o maternidad, la presunción anterior no aplica. (Ref. Según Decreto No. 420, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 073, de fecha 19 de junio de 2026.)
 
 #### Capítulo VII · De la Investigación de la Paternidad y la Maternidad
 
@@ -2156,7 +2060,7 @@ Las acciones de investigación de paternidad o maternidad, sólo pueden intentar
 
 ###### Artículo 303.
 
-Si los padres hubieren fallecido durante la minoría de edad de los hijos, tienen éstos derecho a intentar la acción antes de que cumplan veintidós años de nacidos
+Si los padres hubieren fallecido durante la minoría de edad de los hijos, tienen éstos derecho a intentar la acción antes de que cumplan veintidós años de nacidos.
 
 Si la pretensión se ha enderezado, después de la edad referida precedentemente o que sus pretendidos padres hayan muerto cuando el solicitante era mayor de edad, sólo dará merito para determinar la verdad biológica e identidad con los padres, sin que puedan reclamarse los derechos derivados de la filiación y a que se refiere el artículo 308 de este Código.
 
@@ -2176,9 +2080,9 @@ II. El hecho de que el hijo haya sido concebido durante el tiempo en que la madr
 
 III. La posesión de estado de hijo del padre o la madre supuestos;
 
-IV. La administración de alimentos por cualquiera de los probables progenitores. La posesión de estado de los hijos se justificará demostrando, por los medios ordinarios de prueba, que el descendiente ha sido tratado por el presunto padre o por su familia como hijo del primero, proveyendo a su subsistencia, educación y sano esparcimiento y,
+IV. La administración de alimentos por cualquiera de los probables progenitores. La posesión de estado de los hijos se justificará demostrando, por los medios ordinarios de prueba, que el descendiente ha sido tratado por el presunto padre o por su familia como hijo del primero, proveyendo a su subsistencia, educación y sano esparcimiento; y,
 
-V. Cualquier otra prueba a juicio del juez de lo Familiar
+V. Cualquier otra prueba a juicio del juez de lo Familiar.
 
 ###### Artículo 306.
 
@@ -2200,19 +2104,15 @@ III. A percibir la porción hereditaria que le corresponda; y,
 
 IV. A las demás funciones protectoras y normativas derivadas del vínculo.
 
-*ADICIONADO, P.O. 11 DE AGOSTO DE 2023*
+Los padres de la persona menor reconocida podrán decidir de manera libre el orden de los apellidos de sus hijos en los términos del párrafo primero del artículo 34 del presente Código,
 
-Los padres de la persona menor reconocida podrán decidir de manera libre el orden de los apellidos de sus hijos en los términos del párrafo primero del artículo 34 del presente Código, independientemente de si la madre hubiese registrado con anterioridad ante el oficial del registro civil.
+independientemente de si la madre hubiese registrado con anterioridad ante el oficial del registro civil. (Adic. Según Decreto No. 565, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 097, de fecha 11 de agosto de 2023).
 
-*ADICIONADO, P.O. 11 DE AGOSTO DE 2023*
-
-Lo anteriormente señalado, no será contrario al hecho de preservar el derecho de la persona menor de edad para que en el futuro pueda modificar el orden de los apellidos con los que fue registrada en su momento.
+Lo anteriormente señalado, no será contrario al hecho de preservar el derecho de la persona menor de edad para que en el futuro pueda modificar el orden de los apellidos con los que fue registrada en su momento. (Adic. Según Decreto No. 565, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 097, de fecha 11 de agosto de 2023).
 
 ###### Artículo 309.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE AGOSTO DE 2023*
-
-En los casos en que el demandado niegue la existencia del vínculo y en el juicio se demuestre plenamente la relación paterno-filial, en la sentencia que se dicte se le condenará al pago de alimentos retroactivos a partir del nacimiento de la hija o el hijo, en la parte que le corresponda, además de los gastos y honorarios del juicio, erogados por la actora y el costo de las pruebas biológicas, cuando éstas hayan sido realizadas por el Estado.
+En los casos en que el demandado niegue la existencia del vínculo y en el juicio se demuestre plenamente la relación paterno-filial, en la sentencia que se dicte se le condenará al pago de alimentos retroactivos a partir del nacimiento de la hija o el hijo, en la parte que le corresponda, además de los gastos y honorarios del juicio, erogados por la actora y el costo de las pruebas biológicas, cuando éstas hayan sido realizadas por el Estado. (Ref. Según Decreto No. 565, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 097, de fecha 11 de agosto de 2023).
 
 En este caso el juez, de oficio, exigirá al condenado que garantice el pago de los alimentos futuros o, en su defecto, ordenará el embargo precautorio de bienes para asegurar el cumplimiento de esta obligación.
 
@@ -2224,27 +2124,23 @@ El hecho de dar alimentos no constituye por sí solo prueba, ni aún presunción
 
 ###### Artículo 310 Bis.
 
-*ADICIONADO, P.O. 11 DE AGOSTO DE 2023*
-
 Cuando se compruebe la inexistencia de la relación paterno-filial, como consecuencia de actos fraudulentos, simulados o por la inoportuna valoración de las pruebas dentro de un juicio, con lo cual se dé origen al reconocimiento indebido de la paternidad, las personas que se hayan beneficiado por esas circunstancias perderán todos los derechos de carácter alimenticio, hereditario, así como aquellos otros que se deriven del parentesco.
 
-### Título NOVENO · DE LA ADOPCIÓN
+(Adic. Según Decreto No. 565, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 097, de fecha 11 de agosto de 2023).
+
+### TÍTULO NOVENO · DE LA ADOPCIÓN
 
 #### Capítulo I · Disposiciones Generales
 
 ###### Artículo 311.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE AGOSTO DE 2023*
+La adopción es el acto jurídico mediante el cual los cónyuges, concubinas o una persona mayor de edad asumen, respecto de uno o varios niños o adolescentes, incapaces o
 
-La adopción es el acto jurídico mediante el cual los cónyuges, concubinos o una persona mayor de edad asumen, respecto de uno o varios niños o adolescentes, incapaces o personas mayores de edad, los derechos y obligaciones inherentes del parentesco por consanguinidad.
+personas mayores de edad, los derechos y obligaciones inherentes del parentesco por consanguinidad. (Ref. Según Decreto No. 565, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 097, de fecha 11 de agosto de 2023).
 
-*REFORMADO, P.O. 11 DE AGOSTO DE 2023*
+Sólo procederá la adopción de personas mayores de edad cuando éstas tengan alguna incapacidad; o bien, cuando la persona que pretende adoptar cuide o la haya cuidado, protegido y le haya proveído de los medios necesarios para subsistir, contribuyendo a su desarrollo integral. (Ref. Según Decreto No. 565, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 097, de fecha 11 de agosto de 2023).
 
-Sólo procederá la adopción de personas mayores de edad cuando éstas tengan alguna incapacidad; o bien, cuando la persona que pretende adoptar cuide o la haya cuidado, protegido y le haya proveído de los medios necesarios para subsistir, contribuyendo a su desarrollo integral.
-
-*ADICIONADO, P.O. 11 DE AGOSTO DE 2023*
-
-La adopción puede beneficiar a personas de cualquier edad, siempre y cuando se cumplan con los requisitos de ley.
+La adopción puede beneficiar a personas de cualquier edad, siempre y cuando se cumplan con los requisitos de ley. (Adic. Según Decreto No. 565, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 097, de fecha 11 de agosto de 2023).
 
 ###### Artículo 312.
 
@@ -2254,9 +2150,7 @@ I. Que tiene medios bastantes para proveer a la subsistencia, educación y cuida
 
 II. Que la adopción sea benéfica para la persona que trata de adoptarse, atendiendo el interés superior de la misma;
 
-*REFORMADA, P.O. 11 DE AGOSTO DE 2023*
-
-III. Que el adoptante sea persona apta e idónea para adoptar, circunstancia que deberá ser acreditada mediante certificado debidamente expedido por el Sistema para el Desarrollo Integral de la Familia; y,
+III. Que el adoptante sea persona apta e idónea para adoptar, circunstancia que deberá ser acreditada mediante certificado debidamente expedido por el Sistema para el Desarrollo Integral de la Familia; y, (Ref. Según Decreto No. 565, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 097, de fecha 11 de agosto de 2023).
 
 IV. Toda resolución o medida que se dicte por los Tribunales en relación con los niños adoptados, se hará tomando en cuenta el interés superior de éstos.
 
@@ -2274,9 +2168,7 @@ Nadie puede ser adoptado por más de una persona, salvo en los casos previstos e
 
 El o los interesados en adoptar, deberán acreditar los siguientes requisitos:
 
-*REFORMADA, P.O. 11 DE AGOSTO DE 2023*
-
-I. Que tienen medios bastantes para proveer a la subsistencia y educación de la persona, como si se tratara de un miembro integrante de la familia, según las circunstancias y necesidades de quien se trata de adoptar;
+I. Que tienen medios bastantes para proveer a la subsistencia y educación de la persona, como si se tratara de un miembro integrante de la familia, según las circunstancias y necesidades de quien se trata de adoptar; (Ref. Según Decreto No. 565, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 097, de fecha 11 de agosto de 2023).
 
 II. Ser benéfica la adopción para el adoptado;
 
@@ -2290,15 +2182,13 @@ VI. Declarar su origen étnico, religión, historia médica, salvo el caso de ex
 
 VII. Haber sido aprobadas las cuentas de la tutela, si se tratare de adoptar a un pupilo.
 
-*ADICIONADO, P.O. 11 DE AGOSTO DE 2023*
-
-Toda resolución o medida que se dicte por los tribunales en relación con las niñas, niños y adolescentes adoptados, se hará siempre tomando en cuenta el interés superior de éstas.
+Toda resolución o medida que se dicte por los tribunales en relación con las niñas, niños y adolescentes adoptados, se hará siempre tomando en cuenta el interés superior de éstas. (Adic. Según Decreto No. 565, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 097, de fecha 11 de agosto de 2023).
 
 ###### Artículo 316.
 
-*REFORMADO, P.O. 11 DE AGOSTO DE 2023*
+El estudio para justificar las fracciones I, II, III y IV, del artículo 315, podrá ser realizado por el Sistema para el Desarrollo Integral de la Familia, o las instituciones que a juicio del juez sean suficientes. En el caso de los estudios y las certificaciones anteriormente referidas su sentido podrá ser ratificado ante el juez, de considerarlo necesario, para lo cual podrá citar a la representación que la Procuraduría de Protección de Niñas, Niños y Adolescentes para que de fe de tales hechos.
 
-El estudio para justificar las fracciones I, II III y IV, del artículo 315, podrá ser realizado por el Sistema para el Desarrollo Integral de la Familia, o las instituciones que a juicio del juez sean suficientes. En el caso de los estudios y las certificaciones anteriormente referidas su sentido podrá ser ratificado ante el juez, de considerarlo necesario, para lo cual podrá citar a la representación que (sic) la Procuraduría de Protección de Niñas, Niños y Adolescentes para que de fe de tales hechos.
+(Ref. Según Decreto No. 565, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 097, de fecha 11 de agosto de 2023).
 
 ###### Artículo 317.
 
@@ -2306,9 +2196,9 @@ El tutor no puede adoptar al pupilo, sino hasta después de que hayan sido defin
 
 ###### Artículo 318.
 
-*REFORMADO, P.O. 11 DE AGOSTO DE 2023*
-
 La persona que haya sido adoptada, podrá impugnar la adopción dentro del año siguiente a la mayoría de edad o a la fecha en que haya desaparecido la incapacidad. En el caso de personas mayores de edad, la impugnación podrá realizarse en cualquier tiempo.
+
+(Ref. Según Decreto No. 565, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 097, de fecha 11 de agosto de 2023).
 
 ###### Artículo 319.
 
@@ -2332,27 +2222,25 @@ IV. El Ministerio Público del lugar del domicilio del adoptado, cuando éste no
 
 V. Las instituciones de asistencia social, públicas o privadas, que hubieren acogido al menor o al incapacitado que se pretenda adoptar.
 
-*ADICIONADO, P.O. 11 DE AGOSTO DE 2023*
-
-El consentimiento podrá ser otorgado ante la Procuraduría de Protección de Niñas, Niños y Adolescentes o ante el juez, previa identificación fehaciente de quien deba otorgarlo, mismo que surtirá todos sus efectos legales a partir de ese momento.
+El consentimiento podrá ser otorgado ante la Procuraduría de Protección de Niñas, Niños y Adolescentes o ante el juez, previa identificación fehaciente de quien deba otorgarlo, mismo que surtirá todos sus efectos legales a partir de ese momento. (Adic. Según Decreto No. 565, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 097, de fecha 11 de agosto de 2023).
 
 ###### Artículo 322.
 
 Si la persona que se va a adoptar tiene más de doce años, también se necesita su consentimiento para la adopción. En el caso de las personas incapaces, será necesario su consentimiento, cuando fuese posible la expresión indubitable de su voluntad.
 
-*ADICIONADO, P.O. 11 DE AGOSTO DE 2023*
-
-Los menores de doce años tendrán derecho a ser escuchados durante cualquier momento del procedimiento y hasta antes de que se dicte la resolución respectiva.
+Los menores de doce años tendrán derecho a ser escuchados durante cualquier momento del procedimiento y hasta antes de que se dicte la resolución respectiva. (Adic. Según Decreto No. 565, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 097, de fecha 11 de agosto de 2023).
 
 ###### Artículo 323.
 
-*REFORMADO, P.O. 11 DE AGOSTO DE 2023*
-
 Si el tutor o el Ministerio Público, sin causa justificada, no consienten en la adopción, podrá suplir el consentimiento el Presidente Municipal mediante el Sistema Municipal para el Desarrollo Integral de la Familia del lugar en que resida el incapacitado, cuando encontrare que la adopción es notoriamente conveniente para los intereses morales y materiales de éste.
+
+(Ref. Según Decreto No. 565, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 097, de fecha 11 de agosto de 2023).
 
 ###### Artículo 324.
 
-(DEROGADO, P.O. 11 DE AGOSTO DE 2023)
+Derogado.
+
+*Derogado según Decreto No. 565, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 097, de fecha 11 de agosto de 2023).*
 
 ###### Artículo 325.
 
@@ -2390,15 +2278,13 @@ II. Cuando el adoptado desee conocer sus antecedentes familiares, siempre y cuan
 
 ###### Artículo 332.
 
-*REFORMADO, P.O. 11 DE AGOSTO DE 2023*
-
 También pueden adoptar las personas que tengan vínculo de parentesco consanguíneo o por afinidad, con el menor o incapaz.
+
+(Ref. Según Decreto No. 565, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 097, de fecha 11 de agosto de 2023).
 
 ###### Artículo 333.
 
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2016*
-
-Cuando se han cumplido cabalmente las obligaciones de protección, afecto, cuidado de la salud y educación del adoptado, según informes del Ministerio Público o de la Procuraduría de Protección de Niñas, Niños y Adolescentes, en su caso, el Juez de Primera Instancia decretará la adopción, aunque la persona menor de edad haya alcanzado la mayoría de edad.
+Cuando se han cumplido cabalmente las obligaciones de protección, afecto, cuidado de la salud y educación del adoptado, según informes del Ministerio Público o de la Procuraduría de Protección de Niñas, Niños y Adolescentes, en su caso, el Juez de Primera Instancia decretará la adopción, aunque la persona menor de edad haya alcanzado la mayoría de edad. (Ref. Según Decreto No. 59 del 22 de diciembre de 2016, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 158 del 28 de diciembre de 2016).
 
 ###### Artículo 334.
 
@@ -2406,17 +2292,13 @@ Los adoptantes tendrán el deber de informar al adoptivo, sobre la forma de adve
 
 ###### Artículo 335.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE DICIEMBRE DE 2016*
-
-El Sistema Estatal para el Desarrollo Integral de la Familia, a través de la Procuraduría de Protección de Niñas, Niños y Adolescentes, debe consentir en la adopción, cuando el menor de edad o los menores de edad que se pretendan adoptar, se encuentren por cualquier medio bajo su cuidado, y existan las circunstancias siguientes:
+El Sistema Estatal para el Desarrollo Integral de la Familia, a través de la Procuraduría de Protección de Niñas, Niños y Adolescentes, debe consentir en la adopción, cuando el menor de edad o los menores de edad que se pretendan adoptar, se encuentren por cualquier medio bajo su cuidado, y existan las circunstancias siguientes: (Ref. Según Decreto No. 59 del 22 de diciembre de 2016, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 158 del 28 de diciembre de 2016).
 
 I. No haya quien ejerza la patria potestad o tutela sobre los mismos;
 
 II. Habiendo quien debiera ejercer la patria potestad, haya sido declarada su pérdida mediante sentencia ejecutoriada; y,
 
-*REFORMADA, P.O. 24 DE MAYO DE 2023*
-
-III. Se trate de niñas, niños o adolescentes expósitos o abandonados por más de sesenta días naturales, salvo que la Procuraduría de Protección de Niñas, Niños y Adolescentes no cuente con los elementos suficientes que den certeza sobre la situación de expósito o abandono de las niñas, niños o adolescentes, según corresponda. En este caso, podrá extender el plazo hasta por sesentas (sic) días naturales más.
+III. Se trate de niñas, niños o adolescentes expósitos o abandonados por más de sesenta días naturales, salvo que la Procuraduría de Protección de Niñas, Niños y Adolescentes no cuente con los elementos suficientes que den certeza sobre la situación de expósito o abandono de las niñas, niños o adolescentes, según corresponda. En este caso, podrá extender el plazo hasta por sesentas días naturales más. (Ref. Según Dec. 434, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 063, del 24 de mayo del 2023).
 
 #### Capítulo III · De la Custodia Familiar Preadoptiva
 
@@ -2424,15 +2306,11 @@ III. Se trate de niñas, niños o adolescentes expósitos o abandonados por más
 
 Por custodia familiar preadoptiva se entiende al período previo de convivencia del menor de edad con su previsible familia adoptiva, con el fin de que el niño, viva lo más pronto posible en un ambiente familiar y, para comprobar que las relaciones que se establezcan entre ellos, pronostiquen un buen desarrollo de los lazos familiares.
 
-*REFORMADO, P.O. 11 DE AGOSTO DE 2023*
-
-Lo mismo se aplicará en cuanto a las personas acogidas por un matrimonio o concubinato, o para cualquier persona que pretenda adoptar al menor, incapaz o adulto mayor.
+Lo mismo se aplicará en cuanto a las personas acogidas por un matrimonio o concubinato, o para cualquier persona que pretenda adoptar al menor, incapaz o adulto mayor. (Ref. Según Decreto No. 565, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 097, de fecha 11 de agosto de 2023).
 
 ###### Artículo 337.
 
-*REFORMADO, P.O. 24 DE MAYO DE 2023*
-
-La casa de asistencia social pública o privada que tenga acogido a una niña, niño o adolescente por su estado de desamparo más de sesenta días naturales y ha elevado la solicitud judicial de pérdida de la patria potestad o de adopción, lo podrá dar en custodia familiar preadoptiva, que se formalizará ante el juez a petición de quien acogió al infante, siempre que los acogedores reúnan los requisitos necesarios para adoptar, excepto el consentimiento de los que ejercen la patria potestad, y hayan sido seleccionados mirando el interés superior del niño.
+La casa de asistencia social pública o privada que tenga acogido a una niña, niño o adolescente por su estado de desamparo más de sesenta días naturales y ha elevado la solicitud judicial de pérdida de la patria potestad o de adopción, lo podrá dar en custodia familiar preadoptiva, que se formalizará ante el juez apetición de quien acogió al infante, siempre que los acogedores reúnan los requisitos necesarios para adoptar, excepto el consentimiento de los que ejercen la patria potestad, y hayan sido seleccionados mirando el interés superior del niño. (Ref. Según Dec. 434, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 063, del 24 de mayo del 2023).
 
 ###### Artículo 338.
 
@@ -2444,9 +2322,7 @@ La casa de asistencia pública o privada podrá formalizar, asimismo, una custod
 
 ###### Artículo 340.
 
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2016*
-
-El desarrollo de la custodia familiar preadoptiva será vigilado por la Procuraduría de Protección de Niñas, Niños y Adolescentes, el Ministerio Público y en caso de anomalías las pondrá del conocimiento al juez para que dicte las medidas de protección necesarias; lo relativo a administración de bienes, si los hubiera, se aplicarán las reglas de la tutela.
+El desarrollo de la custodia familiar preadoptiva será vigilado por la Procuraduría de Protección de Niñas, Niños y Adolescentes, el Ministerio Público y en caso de anomalías las pondrá del conocimiento al juez para que dicte las medidas de protección necesarias; lo relativo a administración de bienes, si los hubiera, se aplicarán las reglas de la tutela. (Ref. Según Decreto No. 59 del 22 de diciembre de 2016, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 158 del 28 de diciembre de 2016).
 
 ###### Artículo 341.
 
@@ -2464,9 +2340,7 @@ La adopción por extranjeros promovida por ciudadanos de otro país, con residen
 
 ###### Artículo 344.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE MAYO DE 2017*
-
-El extranjero o pareja de extranjeros que no residan en México, están obligados a presentar su visa de visitante con fines de adopción. Además presentarán los pretendientes adoptantes, la autorización de un certificado debidamente legalizado y traducido, si está escrito en otro idioma, el cual deberá ser expedido por una institución autorizada en su país de origen y relacionada con la protección de menores, en el que conste que el solicitante tiene capacidad jurídica para adoptar, según las leyes de ese país, atendiendo a sus aptitudes física, moral, psicológica y económica.
+El extranjero o pareja de extranjeros que no residan en México, están obligados a presentar su visa de visitante con fines de adopción. Además presentarán los pretendientes adoptantes, la autorización de un certificado debidamente legalizado y traducido, si está escrito en otro idioma, el cual deberá ser expedido por una institución autorizada en su país de origen y relacionada con la protección de menores, en el que conste que el solicitante tiene capacidad jurídica para adoptar, según las leyes de ese país, atendiendo a sus aptitudes física, moral, psicológica y económica. (Ref. Por Decreto No. 124, publicado en el P.O. No. 065 del 24 de mayo de 2017).
 
 El Sistema Estatal para el Desarrollo Integral de la Familia, hará un informe detallado sobre la identidad del pretendido adoptante, su adaptabilidad, medio escolar, familiar, social y desde luego sus necesidades particulares tales como su origen étnico, religioso y cultural y a fin de que la colocación en adopción, resulten para el adoptado de supremo beneficio, así como las condiciones idóneas de los que pretenden adoptar.
 
@@ -2482,13 +2356,11 @@ También exhibirá la autorización otorgada por las autoridades del país de lo
 
 Los adoptantes quedan en la obligación de informar una vez durante el primer año y, posteriormente, cuantas veces se le requiera, sobre las condiciones en que se desarrolla el nuevo vínculo paterno filial, la salud y el trato que recibe el menor, al juez de la adopción o al consulado mexicano en su país.
 
-*REFORMADO, P.O. 16 DE AGOSTO DE 2013*
-
-Las adopciones internacionales serán tramitadas personalmente por los pretensos adoptantes.
+Las adopciones internacionales serán tramitadas personalmente por los pretensos adoptantes. (Ref. Según Decreto No. 944 de 30 de julio de 2013, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 099 de 16 de agosto de 2013).
 
 Una vez ejecutoriada la sentencia, se entregará copia debidamente autenticada al Sistema Estatal para el Desarrollo Integral de la Familia, para que gestione ante la Secretaría de Relaciones Exteriores, la certificación y validación de la adopción efectuada.
 
-### Título DÉCIMO · DE LA PATRIA POTESTAD
+### TÍTULO DÉCIMO · DE LA PATRIA POTESTAD
 
 #### Capítulo I · Disposiciones Generales
 
@@ -2500,9 +2372,7 @@ Quien ejerza la patria potestad, debe procurar el respeto y el acercamiento cons
 
 ###### Artículo 348.
 
-*REFORMADO, P.O. 19 DE AGOSTO DE 2016*
-
-Los hijos menores de edad, están bajo la patria potestad mientras exista alguno de los ascendientes que deba ejercerla conforme a la ley.
+Los hijos menores de edad, están bajo la patria potestad mientras exista alguno de los ascendientes que deba ejercerla conforme a la ley. (Ref. Según Decreto No. 613 de 26 de julio de 2016, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 101 de 19 de agosto de 2016).
 
 ###### Artículo 349.
 
@@ -2512,13 +2382,15 @@ La patria potestad se ejerce sobre la persona y bienes de los hijos. Su ejercici
 
 La patria potestad sobre los hijos se ejerce por los padres. Cuando por cualquier circunstancia deje de ejercerla alguno de ellos, corresponderá su ejercicio al otro.
 
-*ADICIONADO [N. DE E. REFORMADO], P.O. 11 DE AGOSTO DE 2023*
+A falta de ambos padres o por cualquier otra circunstancia prevista en este Código, ejercerán la patria potestad sobre los menores, los ascendientes en segundo grado en el orden que determine el juez de lo Familiar, tomando en cuenta las circunstancias del caso.
 
-En el caso de menores que se encuentren a disposición de la Procuraduría de Protección de Niñas, Niños y Adolescentes y que después de treinta días no haya sido posible reincorporarlos a su seno familiar con sus padres, los abuelos podrán ejercer los derechos y obligaciones derivados de la patria potestad y Guarda y Custodia, de conformidad a lo que decida el Juez de lo Familiar en concordancia con el respeto al interés superior del niño, niña o adolescente.
+En el caso de menores que se encuentren a disposición de la Procuraduría de Protección de Niñas, Niños y Adolescentes y que después de treinta días no haya sido posible reincorporarlos a su seno familiar con sus padres, los abuelos podrán ejercer los derechos y obligaciones derivados de la patria potestad y Guarda y Custodia, de conformidad a lo que decida el Juez de lo Familiaren concordancia con el respeto al interés superior del niño, niña o
 
-*ADICIONADO, P.O. 11 DE AGOSTO DE 2023*
+adolescente. (Adic. Según Decreto No. 565, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 097, de fecha 11 de agosto de 2023).
 
-Cuando se ignore el domicilio o su lugar de residencia, deberán ser llamados mediante edictos, mismos que serán publicados por única ocasión en el Periódico Oficial del Estado, así como en uno de los diarios de mayor circulación de la localidad, con la finalidad de que las personas interesadas acudan en un plazo de quince días hábiles contados a partir de la última publicación a ejercer su derecho, en caso contrario, se procederá conforme a derecho.
+Cuando se ignore el domicilio o su lugar de residencia, deberán ser llamados mediante edictos, mismos que serán publicados por única ocasión en el Periódico Oficial del Estado, así como en uno de los diarios de mayor circulación de la localidad, con la finalidad de que
+
+las personas interesadas acudan en un plazo de quince días hábiles contados a partir de la última publicación a ejercer su derecho, en caso contrario, se procederá conforme a derecho. (Adic. Según Decreto No. 565, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 097, de fecha 11 de agosto de 2023).
 
 ###### Artículo 351.
 
@@ -2540,17 +2412,11 @@ Los que ejercen la patria potestad, aún cuando no tengan la custodia, tienen el
 
 No podrán impedirse, sin justa causa, las relaciones personales entre el menor y sus parientes. En caso de oposición, a petición de cualquiera de ellos, el juez resolverá lo conducente en atención al interés superior del menor. Sólo por mandato judicial podrá limitarse, suspenderse o perderse el derecho de convivencia a que se refiere el párrafo anterior, así como en los casos de suspensión o pérdida de la patria potestad, conforme a las modalidades que para su ejercicio se establezca en el convenio o resolución judicial.
 
-*ADICIONADO, P.O. 11 DE AGOSTO DE 2023*
+En el caso de que el progenitor que ejerza la guarda y custodia del menor, impida de manera reiterada la realización del derecho de visitas de convivencia, sin que para ello exista un impedimento legal, o causa grave que lo justifique, el Juez atendiendo las circunstancias particulares del caso, podrá decretar el cambio de la guarda y custodia al otro progenitor, cuidando en todo momento preservar el interés superior de la niña, niño o adolescente. (Adic. Según Decreto No. 565, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 097, de fecha 11 de agosto de 2023).
 
-En el caso de que el progenitor que ejerza la guarda y custodia del menor, impida de manera reiterada la realización del derecho de visitas de convivencia, sin que para ello exista un impedimento legal, o causa grave que lo justifique, el Juez atendiendo las circunstancias particulares del caso, podrá decretar el cambio de la guarda y custodia al otro progenitor, cuidando en todo momento preservar el interés superior de la niña, niño o adolescente.
+En todo momento deberá escucharse a las niñas, niños y adolescentes, de conformidad con el grado de su madurez y entendimiento de la situación que se presenta, en relación al tiempo, forma y modo, para que ellos consideren cómo dicho cambio les beneficiará progresivamente de manera emocional. (Adic. Según Decreto No. 565, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 097, de fecha 11 de agosto de 2023).
 
-*ADICIONADO, P.O. 11 DE AGOSTO DE 2023*
-
-En todo momento deberá escucharse a las niñas, niños y adolescentes, de conformidad con el grado de su madurez y entendimiento de la situación que se presenta, en relación al tiempo, forma y modo, para que ellos consideren cómo dicho cambio les beneficiará progresivamente de manera emocional.
-
-*ADICIONADO, P.O. 11 DE AGOSTO DE 2023*
-
-Quienes ejerzan la patria potestad y la guarda y custodia, acordarán sobre el nuevo régimen de visitas y convivencias, entre la persona menor y el otro progenitor.
+Quienes ejerzan la patria potestad y la guarda y custodia, acordarán sobre el nuevo régimen de visitas y convivencias, entre la persona menor y el otro progenitor. (Adic. Según Decreto No. 565, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 097, de fecha 11 de agosto de 2023).
 
 ###### Artículo 355.
 
@@ -2578,13 +2444,9 @@ Para los efectos del artículo anterior, quienes ejerzan la patria potestad o te
 
 La facultad de corregir, no implica infligir al menor de edad actos de fuerza que atenten contra su integridad física o psíquica en los términos de lo dispuesto por los artículos 231 y 232 de este Código.
 
-*ADICIONADO, P.O. 24 DE MAYO DE 2023*
+Las niñas, niños y adolescentes tienen derecho a recibir orientación, educación, cuidado y crianza de su madre, su padre o de quienes ejerzan la patria potestad, tutela o guarda y custodia, así como de los encargados y el personal de instituciones educativas, deportivas, religiosas, de salud, de asistencia social, de cuidado, penales o de cualquier otra índole. (Adic. Según Dec. 434, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 063, del 24 de mayo del 2023).
 
-Las niñas, niños y adolescentes tienen derecho a recibir orientación, educación, cuidado y crianza de su madre, su padre o de quienes ejerzan la patria potestad, tutela o guarda y custodia, así como de los encargados y el personal de instituciones educativas, deportivas, religiosas, de salud, de asistencia social, de cuidado, penales o de cualquier otra índole.
-
-*ADICIONADO, P.O. 24 DE MAYO DE 2023*
-
-Queda prohibido que la madre, padre o cualquier persona que ejerza la patria potestad, tutela o guarda, custodia y crianza de niñas, niños y adolescentes, utilice el castigo corporal o humillante, según lo dispuesto por la fracción VIII del artículo 42 de la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado, como forma de corrección o disciplina de niñas, niños o adolescentes.
+Queda prohibido que la madre, padre o cualquier persona que ejerza la patria potestad, tutela o guarda, custodia y crianza de niñas, niños y adolescentes, utilice el castigo corporal o humillante, según lo dispuesto por la fracción VIII del artículo 42 de la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado, como forma de corrección o disciplina de niñas, niños o adolescentes. (Adic. Según Dec. 434, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 063, del 24 de mayo del 2023).
 
 ###### Artículo 360.
 
@@ -2592,7 +2454,9 @@ El que está sujeto a la patria potestad no puede comparecer en juicio, ni contr
 
 En caso de irracional disenso, resolverá el juez.
 
-#### Capítulo II · De los Efectos de la Patria Potestad Respecto de los Bienes del Hijo
+#### CAPÍTULO II · De los Efectos de la Patria Potestad Respecto
+
+de los Bienes del Hijo
 
 ###### Artículo 361.
 
@@ -2600,9 +2464,7 @@ Los que ejercen la patria potestad son legítimos representantes de los que est�
 
 ###### Artículo 362.
 
-*REFORMADO, P.O. 16 DE AGOSTO DE 2013*
-
-Cuando la patria potestad se ejerza a la vez por el padre y por la madre, o por el abuelo y la abuela, o por los adoptantes, el administrador de los bienes será nombrado por mutuo acuerdo, por escrito que se ratificará ante Juez o Notario Público; pero el designado consultará en todos los negocios a su cónyuge y requerirá su consentimiento expreso para los actos de dominio de la administración.
+Cuando la patria potestad se ejerza a la vez por el padre y por la madre, o por el abuelo y la abuela, o por los adoptantes, el administrador de los bienes será nombrado por mutuo acuerdo, por escrito que se ratificará ante Juez o Notario Público; pero el designado consultará en todos los negocios a su cónyuge y requerirá su consentimiento expreso para los actos de dominio de la administración. (Ref. Según Decreto No. 944 de 30 de julio de 2013, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 099 de 16 de agosto de 2013).
 
 ###### Artículo 363.
 
@@ -2666,23 +2528,15 @@ Al efecto, el precio de la venta se depositará en una institución de crédito,
 
 El derecho de usufructo concedido a las personas que ejercen la patria potestad, se extingue, debiendo entregar bienes y cuentas:
 
-I. (DEROGADA, P.O. 19 DE AGOSTO DE 2016)
+I. Derogada. (Según Decreto No. 613 de 26 de julio de 2016, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 101 de 19 de agosto de 2016).
 
-*REFORMADA, P.O. 11 DE AGOSTO DE 2023*
+II. Por la mayor edad de los descendientes; (Ref. Según Decreto No. 565, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 097, de fecha 11 de agosto de 2023).
 
-II. Por la mayor edad de los descendientes;
+III. Por la pérdida de la patria potestad; (Ref. Según Decreto No. 565, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 097, de fecha 11 de agosto de 2023).
 
-*REFORMADA, P.O. 11 DE AGOSTO DE 2023*
+IV. Por renuncia; y (Ref. Según Decreto No. 565, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 097, de fecha 11 de agosto de 2023).
 
-III. Por la pérdida de la patria potestad;
-
-*REFORMADA, P.O. 11 DE AGOSTO DE 2023*
-
-IV. Por renuncia; y,
-
-*ADICIONADA, P.O. 11 DE AGOSTO DE 2023*
-
-V. Por la resolución judicial que determine la revocación de la adopción.
+V. Por la resolución judicial que determine la revocación de la adopción. (Adic. Según Decreto No. 565, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 097, de fecha 11 de agosto de 2023).
 
 ###### Artículo 375.
 
@@ -2696,15 +2550,13 @@ Estas medidas se tomarán a instancias de las personas interesadas, del menor cu
 
 ###### Artículo 377.
 
-*REFORMADO, P.O. 19 DE AGOSTO DE 2016*
-
-Las personas que ejerzan la patria potestad deben entregar a sus hijos, cuando lleguen a la mayoría (sic) edad, todos los bienes y frutos que les pertenecen.
+Las personas que ejerzan la patria potestad deben entregar a sus hijos, cuando lleguen a la mayoría edad, todos los bienes y frutos que les pertenecen. (Ref. Según Decreto No. 613 de 26 de julio de 2016, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 101 de 19 de agosto de 2016).
 
 ###### Artículo 378.
 
 En los bienes muebles e inmuebles transmitidos al descendiente por donación o testamento, se puede estipular que no sean administrados o usufructuados por los padres. En este caso, si no se designa al administrador, se nombrará un tutor especial encargado de esos bienes, que podrán recibir hasta la mitad del usufructo que les corresponderían a los titulares de la patria potestad.
 
-#### Capítulo III · De la Terminación, Perdida y Suspensión de la Patria Potestad
+#### CAPÍTULO III · De la Terminación, Perdida y Suspensión de la Patria Potestad
 
 ###### Artículo 379.
 
@@ -2712,7 +2564,7 @@ La patria potestad se acaba:
 
 I. Con la muerte del que la ejerce, si no hay otra persona en quien recaiga;
 
-II. (DEROGADA, P.O. 19 DE AGOSTO DE 2016)
+II. Derogada. (Según Decreto No. 613 de 26 de julio de 2016, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 101 de 19 de agosto de 2016).
 
 III. Por mayoria edad del hijo; y,
 
@@ -2726,9 +2578,7 @@ I. Cuando el que la ejerce sea condenado expresamente a la pérdida de ese derec
 
 II. Cuando el que la ejerce incurra en conducta de violencia familiar previstas en los artículos 231 y 232 de este Código, en contra de las personas sobre las cuales la ejerza;
 
-*REFORMADA, P.O. 24 DE MAYO DE 2023*
-
-III. Por la exposición que el padre o la madre hiciere de sus hijos, o porque los dejen abandonados por más de sesenta días naturales. Cuando el hijo se encuentre acogido en una institución de asistencia social, sea pública o privada, aplicará el mismo término.
+III. Por la exposición que el padre o la madre hiciere de sus hijos, o porque los dejen abandonados por más de sesenta días naturales. Cuando el hijo se encuentre acogido en una institución de asistencia social, sea pública o privada, aplicará el mismo término; (Ref. Según Decreto No. 434, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 063, del 24 de mayo de 2023).
 
 IV. Cuando el que la ejerza sea condenado por la comisión de un delito doloso en el que la víctima sea el menor;
 
@@ -2740,17 +2590,11 @@ VII. Cuando se incumpla con el deber irrenunciable de otorgar alimentos a los hi
 
 VIII. En los casos que por ministerio de ley un menor de edad que por dos o más ocasiones haya tenido que ser ingresado nuevamente al Sistema Estatal para el Desarrollo Integral de la Familia, por la comisión de un hecho delictivo cometido en su agravio por quien ejerce la patria potestad, existiendo compromiso debidamente ratificado de no reincidir en dicha conducta;
 
-*REFORMADA, P.O. 11 DE AGOSTO DE 2023*
+IX. Cuando haya dependencia por alcohol, estupefacientes o psicotrópicos u otras formas graves de fármaco-dependencia y se rehúse al tratamiento, comprometiendo la salud, la seguridad o la integridad de las niñas, niños y adolescentes; (Ref. Según Decreto No. 565, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 097, de fecha 11 de agosto de 2023).
 
-IX. Cuando haya dependencia por alcohol, estupefacientes o psicotrópicos u otras formas graves de fármaco-dependencia y se rehúse al tratamiento, comprometiendo la salud, la seguridad o la integridad de las niñas, niños y adolescentes;
+X. Cuando el que la ejerza padezca alguna afección originada por enfermedad o deficiencia persistente de carácter psiquiátrico, probado por personal calificado y se rehúse al tratamiento, comprometiendo la salud y el adecuado desarrollo del menor; y, (Ref. Según Decreto 565, publicado en el Periódico Oficial “El Estado de Sinaloa”, No. 097, de fecha 11 de agosto de 2023).
 
-*REFORMADA [N. DE E. REPUBLICADA], P.O. 11 DE AGOSTO DE 2023*
-
-X. Cuando el que la ejerza padezca alguna afección originada por enfermedad o deficiencia persistente de carácter psiquiátrico, probado por personal calificado y se rehúse al tratamiento, comprometiendo la salud y el adecuado desarrollo del menor; y
-
-*ADICIONADA [N. DE E. REFORMADA], P.O. 11 DE AGOSTO DE 2023*
-
-XI. Cuando el que la ejerza prive al menor de edad de cualquier tipo de supervisión o atención indispensable para su desarrollo integral.
+XI. Cuando el que la ejerza prive al menor de edad de cualquier tipo de supervisión o atención indispensable para su desarrollo integral. (Ref. Según Decreto 565, publicado en el Periódico Oficial “El Estado de Sinaloa”, No. 097, de fecha 11 de agosto de 2023).
 
 Acreditada la pérdida de la patria potestad respecto de un menor de edad, el juez en la misma sentencia, deberá tomar las medidas preventivas respecto de los demás menores de edad sobre los cuales se continúe ejerciendo la misma.
 
@@ -2772,21 +2616,13 @@ El nuevo cónyuge no ejercerá la patria potestad sobre los hijos del matrimonio
 
 La patria potestad se suspende:
 
-*REFORMADA, P.O. 11 DE AGOSTO DE 2023*
+I. Por discapacidad declarada judicialmente; (Ref. Según Decreto 565, publicado en el Periódico Oficial “El Estado de Sinaloa”, No. 097, de fecha 11 de agosto de 2023).
 
-I. Por discapacidad declarada judicialmente;
+II. Por la ausencia declarada en forma; (Ref. Según Decreto 565, publicado en el Periódico Oficial “El Estado de Sinaloa”, No. 097, de fecha 11 de agosto de 2023)
 
-*REFORMADA [N. DE E. REPUBLICADA], P.O. 11 DE AGOSTO DE 2023*
+III. Por sentencia condenatoria que imponga como pena esta suspensión; y (Ref. Según Decreto 565, publicado en el Periódico Oficial “El Estado de Sinaloa”, No. 097, de fecha 11 de agosto de 2023).
 
-II. Por la ausencia declarada en forma;
-
-*REFORMADA [N. DE E. REPUBLICADA], P.O. 11 DE AGOSTO DE 2023*
-
-III. Por sentencia condenatoria que imponga como pena esta suspensión; y
-
-*ADICIONADA [N. DE E. REFORMADA], P.O. 11 DE AGOSTO DE 2023*
-
-IV. Por impedir que se cumpla adecuadamente con el régimen de visitas y convivencias que haya sido decretado por la autoridad competente o en el convenio celebrado y aprobado judicialmente.
+IV. Por impedir que se cumpla adecuadamente con el régimen de visitas y convivencias que haya sido decretado por la autoridad competente o en el convenio celebrado y aprobado judicialmente. (Ref. Según Decreto 565, publicado en el Periódico Oficial “El Estado de Sinaloa”, No. 097, de fecha 11 de agosto de 2023).
 
 ###### Artículo 385.
 
@@ -2828,9 +2664,7 @@ IV. Documento que acredite el derecho de custodia; y,
 
 V. Certificación expedida por autoridad competente en donde el menor de edad tenga su residencia habitual, tomando en cuenta si la sustracción es nacional o internacional.
 
-*REFORMADO, P.O. 16 DE AGOSTO DE 2013*
-
-Las autoridades judiciales y administrativas competentes en la restitución de menores, actuarán con eficacia y adoptarán las medidas necesarias para conseguir la pronta restitución, lo que incluye la custodia provisional si fuere procedente. Dicha solicitud deberá ser resuelta en un plazo de cuarenta y cinco días.
+Las autoridades judiciales y administrativas competentes en la restitución de menores, actuarán con eficacia y adoptarán las medidas necesarias para conseguir la pronta restitución, lo que incluye la custodia provisional si fuere procedente. Dicha solicitud deberá ser resuelta en un plazo de cuarenta y cinco días. (Ref. Según Decreto No. 944 de 30 de julio de 2013, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 099 de 16 de agosto de 2013).
 
 Cuando exista oposición o resistencia, se hará a través de los medios de apremio que la Ley previene.
 
@@ -2878,15 +2712,19 @@ Deberá asegurarse el ejercicio y disfrute pacifico de la protección del derech
 
 En caso de conflicto de leyes, cuando el menor se encontrare en otra entidad federativa o en el extranjero, se le aplicará la Ley más favorable, teniendo en cuenta el interés superior del niño.
 
-#### Capítulo IV BIS · De la Restitución de la Patria Potestad, Cuidado, Guarda y Custodia
+#### Capítulo IV BIS · De la Restitución de la Patria Potestad, Cuidado, Guarda y
+
+Custodia
+
+(Adic. Según Decreto 565, publicado en el Periódico Oficial “El Estado de Sinaloa”, No. 097, de fecha 11 de agosto de 2023).
 
 ###### Artículo 393 Bis.
 
-*ADICIONADO, P.O. 11 DE AGOSTO DE 2023*
-
 En los casos de pérdida de patria potestad, cuidado, guarda y custodia de las niñas, niños y adolescentes, el progenitor que desee recuperarla podrá solicitar al juez, una vez transcurridos 365 días a partir del día en que causó ejecutoria la resolución que lo privo de ese derecho, para que realice una revaloración de su situación actual, a efecto de que se evalué la posibilidad de que ostente nuevamente la capacidad de ejercer satisfactoriamente estos derechos.
 
-### Título DÉCIMO PRIMERO · DE LA TUTELA
+(Adic. Según Decreto 565, publicado en el Periódico Oficial “El Estado de Sinaloa”, No. 097, de fecha 11 de agosto de 2023).
+
+### TÍTULO DÉCIMO PRIMERO · DE LA TUTELA
 
 #### Capítulo I · Disposiciones Generales
 
@@ -2908,7 +2746,7 @@ I. Los menores de edad; y,
 
 II. Los que siendo mayores de edad, sufren enfermedad reversible o irreversible, o presentan estado de discapacidad, sea físico, sensorial, intelectual, emocional, mental o varias de ellas y que consecuencia de ello, no pueden gobernarse, obligarse o manifestar su voluntad, por sí mismos o por otro medio que la supla.
 
-*DEROGADO SEGUNDO PÁRRAFO, P.O. 19 DE AGOSTO DE 2016*
+*Derogado. (Según Decreto No. 613 de 26 de julio de 2016, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 101 de 19 de agosto de 2016).*
 
 ###### Artículo 396.
 
@@ -2934,9 +2772,7 @@ Cuando los intereses de alguno o algunos de los incapaces, sujetos a la misma tu
 
 ###### Artículo 400.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE DICIEMBRE DE 2016*
-
-Cuando fallezca una persona que ejerza la patria potestad sobre un incapacitado a quien deba nombrarse tutor, su ejecutor testamentario y en caso de intestado los parientes y personas con quienes haya vivido, están obligadas a dar parte del fallecimiento al juez, dentro de ocho días, a fin de que provea a la tutela, bajo la pena de uno a cinco veces el valor diario de la Unidad de Medida y Actualización, de multa.
+Cuando fallezca una persona que ejerza la patria potestad sobre un incapacitado a quien deba nombrarse tutor, su ejecutor testamentario y en caso de intestado los parientes y personas con quienes haya vivido, están obligadas a dar parte del fallecimiento al juez, dentro de ocho días, a fin de que provea a la tutela, bajo la pena de uno a cinco veces el valor diario de la Unidad de Medida y Actualización, de multa. (Ref. Por Decreto No. 58, publicado en el P.O. No. 158 del 28 de diciembre de 2016).
 
 Los oficiales del registro civil, las autoridades administrativas y las judiciales tienen obligación de dar aviso a los jueces de los casos en que sea necesario nombrar tutor y que lleguen a su conocimiento en el ejercicio de sus funciones.
 
@@ -2958,9 +2794,7 @@ Si al cumplirse esta continuare el impedimento, el incapaz se sujetará a nueva 
 
 Los hijos menores de edad de un incapacitado quedarán bajo la patria potestad del ascendiente que corresponda conforme a la ley, y no habiéndolo, se les proveerá de tutor.
 
-*REFORMADO, P.O. 11 DE AGOSTO DE 2023*
-
-El cargo de tutor para las personas referidas en la fracción II del artículo 395 de este Código, durará el tiempo que subsista la interdicción cuando sea ejercido por los descendientes o por los ascendientes. El cónyuge o concubino tendrá la obligación de desempeñar ese cargo mientras ostente tal calidad. Los terceros que desempeñen la tutela de que se trata tienen derecho a que se les releve de ella a los diez años de ejercerla.
+El cargo de tutor para las personas referidas en la fracción II del artículo 395 de este Código, durará el tiempo que subsista la interdicción cuando sea ejercido por los descendientes o por los ascendientes. El cónyuge o concubino tendrá la obligación de desempeñar ese cargo mientras tiene tal calidad. Los terceros que desempeñen la tutela de que se trata tienen derecho a que se les releve de ella a los diez años de ejercerla. (Ref. Según Decreto 565, publicado en el Periódico Oficial “El Estado de Sinaloa”, No. 097, de fecha 11 de agosto de 2023).
 
 Esta interdicción no cesará sino por la muerte del incapacitado o por sentencia definitiva, que se pronunciará en juicio seguido conforme a las mismas reglas establecidas para el de interdicción.
 
@@ -2982,13 +2816,11 @@ Si los ascendientes excluidos estuvieren incapacitados o ausentes, la tutela ces
 
 ###### Artículo 406.
 
-*REFORMADO, P.O. 19 DE AGOSTO DE 2016*
-
-El que en su testamento, aunque sea un menor de edad, deje bienes, ya sea por legado o por herencia, a un incapaz que no esté bajo su patria potestad, ni bajo la de otro, puede nombrarle tutor solamente para la administración de los bienes que le deje.
+El que en su testamento, aunque sea un menor de edad, deje bienes, ya sea por legado o por herencia, a un incapaz que no esté bajo su patria potestad, ni bajo la de otro, puede nombrarle tutor solamente para la administración de los bienes que le deje. (Ref. Según Decreto No. 613 de 26 de julio de 2016, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 101 de 19 de agosto de 2016).
 
 ###### Artículo 407.
 
-Si fueren varios los menores podrá nombrárseles un tutor común, o conferirse a persona diferente la tutela de cada uno de ellos, observándose en su caso, lo dispuesto en el artículo 399 de este Código.
+Si fueren varios los menores podrá nombrárseles un tutor común, o conferirse a persona diferente la tutela de cada uno de ellos, observándose en su caso, lo dispuesto en el artículo 399 de este Código
 
 ###### Artículo 408.
 
@@ -3028,7 +2860,7 @@ II. Cuando deba nombrarse tutor por causa de divorcio.
 
 La tutela legítima corresponde:
 
-I. A los hermanos, prefiriéndose a los que lo sean por ambas líneas y,
+I. A los hermanos, prefiriéndose a los que lo sean por ambas líneas; y,
 
 II. Por falta o incapacidad de los hermanos, a los demás colaterales dentro del cuarto grado inclusive.
 
@@ -3058,23 +2890,19 @@ A falta de tutor testamentario y de persona que con arreglo a los artículos ant
 
 El tutor del incapacitado que tenga hijos menores de edad bajo su patria potestad, será también tutor de ellos, si no hay otro ascendiente a quien la ley llame al ejercicio de aquel derecho.
 
-#### Capítulo V · De la Tutela Legítima de los Menores Abandonados y de las Acogidos (sic) por Alguna Persona, o Depositados en Establecimientos de Beneficencia
+#### Capítulo V · De la Tutela Legítima de los Menores Abandonados y de las Acogidos por Alguna Persona, o Depositados en Establecimientos de Beneficencia
 
 ###### Artículo 418.
 
 La ley coloca a los expósitos y abandonados bajo la tutela de la persona que los haya acogido, quien tendrá las obligaciones, facultades y restricciones previstas para los demás tutores.
 
-*REFORMADO, P.O. 24 DE MAYO DE 2023*
-
-Se considerará expósito a la niña, niño o adolescente que se encuentre en los supuestos establecidos en el artículo 30 Bis 1 de la Ley General de los Derechos de Niñas, Niños y Adolescentes y 27 Bis 1 de la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Sinaloa.
+Se considerará expósito a la niña, niño o adolescente que se encuentre en los supuestos establecidos en el artículo 30 Bis 1 de la Ley General de los Derechos de Niñas, Niños y Adolescentes y 27 Bis 1 de la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Sinaloa. (Ref. Según Decreto No. 434, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 063, del 24 de mayo de 2023).
 
 Los responsables de las casas de asistencia, ya sean públicas o privadas, al recibir expósitos o abandonados, darán vista al Ministerio Público, desempeñando la tutela de éstos con arreglo a las leyes y a lo que prevengan los estatutos de la institución. En este caso, no es necesario el discernimiento del cargo.
 
 ###### Artículo 419.
 
-*REFORMADO, P.O. 16 DE AGOSTO DE 2013*
-
-Los responsables de las casas de asistencia, ya sean públicas o privadas, donde se reciban menores que hayan sido objeto de la violencia familiar a que se refiere el artículo 232 de este Código, tendrán la custodia de estos en los términos que prevengan las leyes y los estatutos de la institución. En todo caso darán aviso al Ministerio Público y a quien corresponda el ejercicio de la patria potestad y no se encuentre señalado como responsable del evento de violencia familiar.
+Los responsables de las casas de asistencia, ya sean públicas o privadas, donde se reciban menores que hayan sido objeto de la violencia familiar a que se refiere el artículo 232 de este Código, tendrán la custodia de estos en los términos que prevengan las leyes y los estatutos de la institución. En todo caso darán aviso al Ministerio Público y a quien corresponda el ejercicio de la patria potestad y no se encuentre señalado como responsable del evento de violencia familiar. (Ref. Según Decreto No. 944 de 30 de julio de 2013, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 099 de 16 de agosto de 2013).
 
 #### Capítulo VI · De la Tutela Dativa
 
@@ -3088,13 +2916,13 @@ II. Cuando el tutor testamentario está impedido temporalmente de ejercer su car
 
 III. En los demás casos establecidos por la ley.
 
-*DEROGADO SEGUNDO PÁRRAFO, P.O. 19 DE AGOSTO DE 2016*
+*Derogado. (Según Decreto No. 613 de 26 de julio de 2016, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 101 de 19 de agosto de 2016).*
 
 ###### Artículo 421.
 
 El tutor dativo será designado por el menor de edad si ha cumplido dieciséis años. El juez confirmará la designación si no tiene justa causa para reprobarla. Para reprobar las ulteriores designaciones que haga el menor de edad, el juez oirá el parecer del Consejo Local de Tutelas. Si no se aprueba el nombramiento hecho por el menor de edad, el juez nombrará tutor conforme a lo dispuesto en el artículo siguiente.
 
-Si el menor de edad no ha cumplido dieciséis años, el nombramiento de tutor lo hará el juez de entre las personas que figuren en la lista formada cada año por el Consejo Local de Tutelas, oyendo al Ministerio Público
+Si el menor de edad no ha cumplido dieciséis años, el nombramiento de tutor lo hará el juez de entre las personas que figuren en la lista formada cada año por el Consejo Local de Tutelas, oyendo al Ministerio Público.
 
 Si el juez no hace oportunamente el nombramiento de tutor, es responsable de los daños y perjuicios que se sigan al menor de edad por esa falta.
 
@@ -3142,7 +2970,7 @@ III. Los que hayan sido removidos de otra tutela por haberse conducido mal, ya r
 
 IV. Los que por sentencia que cause ejecutoria hayan sido condenados a la privación de este cargo o a la inhabilitación para obtenerlo;
 
-V. El que haya sido condenado por robo, abuso de confianza, fraude o por cualquier otro delito infamante;
+V. V.- El que haya sido condenado por robo, abuso de confianza, fraude o por cualquier otro delito infamante;
 
 VI. Los que no tengan oficio o modo lícito de vivir;
 
@@ -3364,7 +3192,7 @@ Si las rentas del menor de edad no alcanzan a cubrir los gastos de su alimentaci
 
 Si los pupilos fuesen indigentes o careciesen de suficientes medios para los gastos que demanden su alimentación y educación, el tutor exigirá judicialmente la prestación de esos gastos a los parientes que tienen obligación legal de alimentar a los incapacitados. Las expensas que esto origine, serán cubiertas por el deudor alimentario. Cuando el mismo tutor sea el obligado a dar alimentos por razón de su parentesco con el pupilo, el curador ejercitará la acción a que este artículo se refiere.
 
-Si los pupilos indigentes no tienen personas que estén obligadas a alimentarlos, o si teniéndolas no pudieren hacerlo, el tutor con autorización del juez, quien oirá el parecer del curador y del Consejo Local de Tutelas, pondrá al pupilo en un establecimiento de beneficencia pública o privada en donde pueda educarse. Si ni eso fuere posible, el tutor procurará que los particulares suministren trabajo al incapacitado, compatible con su edad y circunstancias personales, con la obligación de alimentarlo y educarlo. No por esto el tutor queda eximido de su cargo, pues continuará vigilando al menor de edad a fin de que no sufra daño por lo excesivo del trabajo, lo insuficiente de la alimentación o lo defectuoso de la educación que se le imparta.
+Si los pupilos indigentes no tienen personas que estén obligadas a alimentarlos, o si teniéndolas no pudieren hacerlo, el tutor con autorización del juez, quien oirá el parecer del curador y del Consejo Local de Tutelas, pondrá al pupilo en un establecimiento de beneficencia pública o privada en donde pueda educarse. Si ni eso fuere posible, el tutor procurará que los particulares suministren trabajo al incapacitado, compatible con su edad y circunstancias personales, con la obligación de alimentarlo y educarlo. No por esto el tutor queda eximido de su cargo, pues continuará vigilando al menor de edad a fin de que no sufra daño por lo excesivo del trabajo,lo insuficiente de la alimentación o lo defectuoso de la educación que se le imparta.
 
 Los incapacitados indigentes que no puedan ser alimentados y educados, lo serán a costa de las rentas públicas del Estado; pero si se llega a tener conocimiento de que existen parientes del incapacitado que estén legalmente obligados a proporcionarle alimentos, el Ministerio Público deducirá la acción correspondiente para que se reembolse al gobierno de los gastos que hubiere hecho en cumplimiento de lo dispuesto por este artículo.
 
@@ -3380,7 +3208,7 @@ La obligación de hacer inventarios no puede ser dispensada ni aun por los que t
 
 ###### Artículo 454.
 
-Mientras que el inventario no estuviere formado, la tutela debe limitarse a los actos de mera protección a la persona y conservación de los bienes del incapacitad (sic).
+Mientras que el inventario no estuviere formado, la tutela debe limitarse a los actos de mera protección a la persona y conservación de los bienes del incapacitado.
 
 El tutor está obligado a inscribir en el inventario, el crédito que tenga contra el incapacitado; si no lo hace, pierde el derecho de cobrarlo.
 
@@ -3404,7 +3232,7 @@ Si el padre o la madre del menor de edad ejercían algún comercio o industria, 
 
 ###### Artículo 458.
 
-El dinero que resulte sobrante después de cubiertas las cargas y atenciones de la tutela, el que proceda de las redenciones de capitales y el que se adquiera de cualquier otro modo, será impuesto por el tutor, dentro de tres meses contados desde que se hubieren reunido lo equivalente a cuarenta días de salario mínimo vigente en el Estado, sobre segura hipoteca, calificada bajo su responsabilidad, teniendo en cuenta el precio de la finca, sus productos y la depreciación que puede sobrevenir al realizarla.
+El dinero que resulte sobrante después de cubiertas las cargas y atenciones de la tutela, el que proceda de las redenciones de capitales y el que se adquiera de cualquier otro modo, será impuesto por el tutor, dentro de tres meses contados desde que se hubieren reunido lo equivalente a cuarenta días de salario minimo vigente en el Estado, sobre segura hipoteca, calificada bajo su responsabilidad, teniendo en cuenta el precio de la finca, sus productos y la depreciación que puede sobrevenir al realizarla.
 
 Si para hacer tal imposición dentro del término señalado, hubiere algún inconveniente grave, el tutor lo manifestará al juez, quien podrá ampliar el plazo por otros tres meses.
 
@@ -3442,9 +3270,7 @@ El nombramiento de árbitros hecho por el tutor deberá sujetarse a la aprobaci�
 
 ###### Artículo 465.
 
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2016*
-
-Para que el tutor transija, cuando el objeto de la reclamación consista en bienes inmuebles, muebles preciosos o bien en valores mercantiles o industriales cuya cuantía exceda de veinte veces el valor diario de la Unidad de Medida y Actualización, necesita del consentimiento del curador y de la aprobación judicial otorgada con audiencia de éste.
+Para que el tutor transija, cuando el objeto de la reclamación consista en bienes inmuebles, muebles preciosos o bien en valores mercantiles o industriales cuya cuantía exceda de veinte veces el valor diario de la Unidad de Medida y Actualización, necesita del consentimiento del curador y de la aprobación judicial otorgada con audiencia de éste. (Ref. Por Decreto No. 58, publicado en el P.O. No. 158 del 28 de diciembre de 2016).
 
 ###### Artículo 466.
 
@@ -3570,9 +3396,7 @@ La garantía dada por el tutor no se cancelará sino cuando las cuentas hayan si
 
 ###### Artículo 488.
 
-*REFORMADO, P.O. 19 DE AGOSTO DE 2016*
-
-Hasta pasado un mes de la rendición de cuentas, es nulo todo convenio entre el tutor y el pupilo mayor de edad, relativo a la administración de la tutela o a las cuentas mismas.
+Hasta pasado un mes de la rendición de cuentas, es nulo todo convenio entre el tutor y el pupilo mayor de edad, relativo a la administración de la tutela o a las cuentas mismas. (Ref. Según Decreto No. 613 de 26 de julio de 2016, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 101 de 19 de agosto de 2016).
 
 #### Capítulo XII · De la Extinción de la Tutela
 
@@ -3596,7 +3420,7 @@ La obligación de entregar los bienes no se suspende por estar pendiente la rend
 
 El tutor que entre al cargo sucediendo a otro está obligado a exigir la entrega de bienes y cuentas al que le ha precedido. Si no la exige, es responsable de todos los daños y perjuicios que por su omisión se siguieren al incapacitado.
 
-La entrega de los bienes y la cuenta de la tutela se efectuarán a expensas del incapacitado. Si para realizarse no hubiere fondos disponibles, el juez podrá autorizar al tutor a fin de que se proporcionen los necesarios para la primera, y éste adelantará los relativos a la segunda, los cuales le serán reembolsados con los primeros fondos de que se pueda disponer:
+La entrega de los bienes y la cuenta de la tutela se efectuarán a expensas del incapacitado. Si para realizarse no hubiere fondos disponibles, el juez podrá autorizar al tutor a fin de que se proporcionen los necesarios para la primera, y éste adelantará los relativos a la segunda, los cuales le serán reembolsados con los primeros fondos de que se pueda disponer.
 
 Cuando intervenga dolo o culpa de parte del tutor, serán de su cuenta todos los gastos.
 
@@ -3642,11 +3466,11 @@ Los que tienen derecho a nombrar tutor, lo tienen también de nombrar curador.
 
 ###### Artículo 499.
 
-*REFORMADO, P.O. 19 DE AGOSTO DE 2016*
-
 Los comprendidos en el artículo 421 de este Código designarán por sí mismos al curador con aprobación judicial.
 
 El curador de todas las demás personas sujetas a tutela será nombrado por el juez.
+
+(Ref. Según Decreto No. 613 de 26 de julio de 2016, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 101 de 19 de agosto de 2016).
 
 ###### Artículo 500.
 
@@ -3702,7 +3526,9 @@ Ejercerán vigilancia sobre el conjunto de actos del tutor, para impedir por med
 
 Mientras que se nombre tutor, el juez debe dictar las medidas necesarias para que el incapacitado no sufra perjuicios en su persona o en sus intereses.
 
-### Título DÉCIMO SEGUNDO · DE LA INTERDICCIÓN
+### TÍTULO DÉCIMO SEGUNDO · DE LA INTERDICCIÓN
+
+(Ref. Según Decreto No. 613 de 26 de julio de 2016, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 101 de 19 de agosto de 2016).
 
 #### Capítulo I · Del Estado de Interdicción
 
@@ -3712,7 +3538,7 @@ Son nulos todos los actos de administración ejecutados y los contratos celebrad
 
 ###### Artículo 507.
 
-(DEROGADO, P.O. 19 DE AGOSTO DE 2016)
+Derogado. (Según Decreto No. 613 de 26 de julio de 2016, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 101 de 19 de agosto de 2016).
 
 ###### Artículo 508.
 
@@ -3724,9 +3550,7 @@ La acción para pedir la nulidad, prescribe en los términos en que prescriben l
 
 ###### Artículo 510.
 
-*REFORMADO, P.O. 19 DE AGOSTO DE 2016*
-
-Los menores de edad no pueden alegar la nulidad de que habla el artículo 506 de este Código, en las obligaciones que hubieren contraído sobre las materias propias de la profesión o arte en que sean peritos.
+Los menores de edad no pueden alegar la nulidad de que habla el artículo 506 de este Código, en las obligaciones que hubieren contraído sobre las materias propias de la profesión o arte en que sean peritos. (Ref. Según Decreto No. 613 de 26 de julio de 2016, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 101 de 19 de agosto de 2016).
 
 ###### Artículo 511.
 
@@ -3734,27 +3558,29 @@ Tampoco pueden alegarla los menores, si han presentado certificados falsos del R
 
 #### Capítulo II · De la Mayoría de Edad
 
+(Ref. Según Decreto No. 613 de 26 de julio de 2016, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 101 de 19 de agosto de 2016).
+
 ###### Artículo 512.
 
-(DEROGADO, P.O. 19 DE AGOSTO DE 2016)
+Derogado. (Según Decreto No. 613 de 26 de julio de 2016, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 101 de 19 de agosto de 2016).
 
 ###### Artículo 513.
 
-(DEROGADO, P.O. 19 DE AGOSTO DE 2016)
+Derogado. (Según Decreto No. 613 de 26 de julio de 2016, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 101 de 19 de agosto de 2016).
 
 ###### Artículo 514.
 
-(DEROGADO, P.O. 19 DE AGOSTO DE 2016)
+Derogado. (Según Decreto No. 613 de 26 de julio de 2016, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 101 de 19 de agosto de 2016).
 
 ###### Artículo 515.
 
-(DEROGADO, P.O. 19 DE AGOSTO DE 2016)
+Derogado. (Según Decreto No. 613 de 26 de julio de 2016, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 101 de 19 de agosto de 2016).
 
 ###### Artículo 516.
 
 La mayoría de edad se adquiere a los dieciocho años cumplidos. El mayor de edad, dispone libremente de su persona y de sus bienes.
 
-### Título DÉCIMO TERCERO · DE LA AUSENCIA Y PRESUNCIÓN DE MUERTE
+### TÍTULO DÉCIMO TERCERO · DE LA AUSENCIA Y PRESUNCIÓN DE MUERTE
 
 #### Capítulo I · De las Medidas Provisionales
 
@@ -3862,9 +3688,7 @@ Pasado un año desde el día en que haya sido nombrado el representante, habrá 
 
 ###### Artículo 537.
 
-*REFORMADO, P.O. 30 DE MAYO DE 2016*
-
-En el caso de que el ausente haya dejado o nombrado apoderado general para la administración de sus bienes, no podrá pedirse la declaración de ausencia sino pasados dos años que se contarán desde la desaparición del ausente, si en este periodo no se tuvieren ningunas noticias suyas, o desde la fecha en que se hayan tenido las últimas. Salvo lo establecido en los párrafos segundo y tercero del artículo 561 del presente Código.
+En el caso de que el ausente haya dejado o nombrado apoderado general para la administración de sus bienes, no podrá pedirse la declaración de ausencia sino pasados dos años que se contarán desde la desaparición del ausente, si en este periodo no se tuvieren ningunas noticias suyas, o desde la fecha en que se hayan tenido las últimas. Salvo lo establecido en los párrafos segundo y tercero del artículo 561 del presente Código. (Ref. Por Decreto No. 553 publicado en el Periódico Oficial “El Estado de Sinaloa” No. 65 de fecha 30 de mayo de 2016).
 
 ###### Artículo 538.
 
@@ -3900,9 +3724,7 @@ Pasados tres meses desde la fecha de la última publicación, si no hubiere noti
 
 ###### Artículo 544.
 
-*REFORMADO, P.O. 30 DE MAYO DE 2016*
-
-La declaración de ausencia se publicará tres veces en los periódicos mencionados con intervalo de quince días, remitiéndose a los cónsules como está previsto respecto a los edictos. Ambas publicaciones se repetirán cada año, hasta que se declare la presunción de muerte.
+La declaración de ausencia se publicará tres veces en los periódicos mencionados con intervalo de quince días, remitiéndose a los cónsules como está previsto respecto a los edictos. Ambas publicaciones se repetirán cada año, hasta que se declare la presunción de muerte. (Ref. Por Decreto No. 553 publicado en el Periódico Oficial “El Estado de Sinaloa” No. 65 de fecha 30 de mayo de 2016).
 
 #### Capítulo III · De los Efectos de la Declaración de Ausencia
 
@@ -4002,15 +3824,11 @@ Si el cónyuge ausente regresa o se probare su existencia, quedará restaurada l
 
 ###### Artículo 561.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 30 DE MAYO DE 2016*
-
-Cuando hayan transcurrido dos años desde la declaración de ausencia, el juez, a instancia de parte interesada, declarará la presunción de muerte.
+Cuando hayan transcurrido dos años desde la declaración de ausencia, el juez, a instancia de parte interesada, declarará la presunción de muerte. (Ref. Por Decreto No. 553 publicado en el Periódico Oficial “El Estado de Sinaloa” No. 65 de fecha 30 de mayo de 2016).
 
 Respecto de las personas que hayan desaparecido al tomar parte de una guerra, encontrándose a bordo de un buque que naufrague, o al verificarse una explosión, incendio, terremoto, inundación u otro siniestro semejante, bastará que haya transcurrido un año, contado desde su desaparición, para que pueda hacerse la declaración de presunción de muerte, sin que en esos casos sea necesario que previamente se declare su ausencia; pero sí se tomarán las medidas provisionales autorizadas por el Capítulo I de este Título.
 
-*ADICIONADO, P.O. 30 DE MAYO DE 2016*
-
-Aplicará el caso del párrafo anterior, cuando exista la comisión de los delitos de desaparición forzada de personas, privación ilegal de la libertad u otro delito análogo, siempre y cuando previamente se haya iniciado una investigación por el Ministerio Público correspondiente.
+Aplicará el caso del párrafo anterior, cuando exista la comisión de los delitos de desaparición forzada de personas, privación ilegal de la libertad u otro delito análogo, siempre y cuando previamente se haya iniciado una investigación por el Ministerio Público correspondiente. (Ref. Por Decreto No. 553 publicado en el Periódico Oficial “El Estado de Sinaloa” No. 65 de fecha 30 de mayo de 2016).
 
 ###### Artículo 562.
 
@@ -4086,9 +3904,9 @@ Por causa de ausencia no se suspenden los plazos que fija la ley para la prescri
 
 El Ministerio Público velará por los intereses del ausente, será oído en todos los juicios que tengan relación con él, y en las declaraciones de ausencia y de presunción de muerte.
 
-## Libro SEGUNDO · DE LOS BIENES DE LA FAMILIA Y SUCESIONES
+## LIBRO SEGUNDO · DE LOS BIENES DE LA FAMILIA Y SUCESIONES
 
-### Título PRIMERO · DE LA FAMILIA Y SU PATRIMONIO
+### TÍTULO PRIMERO · DE LA FAMILIA Y SU PATRIMONIO
 
 #### Capítulo I · Del Patrimonio Familiar
 
@@ -4152,17 +3970,13 @@ IV. Por el tutor, cuando administre bienes pertenecientes a los menores de edad 
 
 ###### Artículo 586.
 
-*REFORMADO, P.O. 16 DE AGOSTO DE 2013*
-
-Para constituir el patrimonio de familia, se hará por escrito al juez competente o ante Notario Público del domicilio señalado con toda precisión, los bienes inmuebles objeto del patrimonio, para su inscripción en el Registro Público de la Propiedad.
+Para constituir el patrimonio de familia, se hará por escrito al juez competente o ante Notario Público del domicilio señalado con toda precisión, los bienes inmuebles objeto del patrimonio, para su inscripción en el Registro Público de la Propiedad. (Ref. Según Decreto No. 944 de 30 de julio de 2013, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 099 de 16 de agosto de 2013).
 
 ###### Artículo 587.
 
 Quien promueve, deberá comprobar lo siguiente:
 
-*REFORMADA, P.O. 19 DE AGOSTO DE 2016*
-
-I. Que es mayor de edad;
+I. Que es mayor de edad; (Ref. Según Decreto No. 613 de 26 de julio de 2016, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 101 de 19 de agosto de 2016).
 
 II. Que está domiciliado en el lugar donde se quiere constituir el patrimonio;
 
@@ -4234,9 +4048,7 @@ II. Cuando por causas posteriores a su constitución, ha rebasado en más de un 
 
 ###### Artículo 596.
 
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2016*
-
-Siempre será oída la Procuraduría de Protección de Niñas, Niños y Adolescentes en la constitución, disminución o extinción de los bienes del patrimonio de la familia.
+Siempre será oída la Procuraduría de Protección de Niñas, Niños y Adolescentes en la constitución, disminución o extinción de los bienes del patrimonio de la familia. (Ref. Según Decreto No. 59 del 22 de diciembre de 2016, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 158 del 28 de diciembre de 2016).
 
 ###### Artículo 597.
 
@@ -4250,7 +4062,7 @@ El patrimonio de familia se extingue:
 
 I. Cuando todos los beneficiarios dejen de tener derecho a percibir alimentos;
 
-II. Cuando sin causa justificada, la familia deje de habitar por un año la casa que debe servirle de morada, o de explotar por su cuenta y por dos años consecutivos
+II. Cuando sin causa justificada, la familia deje de habitar por un año la casa que debe servirle de morada, o de explotar por su cuenta y por dos años consecutivos;
 
 III. Cuando se demuestre que hay gran necesidad o notoria utilidad para la familia, de que el patrimonio quede extinguido;
 
@@ -4258,9 +4070,7 @@ IV. Cuando por causa de utilidad pública se expropien los bienes que lo forman;
 
 V. Cuando tratándose del patrimonio formado con los bienes vendidos por las autoridades mencionadas en el artículo 591, se declare judicialmente nula o rescindida la venta de esos bienes.
 
-*REFORMADO, P.O. 16 DE AGOSTO DE 2013*
-
-Aun cuando fallezca el autor del patrimonio de la familia, éste no podrá liquidarse, hasta en tanto subsistan los menores incapacitados, cónyuge sobreviviente o concubina en su caso, y no tengan bienes suficientes.
+Aun cuando fallezca el autor del patrimonio de la familia, éste no podrá liquidarse, hasta en tanto subsistan los menores incapacitados, cónyuge sobreviviente o concubina en su caso, y no tengan bienes suficientes. (Ref. Según Decreto No. 944 de 30 de julio de 2013, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 099 de 16 de agosto de 2013).
 
 ###### Artículo 599.
 
@@ -4278,7 +4088,7 @@ Transcurrido un año desde que se hizo el depósito, sin que hubiere promovido l
 
 En los casos de suma necesidad o de evidente utilidad, puede el juez autorizar al dueño del depósito, para disponer de él antes de que transcurra el año.
 
-### Título SEGUNDO · DE LAS SUCESIONES
+### TÍTULO SEGUNDO · DE LAS SUCESIONES
 
 #### Capítulo Único · Disposiciones Preliminares
 
@@ -4338,7 +4148,7 @@ Si dos o más coherederos quisieren hacer uso del derecho de preferencia, se ele
 
 El derecho concedido en el artículo 612 de este Código, cesa si la enajenación se hace a un coheredero.
 
-### Título TERCERO · DE LA SUCESIÓN POR TESTAMENTO
+### TÍTULO TERCERO · DE LA SUCESIÓN POR TESTAMENTO
 
 #### Capítulo I · De los Testamentos en General
 
@@ -4470,17 +4280,13 @@ VII. Los parientes o concubinos del autor de la herencia que, hallándose éste 
 
 VIII. El que usare violencia, dolo o fraude con una persona para que haga, deje de hacer o revoque su testamento;
 
-*REFORMADA, P.O. 11 DE AGOSTO DE 2023*
+IX. El que conforme al Código Penal vigente, fuere culpable de delitos contra el estado familiar del infante, siempre que se trate de la herencia que debió corresponder a éste o a las personas a quienes se haya perjudicado o intentare perjudicar con esos actos; (Ref. Según Decreto 565, publicado en el Periódico Oficial “El Estado de Sinaloa”, No. 097, de fecha 11 de agosto de 2023).
 
-IX. El que conforme al Código Penal vigente, fuere culpable de delitos contra el estado familiar del infante, siempre que se trate de la herencia que debió corresponder a éste o a las personas a quienes se haya perjudicado o intentare perjudicar con esos actos;
+X. El cónyuge del autor de la sucesión, que teniendo el deber de darle alimentos, no la hubiera realizado; y (Ref. Según Decreto 565, publicado en el Periódico Oficial “El Estado de Sinaloa”, No. 097, de fecha 11 de agosto de 2023).
 
-*REFORMADA, P.O. 11 DE AGOSTO DE 2023*
+XI. El que hubiere producido en perjuicio del autor de la sucesión, siendo éste una persona adulta mayor, acciones u omisiones que hayan causado algún menoscabo en la dignidad de su persona, daño o sufrimiento físico, psicológico, emocional, patrimonial,
 
-X. El cónyuge del autor de la sucesión, que teniendo el deber de darle alimentos, no la hubiera realizado; y
-
-*REFORMADA [N. DE E. ADICIONADA], P.O. 11 DE AGOSTO DE 2023*
-
-XI. El que hubiere producido en perjuicio del autor de la sucesión, siendo éste una persona adulta mayor, acciones u omisiones que hayan causado algún menoscabo en la dignidad de su persona, daño o sufrimiento físico, psicológico, emocional, patrimonial, sexual, o contra la vida, o que pusiera en riesgo inminente la integridad de sus bienes; así como cualquier otra conducta que constituya actos discriminativos, de abuso, abandono, desamparo, aislamiento, explotación de cualquier tipo o indefensión.
+sexual, o contra la vida, o que pusiera en riesgo inminente la integridad de sus bienes; así como cualquier otra conducta que constituya actos discriminativos, de abuso, abandono, desamparo, aislamiento, explotación de cualquier tipo o indefensión. (Ref. Según Decreto 565, publicado en el Periódico Oficial “El Estado de Sinaloa”, No. 097, de fecha 11 de agosto de 2023).
 
 ###### Artículo 638.
 
@@ -4702,13 +4508,11 @@ I. A los descendientes menores de edad, respecto a los cuales tenga obligación 
 
 II. A los descendientes que estén imposibilitados de trabajar, cualquiera que sea su edad, cuando exista la obligación a que se refiere la fracción anterior;
 
-III. A su cónyuge, si está imposibilitado para trabajar y carece de bienes suficientes. Salvo disposición expresa del testador, este derecho subsistirá mientras el cónyuge supérstite, no forme un nuevo hogar por matrimonio o concubinato
+III. A su cónyuge, si está imposibilitado para trabajar y carece de bienes suficientes. Salvo disposición expresa del testador, este derecho subsistirá mientras el cónyuge supérstite, no forme un nuevo hogar por matrimonio o concubinato;
 
 IV. A los ascendientes;
 
-*REFORMADA, P.O. 16 DE AGOSTO DE 2013*
-
-V. A la persona con quien el testador vivió como si fuera su cónyuge durante los dos años que precedieron inmediatamente a su muerte o con quien tuvo hijos, siempre que ambos hayan permanecido sin impedimentos legales para contraer matrimonio durante el concubinato y que el superviviente esté incapacitado para laborar y no tenga bienes suficientes. Este derecho sólo subsistirá mientras la persona de que se trate no contraiga nupcias o se una en concubinato. Si fueren varias las personas con quienes el testador vivió como si fuera su cónyuge, el juez decidirá la preferencia al derecho a alimentos; y,
+V. A la persona con quien el testador vivió como si fuera su cónyuge durante los dos años que precedieron inmediatamente a su muerte o con quien tuvo hijos, siempre que ambos hayan permanecido sin impedimentos legales para contraer matrimonio durante el concubinato y que el superviviente esté incapacitado para laborar y no tenga bienes suficientes. Este derecho sólo subsistirá mientras la persona de que se trate no contraiga nupcias o se una en concubinato. Si fueren varias las personas con quienes el testador vivió como si fuera su cónyuge, el juez decidirá la preferencia al derecho a alimentos; y, (Ref. Según Decreto No. 944 de 30 de julio de 2013, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 099 de 16 de agosto de 2013).
 
 VI. A los hermanos y demás parientes colaterales dentro del cuarto grado si están incapacitados, mientras que no cumplan dieciocho años, si no tienen para subvenir a sus necesidades.
 
@@ -5262,7 +5066,7 @@ III. Si renuncia a su derecho.
 
 La disposición testamentaria que contenga condición de suceso pasado o presente desconocidos, no caduca aunque la noticia del hecho se adquiera después de la muerte del heredero o legatario, cuyos derechos se transmiten a sus respectivos herederos.
 
-### Título CUARTO · DE LA FORMA DE LOS TESTAMENTOS
+### TÍTULO CUARTO · DE LA FORMA DE LOS TESTAMENTOS
 
 #### Capítulo I · Disposiciones Generales
 
@@ -5330,15 +5134,11 @@ En el caso del artículo que precede, no tendrá validez el testamento mientras 
 
 ###### Artículo 828.
 
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2016*
-
-Se prohíbe a los Notarios Públicos y a cualquier otra persona que hayan de redactar disposiciones de última voluntad, dejar hojas en blanco y servirse de abreviaturas o cifras, bajo la pena de cien veces el valor diario de la Unidad de Medida y Actualización de multa a los Notarios Públicos y de la mitad a los que no lo fueren.
+Se prohíbe a los Notarios Públicos y a cualquier otra persona que hayan de redactar disposiciones de última voluntad, dejar hojas en blanco y servirse de abreviaturas o cifras, bajo la pena de cien veces el valor diario de la Unidad de Medida y Actualización de multa a los Notarios Públicos y de la mitad a los que no lo fueren. (Ref. Por Decreto No. 58, publicado en el P.O. No. 158 del 28 de diciembre de 2016).
 
 ###### Artículo 829.
 
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2016*
-
-El Notario Público que hubiere autorizado el testamento, debe dar aviso a los interesados luego de que sepa la muerte del testador. Si no lo hace, es responsable de los daños y perjuicios que la dilación ocasione y se le castigará con multa de veinte a cincuenta veces el valor diario de la Unidad de Medida y Actualización.
+El Notario Público que hubiere autorizado el testamento, debe dar aviso a los interesados luego de que sepa la muerte del testador. Si no lo hace, es responsable de los daños y perjuicios que la dilación ocasione y se le castigará con multa de veinte a cincuenta veces el valor diario de la Unidad de Medida y Actualización. (Ref. Por Decreto No. 58, publicado en el P.O. No. 158 del 28 de diciembre de 2016).
 
 ###### Artículo 830.
 
@@ -5532,19 +5332,19 @@ Toda persona que tuviere en su poder un testamento cerrado y no lo presente, com
 
 Testamento Público Simplificado es aquél que se otorga ante notario respecto de un inmueble destinado o que vaya a destinarse a vivienda por el adquirente en la misma escritura que consigne su adquisición o en la que se consigne la regularización de un inmueble que lleven a cabo las autoridades del Estado o cualquier dependencia o entidad de la Administración Pública Federal, o en acto posterior, de conformidad con lo siguiente:
 
-*REFORMADA, P.O. 28 DE DICIEMBRE DE 2016*
+I. Que el precio del inmueble o su valor de avalúo no exceda del equivalente a veinticinco veces el valor diario de la Unidad de Medida y Actualización elevado al año, al momento de la adquisición. (Ref. Por Decreto No. 58, publicado en el P.O. No. 158 del 28 de diciembre de 2016).
 
-I. Que el precio del inmueble o su valor de avalúo no exceda del equivalente a veinticinco veces el valor diario de la Unidad de Medida y Actualización elevado al año, al momento de la adquisición.
+II. En los casos de regularización de inmuebles que lleven a cabo las dependencias y entidades a que se refiere el párrafo anterior, no importará su monto;
 
-II. El testador instituirá uno o más legatarios con derecho de acrecer, salvo designación de sustitutos. Para el caso de que cuando se llevare a cabo la protocolización notarial de la adquisición en favor de los legatarios, éstos fueren incapaces y no estuvieren sujetos a patria potestad o tutela, el testador también podrá designarles un representante especial que firme el instrumento notarial correspondiente por cuenta de los incapaces;
+III. El testador instituirá uno o más legatarios con derecho de acrecer, salvo designación de sustitutos. Para el caso de que cuando se llevare a cabo la protocolización notarial de la adquisición en favor de los legatarios, éstos fueren incapaces y no estuvieren sujetos a patria potestad o tutela, el testador también podrá designarles un representante especial que firme el instrumento notarial correspondiente por cuenta de los incapaces;
 
-III. Si hubiere pluralidad de adquirentes del inmueble cada copropietario podrá instituir uno o más legatarios respecto de su porción. Cuando el testador estuviere casado bajo el régimen de sociedad conyugal, su cónyuge podrá instituir uno o más legatarios en el mismo instrumento, por la porción que le corresponda. En los supuestos a que se refiere este artículo no se aplicará lo dispuesto por el artículo 617 de este Código;
+IV. Si hubiere pluralidad de adquirentes del inmueble cada copropietario podrá instituir uno o más legatarios respecto de su porción. Cuando el testador estuviere casado bajo el régimen de sociedad conyugal, su cónyuge podrá instituir uno o más legatarios en el mismo instrumento, por la porción que le corresponda. En los supuestos a que se refiere este artículo no se aplicará lo dispuesto por el artículo 617 de este Código;
 
-IV. Los legatarios recibirán el legado con la obligación de dar alimentos a los acreedores alimentarios, si los hubiere, en la proporción que el valor del legado represente en la totalidad del acervo hereditario de los bienes del autor de la sucesión;
+V. Los legatarios recibirán el legado con la obligación de dar alimentos a los acreedores alimentarios, si los hubiere, en la proporción que el valor del legado represente en la totalidad del acervo hereditario de los bienes del autor de la sucesión;
 
-V. Los legatarios podrán reclamar directamente la entrega del inmueble y no le serán aplicables las disposiciones de los artículos 1016, 1072 y demás relativos de este Código; y,
+VI. Los legatarios podrán reclamar directamente la entrega del inmueble y no le serán aplicables las disposiciones de los artículos 1016, 1072 y demás relativos de este Código; y,
 
-VI. Fallecido el autor de la sucesión, la titulación notarial de la adquisición por los legatarios, se hará en los términos del Código de Procedimientos Familiares del Estado de Sinaloa.
+VII. Fallecido el autor de la sucesión, la titulación notarial de la adquisición por los legatarios, se hará en los términos del Código de Procedimientos Familiares del Estado de Sinaloa.
 
 #### Capítulo V · Del Testamento Ológrafo
 
@@ -5620,9 +5420,7 @@ El encargado del Registro Público de la Propiedad no proporcionará informes ac
 
 El Testamento Privado está permitido en los casos siguientes:
 
-*REFORMADA, P.O. 11 DE AGOSTO DE 2023*
-
-I. Cuando el testador es atacado de una enfermedad tan violenta y grave que no dé tiempo para que concurra el Notario Público a hacer el testamento; o que derivado de su estado de salud quede vulnerable ante las contingencias sanitarias que se presenten y que sean declaradas por las autoridades competentes;
+I. Cuando el testador es atacado de una enfermedad tan violenta y grave que no dé tiempo para que concurra el Notario Público a hacer el testamento; o que derivado de su estado de salud quede vulnerable ante las contingencias sanitarias que se presenten y que sean declaradas por las autoridades competentes; (Ref. Según Decreto 565, publicado en el Periódico Oficial “El Estado de Sinaloa”, No. 097, de fecha 11 de agosto de 2023).
 
 II. Cuando en la población no haya Notario Público o alguna otra autoridad que conforme a la ley pueda actuar por receptoría;
 
@@ -5630,9 +5428,7 @@ III. Cuando aún habiendo Notario Público o quien actúe por receptoría, sea i
 
 IV. Cuando los militares o asimilados del ejército entren en campaña o se encuentren prisioneros de guerra; y,
 
-*REFORMADA, P.O. 28 DE DICIEMBRE DE 2016*
-
-V. Cuando tengan por objeto bienes raíces cuyo valor no exceda del equivalente de doscientas cincuenta veces el valor diario de la Unidad de Medida y Actualización.
+V. Cuando tengan por objeto bienes raíces cuyo valor no exceda del equivalente de doscientas cincuenta veces el valor diario de la Unidad de Medida y Actualización. (Ref. Por Decreto No. 58, publicado en el P.O. No. 158 del 28 de diciembre de 2016).
 
 ###### Artículo 887.
 
@@ -5710,7 +5506,7 @@ Lo dispuesto en el artículo anterior se observará en su caso, respecto de los 
 
 ###### Artículo 902.
 
-Los testamentos otorgados por escrito, conforme a este capítulo deberán ser entregados luego que muera el testador, por aquél en cuyo poder hubieren quedado, al jefe de la corporación, quien lo remitirá al Secretario de la Defensa Nacional y éste a la autoridad judicial competente.
+Los testamentos otorgados por escrito, conforme a este Capítulo deberán ser entregados luego que muera el testador, por aquél en cuyo poder hubieren quedado, al jefe de la corporación, quien lo remitirá al Secretario de la Defensa Nacional y éste a la autoridad judicial competente.
 
 ###### Artículo 903.
 
@@ -5736,7 +5532,7 @@ Los testamentos hechos en país extranjero o fuera del Estado, producirán efect
 
 Los funcionarios mencionados en el artículo anterior, remitirán copia autorizada de los testamentos que ante ellos se hubieren otorgado, a la Secretaría de Relaciones Exteriores para los efectos prevenidos en el artículo anterior.
 
-### Título QUINTO · DE LA SUCESIÓN LEGÍTIMA
+### TÍTULO QUINTO · DE LA SUCESIÓN LEGÍTIMA
 
 #### Capítulo I · Disposiciones Generales
 
@@ -5764,7 +5560,9 @@ Si el testador dispone legalmente sólo de una parte de sus bienes, el resto de 
 
 Tienen derecho a heredar por sucesión legítima:
 
-I. Los descendientes, cónyuges, concubinos, ascendientes, parientes colaterales dentro del cuarto grado; y,
+I. Los descendientes, cónyuges, concubinos, ascendientes,
+
+parientes colaterales dentro del cuarto grado; y,
 
 II. A falta de los anteriores, la beneficencia pública.
 
@@ -5840,9 +5638,7 @@ A falta de hijos y de ascendientes el cónyuge o concubino sucede en todos los b
 
 ###### Artículo 928.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE AGOSTO DE 2013*
-
-La concubina y el concubino tienen derecho a heredarse recíprocamente, siempre que hayan vivido juntos, como si fueran cónyuges, durante los dos años que precedieron inmediatamente a su muerte o cuando hayan tenido hijos en común, siempre que ambos hayan permanecido sin impedimentos legales para contraer matrimonio durante ese lapso, conforme a las reglas siguientes:
+La concubina y el concubino tienen derecho a heredarse recíprocamente, siempre que hayan vivido juntos, como si fueran cónyuges, durante los dos años que precedieron inmediatamente a su muerte o cuando hayan tenido hijos en común, siempre que ambos hayan permanecido sin impedimentos legales para contraer matrimonio durante ese lapso, conforme a las reglas siguientes: (Ref. Según Decreto No. 944 de 30 de julio de 2013, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 099 de 16 de agosto de 2013).
 
 I. Si el superviviente concurre con hijos que el autor de la sucesión hubiere procreado con persona distinta o con ella, se observará lo dispuesto en los artículos 922 y 923 de este Código;
 
@@ -5856,9 +5652,7 @@ En los casos a que se refieren las fracciones I y IV, debe observarse lo dispues
 
 ###### Artículo 929.
 
-*REFORMADO, P.O. 16 DE AGOSTO DE 2013*
-
-Quien haya vivido con el autor de la herencia públicamente como cónyuge, sin impedimentos legales para casarse y si la vida en común duró más de dos años, o por lo menos procrearon un hijo durante dicha convivencia, y si durante esa situación falleció el autor de la herencia, heredará como el cónyuge.
+Quien haya vivido con el autor de la herencia públicamente como cónyuge sin impedimentos legales para casarse y si la vida en común duró más de dos años, o por lo menos procrearon un hijo durante dicha convivencia, y si durante esa situación falleció el autor de la herencia, heredará como el cónyuge. (Ref. Según Decreto No. 944 de 30 de julio de 2013, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 099 de 16 de agosto de 2013).
 
 #### Capítulo V · De la Sucesión de los Ascendientes
 
@@ -5914,7 +5708,7 @@ A falta de todos los herederos llamados en el Título Quinto, sucederá la benef
 
 La beneficencia pública, que sea heredera de bienes que no pueda adquirir conforme al artículo 27 de la Constitución Política de los Estados Unidos Mexicanos, se venderán en subasta pública antes de hacerse la adjudicación; el precio que se obtuviere, se dividirá en partes iguales entre éstas.
 
-### Título SEXTO · DISPOSICIONES COMUNES A LAS SUCESIONES TESTAMENTARIAS Y LEGÍTIMAS
+### TÍTULO SEXTO · DISPOSICIONES COMUNES A LAS SUCESIONES TESTAMENTARIAS Y LEGÍTIMAS
 
 #### Capítulo I · De las Precauciones que Deben Adoptarse Cuando la Viuda Quede Encinta
 
@@ -6232,7 +6026,7 @@ V. El pago de las deudas mortuorias, hereditarias y testamentarias;
 
 VI. La partición y adjudicación de los bienes entre los herederos y legatarios;
 
-VII. La defensa, en juicio y fuera de él, así de la herencia como de la validez del testamento:
+VII. La defensa, en juicio y fuera de él, así de la herencia como de la validez del testamento;
 
 VIII. La de representar a la sucesión en todos los juicios que hubieren de promoverse en su nombre o que se promovieren contra de ella; y,
 
@@ -6320,7 +6114,7 @@ Son nulas de pleno derecho las disposiciones por las que el testador dispensa al
 
 ###### Artículo 1027.
 
-La cuenta de administración debe ser aprobada por todos los herederos; el que disienta, puede seguir a su costa el juicio respectivo, en los términos que establezca el Código de Procedimientos Familiares del Estado de Sinaloa
+La cuenta de administración debe ser aprobada por todos los herederos; el que disienta, puede seguir a su costa el juicio respectivo, en los términos que establezca el Código de Procedimientos Familiares del Estado de Sinaloa.
 
 ###### Artículo 1028.
 
@@ -6444,7 +6238,7 @@ La remoción no tendrá lugar sino por sentencia pronunciada en el incidente res
 
 ###### Artículo 1052.
 
-El albacea definitivo, dentro del plazo que fije el Código de Procedimientos Familiares del Estado de Sinaloa promoverá la formación del inventario.
+El albacea definitivo, dentro del plazo que fije el Código de Procedimientos Familiares del Estado de Sinaloa, promoverá la formación del inventario.
 
 ###### Artículo 1053.
 
@@ -6626,9 +6420,9 @@ La partición hecha con un heredero falso, es nula en cuanto tenga relación con
 
 Si hecha la partición aparecieren algunos bienes omitidos en ella, se hará una división suplementaria, en la cual se observarán las disposiciones contenidas en este Título.
 
-## Libro TERCERO · DEL REGISTRO CIVIL
+## LIBRO TERCERO · DEL REGISTRO CIVIL
 
-### Título PRIMERO · DISPOSICIONES GENERALES
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 
 #### Capítulo I · Del Estado Familiar
 
@@ -6660,27 +6454,25 @@ El Registro Civil es una institución de orden público y de interés social por
 
 En el Estado, la prestación del servicio del Registro Civil, así como la dirección y control del mismo, estará a cargo del Ejecutivo Estatal, a través de la Secretaría General de Gobierno, misma que para cumplir con esta atribución contará con una Dirección del Registro Civil, los departamentos y las Oficialías del Registro Civil que acuerde el Ejecutivo Estatal, quienes ejercerán las atribuciones que este Código, las leyes y los reglamentos les conceden, y tendrán fe pública en el desempeño de las labores propias de su cargo.
 
-*DEROGADO TERCER PÁRRAFO, P.O. 11 DE AGOSTO DE 2023*
+*Derogado. (Ref. Según Decreto 565, publicado en el Periódico Oficial “El Estado de Sinaloa”, No. 097, de fecha 11 de agosto de 2023).*
 
-Las Oficialías del Registro Civil estarán a cargo de servidores públicos denominados Oficiales del Registro Civil.
+Las Oficialías del Registro Civil estarán a cargo de servidores públicos denominados Oficiales del Registro Civil. (Se recorre por Decreto No. 04 publicado en el P.O. No. 152 de fecha 14 de Diciembre de 2016).
 
 ###### Artículo 1097.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE MARZO DE 2022*
+Los oficiales del registro civil autorizarán los actos del estado familiar y extenderán las actas relativas a nacimiento, reconocimiento de hijos, matrimonio, concubinato, divorcio y defunción de los mexicanos y extranjeros en la entidad, al realizarse el hecho o acto de que se trate, asimismo, inscribirán las ejecutorias que declaren el registro de hijos acogidos, la ausencia, la presunción de muerte, la tutela, que se ha perdido o limitado la capacidad legal para administrar bienes y las resoluciones administrativas o judiciales que ordenen el levantamiento de una nueva acta de nacimiento para el reconocimiento de identidad de género, previa anotación correspondiente al acta de nacimiento primigenia, siempre y cuando se cumplan las formalidades exigidas por los ordenamientos jurídicos aplicables; las cuales se asentarán en documentos especiales que se denominarán, “Formas del Registro Civil”. (Ref. Según Decreto No. 80 del 09 de marzo de 2022, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 033, del 16 de marzo de 2022).
 
-Los oficiales del registro civil autorizarán los actos del estado familiar y extenderán las actas relativas a nacimiento, reconocimiento de hijos, matrimonio, concubinato, divorcio y defunción de los mexicanos y extranjeros en la entidad, al realizarse el hecho o acto de que se trate, asimismo, inscribirán las ejecutorias que declaren el registro de hijos acogidos, la ausencia, la presunción de muerte, la tutela, que se ha perdido o limitado la capacidad legal para administrar bienes y las resoluciones administrativas o judiciales que ordenen el levantamiento de una nueva acta de nacimiento para el reconocimiento de identidad de género, previa anotación correspondiente al acta de nacimiento primigenia, siempre y cuando se cumplan las formalidades exigidas por los ordenamientos jurídicos aplicables; las cuales se asentarán en documentos especiales que se denominarán, “Formas del Registro Civil”.
-
-*DEROGADO ÚLTIMO PÁRRAFO, P.O. 4 DE SEPTIEMBRE DE 2026*
+*Derogado. (Der. Según Decreto No. 447, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 106, de fecha 4 de septiembre de 2026.*
 
 ###### Artículo 1097 Bis.
-
-*ADICIONADO, P.O. 16 DE JULIO DE 2025*
 
 La Dirección del Registro Civil dispondrá las medidas necesarias para facilitar la inscripción gratuita de nacimiento en el Registro Civil respectivo del Estado, de todas aquellas niñas, niños y adolescentes hijos de personas que se desempeñan como jornaleras en campos agrícolas, que no hayan sido registrados oportunamente.
 
 En las poblaciones con campos agrícolas se efectuarán campañas de registro de nacimiento cuando menos dos veces durante el ciclo agrícola. Asimismo, se habilitarán módulos itinerantes del Registro Civil, que tendrán las mismas atribuciones y obligaciones señaladas en este Código para efecto de atender y llevar a cabo legalmente el registro de nacimiento oportuno y extemporáneo.
 
 El registro de nacimiento será realizado por oficiales del registro civil en coordinación con las dependencias federales, estatales y municipales competentes.
+
+(Adic. Según Decreto No. 185, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 086, de fecha 16 de julio de 2025).
 
 #### Capítulo II · De los Formatos del Registro Civil
 
@@ -6706,7 +6498,7 @@ III. Dos a la Dirección de Registro Civil, para que una se conserve encuadernad
 
 IV. En el caso de defunciones, se remitirá una copia al Instituto Federal Electoral.
 
-Con las actas del Registro Civil se integrará el apéndice respectivo, que estará constituido por todos los documentos relacionados con el acto que se asienta. Los documentos del apéndice estarán anotados y relacionados con el acta respectiva, al igual que las actas lo estarán con éstos.
+V. Con las actas del Registro Civil se integrará el apéndice respectivo, que estará constituido por todos los documentos relacionados con el acto que se asienta. Los documentos del apéndice estarán anotados y relacionados con el acta respectiva, al igual que las actas lo estarán con éstos.
 
 ###### Artículo 1101.
 
@@ -6722,9 +6514,7 @@ Con las formas del Registro Civil se irán integrando volúmenes de acuerdo con 
 
 ###### Artículo 1104.
 
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2016*
-
-La falta de remisión de cada uno de los ejemplares anteriormente señalados, se sancionará con cinco veces el valor diario de la Unidad de Medida y Actualización de multa, al oficial del registro civil por cada ejemplar.
+La falta de remisión de cada uno de los ejemplares anteriormente señalados, se sancionará con cinco veces el valor diario de la Unidad de Medida y Actualización de multa, al oficial del registro civil por cada ejemplar. (Ref. Por Decreto No. 58, publicado en el P.O. No. 158 del 28 de diciembre de 2016).
 
 ###### Artículo 1105.
 
@@ -6752,9 +6542,7 @@ VI. Tanto el número ordinal de las actas, como el de las fechas o cualquier otr
 
 VII. En ninguna frase se emplearán abreviaturas;
 
-*REFORMADA, P.O. 28 DE DICIEMBRE DE 2016*
-
-VIII. No se hará raspadura alguna ni tampoco se permitirá borrar lo escrito. Cuando sea necesario testar alguna palabra, se pasará sobre ella una línea de manera que quede legible. La infracción de las disposiciones contenidas en esta fracción y las tres anteriores, se castigará con multa de diez veces el valor diario de la Unidad de Medida y Actualización por omisión; y,
+VIII. No se hará raspadura alguna ni tampoco se permitirá borrar lo escrito. Cuando sea necesario testar alguna palabra, se pasará sobre ella una línea de manera que quede legible. La infracción de las disposiciones contenidas en esta fracción y las tres anteriores, se castigará con multa de diez veces el valor diario de la Unidad de Medida y Actualización por omisión; y, (Ref. Por Decreto No. 58, publicado en el P.O. No. 158 del 28 de diciembre de 2016).
 
 IX. Los puntos dados a los interesados y los documentos que presenten se anotarán poniéndoles el número del acta y el sello del Registro y se reunirán y depositarán en el archivo correspondiente, formándose un índice de ellos en las últimas hojas de los libros correspondientes.
 
@@ -6778,9 +6566,7 @@ Por firma electrónica se entenderá la forma que se utilice como forma de auten
 
 ###### Artículo 1112.
 
-*REFORMADO, P.O. 16 DE AGOSTO DE 2013*
-
-Los actos y actas del estado familiar con relación a titulares del registro civil relativas a su pareja matrimonial, concubinal y a los ascendientes o descendientes de cualquiera de ellos, no podrán autorizarse por el mismo oficial registrador, pero se asentarán en las formas correspondientes y se autorizarán por el oficial del registro civil más cercano a su jurisdicción.
+Los actos y actas del estado familiar con relación a titulares del registro civil relativas a su pareja matrimonial, concubinal y a los ascendientes o descendientes de cualquiera de ellos, no podrán autorizarse por el mismo oficial registrador, pero se asentarán en las formas correspondientes y se autorizarán por el oficial del registro civil más cercano a su jurisdicción. (Ref. Según Decreto No. 944 de 30 de julio de 2013, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 099 de 16 de agosto de 2013).
 
 #### Capítulo III · De los Efectos de los Actos y Actas del Registro Civil
 
@@ -6810,13 +6596,9 @@ Los oficiales del registro civil, que celebren algún acto del estado familiar d
 
 ###### Artículo 1119.
 
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2016*
+En los casos de la celebración del matrimonio, deberá de exigir a los solicitantes, el certificado de orientación prematrimonial señalado en la fracción III del artículo 49 de este Código, expedido por el propio oficial del registro civil o la Procuraduría de Protección de Niñas, Niños y Adolescentes, o por los organismos públicos y privados autorizados para estos fines. (Ref. Según Decreto No. 59 del 22 de diciembre de 2016, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 158 del 28 de diciembre de 2016).
 
-En los casos de la celebración del matrimonio, deberá de exigir a los solicitantes, el certificado de orientación prematrimonial señalado en la fracción III del artículo 49 de este Código, expedido por el propio oficial del registro civil o la Procuraduría de Protección de Niñas, Niños y Adolescentes, o por los organismos públicos y privados autorizados para estos fines.
-
-*ADICIONADO [N. DE E. CON SUS FRACCIONES], P.O. 21 DE FEBRERO DE 2018*
-
-Para la expedición de dicho certificado será necesaria la asistencia previa de los interesados a los talleres de orientación prematrimonial. En dichos talleres se informará cuando menos sobre:
+Para la expedición de dicho certificado será necesaria la asistencia previa de los interesados a los talleres de orientación prematrimonial. En dichos talleres se informará cuando menos sobre: (Adic. Según Dec. 378, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 024 del 21 de febrero del 2018).
 
 I. Los requisitos para contraer matrimonio;
 
@@ -6834,17 +6616,13 @@ VII. La paternidad responsable;
 
 VIII. La responsabilidad financiera;
 
-IX. La violencia familiar y sus modalidades; y
+IX. La violencia familiar y sus modalidades;
 
 X. La corresponsabilidad en el desempeño de las tareas del hogar.
 
-*ADICIONADO, P.O. 21 DE FEBRERO DE 2018*
+Al término del taller, la autoridad encargada de su implementación, deberá recabar la opinión de los asistentes respecto a la calidad de la información recibida y al grado de conocimiento del tema de los facilitadores. (Adic. Según Dec. 378, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 024 del 21 de febrero del 2018).
 
-Al término del taller, la autoridad encargada de su implementación, deberá recabar la opinión de los asistentes respecto a la calidad de la información recibida y al grado de conocimiento del tema de los facilitadores.
-
-*ADICIONADO, P.O. 21 DE FEBRERO DE 2018*
-
-Dicho taller será de naturaleza obligatoria y deberá tener una duración de tres horas o tres sesiones de una hora cada una.
+Dicho taller será de naturaleza obligatoria y deberá tener una duración de tres horas o tres sesiones de una hora cada una. (Adic. Según Dec. 378, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 024 del 21 de febrero del 2018).
 
 ###### Artículo 1120.
 
@@ -6856,11 +6634,9 @@ El Ministerio Público, cuidará que las actuaciones de las inscripciones que se
 
 ###### Artículo 1122.
 
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2016*
+Los jueces que no remitan en un lapso de diez días hábiles, las resoluciones definitivas dictadas en sus juzgados, con relación al estado familiar de las personas, serán multados con diez veces el valor diario de la Unidad de Medida y Actualización por cada resolución. (Ref. Por Decreto No. 58, publicado en el P.O. No. 158 del 28 de diciembre de 2016).
 
-Los jueces que no remitan en un lapso de diez días hábiles, las resoluciones definitivas dictadas en sus juzgados, con relación al estado familiar de las personas, serán multados con diez veces el valor diario de la Unidad de Medida y Actualización por cada resolución.
-
-### Título SEGUNDO · DE LAS ACTAS DEL REGISTRO CIVIL
+### TÍTULO SEGUNDO · DE LAS ACTAS DEL REGISTRO CIVIL
 
 #### Capítulo I · De las Actas de Nacimiento
 
@@ -6870,13 +6646,11 @@ Las declaraciones de nacimiento se harán presentando a la persona ante el ofici
 
 ###### Artículo 1124.
 
-*REFORMADO, P.O. 18 DE MAYO DE 2015*
-
-Tienen la obligación de declarar el nacimiento, el padre o la madre, o cualquiera de ellos; a falta de éstos, los abuelos paternos o maternos sin preferencia.
+Tienen la obligación de declarar el nacimiento, el padre o la madre, o cualquiera de ellos; a falta de éstos, los abuelos paternos o maternos sin preferencia. (Ref. Por Decreto No. 308 de 16 de abril de 2015, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 059 de 18 de mayo de 2015).
 
 ###### Artículo 1125.
 
-(DEROGADO, P.O. 18 DE MAYO DE 2015)
+Derogado. (Según Decreto No. 308 de 16 de abril de 2015, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 059 de 18 de mayo de 2015).
 
 ###### Artículo 1126.
 
@@ -6884,9 +6658,7 @@ Para llevar a cabo la inscripción de un nacimiento, el oficial del registro civ
 
 ###### Artículo 1127.
 
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2016*
-
-La misma obligación tienen los jefes, directores o administradores de los establecimientos de reclusión y cualquier casa de comunidad, especialmente los de los hospitales, casas de maternidad, respecto de los niños nacidos o expuestos en ellas; y en el caso de incumplimiento, se impondrá al infractor una multa de diez veces el valor diario de la Unidad de Medida y Actualización por caso omitido. Si se trata de instituciones privadas, en el caso de reincidencia podrá suspenderse temporal o definitivamente la licencia o permiso. Si se trata de instituciones públicas en el caso de reincidencia, se revocará el nombramiento del encargado de la institución.
+La misma obligación tienen los jefes, directores o administradores de los establecimientos de reclusión y cualquier casa de comunidad, especialmente los de los hospitales, casas de maternidad, respecto de los niños nacidos o expuestos en ellas; y en el caso de incumplimiento, se impondrá al infractor una multa de diez veces el valor diario de la Unidad de Medida y Actualización por caso omitido. Si se trata de instituciones privadas, en el caso de reincidencia podrá suspenderse temporal o definitivamente la licencia o permiso. Si se trata de instituciones públicas en el caso de reincidencia, se revocará el nombramiento del encargado de la institución. (Ref. Por Decreto No. 58, publicado en el P.O. No. 158 del 28 de diciembre de 2016).
 
 ###### Artículo 1128.
 
@@ -6894,35 +6666,27 @@ En las poblaciones donde no haya oficial del registro civil, el menor de edad, s
 
 ###### Artículo 1129.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE DICIEMBRE DE 2016*
-
-El acta de nacimiento se levantará con la asistencia de dos testigos que puedan ser designados por las partes interesadas, de personas que supieron del evento; contendrá el año, día, hora y lugar de nacimiento, el sexo del presentado, el nombre y los apellidos que le correspondan al inscrito sin que por motivo alguno pueda omitirse con la razón, de si es presentado vivo o muerto. Se tomará así mismo la impresión digital del presentado. Si se desconoce el nombre de los padres, la Procuraduría de Protección de Niñas, Niños y Adolescentes le pondrá el nombre y apellidos, ante el oficial del registro civil, haciendo constar esta circunstancia en el acta.
+El acta de nacimiento se levantará con la asistencia de dos testigos que puedan ser designados por las partes interesadas, de personas que supieron del evento; contendrá el año, día, hora y lugar de nacimiento, el sexo del presentado, el nombre y los apellidos que le correspondan al inscrito sin que por motivo alguno pueda omitirse con la razón, de si es presentado vivo o muerto. Se tomará así mismo la impresión digital del presentado. Si se desconoce el nombre de los padres, la Procuraduría de Protección de Niñas, Niños y Adolescentes le pondrá el nombre y apellidos, ante el oficial del registro civil, haciendo constar esta circunstancia en el acta. (Ref. Según Decreto No. 59 del 22 de diciembre de 2016, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 158 del 28 de diciembre de 2016).
 
 Si el nacimiento ocurriere en un establecimiento de reclusión del Estado, el oficial del registro civil deberá asentar como domicilio del nacido, el que señalen sus padres. El oficial pondrá los apellidos paternos de los progenitores, en los términos de los artículos 34, 36 y 37.
 
-*ADICIONADO, P.O. 13 DE DICIEMBRE DE 2019*
+El Oficial del Registro Civil expedirá gratuitamente la primera copia certificada del acta de registro de nacimiento. (Adic. Por Decreto No. 314, publicado en el P.O. No. 151 de fecha 13 de diciembre de 2019).
 
-El Oficial del Registro Civil expedirá gratuitamente la primera copia certificada del acta de registro de nacimiento.
+Las copias certificadas de las actas de registro de nacimiento expedidas por el Oficial del Registro Civil no tendrán caducidad, por lo que se podrán utilizar en la realización de trámites ante cualquier ente público o privado, siempre que se encuentren legibles y no presenten tachaduras, enmendaduras o cualquier aspecto que altere su contenido, o sobrevenga un cambio de nombre, de estado familiar, u otro que afecte los datos inscritos en ese documento. (Adic. Por Decreto No. 314, publicado en el P.O. No. 151 de fecha 13 de diciembre de 2019).
 
-*ADICIONADO, P.O. 13 DE DICIEMBRE DE 2019*
+Las autoridades públicas del Estado, los municipios y los órganos autónomos, recibirán, reconocerán y validarán las actas a que hace referencia el párrafo anterior, en caso contrario podrán ser sancionados de conformidad con lo establecido por la Ley de Responsabilidades Administrativas del Estado de Sinaloa y demás leyes que resulten aplicables. (Adic. Según Decreto 565, publicado en el Periódico Oficial “El Estado de Sinaloa”, No. 097, de fecha 11 de agosto de 2023).
 
-Las copias certificadas de las actas de registro de nacimiento expedidas por el Oficial del Registro Civil no tendrán caducidad, por lo que se podrán utilizar en la realización de trámites ante cualquier ente público o privado, siempre que se encuentren legibles y no presenten tachaduras, enmendaduras o cualquier aspecto que altere su contenido, o sobrevenga un cambio de nombre, de estado familiar, u otro que afecte los datos inscritos en ese documento.
+En el caso de que se soliciten copias certificadas de actas de nacimiento para la realización de cualquier trámite escolar, las mismas serán expedidas de manera gratuita bajo la denominación
 
-*ADICIONADO, P.O. 11 DE AGOSTO DE 2023*
-
-Las autoridades públicas del Estado, los municipios y los órganos autónomos, recibirán, reconocerán y validarán las actas a que hace referencia el párrafo anterior, en caso contrario podrán ser sancionados de conformidad con lo establecido por la Ley de Responsabilidades Administrativas del Estado de Sinaloa y demás leyes que resulten aplicables.
-
-*ADICIONADO, P.O. 11 DE AGOSTO DE 2023*
-
-En el caso de que se soliciten copias certificadas de actas de nacimiento para la realización de cualquier trámite escolar, las mismas serán expedidas de manera gratuita bajo la denominación "acta de nacimiento válida solamente para trámites escolares".
+"acta de nacimiento válida solamente para trámites escolares". (Adic. Según Decreto 565, publicado en el Periódico Oficial “El Estado de Sinaloa”, No. 097, de fecha 11 de agosto de 2023).
 
 ###### Artículo 1129 Bis.
-
-*ADICIONADO, P.O. 16 DE MARZO DE 2022*
 
 En los certificados de nacimiento de personas respecto de las cuales no se pueda determinar su sexo se deberá insertar aquel que mediante métodos científicos determine el médico respectivo o bien por el que opten la persona o personas que ejerzan su patria potestad. Queda a salvo el derecho de los padres y de la persona de solicitar la modificación respectiva en cualquier momento sobre su acta de nacimiento, o bien para el reconocimiento de su identidad de género en los términos establecidos en este Código.
 
 El certificado deberá ser presentado para el levantamiento de su acta de nacimiento y con el cual se determinará el sexo de la persona.
+
+(Adic. Según Decreto No. 80 del 09 de marzo de 2022, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 033, del 16 de marzo de 2022).
 
 ###### Artículo 1130.
 
@@ -6934,9 +6698,7 @@ II. Cuando el hijo sea presentado por el padre y la madre conjuntamente aunque n
 
 III. Cuando el hijo haya sido fecundado por medio de inseminación artificial, lo presentarán quienes tengan los derechos a partir de su nacimiento, asentándose lo señalado en la fracción I; y,
 
-*REFORMADA, P.O. 28 DE DICIEMBRE DE 2016*
-
-IV. Cuando los padres del menor de edad se ignoren, porque éste haya sido expuesto, la Procuraduría de Protección de Niñas, Niños y Adolescentes, ocurrirá ante el oficial del registro civil, quien le impondrá un nombre de pila y dos apellidos tomados de la lista que al efecto se formulará cada año.
+IV. Cuando los padres del menor de edad se ignoren, porque éste haya sido expuesto, la Procuraduría de Protección de Niñas, Niños y Adolescentes, ocurrirá ante el oficial del registro civil, quien le impondrá un nombre de pila y dos apellidos tomados de la lista que al efecto se formulará cada año. (Ref. Según Decreto No. 59 del 22 de diciembre de 2016, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 158 del 28 de diciembre de 2016).
 
 ###### Artículo 1131.
 
@@ -6954,9 +6716,7 @@ Cuando el hijo nazca de una mujer casada que viva con su marido, en ningún caso
 
 ###### Artículo 1133.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE DICIEMBRE DE 2016*
-
-Toda persona que encontrare un recién nacido, o en cuya casa o propiedad fuere expuesto alguno, deberá presentarlo ante el Ministerio Público y éste ante la Procuraduría de Protección de Niñas, Niños y Adolescentes con los papeles o cualquiera otros objetos encontrados con él, y declarará el día y lugar donde lo hubieren hallado, así como las demás circunstancias que en el caso hayan ocurrido. Una vez lo anterior y después de satisfacer lo que señala este Código, la Procuraduría de Protección de Niñas, Niños y Adolescentes, dará aviso al oficial del registro civil, para los efectos del artículo 1127 de este Código.
+Toda persona que encontrare un recién nacido, o en cuya casa o propiedad fuere expuesto alguno, deberá presentarlo ante el Ministerio Público y éste ante la Procuraduría de Protección de Niñas, Niños y Adolescentes con los papeles o cualquiera otros objetos encontrados con él, y declarará el día y lugar donde lo hubieren hallado, así como las demás circunstancias que en el caso hayan ocurrido. Una vez lo anterior y después de satisfacer lo que señala este Código, la Procuraduría de Protección de Niñas, Niños y Adolescentes, dará aviso al oficial del registro civil, para los efectos del artículo 1127 de este Código. (Ref. Según Decreto No. 59 del 22 de diciembre de 2016, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 158 del 28 de diciembre de 2016).
 
 Las actas que se levanten en estos casos, expresarán la edad aparente del niño, su sexo, el nombre y apellidos que se le pongan y su nacionalidad, conforme a lo dispuesto en la fracción IV del artículo 1130 de este Código.
 
@@ -7004,9 +6764,7 @@ Si el reconocimiento se hace por alguno de los otros medios establecidos en este
 
 ###### Artículo 1143.
 
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2016*
-
-La omisión del registro, en el caso del artículo que precede, no quita los efectos legales al reconocimiento hecho conforme a las disposiciones de este Código, pero los responsables de la omisión incurrirán en una multa de cinco veces el valor diario de la Unidad de Medida y Actualización.
+La omisión del registro, en el caso del artículo que precede, no quita los efectos legales al reconocimiento hecho conforme a las disposiciones de este Código, pero los responsables de la omisión incurrirán en una multa de cinco veces el valor diario de la Unidad de Medida y Actualización. (Ref. Por Decreto No. 58, publicado en el P.O. No. 158 del 28 de diciembre de 2016).
 
 ###### Artículo 1144.
 
@@ -7016,21 +6774,19 @@ Si después de haber sido registrado el nacimiento de un hijo, se hiciere su rec
 
 Si el reconocimiento se hiciere en oficina distinta de aquélla en la que se levantó el acta de nacimiento, el oficial del registro civil que autorice el acta de reconocimiento, remitirá copia de ésta al oficial de la oficina que haya registrado el nacimiento, para que se haga la anotación marginal en el acta respectiva.
 
-#### Capítulo III · De las Actas en la Adopción
+#### Capítulo III · De las Actas de Adopción
+
+(Ref. Según Decreto No. 944 de 30 de julio de 2013, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 099 de 16 de agosto de 2013).
 
 ###### Artículo 1146.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE AGOSTO DE 2013*
-
-Dictada la resolución judicial definitiva que autorice la adopción, el juez, dentro del plazo de ocho días, remitirá copia certificada de las diligencias al oficial del registro civil que corresponda, a fin de que levante el acta de nacimiento. La falta del registro de la adopción no quita a ésta sus efectos legales.
+Dictada la resolución judicial definitiva que autorice la adopción, el juez, dentro del plazo de ocho días, remitirá copia certificada de las diligencias al oficial del registro civil que corresponda, a fin de que levante el acta de nacimiento. La falta del registro de la adopción no quita a ésta sus efectos legales. (Ref. Según Decreto No. 944 de 30 de julio de 2013, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 099 de 16 de agosto de 2013).
 
 Los adoptantes podrán inscribir el nacimiento, en la oficina del registro civil de su preferencia.
 
 ###### Artículo 1147.
 
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2016*
-
-La falta de registro de la adopción no quita a ésta sus efectos legales, pero los responsables de dicha omisión, incurren en una multa de tres veces el valor diario de la Unidad de Medida y Actualización, que hará efectiva el oficial del registro ante quien se haga valer la adopción.
+La falta de registro de la adopción no quita a ésta sus efectos legales, pero los responsables de dicha omisión, incurren en una multa de tres veces el valor diario de la Unidad de Medida y Actualización, que hará efectiva el oficial del registro ante quien se haga valer la adopción. (Ref. Por Decreto No. 58, publicado en el P.O. No. 158 del 28 de diciembre de 2016).
 
 ###### Artículo 1148.
 
@@ -7052,9 +6808,7 @@ El juez, será responsable solidariamente con el tutor en el caso de incumplimie
 
 ###### Artículo 1152.
 
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2016*
-
-La omisión del registro de tutela, no impide al tutor entrar en ejercicio de su cargo, ni puede alegarse por ninguna persona como causa para dejar de tratar con él; pero hace responsable al tutor de una multa de diez veces el valor diario de la Unidad de Medida y Actualización, que hará efectiva el oficial del registro ante quien se formalice la tutela.
+La omisión del registro de tutela, no impide al tutor entrar en ejercicio de su cargo, ni puede alegarse por ninguna persona como causa para dejar de tratar con él; pero hace responsable al tutor de una multa de diez veces el valor diario de la Unidad de Medida y Actualización, que hará efectiva el oficial del registro ante quien se formalice la tutela. (Ref. Por Decreto No. 58, publicado en el P.O. No. 158 del 28 de diciembre de 2016).
 
 ###### Artículo 1153.
 
@@ -7118,23 +6872,19 @@ III. El régimen de los bienes.
 
 ###### Artículo 1162.
 
-*REFORMADO, P.O. 19 DE AGOSTO DE 2016*
-
-El acta será firmada por los esposos, imprimiendo a su vez sus huellas. También asentarán su firma, el oficial del registro, los testigos y los padres, si están presentes.
+El acta será firmada por los esposos, imprimiendo a su vez sus huellas. También asentarán su firma, el oficial del registro, los testigos y los padres, si están presentes. (Ref. Según Decreto No. 613 de 26 de julio de 2016, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 101 de 19 de agosto de 2016).
 
 ###### Artículo 1163.
 
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2016*
-
-El oficial del registro civil, que sin motivo justificado retarde la celebración de un matrimonio, será castigado con multa de veinte veces el valor diario de la Unidad de Medida y Actualización, y en caso de reincidencia, con la destitución de su cargo.
+El oficial del registro civil, que sin motivo justificado retarde la celebración de un matrimonio, será castigado con multa de veinte veces el valor diario de la Unidad de Medida y Actualización, y en caso de reincidencia, con la destitución de su cargo. (Ref. Por Decreto No. 58, publicado en el P.O. No. 158 del 28 de diciembre de 2016).
 
 ###### Artículo 1164.
 
-(DEROGADO, P.O. 19 DE AGOSTO DE 2016)
+Derogado. (Según Decreto No. 613 de 26 de julio de 2016, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 101 de 19 de agosto de 2016).
 
 ###### Artículo 1165.
 
-(DEROGADO, P.O. 19 DE AGOSTO DE 2016)
+Derogado. (Según Decreto No. 613 de 26 de julio de 2016, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 101 de 19 de agosto de 2016).
 
 #### Capítulo VI · De las Actas de Concubinato
 
@@ -7184,9 +6934,7 @@ Los oficiales del registro civil sólo podrán negarse a autorizar un concubinat
 
 ###### Artículo 1170.
 
-*REFORMADO, P.O. 16 DE AGOSTO DE 2013*
-
-La sentencia ejecutoria que decrete un divorcio, se remitirá en copia certificada al oficial del registro civil ante quien se celebró el matrimonio, para que la anote en el acta de matrimonio y levante el acta respectiva.
+La sentencia ejecutoria que decrete un divorcio, se remitirá en copia certificada al oficial del registro civil ante quien se celebró el matrimonio, para que la anote en el acta de matrimonio y levante el acta respectiva. (Ref. Según Decreto No. 944 de 30 de julio de 2013, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 099 de 16 de agosto de 2013).
 
 ###### Artículo 1171.
 
@@ -7216,9 +6964,7 @@ II. El estado familiar de éste, y si era casado, concubino o viudo, el nombre y
 
 III. Los nombres, apellidos, nacionalidad, edad, ocupación y domicilio de los testigos, y si fueran parientes, el grado en que lo sean;
 
-*REFORMADA, P.O. 21 DE FEBRERO DE 2018*
-
-IV. La causa que determinó la muerte y, en su caso, si se dio por violencia familiar o de género; así como el lugar en que se sepulte el cadáver o se depositen las cenizas;
+IV. La causa que determinó la muerte y, en su caso, si se dio por violencia familiar o de género; así como el lugar en que se sepulte el cadáver o se depositen las cenizas; (Ref. Según Dec. 378, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 024 del 21 de febrero del 2018).
 
 V. Los nombres y nacionalidad de los padres del difunto, si se supieren;
 
@@ -7228,9 +6974,7 @@ VII. Nombre, apellidos, nacionalidad, número de cédula profesional y domicilio
 
 ###### Artículo 1176.
 
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2016*
-
-Los que habiten la casa en que ocurra el fallecimiento; los directores o administradores de los establecimientos de reclusión, hospitales, colegios o cualquiera otra casa de comunidad, los huéspedes de los hoteles, mesones o las casas de vecindad tienen obligación de dar aviso al oficial del registro civil, dentro de las veinticuatro horas siguientes del fallecimiento y en el caso de incumplimiento se sancionará con una multa de diez veces el valor diario de la Unidad de Medida y Actualización.
+Los que habiten la casa en que ocurra el fallecimiento; los directores o administradores de los establecimientos de reclusión, hospitales, colegios o cualquiera otra casa de comunidad, los huéspedes de los hoteles, mesones o las casas de vecindad tienen obligación de dar aviso al oficial del registro civil, dentro de las veinticuatro horas siguientes del fallecimiento y en el caso de incumplimiento se sancionará con una multa de diez veces el valor diario de la Unidad de Medida y Actualización. (Ref. Por Decreto No. 58, publicado en el P.O. No. 158 del 28 de diciembre de 2016).
 
 ###### Artículo 1177.
 
@@ -7278,7 +7022,9 @@ El oficial del registro civil, que inscriba alguna de las ejecutorias que declar
 
 Cuando se recobre la capacidad legal para administrar bienes, se presenten los padres de los hijos acogidos reclamando la patria potestad, se presente la persona declarada ausente o cuya muerte se presumía, se dará aviso al oficial del registro civil, utilizando el mismo procedimiento que utilizó la autoridad judicial que hizo la declaración para que cancele el acta a que se refiere el artículo anterior y teste la anotación que se hubiere hecho en el acta de nacimiento respectiva.
 
-### Título TERCERO · De la Nulificación, Reposición, Convalidación, Rectificación, Testadura y del levantamiento de las Actas del Registro Civil
+### TÍTULO TERCERO · De la Nulificación, Reposición, Convalidación, Rectificación, Testadura y del levantamiento de las Actas del Registro Civil.
+
+(Ref. Según Decreto No. 80 del 09 de marzo de 2022, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 033, del 16 de marzo de 2022).
 
 #### Capítulo I · Disposiciones Generales
 
@@ -7314,13 +7060,11 @@ I. Por falsedad, cuando se alegue que el suceso registrado no pasó;
 
 II. Por desacuerdo con la realidad, cuando se demuestre a través de documentos fehacientes, que la persona de que se trata ha sido siempre designada con un nombre distinto del que aparece en su acta de nacimiento;
 
-*REFORMADA, P.O. 16 DE MARZO DE 2022*
-
-III. Por enmienda, cuando se solicite corregir o variar algún nombre u otro dato esencial que afecte el estado familiar, la filiación y la nacionalidad. En cuanto a la fecha de nacimiento, será procedente siempre y cuando la que vaya a establecerse sea anterior a la del registro; y,
+III. Por enmienda, cuando se solicite corregir o variar algún nombre u otro dato esencial que afecte el estado familiar, la filiación y la nacionalidad. En cuanto a la fecha de nacimiento, será procedente siempre y cuando la que vaya a establecerse sea anterior a la del registro; y, (Ref. Según Decreto No. 80 del 09 de marzo de 2022, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 033, del 16 de marzo de 2022).
 
 IV. Cuando el nombre propio sea de evidente afrenta social.
 
-*DEROGADO SEGUNDO PÁRRAFO, P.O. 16 DE MARZO DE 2022*
+*Derogado. (Según Decreto No. 80 del 09 de marzo de 2022, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 033, del 16 de marzo de 2022).*
 
 ###### Artículo 1194.
 
@@ -7344,13 +7088,13 @@ El juicio de modificación de un acta, se seguirá en la forma que establece el 
 
 ###### Artículo 1195.
 
-*REFORMADO, P.O. 16 DE MAYO DE 2016*
-
 La aclaración de las actas del estado familiar procederá cuando en la inscripción existan errores mecanográficos, manuscritos, ortográficos, de omisión o de reproducción gráfica, que no afecten los datos esenciales de aquéllas, deberá solicitarse la corrección ante la institución del Registro Civil del Estado de Sinaloa o mediante tramitación especial ante Notario Público, quienes resolverán de la solicitud y remitirán en su caso copia certificada de la resolución que recaiga a la Oficialía correspondiente para su debida inscripción.
 
 En las hipótesis de doble registro de nacimiento, siempre que se pruebe la realidad del acto mediante pruebas documentales y que no se afecten los datos esenciales, se podrá hacer el trámite ante la institución del Registro Civil del Estado de Sinaloa o mediante tramitación especial ante Notario Público.
 
 En caso contrario, al afectar los datos esenciales será necesaria la rectificación del acta del estado familiar, para cuyo trámite se requerirá de la intervención del Ministerio Público y se ventilará de acuerdo con lo establecido en el Código de Procedimientos Familiares del Estado de Sinaloa.
+
+(Ref. Por Decreto No. 543 publicado en el Periódico Oficial “El Estado de Sinaloa” No. 59 de fecha 16 de mayo de 2016).
 
 #### Capítulo V · De la Reposición de las Actas
 
@@ -7362,27 +7106,27 @@ Procede la reposición cuando el acta ha sufrido una falsificación o alteració
 
 La sentencia que conceda o niegue la rectificación, se comunicará al oficial del registro civil y a la Dirección Estatal del Registro Civil, a efecto de que se hagan las anotaciones correspondientes.
 
-#### Capítulo VI · Del Levantamiento de Actas de Nacimiento por Reconocimiento de Identidad de Género
+#### CAPITULO VI · Del Levantamiento de Actas de Nacimiento por Reconocimiento de Identidad de Género.
+
+(Adic. Según Decreto No. 80 del 09 de marzo de 2022, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 033, del 16 de marzo de 2022).
 
 ###### Artículo 1197 Bis I.
 
-*ADICIONADO, P.O. 16 DE MARZO DE 2022*
-
 La persona que requiera el reconocimiento de su identidad de género autopercibida puede tramitar el levantamiento de una nueva acta de nacimiento mediante juicio de conformidad con lo establecido en el Código de Procedimientos Familiares del Estado de Sinaloa o mediante procedimiento administrativo ante el Registro Civil del Estado de Sinaloa de conformidad con el presente Código.
+
+(Adic. Según Decreto No. 80 del 09 de marzo de 2022, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 033, del 16 de marzo de 2022).
 
 ###### Artículo 1197 Bis II.
 
-*ADICIONADO, P.O. 16 DE MARZO DE 2022*
-
 Se entenderá por identidad de género la convicción personal interna, tal como cada persona se percibe a sí misma, la cual puede corresponder o no al sexo asignado en el acta de nacimiento primigenia. En ningún caso será requisito acreditar intervención quirúrgica alguna, terapias, diagnóstico u otro procedimiento para el reconocimiento de la identidad de género.
+
+(Adic. Según Decreto No. 80 del 09 de marzo de 2022, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 033, del 16 de marzo de 2022).
 
 ###### Artículo 1197 Bis III.
 
-*ADICIONADO, P.O. 16 DE MARZO DE 2022*
-
 El reconocimiento de identidad de género mediante procedimiento administrativo se llevará a cabo ante las instancias y autoridades correspondientes del Registro Civil, cumpliendo todas las formalidades que exige su Reglamento.
 
-Para realizar el levantamiento de una nueva acta de nacimiento para el reconocimiento de identidad (sic) género, las personas interesadas deberán acreditar los siguientes requisitos:
+Para realizar el levantamiento de una nueva acta de nacimiento para el reconocimiento de identidad género, las personas interesadas deberán acreditar los siguientes requisitos:
 
 I. Ser de nacionalidad mexicana;
 
@@ -7396,9 +7140,9 @@ V. Manifestar el nombre completo y los datos registrales correspondientes; y
 
 VI. Manifestar el nombre sin apellidos y, en su caso, el sexo solicitado.
 
-###### Artículo 1197 Bis IV.
+(Adic. Según Decreto No. 80 del 09 de marzo de 2022, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 033, del 16 de marzo de 2022).
 
-*ADICIONADO, P.O. 16 DE MARZO DE 2022*
+###### Artículo 1197 Bis IV.
 
 Para realizar el levantamiento de una nueva acta de nacimiento para el reconocimiento de identidad de género, las personas interesadas deberán presentar lo siguiente:
 
@@ -7422,33 +7166,35 @@ En todo caso cuando la autoridad del Registro Civil o la Procuraduría de Protec
 
 Concluido el procedimiento se enviarán los oficios con la información, en calidad de reservada a la Secretaría de Gobernación, Secretaría de Hacienda y Crédito Público, Secretaría de Educación Pública, Secretaría de Salud, Secretaría de Relaciones Exteriores, Instituto Nacional Electoral, Fiscalía General de la República, Centro Nacional de Información del Sistema Nacional de Seguridad Publica, Poder Judicial de la Federación, Registro Nacional de Población e Identificación Personal del Gobierno federal; así como a la Secretaría de Gobierno, Secretaría de Administración y Finanzas, Secretaría de Educación Pública y Cultura, Secretaría de Salud, Poder Judicial y Fiscalía General del Gobierno del Estado y a todas aquellas autoridades que se consideren convenientes, para los efectos legales procedentes.
 
-###### Artículo 1197 Bis V.
+(Adic. Según Decreto No. 80 del 09 de marzo de 2022, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 033, del 16 de marzo de 2022).
 
-*ADICIONADO, P.O. 16 DE MARZO DE 2022*
+###### Artículo 1197 Bis V.
 
 Los efectos de la nueva acta de nacimiento para el reconocimiento de la identidad de género, serán oponibles a terceros desde el momento de su levantamiento.
 
 Los derechos y obligaciones contraídas con anterioridad al proceso administrativo para el reconocimiento de identidad de género y a la expedición de la nueva acta de nacimiento, no se modifican ni extinguen con la nueva identidad jurídica de la persona; incluidos los provenientes de las relaciones propias del derecho de familia en todos sus órdenes y grados, los que se mantendrán inmodificables.
 
-### Título CUARTO · De la Inscripción de Deudores Alimentarios Morosos en el Registro Nacional de Obligaciones Alimentarias
+(Adic. Según Decreto No. 80 del 09 de marzo de 2022, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 033, del 16 de marzo de 2022).
+
+### TÍTULO CUARTO · DE LA INSCRIPCIÓN DE DEUDORES ALIMENTARIOS MOROSOS EN EL
+
+REGISTRO NACIONAL DE OBLIGACIONES ALIMENTARIAS
+
+(Ref. Según Decreto No. 447, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 106, de fecha 4 de septiembre de 2026.)
 
 #### Capítulo Único · Disposiciones Generales
 
+(Adic. Según Decreto No. 04 publicado en el P.O. No. 152 de fecha 14 de Diciembre de 2016).
+
 ###### Artículo 1198.
 
-*REFORMADO, P.O. 4 DE SEPTIEMBRE DE 2026*
-
-El Supremo Tribunal de Justicia del Estado, es la autoridad encargada de concentrar la información de deudores y acreedores de obligaciones alimentarias; por lo que le corresponde suministrar, intercambiar, sistematizar, consultar, analizar, y actualizar durante los primeros cinco días hábiles de cada mes, la información que se genere sobre el incumplimiento de las obligaciones alimentarias, utilizando los formatos, los sistemas e instrumentos tecnológicos que para tal efecto proporcione el Sistema Nacional DIF, para la integración del Registro Nacional de Obligaciones Alimentarias.
+El Supremo Tribunal de Justicia del Estado, es la autoridad encargada de concentrar la información de deudores y acreedores de obligaciones alimentarias; por lo que le corresponde suministrar, intercambiar, sistematizar, consultar, analizar, y actualizar durante los primeros cinco días hábiles de cada mes, la información que se genere sobre el incumplimiento de las obligaciones alimentarias, utilizando los formatos, los sistemas e instrumentos tecnológicos que para tal efecto proporcione el Sistema Nacional DIF, para la integración del Registro Nacional de Obligaciones Alimentarias. (Ref. Según Decreto No. 447, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 106, de fecha 4 de septiembre de 2026.)
 
 ###### Artículo 1199.
 
-*REFORMADO, P.O. 4 DE SEPTIEMBRE DE 2026*
-
-En el Registro Nacional de Obligaciones Alimentarias se inscriben las personas que el Juez de lo Familiar determina, en términos del artículo 223 del presente Código. Asimismo, a quienes hayan sido sentenciados por el delito de incumplimiento de las obligaciones de asistencia familiar previsto en el artículo 240 del Código Penal para el Estado.
+En el Registro Nacional de Obligaciones Alimentarias se inscriben las personas que el Juez de lo Familiar determina, en términos del artículo 223 del presente Código. Asimismo, a quienes hayan sido sentenciados por el delito de incumplimiento de las obligaciones de asistencia familiar previsto en el artículo 240 del Código Penal para el Estado. (Ref. Según Decreto No. 447, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 106, de fecha 4 de septiembre de 2026.)
 
 ###### Artículo 1200.
-
-*REFORMADO, P.O. 4 DE SEPTIEMBRE DE 2026*
 
 La inscripción al Registro Nacional de Obligaciones Alimentarias deberá especificar cuando menos:
 
@@ -7476,9 +7222,9 @@ XI. Nombre completo de los acreedores alimentarios, y
 
 XII. Parentesco.
 
-###### Artículo 1201.
+(Ref. Según Decreto No. 447, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 106, de fecha 4 de septiembre de 2026.)
 
-*REFORMADO, P.O. 4 DE SEPTIEMBRE DE 2026*
+###### Artículo 1201.
 
 El certificado de no inscripción que emita el Registro Nacional de Obligaciones Alimentarias, a petición de la parte interesada, estará disponible en el sitio web que para tal efecto se disponga, en el cual se genere automáticamente el certificado de forma gratuita en un documento descargable, mismo que contendrá como mínimo la siguiente información:
 
@@ -7506,49 +7252,35 @@ V. Plazo de pago de los alimentos definitivos, y
 
 VI. Entidad Federativa.
 
+(Ref. Según Decreto No. 447, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 106, de fecha 4 de septiembre de 2026.)
+
 ###### Artículo 1202.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE SEPTIEMBRE DE 2026*
-
-La inscripción de los deudores alimentarios morosos en el Registro Nacional de Obligaciones Alimentarias tendrá en el Estado, entre otros, los siguientes efectos:
-
-*ADICIONADA, P.O. 14 DE DICIEMBRE DE 2016*
+La inscripción de los deudores alimentarios morosos en el Registro Nacional de Obligaciones Alimentarias tendrá en el Estado, entre otros, los siguientes efectos: (Ref. Según Decreto No. 447, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 106, de fecha 4 de septiembre de 2026.)
 
 I. Constituir prueba en el delito de incumplimiento de obligaciones de asistencia familiar;
 
-*REFORMADA, P.O. 20 DE ENERO DE 2023*
+II. Inscribir en el Registro Público de la Propiedad y del Comercio, la constancia respectiva en los folios reales de que sea propietario el deudor alimentario moroso; (Ref. Según Decreto No. 379, publicado en el P.O. No. 009, de fecha 20 de Enero de 2023).
 
-II. Inscribir en el Registro Público de la Propiedad y del Comercio, la constancia respectiva en los folios reales de que sea propietario el deudor alimentario moroso;
+III. Garantizar la preferencia en el pago de deudas alimentarias en términos del artículo 216 del presente Código; y (Ref. Según Decreto No. 379, publicado en el P.O. No. 009, de fecha 20 de Enero de 2023).
 
-*REFORMADA, P.O. 20 DE ENERO DE 2023*
-
-III. Garantizar la preferencia en el pago de deudas alimentarias en términos del artículo 216 del presente Código; y
-
-*REFORMADA, P.O. 4 DE SEPTIEMBRE DE 2026*
-
-IV. Impedir que durante el tiempo que una persona aparezca en el registro como deudor alimentario moroso, pueda ser aspirante a acceder a una precandidatura o candidatura para ocupar cargos concejiles o cargos de elección popular del orden local, salvo que exhiba documentación con la que se acredite judicialmente el cumplimiento de las obligaciones en mora.
+IV. Impedir que durante el tiempo que una persona aparezca en el registro como deudor alimentario moroso, pueda ser aspirante a acceder a una precandidatura o candidatura para ocupar cargos concejiles o cargos de elección popular del orden local, salvo que exhiba documentación con la que se acredite judicialmente el cumplimiento de las obligaciones en mora. (Ref. Según Decreto No. 447, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 106, de fecha 4 de septiembre de 2026.)
 
 ###### Artículo 1203.
 
-*REFORMADO, P.O. 4 DE SEPTIEMBRE DE 2026*
-
 Una vez acreditado ante el Juez de conocimiento, que han sido cubiertos en su totalidad los adeudos de la pensión alimenticia, a petición de parte interesada, se podrá solicitar al área responsable del Supremo Tribunal de Justicia del Estado la remisión del expediente al Registro Nacional de Obligaciones Alimentarias, para efectos de la cancelación de la inscripción.
+
+(Ref. Según Decreto No. 447, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 106, de fecha 4 de septiembre de 2026.)
 
 ###### Artículo 1204.
 
-*ADICIONADO, P.O. 14 DE DICIEMBRE DE 2016*
-
-El incumplimiento injustificado de la obligación alimentaria, así como el disimulo, la ocultación de bienes o cualquier otra maniobra para eludirlo, se sancionará conforme a las prescripciones del Código Penal para el Estado de Sinaloa.
+El incumplimiento injustificado de la obligación alimentaria, así como el disimulo, la ocultación de bienes o cualquier otra maniobra para eludirlo, se sancionará conforme a las prescripciones del Código Penal para el Estado de Sinaloa. (Adic. Según Decreto No. 04 publicado en el P.O. No. 152 de fecha 14 de Diciembre de 2016).
 
 ## TRANSITORIOS
 
-**Transitorio PRIMERO.**
+PRIMERO. El presente decreto entrará en vigor treinta días después de su publicación en el Periódico Oficial “El Estado de Sinaloa”.
 
-El presente decreto entrará en vigor treinta días después de su publicación en el Periódico Oficial "El Estado de Sinaloa".
-
-**Transitorio SEGUNDO.**
-
-Quedan derogados del Libro Primero del Código Civil del Estado de Sinaloa los:
+SEGUNDO. Quedan derogados del Libro Primero del Código Civil del Estado de Sinaloa los:
 
 Capítulos I, II, III, IV, V, VI, VII, VIII, IX, X y XI del Título IV.
 
@@ -7566,6 +7298,228 @@ Capítulos I y II del Título X.
 
 Capítulos I, II, III, IV, V, VI, VII y VIII del Título XI.
 
-**Transitorio TERCERO.**
+TERCERO. Quedan derogados del Libro Tercero:
 
-Quedan derogados del Libro Tercero:
+Título I.
+
+Capítulos I, II, III, IV, V, VI, VII, VIII y IX del Título II.
+
+Capítulos I, II, III, IV, V, VI, VII y VIII del Título III.
+
+Capítulos I, II, III, IV, V, VI y VII del Título IV.
+
+Capítulos I, II, III, IV, V, VI, VII y VIII del Título V, del Código Civil para el Estado de Sinaloa, contenido en el decreto No. 814, de la XXXVI Legislatura del H. Congreso del Estado, de fecha de 18 de junio de 1940; entró en vigor el día primero de diciembre del mismo año.
+
+CUARTO. Se derogan las disposiciones que se opongan al presente ordenamiento.
+
+QUINTO. A falta de disposición específica de este Código y en tanto se expida el Código de Procedimiento Familiares, se aplicarán las normas del Código Civil para el Estado de Sinaloa y del Código de Procedimientos Civiles para el Estado de Sinaloa.
+
+SEXTO. Las controversias del orden familiar, que estén en trámite en el momento de la iniciación de la vigencia de este Código, se resolverán conforme a lo prescrito en los Códigos Civil y de Procedimientos Civiles para el Estado de Sinaloa, contenidos en el Decreto No. 814 de la XXXVI Legislatura del H. Congreso del Estado, de fecha dieciocho días del mes de junio de mil novecientos cuarenta y Decreto No. 872 de la XXXVI Legislatura del H. Congreso del Estado de fecha trece días del mes de septiembre de mil novecientos cuarenta, respectivamente.
+
+Es dado en el Palacio del Poder Legislativo del Estado, en la ciudad de Culiacán Rosales, Sinaloa, a los diecisiete días del mes de enero del año dos mil trece.
+
+C. CARLOS EDUARDO FELTON GONZÁLEZ
+
+DIPUTADO PRESIDENTE
+
+C. SUSANO MORENO DÍAZ
+
+DIPUTADO SECRETARIO
+
+C. LUIS JAVIER CORVERA QUEVEDO
+
+DIPUTADO SECRETARIO
+
+Por lo tanto mando se imprima, publique, circule y se le dé el debido cumplimiento.
+
+Es dado en el Palacio del Poder Ejecutivo del Estado en la ciudad de Culiacán Rosales, Sinaloa, a los veintiocho días de mes de enero del año dos mil trece.
+
+El Gobernador Constitucional del Estado
+
+Lic. Mario López Valdez.
+
+El Secretario General de Gobierno
+
+C. Gerardo O. Vargas Landeros.
+
+**TRANSITORIOS DE LAS REFORMAS:**
+
+(Del Decreto 944, publicado en el P.O. NO. 099 del 16 de agosto de 2013).
+
+ÚNICO. El presente decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa.
+
+(Del Decreto 308, publicado en el P.O. NO. 059 del 18 de mayo de 2015).
+
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Sinaloa”.
+
+ARTÍCULO SEGUNDO.- El Ejecutivo del Estado deberá realizar las adecuaciones correspondientes al Reglamento del Registro Civil para el Estado, dentro de los 60 días posteriores al inicio de vigencia del presente Decreto.
+
+ARTÍCULO TERCERO.- Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+(Del Decreto No. 543 publicado en el P.O. No. 59 de fecha 16 de mayo de 2016).
+
+**TRANSITORIOS**
+
+Artículo Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Sinaloa”.
+
+Artículo Segundo. Las reformas al Reglamento del Registro Civil para el Estado de Sinaloa, para la implementación de la presente reforma, deberán ser publicadas dentro de los treinta días hábiles siguientes al inicio de vigencia del presente Decreto.
+
+(Del Decreto No. 553 publicado en el P.O. No. 65 de fecha 30 de mayo de 2016).
+
+**TRANSITORIOS**
+
+Artículo Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Sinaloa”.
+
+Artículo Segundo. Los procedimientos que se encuentren en trámite se desahogarán de conformidad con el presente Decreto.
+
+Artículo Tercero. Se derogan todas las disposiciones jurídicas que se opongan al presente Decreto.
+
+(Del Decreto No. 613 publicado en el P.O No. 101 de fecha 19 de agosto de 2016).
+
+ÚNICO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Sinaloa”.
+
+(Del Decreto No. 04 publicado en el P.O. No. 152 de fecha 14 de Diciembre de 2016).
+
+**TRANSITORIOS**
+
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Sinaloa”.
+
+ARTÍCULO SEGUNDO. El Ejecutivo del Estado contará con un plazo de noventa días posteriores al inicio de vigencia del presente Decreto para instituir el Registro de Deudores Alimentarios Morosos del Estado de Sinaloa, así como para realizar las adecuaciones correspondientes al Reglamento del Registro Civil y demás disposiciones aplicables para ajustar el funcionamiento de los entes gubernamentales involucrados con el Registro de Deudores Alimentarios Morosos del Estado de Sinaloa.
+
+ARTÍCULO TERCERO. El Ejecutivo del Estado realizará las previsiones administrativas y presupuestales necesarias para garantizar el cumplimiento de las disposiciones contenidas en el presente decreto.
+
+ARTÍCULO CUARTO. El Registro Civil contará con un plazo de noventa días a partir de la entrada en vigor del presente decreto para iniciar la integración del Registro Estatal de Deudores Alimentarios Morosos. Una vez que entre en funciones deberá dar trámite inmediato a las resoluciones judiciales que se hubieren efectuado durante el plazo de inicio de vigencia de este Decreto y la creación del mismo.
+
+ARTÍCULO QUINTO. Se derogan todas las disposiciones jurídicas que se opongan al presente Decreto.
+
+(Del Decreto No. 59 publicado en el P.O. No. 158 del 28 de diciembre de 2016).
+
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
+
+ARTÍCULO SEGUNDO. Se derogan todas las disposiciones jurídicas que se opongan al presente Decreto.
+
+(Del Decreto No. 58, publicado en el P.O. No. 158 del 28 de diciembre de 2016).
+
+PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial “El Estado de Sinaloa”.
+
+SEGUNDO. El valor inicial diario de la Unidad de Medida y Actualización, a la fecha de entrada en vigor del presente Decreto será el equivalente al que tenga el salario mínimo general vigente diario para todo el país, conforme a lo previsto en el artículo segundo transitorio del Decreto que reforma la Constitución Política de los Estados Unidos Mexicanos en materia de desindexación del salario mínimo, publicada en el Diario Oficial de la Federación el veintisiete de enero del año dos mil dieciséis, hasta en tanto se actualice dicho valor de acuerdo al procedimiento establecido en el artículo quinto transitorio del citado decreto.
+
+TERCERO. A la fecha de entrada del presente Decreto, todas las menciones al salario mínimo como unidad de cuenta, índice, base, medida o referencia distintas a su naturaleza, para determinar la cuantía de las obligaciones y supuestos previstos en las leyes locales, así como en cualquier disposición jurídica que emane de estas, se entenderán referidas a la Unidad de Medida y Actualización.
+
+CUARTO. Los créditos, contratos, convenios, garantías, coberturas y otros esquemas financieros, de cualquier naturaleza vigentes a la fecha de entrada en vigor de este Decreto que utilicen el salario mínimo como referencia para cualquier efecto, se regirán conforme a lo establecido en los artículos séptimo y octavo transitorios del Decreto que declara reformadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de desindexación del salario mínimo, publicada en el Diario Oficial de la Federación el veintisiete de enero del año dos mil dieciséis.
+
+QUINTO. El Ejecutivo del Estado y los municipios contarán con un plazo máximo de 90 días, contados a partir de la entrada en vigor de este Decreto, para realizar las adecuaciones que correspondan en los reglamentos y ordenamientos de sus respectivas competencias, según sea el caso, a efecto de eliminar las referencias al salario mínimo como unidad de cuenta, índice, base, medida o referencia y sustituirlas por la Unidad de Medida y Actualización.
+
+SEXTO. Se derogan todas las disposiciones que se opongan a lo establecido en el presente decreto, excepto las relativas a la unidad de cuenta denominada Unidad de Inversión o UDI.
+
+(Del Decreto No. 124, publicado en el P.O. No. 065 del 24 de mayo de 2017).
+
+ÚNICO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Sinaloa”.
+
+**(Del Decreto No. 378, publicado en el Periódico Oficial No. 024 del 21 de febrero del 2018).**
+
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
+
+SEGUNDO. Para efecto de materializar la coadyuvancia que se señala en el artículo 38, fracción II de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Sinaloa, el Instituto Sinaloense de las Mujeres, la Fiscalía General del Estado y el Poder Judicial del Estado deberán celebrar convenio de coordinación dentro de los treinta días siguientes al inicio de vigencia del presente Decreto.
+
+TERCERO. Dentro del término de ciento veinte días naturales posteriores al inicio del Presente Decreto, la Fiscalía General del Estado en coordinación con el Poder Judicial deberán emitir el Protocolo de Actuación para la implementación de órdenes de protección para mujeres en situación de violencia en el Estado de Sinaloa.
+
+(Del Decreto No. 151, publicado en el P.O. No. 151 de fecha 13 de diciembre de 2019)
+
+ÚNICO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Sinaloa”.
+
+(Del Decreto No. 381, publicado en el P.O. de fecha 27 de diciembre de 2019).
+
+ÚNICO. El Presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
+
+(Decreto No. 646, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 078, Edición Extraordinaria de fecha 29 de junio de 2021).
+
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
+
+ARTÍCULO SEGUNDO. El Ejecutivo del Estado contará con un plazo de sesenta días naturales para adecuar sus disposiciones reglamentarias a lo establecido en el presente Decreto.
+
+En atención al párrafo anterior, se deberán adecuar los formatos de actas de matrimonio emitidas por el Registro Civil para los efectos de este Decreto.
+
+ARTÍCULO TERCERO. Se derogan todas las disposiciones que se opongan a las contenidas en el presente Decreto.
+
+(Decreto 79, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 031, de fecha 11 de marzo de 2022)
+
+ARTÍCULO ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Sinaloa”. NOTA: La reforma referente al presente Código se encuentra incluida en el artículo cuarto de contenido.
+
+(Decreto No. 80 del 09 de marzo de 2022, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 033, del 16 de marzo de 2022).
+
+PRIMERO. El presente Decreto entrará en vigor a los sesenta días hábiles siguientes de su publicación en el Periódico Oficial "El Estado de Sinaloa".
+
+SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+TERCERO. Las personas que hayan iniciado un juicio especial para cambiar su nombre mediante solicitud de reasignación de concordancia sexo-genérica, para efecto de que se reconozca su identidad de género, con anterioridad a la vigencia de las presentes reformas, podrán concluirlo o desistirse para iniciar el trámite administrativo.
+
+CUARTO. El Ejecutivo del Estado contará con sesenta días hábiles para realizar las adecuaciones al Reglamento y, en su caso, manuales del Registro Civil del Estado de Sinaloa, de conformidad con lo señalado en el presente Decreto.
+
+(Decreto 259, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 115 del 23 de septiembre del 2022). NOTA: Las reformas y adiciones referentes a la presente Ley se encuentran incluidas en el artículo tercero de contenido.
+
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
+
+SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+(Decreto No. 379, publicado en el P.O. No. 009, de fecha 20 de Enero de 2023). NOTA: Las reformas y adiciones referentes a la presente Ley se encuentran incluidas en el artículo primero de contenido.
+
+ÚNICO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
+
+(Decreto No. 434, publicado en el P.O. No. 063, del 24 de mayo de 2023). NOTA: Las reformas y adiciones referentes a la presente Ley se encuentran incluidas en el artículo segundo de contenido.
+
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
+
+SEGUNDO. El Poder Ejecutivo del Estado realizará las adecuaciones reglamentarias correspondientes, en un plazo que no excederá de ciento ochenta días hábiles contados a partir de la entrada en vigor del presente Decreto. No obstante, los procesos administrativos y judiciales de adopción se ajustarán al presente Decreto a partir de su entrada en vigor.
+
+TERCERO. Los procesos administrativos y judiciales de adopción que se encuentren en trámite a la fecha de entrada en vigor del presente Decreto, se seguirán conforme a la normatividad aplicable al momento de su inicio, pero se podrá aplicar lo dispuesto en este decreto en todo aquello que beneficie al interés superior de la niñez.
+
+CUARTO. Niñas, niños y adolescentes que actualmente se encuentren acogidos en instituciones públicas o privadas, respecto de los cuales el Sistema Estatal DIF o la Procuraduría de Protección, pueda dar constancia de su condición de expósito o abandonado conforme a lo dispuesto en el artículo 27 Bis 1, serán sujetos de adopción a partir de la entrada en vigor de este Decreto.
+
+QUINTO. Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+(Decreto No. 516, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 088, del 21 de julio de 2023).
+
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
+
+SEGUNDO. Se derogan todas las disposiciones que se opongan al contenido del presente Decreto.
+
+(Decreto 530, publicado en el Periódico Oficial “El Estado de Sinaloa”, No. 097, de fecha 11 de agosto de 2023).
+
+NOTA: Las reformas y adiciones referentes a la presente Ley se encuentran incluidas en el artículo primero de contenido.
+
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “EI Estado de Sinaloa”.
+
+SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+(Decreto 565, publicado en el Periódico Oficial “El Estado de Sinaloa”, No. 097, de fecha 11 de agosto de 2023)
+
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
+
+SEGUNDO. Se derogan todas las disposiciones que se opongan al contenido del presente Decreto.
+
+(Decreto No. 185, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 086, de fecha 16 de julio de 2025).
+
+ARTÍCULO ÚNICO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Sinaloa”.
+
+(Decreto No. 420, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 073, de fecha 19 de junio de 2026.)
+
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
+
+ARTÍCULO SEGUNDO. La Secretaría de Salud del Poder Ejecutivo del Estado de Sinaloa dentro de los sesenta días hábiles siguientes al inicio de vigencia del presente Decreto, deberá publicar en el Periódico Oficial "El Estado de Sinaloa" el listado de instituciones públicas donde se realicen de forma gratuita a las mujeres el trámite para las tomas de las pruebas de los grupos sanguíneos y otros marcadores genéticos, así como el estudio del ácido desoxirribonucleico o análisis biológico molecular entre el hijo y el presunto padre.
+
+(Decreto No. 447, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 106, de fecha 4 de septiembre de 2026.)
+
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “EI Estado de Sinaloa”.
+
+ARTÍCULO SEGUNDO. El Poder Ejecutivo del Estado de Sinaloa, deberá realizar las modificaciones reglamentarias pertinentes en un plazo no mayor a 90 días posteriores al inicio de vigencia, para dar cumplimiento al presente Decreto.
+
+ARTÍCULO TERCERO. Los Ayuntamientos de los Municipios del Estado, deberán realizar las adecuaciones reglamentarias pertinentes en un plazo no mayor a 90 días posteriores al inicio de vigencia, para dar cumplimiento al presente Decreto.
+
+ARTÍCULO CUARTO. El Poder Judicial del Estado de Sinaloa deberá determinar en un plazo no mayor a 60 días contados a partir del inicio de vigencia, el área administrativa responsable de gestionar la información del Registro Nacional de Obligaciones Alimentarias, para el debido cumplimiento del Decreto.
+
+ARTÍCULO QUINTO. La Secretaría General de Gobierno del Poder Ejecutivo del Estado a través del Registro Civil deberá realizar las acciones conducentes a efecto de transferir todos los sistemas y bases de datos con las que cuente a efecto de que el Supremo Tribunal de Justicia pueda suministrar, intercambiar, sistematizar, consultar, analizar y actualizar la información que se genere sobre el incumplimiento de las obligaciones alimentarias.
+
+ARTÍCULO SEXTO. Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+\---0o0o0o0o---

@@ -7,20 +7,20 @@ jurisdiction: Guanajuato
 published: '2001-11-02'
 last_reform: '2026-05-14'
 articles: 407
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=22399&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-10-15'
+source: https://congreso-gto.s3.amazonaws.com/uploads/reforma/word/3712/CPEG_REF_14Mayo2026.doc
+publisher: H. Congreso del Estado de Guanajuato
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 ---
 
 # Código Penal del Estado de Guanajuato
 
-## Libro PRIMERO · PARTE GENERAL
+## LIBRO PRIMERO · PARTE GENERAL
 
-### Título PRIMERO · DE LA APLICACIÓN DE LA LEY PENAL
+### TÍTULO PRIMERO · DE LA APLICACIÓN DE LA LEY PENAL
 
-#### Capítulo I · ÁMBITO ESPACIAL
+#### Capítulo I · Ámbito Espacial
 
 ###### Artículo 1o.
 
@@ -30,7 +30,7 @@ Este Código se aplicará por los delitos del fuero local cometidos en el territ
 
 Se tendrá por cometido el delito en el lugar en que se realice la conducta o se produzca el resultado, previstos en la descripción legal.
 
-#### Capítulo II · ÁMBITO TEMPORAL
+#### CAPÍTULO II · ÁMBITO TEMPORAL
 
 ###### Artículo 3o.
 
@@ -52,7 +52,7 @@ Cuando una nueva ley deje de considerar un determinado hecho como delictuoso, se
 
 En caso de haberse cubierto la reparación del daño no habrá lugar a la devolución de la misma.
 
-#### Capítulo III · ÁMBITO PERSONAL
+#### CAPÍTULO III · ÁMBITO PERSONAL
 
 ###### Artículo 6o.
 
@@ -64,7 +64,7 @@ Este Código se aplicará a las personas a partir de los dieciocho años de edad
 
 *DEROGADO PÁRRAFO TERCERO, P.O. 14 DE ABRIL DE 2023*
 
-#### Capítulo IV · OTRAS LEYES
+#### CAPÍTULO IV · OTRAS LEYES
 
 ###### Artículo 7o.
 
@@ -72,13 +72,13 @@ Este Código se aplicará a las personas a partir de los dieciocho años de edad
 
 Cuando se realice una conducta tipificada penalmente por otra ley y que deban aplicar los tribunales del Estado, será esa la que se aplique, observándose, en su caso, las disposiciones generales de este Código en lo no previsto por aquélla.
 
-*ADICIONADO, P.O. 10 DE ABRIL DE 2026*
+*PÁRRAFO ADICIONADO, P.O. 10 DE ABRIL DE 2026*
 
 En caso de delitos cometidos en contra de menores de dieciocho años de edad, siempre se procurará el interés superior de la niñez que debe prevalecer en toda aplicación de la Ley.
 
-### Título SEGUNDO · EL DELITO
+### TÍTULO SEGUNDO · EL DELITO
 
-#### Capítulo I · CLASIFICACIÓN Y FORMA
+#### CAPÍTULO I · CLASIFICACIÓN Y FORMA
 
 ###### Artículo 8o.
 
@@ -212,7 +212,7 @@ En el supuesto previsto en el inciso b) de la fracción VIII del artículo 33, s
 
 Se considerará que el error es vencible cuando quien lo sufre pudo sustraerse de él aplicando la diligencia o el cuidado que en sus circunstancias le eran exigibles.
 
-#### Capítulo II · TENTATIVA
+#### CAPÍTULO II · TENTATIVA
 
 ###### Artículo 18.
 
@@ -228,7 +228,7 @@ Hay tentativa punible aún en los casos de delito imposible, cuando por error el
 
 La punibilidad aplicable será de un tercio del mínimo a un tercio del máximo de la que correspondería si el delito hubiere sido posible. Si el error deriva de notoria incultura, supersticiones, creencias antinaturales o causas similares, la tentativa no es punible.
 
-#### Capítulo III · AUTORÍA Y PARTICIPACIÓN
+#### CAPÍTULO III · AUTORÍA Y PARTICIPACIÓN
 
 ###### Artículo 20.
 
@@ -270,7 +270,7 @@ Las calidades, relaciones personales o elementos de carácter subjetivo integran
 
 Cuando en la comisión de un delito intervengan dos o más personas y por resultar incierta la forma de su autoría o participación no puedan aplicarse las normas contenidas en los artículos 20, 21 y 22 a todos se les impondrá de un medio del mínimo a un medio del máximo de la punibilidad señalada para el tipo penal que resulte probado.
 
-#### Capítulo IV · CONCURSO DE DELITOS
+#### CAPÍTULO IV · CONCURSO DE DELITOS
 
 ###### Artículo 28.
 
@@ -318,7 +318,7 @@ IV. Los tipos penales estén formulados alternativamente, siempre que establezca
 
 V. Un tipo penal absorba descriptiva o valorativamente a otro, de tal manera que su aplicación conjunta entrañe sancionar dos veces la misma conducta.
 
-#### Capítulo V · CAUSAS DE EXCLUSIÓN DEL DELITO
+#### CAPÍTULO V · CAUSAS DE EXCLUSIÓN DEL DELITO
 
 ###### Artículo 33.
 
@@ -386,9 +386,9 @@ Cuando el agente se hubiese provocado la grave perturbación de la conciencia a 
 
 (DEROGADO, P.O. 1 DE AGOSTO DE 2006)
 
-### Título TERCERO · DE LAS CONSECUENCIAS JURÍDICAS DEL DELITO
+### TÍTULO TERCERO · DE LAS CONSECUENCIAS JURÍDICAS DEL DELITO
 
-#### Capítulo I · CATÁLOGO DE PENAS
+#### CAPÍTULO I · CATÁLOGO DE PENAS
 
 ###### Artículo 38.
 
@@ -422,7 +422,7 @@ IX. Prohibición de ir a una determinada circunscripción territorial o de resid
 
 X. Las demás que prevengan las leyes.
 
-#### Capítulo II · PRISIÓN
+#### CAPÍTULO II · PRISIÓN
 
 ###### Artículo 39.
 
@@ -438,7 +438,7 @@ En toda pena de prisión impuesta se computará el tiempo de la prisión prevent
 
 En caso de que el sentenciado se evada de la acción de la autoridad, al ser reaprehendido deberá compurgar el tiempo que le faltaba para cumplir su condena al momento de evadirse, siempre que no haya operado la prescripción.
 
-#### Capítulo III · TRABAJO EN FAVOR DE LA COMUNIDAD Y SEMILIBERTAD
+#### CAPÍTULO III · TRABAJO EN FAVOR DE LA COMUNIDAD Y SEMILIBERTAD
 
 ###### Artículo 41.
 
@@ -526,7 +526,9 @@ El juez o el tribunal del conocimiento al dictar la sentencia definitiva resolve
 
 En caso de incumplimiento de los sustitutivos de libertad condicionada o trabajo a favor de la comunidad se ordenará que se haga efectiva la pena de prisión impuesta, en su caso se librará orden de aprehensión.
 
-#### Capítulo IV · MULTA
+#### CAPÍTULO IV · MULTA
+
+*REFORMADA SU DENOMINACIÓN, P.O. 3 DE JUNIO DE 2011*
 
 ###### Artículo 50.
 
@@ -648,7 +650,7 @@ Tratándose de la multa sustitutiva de la pena privativa de libertad, en cualqui
 
 (DEROGADO, P.O. 3 DE JUNIO DE 2011)
 
-#### Capítulo V · DECOMISO Y DESTRUCCIÓN DE COSAS PELIGROSAS Y NOCIVAS
+#### CAPÍTULO V · DECOMISO Y DESTRUCCIÓN DE COSAS PELIGROSAS Y NOCIVAS
 
 ###### Artículo 78.
 
@@ -684,7 +686,9 @@ Los instrumentos u objetos de lícito comercio que no hayan sido o no puedan ser
 
 Tratándose de bienes de costoso mantenimiento o conservación, se procederá a su venta inmediata y su producto se dejará a disposición de quien tenga derecho, aplicándose lo dispuesto en el artículo precedente.
 
-#### Capítulo VI · DECOMISO POR VALOR EQUIVALENTE
+#### CAPÍTULO VI · DECOMISO POR VALOR EQUIVALENTE
+
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 1 DE AGOSTO DE 2019*
 
 ###### Artículo 83-a.
 
@@ -694,7 +698,9 @@ En caso de que el producto, los instrumentos u objetos del delito hayan desapare
 
 Dichos bienes ingresarán al Estado en los términos del artículo 81 del presente Código.
 
-#### Capítulo VII · SUSPENSIÓN, PRIVACIÓN E INHABILITACIÓN DE DERECHOS, DESTITUCIÓN O SUSPENSIÓN DE FUNCIONES O EMPLEOS E INHABILITACIÓN PARA SU EJERCICIO Y DESEMPEÑO
+#### CAPÍTULO VII · SUSPENSIÓN, PRIVACIÓN E INHABILITACIÓN DE DERECHOS, DESTITUCIÓN O SUSPENSIÓN DE FUNCIONES O EMPLEOS E INHABILITACIÓN
+
+PARA SU EJERCICIO Y DESEMPEÑO
 
 ###### Artículo 84.
 
@@ -730,7 +736,9 @@ b) Desde el cumplimiento de la sanción privativa de libertad, en caso contrario
 
 A quien cometa un delito en el ejercicio de una profesión, oficio o actividad o con motivo de ellas, se le aplicará la pena de suspensión en sus derechos para ejercer la profesión, oficio o actividad por el tiempo que señale la sentencia.
 
-#### Capítulo VIII · PROHIBICIÓN DE IR A UNA DETERMINADA CIRCUNSCRIPCIÓN TERRITORIAL O DE RESIDIR EN ELLA
+#### CAPÍTULO VIII · PROHIBICIÓN DE IR A UNA DETERMINADA CIRCUNSCRIPCIÓN TERRITORIAL
+
+O DE RESIDIR EN ELLA
 
 ###### Artículo 88.
 
@@ -738,7 +746,7 @@ A quien cometa un delito en el ejercicio de una profesión, oficio o actividad o
 
 El juez o el tribunal, tomando en cuenta las circunstancias del delito y las propias del acusado o sentenciado, podrá disponer que éste no vaya a una determinada circunscripción territorial o que no resida en ella. Su duración será de seis meses a seis años; en su caso, la ejecución comenzará a partir de que sea compurgada la pena de prisión impuesta.
 
-#### Capítulo IX · CATÁLOGO DE MEDIDAS DE SEGURIDAD
+#### CAPÍTULO IX · CATÁLOGO DE MEDIDAS DE SEGURIDAD
 
 ###### Artículo 89.
 
@@ -752,7 +760,7 @@ III. Tratamiento psicoterapéutico integral.
 
 IV. Las demás que señalen las leyes.
 
-#### Capítulo X · TRATAMIENTO DE INIMPUTABLES
+#### CAPÍTULO X · TRATAMIENTO DE INIMPUTABLES
 
 ###### Artículo 90.
 
@@ -764,13 +772,13 @@ II. Rehabilitación bajo la custodia familiar.
 
 Su duración no excederá del máximo de la punibilidad señalada al tipo penal correspondiente, pero cesará por resolución judicial al demostrarse incidentalmente la ausencia de peligrosidad del sujeto.
 
-#### Capítulo XI · DESHABITUACIÓN
+#### CAPÍTULO XI · DESHABITUACIÓN
 
 ###### Artículo 91.
 
 Cuando el sujeto haya sido sentenciado por un delito y éste se haya producido por la adicción a bebidas alcohólicas, estupefacientes, psicotrópicos o sustancias que produzcan efectos similares, independientemente de la pena que corresponda, se le someterá a un tratamiento de deshabituación por parte de la autoridad de salud.
 
-#### Capítulo XII · TRATAMIENTO PSICOTERAPÉUTICO INTEGRAL
+#### CAPÍTULO XII · TRATAMIENTO PSICOTERAPÉUTICO INTEGRAL
 
 ###### Artículo 92.
 
@@ -778,7 +786,7 @@ Cuando el sujeto haya sido sentenciado por un delito y éste se haya producido p
 
 Al responsable del delito de violencia familiar o de un delito cometido contra una persona con quien tenga relación de parentesco, matrimonio, concubinato o análoga se le someterá a un tratamiento psicoterapéutico integral, para su reinserción.
 
-#### Capítulo XIII · CONSECUENCIAS PARA LAS PERSONAS JURÍDICAS COLECTIVAS
+#### CAPÍTULO XIII · CONSECUENCIAS PARA LAS PERSONAS JURÍDICAS COLECTIVAS
 
 ###### Artículo 93.
 
@@ -822,7 +830,9 @@ La extinción consistirá en su disolución y liquidación total, sin que pueda 
 
 Al ordenarse la extinción se designará un liquidador, quien procederá al cumplimiento de las obligaciones contraídas por la persona jurídica colectiva, incluyendo las responsabilidades del delito cometido. Para tal efecto, deberá sujetarse a las disposiciones sobre prelación de créditos.
 
-#### Capítulo XIV · REPARACIÓN DEL DAÑO
+#### CAPÍTULO XIV · REPARACIÓN DEL DAÑO
+
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 3 DE JUNIO DE 2011*
 
 ###### Artículo 99-a.
 
@@ -1014,19 +1024,17 @@ Cuando se cubra de manera íntegra el daño, tratándose de delitos patrimoniale
 
 Cuando la reparación del daño se cubra con cargo al Fondo para la Atención y Apoyo a las Víctimas y a los Ofendidos del Delito, esta situación no aprovechará al sentenciado, salvo que el sentenciado reintegre el monto de la reparación del daño cubierto a favor de la víctima u ofendido, a dicho Fondo.
 
-#### Capítulo XV · REGISTRO PÚBLICO DE PERSONAS AGRESORAS SEXUALES
+#### CAPÍTULO XV · Registro Público de Personas Agresoras Sexuales
 
 ###### Artículo 99-z.
-
-*ADICIONADO, P.O. 21 DE ABRIL DE 2026*
 
 El juez tratándose de sentenciados, por los delitos de feminicidio, en el supuesto previsto en el artículo 153-a fracción II tratándose de menores de dieciocho años, trata de personas previsto en la Ley General de la materia, violación previsto en los artículos 180 y 182 tratándose de menores de dieciocho años y 181, estupro previsto en los artículos 185 y 185-a, abuso sexual previsto en el artículo 187 párrafo segundo contra persona menor de edad, acoso sexual y hostigamiento sexual previsto en los artículos 187-a y 187-b en términos del 187-c tratándose de persona menor de edad, afectación a la intimidad previsto en el artículo 187-e, captación de menores previsto en el artículo 187-f, tráfico de menores previsto en el artículo 220, corrupción de menores e incapaces y explotación sexual previsto en los artículos 236, 236-a, 236-b, 237 y 238, lenocinio previsto en el artículo 240 párrafo segundo, todos de este código, ordenará invariablemente su inscripción, en el Registro Público de Personas Agresoras Sexuales, a partir de que cause ejecutoria la sentencia.
 
 Dicho registro subsistirá durante todo el tiempo que dure el cumplimiento de la pena de prisión impuesta, aunque la pena de prisión impuesta sea sustituida o suspendida en términos de ley; y se extenderá por un tiempo de diez años a partir de que el sentenciado, por cualquier motivo diverso a los señalados, obtenga su libertad.
 
-### Título CUARTO · DE LA APLICACIÓN DE LAS PENAS Y MEDIDAS DE SEGURIDAD
+### TÍTULO CUARTO · DE LA APLICACIÓN DE LAS PENAS Y MEDIDAS DE SEGURIDAD
 
-#### Capítulo I · INDIVIDUALIZACIÓN
+#### CAPÍTULO I · INDIVIDUALIZACIÓN
 
 ###### Artículo 100.
 
@@ -1088,7 +1096,7 @@ IV. El estado del equipo, vías y demás condiciones de funcionamiento mecánico
 
 Cuando por haber sufrido el sujeto activo consecuencias graves en su persona derivadas del delito o por senilidad o precario estado de salud, fuere notoriamente innecesaria e irracional la imposición de una pena privativa o restrictiva de libertad, el juez o el tribunal, de oficio o a petición de parte, podrá sustituirla por una medida de seguridad o no aplicarla. En los casos de senilidad o precario estado de salud, el juez o el tribunal se apoyará en dictámenes de peritos.
 
-#### Capítulo II · CONMUTACIÓN
+#### CAPÍTULO II · CONMUTACIÓN
 
 ###### Artículo 103.
 
@@ -1100,7 +1108,7 @@ Cuando se trate de sentenciados que cumplan con los requisitos que señala el ar
 
 Si dentro del plazo máximo de tres meses el condenado no paga la multa y en su caso la reparación del daño, la conmutación quedará sin efecto y se ejecutará la pena de prisión.
 
-#### Capítulo III · CONDENA CONDICIONAL
+#### CAPÍTULO III · CONDENA CONDICIONAL
 
 ###### Artículo 105.
 
@@ -1128,7 +1136,7 @@ Si durante el término de tres años contados desde la fecha en que surta efecto
 
 En caso contrario se revocará la libertad y se hará efectiva la primera sentencia, además de la segunda.
 
-#### Capítulo IV · REGLAS COMUNES PARA LA CONMUTACIÓN Y LA CONDENA CONDICIONAL
+#### CAPÍTULO IV · REGLAS COMUNES PARA LA CONMUTACIÓN Y LA CONDENA CONDICIONAL
 
 ###### Artículo 108.
 
@@ -1146,15 +1154,17 @@ Si el juez o el tribunal omiten el pronunciamiento sobre la conmutación o la co
 
 La conmutación y la condena condicional se cumplimentarán desde luego, a reserva del resultado del recurso que contra la sentencia se interpusiere.
 
-### Título QUINTO · DE LA EXTINCIÓN DE LA RESPONSABILIDAD
+### TÍTULO QUINTO · DE LA EXTINCIÓN DE LA RESPONSABILIDAD
 
-#### Capítulo I · CUMPLIMIENTO DE SANCIONES
+#### CAPÍTULO I · CUMPLIMIENTO DE SANCIONES
 
 ###### Artículo 111.
 
 El cumplimiento de las sanciones impuestas en sentencia firme las extingue con todos sus efectos.
 
-#### Capítulo II · MUERTE DEL INCULPADO O SENTENCIADO
+#### CAPÍTULO II · MUERTE DEL INCULPADO O SENTENCIADO
+
+*REFORMADA SU DENOMINACIÓN, P.O. 28 DE NOVIEMBRE DE 2014*
 
 ###### Artículo 112.
 
@@ -1162,7 +1172,7 @@ El cumplimiento de las sanciones impuestas en sentencia firme las extingue con t
 
 La muerte del inculpado o sentenciado extingue la acción penal y las sanciones que se le hubieren impuesto, a excepción de la de decomiso. Tampoco se extinguirá la obligación de reparar el daño.
 
-#### Capítulo III · AMNISTÍA
+#### CAPÍTULO III · AMNISTÍA
 
 ###### Artículo 113.
 
@@ -1170,7 +1180,7 @@ La muerte del inculpado o sentenciado extingue la acción penal y las sanciones 
 
 La amnistía extingue la acción penal y las sanciones impuestas, a excepción de la de decomiso, en los términos de la ley que la conceda. Tampoco producirá la extinción de la obligación de la reparación del daño.
 
-#### Capítulo IV · PERDÓN DEL SUJETO PASIVO DEL DELITO
+#### CAPÍTULO IV · PERDÓN DEL SUJETO PASIVO DEL DELITO
 
 ###### Artículo 114.
 
@@ -1196,19 +1206,23 @@ Si la persona incapaz tiene varios representantes y existiere desacuerdo entre e
 
 Si existen varias personas acusadas del mismo hecho punible, el perdón otorgado a una de ellas favorecerá a todas las demás.
 
-#### Capítulo V · REVISIÓN DE SENTENCIA CONDENATORIA O RECONOCIMIENTO DE INOCENCIA DEL SENTENCIADO
+#### CAPÍTULO V · REVISIÓN DE SENTENCIA CONDENATORIA O
+
+*REFORMADA SU DENOMINACIÓN, P.O. 28 DE NOVIEMBRE DE 2014*
+
+RECONOCIMIENTO DE INOCENCIA DEL SENTENCIADO
 
 ###### Artículo 117.
 
 Cualquiera que sea la sanción impuesta en sentencia ejecutoria, procede su anulación, cuando aparezca por prueba indubitable que el sentenciado es inocente del delito por el que se le juzgó.
 
-#### Capítulo VI · EXTINCIÓN POR DOBLE CONDENA
+#### CAPÍTULO VI · EXTINCIÓN POR DOBLE CONDENA
 
 ###### Artículo 118.
 
 Cuando la persona inculpada fuere condenada por el mismo hecho en dos juicios distintos, se anulará la sentencia pronunciada en el segundo de ellos, extinguiéndose las sanciones impuestas en éste y todos sus efectos.
 
-#### Capítulo VII · PRESCRIPCIÓN
+#### CAPÍTULO VII · PRESCRIPCIÓN
 
 ###### Artículo 119.
 
@@ -1298,7 +1312,11 @@ Las sanciones no previstas en los artículos anteriores prescribirán en un plaz
 
 La prescripción de las sanciones privativas de libertad sólo se interrumpe aprehendiendo al reo, aunque la aprehensión se ejecute por otro delito.
 
-#### Capítulo VIII · CUMPLIMIENTO DE UN CRITERIO DE OPORTUNIDAD O DE LA SOLUCIÓN ALTERNA ADOPTADA
+#### CAPÍTULO VIII · CUMPLIMIENTO DE UN CRITERIO DE OPORTUNIDAD
+
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 28 DE NOVIEMBRE DE 2014*
+
+O DE LA SOLUCIÓN ALTERNA ADOPTADA
 
 ###### Artículo 133-a.
 
@@ -1306,7 +1324,9 @@ La prescripción de las sanciones privativas de libertad sólo se interrumpe apr
 
 Cumplido el criterio de oportunidad aplicado o la solución alterna adoptada, se extinguirá la pretensión punitiva en favor de los sujetos y por los hechos por los cuales se hubieren aplicado, en los términos de las leyes aplicables.
 
-#### Capítulo IX · INDULTO
+#### CAPÍTULO IX · INDULTO
+
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 28 DE NOVIEMBRE DE 2014*
 
 ###### Artículo 133-b.
 
@@ -1314,9 +1334,9 @@ Cumplido el criterio de oportunidad aplicado o la solución alterna adoptada, se
 
 El indulto extinguirá las sanciones impuestas, de conformidad con las leyes aplicables.
 
-### Título SEXTO · DE LA CANCELACIÓN DE ANTECEDENTES PENALES
+### TÍTULO SEXTO · DE LA CANCELACIÓN DE ANTECEDENTES PENALES
 
-#### Capítulo ÚNICO · Capítulo ÚNICO
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 134.
 
@@ -1356,13 +1376,15 @@ Las anotaciones de las medidas de seguridad impuestas conforme a lo dispuesto en
 
 En el caso de los sentenciados a que se refiere el artículo 5o. de este Código, podrá invocarse esta situación ante el Juez de Ejecución, quien resolverá de plano sobre la cancelación.
 
-## Libro SEGUNDO · PARTE ESPECIAL
+## LIBRO SEGUNDO
 
-##### Sección PRIMERA · DELITOS CONTRA LAS PERSONAS
+## PARTE ESPECIAL
 
-### Título PRIMERO · DE LOS DELITOS CONTRA LA VIDA Y LA SALUD PERSONAL
+##### SECCIÓN PRIMERA · DELITOS CONTRA LAS PERSONAS
 
-#### Capítulo I · HOMICIDIO
+### TÍTULO PRIMERO · DE LOS DELITOS CONTRA LA VIDA Y LA SALUD PERSONAL
+
+#### CAPÍTULO I · HOMICIDIO
 
 ###### Artículo 138.
 
@@ -1392,7 +1414,7 @@ A quien cometa homicidio con consentimiento válido del sujeto pasivo se le apli
 
 Al responsable de homicidio en contra de servidores públicos por motivo de sus funciones de seguridad pública, de investigación de delitos, de procuración o administración de justicia en materia penal, de ejecución de penas, de su cónyuge o de sus parientes en línea recta o colateral hasta el cuarto grado o con quien viva en concubinato, se le impondrá de treinta a sesenta años de prisión y de trescientos a seiscientos días multa.
 
-#### Capítulo II · LESIONES
+#### CAPÍTULO II · LESIONES
 
 ###### Artículo 142.
 
@@ -1482,7 +1504,7 @@ IV. De un tercio del mínimo a un tercio del máximo cuando se lesione dolosamen
 
 V. De un tercio del mínimo a un tercio del máximo cuando se lesione dolosamente a una persona por su orientación sexual o identidad de género.
 
-#### Capítulo III · REGLAS COMUNES PARA LOS DELITOS DE HOMICIDIO Y LESIONES
+#### CAPÍTULO III · REGLAS COMUNES PARA LOS DELITOS DE HOMICIDIO Y LESIONES
 
 ###### Artículo 152.
 
@@ -1532,7 +1554,9 @@ IX. Se cometan dolosamente en contra de un menor de dieciocho años de edad.
 
 En el caso a que se refiere la fracción VIII, además de las punibilidades previstas por los artículos 140 y 150 de este Código, según corresponda, se aplicará la relativa a la prohibición de asistir a eventos con fines de espectáculo público hasta por un tiempo igual al de la pena de prisión impuesta.
 
-#### Capítulo IV · FEMINICIDIO
+#### CAPÍTULO IV · FEMINICIDIO
+
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 3 DE JUNIO DE 2011*
 
 ###### Artículo 153-a.
 
@@ -1602,7 +1626,9 @@ El sujeto activo perderá todos los derechos con relación a la víctima y los h
 
 Si no se llegaren a probar los supuestos establecidos en el artículo 153-a, pero quien fue privada de la vida hubiere sido mujer, se aplicarán las sanciones del homicidio según la clasificación que le corresponda.
 
-#### Capítulo V · HOMICIDIO Y LESIONES CULPOSOS
+*REUBICADO, ANTES CAPÍTULO IV, P.O. 3 DE JUNIO DE 2011*
+
+#### CAPÍTULO V · HOMICIDIO Y LESIONES CULPOSOS
 
 ###### Artículo 153-b.
 
@@ -1642,7 +1668,9 @@ Se considerará que existe homicidio o lesiones culposos, también, en los térm
 
 Habrá negligencia médica inexcusable cuando en la atención médica otorgada por profesionales de la salud no se observen los deberes de cuidado establecidos de conformidad con la legislación de la materia.
 
-#### Capítulo VI · HOMICIDIO EN RAZÓN DE PARENTESCO O RELACIÓN FAMILIAR
+*REUBICADO, ANTES CAPÍTULO V, P.O. 3 DE JUNIO DE 2011*
+
+#### CAPÍTULO VI · HOMICIDIO EN RAZÓN DE PARENTESCO O RELACIÓN FAMILIAR
 
 ###### Artículo 156.
 
@@ -1664,7 +1692,9 @@ A la madre que prive de la vida a su hijo dentro de las veinticuatro horas, inme
 
 Si el delito se cometiere en riña y el activo fuere el provocado, se aplicarán cuatro quintas partes de las sanciones anteriores.
 
-#### Capítulo VII · ABORTO
+*REUBICADO, ANTES CAPÍTULO VI, P.O. 3 DE JUNIO DE 2011*
+
+#### CAPÍTULO VII · ABORTO
 
 ###### Artículo 158.
 
@@ -1696,7 +1726,9 @@ Si en el aborto a que se refieren los dos artículos anteriores, participare un 
 
 No es punible el aborto cuando sea causado por culpa de la mujer embarazada ni el procurado o consentido por ella cuando el embarazo sea el resultado de una violación.
 
-#### Capítulo VIII · INSTIGACIÓN O AYUDA AL SUICIDIO
+*REUBICADO, ANTES CAPÍTULO VII, P.O. 3 DE JUNIO DE 2011*
+
+#### CAPÍTULO VIII · INSTIGACIÓN O AYUDA AL SUICIDIO
 
 ###### Artículo 164.
 
@@ -1706,7 +1738,9 @@ A quien instigue o ayude a otra persona a suicidarse, se le impondrá de dos a d
 
 Si el suicida es menor de dieciocho años o incapaz, al que instigue o ayude se le aplicarán de diez a veinte años de prisión y de cien a doscientos días multa.
 
-#### Capítulo IX · DELITOS DE PELIGRO PARA LA VIDA Y LA SALUD
+*REUBICADO, ANTES CAPÍTULO VIII, P.O. 3 DE JUNIO DE 2011*
+
+#### CAPÍTULO IX · DELITOS DE PELIGRO PARA LA VIDA Y LA SALUD
 
 ###### Artículo 165.
 
@@ -1736,9 +1770,9 @@ A quien sabiendo que padece o porta enfermedad grave y transmisible, ponga en pe
 
 Este delito se perseguirá por querella.
 
-### Título SEGUNDO · DE LOS DELITOS CONTRA LA LIBERTAD Y SEGURIDAD DE LAS PERSONAS
+### TÍTULO SEGUNDO · DE LOS DELITOS CONTRA LA LIBERTAD Y SEGURIDAD DE LAS PERSONAS
 
-#### Capítulo I · PRIVACIÓN DE LA LIBERTAD
+#### CAPÍTULO I · PRIVACIÓN DE LA LIBERTAD
 
 ###### Artículo 169.
 
@@ -1746,9 +1780,9 @@ Este delito se perseguirá por querella.
 
 Al particular que prive ilegalmente a otro de su libertad, se le impondrá de un año a cinco años de prisión y de diez a cincuenta días multa.
 
-*DEROGADO SEGUNDO PÁRRAFO, P.O. 27 DE MAYO DE 2016*
-
 ###### Artículo 170.
+
+*DEROGADO SEGUNDO PÁRRAFO, P.O. 27 DE MAYO DE 2016*
 
 Al particular que por cualquier medio coaccione a una persona para que le preste trabajos o servicios personales o le imponga condiciones de servidumbre, se le aplicará la sanción establecida en el artículo anterior.
 
@@ -1772,7 +1806,7 @@ III. El activo se ostente como autoridad, sin serlo.
 
 IV. Se lleve a cabo por dos o más personas.
 
-#### Capítulo II · SECUESTRO
+#### CAPÍTULO II · SECUESTRO
 
 ###### Artículo 173.
 
@@ -1830,7 +1864,9 @@ Cuando quienes fingiendo la condición de secuestrador o secuestrado obtengan su
 
 Se requerirá querella cuando el delito se cometa entre cónyuges, concubinos, ascendiente y descendiente, adoptante y adoptado, tutor y pupilo, madrastra o padrastro e hijastro o bien entre hermanos.
 
-#### Capítulo III · AMENAZAS Y COBRANZA EXTRAJUDICIAL ILÍCITA
+#### CAPÍTULO III · AMENAZAS Y COBRANZA EXTRAJUDICIAL ILÍCITA
+
+*REFORMADA SU DENOMINACIÓN, P.O. 19 DE OCTUBRE DE 2017*
 
 ###### Artículo 176.
 
@@ -1860,9 +1896,9 @@ Si el responsable utiliza documentos o sellos oficiales falsos o incurre en usur
 
 *ADICIONADO, P.O. 14 DE MAYO DE 2026*
 
-La pena de prisión se incrementará de dos tercios del mínimo a dos tercios del máximo de la pena a que se refiere el primer párrafo de este artículo cuando intervenga algún servidor público y, además, se le impondrán las penas de destitución, del empleo, cargo o comisión públicos e inhabilitación para desempeñar otro hasta por un tiempo igual al de la pena de prisión impuesta.
+La pena de prisión se incrementará de dos tercios del mínimo a dos tercios del máximo de la pena a que se refiere el primer párrafo de este artículo cuando intervenga algún servidor público y, además, se le impondrán las penas de destitución del empleo, cargo o comisión públicos e inhabilitación para desempeñar otro hasta por un tiempo igual al de la pena de prisión impuesta.
 
-#### Capítulo IV · ALLANAMIENTO DE MORADA, DE DOMICILIO DE PERSONAS JURÍDICAS COLECTIVAS Y DE ESTABLECIMIENTOS ABIERTOS AL PÚBLICO
+#### CAPÍTULO IV · ALLANAMIENTO DE MORADA, DE DOMICILIO DE PERSONAS JURÍDICAS COLECTIVAS Y DE ESTABLECIMIENTOS ABIERTOS AL PÚBLICO
 
 ###### Artículo 177.
 
@@ -1884,7 +1920,9 @@ Este delito se perseguirá por querella.
 
 (DEROGADO, P.O. 3 DE JUNIO DE 2011)
 
-#### Capítulo V · TRATA DE PERSONAS
+#### CAPÍTULO V · TRATA DE PERSONAS
+
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 3 DE JUNIO DE 2011*
 
 ###### Artículo 179-a.
 
@@ -1920,7 +1958,9 @@ c) Si el delito es cometido en contra de quien no tenga capacidad para comprende
 
 d) Cuando el sujeto activo del delito tenga parentesco por consaguinidad (sic), afinidad o civil con el sujeto pasivo, habite en el mismo domicilio con éste, o que tenga una relación de confianza mutua que sustituya al parentesco; además perderá la patria potestad, guarda y custodia o régimen de visitas y convivencias, el derecho de alimentos que le correspondiera por su relación con la víctima y el derecho que pudiere tener respecto de los bienes de ésta. Asimismo, los sujetos activos de los delitos a que se refiere este Capítulo quedarán inhabilitados para ser tutores o curadores.
 
-#### Capítulo VI · ACECHO
+#### CAPÍTULO VI · ACECHO
+
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 19 DE JUNIO DE 2019*
 
 ###### Artículo 179-d.
 
@@ -1930,7 +1970,9 @@ A quien a través de cualquier medio acose o aceche a otra persona amenazando su
 
 Este delito se perseguirá por querella.
 
-#### Capítulo VII · EXTORSIÓN
+#### CAPÍTULO VII · EXTORSIÓN
+
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 27 DE MAYO DE 2022*
 
 ###### Artículo 179-e.
 
@@ -1968,9 +2010,9 @@ X. Se logre que la víctima o un tercero, realice lo exigido o entregue alguna c
 
 Si el responsable del delito de extorsión es servidor público y lo comete en ejercicio de sus funciones, se impondrá además la destitución del empleo, cargo o comisión públicos e inhabilitación para desempeñar otro hasta por un tiempo igual al de la pena de prisión impuesta.
 
-### Título TERCERO · DE LOS DELITOS CONTRA LA LIBERTAD SEXUAL
+### TÍTULO TERCERO · DE LOS DELITOS CONTRA LA LIBERTAD SEXUAL
 
-#### Capítulo I · VIOLACIÓN
+#### CAPÍTULO I · VIOLACIÓN
 
 ###### Artículo 180.
 
@@ -2024,7 +2066,7 @@ En estos casos la punibilidad se incrementará de un cincuenta por ciento del m�
 
 Cuando el activo ejerza sobre el ofendido la guarda, custodia, tutela o patria potestad, se le privará de ésta y perderá cualquier derecho a alimentos o bienes que pudiera corresponderle por su relación con la víctima.
 
-#### Capítulo II · ESTUPRO
+#### CAPÍTULO II · ESTUPRO
 
 ###### Artículo 185.
 
@@ -2044,7 +2086,7 @@ Si el activo del delito excede en más de cuatro años la edad del pasivo, se le
 
 Este delito se perseguirá por querella.
 
-#### Capítulo III · REGLAS COMUNES PARA LOS DELITOS DE VIOLACIÓN Y ESTUPRO
+#### CAPÍTULO III · REGLAS COMUNES PARA LOS DELITOS DE VIOLACIÓN Y ESTUPRO
 
 ###### Artículo 186.
 
@@ -2053,6 +2095,8 @@ Este delito se perseguirá por querella.
 Si como consecuencia de la violación o del estupro hubiere descendencia, la reparación del daño comprenderá, además de lo señalado en el artículo 99-b de este Código, la ministración de alimentos en los términos de la ley civil.
 
 #### Capítulo IV · Abusos Sexuales
+
+*REFORMADA SU DENOMINACIÓN, P.O. 16 DE DICIEMBRE DE 2014*
 
 ###### Artículo 187.
 
@@ -2066,7 +2110,9 @@ Si se hiciere uso de violencia la sanción será de dos a catorce años de prisi
 
 Si el responsable del delito de abuso sexual es servidor público y lo comete en ejercicio de sus funciones, se aumentará de un tercio del mínimo a un tercio del máximo de la punibilidad que corresponda a las conductas mencionadas en el presente artículo, además de la destitución de su cargo y la inhabilitación para ejercer cualquier cargo público mínimo por un lapso igual al de la pena de prisión impuesta y como máximo de diez años.
 
-#### Capítulo V · ACOSO SEXUAL Y HOSTIGAMIENTO SEXUAL
+#### CAPÍTULO V · ACOSO SEXUAL Y HOSTIGAMIENTO SEXUAL
+
+*ADICIONADO, P.O. 3 DE SEPTIEMBRE DE 2010*
 
 ###### Artículo 187-a.
 
@@ -2108,7 +2154,9 @@ Estos delitos se perseguirán de oficio.
 
 Si el responsable del delito de hostigamiento sexual es servidor público, se aumentará de un tercio del mínimo a un tercio del máximo de la punibilidad que corresponda a las conductas mencionadas en el artículo 187-c, así como la destitución de su cargo y la inhabilitación para ejercer cualquier cargo público que será mínimo por un lapso igual al de la pena de prisión impuesta y como máximo veinte años.
 
-#### Capítulo VI · AFECTACIÓN A LA INTIMIDAD
+#### CAPÍTULO VI · AFECTACIÓN A LA INTIMIDAD
+
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 19 DE JUNIO DE 2019*
 
 ###### Artículo 187-e.
 
@@ -2132,7 +2180,9 @@ En estos casos el Ministerio Público o la autoridad judicial dictarán las medi
 
 Este delito se perseguirá por querella.
 
-#### Capítulo VII · CAPTACIÓN DE MENORES
+#### CAPÍTULO VII · CAPTACIÓN DE MENORES
+
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 19 DE JUNIO DE 2019*
 
 ###### Artículo 187-f.
 
@@ -2144,9 +2194,9 @@ A quien por medio de comunicaciones electrónicas, telecomunicaciones o cualquie
 
 Si el sujeto activo hace uso de una identidad falsa, las penas se incrementarán de la mitad del mínimo a la mitad del máximo de las aquí señaladas.
 
-### Título CUARTO · DE LOS DELITOS CONTRA EL HONOR
+### TÍTULO CUARTO · DE LOS DELITOS CONTRA EL HONOR
 
-#### Capítulo ÚNICO · DIFAMACIÓN Y CALUMNIA
+#### CAPÍTULO ÚNICO · DIFAMACIÓN Y CALUMNIA
 
 ###### Artículo 188.
 
@@ -2160,9 +2210,9 @@ Si el sujeto activo hace uso de una identidad falsa, las penas se incrementarán
 
 (DEROGADO, P.O. 20 DE ABRIL DE 2018)
 
-### Título QUINTO · DE LOS DELITOS CONTRA EL PATRIMONIO
+### TÍTULO QUINTO · DE LOS DELITOS CONTRA EL PATRIMONIO
 
-#### Capítulo I · ROBO
+#### CAPÍTULO I · ROBO
 
 ###### Artículo 191.
 
@@ -2360,7 +2410,7 @@ Este delito se perseguirá por querella.
 
 Se requerirá querella cuando el robo se cometa entre cónyuges, concubinos, ascendiente y descendiente, adoptante y adoptado, tutor y pupilo o madrastra, padrastro e hijastro, parientes afines en primer grado y hermanos.
 
-#### Capítulo II · ABUSO DE CONFIANZA
+#### CAPÍTULO II · ABUSO DE CONFIANZA
 
 ###### Artículo 198.
 
@@ -2382,7 +2432,7 @@ Este delito se perseguirá por querella.
 
 (DEROGADO, P.O. 3 DE JUNIO DE 2011)
 
-#### Capítulo III · FRAUDE
+#### CAPÍTULO III · FRAUDE
 
 ###### Artículo 201.
 
@@ -2406,7 +2456,7 @@ A quien teniendo a su cargo la administración o el cuidado de bienes ajenos, a 
 
 Los delitos previstos en este capítulo sólo se perseguirán por querella, salvo que afecten el patrimonio de entidades públicas.
 
-#### Capítulo IV · USURA
+#### CAPÍTULO IV · USURA
 
 ###### Artículo 205.
 
@@ -2418,7 +2468,7 @@ Al que obtenga de otra persona ventajas usurarias por medio de contratos o conve
 
 Este delito se perseguirá por querella.
 
-#### Capítulo V · DESPOJO
+#### CAPÍTULO V · DESPOJO
 
 ###### Artículo 206.
 
@@ -2456,7 +2506,7 @@ Este delito se perseguirá por querella.
 
 (DEROGADO, P.O. 3 DE JUNIO DE 2011)
 
-#### Capítulo VI · DAÑOS
+#### CAPÍTULO VI · DAÑOS
 
 ###### Artículo 210.
 
@@ -2498,7 +2548,7 @@ Si el daño se causare mediante la aplicación de signos o caracteres gráficos 
 
 Cuando el daño se cause por incendio, inundación o explosión, la punibilidad será de tres a diez años de prisión y de treinta a cien días multa.
 
-#### Capítulo VII · EXTORSIÓN
+#### CAPÍTULO VII · EXTORSIÓN
 
 ###### Artículo 213.
 
@@ -2508,7 +2558,9 @@ Cuando el daño se cause por incendio, inundación o explosión, la punibilidad 
 
 (DEROGADA, P.O. 27 DE MAYO DE 2022)
 
-#### Capítulo VIII · OPERACIONES CON RECURSOS DE PROCEDENCIA ILÍCITA
+#### CAPÍTULO VIII · OPERACIONES CON RECURSOS DE PROCEDENCIA ILÍCITA
+
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 1 DE AGOSTO DE 2019*
 
 ###### Artículo 213-a.
 
@@ -2546,15 +2598,21 @@ La punibilidad prevista en los artículos 213-a, 213-b y 213-c, se aumentará ha
 
 Cuando la autoridad competente, en ejercicio de sus facultades de fiscalización o análisis de información económica y patrimonial, encuentre elementos que permitan presumir la comisión de alguno de los delitos referido en este capítulo, deberá ejercer respecto de los mismos las facultades de comprobación que le confieren las leyes y, en su caso, denunciar los hechos que probablemente puedan constituir dicho delito. Cuando un particular sea el denunciante de las conductas señaladas en este capítulo no se requerirá de la denuncia de la autoridad competente.
 
-#### Capítulo IX · DISPOSICIONES COMUNES
+#### CAPÍTULO IX · DISPOSICIONES COMUNES
 
 ###### Artículo 214.
 
 (DEROGADO, P.O. 3 DE JUNIO DE 2011)
 
-### Título SEXTO · DE LOS DELITOS CONTRA LA IDENTIDAD DE LAS PERSONAS
+(ADICIONADO CON EL CAPÍTULO Y ARTÍCULO QUE LO INTEGRA,
 
-#### Capítulo ÚNICO · USURPACIÓN DE IDENTIDAD
+P.O. 11 DE SEPTIEMBRE DE 2015)
+
+### TÍTULO SEXTO · DE LOS DELITOS CONTRA LA IDENTIDAD DE LAS PERSONAS
+
+#### CAPÍTULO ÚNICO · USURPACIÓN DE IDENTIDAD
+
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 11 DE SEPTIEMBRE DE 2015*
 
 ###### Artículo 214-a.
 
@@ -2574,11 +2632,11 @@ III. Tenga conocimiento en las ramas tecnológicas o de ingeniería, o se aprove
 
 IV. Sea servidor público o empleado en cualquier institución bancaria, financiera o crediticia.
 
-##### Sección SEGUNDA · DELITOS CONTRA LA FAMILIA
+##### SECCIÓN SEGUNDA · DELITOS CONTRA LA FAMILIA
 
-### Título PRIMERO · DE LOS DELITOS CONTRA EL ORDEN FAMILIAR
+### TÍTULO PRIMERO · DE LOS DELITOS CONTRA EL ORDEN FAMILIAR
 
-#### Capítulo I · INCUMPLIMIENTO DE LAS OBLIGACIONES DE ASISTENCIA FAMILIAR
+#### CAPÍTULO I · INCUMPLIMIENTO DE LAS OBLIGACIONES DE ASISTENCIA FAMILIAR
 
 ###### Artículo 215.
 
@@ -2602,7 +2660,7 @@ El perdón procederá sólo cuando se hayan cubierto las obligaciones omitidas y
 
 A quien se coloque dolosamente en estado de insolvencia con el propósito de eludir el cumplimiento de sus obligaciones alimentarias, se le aplicará de uno a cuatro años de prisión.
 
-#### Capítulo II · DELITOS CONTRA LA FILIACIÓN Y EL ESTADO CIVIL
+#### CAPÍTULO II · DELITOS CONTRA LA FILIACIÓN Y EL ESTADO CIVIL
 
 ###### Artículo 216.
 
@@ -2626,7 +2684,7 @@ IV. Usurpe el estado civil o la filiación de otra persona.
 
 En los supuestos previstos en las fracciones I, II y III, además de las sanciones señaladas podrá privarse de los derechos de patria potestad, tutela o custodia, según el caso.
 
-#### Capítulo III · BIGAMIA
+#### CAPÍTULO III · BIGAMIA
 
 ###### Artículo 217.
 
@@ -2634,7 +2692,7 @@ En los supuestos previstos en las fracciones I, II y III, además de las sancion
 
 A quien estando unido en legal matrimonio, contraiga otro, se le impondrá de seis meses a tres años de prisión y de cinco a treinta días multa.
 
-#### Capítulo IV · INCESTO
+#### CAPÍTULO IV · INCESTO
 
 ###### Artículo 218.
 
@@ -2654,7 +2712,7 @@ En el caso previsto en el primer párrafo, además, se privará a los ascendient
 
 (DEROGADO, P.O. 29 DE MAYO DE 2018)
 
-#### Capítulo V · TRÁFICO DE MENORES
+#### CAPÍTULO V · TRÁFICO DE MENORES
 
 ###### Artículo 220.
 
@@ -2675,6 +2733,8 @@ Además de las sanciones señaladas, podrá privarse de los derechos de patria p
 El Ministerio Público o el tribunal tomarán las medidas cautelares que estimen pertinentes en beneficio del menor.
 
 #### Capítulo VI · Violencia Familiar
+
+*REFORMADA SU DENOMINACIÓN, P.O. 16 DE DICIEMBRE DE 2014*
 
 ###### Artículo 221.
 
@@ -2756,6 +2816,8 @@ Estos supuestos se perseguirán de oficio.
 
 #### Capítulo VII · Sustracción, Retención u Ocultamiento de Menores o Incapaces
 
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 16 DE DICIEMBRE DE 2014*
+
 ###### Artículo 221-c.
 
 *ADICIONADO, P.O. 16 DE DICIEMBRE DE 2014*
@@ -2770,11 +2832,13 @@ La punibilidad prevista en este artículo se aplicará siempre que el hecho no c
 
 Este delito se perseguirá por querella de quien tenga la guarda, custodia o tutela del menor o incapaz de hecho o de derecho.
 
+(CAPITULO ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN,
+
+P.O. 08 DE ABRIL DEL 2026)
+
 #### Capítulo VIII · Violencia Vicaria
 
-###### Artículo 221-d.
-
-*ADICIONADO, P.O. 8 DE ABRIL DE 2026*
+###### Artículo 221 d.
 
 A quien ejerza violencia contra una mujer con la que tenga o haya tenido una relación de matrimonio, concubinato, de hecho, o similares de afectividad y que le cause perjuicio o daño, utilizando a las hijas o hijos, familiares o personas significativas, o en sus bienes, se le impondrá de tres a siete años de prisión y de trescientos a setecientos días multa; además, se le privará o suspenderá de los derechos de patria potestad, tutela o custodia, según el caso.
 
@@ -2804,21 +2868,19 @@ XI. Interponer acciones legales con base en hechos falsos o inexistentes, en con
 
 Lo anterior con independencia de la causación de otro delito que pudiera infringirse al momento de la actualización de este tipo penal.
 
-###### Artículo 221-e.
-
-*ADICIONADO, P.O. 8 DE ABRIL DE 2026*
+###### Artículo 221 e.
 
 La pena prevista en el artículo anterior se aumentará de un tercio del mínimo a un tercio del máximo si se incurre en:
 
-I. Lesiones a las hijas o hijos de la víctima, sin perjuicio de las sanciones descritas en este Código en el caso de concurso de delitos.
+I.- Lesiones a las hijas o hijos de la víctima, sin perjuicio de las sanciones descritas en este Código en el caso de concurso de delitos.
 
-II. Tráfico de influencias o corrupción de servidores públicos que intervengan en los procedimientos legales en que la víctima sea parte.
+II.- Tráfico de influencias o corrupción de servidores públicos que intervengan en los procedimientos legales en que la víctima sea parte.
 
-III. Ejercicio de su cargo o empleo público para ejercer violencia.
+III.- Ejercicio de su cargo o empleo público para ejercer violencia.
 
-### Título SEGUNDO · DE LA VIOLACIÓN A LAS LEYES DE INHUMACIÓN Y EXHUMACIÓN
+### TÍTULO SEGUNDO · DE LA VIOLACIÓN A LAS LEYES DE INHUMACIÓN Y EXHUMACIÓN
 
-#### Capítulo ÚNICO · VIOLACIÓN A LAS LEYES DE INHUMACIÓN Y EXHUMACIÓN
+#### CAPÍTULO ÚNICO · VIOLACIÓN A LAS LEYES DE INHUMACIÓN Y EXHUMACIÓN
 
 ###### Artículo 222.
 
@@ -2828,17 +2890,21 @@ A quien destruya, oculte, sepulte o exhume ilegalmente un cadáver, feto o resto
 
 Cuando se realice cualquiera de las conductas previstas en el párrafo anterior, siempre que la muerte haya sido a consecuencia de un hecho doloso y el agente supiere esa circunstancia, se aplicará una punibilidad de dos a ocho años de prisión y de veinte a ochenta días multa.
 
-##### Sección TERCERA · DELITOS CONTRA LA SOCIEDAD
+##### SECCIÓN TERCERA · DELITOS CONTRA LA SOCIEDAD
 
-### Título PRIMERO · DE LOS DELITOS CONTRA LA SEGURIDAD PÚBLICA
+### TÍTULO PRIMERO · DE LOS DELITOS CONTRA LA SEGURIDAD PÚBLICA
 
-#### Capítulo I · INFORMACIÓN PARA QUE SE COMETA UN DELITO
+#### CAPÍTULO I · INFORMACIÓN PARA QUE SE COMETA UN DELITO
+
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 3 DE JUNIO DE 2011*
+
+(NOTA: EL 6 DE MARZO DE 2023, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VI Y VII, ASÍ COMO EN LOS RESOLUTIVOS SEGUNDO Y TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 94/2019, DECLARÓ LA INVALIDEZ DE ESTE ARTÍCULO, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 3 DE AGOSTO DE 2019, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 93, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA https://www.scjn.gob.mx/).
 
 ###### Artículo 222-a.
 
-*NOTA: EL 6 DE MARZO DE 2023, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VI Y VII, ASÍ COMO EN LOS RESOLUTIVOS SEGUNDO Y TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 94/2019, DECLARÓ LA INVALIDEZ DE ESTE ARTÍCULO, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 3 DE AGOSTO DE 2019, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 93, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA https://www.scjn.gob.mx/).*
-
 *REFORMADO PRIMER PÁRRAFO, P.O. 2 DE AGOSTO DE 2019*
+
+*NOTA: EL 6 DE MARZO DE 2023, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VI Y VII, ASÍ COMO EN LOS RESOLUTIVOS SEGUNDO Y TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 94/2019, DECLARÓ LA INVALIDEZ DE ESTE ARTÍCULO, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 3 DE AGOSTO DE 2019, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 93, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA https://www.scjn.gob.mx/).*
 
 Al servidor público que proporcione información que conozca con motivo de sus funciones para que se cometa cualquier hecho delictuoso o para entorpecer el cumplimiento de funciones de seguridad pública, procuración o impartición de justicia, o de ejecución de penas, se le sancionará con tres a nueve años de prisión y de treinta a noventa días multa.
 
@@ -2854,11 +2920,13 @@ Si el sujeto activo del delito es integrante de institución de seguridad públi
 
 Además de las penas referidas en los párrafos anteriores, se impondrá la destitución del empleo, cargo o comisión públicos e inhabilitación para desempeñar otro hasta por un tiempo igual al de la pena de prisión impuesta.
 
+(NOTA: EL 6 DE MARZO DE 2023, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VI Y VII, ASÍ COMO EN LOS RESOLUTIVOS SEGUNDO Y TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 94/2019, DECLARÓ LA INVALIDEZ DE ESTE ARTÍCULO, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 3 DE AGOSTO DE 2019, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 93, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA https://www.scjn.gob.mx/).
+
 ###### Artículo 222-b.
 
-*NOTA: EL 6 DE MARZO DE 2023, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VI Y VII, ASÍ COMO EN LOS RESOLUTIVOS SEGUNDO Y TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 94/2019, DECLARÓ LA INVALIDEZ DE ESTE ARTÍCULO, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 3 DE AGOSTO DE 2019, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 93, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA https://www.scjn.gob.mx/).*
-
 *ADICIONADO, P.O. 2 DE AGOSTO DE 2019*
+
+*NOTA: EL 6 DE MARZO DE 2023, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VI Y VII, ASÍ COMO EN LOS RESOLUTIVOS SEGUNDO Y TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 94/2019, DECLARÓ LA INVALIDEZ DE ESTE ARTÍCULO, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 3 DE AGOSTO DE 2019, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 93, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA https://www.scjn.gob.mx/).*
 
 A quien realice cualquier acto tendente a obtener y proporcionar información sobre las actividades de los servidores públicos de las instituciones de seguridad pública, procuración o administración de justicia, o de ejecución de penas para que se cometa cualquier hecho delictuoso o para entorpecer el cumplimiento de funciones de seguridad pública, procuración o impartición de justicia, o de ejecución de penas, se le impondrá prisión de dos a siete años y de veinte a setenta días de multa.
 
@@ -2872,7 +2940,9 @@ III. Utilice equipos o artefactos que permitan la intervención o inhibición de
 
 Si el hecho delictuoso se llega a actualizar, se aplicarán las reglas del Capítulo IV del Título Segundo del Libro Primero de este Código.
 
-#### Capítulo II · PANDILLERISMO Y ASOCIACIÓN DELICTUOSA
+*REUBICADO, ANTES CAPÍTULO I, P.O. 3 DE JUNIO DE 2011*
+
+#### CAPÍTULO II · PANDILLERISMO Y ASOCIACIÓN DELICTUOSA
 
 ###### Artículo 223.
 
@@ -2892,7 +2962,9 @@ Cuando la asociación se integre por tres o más personas, permanentemente organ
 
 Si el integrante de la asociación es o ha sido miembro de alguna corporación de seguridad pública o es servidor público, las penas señaladas en los dos artículos anteriores se aumentarán hasta una mitad más y se le impondrá además destitución, en su caso e inhabilitación definitiva para desempeñar cargo, empleo o comisión públicos.
 
-#### Capítulo III · ARMAS PROHIBIDAS
+*REUBICADO, ANTES CAPÍTULO II, P.O. 3 DE JUNIO DE 2011*
+
+#### CAPÍTULO III · ARMAS PROHIBIDAS
 
 ###### Artículo 226.
 
@@ -2900,7 +2972,9 @@ Si el integrante de la asociación es o ha sido miembro de alguna corporación d
 
 A quien sin la debida autorización fabrique, transmita, compre, porte o haga acopio de instrumentos que sólo puedan ser utilizados para agredir y que no tengan aplicación en actividades laborales o recreativas, se le aplicará de tres meses a tres años de prisión y de tres a treinta días multa.
 
-#### Capítulo IV · RESPONSABILIDAD MÉDICA
+*REUBICADO, ANTES CAPÍTULO III, P.O. 3 DE JUNIO DE 2011*
+
+#### CAPÍTULO IV · RESPONSABILIDAD MÉDICA
 
 ###### Artículo 227.
 
@@ -2910,9 +2984,13 @@ A quien sin la debida autorización fabrique, transmita, compre, porte o haga ac
 
 (DEROGADO, P.O. 3 DE JUNIO DE 2011)
 
-### Título SEGUNDO · DE LOS DELITOS COMETIDOS EN EL EJERCICIO DE LA PROFESIÓN, CARGO, EMPLEO U OFICIO
+### TÍTULO SEGUNDO · DE LOS DELITOS COMETIDOS EN EL EJERCICIO DE LA PROFESIÓN,
 
-#### Capítulo I · REVELACIÓN DE SECRETOS
+CARGO, EMPLEO U OFICIO
+
+#### CAPÍTULO I · REVELACIÓN DE SECRETOS
+
+*REFORMADA SU NUMERACIÓN, P.O. 3 DE JUNIO DE 2011*
 
 ###### Artículo 229.
 
@@ -2922,7 +3000,9 @@ A quien con perjuicio de otro revele algún secreto o comunicación reservada qu
 
 Este delito se perseguirá por querella.
 
-#### Capítulo II · RESPONSABILIDAD MÉDICA
+#### CAPÍTULO II · RESPONSABILIDAD MÉDICA
+
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 3 DE JUNIO DE 2011*
 
 ###### Artículo 229-a.
 
@@ -2944,9 +3024,9 @@ II. Retarden o nieguen la entrega de un cadáver, excepto cuando se requiera ord
 
 La misma sanción se impondrá a los administradores o encargados de agencias funerarias que retarden o nieguen indebidamente la entrega de un cadáver.
 
-### Título TERCERO · DE LOS DELITOS CONTRA LAS VÍAS DE COMUNICACIÓN DE USO PÚBLICO Y VIOLACIÓN DE CORRESPONDENCIA
+### TÍTULO TERCERO · DE LOS DELITOS CONTRA LAS VÍAS DE COMUNICACIÓN DE USO PÚBLICO Y VIOLACIÓN DE CORRESPONDENCIA
 
-#### Capítulo I · ATAQUES A LAS VÍAS DE COMUNICACIÓN
+#### CAPÍTULO I · ATAQUES A LAS VÍAS DE COMUNICACIÓN
 
 ###### Artículo 230.
 
@@ -2954,7 +3034,7 @@ La misma sanción se impondrá a los administradores o encargados de agencias fu
 
 A quien destruya, deteriore, obstruya, impida o altere el funcionamiento de cualquier vía de comunicación de uso público, se le aplicará de uno a cinco años de prisión y de diez a cincuenta días multa.
 
-#### Capítulo II · VIOLACIÓN DE CORRESPONDENCIA
+#### CAPÍTULO II · VIOLACIÓN DE CORRESPONDENCIA
 
 ###### Artículo 231.
 
@@ -2970,9 +3050,11 @@ No se impondrá pena alguna a quienes ejerciendo la patria potestad o la tutela,
 
 Se requerirá querella de parte ofendida cuando se trate de ascendientes y descendientes, cónyuges o concubinos, parientes civiles o hermanos.
 
-### Título CUARTO · DE LOS DELITOS DE FALSIFICACIÓN, CONTRA LA FE PÚBLICA E INFORMÁTICOS
+### TÍTULO CUARTO · DE LOS DELITOS DE FALSIFICACIÓN, CONTRA LA FE PÚBLICA E INFORMÁTICOS
 
-#### Capítulo I · FALSIFICACIÓN DE SELLOS Y MARCAS
+*REFORMADA SU DENOMINACIÓN, P.O. 5 DE NOVIEMBRE DE 2020*
+
+#### CAPÍTULO I · FALSIFICACIÓN DE SELLOS Y MARCAS
 
 ###### Artículo 232.
 
@@ -2980,11 +3062,15 @@ Se requerirá querella de parte ofendida cuando se trate de ascendientes y desce
 
 Se impondrá prisión de uno a cinco años y de diez a cincuenta días multa, a quien con el fin de obtener provecho o para causar daño:
 
-I. Falsifique sellos o marcas oficiales.
+I.- Falsifique sellos o marcas oficiales.
 
-II. Enajene, adquiera o haga uso de sellos o marcas oficiales falsos.
+II.- Enajene, adquiera o haga uso de sellos o marcas oficiales falsos.
 
-#### Capítulo II · FALSIFICACIÓN DE DOCUMENTOS O TARJETAS O USO DE DOCUMENTOS O TARJETAS FALSOS
+#### CAPÍTULO II · FALSIFICACIÓN DE DOCUMENTOS O TARJETAS
+
+*REFORMADA SU DENOMINACIÓN, P.O. 13 DE AGOSTO DE 2004*
+
+O USO DE DOCUMENTOS O TARJETAS FALSOS
 
 ###### Artículo 233.
 
@@ -3040,7 +3126,7 @@ VI. Adquiera, utilice o posea equipos electromagnéticos o electrónicos para su
 
 Si el sujeto activo es empleado o dependiente del ofendido, las penas se aumentarán en una mitad.
 
-#### Capítulo III · USURPACIÓN DE PROFESIONES
+#### CAPÍTULO III · USURPACIÓN DE PROFESIONES
 
 ###### Artículo 235.
 
@@ -3048,7 +3134,9 @@ Si el sujeto activo es empleado o dependiente del ofendido, las penas se aumenta
 
 A quien ejerza los actos propios de una profesión o especialidad sin tener título o autorización legal, se le impondrá de uno a cinco años de prisión y de diez a cincuenta días multa.
 
-#### Capítulo IV · DELITOS EN MATERIA DE TRANSPORTE PÚBLICO
+#### CAPÍTULO IV · DELITOS EN MATERIA DE TRANSPORTE PÚBLICO
+
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 18 DE MARZO DE 2016*
 
 ###### Artículo 235 bis.
 
@@ -3056,7 +3144,11 @@ A quien ejerza los actos propios de una profesión o especialidad sin tener tít
 
 A quien dolosamente, por sí o por interpósita persona, preste u ofrezca el servicio público de transporte en la modalidad de alquiler sin ruta fija (Taxi) o el servicio de transporte especial ejecutivo, sin contar con la concesión o el permiso expedido por la autoridad competente, se le impondrá de un mes a cuatro años de prisión y de diez a cincuenta días de multa.
 
-#### Capítulo V · DELITOS INFORMÁTICOS
+(ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN,
+
+P.O. 5 DE NOVIEMBRE DE 2020)
+
+#### CAPÍTULO V · DELITOS INFORMÁTICOS
 
 ###### Artículo 235 ter.
 
@@ -3076,9 +3168,15 @@ Si el responsable es o hubiera sido servidor público en una institución de seg
 
 Las sanciones anteriores se duplicarán cuando la conducta obstruya, entorpezca, obstaculice, limite o imposibilite la procuración o impartición de justicia, o recaiga sobre los registros relacionados con un procedimiento penal resguardados por las autoridades competentes.
 
-### Título QUINTO · DE LOS DELITOS CONTRA EL DESARROLLO DE LAS PERSONAS MENORES E INCAPACES
+### TÍTULO QUINTO · DE LOS DELITOS CONTRA EL DESARROLLO DE LAS PERSONAS MENORES
 
-#### Capítulo I · CORRUPCIÓN DE MENORES E INCAPACES. EXPLOTACIÓN SEXUAL
+E INCAPACES
+
+#### CAPÍTULO I · CORRUPCIÓN DE MENORES E INCAPACES.
+
+*REFORMADA SU NUMERACIÓN, P.O. 18 DE DICIEMBRE DE 2025*
+
+EXPLOTACIÓN SEXUAL
 
 ###### Artículo 236.
 
@@ -3126,7 +3224,11 @@ A quien emplee a un menor de dieciocho años o a un incapaz en cantinas, bares, 
 
 Las sanciones que señalan los artículos anteriores se aumentarán hasta en una mitad más cuando el delito se cometa por quien tenga parentesco por consanguinidad en línea recta o colateral hasta el segundo grado, por afinidad o civil o habite en el mismo domicilio con la víctima aunque no existiera parentesco alguno, así como por el tutor o curador. Además, se le impondrá la pérdida de la patria potestad respecto de todos sus descendientes y el derecho a alimentos que le correspondiera por su relación con la víctima.
 
-#### Capítulo II · DELITOS CONTRA LA EXPRESIÓN O IDENTIDAD DE GÉNERO Y LA ORIENTACIÓN SEXUAL
+(ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA,
+
+P.O. 18 DE DICIEMBRE DE 2025)
+
+#### CAPÍTULO II · DELITOS CONTRA LA EXPRESIÓN O IDENTIDAD DE GÉNERO Y LA ORIENTACIÓN SEXUAL
 
 ###### Artículo 239-a.
 
@@ -3146,9 +3248,13 @@ Cuando el sujeto activo del delito sea el padre, madre o tutor de la víctima, l
 
 El consentimiento informado otorgado por la víctima mayor de edad excluye a este delito.
 
-### Título SEXTO · DEL DELITO DE LENOCINIO
+### TÍTULO SEXTO · DEL DELITO DE LENOCINIO
 
-#### Capítulo ÚNICO · LENOCINIO
+*REFORMADA SU DENOMINACIÓN, P.O. 3 DE JUNIO DE 2011*
+
+#### CAPÍTULO ÚNICO · LENOCINIO
+
+*REFORMADA SU DENOMINACIÓN, P.O. 3 DE JUNIO DE 2011*
 
 ###### Artículo 240.
 
@@ -3170,9 +3276,15 @@ Si la víctima fuere menor de dieciocho años o incapaz, se castigará con pena 
 
 (DEROGADO, P.O. 3 DE JUNIO DE 2011)
 
-### Título SÉPTIMO · DE LOS DELITOS CONTRA LA LIBRE EXPRESIÓN Y LA PROMOCIÓN O DEFENSA DE DERECHOS HUMANOS
+### TÍTULO SÉPTIMO · DE LOS DELITOS CONTRA LA LIBRE EXPRESIÓN Y LA PROMOCIÓN
 
-#### Capítulo I · DELITO CONTRA LA LIBRE EXPRESIÓN
+*REFORMADA SU DENOMINACIÓN, P.O. 26 DE JUNIO DE 2025*
+
+O DEFENSA DE DERECHOS HUMANOS
+
+#### CAPÍTULO I · DELITO CONTRA LA LIBRE EXPRESIÓN
+
+*REFORMADA SU NUMERACIÓN, P.O. 26 DE JUNIO DE 2025*
 
 ###### Artículo 240 d.
 
@@ -3192,7 +3304,9 @@ La punibilidad prevista en este artículo se aplicará siempre que el hecho no c
 
 El presente delito se perseguirá por querella.
 
-#### Capítulo II · DELITO CONTRA LA PROMOCIÓN O DEFENSA DE DERECHOS HUMANOS
+#### CAPÍTULO II · DELITO CONTRA LA PROMOCIÓN O DEFENSA DE DERECHOS HUMANOS
+
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 26 DE JUNIO DE 2025*
 
 ###### Artículo 240 e.
 
@@ -3210,11 +3324,11 @@ La punibilidad prevista en este artículo se aplicará siempre que el hecho no c
 
 El presente delito se perseguirá por querella, salvo cuando los ofendidos sean personas defensoras de derechos humanos involucrados en el proceso de búsqueda de personas desaparecidas, caso en el cual se perseguirá de oficio.
 
-##### Sección CUARTA · DELITOS CONTRA EL ESTADO
+##### SECCIÓN CUARTA · DELITOS CONTRA EL ESTADO
 
-### Título PRIMERO · DE LOS DELITOS CONTRA LA SEGURIDAD DEL ESTADO
+### TÍTULO PRIMERO · DE LOS DELITOS CONTRA LA SEGURIDAD DEL ESTADO
 
-#### Capítulo I · REBELIÓN
+#### CAPÍTULO I · REBELIÓN
 
 ###### Artículo 241.
 
@@ -3232,7 +3346,7 @@ III. Separar de sus cargos a alguno de los funcionarios del Estado, mencionados 
 
 No se aplicará sanción por el delito de rebelión a quien habiéndose alzado deponga las armas antes de ser tomado prisionero.
 
-#### Capítulo II · SEDICIÓN
+#### CAPÍTULO II · SEDICIÓN
 
 ###### Artículo 243.
 
@@ -3240,7 +3354,7 @@ No se aplicará sanción por el delito de rebelión a quien habiéndose alzado d
 
 A quienes en forma tumultuaria y violenta resistan o ataquen a la autoridad para impedir u obstaculizar el ejercicio de sus funciones, se les aplicará de tres meses a tres años de prisión y de tres a treinta días multa.
 
-#### Capítulo III · MOTÍN
+#### CAPÍTULO III · MOTÍN
 
 ###### Artículo 244.
 
@@ -3248,7 +3362,7 @@ A quienes en forma tumultuaria y violenta resistan o ataquen a la autoridad para
 
 A quienes para ejercitar un derecho o pretendido derecho tumultuariamente empleen violencia en las personas o en las cosas, se les aplicará de seis meses a dos años de prisión y de cinco a veinte días multa.
 
-#### Capítulo IV · TERRORISMO
+#### CAPÍTULO IV · TERRORISMO
 
 ###### Artículo 245.
 
@@ -3256,7 +3370,7 @@ A quienes para ejercitar un derecho o pretendido derecho tumultuariamente emplee
 
 A quien por cualquier medio realice actos en contra de las personas, las cosas o servicios al público, que produzcan alarma, temor o terror en la población o en un sector de ella, para perturbar la paz pública, menoscabar la autoridad del Estado o presionar a la autoridad para que tome una determinación, se le impondrá prisión de tres a quince años y de treinta a ciento cincuenta días multa.
 
-#### Capítulo V · REGLAS GENERALES
+#### CAPÍTULO V · REGLAS GENERALES
 
 ###### Artículo 246.
 
@@ -3264,9 +3378,11 @@ A quienes sean responsables de los delitos previstos en este título, se les san
 
 Tratándose de personas extranjeras se aumentará hasta un tercio de la punibilidad prevista para cada delito.
 
-### Título SEGUNDO · DE LOS DELITOS POR HECHOS DE CORRUPCIÓN
+### TÍTULO SEGUNDO · DE LOS DELITOS POR HECHOS DE CORRUPCIÓN
 
-#### Capítulo I · COHECHO
+*REFORMADA SU DENOMINACIÓN, P.O. 24 DE SEPTIEMBRE DE 2018*
+
+#### CAPÍTULO I · COHECHO
 
 ###### Artículo 247.
 
@@ -3278,7 +3394,7 @@ Al servidor público que por sí o por medio de otro solicite, reciba o acepte p
 
 A quien dé o haga promesas, dádivas o ventajas a un servidor público para que haga u omita un acto lícito o ilícito relacionado con sus funciones, se le aplicará la misma pena de prisión establecida en el párrafo anterior.
 
-#### Capítulo II · PECULADO
+#### CAPÍTULO II · PECULADO
 
 ###### Artículo 248.
 
@@ -3286,7 +3402,7 @@ A quien dé o haga promesas, dádivas o ventajas a un servidor público para que
 
 Al servidor público que disponga de un bien que hubiere recibido en razón de su cargo, se le impondrá de dos a diez años de prisión y de veinte a cien días multa.
 
-#### Capítulo III · CONCUSIÓN
+#### CAPÍTULO III · CONCUSIÓN
 
 ###### Artículo 249.
 
@@ -3296,7 +3412,7 @@ Al servidor público que con tal carácter, exija por sí o por medio de otro, d
 
 Si lo exigido indebidamente se convirtiera en provecho propio o de un particular, la pena será de tres a nueve años de prisión y de treinta a noventa días multa.
 
-#### Capítulo IV · ENRIQUECIMIENTO ILÍCITO
+#### CAPÍTULO IV · ENRIQUECIMIENTO ILÍCITO
 
 ###### Artículo 250.
 
@@ -3310,7 +3426,7 @@ Para efectos del párrafo anterior, se computarán entre los bienes que adquiera
 
 Las mismas sanciones se aplicarán a quien haga figurar como suyos bienes que el servidor público adquiera o haya adquirido ilícitamente, a sabiendas de esa circunstancia.
 
-#### Capítulo V · USURPACIÓN DE FUNCIONES PÚBLICAS
+#### CAPÍTULO V · USURPACIÓN DE FUNCIONES PÚBLICAS
 
 ###### Artículo 251.
 
@@ -3320,7 +3436,9 @@ A quien indebidamente se atribuya y ejerza funciones públicas, se le sancionar�
 
 Se sancionará con prisión de tres a doce años y de treinta a ciento veinte días multa a quien indebidamente se atribuya y ejerza funciones de seguridad pública.
 
-#### Capítulo VI · TRÁFICO DE INFLUENCIAS
+*REUBICADO [N. DE E. ANTES CAPÍTULO X], P.O. 24 DE SEPTIEMBRE DE 2018*
+
+#### CAPÍTULO VI · TRÁFICO DE INFLUENCIAS
 
 ###### Artículo 252.
 
@@ -3338,7 +3456,11 @@ IV. Al servidor público que por sí o por interpósita persona, valiéndose de 
 
 V. A quien, sin estar autorizado legalmente para intervenir en un negocio público, afirme tener influencia ante los servidores públicos facultados para tomar decisiones dentro de dichos negocios, e intervenga ante ellos para promover la resolución ilícita de los mismos, a cambio de obtener un beneficio para sí o para otro.
 
-#### Capítulo VII · ABUSO DE AUTORIDAD
+(REUBICADO [N. DE E. ANTES CAPÍTULO XIII],
+
+P.O. 24 DE SEPTIEMBRE DE 2018)
+
+#### CAPÍTULO VII · ABUSO DE AUTORIDAD
 
 ###### Artículo 253.
 
@@ -3346,7 +3468,9 @@ V. A quien, sin estar autorizado legalmente para intervenir en un negocio públi
 
 Al servidor público que dolosamente, con motivo de sus funciones exceda el límite de sus potestades o atribuciones, en detrimento de un particular o de la función pública, se le impondrá de dos a ocho años de prisión y de veinte a ochenta días multa.
 
-#### Capítulo VIII · EJERCICIO ILÍCITO DEL SERVICIO PÚBLICO
+#### CAPÍTULO VIII · EJERCICIO ILÍCITO DEL SERVICIO PÚBLICO
+
+*REFORMADA SU DENOMINACIÓN, P.O. 24 DE SEPTIEMBRE DE 2018*
 
 ###### Artículo 253-a.
 
@@ -3360,7 +3484,9 @@ II. Teniendo obligación por razones de empleo, cargo o comisión, de custodiar,
 
 A quienes incurran en las conductas señaladas en las fracciones anteriores, se le impondrán de dos a siete años de prisión y de veinte a setenta días multa.
 
-#### Capítulo IX · USO ILÍCITO DE ATRIBUCIONES Y FACULTADES
+#### CAPÍTULO IX · USO ILÍCITO DE ATRIBUCIONES Y FACULTADES
+
+*REFORMADA SU DENOMINACIÓN, P.O. 24 DE SEPTIEMBRE DE 2018*
 
 ###### Artículo 253-b.
 
@@ -3376,7 +3502,9 @@ III. Teniendo a su cargo fondos públicos, les dé una aplicación distinta de a
 
 A quienes incurran en las conductas señaladas en las fracciones anteriores, se le impondrán de uno a doce años de prisión y de diez a ciento veinte días multa.
 
-#### Capítulo X · AFECTACIÓN DEL SERVICIO PÚBLICO
+#### CAPÍTULO X · AFECTACIÓN DEL SERVICIO PÚBLICO
+
+*REFORMADA SU DENOMINACIÓN, P.O. 24 DE SEPTIEMBRE DE 2018*
 
 ###### Artículo 253-c.
 
@@ -3390,7 +3518,9 @@ II. Cuando estando legalmente obligado a entregar a una autoridad información s
 
 Al que cometa el delito a que se refiere el presente artículo, se le impondrán de tres meses a nueve años de prisión y de cinco a noventa días multa.
 
-#### Capítulo XI · REGLAS COMUNES
+#### CAPÍTULO XI · REGLAS COMUNES
+
+*REFORMADA SU DENOMINACIÓN, P.O. 24 DE SEPTIEMBRE DE 2018*
 
 ###### Artículo 253-d.
 
@@ -3408,71 +3538,87 @@ II. Será por un plazo de diez a veinte años si dicho monto excede el límite s
 
 Cuando el responsable tenga el carácter de particular, el juez deberá imponer la sanción de inhabilitación para desempeñar un cargo público, así como para participar en adquisiciones, arrendamientos, concesiones, servicios u obras públicas, atendiendo los criterios del artículo 253-d.
 
-### Título TERCERO · DE LOS DELITOS CONTRA LA ADMINISTRACIÓN PÚBLICA
+*REUBICADO [N. DE E. ANTES TÍTULO SEGUNDO], P.O. 24 DE SEPTIEMBRE DE 2018*
 
-#### Capítulo I · ABANDONO DE FUNCIONES PÚBLICAS
+### TÍTULO TERCERO · DE LOS DELITOS CONTRA LA ADMINISTRACIÓN PÚBLICA
 
-###### Artículo 254.
+*REUBICADO [N. DE E. ANTES CAPÍTULO VI DEL TÍTULO SEGUNDO], P.O. 24 DE SEPTIEMBRE DE 2018*
+
+#### CAPÍTULO I · ABANDONO DE FUNCIONES PÚBLICAS
 
 *REUBICADO [N. DE E. ANTES ARTÍCULO 252], P.O. 24 DE SEPTIEMBRE DE 2018*
 
+###### Artículo 254.
+
 A quien injustificadamente abandone las funciones públicas que legalmente tenga conferidas, se le sancionará con prisión de seis meses a dos años y de cinco a veinte días multa.
 
-#### Capítulo II · FALSEDAD ANTE UNA AUTORIDAD
+*REUBICADO [N. DE E. ANTES CAPÍTULO VII], P.O. 24 DE SEPTIEMBRE DE 2018*
 
-###### Artículo 255.
+#### CAPÍTULO II · FALSEDAD ANTE UNA AUTORIDAD
 
 *REUBICADO [N. DE E. ANTES ARTÍCULO 253], P.O. 24 DE SEPTIEMBRE DE 2018*
+
+###### Artículo 255.
 
 A cualquier persona que en la promoción, declaración, informe, peritaje, traducción o interpretación que haga ante la autoridad competente se conduzca falsamente, oculte o niegue intencionadamente la verdad, se le impondrá de dos a ocho años de prisión y de veinte a ochenta días multa.
 
 Lo previsto en este artículo no es aplicable a quien tenga el carácter de inculpado.
 
-#### Capítulo III · VARIACIÓN DE NOMBRE O DOMICILIO
+*REUBICADO [N. DE E. ANTES CAPÍTULO VIII DEL TÍTULO SEGUNDO], P.O. 24 DE SEPTIEMBRE DE 2018*
 
-###### Artículo 256.
+#### CAPÍTULO III · VARIACIÓN DE NOMBRE O DOMICILIO
 
 *REUBICADO [N. DE E. ANTES ARTÍCULO 254], P.O. 24 DE SEPTIEMBRE DE 2018*
 
+###### Artículo 256.
+
 A quien para eludir el cumplimiento de un mandato de autoridad, oculte su nombre o domicilio, designe otro distinto, altere las señales materiales que lo individualizan o niegue de cualquier modo el verdadero, se le impondrá prisión de uno a cinco años y de diez a cincuenta días multa.
 
-#### Capítulo IV · DESOBEDIENCIA, RESISTENCIA Y EXIGENCIA DE PARTICULARES
+*REUBICADO [N. DE E. ANTES CAPÍTULO IX DEL TÍTULO SEGUNDO], P.O. 24 DE SEPTIEMBRE DE 2018*
 
-###### Artículo 257.
+#### CAPÍTULO IV · DESOBEDIENCIA, RESISTENCIA Y EXIGENCIA DE PARTICULARES
 
 *REUBICADO [N. DE E. ANTES ARTÍCULO 255], P.O. 24 DE SEPTIEMBRE DE 2018*
 
-A quien agotadas las medidas legales de apremio, se rehusare a cumplir un mandato de autoridad, se le aplicará de uno a cinco años de prisión y de diez a cincuenta días multa.
+###### Artículo 257.
 
-###### Artículo 258.
+A quien agotadas las medidas legales de apremio, se rehusare a cumplir un mandato de autoridad, se le aplicará de uno a cinco años de prisión y de diez a cincuenta días multa.
 
 *REUBICADO [N. DE E. ANTES ARTÍCULO 256], P.O. 24 DE SEPTIEMBRE DE 2018*
 
-A quien empleando la violencia física o moral se oponga a que una autoridad ejerza alguna de sus funciones o resista el cumplimiento de una de sus órdenes cuya ejecución se lleve a cabo en forma legal, se le aplicará de dos a seis años de prisión y de veinte a sesenta días multa.
+###### Artículo 258.
 
-###### Artículo 259.
+A quien empleando la violencia física o moral se oponga a que una autoridad ejerza alguna de sus funciones o resista el cumplimiento de una de sus órdenes cuya ejecución se lleve a cabo en forma legal, se le aplicará de dos a seis años de prisión y de veinte a sesenta días multa.
 
 *REUBICADO [N. DE E. ANTES ARTÍCULO 257], P.O. 24 DE SEPTIEMBRE DE 2018*
 
+###### Artículo 259.
+
 A quien por medio de la violencia física o moral exija a una autoridad la ejecución u omisión de un acto oficial, esté o no dentro de sus atribuciones, se le impondrá de dos a seis años de prisión y de veinte a sesenta días multa.
 
-#### Capítulo V · OPOSICIÓN A QUE SE EJECUTE ALGUNA OBRA O TRABAJOS PÚBLICOS
+*REUBICADO [N. DE E. ANTES CAPÍTULO XI DEL TÍTULO SEGUNDO], P.O. 24 DE SEPTIEMBRE DE 2018*
 
-###### Artículo 260.
+#### CAPÍTULO V · OPOSICIÓN A QUE SE EJECUTE ALGUNA OBRA O TRABAJOS PÚBLICOS
 
 *REUBICADO [N. DE E. ANTES ARTÍCULO 259], P.O. 24 DE SEPTIEMBRE DE 2018*
 
+###### Artículo 260.
+
 A quien con actos materiales entorpezca o se oponga a la ejecución de obras o trabajos públicos legalmente ordenados por una autoridad, se le impondrá de dos a seis años de prisión y de veinte a sesenta días multa.
 
-#### Capítulo VI · QUEBRANTAMIENTO DE SELLOS
+*REUBICADO [N. DE E. ANTES CAPÍTULO XII DEL TÍTULO SEGUNDO], P.O. 24 DE SEPTIEMBRE DE 2018*
 
-###### Artículo 261.
+#### CAPÍTULO VI · QUEBRANTAMIENTO DE SELLOS
 
 *REUBICADO [N. DE E. ANTES ARTÍCULO 260], P.O. 24 DE SEPTIEMBRE DE 2018*
 
+###### Artículo 261.
+
 A quien quebrante sellos puestos por orden de una autoridad, se le aplicará de uno a cinco años de prisión y de diez a cincuenta días multa.
 
-#### Capítulo VII · AFECTACIÓN AL ORDENAMIENTO TERRITORIAL
+*REUBICADO [N. DE E. ANTES CAPÍTULO XIV DEL TÍTULO SEGUNDO], P.O. 24 DE SEPTIEMBRE DE 2018*
+
+#### CAPÍTULO VII · AFECTACIÓN AL ORDENAMIENTO TERRITORIAL
 
 ###### Artículo 262.
 
@@ -3498,7 +3644,11 @@ A quien propicie, induzca, permita o se beneficie de la ocupación irregular de 
 
 A quien autorice la ejecución de construcciones susceptibles de ser ocupadas por personas que se ubiquen en zonas de riesgo de conformidad con lo establecido en la Ley General de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano, así como la Ley General de Protección Civil, el Código Territorial para el Estado y los Municipios de Guanajuato, se le impondrá una pena de cinco a diez años de prisión y de cien a mil días multa.
 
-#### Capítulo VIII · DESAPARICIÓN FORZADA DE PERSONAS
+(REUBICADO [N. DE E. ANTES CAPÍTULO XV DEL TÍTULO SEGUNDO],
+
+P.O. 24 DE SEPTIEMBRE DE 2018)
+
+#### CAPÍTULO VIII · DESAPARICIÓN FORZADA DE PERSONAS
 
 ###### Artículo 262-a.
 
@@ -3512,15 +3662,21 @@ Al servidor público que propicie o mantenga dolosamente el ocultamiento de una 
 
 Si se suspende el ocultamiento de manera espontánea dentro de las setenta y dos horas de haberse realizado, la pena privativa de libertad será de uno a cinco años de prisión y multa de cien a quinientos días, destitución del empleo cargo o comisión públicos e inhabilitación para desempeñar otro por el mismo término de la pena privativa de libertad impuesta.
 
-#### Capítulo IX · DISPOSICIONES COMUNES
+(REUBICADO [N. DE E. ANTES CAPÍTULO XVI DEL TÍTULO SEGUNDO],
+
+P.O. 24 DE SEPTIEMBRE DE 2018)
+
+#### CAPÍTULO IX · DISPOSICIONES COMUNES
 
 ###### Artículo 263.
 
 Para los efectos de este Código, se reputarán como servidores públicos a los representantes de elección popular, a los miembros del Poder Judicial, a los funcionarios y empleados del Estado y de los municipios y, en general, a toda persona que desempeñe un empleo, cargo o comisión de cualquier naturaleza en la administración pública estatal o municipal o en organismos descentralizados, desconcentrados, autónomos, fideicomisos públicos o empresas de participación estatal mayoritaria u organizaciones y sociedades asimiladas a éstas.
 
-### Título CUARTO · DE LOS DELITOS CONTRA LA PROCURACIÓN Y ADMINISTRACIÓN DE JUSTICIA
+*REUBICADO [N. DE E. ANTES TÍTULO TERCERO], P.O. 24 DE SEPTIEMBRE DE 2018*
 
-#### Capítulo I · TORTURA
+### TÍTULO CUARTO · DE LOS DELITOS CONTRA LA PROCURACIÓN Y ADMINISTRACIÓN DE JUSTICIA
+
+#### CAPÍTULO I · TORTURA
 
 ###### Artículo 264.
 
@@ -3540,7 +3696,9 @@ No se considerarán causas excluyentes de responsabilidad del delito de tortura 
 
 No se considerarán tortura los dolores o sufrimientos que sean consecuencia únicamente de sanciones legítimas, o que sean inherentes o incidentes a éstas o a un acto legítimo de autoridad.
 
-#### Capítulo II · INTIMIDACIÓN
+#### CAPÍTULO II · INTIMIDACIÓN
+
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 14 DE JULIO DE 2017*
 
 ###### Artículo 264 Bis.
 
@@ -3550,7 +3708,7 @@ Comete el delito de intimidación el servidor público que por sí, o por interp
 
 Al que cometa el delito de intimidación se le impondrán de dos años a nueve años de prisión y de treinta a cien días multa.
 
-#### Capítulo III · DELITOS DE ABOGADOS, PATRONOS Y LITIGANTES
+#### CAPÍTULO III · DELITOS DE ABOGADOS, PATRONOS Y LITIGANTES
 
 ###### Artículo 265.
 
@@ -3578,7 +3736,7 @@ VI. Como representante del inculpado, de la víctima o del ofendido, se abstenga
 
 El supuesto previsto por la fracción I de este artículo, se perseguirá por querella.
 
-#### Capítulo IV · FRAUDE PROCESAL
+#### CAPÍTULO IV · FRAUDE PROCESAL
 
 ###### Artículo 266.
 
@@ -3586,7 +3744,7 @@ El supuesto previsto por la fracción I de este artículo, se perseguirá por qu
 
 A quien altere, falsee o simule documentos o actos que provoquen una resolución judicial o administrativa, se le aplicará de tres a nueve años de prisión y de treinta a noventa días multa.
 
-#### Capítulo V · FALSAS DENUNCIAS
+#### CAPÍTULO V · FALSAS DENUNCIAS
 
 ###### Artículo 267.
 
@@ -3596,7 +3754,9 @@ Se aplicará de uno a cinco años de prisión y de diez a cincuenta días multa 
 
 Cuando esté pendiente el proceso que se instruya por el delito atribuido, se suspenderá el ejercicio de la acción de falsas denuncias, hasta que aquél concluya con resolución irrevocable.
 
-#### Capítulo VI · ATRIBUCIÓN INDEBIDA DE INDICIOS
+#### CAPÍTULO VI · ATRIBUCIÓN INDEBIDA DE INDICIOS
+
+*ADICIONADO CON EL ARTICULO QUE LO INTEGRA, P.O. 3 DE JUNIO DE 2011*
 
 ###### Artículo 267-a.
 
@@ -3608,7 +3768,9 @@ Se aplicará de dos a siete años de prisión y de veinte a setenta días multa 
 
 (DEROGADO, P.O. 3 DE JUNIO DE 2011)
 
-#### Capítulo VII · EVASIÓN DE DETENIDOS, INCULPADOS O SENTENCIADOS
+*REUBICADO, ANTES CAPÍTULO V, P.O. 3 DE JUNIO DE 2011*
+
+#### CAPÍTULO VII · EVASIÓN DE DETENIDOS, INCULPADOS O SENTENCIADOS
 
 ###### Artículo 269.
 
@@ -3638,7 +3800,9 @@ Si la reaprehensión del evadido se logra por contribución de la persona respon
 
 Al detenido, inculpado o sentenciado que se evada, no se le aplicarán las sanciones de este capítulo.
 
-#### Capítulo VIII · QUEBRANTAMIENTO DE SANCIONES
+*REUBICADO, ANTES CAPÍTULO VI, P.O. 3 DE JUNIO DE 2011*
+
+#### CAPÍTULO VIII · QUEBRANTAMIENTO DE SANCIONES
 
 ###### Artículo 273.
 
@@ -3648,7 +3812,9 @@ A quien quebrante una pena de privación, suspensión o inhabilitación de derec
 
 A quien quebrante una pena no privativa de libertad, se le aplicará una sanción de un medio a un tanto y medio de la que hubiere omitido cumplir.
 
-#### Capítulo IX · ENCUBRIMIENTO
+*REUBICADO, ANTES CAPÍTULO VII, P.O. 3 DE JUNIO DE 2011*
+
+#### CAPÍTULO IX · ENCUBRIMIENTO
 
 ###### Artículo 274.
 
@@ -3708,7 +3874,9 @@ IV. El tutor, curador, pupilo.
 
 La excusa no favorecerá a quien obre por motivos reprobables o emplee medios delictuosos.
 
-#### Capítulo X · EJERCICIO ARBITRARIO DEL PROPIO DERECHO
+*REUBICADO, ANTES CAPÍTULO VIII, P.O. 3 DE JUNIO DE 2011*
+
+#### CAPÍTULO X · EJERCICIO ARBITRARIO DEL PROPIO DERECHO
 
 ###### Artículo 278.
 
@@ -3718,9 +3886,15 @@ A quien para hacer efectivo un derecho o pretendido derecho que deba ejercitar p
 
 Este delito se perseguirá por querella.
 
-### Título QUINTO · DE LOS DELITOS CONTRA LA HACIENDA PÚBLICA
+(DEROGADO CON LOS CAPÍTULOS Y ARTÍCULOS QUE LO INTEGRAN,
 
-#### Capítulo I · DEFRAUDACIÓN FISCAL
+P.O. 31 DE DICIEMBRE DE 2025)
+
+### TÍTULO QUINTO · DE LOS DELITOS CONTRA LA HACIENDA PÚBLICA
+
+#### CAPÍTULO I · DEFRAUDACIÓN FISCAL
+
+*DEROGADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 31 DE DICIEMBRE DE 2025*
 
 ###### Artículo 279.
 
@@ -3734,7 +3908,9 @@ Este delito se perseguirá por querella.
 
 (DEROGADO, P.O. 31 DE DICIEMBRE DE 2025)
 
-#### Capítulo II · REGLAS COMUNES PARA LOS DELITOS CONTRA LA HACIENDA PÚBLICA
+#### CAPÍTULO II · REGLAS COMUNES PARA LOS DELITOS CONTRA LA HACIENDA PÚBLICA
+
+*DEROGADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 31 DE DICIEMBRE DE 2025*
 
 ###### Artículo 282.
 
@@ -3744,9 +3920,13 @@ Este delito se perseguirá por querella.
 
 (DEROGADO, P.O. 31 DE DICIEMBRE DE 2025)
 
-### Título SEXTO · DE LOS DELITOS EN MATERIA ELECTORAL Y VIOLENCIA POLÍTICA
+*REUBICADO [N. DE E. ANTES TÍTULO QUINTO], P.O. 24 DE SEPTIEMBRE DE 2018*
 
-#### Capítulo I · DELITOS ELECTORALES
+### TÍTULO SEXTO · DE LOS DELITOS EN MATERIA ELECTORAL Y VIOLENCIA POLÍTICA
+
+#### CAPÍTULO I · DELITOS ELECTORALES
+
+*REFORMADO EN SU NUMERACIÓN, P.O. 20 DE DICIEMBRE DE 2017*
 
 ###### Artículo 284.
 
@@ -3866,7 +4046,9 @@ IV. Condicione la prestación de un servicio público o la realización de una o
 
 Se impondrán hasta quinientos días multa a los ministros de culto religioso que en el desarrollo de actos públicos propios de su ministerio induzcan expresamente al electorado a votar en favor o en contra de un candidato o partido político o a la abstención del ejercicio del derecho al voto.
 
-#### Capítulo II · DELITOS DE VIOLENCIA POLÍTICA
+#### CAPÍTULO II · DELITOS DE VIOLENCIA POLÍTICA
+
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 20 DE DICIEMBRE DE 2017*
 
 ###### Artículo 289-a.
 
@@ -3882,9 +4064,13 @@ II. Existan situaciones de desventaja provocadas por condiciones del género.
 
 Las sanciones a que se refiere el primer párrafo de este artículo se aumentarán de una mitad del mínimo a una mitad del máximo cuando en la comisión de este delito intervenga un servidor público o un dirigente partidista, cuando se emplease violencia o engaño, o por el aprovechamiento de una situación de vulnerabilidad de la mujer.
 
-### Título SÉPTIMO · DE LOS DELITOS CONTRA EL AMBIENTE
+*REUBICADO [N. DE E. ANTES TÍTULO SEXTO], P.O. 24 DE SEPTIEMBRE DE 2018*
 
-#### Capítulo I · DELITOS CONTRA LA PRESERVACIÓN Y PROTECCIÓN AL AMBIENTE
+### TÍTULO SÉPTIMO · DE LOS DELITOS CONTRA EL AMBIENTE
+
+#### CAPÍTULO I · DELITOS CONTRA LA PRESERVACIÓN Y PROTECCIÓN AL AMBIENTE
+
+*REFORMADO, P.O. 12 DE JUNIO DE 2007*
 
 ###### Artículo 290.
 
@@ -3908,7 +4094,9 @@ IV. Ocasione un incendio que dañe a los recursos, vegetación, cuencas hidroló
 
 Cuando en la comisión de este delito intervenga un servidor público, la pena de prisión se aumentará en una mitad y se le inhabilitará de uno a cuatro años para ocupar cargo, empleo o comisión públicos.
 
-#### Capítulo II · DELITOS CONTRA LA GESTIÓN AMBIENTAL
+#### CAPÍTULO II · DELITOS CONTRA LA GESTIÓN AMBIENTAL
+
+*ADICIONADO, P.O. 12 DE JUNIO DE 2007*
 
 ###### Artículo 292.
 
@@ -3926,7 +4114,9 @@ IV. No realice o incumpla las medidas técnicas, correctivas o de seguridad para
 
 Cuando en la comisión de este delito intervenga un servidor público, la pena de prisión se aumentará en una mitad y se le inhabilitará de uno a cuatro años para ocupar cargo, empleo o comisión públicos.
 
-#### Capítulo III · REGLAS COMUNES A LOS DELITOS CONTRA EL AMBIENTE
+#### CAPÍTULO III · REGLAS COMUNES A LOS DELITOS CONTRA EL AMBIENTE
+
+*ADICIONADO, P.O. 12 DE JUNIO DE 2007*
 
 ###### Artículo 293.
 
@@ -3956,7 +4146,9 @@ Las dependencias de la administración pública competentes, deberán proporcion
 
 Tratándose de los delitos establecidos en los artículos 291 y 292, el trabajo a favor de la comunidad consistirá en actividades relacionadas con la protección al ambiente o la restauración de los recursos naturales, tomando en consideración el dictamen-técnico correspondiente.
 
-#### Capítulo IV · DELITOS CONTRA LA VIDA Y LA INTEGRIDAD DE LOS ANIMALES
+#### CAPÍTULO IV · DELITOS CONTRA LA VIDA Y LA INTEGRIDAD DE LOS ANIMALES
+
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 3 DE DICIEMBRE DE 2013*
 
 ###### Artículo 297.
 
@@ -4030,33 +4222,19 @@ Los delitos previstos en este capítulo se perseguirán por querella, salvo que 
 
 ## TRANSITORIOS
 
-**Artículo Primero.**
+Artículo Primero.- Este Código entrará en vigor el 1º primero de enero del 2002 dos mil dos, previa publicación, junto con su dictamen, en el Periódico Oficial del Gobierno del Estado.
 
-Este Código entrará en vigor el 1º primero de enero del 2002 dos mil dos, previa publicación, junto con su dictamen, en el Periódico Oficial del Gobierno del Estado.
+Artículo Segundo.- Se abroga el Código Penal para el Estado de Guanajuato, contenido en el decreto número 85 ochenta y cinco, expedido por la Quincuagésima Legislatura del H. Congreso del Estado, publicado en el Periódico Oficial del Gobierno del Estado número 36 treinta y seis de fecha 4 cuatro de mayo de 1978 mil novecientos setenta y ocho.
 
-**Artículo Segundo.**
+Artículo Tercero.- Se deroga el artículo 81 ochenta y uno de la Ley de Fraccionamientos para los Municipios del Estado de Guanajuato.
 
-Se abroga el Código Penal para el Estado de Guanajuato, contenido en el decreto número 85 ochenta y cinco, expedido por la Quincuagésima Legislatura del H. Congreso del Estado, publicado en el Periódico Oficial del Gobierno del Estado número 36 treinta y seis de fecha 4 cuatro de mayo de 1978 mil novecientos setenta y ocho.
+Artículo Cuarto.- Se deroga el Título Séptimo del Código Fiscal para el Estado de Guanajuato.
 
-**Artículo Tercero.**
+Artículo Quinto.- Se deroga el penúltimo y último párrafos del artículo 183 ciento ochenta y tres del Código de Procedimientos Penales para el Estado de Guanajuato. Toda referencia al catálogo de delitos graves que alguna disposición realice se entenderá que se hace al artículo 11 once de este Código.
 
-Se deroga el artículo 81 ochenta y uno de la Ley de Fraccionamientos para los Municipios del Estado de Guanajuato.
+Artículo Sexto.- Quedan abrogadas todas las leyes anteriores sobre la materia.
 
-**Artículo Cuarto.**
-
-Se deroga el Título Séptimo del Código Fiscal para el Estado de Guanajuato.
-
-**Artículo Quinto.**
-
-Se deroga el penúltimo y último párrafos del artículo 183 ciento ochenta y tres del Código de Procedimientos Penales para el Estado de Guanajuato. Toda referencia al catálogo de delitos graves que alguna disposición realice se entenderá que se hace al artículo 11 once de este Código.
-
-**Artículo Sexto.**
-
-Quedan abrogadas todas las leyes anteriores sobre la materia.
-
-**Artículo Séptimo.**
-
-Quedan vigentes las disposiciones de carácter penal contenidas en otros ordenamientos, en todo lo que no se oponga a este Código.
+Artículo Séptimo.- Quedan vigentes las disposiciones de carácter penal contenidas en otros ordenamientos, en todo lo que no se oponga a este Código.
 
 LA QUINCUAGÉSIMA OCTAVA LEGISLATURA CONSTITUCIONAL DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, DE CONFORMIDAD CON EL ARTICULO 58 DE LA CONSTITUCION POLÍTICA DEL ESTADO, REMITE AL EJECUTIVO DEL ESTADO EL PRESENTE DECRETO, PARA SU PROMULGACIÓN.- GUANAJUATO, GTO., A 24 DE OCTUBRE DEL AÑO 2001.- OMAR OCTAVIO CHAIRE CHAVERO.- DIPUTADO PRESIDENTE.- JESÚS DOMÍNGUEZ ARANDA.- DIPUTADO SECRETARIO.- ENRIQUE ORTIZ RIVAS.- DIPUTADO SECRETARIO.- RUBRICAS.
 
@@ -4064,509 +4242,357 @@ Por lo tanto, mando se imprima, publique, circule y se le dé el debido cumplimi
 
 Dado en la Residencia del Poder Ejecutivo del Estado en la Ciudad de Guanajuato, Gto., a los 29 veintinueve días del mes de Octubre del año 2001 dos mil uno.
 
+EL GOBERNADOR
+
 JUAN CARLOS ROMERO HICKS.
 
 EL SECRETARIO DE GOBIERNO.
 
 JUAN MANUEL OLIVA RAMÍREZ.
 
-N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE CÓDIGO.
+*N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE CÓDIGO.*
 
 P.O. 13 DE AGOSTO DE 2004.
 
-**Artículo Único.**
-
-El presente decreto entrará en vigor a los sesenta días siguientes contados al de su fecha de publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Único.- El presente decreto entrará en vigor a los sesenta días siguientes contados al de su fecha de publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 10 DE JUNIO DE 2005.
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigor al cuarto día siguiente al de su publicación en el Periódico Oficial de Gobierno del Estado.
+Artículo Único.- El presente Decreto entrará en vigor al cuarto día siguiente al de su publicación en el Periódico Oficial de Gobierno del Estado.
 
 P.O. 1 DE AGOSTO DE 2006.
 
-**Artículo Primero.**
+Artículo Primero.- Las presentes modificaciones al Código Penal para el Estado de Guanajuato, entrarán en vigencia el 12 doce de septiembre del año 2006 dos mil seis.
 
-Las presentes modificaciones al Código Penal para el Estado de Guanajuato, entrarán en vigencia el 12 doce de septiembre del año 2006 dos mil seis.
+Artículo Segundo.- Los derechos nacidos al amparo de la disposición a que se refería el artículo 57, fracción I, del Código Penal, quedarán a salvo para hacerse valer ante la autoridad que resulte competente.
 
-**Artículo Segundo.**
+*N. DE E. DEBIDO A SU IMPORTANCIA, SE TRANSCRIBE EL ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO NÚMERO 280.*
 
-Los derechos nacidos al amparo de la disposición a que se refería el artículo 57, fracción I, del Código Penal, quedarán a salvo para hacerse valer ante la autoridad que resulte competente.
-
-N. DE E. DEBIDO A SU IMPORTANCIA, SE TRANSCRIBE EL ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO NÚMERO 280.
-
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigencia el 12 doce de septiembre del año 2006 dos mil seis, excepción hecha de las modificaciones a la Ley Orgánica del Poder Ejecutivo para el Estado de Guanajuato, Ley Sobre el Sistema Estatal de Asistencia Social, Ley Orgánica del Ministerio Público del Estado de Guanajuato y Ley Orgánica del Poder Judicial del Estado de Guanajuato, que entrarán en vigencia el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigencia el 12 doce de septiembre del año 2006 dos mil seis, excepción hecha de las modificaciones a la Ley Orgánica del Poder Ejecutivo para el Estado de Guanajuato, Ley Sobre el Sistema Estatal de Asistencia Social, Ley Orgánica del Ministerio Público del Estado de Guanajuato y Ley Orgánica del Poder Judicial del Estado de Guanajuato, que entrarán en vigencia el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 12 DE JUNIO DE 2007.
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigor el quince de junio de dos mil siete, previa su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Único.- El presente Decreto entrará en vigor el quince de junio de dos mil siete, previa su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
 P.O. 20 DE MARZO DE 2009.
 
-**Artículo Primero.**
+Artículo Primero. El presente decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Segundo. Las reformas y adiciones relativas al Código de Procedimientos Civiles para el Estado de Guanajuato, sobre el juicio sumario de pago o aseguramiento de alimentos, sólo serán aplicables a los nuevos procedimientos que se inicien a partir de la entrada en vigor del presente decreto.
 
-**Artículo Segundo.**
-
-Las reformas y adiciones relativas al Código de Procedimientos Civiles para el Estado de Guanajuato, sobre el juicio sumario de pago o aseguramiento de alimentos, sólo serán aplicables a los nuevos procedimientos que se inicien a partir de la entrada en vigor del presente decreto.
-
-**Artículo Tercero.**
-
-Los juicios actualmente en trámite que tengan por objeto el pago o aseguramiento de alimentos continuarán tramitándose en la vía en que hayan sido admitidos.
+Artículo Tercero. Los juicios actualmente en trámite que tengan por objeto el pago o aseguramiento de alimentos continuarán tramitándose en la vía en que hayan sido admitidos.
 
 P.O. 27 DE MARZO DE 2009.
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigencia el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+ARTÍCULO ÚNICO. El presente Decreto entrará en vigencia el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 9 DE JUNIO DE 2009.
 
-**Artículo Primero.**
+Artículo Primero. El presente Decreto entrará en vigor al cuarto día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
-El presente Decreto entrará en vigor al cuarto día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
-
-**Artículo Segundo.**
-
-Al iniciar la vigencia del presente Decreto, la Procuraduría General de Justicia del Estado, deberá implementar medidas a efecto de expedir la constancia de no reporte de robo vehicular, a toda persona que lo solicite.
+Artículo Segundo. Al iniciar la vigencia del presente Decreto, la Procuraduría General de Justicia del Estado, deberá implementar medidas a efecto de expedir la constancia de no reporte de robo vehicular, a toda persona que lo solicite.
 
 P.O. 3 DE SEPTIEMBRE DE 2010.
 
 DECRETO NÚMERO 73, POR EL QUE REFORMA EL PRIMER PÁRRAFO Y SE ADICIONA UN SEGUNDO PÁRRAFO, AMBOS DEL ARTÍCULO 7o., DEL CÓDIGO PENAL PARA EL ESTADO DE GUANAJUATO.
 
-**Artículo Primero.**
+Artículo Primero. Este Decreto entrará en vigor al cuarto día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
-Este Decreto entrará en vigor al cuarto día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Segundo. Las autoridades e instituciones del Estado, a más tardar el 21 de agosto del año 2012 deberán haber realizado las acciones necesarias a fin de dar el debido cumplimiento a las atribuciones contenidas en el presente Decreto.
 
-**Artículo Segundo.**
+Artículo Tercero. Los procedimientos penales que se estén substanciando a la entrada en vigor del presente Decreto se seguirán conforme a las disposiciones vigentes al momento de la comisión de los hechos.
 
-Las autoridades e instituciones del Estado, a más tardar el 21 de agosto del año 2012 deberán haber realizado las acciones necesarias a fin de dar el debido cumplimiento a las atribuciones contenidas en el presente Decreto.
-
-**Artículo Tercero.**
-
-Los procedimientos penales que se estén substanciando a la entrada en vigor del presente Decreto se seguirán conforme a las disposiciones vigentes al momento de la comisión de los hechos.
-
-**Artículo Cuarto.**
-
-A las personas que hayan cometido un delito de los contemplados en el presente Decreto con anterioridad a su entrada en vigor, incluidas las procesadas o sentenciadas, les serán aplicables las disposiciones vigentes en el momento en que se haya cometido.
+Artículo Cuarto. A las personas que hayan cometido un delito de los contemplados en el presente Decreto con anterioridad a su entrada en vigor, incluidas las procesadas o sentenciadas, les serán aplicables las disposiciones vigentes en el momento en que se haya cometido.
 
 P.O. 3 DE SEPTIEMBRE DE 2010.
 
 DECRETO NÚMERO 77, POR EL QUE SE ADICIONA UN CAPÍTULO V, AL TÍTULO TERCERO, DEL LIBRO SEGUNDO, QUE SE COMPONE DE LOS ARTÍCULOS 187-A, 187-B Y 187-C, AL CÓDIGO PENAL PARA EL ESTADO DE GUANAJUATO.
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigencia el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Único. El presente Decreto entrará en vigencia el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
 P.O. 3 DE SEPTIEMBRE DE 2010.
 
 DECRETO NÚMERO 82, POR EL QUE SE ADICIONA EL ARTÍCULO 156 CON UN PÁRRAFO SEGUNDO DEL CÓDIGO PENAL PARA EL ESTADO DE GUANAJUATO.
 
-**Artículo Primero.**
+Artículo Primero. El presente decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente decreto entrará en vigor el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-**Artículo Segundo.**
-
-Para los efectos de lo establecido en los artículos 14 de la Constitución Política de los Estados Unidos Mexicanos, 2 de la Constitución Política para el Estado de Guanajuato, en relación con el párrafo segundo del artículo 156 que se adiciona con el presente Decreto, el Ejecutivo, por conducto de la Secretaria de Seguridad Pública, reducirá de oficio la pena de forma proporcional a la establecida en la sentencia ejecutoria correspondiente. No serán tomados en cuenta los elementos subjetivos y normativos para aplicar la reducción conducente.
+Artículo Segundo. Para los efectos de lo establecido en los artículos 14 de la Constitución Política de los Estados Unidos Mexicanos, 2 de la Constitución Política para el Estado de Guanajuato, en relación con el párrafo segundo del artículo 156 que se adiciona con el presente Decreto, el Ejecutivo, por conducto de la Secretaria de Seguridad Pública, reducirá de oficio la pena de forma proporcional a la establecida en la sentencia ejecutoria correspondiente. No serán tomados en cuenta los elementos subjetivos y normativos para aplicar la reducción conducente.
 
 P.O. 3 DE JUNIO DE 2011.
 
-**Artículo Primero.**
+Artículo Primero. El presente Decreto entrará en vigencia el uno de septiembre de dos mil once, previa su publicación en el Periódico Oficial del Gobierno del Estado, con excepción de lo previsto en la disposición transitoria siguiente.
 
-El presente Decreto entrará en vigencia el uno de septiembre de dos mil once, previa su publicación en el Periódico Oficial del Gobierno del Estado, con excepción de lo previsto en la disposición transitoria siguiente.
+Artículo Segundo. La reforma al artículo 134 contenida en el presente Decreto iniciará su vigencia el dieciocho de junio de dos mil once.
 
-**Artículo Segundo.**
+Artículo Tercero. Se derogan todas las disposiciones que se opongan a lo preceptuado por el presente Decreto.
 
-La reforma al artículo 134 contenida en el presente Decreto iniciará su vigencia el dieciocho de junio de dos mil once.
+P.O. 5 DE MARZO DE 2013
 
-**Artículo Tercero.**
+Artículo Único. El presente Decreto entrará en vigencia al cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
-Se derogan todas las disposiciones que se opongan a lo preceptuado por el presente Decreto.
+P.O. 11 DE JUNIO DE 2013
 
-P.O. 5 DE MARZO DE 2013.
+Artículo Primero. El presente Decreto entrará en vigencia al cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-**Artículo Único.**
+Artículo Segundo. Los procedimientos penales que se estén substanciando a la entrada en vigor del presente Decreto se seguirán conforme a las disposiciones vigentes al momento del hecho delictuoso.
 
-El presente Decreto entrará en vigencia al cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Tercero. A las personas que hayan cometido los delitos contemplados en el presente Decreto con anterioridad a su entrada en vigor, incluidas las procesadas o sentenciadas, les serán aplicables las disposiciones vigentes en el momento en que se haya cometido.
 
-P.O. 11 DE JUNIO DE 2013.
+P.O. 12 DE NOVIEMBRE DE 2013
 
-**Artículo Primero.**
+Artículo Único. El presente Decreto entrará en vigencia al cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
-El presente Decreto entrará en vigencia al cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+P.O. 3 DE DICIEMBRE DE 2013
 
-**Artículo Segundo.**
+Artículo Único. El presente Decreto entrará en vigor al cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
-Los procedimientos penales que se estén substanciando a la entrada en vigor del presente Decreto se seguirán conforme a las disposiciones vigentes al momento del hecho delictuoso.
+P.O. 23 DE MAYO DE 2014
 
-**Artículo Tercero.**
-
-A las personas que hayan cometido los delitos contemplados en el presente Decreto con anterioridad a su entrada en vigor, incluidas las procesadas o sentenciadas, les serán aplicables las disposiciones vigentes en el momento en que se haya cometido.
-
-P.O. 12 DE NOVIEMBRE DE 2013.
-
-**Artículo Único.**
-
-El presente Decreto entrará en vigencia al cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
-
-P.O. 3 DE DICIEMBRE DE 2013.
-
-**Transitorio Único.**
-
-El presente Decreto entrará en vigor al cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
-
-P.O. 23 DE MAYO DE 2014.
-
-**Artículo Único.**
-
-El presente Decreto entrará en vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Único. El presente Decreto entrará en vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
 P.O. 17 DE OCTUBRE DE 2014
 
-**Artículo Único.**
+Artículo Único. El presente Decreto entrará en vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
-El presente Decreto entrará en vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
-
-P.O. 28 DE NOVIEMBRE DE 2014.
+P.O. 28 DE NOVIEMBRE DE 2014
 
 Inicio de vigencia
 
-**Artículo Único.**
+Artículo Único. El presente Artículo entrará en vigencia el día 1 de junio de 2016.
 
-El presente Artículo entrará en vigencia el día 1 de junio de 2016.
+P.O. 16 DE DICIEMBRE DE 2014
 
-P.O. 16 DE DICIEMBRE DE 2014.
+Artículo Primero. El presente Decreto entrará en vigencia al siguiente día de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-**Artículo Primero.**
+Artículo Segundo. Toda referencia al tipo penal de violencia intrafamiliar deberá ser entendida al tipo penal de violencia familiar en los términos del presente decreto.
 
-El presente Decreto entrará en vigencia al siguiente día de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-**Artículo Segundo.**
-
-Toda referencia al tipo penal de violencia intrafamiliar deberá ser entendida al tipo penal de violencia familiar en los términos del presente decreto.
-
-**Artículo Tercero.**
-
-A las personas que hayan sustraído, retenido u ocultado a un menor o incapaz, con anterioridad a la entrada en vigor del presente Decreto, incluidas las procesadas o sentenciadas, les serán aplicables las disposiciones vigentes en el momento en que se haya cometido.
+Artículo Tercero. A las personas que hayan sustraído, retenido u ocultado a un menor o incapaz, con anterioridad a la entrada en vigor del presente Decreto, incluidas las procesadas o sentenciadas, les serán aplicables las disposiciones vigentes en el momento en que se haya cometido.
 
 P.O. 7 DE JULIO DE 2015.
 
-**Artículo Único.**
-
-El presente decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Único. El presente decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 11 DE SEPTIEMBRE DE 2015.
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigor el día siguiente a su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Único. El presente Decreto entrará en vigor el día siguiente a su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
 P.O. 18 DE MARZO DE 2016.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 77, DE LA SEXAGÉSIMA TERCERA LEGISLATURA CONSTITUCIONAL DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL, SE EMITE LA LEY DE MOVILIDAD DEL ESTADO DE GUANAJUATO Y SUS MUNICIPIOS; SE ADICIONA UN CAPÍTULO IV, AL TÍTULO CUARTO, SECCIÓN TERCERA, DEL LIBRO SEGUNDO DENOMINADO “DELITOS EN MATERIA DE TRANSPORTE PÚBLICO”, QUE SE INTEGRA POR EL ARTÍCULO 235 BIS, DEL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO; SE REFORMA Y ADICIONA A (SIC) LEY DEL SISTEMA DE SEGURIDAD PÚBLICA DEL ESTADO DE GUANAJUATO”.]*
+[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 77, DE LA SEXAGÉSIMA TERCERA LEGISLATURA CONSTITUCIONAL DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL, SE EMITE LA LEY DE MOVILIDAD DEL ESTADO DE GUANAJUATO Y SUS MUNICIPIOS; SE ADICIONA UN CAPÍTULO IV, AL TÍTULO CUARTO, SECCIÓN TERCERA, DEL LIBRO SEGUNDO DENOMINADO “DELITOS EN MATERIA DE TRANSPORTE PÚBLICO”, QUE SE INTEGRA POR EL ARTÍCULO 235 BIS, DEL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO; SE REFORMA Y ADICIONA A (SIC) LEY DEL SISTEMA DE SEGURIDAD PÚBLICA DEL ESTADO DE GUANAJUATO”.]
 
-**Artículo Único.**
-
-El presente Artículo del Decreto entrará en vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Único. El presente Artículo del Decreto entrará en vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 20 DE MAYO DE 2016.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 92, DE LA SEXAGÉSIMA TERCERA LEGISLATURA CONSTITUCIONAL DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL, SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO Y DE LA LEY DEL PROCESO PENAL PARA EL ESTADO DE GUANAJUATO".]*
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Único. El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 27 DE MAYO DE 2016.
 
 *[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 94, EXPEDIDO POR LA SEXAGÉSIMA TERCERA LEGISLATURA CONSTITUCIONAL DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO".]*
 
-**Artículo Primero.**
+Artículo Primero. El presente decreto entrará en vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente decreto entrará en vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-**Artículo Segundo.**
-
-En un término de cinco años, contados a partir del inicio de vigencia del presente Decreto, el Congreso del Estado deberá determinar, mediante un procedimiento de evaluación, si el presente decreto ha logrado los objetivos esperados, si ha sido suficientemente efectiva y eficiente en su implementación y si ha tenido los impactos esperados; a efecto de implementar las reformas que resulten necesarias para la mejor implementación de las disposiciones normativas contenidas en este ordenamiento normativo, lo anterior independientemente de las iniciativas de reforma, adición o derogación que se presenten.
+Artículo Segundo. En un término de cinco años, contados a partir del inicio de vigencia del presente Decreto, el Congreso del Estado deberá determinar, mediante un procedimiento de evaluación, si el presente decreto ha logrado los objetivos esperados, si ha sido suficientemente efectiva y eficiente en su implementación y si ha tenido los impactos esperados; a efecto de implementar las reformas que resulten necesarias para la mejor implementación de las disposiciones normativas contenidas en este ordenamiento normativo, lo anterior independientemente de las iniciativas de reforma, adición o derogación que se presenten.
 
 P.O. 1 DE JULIO DE 2016.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 104, EXPEDIDO POR LA SEXAGÉSIMA TERCERA LEGISLATURA CONSTITUCIONAL DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE REFORMAN DIVERSOS ORDENAMIENTOS, PARA ARMONIZAR LAS REFERENCIAS QUE SE CONTIENEN EN LOS MISMOS AL SALARIO MÍNIMO, Y QUEDAR COMO UNIDAD DE MEDIDA Y ACTUALIZACIÓN".]*
 
-**Artículo Único.**
-
-El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Único. El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 25 DE OCTUBRE DE 2016.
 
 *[N. DE E. TRANSITORIOS "DECRETO NÚMERO 111, EXPEDIDO POR LA SEXAGÉSIMA TERCERA LEGISLATURA CONSTITUCIONAL DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE DEROGA EL ÚLTIMO PÁRRAFO DEL ARTÍCULO 221 Y SE ADICIONA EL ARTÍCULO 221-A, RECORRIÉNDOSE EN SU ORDEN LOS ACTUALES ARTÍCULOS 221-A Y 221-B, PARA QUEDAR COMO 221-B Y 221-C DEL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO".]*
 
-**Artículo Primero.**
+Artículo Primero. El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Segundo. El Poder Ejecutivo, por conducto de la Secretaría de Finanzas, Inversión y Administración, y el Poder Judicial deberán realizar las previsiones presupuestales necesarias a efecto de dar cumplimiento a lo establecido en el presente Decreto.
 
-**Artículo Segundo.**
-
-El Poder Ejecutivo, por conducto de la Secretaría de Finanzas, Inversión y Administración, y el Poder Judicial deberán realizar las previsiones presupuestales necesarias a efecto de dar cumplimiento a lo establecido en el presente Decreto.
-
-**Artículo Tercero.**
-
-En un término de cinco años, contados a partir del inicio de vigencia del presente Decreto, el Congreso del Estado deberá determinar, mediante un procedimiento de evaluación, si el presente decreto ha logrado los objetivos esperados, si ha sido suficientemente efectiva y eficiente en su implementación y si ha tenido los impactos esperados; a efecto de implementar las reformas que resulten necesarias para la mejor implementación de las disposiciones normativas contenidas en este ordenamiento normativo, lo anterior independientemente de las iniciativas de reforma, adición o derogación que se presenten.
+Artículo Tercero. En un término de cinco años, contados a partir del inicio de vigencia del presente Decreto, el Congreso del Estado deberá determinar, mediante un procedimiento de evaluación, si el presente decreto ha logrado los objetivos esperados, si ha sido suficientemente efectiva y eficiente en su implementación y si ha tenido los impactos esperados; a efecto de implementar las reformas que resulten necesarias para la mejor implementación de las disposiciones normativas contenidas en este ordenamiento normativo, lo anterior independientemente de las iniciativas de reforma, adición o derogación que se presenten.
 
 P.O. 14 DE JULIO DE 2017.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 208, DE LA SEXAGÉSIMA TERCERA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL, SE ADICIONAN UN SEGUNDO PÁRRAFO AL ARTÍCULO 250, RECORRIÉNDOSE EL ACTUAL PÁRRAFO SEGUNDO PARA QUEDAR COMO PÁRRAFO TERCERO, Y EL CAPÍTULO II DEL TÍTULO TERCERO DENOMINADO "INTIMIDACIÓN", CONFORMADO POR EL ARTÍCULO 264 BIS, RECORRIÉNDOSE EN SU ORDEN LOS DEMÁS CAPÍTULOS QUE CONFORMAN EL TÍTULO TERCERO, DEL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO”.]*
+[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 208, DE LA SEXAGÉSIMA TERCERA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL, SE ADICIONAN UN SEGUNDO PÁRRAFO AL ARTÍCULO 250, RECORRIÉNDOSE EL ACTUAL PÁRRAFO SEGUNDO PARA QUEDAR COMO PÁRRAFO TERCERO, Y EL CAPÍTULO II DEL TÍTULO TERCERO DENOMINADO "INTIMIDACIÓN", CONFORMADO POR EL ARTÍCULO 264 BIS, RECORRIÉNDOSE EN SU ORDEN LOS DEMÁS CAPÍTULOS QUE CONFORMAN EL TÍTULO TERCERO, DEL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO”.]
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Único. El presente Decreto entrará en vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 14 DE JULIO DE 2017.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 209, DE LA SEXAGÉSIMA TERCERA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL, ADICIONA UNA FRACCIÓN XI AL ARTÍCULO 33, DEL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO”.]*
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Único. El presente Decreto entrará en vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 19 DE OCTUBRE DE 2017.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NUMERO 211, EXPEDIDO POR LA SEXAGÉSIMA TERCERA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE REFORMA LA DENOMINACIÓN DEL CAPÍTULO III DEL TÍTULO SEGUNDO DEL LIBRO SEGUNDO; Y SE ADICIONA UN ARTÍCULO 176-A DEL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO”.]*
 
-**Artículo Único.**
-
-EI presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Único. EI presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 26 DE OCTUBRE DE 2017.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 216, EXPEDIDO POR LA SEXAGÉSIMA TERCERA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE REFORMA EL ARTÍCULO 153 EN SU ÚLTIMO PÁRRAFO; Y SE ADICIONAN UNA FRACCIÓN VI AL ARTÍCULO 153, RECORRIÉNDOSE EN SU ORDEN LA ACTUAL FRACCIÓN VI PARA QUEDAR COMO VII; Y UN TÍTULO SÉPTIMO DENOMINADO “DEL DELITO CONTRA LA LIBRE EXPRESIÓN”, INTEGRADO POR EL CAPÍTULO ÚNICO DENOMINADO “DELITO CONTRA LA LIBRE EXPRESIÓN”, DENTRO DE LA SECCIÓN TERCERA DEL LIBRO SEGUNDO, QUE CONTENDRÁ UN ARTÍCULO 240-D, DEL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO”.]*
+[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 216, EXPEDIDO POR LA SEXAGÉSIMA TERCERA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE REFORMA EL ARTÍCULO 153 EN SU ÚLTIMO PÁRRAFO; Y SE ADICIONAN UNA FRACCIÓN VI AL ARTÍCULO 153, RECORRIÉNDOSE EN SU ORDEN LA ACTUAL FRACCIÓN VI PARA QUEDAR COMO VII; Y UN TÍTULO SÉPTIMO DENOMINADO “DEL DELITO CONTRA LA LIBRE EXPRESIÓN”, INTEGRADO POR EL CAPÍTULO ÚNICO DENOMINADO “DELITO CONTRA LA LIBRE EXPRESIÓN”, DENTRO DE LA SECCIÓN TERCERA DEL LIBRO SEGUNDO, QUE CONTENDRÁ UN ARTÍCULO 240-D, DEL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO”.]
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Único. El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 20 DE DICIEMBRE DE 2017.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 274, EXPEDIDO POR LA SEXAGÉSIMA TERCERA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE ADICIONAN Y SE MODIFICAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO”.]*
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Único. El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 20 DE ABRIL DE 2018.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 299, QUE EXPIDE LA SEXAGÉSIMA TERCERA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE DEROGAN DIVERSOS ARTÍCULOS DEL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO Y SE REFORMAN Y ADICIONAN DIVERSOS ARTÍCULOS DEL CÓDIGO CIVIL PARA EL ESTADO DE GUANAJUATO".]*
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial de Gobierno del Estado de Guanajuato.
+Artículo Único. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial de Gobierno del Estado de Guanajuato.
 
 P.O. 26 DE ABRIL DE 2018.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 303, QUE EXPIDE LA SEXAGÉSIMA TERCERA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE ADICIONAN LOS ARTÍCULOS 141-A DENTRO DEL CAPÍTULO I, DEL TÍTULO PRIMERO, DE LA SECCIÓN PRIMERA DEL LIBRO SEGUNDO Y 150-A AL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO".]*
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Único. El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 29 DE MAYO DE 2018.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 308, QUE EXPIDE LA SEXAGÉSIMA TERCERA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO MEDIANTE EL CUAL SE DEROGA EL ARTÍCULO 219 DEL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO".]*
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Único. El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 30 DE MAYO DE 2018.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 309 EXPEDIDO POR LA SEXAGÉSIMA TERCERA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE REFORMAN LA DENOMINACIÓN DEL CAPÍTULO XIV DEL TÍTULO SEGUNDO, DEL LIBRO SEGUNDO Y EL ARTÍCULO 262; Y SE ADICIONAN LOS ARTÍCULOS 262-BIS Y 262-TER DEL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO”.]*
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Único. El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 5 DE JULIO DE 2018.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 318, QUE EXPIDE LA SEXAGÉSIMA TERCERA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE ADICIONA EL ARTÍCULO 155-A, AL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO”.]*
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico oficial de (sic) Gobierno del Estado.
+Artículo Único. El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico oficial de (sic) Gobierno del Estado.
 
 P.O. 5 DE JULIO DE 2018.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 319, QUE EXPIDE LA SEXAGÉSIMA TERCERA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE REFORMA EL ARTÍCULO 205 DEL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO; SE REFORMA EL ARTÍCULO 1895 Y SE DEROGAN LOS ARTÍCULOS 1896 Y 1897 DEL CÓDIGO CIVIL PARA EL ESTADO DE GUANAJUATO”.]*
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico oficial de (sic) Gobierno del Estado.
+Artículo Único. El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico oficial de (sic) Gobierno del Estado.
 
 P.O. 24 DE SEPTIEMBRE DE 2018.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 336, EXPEDIDO POR LA SEXAGÉSIMA TERCERA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE ADICIONA UN SEGUNDO PÁRRAFO A LA FRACCIÓN V; Y SE DEROGA LA FRACCIÓN XI, AMBAS FRACCIONES DEL ARTÍCULO 33 DEL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO”.]*
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Único. El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
 P.O. 24 DE SEPTIEMBRE DE 2018.
 
-*[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 337, EXPEDIDO POR LA SEXAGÉSIMA TERCERA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE REFORMAN LA DENOMINACIÓN DEL TÍTULO SEGUNDO DE LA SECCIÓN CUARTA DEL LIBRO SEGUNDO; PARA QUEDAR COMO "DE LOS DELITOS POR HECHOS DE CORRUPCIÓN", EN CONSECUENCIA, EL ACTUAL TÍTULO SEGUNDO DENOMINADO "DE LOS DELITOS CONTRA LA ADMINISTRACIÓN PÚBLICA", PASA COMO TÍTULO TERCERO, RECORRIÉNDOSE EN SU ORDEN LOS SUBSECUENTES TÍTULOS; ASÍ COMO LOS ARTÍCULOS 247, PRIMER PÁRRAFO; 248; 249; 250, PRIMER PÁRRAFO; Y 258 Y 261, QUE ADEMÁS SE REUBICAN COMO 252 Y 253, RESPECTIVAMENTE, CON LA CONSECUENTE REUBICACIÓN DE LOS CAPÍTULOS QUE LOS CONTIENE. SE ADICIONAN LOS ARTÍCULOS 253-A; 253-B; 253-C; 253-D; Y 253-E, CON LA INTEGRACIÓN DE SUS RESPECTIVOS CAPÍTULOS, AL NUEVO TÍTULO SEGUNDO. SE REUBICAN EN SU ORDEN, CON IGUAL CONTENIDO NORMATIVO, LOS ARTÍCULOS 252; 253; 254; 255; 256; 257; 259 Y 260, PARA QUEDAR COMO 254; 255; 256; 257; 258; 259; 260 Y 261, RESPECTIVAMENTE, CON LA CONSECUENTE REUBICACIÓN DE TODOS LOS CAPÍTULOS QUE INTEGRARÁN EL TÍTULO TERCERO, DEL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO".]*
+[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 337, EXPEDIDO POR LA SEXAGÉSIMA TERCERA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE REFORMAN LA DENOMINACIÓN DEL TÍTULO SEGUNDO DE LA SECCIÓN CUARTA DEL LIBRO SEGUNDO; PARA QUEDAR COMO "DE LOS DELITOS POR HECHOS DE CORRUPCIÓN", EN CONSECUENCIA, EL ACTUAL TÍTULO SEGUNDO DENOMINADO "DE LOS DELITOS CONTRA LA ADMINISTRACIÓN PÚBLICA", PASA COMO TÍTULO TERCERO, RECORRIÉNDOSE EN SU ORDEN LOS SUBSECUENTES TÍTULOS; ASÍ COMO LOS ARTÍCULOS 247, PRIMER PÁRRAFO; 248; 249; 250, PRIMER PÁRRAFO; Y 258 Y 261, QUE ADEMÁS SE REUBICAN COMO 252 Y 253, RESPECTIVAMENTE, CON LA CONSECUENTE REUBICACIÓN DE LOS CAPÍTULOS QUE LOS CONTIENE. SE ADICIONAN LOS ARTÍCULOS 253-A; 253-B; 253-C; 253-D; Y 253-E, CON LA INTEGRACIÓN DE SUS RESPECTIVOS CAPÍTULOS, AL NUEVO TÍTULO SEGUNDO. SE REUBICAN EN SU ORDEN, CON IGUAL CONTENIDO NORMATIVO, LOS ARTÍCULOS 252; 253; 254; 255; 256; 257; 259 Y 260, PARA QUEDAR COMO 254; 255; 256; 257; 258; 259; 260 Y 261, RESPECTIVAMENTE, CON LA CONSECUENTE REUBICACIÓN DE TODOS LOS CAPÍTULOS QUE INTEGRARÁN EL TÍTULO TERCERO, DEL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO".]
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Único. El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
 P.O. 19 DE JUNIO DE 2019.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO LEGISLATIVO NÚMERO 72, EMITIDO POR LA SEXAGÉSIMA CUARTA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE ADICIONAN LOS ARTÍCULOS 179-D, CON SU RESPECTIVO CAPÍTULO VI DENOMINADO ACECHO, DENTRO DEL TÍTULO SEGUNDO; 187-E Y 187-F, CON SUS RESPECTIVOS CAPÍTULOS VI Y VII DENOMINADOS AFECTACIÓN A LA INTIMIDAD Y CAPTACIÓN DE MENORES, RESPECTIVAMENTE, DENTRO DEL TÍTULO TERCERO; TODOS DE LA SECCIÓN PRIMERA DEL LIBRO SEGUNDO, DEL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO”.]*
+[N. DE E. TRANSITORIO DEL “DECRETO LEGISLATIVO NÚMERO 72, EMITIDO POR LA SEXAGÉSIMA CUARTA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE ADICIONAN LOS ARTÍCULOS 179-D, CON SU RESPECTIVO CAPÍTULO VI DENOMINADO ACECHO, DENTRO DEL TÍTULO SEGUNDO; 187-E Y 187-F, CON SUS RESPECTIVOS CAPÍTULOS VI Y VII DENOMINADOS AFECTACIÓN A LA INTIMIDAD Y CAPTACIÓN DE MENORES, RESPECTIVAMENTE, DENTRO DEL TÍTULO TERCERO; TODOS DE LA SECCIÓN PRIMERA DEL LIBRO SEGUNDO, DEL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO”.]
 
-**Artículo Único.**
-
-El presente decreto entrará en vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Único. El presente decreto entrará en vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
 P.O. 19 DE JUNIO DE 2019.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO LEGISLATIVO NÚMERO 73, EMITIDO POR LA SEXAGÉSIMA CUARTA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE REFORMA EL ÚLTIMO PÁRRAFO DEL ARTÍCULO 210; Y SE ADICIONA EL ARTÍCULO 210-A DEL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO".]*
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigor a los ciento ochenta días posteriores al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Único. El presente Decreto entrará en vigor a los ciento ochenta días posteriores al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
 P.O. 19 DE JUNIO DE 2019.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO LEGISLATIVO NÚMERO 74, EMITIDO POR LA SEXAGÉSIMA CUARTA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE REFORMA EL ARTÍCULO 187 -D DEL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO".]*
 
-**Artículo Único.**
-
-El presente decreto entrará en vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Único. El presente decreto entrará en vigencia el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
 P.O. 1 DE AGOSTO DE 2019.
 
 *[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 87, EXPEDIDO POR LA SEXAGÉSIMA CUARTA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO".]*
 
-**Artículo Primero.**
+Artículo Primero. El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
-El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
-
-**Artículo Segundo.**
-
-Los procedimientos penales que se estén substanciando a la entrada en vigor del presente Decreto se seguirán conforme a las disposiciones vigentes al momento de la comisión de los hechos.
+Artículo Segundo. Los procedimientos penales que se estén substanciando a la entrada en vigor del presente Decreto se seguirán conforme a las disposiciones vigentes al momento de la comisión de los hechos.
 
 P.O. 2 DE AGOSTO DE 2019.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 93, QUE EMITE LA SEXAGÉSIMA CUARTA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO".]*
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Único. El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
 P.O. 2 DE AGOSTO DE 2019.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 94, QUE EMITE LA SEXAGÉSIMA CUARTA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE ADICIONAN DOS ÚLTIMOS PÁRRAFOS AL ARTÍCULO 194 DEL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO”.]*
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Único. El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
 P.O. 30 DE DICIEMBRE DE 2019.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 144, EXPEDIDO POR LA SEXAGÉSIMA CUARTA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE ADICIONA UN SEGUNDO PÁRRAFO AL ARTÍCULO 176 Y SE RECORRE EL ACTUAL PÁRRAFO SEGUNDO COMO PÁRRAFO TERCERO, DEL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO”.]*
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Único. El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
 P.O. 13 DE JULIO DE 2020.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO LEGISLATIVO NÚMERO 199 DE LA SEXAGÉSIMA CUARTA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE REFORMAN LAS FRACCIONES II, VI Y VII DEL ARTÍCULO 153-A DEL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO”.]*
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial de (sic) Gobierno del Estado de Guanajuato.
+Artículo Único. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial de (sic) Gobierno del Estado de Guanajuato.
 
 P.O. 13 DE JULIO DE 2020.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO LEGISLATIVO NÚMERO 200, MEDIANTE EL CUAL SE DEROGA EL ARTÍCULO 183 DEL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO”.]*
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial de (sic) Gobierno del Estado de Guanajuato.
+Artículo Único. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial de (sic) Gobierno del Estado de Guanajuato.
 
 P.O. 21 DE OCTUBRE DE 2020.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 221, EXPEDIDO POR LA SEXAGÉSIMA CUARTA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE ADICIONA LA FRACCIÓN XII AL ARTÍCULO 194 DEL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO”.]*
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Único. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
 P.O. 3 DE NOVIEMBRE DE 2020.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO LEGISLATIVOS (SIC) NÚMERO 226 DE LA SEXAGÉSIMA CUARTA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE REFORMAN LOS ARTÍCULOS 129 Y 184 ÚLTIMO PÁRRAFO; Y SE ADICIONA EL ARTÍCULO 123 CON UN SEGUNDO PÁRRAFO DEL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO”.]*
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Único. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
 P.O. 5 DE NOVIEMBRE DE 2020.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO LEGISLATIVO NÚMERO 231 POR EL QUE SE REFORMA EL ARTÍCULO 187, EN SU ÚLTIMO PÁRRAFO, DEL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO”.]*
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Único. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
 P.O. 5 DE NOVIEMBRE DE 2020.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO LEGISLATIVO NÚMERO 232 POR EL QUE SE REFORMAN EL ARTICULO 214-A, FRACCIÓN III; Y LA DENOMINACIÓN DEL TÍTULO CUARTO, DE LA SECCIÓN TERCERA DEL LIBRO SEGUNDO; Y SE ADICIONA UN CAPÍTULO V, DENOMINADO DELITOS INFORMÁTICOS, AL TÍTULO CUARTO, DE LA SECCIÓN TERCERA DEL LIBRO SEGUNDO, INTEGRADO POR LOS ARTÍCULOS 235 TER Y 235 TER-A, AL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO”.]*
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Único. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
 P.O. 22 DE DICIEMBRE DE 2020.
 
 *[N. DE E. TRANSITORIOS DEL "DECRETO LEGISLATIVO NÚMERO 248 POR EL QUE SE REFORMAN LOS ARTÍCULOS 297 Y 298; Y SE ADICIONAN LOS PÁRRAFOS SEGUNDO Y TERCERO AL ARTÍCULO 297, Y LOS ARTÍCULOS 298-A Y 298-B, AL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO”.]*
 
-**Artículo Primero.**
+Artículo Primero. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-**Artículo Segundo.**
-
-Los procedimientos penales que se estén substanciando a la entrada en vigor del presente Decreto se seguirán conforme a las disposiciones vigentes al momento en que se cometió el hecho delictuoso.
+Artículo Segundo. Los procedimientos penales que se estén substanciando a la entrada en vigor del presente Decreto se seguirán conforme a las disposiciones vigentes al momento en que se cometió el hecho delictuoso.
 
 P.O. 22 DE DICIEMBRE DE 2020.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO LEGISLATIVO NÚMERO 249 POR EL QUE SE ADICIONA UN ARTÍCULO 150-B AL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO”.]*
 
-**Artículo Primero.**
+Artículo Primero. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-**Artículo Segundo.**
-
-Los procedimientos penales que se estén substanciando a la entrada en vigor del presente Decreto se seguirán conforme a las disposiciones vigentes al momento en que se cometió el hecho delictuoso.
+Artículo Segundo. Los procedimientos penales que se estén substanciando a la entrada en vigor del presente Decreto se seguirán conforme a las disposiciones vigentes al momento en que se cometió el hecho delictuoso.
 
 P.O. 22 DE DICIEMBRE DE 2020.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO LEGISLATIVO NÚMERO 250 POR EL QUE SE REFORMAN LOS ARTÍCULOS 11, FRACCIÓN XII Y 213; Y SE ADICIONA EL ARTÍCULO 213 BIS DENTRO DEL CAPÍTULO VII DEL TÍTULO QUINTO DE LA SECCIÓN PRIMERA DEL LIBRO SEGUNDO DEL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO”.]*
 
-**Artículo Primero.**
+Artículo Primero. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
-
-**Artículo Segundo.**
-
-Los procedimientos penales que se estén substanciando a la entrada en vigor del presente Decreto se seguirán conforme a las disposiciones vigentes al momento en que se cometió el hecho delictuoso.
+Artículo Segundo. Los procedimientos penales que se estén substanciando a la entrada en vigor del presente Decreto se seguirán conforme a las disposiciones vigentes al momento en que se cometió el hecho delictuoso.
 
 P.O. 27 DE MAYO DE 2022.
 
@@ -4574,95 +4600,67 @@ P.O. 27 DE MAYO DE 2022.
 
 Inicio de vigencia
 
-**Artículo Primero.**
-
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Primero. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
 Ultractividad en procedimientos previos
 
-**Artículo Segundo.**
-
-Los procedimientos penales que se estén substanciando a la entrada en vigor del presente Decreto se seguirán conforme a las disposiciones vigentes al momento de su inicio.
+Artículo Segundo. Los procedimientos penales que se estén substanciando a la entrada en vigor del presente Decreto se seguirán conforme a las disposiciones vigentes al momento de su inicio.
 
 P.O. 14 DE JUNIO DE 2022.
 
 *[N. DE E. TRANSITORIOS DEL "DECRETO LEGISLATIVO NÚMERO 77, MEDIANTE EL CUAL SE REFORMAN LAS FRACCIONES II Y V; Y SE ADICIONA UN PÁRRAFO CUARTO, TODOS DEL ARTÍCULO 153-A DEL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO".]*
 
-**Artículo Primero.**
+Artículo Primero. El presente Decreto entrará en vigor al día siguiente a su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
-El presente Decreto entrará en vigor al día siguiente a su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
-
-**Artículo Segundo.**
-
-Los procedimientos penales que se estén substanciando a la entrada en vigor del presente Decreto se seguirán conforme a las disposiciones vigentes al momento de su inicio.
+Artículo Segundo. Los procedimientos penales que se estén substanciando a la entrada en vigor del presente Decreto se seguirán conforme a las disposiciones vigentes al momento de su inicio.
 
 P.O. 28 DE OCTUBRE DE 2022.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO LEGISLATIVO NÚMERO 102 MEDIANTE EL CUAL SE REFORMA LA FRACCIÓN VII DEL ARTÍCULO 194 DEL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO”.]*
 
-**Artículo Primero.**
+Artículo Primero. El presente Decreto entrará en vigor al día siguiente a su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
-El presente Decreto entrará en vigor al día siguiente a su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
-
-**Artículo Segundo.**
-
-Los procedimientos penales que se estén substanciando a la entrada en vigor del presente Decreto se seguirán conforme a las disposiciones vigentes al momento de su inicio.
+Artículo Segundo. Los procedimientos penales que se estén substanciando a la entrada en vigor del presente Decreto se seguirán conforme a las disposiciones vigentes al momento de su inicio.
 
 P.O. 14 DE ABRIL DE 2023.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO LEGISLATIVO NÚMERO 189, POR EL QUE SE REFORMA EL PÁRRAFO SEGUNDO; Y SE DEROGA EL PÁRRAFO TERCERO, AMBOS DEL ARTÍCULO 6o. DEL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO”.]*
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigor al día siguiente a su publicación en el Periódico Oficial de Gobierno del Estado de Guanajuato.
+Artículo Único. El presente Decreto entrará en vigor al día siguiente a su publicación en el Periódico Oficial de Gobierno del Estado de Guanajuato.
 
 P.O. 20 DE ABRIL DE 2023.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO LEGISLATIVO NÚMERO 193 MEDIANTE EL QUE SE REFORMA LA FRACCIÓN VI DEL ARTÍCULO 99 B Y LOS PÁRRAFOS PRIMERO Y SEGUNDO DEL ARTÍCULO 262; Y SE DEROGA EL TERCER PÁRRAFO DEL ARTÍCULO 262 DEL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO”.]*
 
-**Artículo Primero.**
+Artículo Primero. El presente Decreto entrará en vigor al día siguiente a su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
-El presente Decreto entrará en vigor al día siguiente a su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
-
-**Artículo Segundo.**
-
-Los procedimientos penales que se estén substanciando a la entrada en vigor del presente Decreto se seguirán conforme a las disposiciones vigentes al momento de su inicio.
+Artículo Segundo. Los procedimientos penales que se estén substanciando a la entrada en vigor del presente Decreto se seguirán conforme a las disposiciones vigentes al momento de su inicio.
 
 P.O. 15 DE NOVIEMBRE DE 2023.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO LEGISLATIVO NÚMERO 228. MEDIANTE EL QUE SE REFORMAN EL ACTUAL PÁRRAFO PRIMERO, PASANDO ADEMÁS A SER PRIMERO Y SEGUNDO PÁRRAFOS, RECORRIÉNDOSE EN SU ORDEN LOS ACTUALES PÁRRAFOS SEGUNDO, TERCERO, Y CUARTO; PARA QUEDAR COMO TERCERO, CUARTO Y QUINTO; LA FRACCIÓN VI; Y EL ACTUAL PÁRRAFO CUARTO QUE PASA COMO QUINTO PÁRRAFO; Y SE ADICIONAN LAS FRACCIONES VII Y VIII, RECORRIÉNDOSE LA ACTUAL FRACCIÓN VII PARA QUEDAR COMO FRACCIÓN IX; Y UN SEXTO PÁRRAFO, TODOS DEL ARTÍCULO 153-A DEL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO”.]*
+[N. DE E. TRANSITORIOS DEL “DECRETO LEGISLATIVO NÚMERO 228. MEDIANTE EL QUE SE REFORMAN EL ACTUAL PÁRRAFO PRIMERO, PASANDO ADEMÁS A SER PRIMERO Y SEGUNDO PÁRRAFOS, RECORRIÉNDOSE EN SU ORDEN LOS ACTUALES PÁRRAFOS SEGUNDO, TERCERO, Y CUARTO; PARA QUEDAR COMO TERCERO, CUARTO Y QUINTO; LA FRACCIÓN VI; Y EL ACTUAL PÁRRAFO CUARTO QUE PASA COMO QUINTO PÁRRAFO; Y SE ADICIONAN LAS FRACCIONES VII Y VIII, RECORRIÉNDOSE LA ACTUAL FRACCIÓN VII PARA QUEDAR COMO FRACCIÓN IX; Y UN SEXTO PÁRRAFO, TODOS DEL ARTÍCULO 153-A DEL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO”.]
 
-**Artículo Primero.**
+Artículo Primero. El presente Decreto entrará en vigor al día siguiente a su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
-El presente Decreto entrará en vigor al día siguiente a su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
-
-**Artículo Segundo.**
-
-Los procedimientos penales que se estén substanciando a la entrada en vigor del presente Decreto se seguirán conforme a las disposiciones vigentes al momento de su inicio.
+Artículo Segundo. Los procedimientos penales que se estén substanciando a la entrada en vigor del presente Decreto se seguirán conforme a las disposiciones vigentes al momento de su inicio.
 
 P.O. 18 DE DICIEMBRE DE 2023.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO LEGISLATIVO NÚMERO 241, MEDIANTE EL CUAL SE ADICIONA LA FRACCIÓN VIII AL ARTÍCULO 153 DEL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO".]*
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Único. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
 P.O. 7 DE JUNIO DE 2024.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO LEGISLATIVO 311 MEDIANTE EL CUAL SE REFORMAN LOS ARTÍCULOS 11, FRACCIÓN II; 143; 148; 151; 153-A, TERCER PÁRRAFO; 156, TERCER PÁRRAFO; 187; 187-A, PRIMER PÁRRAFO; 187-B, PRIMER PÁRRAFO; 187-C, PRIMER Y SEGUNDO PÁRRAFOS; 187-D; 187-E, PRIMER PÁRRAFO; 187-F, PRIMER PÁRRAFO; 213-C; 233, SEGUNDO PÁRRAFO; 275, SEGUNDO PÁRRAFO; Y 299; SE DEROGAN LOS ARTÍCULOS 144; 145; 146; 147; 150 A; Y 150 B, TODOS DEL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO”.]*
+[N. DE E. TRANSITORIOS DEL “DECRETO LEGISLATIVO 311 MEDIANTE EL CUAL SE REFORMAN LOS ARTÍCULOS 11, FRACCIÓN II; 143; 148; 151; 153-A, TERCER PÁRRAFO; 156, TERCER PÁRRAFO; 187; 187-A, PRIMER PÁRRAFO; 187-B, PRIMER PÁRRAFO; 187-C, PRIMER Y SEGUNDO PÁRRAFOS; 187-D; 187-E, PRIMER PÁRRAFO; 187-F, PRIMER PÁRRAFO; 213-C; 233, SEGUNDO PÁRRAFO; 275, SEGUNDO PÁRRAFO; Y 299; SE DEROGAN LOS ARTÍCULOS 144; 145; 146; 147; 150 A; Y 150 B, TODOS DEL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO”.]
 
 Inicio de vigencia
 
-**Artículo Primero.**
-
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Primero. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
 Ultractividad en procedimientos previos
 
-**Artículo Segundo.**
-
-Los procedimientos penales que se estén substanciando a la entrada en vigor del presente Decreto se seguirán conforme a los disposiciones vigentes al momento de su inicio.
+Artículo Segundo. Los procedimientos penales que se estén substanciando a la entrada en vigor del presente Decreto se seguirán conforme a los disposiciones vigentes al momento de su inicio.
 
 P.O. 7 DE JUNIO DE 2024.
 
@@ -4670,15 +4668,11 @@ P.O. 7 DE JUNIO DE 2024.
 
 Inicio de vigencia
 
-**Artículo Primero.**
-
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Primero. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
 Ultractividad en procedimientos previos
 
-**Artículo Segundo.**
-
-Los procedimientos penales que se estén substanciando a la entrada en vigor del presente Decreto se seguirán conforme a las disposiciones vigentes al momento de su inicio.
+Artículo Segundo. Los procedimientos penales que se estén substanciando a la entrada en vigor del presente Decreto se seguirán conforme a las disposiciones vigentes al momento de su inicio.
 
 P.O. 26 DE JUNIO DE 2025.
 
@@ -4686,31 +4680,23 @@ P.O. 26 DE JUNIO DE 2025.
 
 Inicio de la vigencia
 
-**Artículo Primero.**
-
-El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Primero. El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
 Ultractividad en procedimientos previos
 
-**Artículo Segundo.**
-
-Los procedimientos penales que se estén substanciando a la entrada en vigor del presente Decreto se seguirán conforme a las disposiciones vigentes al momento de su inicio.
+Artículo Segundo. Los procedimientos penales que se estén substanciando a la entrada en vigor del presente Decreto se seguirán conforme a las disposiciones vigentes al momento de su inicio.
 
 P.O. 3 DE NOVIEMBRE DE 2025.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO LEGISLATIVO NÚMERO 90 DE LA SEXAGÉSIMA SEXTA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, POR EL QUE SE REFORMA EL INCISO A), DE LA FRACCIÓN II; Y SE ADICIONA UNA FRACCIÓN III, AMBOS DEL ARTÍCULO 221 A, DEL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO”.]*
 
-**Artículo Único.**
-
-El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Único. El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
 P.O. 18 DE DICIEMBRE DE 2025.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO LEGISLATIVO NÚMERO 112 DE LA SEXAGÉSIMA SEXTA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE REFORMA LA NUMERACIÓN DEL CAPÍTULO ÚNICO, DEL TÍTULO QUINTO, DE LA SECCIÓN TERCERA DEL LIBRO SEGUNDO, PARA QUEDAR COMO CAPÍTULO I. SE ADICIONA A ESTE TÍTULO QUINTO UN CAPÍTULO II DENOMINADO DELITOS CONTRA LA EXPRESIÓN O IDENTIDAD DE GÉNERO Y LA ORIENTACIÓN SEXUAL, INTEGRADO POR UN ARTÍCULO 239 B DEL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO”.]*
+[N. DE E. TRANSITORIO DEL “DECRETO LEGISLATIVO NÚMERO 112 DE LA SEXAGÉSIMA SEXTA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, MEDIANTE EL CUAL SE REFORMA LA NUMERACIÓN DEL CAPÍTULO ÚNICO, DEL TÍTULO QUINTO, DE LA SECCIÓN TERCERA DEL LIBRO SEGUNDO, PARA QUEDAR COMO CAPÍTULO I. SE ADICIONA A ESTE TÍTULO QUINTO UN CAPÍTULO II DENOMINADO DELITOS CONTRA LA EXPRESIÓN O IDENTIDAD DE GÉNERO Y LA ORIENTACIÓN SEXUAL, INTEGRADO POR UN ARTÍCULO 239 B DEL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO”.]
 
-**Artículo Único.**
-
-El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
+Artículo Único. El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 31 DE DICIEMBRE DE 2025.
 
@@ -4718,60 +4704,34 @@ P.O. 31 DE DICIEMBRE DE 2025.
 
 Vigencia del Decreto
 
-**Artículo Primero.**
-
-El presente Decreto entrará en vigor el 1 de enero de 2026, previa publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo Primero. El presente Decreto entrará en vigor el 1 de enero de 2026, previa publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
 Ultractividad en procedimientos previos
 
-**Artículo Segundo.**
+Artículo Segundo. Los procedimientos penales que se estén substanciando a la entrada en vigor del presente Decreto se seguirán conforme a las disposiciones vigentes al momento de su inicio.
 
-Los procedimientos penales que se estén substanciando a la entrada en vigor del presente Decreto se seguirán conforme a las disposiciones vigentes al momento de su inicio.
-
-P.O. 18 DE MARZO DE 2026.
+P.O. 18 DE MARZO DE 2026
 
 *[N. DE E. TRANSITORIO DEL "DECRETO LEGISLATIVO NÚMERO 175, QUE EMITE LA SEXAGÉSIMA SEXTA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, POR EL QUE SE ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES (SIC) CÓDIGO PENAL DEL ESTADO DE GUANAJUATO".]*
 
-**Artículo Único.**
+Artículo Único. El presente decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
-El presente decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+P.O. 08 DE ABRIL DE 2026
 
-P.O. 8 DE ABRIL DE 2026.
+Artículo Único. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO LEGISLATIVO NÚMERO 177, QUE EMITE LA SEXAGÉSIMA SEXTA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO”.]*
+P.O. 10 DE ABRIL DE 2026
 
-**Artículo Único.**
+Artículo Único. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+P.O. 21 DE ABRIL DE 2026
 
-P.O. 10 DE ABRIL DE 2026.
+Artículo Primero. El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
-*[N. DE E. TRANSITORIO DEL "DECRETO LEGISLATIVO NÚMERO 179, QUE EMITE LA SEXAGÉSIMA SEXTA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, POR EL QUE SE ADICIONA UN PÁRRAFO SEGUNDO AL ARTÍCULO 7o. DEL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO".]*
+Artículo Segundo. La persona titular de la Fiscalía General del Estado solicitará al Poder Ejecutivo la suficiencia presupuestal necesaria para la creación y funcionamiento del Registro Público de Personas Agresoras Sexuales y en un plazo de ciento ochenta días establecerá los lineamientos para crear, organizar, implementar, gestionar, actualizar, monitorear y evaluar el funcionamiento del Registro Público de Personas Agresoras Sexuales.
 
-**Artículo Único.**
+P.O. 14 DE MAYO DE 2026
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
+Artículo primero. El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
-P.O. 21 DE ABRIL DE 2026.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO LEGISLATIVO NÚMERO 182, QUE EMITE LA SEXAGÉSIMA SEXTA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES AL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO; Y, SE ADICIONA UN FRACCIÓN XI AL ARTÍCULO 7 DE LA LEY ORGÁNICA DE LA FISCALÍA GENERAL DEL ESTADO DE GUANAJUATO”.]*
-
-**Artículo Primero.**
-
-El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
-
-**Artículo Segundo.**
-
-La persona titular de la Fiscalía General del Estado solicitará al Poder Ejecutivo la suficiencia presupuestal necesaria para la creación y funcionamiento del Registro Público de Personas Agresoras Sexuales y en un plazo de ciento ochenta días establecerá los lineamientos para crear, organizar, implementar, gestionar, actualizar, monitorear y evaluar el funcionamiento del Registro Público de Personas Agresoras Sexuales.
-
-P.O. 14 DE MAYO DE 2026.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO LEGISLATIVO NÚMERO 188, QUE EMITE LA SEXAGÉSIMA SEXTA LEGISLATURA CONSTITUCIONAL DEL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE GUANAJUATO, POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL DEL ESTADO DE GUANAJUATO”.]*
-
-**Artículo primero.**
-
-El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
-
-**Artículo segundo.**
-
-Los procedimientos penales que se hayan iniciado antes de la entrada en vigor del presente Decreto deberán concluirse aplicando la ley penal vigente al momento de la comisión del delito.
+Artículo segundo. Los procedimientos penales que se hayan iniciado antes de la entrada en vigor del presente Decreto deberán concluirse aplicando la ley penal vigente al momento de la comisión del delito.

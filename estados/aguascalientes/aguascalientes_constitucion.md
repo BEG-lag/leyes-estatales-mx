@@ -5,26 +5,19 @@ slug: aguascalientes_constitucion
 kind: constitucion
 jurisdiction: Aguascalientes
 published: '1917-09-09'
-last_reform: '2026-09-07'
-articles: 133
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=2653&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-10'
+last_reform: '2026-12-03'
+articles: 132
+source: https://congresoags.gob.mx/agenda_legislativa/leyes/descargarDoc/2492
+publisher: H. Congreso del Estado de Aguascalientes
+captured: '2026-12-23'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-23'
 audit_note: 'El congreso aprobó el 03-12-2026 los decretos 714, 715 y 716, que la reforman. No se pudo confirmar si ya se publicó: revisa el periódico oficial.'
-numbering_gaps:
-  missing: 0
-  duplicated: 1
 ---
 
 # Constitución Política del Estado de Aguascalientes
 
-#### Capítulo PRIMERO · Declaraciones.
-
 ###### Artículo 1o.
-
-*REFORMADO, P.O. 13 DE AGOSTO DE 1950*
 
 El Estado de Aguascalientes es parte integrante de los Estados Unidos Mexicanos; en consecuencia, acatará las disposiciones del Pacto Federal, siendo autónomo en su régimen interno.
 
@@ -46,7 +39,7 @@ Las normas relativas a los derechos humanos se interpretarán siempre de conform
 
 Todas las autoridades, en el ámbito de sus competencias, tienen la obligación de promover, respetar, proteger y garantizar los derechos humanos de conformidad con los principios de universalidad, interdependencia, indivisibilidad y progresividad. En consecuencia, el Estado deberá prevenir, investigar, sancionar y reparar las violaciones a los derechos humanos, en los términos que establezca la ley.
 
-*NOTA: EL 10 DE OCTUBRE DE 2022, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VII Y VIII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 72/2021 Y SU ACUMULADA 74/2021, DECLARÓ LA INVALIDEZ DE LA PORCIÓN NORMATIVA DEL PÁRRAFO CUARTO DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 11 DE OCTUBRE DE 2022 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
+(NOTA: EL 10 DE OCTUBRE DE 2022, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VII Y VIII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 72/2021 Y SU ACUMULADA 74/2021, DECLARÓ LA INVALIDEZ DE LA PORCIÓN NORMATIVA DEL PÁRRAFO CUARTO DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 11 DE OCTUBRE DE 2022 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 29 DE MARZO DE 2021*
 
@@ -64,9 +57,11 @@ Toda persona tiene los deberes y las obligaciones correlativas a los derechos qu
 
 Queda prohibida toda discriminación motivada por el origen étnico o nacional, el género, la edad, las discapacidades, la condición social, las condiciones de salud, la religión, las opiniones, las preferencias sexuales, el estado civil, la condición o situación migratoria, los antecedentes penales o cualquier otra que atente contra la dignidad humana y tenga por objeto anular o menoscabar los derechos y libertades de las personas.
 
-###### Artículo 2o A.
-
 *ADICIONADO, P.O. 4 DE OCTUBRE DE 2021*
+
+*NOTA: EL 10 DE OCTUBRE DE 2022, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VII Y VIII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 72/2021 Y SU ACUMULADA 74/2021, DECLARÓ LA INVALIDEZ DE LA PORCIÓN NORMATIVA DEL PÁRRAFO CUARTO DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 11 DE OCTUBRE DE 2022 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
+
+###### Artículo 2o A.
 
 El Estado de Aguascalientes reconoce y comparte la composición pluricultural, pluriétnica y plurilingüe de la Nación Mexicana. En tal tenor, esta Constitución asume a plenitud todos los derechos, prerrogativas y obligaciones de los pueblos y comunidades indígenas, así como las obligaciones de las instituciones públicas establecidas en la Constitución Federal y Tratados Internaciones (sic) celebrados por el Ejecutivo de la Unión con aprobación del Senado.
 
@@ -310,7 +305,9 @@ El Estado reconoce y garantiza el Derecho a la Ciudad Digna, como un derecho col
 
 Las autoridades estatales y municipales, en el ámbito de sus respectivas competencias, promoverán la planeación, el ordenamiento territorial y la gestión urbana con enfoque de derechos humanos, desarrollo sostenible y dignidad, garantizando la participación efectiva de la ciudadanía en la formulación, ejecución, seguimiento y evaluación de las políticas públicas que incidan en el desarrollo de las ciudades y comunidades.
 
-#### Capítulo SEGUNDO · De la forma de Gobierno.
+#### CAPITULO SEGUNDO · De la forma de Gobierno.
+
+*REFORMADO, P.O. 13 DE AGOSTO DE 1950*
 
 ###### Artículo 8o.
 
@@ -326,7 +323,9 @@ El titular del Poder Ejecutivo del Estado y los Municipios observarán y velará
 
 En los Poderes Legislativo, Judicial, así como en los Organismos Constitucionales Autónomos, el Principio de Paridad de Género, deberá ser observado para conformar los cargos donde exista la facultad de elección o designación.
 
-#### Capítulo TERCERO · Del Territorio del Estado.
+#### CAPITULO TERCERO · Del Territorio del Estado.
+
+*REFORMADO, P.O. 13 DE AGOSTO DE 1950*
 
 ###### Artículo 9o.
 
@@ -340,7 +339,9 @@ El territorio del Estado es el que de hecho y por derecho le pertenece, dentro d
 
 La ley que en materia municipal expida el Congreso del Estado determinará los requisitos necesarios para la creación de Municipios.
 
-#### Capítulo CUARTO · De los Habitantes del Estado.
+#### CAPITULO CUARTO · De los Habitantes del Estado.
+
+*REFORMADO, P.O. 13 DE AGOSTO DE 1950*
 
 ###### Artículo 11.
 
@@ -358,11 +359,11 @@ Son derechos de la ciudadanía del Estado:
 
 *REFORMADA, P.O. 8 DE JULIO DE 1973*
 
-I. Votar en las elecciones populares, si son ciudadanos mexicanos en ejercicio de sus derechos y tienen una residencia en el Estado no menor de seis meses;
+I.- Votar en las elecciones populares, si son ciudadanos mexicanos en ejercicio de sus derechos y tienen una residencia en el Estado no menor de seis meses;
 
 *REFORMADA, P.O. 2 DE JULIO DE 2026*
 
-II. Ser votada en condiciones de paridad para todos los cargos de elección popular teniendo las calidades que establezca la ley.
+II.- Ser votada en condiciones de paridad para todos los cargos de elección popular teniendo las calidades que establezca la ley.
 
 Para el ejercicio de este derecho, las personas candidatas deberán cumplir con los requisitos previstos en la Constitución Política de los Estados Unidos Mexicanos, en esta Constitución y en la legislación electoral aplicable.
 
@@ -380,15 +381,15 @@ Los ciudadanos que residan en el extranjero, podrán ejercer su derecho al voto 
 
 *REFORMADA, P.O. 10 DE MARZO DE 2025*
 
-III. Asociarse libremente y de forma pacífica para constituir partidos políticos locales o asociaciones políticas locales;
+III.- Asociarse libremente y de forma pacífica para constituir partidos políticos locales o asociaciones políticas locales;
 
 *REFORMADA, P.O. 10 DE MARZO DE 2025*
 
-IV. Hacer uso de los instrumentos de participación ciudadana, previstos en la ley de la materia; y
+IV.- Hacer uso de los instrumentos de participación ciudadana, previstos en la ley de la materia; y
 
 *ADICIONADA, P.O. 10 DE MARZO DE 2025*
 
-V. Poder ser nombrada para cualquier empleo o comisión de la Administración Pública Estatal y Municipal, teniendo las calidades que establezca la ley.
+V.- Poder ser nombrada para cualquier empleo o comisión de la Administración Pública Estatal y Municipal, teniendo las calidades que establezca la ley.
 
 ###### Artículo 13.
 
@@ -396,13 +397,15 @@ V. Poder ser nombrada para cualquier empleo o comisión de la Administración P�
 
 Son obligaciones de los habitantes del Estado:
 
-I. Si son mexicanos, las que se detallan en el artículo 31 de la Constitución Federal.
+I.- Si son mexicanos, las que se detallan en el artículo 31 de la Constitución Federal.
 
-II. Si son ciudadanos, las contenidas en el artículo 36 de la misma Constitución; y
+II.- Si son ciudadanos, las contenidas en el artículo 36 de la misma Constitución; y
 
-III. Si son extranjeros, contribuir para los gastos públicos de la manera que dispongan las leyes, obedecer y respetar las Instituciones, Leyes y Autoridades del Estado; sujetarse a los fallos y sentencias de los Tribunales, sin poder intentar otros recursos que los que se conceden a los mexicanos.
+III.- Si son extranjeros, contribuir para los gastos públicos de la manera que dispongan las leyes, obedecer y respetar las Instituciones, Leyes y Autoridades del Estado; sujetarse a los fallos y sentencias de los Tribunales, sin poder intentar otros recursos que los que se conceden a los mexicanos.
 
-#### Capítulo QUINTO · De la División de los Poderes.
+#### CAPITULO QUINTO · De la División de los Poderes.
+
+*REFORMADO, P.O. 13 DE AGOSTO DE 1950*
 
 ###### Artículo 14.
 
@@ -410,7 +413,9 @@ III. Si son extranjeros, contribuir para los gastos públicos de la manera que d
 
 El Supremo Poder del Estado se divide, para su ejercicio, en Legislativo, Ejecutivo y Judicial. Nunca podrán reunirse dos o más de estos Poderes en un sólo individuo o corporación, ni depositarse el Legislativo en una persona.
 
-#### Capítulo SEXTO · Del Poder Legislativo.
+*REFORMADO, P.O. 13 DE AGOSTO DE 1950*
+
+#### CAPITULO SEXTO · Del Poder Legislativo.
 
 ###### Artículo 15.
 
@@ -586,15 +591,15 @@ Para ser Diputado se requiere:
 
 *REFORMADA, P.O. 13 DE AGOSTO DE 1950*
 
-I. Ser ciudadano mexicano, por nacimiento, en ejercicio de sus derechos.
+I.- Ser ciudadano mexicano, por nacimiento, en ejercicio de sus derechos.
 
 *REFORMADA, P.O. 18 DE JULIO DE 2022*
 
-II. Tener dieciocho años cumplidos el día de la elección;
+II.- Tener dieciocho años cumplidos el día de la elección;
 
 *REFORMADA, P.O. 24 DE JULIO DE 1994*
 
-III. Haber nacido en el Estado o tener una residencia efectiva en él, no menor de cuatro años inmediatamente anteriores al día de la elección.
+III.- Haber nacido en el Estado o tener una residencia efectiva en él, no menor de cuatro años inmediatamente anteriores al día de la elección.
 
 ###### Artículo 20.
 
@@ -602,27 +607,27 @@ III. Haber nacido en el Estado o tener una residencia efectiva en él, no menor 
 
 No pueden ser electos Diputados:
 
-I. Las personas que desempeñen cargos públicos de elección popular, sean de la Federación, del Estado o Municipales.
+I.- Las personas que desempeñen cargos públicos de elección popular, sean de la Federación, del Estado o Municipales.
 
 *REFORMADA, P.O. 14 DE ABRIL DE 2025*
 
-II. Las personas Magistradas, tanto del Supremo Tribunal de Justicia y del Tribunal de Disciplina Judicial de Aguascalientes, así como del Tribunal de Justicia Administrativa, del Tribunal Electoral, y las Personas Juzgadoras; las personas Secretarias de los diversos ramos del Poder Ejecutivo y de los Ayuntamientos del Estado; la persona Titular de la Fiscalía General del Estado; las personas Consejeras Electorales del Consejo General del Instituto Estatal Electoral, la persona Titular de la Presidencia de la Comisión Estatal de Derechos Humanos de Aguascalientes y las personas delegadas de las dependencias federales en el Estado.
+II.- Las personas Magistradas, tanto del Supremo Tribunal de Justicia y del Tribunal de Disciplina Judicial de Aguascalientes, así como del Tribunal de Justicia Administrativa, del Tribunal Electoral, y las Personas Juzgadoras; las personas Secretarias de los diversos ramos del Poder Ejecutivo y de los Ayuntamientos del Estado; la persona Titular de la Fiscalía General del Estado; las personas Consejeras Electorales del Consejo General del Instituto Estatal Electoral, la persona Titular de la Presidencia de la Comisión Estatal de Derechos Humanos de Aguascalientes y las personas delegadas de las dependencias federales en el Estado.
 
 *REFORMADA, P.O. 5 DE JUNIO DE 2023*
 
-III. Las personas a quienes por sentencia ejecutoria se les haya impuesto como pena la suspensión de los derechos o prerrogativas de los ciudadanos, o hayan sido condenadas mediante sentencia ejecutoria por delito doloso de acoso, abuso sexual, violencia de género y/o violencia familiar, por delitos de hechos de corrupción o de los previstos como tipos penales protectores de la administración pública, por el delito o infracción a la normatividad electoral consistente en violencia política contra las mujeres en razón de género, o por sentencia que haya causado estado por Faltas Administrativas Graves en términos de la Ley de Responsabilidades Administrativas del Estado de Aguascalientes, salvo que exista cabal cumplimiento de las penas y/o sanciones establecidas en la sentencia;
+III.- Las personas a quienes por sentencia ejecutoria se les haya impuesto como pena la suspensión de los derechos o prerrogativas de los ciudadanos, o hayan sido condenadas mediante sentencia ejecutoria por delito doloso de acoso, abuso sexual, violencia de género y/o violencia familiar, por delitos de hechos de corrupción o de los previstos como tipos penales protectores de la administración pública, por el delito o infracción a la normatividad electoral consistente en violencia política contra las mujeres en razón de género, o por sentencia que haya causado estado por Faltas Administrativas Graves en términos de la Ley de Responsabilidades Administrativas del Estado de Aguascalientes, salvo que exista cabal cumplimiento de las penas y/o sanciones establecidas en la sentencia;
 
 *REFORMADA, P.O. 2 DE JULIO DE 2026*
 
-IV. Los que pertenezcan al estado eclesiástico o sean ministros de cualquier culto;
+IV.- Los que pertenezcan al estado eclesiástico o sean ministros de cualquier culto;
 
 *REFORMADA, P.O. 2 DE JULIO DE 2026*
 
-V. La deudora o deudor alimentario moroso, salvo que acredite estar al corriente del pago o salde esa deuda; y
+V.- La deudora o deudor alimentario moroso, salvo que acredite estar al corriente del pago o salde esa deuda; y
 
 *ADICIONADA, P.O. 2 DE JULIO DE 2026*
 
-VI. Las personas que tengan o hayan tenido en los últimos tres años anteriores al día de la elección un vínculo de matrimonio, concubinato, unión de hecho, o parentesco por consanguinidad o civil en línea recta sin limitación de grado, en línea colateral hasta el cuarto grado o de afinidad hasta el segundo grado, con la persona que esté ejerciendo la titularidad del cargo de diputación.
+VI.- Las personas que tengan o hayan tenido en los últimos tres años anteriores al día de la elección un vínculo de matrimonio, concubinato, unión de hecho, o parentesco por consanguinidad o civil en línea recta sin limitación de grado, en línea colateral hasta el cuarto grado o de afinidad hasta el segundo grado, con la persona que esté ejerciendo la titularidad del cargo de diputación.
 
 *REFORMADO, P.O. 28 DE JULIO DE 2014*
 
@@ -676,7 +681,9 @@ La vacante de diputado propietario y suplente del Congreso local que se presente
 
 En el caso de vacantes de diputados por el principio de mayoría relativa el Congreso del Estado, deberá expedir convocatoria, dentro del término de 30 días a partir de que se declare la vacante del puesto, para elecciones extraordinarias que deberán celebrarse dentro de los 90 días siguientes, salvo que la vacante ocurra dentro del año final del ejercicio constitucional de la Legislatura correspondiente.
 
-#### Capítulo SEPTIMO · De las Facultades del Congreso.
+#### CAPITULO SEPTIMO · De las Facultades del Congreso.
+
+*REFORMADO, P.O. 13 DE AGOSTO DE 1950*
 
 ###### Artículo 27.
 
@@ -684,9 +691,9 @@ En el caso de vacantes de diputados por el principio de mayoría relativa el Con
 
 Son facultades del Congreso:
 
-I. Legislar para el Estado, sobre todas las materias que no sean de la competencia exclusiva de la Federación.
+I.- Legislar para el Estado, sobre todas las materias que no sean de la competencia exclusiva de la Federación.
 
-II. Decretar las contribuciones necesarias para cubrir los gastos del Estado y de los Municipios.
+II.- Decretar las contribuciones necesarias para cubrir los gastos del Estado y de los Municipios.
 
 *ADICIONADO, P.O. 17 DE ENERO DE 2011*
 
@@ -698,7 +705,7 @@ El Congreso tomará en cuenta las propuestas que hagan los Ayuntamientos relativ
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 8 DE DICIEMBRE DE 2008*
 
-III. Examinar, discutir y aprobar anualmente el Presupuesto de Egresos del Estado, en el que no podrá haber partidas secretas, tomando en cuenta la Iniciativa enviada por el titular del Poder Ejecutivo, a la cual el Congreso, en su caso, podrá hacer modificaciones.
+III.- Examinar, discutir y aprobar anualmente el Presupuesto de Egresos del Estado, en el que no podrá haber partidas secretas, tomando en cuenta la Iniciativa enviada por el titular del Poder Ejecutivo, a la cual el Congreso, en su caso, podrá hacer modificaciones.
 
 *REFORMADO, P.O. 2 DE JUNIO DE 2025*
 
@@ -714,13 +721,13 @@ Los Poderes Estatales Legislativo, Ejecutivo y Judicial, incluyendo las entidade
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2008*
 
-IV. Autorizar al Ejecutivo y a los Ayuntamientos para contraer empréstitos, fijando las bases sobre las cuales deben celebrarse.
+IV.- Autorizar al Ejecutivo y a los Ayuntamientos para contraer empréstitos, fijando las bases sobre las cuales deben celebrarse.
 
 Los empréstitos que solicite el Estado y los municipios sólo se autorizarán cuando se destinen a inversiones públicas productivas inclusive las que contraigan organismos descentralizados y empresas públicas, conforme a las bases que establezca la Ley que para el efecto expedirá el Congreso del Estado y por los conceptos y hasta por los montos que las mismas fijen anualmente en los respectivos presupuestos. El Ejecutivo del Estado y los Ayuntamientos informarán su ejercicio al rendir la Cuenta Pública.
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2008*
 
-V. Revisar la Cuenta Pública del año anterior, que deberán presentarle a más tardar el 28 de febrero de cada año los titulares de los Poderes del Estado, los Ayuntamientos de la Entidad, las dependencias definidas como tales en la Ley Orgánica de la Administración Pública y en la Ley Municipal, los organismos paraestatales o paramunicipales, organismos autónomos, empresas de participación mayoritaria y fideicomisos pertenecientes a la Administración Pública Descentralizada de Gobierno del Estado y de los Ayuntamientos.
+V.- Revisar la Cuenta Pública del año anterior, que deberán presentarle a más tardar el 28 de febrero de cada año los titulares de los Poderes del Estado, los Ayuntamientos de la Entidad, las dependencias definidas como tales en la Ley Orgánica de la Administración Pública y en la Ley Municipal, los organismos paraestatales o paramunicipales, organismos autónomos, empresas de participación mayoritaria y fideicomisos pertenecientes a la Administración Pública Descentralizada de Gobierno del Estado y de los Ayuntamientos.
 
 La revisión de la Cuenta Pública la realizará el Congreso a través de la Entidad de Fiscalización Superior del Estado, denominada Órgano Superior de Fiscalización del Estado de Aguascalientes, para tal efecto, la Cuenta Pública se turnará al Órgano Superior de Fiscalización, por conducto de la Comisión de Vigilancia, a fin de que fiscalice los resultados de la gestión financiera, compruebe que los ingresos estén de acuerdo a la Ley de Ingresos del Estado, que las partidas gastadas estén justificadas y que son conforme con las normas de ejecución de los presupuestos de egresos y el cumplimiento de los objetivos contenidos en los programas.
 
@@ -734,61 +741,61 @@ Asimismo, los Poderes del Estado, los Municipios y los entes públicos estatales
 
 *REFORMADA, P.O. 13 DE ENERO DE 2020*
 
-VI. Autorizar al Ejecutivo para ejercer actos de dominio sobre los bienes inmuebles pertenecientes al Estado, en los términos de la ley en la materia.
+VI.- Autorizar al Ejecutivo para ejercer actos de dominio sobre los bienes inmuebles pertenecientes al Estado, en los términos de la ley en la materia.
 
-VII. Conocer de los convenios que el Gobernador celebre con los Estados vecinos respecto a las cuestiones de límites, y en caso de aprobarlos, someterlos a la aprobación del Congreso de la Unión.
+VII.- Conocer de los convenios que el Gobernador celebre con los Estados vecinos respecto a las cuestiones de límites, y en caso de aprobarlos, someterlos a la aprobación del Congreso de la Unión.
 
-VIII. Fijar la división territorial y política, administrativa y judicial del Estado.
+VIII.- Fijar la división territorial y política, administrativa y judicial del Estado.
 
-IX. Crear y suprimir cargos públicos.
+IX.- Crear y suprimir cargos públicos.
 
-X. Convocar a elecciones conforme a la Ley.
+X.- Convocar a elecciones conforme a la Ley.
 
-XI. Para erigirse en Colegio Electoral en términos de lo dispuesto por los Artículos 42 y 44 de esta Constitución.
-
-*REFORMADA, P.O. 28 DE DICIEMBRE DE 2010*
-
-XII. Designar en los términos que prevé esta Constitución, al ciudadano que deba suplir al Gobernador en sus faltas absolutas, así como conceder licencia al Gobernador para salir del territorio del Estado por más de veinte días, así como para separarse del cargo hasta por noventa días;
+XI.- Para erigirse en Colegio Electoral en términos de lo dispuesto por los Artículos 42 y 44 de esta Constitución.
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2010*
 
-XIII. Decidir sobre la renuncia del cargo de Gobernador;
+XII.- Designar en los términos que prevé esta Constitución, al ciudadano que deba suplir al Gobernador en sus faltas absolutas, así como conceder licencia al Gobernador para salir del territorio del Estado por más de veinte días, así como para separarse del cargo hasta por noventa días;
 
-XIV. (DEROGADA, P.O. 17 DE AGOSTO DE 2015)
+*REFORMADA, P.O. 28 DE DICIEMBRE DE 2010*
+
+XIII.- Decidir sobre la renuncia del cargo de Gobernador;
+
+XIV.- (DEROGADA, P.O. 17 DE AGOSTO DE 2015)
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-XV. Designar a las personas titulares de las Magistraturas del Tribunal de Justicia Administrativa del Estado, de las ternas correspondientes propuestas por la persona titular del Poder Ejecutivo del Estado.
+XV.- Designar a las personas titulares de las Magistraturas del Tribunal de Justicia Administrativa del Estado, de las ternas correspondientes propuestas por la persona titular del Poder Ejecutivo del Estado.
 
 Los nombramientos de las personas titulares de las Magistraturas del Tribunal de Justicia Administrativa deberán recaer preferentemente entre aquellas que hayan servido con eficiencia, capacidad y probidad en la impartición de justicia o que se hayan distinguido por su honorabilidad, competencia y antecedentes profesionales en el ejercicio de la actividad jurídica.
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-XVI. Conocer de las renuncias que de sus cargos presenten las personas titulares de las Magistraturas del Supremo Tribunal de Justicia del Estado y del Tribunal de Disciplina Judicial de Aguascalientes, así como del Tribunal de Justicia Administrativa, comunicándose su aceptación a la autoridad competente, para que proceda conforme a sus facultades;
+XVI.- Conocer de las renuncias que de sus cargos presenten las personas titulares de las Magistraturas del Supremo Tribunal de Justicia del Estado y del Tribunal de Disciplina Judicial de Aguascalientes, así como del Tribunal de Justicia Administrativa, comunicándose su aceptación a la autoridad competente, para que proceda conforme a sus facultades;
 
-XVII. Conceder licencia a los Diputados para separarse de sus cargos, llamando inmediatamente a los respectivos suplentes.
+XVII.- Conceder licencia a los Diputados para separarse de sus cargos, llamando inmediatamente a los respectivos suplentes.
 
-XVIII. Intervenir, erigido en Gran Jurado y de acuerdo con las prevenciones de esta Constitución, en los procedimientos relativos a ilícitos oficiales o del orden común en contra de los servidores públicos que gocen de fuero.
+XVIII.- Intervenir, erigido en Gran Jurado y de acuerdo con las prevenciones de esta Constitución, en los procedimientos relativos a ilícitos oficiales o del orden común en contra de los servidores públicos que gocen de fuero.
 
-XIX. Cambiar provisionalmente la residencia de los Poderes del Estado.
+XIX.- Cambiar provisionalmente la residencia de los Poderes del Estado.
 
-XX. Fijar y modificar la extensión del territorio que corresponda a los Municipios, por voto de las dos terceras partes de sus integrantes. Con esa misma mayoría crear nuevos Municipios con la intervención de los Municipios afectados.
+XX.- Fijar y modificar la extensión del territorio que corresponda a los Municipios, por voto de las dos terceras partes de sus integrantes. Con esa misma mayoría crear nuevos Municipios con la intervención de los Municipios afectados.
 
-XXI. Dirimir las controversias que no siendo de carácter judicial, ni sean de las previstas en el último párrafo de la fracción II del Artículo 115 de la Constitución Política de los Estados Unidos Mexicanos se susciten entre los Ayuntamientos.
+XXI.- Dirimir las controversias que no siendo de carácter judicial, ni sean de las previstas en el último párrafo de la fracción II del Artículo 115 de la Constitución Política de los Estados Unidos Mexicanos se susciten entre los Ayuntamientos.
 
-XXII. Conceder amnistía con aprobación de las dos terceras partes de los Diputados presentes.
+XXII.- Conceder amnistía con aprobación de las dos terceras partes de los Diputados presentes.
 
-XXIII. Reclamar ante la Suprema Corte de Justicia de la Nación cuando alguna Ley o acto de Gobierno Federal constituya un ataque a la soberanía del Estado, o a la Constitución General, por el que resulte afectado éste.
+XXIII.- Reclamar ante la Suprema Corte de Justicia de la Nación cuando alguna Ley o acto de Gobierno Federal constituya un ataque a la soberanía del Estado, o a la Constitución General, por el que resulte afectado éste.
 
-XXIV. Investir al Gobernador de facultades extraordinarias en caso de calamidad pública.
+XXIV.- Investir al Gobernador de facultades extraordinarias en caso de calamidad pública.
 
 *REFORMADA, P.O. 29 DE JULIO DE 2013*
 
-XXV. Premiar a las personas que hayan prestado eminentes servicios públicos al Estado; o a los hijos de éste que los hayan prestado a la Patria o a la humanidad y recompensar a los buenos servidores de la Administración Pública, sin perjuicio de lo que dispone la parte final de la Fracción XIII del Artículo 46 de esta Constitución.
+XXV.- Premiar a las personas que hayan prestado eminentes servicios públicos al Estado; o a los hijos de éste que los hayan prestado a la Patria o a la humanidad y recompensar a los buenos servidores de la Administración Pública, sin perjuicio de lo que dispone la parte final de la Fracción XIII del Artículo 46 de esta Constitución.
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 8 DE DICIEMBRE DE 2008*
 
-XXVI. Expedir la Ley que regulará su estructura y funcionamiento interno, así como la Ley que regule la organización del Órgano Superior de Fiscalización del Estado, las cuales serán aprobadas por las dos terceras partes de sus integrantes.
+XXVI.- Expedir la Ley que regulará su estructura y funcionamiento interno, así como la Ley que regule la organización del Órgano Superior de Fiscalización del Estado, las cuales serán aprobadas por las dos terceras partes de sus integrantes.
 
 La Ley determinará las formas y procedimientos para la agrupación de los Diputados, según su afiliación de partido, a efecto de garantizar la libre expresión de las corrientes ideológicas representadas en el Congreso.
 
@@ -798,19 +805,19 @@ Estas Leyes no podrán ser vetadas ni necesitarán de promulgación del Ejecutiv
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2008*
 
-XXVII. Nombrar y remover a los servidores públicos de sus dependencias, así como al Auditor Superior del Estado.
+XXVII.- Nombrar y remover a los servidores públicos de sus dependencias, así como al Auditor Superior del Estado.
 
 *REFORMADA, P.O. 16 DE FEBRERO DE 2026*
 
-XXVIII. Legislar en materia de responsabilidades administrativas de los servidores públicos.
+XXVIII.- Legislar en materia de responsabilidades administrativas de los servidores públicos.
 
 *REFORMADA, P.O. 16 DE FEBRERO DE 2026*
 
-XXIX. Expedir las leyes que regulen las relaciones de los Poderes Ejecutivo, Legislativo y Judicial, los Municipios, así como de los Órganos Constitucionales Autónomos con sus trabajadores, precisando para estos últimos, dichas disposiciones serán aplicables de manera supletoria, respetando en todo momento su autonomía constitucional, funcional y administrativa.
+XXIX.- Expedir las leyes que regulen las relaciones de los Poderes Ejecutivo, Legislativo y Judicial, los Municipios, así como de los Órganos Constitucionales Autónomos con sus trabajadores, precisando para estos últimos, dichas disposiciones serán aplicables de manera supletoria, respetando en todo momento su autonomía constitucional, funcional y administrativa.
 
 *REFORMADA, P.O. 29 DE NOVIEMBRE DE 2010*
 
-XXX. Citar a solicitud de las dos terceras partes de sus miembros, al Gobernador del Estado, a los titulares de las Secretarías que dependen del Poder Ejecutivo, así como de sus Organismos Descentralizados del Estado o de Empresas de Participación Estatal, cuantas veces fuere necesario para que informen sobre el estado que guardan los asuntos a su cargo y demás aspectos relacionados con el cumplimiento de sus atribuciones, cuando se discuta una ley que sea de su incumbencia, se estudie un negocio relativo a sus actividades o, cuando así lo consideren los legisladores para tratar asuntos de interés público.
+XXX.- Citar a solicitud de las dos terceras partes de sus miembros, al Gobernador del Estado, a los titulares de las Secretarías que dependen del Poder Ejecutivo, así como de sus Organismos Descentralizados del Estado o de Empresas de Participación Estatal, cuantas veces fuere necesario para que informen sobre el estado que guardan los asuntos a su cargo y demás aspectos relacionados con el cumplimiento de sus atribuciones, cuando se discuta una ley que sea de su incumbencia, se estudie un negocio relativo a sus actividades o, cuando así lo consideren los legisladores para tratar asuntos de interés público.
 
 *ADICIONADO, P.O. 31 DE OCTUBRE DE 2011*
 
@@ -818,47 +825,49 @@ Citar, a solicitud de la Comisión Estatal de Derechos Humanos, a las autoridade
 
 *REFORMADA, P.O. 28 DE JULIO DE 2014*
 
-XXXI. Aprobar, mediante el voto de la mayoría de los diputados presentes, el convenio y el programa de gobierno de coalición que, en su caso, celebre el Gobernador con uno o varios partidos políticos representados en el Congreso del Estado;
+XXXI.- Aprobar, mediante el voto de la mayoría de los diputados presentes, el convenio y el programa de gobierno de coalición que, en su caso, celebre el Gobernador con uno o varios partidos políticos representados en el Congreso del Estado;
 
 *REFORMADA, P.O. 28 DE JULIO DE 2014*
 
-XXXII. Elegir y nombrar al Fiscal General del Estado, y formular objeción a la remoción que del mismo haga el Ejecutivo Estatal, de conformidad con lo establecido en el Artículo 59 de esta Constitución;
+XXXII.- Elegir y nombrar al Fiscal General del Estado, y formular objeción a la remoción que del mismo haga el Ejecutivo Estatal, de conformidad con lo establecido en el Artículo 59 de esta Constitución;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-XXXIII. Designar a una persona integrante del Órgano de Administración Judicial del Poder Judicial del Estado en los términos de esta Constitución y legislar en materia del Servicio Profesional de Carrera Judicial, y demás legislación necesaria para el ejercicio de la función jurisdiccional en el Estado;
+XXXIII.- Designar a una persona integrante del Órgano de Administración Judicial del Poder Judicial del Estado en los términos de esta Constitución y legislar en materia del Servicio Profesional de Carrera Judicial, y demás legislación necesaria para el ejercicio de la función jurisdiccional en el Estado;
 
 *REFORMADA, P.O. 2 DE JUNIO DE 2025*
 
-XXXIV. Autorizar al Estado, los Municipios y sus entidades públicas, previo análisis de sus capacidades de pago, la contratación y los montos máximos que se destinarán para Obras Públicas Financiadas, Proyectos de Prestación de Servicios o Asociaciones Público-Privadas, así como de las partidas plurianuales que se deriven de dichos esquemas para ser incluidos en el Presupuesto de Egresos con cargo a las cuales se harán los pagos plurianuales, las cantidades máximas a pagar anualmente, el plazo de duración del proyecto, en su caso la afectación patrimonial, y el otorgamiento de garantías requeridas. De igual manera se requerirá de dicha autorización respecto a las modificaciones por el aumento en el plazo y monto de los pagos plurianuales y la garantía de pago, en los términos que prevé esta Constitución y las disposiciones de la Ley de la materia;
+XXXIV.- Autorizar al Estado, los Municipios y sus entidades públicas, previo análisis de sus capacidades de pago, la contratación y los montos máximos que se destinarán para Obras Públicas Financiadas, Proyectos de Prestación de Servicios o Asociaciones Público-Privadas, así como de las partidas plurianuales que se deriven de dichos esquemas para ser incluidos en el Presupuesto de Egresos con cargo a las cuales se harán los pagos plurianuales, las cantidades máximas a pagar anualmente, el plazo de duración del proyecto, en su caso la afectación patrimonial, y el otorgamiento de garantías requeridas. De igual manera se requerirá de dicha autorización respecto a las modificaciones por el aumento en el plazo y monto de los pagos plurianuales y la garantía de pago, en los términos que prevé esta Constitución y las disposiciones de la Ley de la materia;
 
 *REFORMADA, P.O. 8 DE DICIEMBRE DE 2008*
 
-XXXV. Coordinar y evaluar por medio de la Comisión de Vigilancia, sin perjuicio de su autonomía técnica y de gestión, el desempeño de las funciones del Órgano Superior de Fiscalización del Estado, en los términos que disponga la Ley; y
+XXXV.- Coordinar y evaluar por medio de la Comisión de Vigilancia, sin perjuicio de su autonomía técnica y de gestión, el desempeño de las funciones del Órgano Superior de Fiscalización del Estado, en los términos que disponga la Ley; y
 
 *REFORMADA, P.O. 8 DE AGOSTO DE 2023*
 
-XXXVI. Expedir, modificar o abrogar, la Ley Orgánica del Tribunal de Justicia Administrativa y las leyes relativas en la materia, para su organización, funcionamiento y regulación, respetando los preceptos establecidos por esta Constitución;
+XXXVI.- Expedir, modificar o abrogar, la Ley Orgánica del Tribunal de Justicia Administrativa y las leyes relativas en la materia, para su organización, funcionamiento y regulación, respetando los preceptos establecidos por esta Constitución;
 
-XXXVII. (DEROGADA, P.O. 14 DE ABRIL DE 2025)
+XXXVII.- (DEROGADA, P.O. 14 DE ABRIL DE 2025)
 
 *REFORMADA, P.O. 9 DE MAYO DE 2022*
 
-XXXVIII. Designar, por el voto de las dos terceras partes de sus miembros presentes, a los titulares de los órganos internos de control de los organismos con autonomía reconocida en ésta Constitución que ejerzan recursos del Presupuesto de Egresos del Estado previa convocatoria que emita la Junta de Coordinación Política a fin de realizar una consulta a la sociedad para recibir propuestas de candidatos, lo anterior con excepción del Titular del Órgano Interno de Control del Tribunal Electoral; y
+XXXVIII.- Designar, por el voto de las dos terceras partes de sus miembros presentes, a los titulares de los órganos internos de control de los organismos con autonomía reconocida en ésta Constitución que ejerzan recursos del Presupuesto de Egresos del Estado previa convocatoria que emita la Junta de Coordinación Política a fin de realizar una consulta a la sociedad para recibir propuestas de candidatos, lo anterior con excepción del Titular del Órgano Interno de Control del Tribunal Electoral; y
 
 *ADICIONADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-XXXIX. Postular el número de personas aspirantes que le corresponda para cada uno de los cargos de elección popular del Poder Judicial del Estado, en los términos que determina esta Constitución y las leyes aplicables.
+XXXIX.- Postular el número de personas aspirantes que le corresponda para cada uno de los cargos de elección popular del Poder Judicial del Estado, en los términos que determina esta Constitución y las leyes aplicables.
 
 *ADICIONADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-XL. Emitir, en los términos de esta Constitución, la convocatoria para la integración del listado de candidaturas para los cargos de Titular de una Magistratura del Supremo Tribunal de Justicia y del Tribunal de Disciplina Judicial de Aguascalientes, así como de personas Juzgadoras del Poder Judicial del Estado;
+XL.- Emitir, en los términos de esta Constitución, la convocatoria para la integración del listado de candidaturas para los cargos de Titular de una Magistratura del Supremo Tribunal de Justicia y del Tribunal de Disciplina Judicial de Aguascalientes, así como de personas Juzgadoras del Poder Judicial del Estado;
 
 *REUBICADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-XLI. Las demás que le concede esta Constitución y la Constitución Política de los Estados Unidos Mexicanos.
+XLI.- Las demás que le concede esta Constitución y la Constitución Política de los Estados Unidos Mexicanos.
 
-##### Sección UNICA · Del Órgano Superior de Fiscalización del Estado.
+##### SECCION UNICA · Del Órgano Superior de Fiscalización del Estado.
+
+*ADICIONADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 8 DE DICIEMBRE DE 2008*
 
 ###### Artículo 27 A.
 
@@ -964,7 +973,9 @@ IV. Derivado de sus investigaciones y sin perjuicio de la competencia de la Audi
 
 Las sanciones y demás resoluciones del Órgano Superior de Fiscalización del Estado, podrán ser impugnadas por las entidades fiscalizadas y en su caso, por los servidores públicos afectados adscritos a las mismas, ante el propio Órgano Superior de Fiscalización del Estado o ante el Tribunal de Justicia Administrativa conforme a lo previsto en la Ley.
 
-#### Capítulo OCTAVO · De la Diputación Permanente.
+#### CAPITULO OCTAVO · De la Diputación Permanente.
+
+*REFORMADO, P.O. 13 DE AGOSTO DE 1950*
 
 ###### Artículo 28.
 
@@ -978,25 +989,27 @@ Durante el receso del Congreso funcionará una Diputación Permanente, integrada
 
 La Diputación Permanente, tendrá las siguientes facultades:
 
-I. Admitir las iniciativas de Ley o de Decreto que se le presenten para que el Congreso les dé curso en el período ordinario de sesiones correspondiente.
+I.- Admitir las iniciativas de Ley o de Decreto que se le presenten para que el Congreso les dé curso en el período ordinario de sesiones correspondiente.
 
-II. Despachar los asuntos de mero trámite.
+II.- Despachar los asuntos de mero trámite.
 
-III. Convocar al Congreso a sesiones extraordinarias, cuando lo juzgue necesario o el Poder Ejecutivo lo solicite.
+III.- Convocar al Congreso a sesiones extraordinarias, cuando lo juzgue necesario o el Poder Ejecutivo lo solicite.
 
-IV. Cambiar temporalmente la residencia de los Poderes del Estado, en casos de suma urgencia, mediante la aprobación del Ejecutivo.
+IV.- Cambiar temporalmente la residencia de los Poderes del Estado, en casos de suma urgencia, mediante la aprobación del Ejecutivo.
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 3 DE MARZO DE 2003*
 
-V. Recibir durante el receso del Congreso del Estado las iniciativas de Ley o proposiciones y turnarlas para dictamen a las comisiones del Congreso que por razón de su competencia les corresponda, a fin de que se despachen en el inmediato periodo de sesiones.
+V.- Recibir durante el receso del Congreso del Estado las iniciativas de Ley o proposiciones y turnarlas para dictamen a las comisiones del Congreso que por razón de su competencia les corresponda, a fin de que se despachen en el inmediato periodo de sesiones.
 
 *REFORMADA, P.O. 31 DE OCTUBRE DE 2011*
 
-VI. Ejercer las mismas funciones que el Congreso en los casos de las Fracciones XIV, XVI, XVII, XVIII y XXX párrafo segundo, del Artículo 27 de esta Constitución; y
+VI.- Ejercer las mismas funciones que el Congreso en los casos de las Fracciones XIV, XVI, XVII, XVIII y XXX párrafo segundo, del Artículo 27 de esta Constitución; y
 
-VII. Las demás que le confiere esta Constitución.
+VII.- Las demás que le confiere esta Constitución.
 
-#### Capítulo NOVENO · De la Iniciativa y Formación de las Leyes.
+#### CAPITULO NOVENO · De la Iniciativa y Formación de las Leyes.
+
+*REFORMADO, P.O. 13 DE AGOSTO DE 1950*
 
 ###### Artículo 30.
 
@@ -1006,23 +1019,23 @@ La iniciativa de las leyes corresponde:
 
 *REFORMADA, P.O. 29 DE ENERO DE 2018*
 
-I. A los Diputados al Congreso del Estado;
+I.- A los Diputados al Congreso del Estado;
 
 *REFORMADA, P.O. 29 DE ENERO DE 2018*
 
-II. Al Gobernador del Estado;
+II.- Al Gobernador del Estado;
 
 *REFORMADA, P.O. 29 DE ENERO DE 2018*
 
-III. Al Supremo Tribunal de Justicia, en asuntos de su ramo;
+III.- Al Supremo Tribunal de Justicia, en asuntos de su ramo;
 
 *REFORMADA, P.O. 29 DE ENERO DE 2018*
 
-IV. A los Ayuntamientos, en los asuntos de su competencia; y
+IV.- A los Ayuntamientos, en los asuntos de su competencia; y
 
 *ADICIONADA, P.O. 29 DE ENERO DE 2018*
 
-V. A los ciudadanos que en términos de esta Constitución y la ley de la materia, presenten una Iniciativa Ciudadana.
+V.- A los ciudadanos que en términos de esta Constitución y la ley de la materia, presenten una Iniciativa Ciudadana.
 
 ###### Artículo 31.
 
@@ -1074,7 +1087,9 @@ En casos urgentes a juicio del Congreso, sin omitir ningún trámite, las resolu
 
 Para su observancia, las Leyes y Decretos deberán publicarse en el Periódico Oficial del Estado y entrarán en vigor al día siguiente de su publicación. Cuando en la Ley o Decreto se fije la fecha en que debe empezar a regir, su publicación se hará por lo menos tres días antes de aquélla.
 
-#### Capítulo DECIMO · Del Poder Ejecutivo.
+#### CAPITULO DECIMO · Del Poder Ejecutivo.
+
+*REFORMADO, P.O. 13 DE AGOSTO DE 1950*
 
 ###### Artículo 36.
 
@@ -1090,15 +1105,15 @@ Para ser Gobernador del Estado, se requiere:
 
 *REFORMADA, P.O. 5 DE JUNIO DE 2023*
 
-I. Ser ciudadano mexicano por nacimiento, nativo del Estado o con residencia efectiva en él no menor de diez años inmediatamente anteriores al día de la elección;
+I.- Ser ciudadano mexicano por nacimiento, nativo del Estado o con residencia efectiva en él no menor de diez años inmediatamente anteriores al día de la elección;
 
 *REFORMADA, P.O. 5 DE JUNIO DE 2023*
 
-II. Estar en pleno goce y ejercicio de sus derechos; y
+II.- Estar en pleno goce y ejercicio de sus derechos; y
 
 *REFORMADA, P.O. 26 DE ENERO DE 2009*
 
-III. Tener cuando menos treinta años cumplidos al día de la elección.
+III.- Tener cuando menos treinta años cumplidos al día de la elección.
 
 ###### Artículo 38.
 
@@ -1184,95 +1199,95 @@ En los casos en que el Gobernador se ausente legalmente del territorio del Estad
 
 Son facultades y obligaciones del Gobernador:
 
-I. Promulgar y ejecutar las Leyes que expida el Congreso del Estado, proveyendo en la esfera administrativa a su exacta observancia.
+I.- Promulgar y ejecutar las Leyes que expida el Congreso del Estado, proveyendo en la esfera administrativa a su exacta observancia.
 
 *REFORMADA, P.O. 28 DE JULIO DE 2014*
 
-II. Presentar cada año al Congreso del Estado a más tardar el 31 de octubre los proyectos de Ley de Ingresos y Presupuesto de Egresos para el Ejercicio Fiscal siguiente, excepto cuando el Gobernador inicie su encargo en la fecha prevista en el Artículo 41, en cuyo caso el Gobernador entrante entregará los proyectos a más tardar el 15 de noviembre, mismos que deberán incluir: los ingresos que de sus actividades generen las dependencias definidas como tales en la Ley Orgánica de la Administración Pública del Estado, los organismos paraestatales, organismos autónomos, empresas de participación mayoritaria y fideicomisos pertenecientes a la Administración Pública Descentralizada del Gobierno del Estado; los presupuestos de egresos de cada uno de éstos y sus programas, debiendo comparecer el Secretario de Finanzas ante el Pleno y Comisiones a dar cuenta del mismo, y si lo considera conveniente la Comisión de Vigilancia, también deberán comparecer ante ésta, los responsables del gasto de los Poderes del Estado, así como de los organismos y dependencias;
+II.- Presentar cada año al Congreso del Estado a más tardar el 31 de octubre los proyectos de Ley de Ingresos y Presupuesto de Egresos para el Ejercicio Fiscal siguiente, excepto cuando el Gobernador inicie su encargo en la fecha prevista en el Artículo 41, en cuyo caso el Gobernador entrante entregará los proyectos a más tardar el 15 de noviembre, mismos que deberán incluir: los ingresos que de sus actividades generen las dependencias definidas como tales en la Ley Orgánica de la Administración Pública del Estado, los organismos paraestatales, organismos autónomos, empresas de participación mayoritaria y fideicomisos pertenecientes a la Administración Pública Descentralizada del Gobierno del Estado; los presupuestos de egresos de cada uno de éstos y sus programas, debiendo comparecer el Secretario de Finanzas ante el Pleno y Comisiones a dar cuenta del mismo, y si lo considera conveniente la Comisión de Vigilancia, también deberán comparecer ante ésta, los responsables del gasto de los Poderes del Estado, así como de los organismos y dependencias;
 
 *REFORMADA, P.O. 2 DE JUNIO DE 2025*
 
-III. Solicitar al Congreso la autorización para celebrar Proyectos de Prestación de Servicios o Asociaciones Público-Privadas, Obra Pública Financiada así como de las partidas plurianuales que se deriven de dichos esquemas para ser incluidos en el Presupuesto de Egresos con cargo a las cuales se harán los pagos plurianuales, las cantidades máximas a pagar anualmente, el plazo de duración del proyecto, en su caso la afectación patrimonial, y el otorgamiento de garantías requeridas para cubrir los gastos correspondientes a las obligaciones contraídas, de conformidad a lo establecido en las Fracciones III y XXXIV del Artículo 27 de esta Constitución y las disposiciones de la Ley de la materia.
+III.- Solicitar al Congreso la autorización para celebrar Proyectos de Prestación de Servicios o Asociaciones Público-Privadas, Obra Pública Financiada así como de las partidas plurianuales que se deriven de dichos esquemas para ser incluidos en el Presupuesto de Egresos con cargo a las cuales se harán los pagos plurianuales, las cantidades máximas a pagar anualmente, el plazo de duración del proyecto, en su caso la afectación patrimonial, y el otorgamiento de garantías requeridas para cubrir los gastos correspondientes a las obligaciones contraídas, de conformidad a lo establecido en las Fracciones III y XXXIV del Artículo 27 de esta Constitución y las disposiciones de la Ley de la materia.
 
 *REFORMADA, P.O. 20 DE ABRIL DE 2015*
 
-IV. Informar anualmente y por escrito al Congreso del Estado, dentro del período comprendido entre el 15 y el 30 de septiembre, sobre el estado general que guarde la administración pública estatal.
+IV.- Informar anualmente y por escrito al Congreso del Estado, dentro del período comprendido entre el 15 y el 30 de septiembre, sobre el estado general que guarde la administración pública estatal.
 
-V. Pedir y dar informes al Congreso sobre cualquier ramo de la Administración, y al Supremo Tribunal sobre el de Justicia.
+V.- Pedir y dar informes al Congreso sobre cualquier ramo de la Administración, y al Supremo Tribunal sobre el de Justicia.
 
-VI. Reconocer, cuando después de una elección se instale más de un Cuerpo Legislativo, cuál es el que representa la legalidad; y cuando estuviere dividido el Congreso en varios grupos, al que tenga quórum legal.
+VI.- Reconocer, cuando después de una elección se instale más de un Cuerpo Legislativo, cuál es el que representa la legalidad; y cuando estuviere dividido el Congreso en varios grupos, al que tenga quórum legal.
 
-VII. Celebrar convenios:
+VII.- Celebrar convenios:
 
-a). - De coordinación con las Secretarías de Estado y con los Municipios.
+a).- De coordinación con las Secretarías de Estado y con los Municipios.
 
-b). - Sobre límites con los Estados vecinos previa aprobación del Congreso.
+b).- Sobre límites con los Estados vecinos previa aprobación del Congreso.
 
-c). - Respecto de cualquier otra materia de su competencia, con los demás Estados de la República; y
+c).- Respecto de cualquier otra materia de su competencia, con los demás Estados de la República; y
 
-d). - En general, con las personas de derecho privado.
+d).- En general, con las personas de derecho privado.
 
-VIII. Concertar empréstitos en los términos de la fracción IV del Artículo 27 de esta Constitución.
+VIII.- Concertar empréstitos en los términos de la fracción IV del Artículo 27 de esta Constitución.
 
 *REFORMADA, P.O. 13 DE ENERO DE 2020*
 
-IX. Ejercer actos de dominio sobre los bienes de la propiedad del Estado, con autorización del Congreso, en los términos de la ley en la materia.
+IX.- Ejercer actos de dominio sobre los bienes de la propiedad del Estado, con autorización del Congreso, en los términos de la ley en la materia.
 
 *REFORMADA, P.O. 17 DE AGOSTO DE 2015*
 
-X. Nombrar y remover al Secretario General de Gobierno, al Secretario de Finanzas y a los demás servidores públicos del Poder Ejecutivo Estatal; así como ejercer las facultades en la designación y remoción del Fiscal General del Estado en términos de lo establecido en el Artículo 59 de esta Constitución;
+X.- Nombrar y remover al Secretario General de Gobierno, al Secretario de Finanzas y a los demás servidores públicos del Poder Ejecutivo Estatal; así como ejercer las facultades en la designación y remoción del Fiscal General del Estado en términos de lo establecido en el Artículo 59 de esta Constitución;
 
-XI. Facilitar al Poder Judicial el auxilio que necesite para el ejercicio de sus funciones y hacer que se cumplan las sentencias de los Tribunales.
+XI.- Facilitar al Poder Judicial el auxilio que necesite para el ejercicio de sus funciones y hacer que se cumplan las sentencias de los Tribunales.
 
-XII. Solicitar de la Diputación Permanente que convoque al Congreso a sesiones extraordinarias cuando fuere necesario.
+XII.- Solicitar de la Diputación Permanente que convoque al Congreso a sesiones extraordinarias cuando fuere necesario.
 
 *REFORMADA, P.O. 29 DE JULIO DE 2013*
 
-XIII. Expedir títulos profesionales respecto de estudios realizados en instituciones dependientes del Estado, así como otorgar el premio Aguascalientes conforme al decreto que el propio ejecutivo emita.
+XIII.- Expedir títulos profesionales respecto de estudios realizados en instituciones dependientes del Estado, así como otorgar el premio Aguascalientes conforme al decreto que el propio ejecutivo emita.
 
-XIV. Conceder, conforme a la Ley, indulto, reducción y conmutación de penas.
+XIV.- Conceder, conforme a la Ley, indulto, reducción y conmutación de penas.
 
-XV. Decretar la expropiación, por causa de utilidad pública, con los requisitos y formalidades que establezca la Ley de la materia.
+XV.- Decretar la expropiación, por causa de utilidad pública, con los requisitos y formalidades que establezca la Ley de la materia.
 
-XVI. Disponer de la Policía Preventiva Municipal en los casos que juzgue como de fuerza mayor o alteración grave del orden público.
+XVI.- Disponer de la Policía Preventiva Municipal en los casos que juzgue como de fuerza mayor o alteración grave del orden público.
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-XVII. Postular el número de personas aspirantes que le corresponda para cada uno de los cargos de elección popular del Poder Judicial del Estado, en los términos que determina esta Constitución y las leyes aplicables.
+XVII.- Postular el número de personas aspirantes que le corresponda para cada uno de los cargos de elección popular del Poder Judicial del Estado, en los términos que determina esta Constitución y las leyes aplicables.
 
 *REFORMADA, P.O. 28 DE JULIO DE 2014*
 
-XVIII. Ejercer las facultades que en materia de Vialidad Estatal le asignen las Leyes;
+XVIII.- Ejercer las facultades que en materia de Vialidad Estatal le asignen las Leyes;
 
 *REFORMADA, P.O. 28 DE JULIO DE 2014*
 
-XIX. En cualquier momento, optar por un gobierno de coalición con uno o varios de los partidos políticos representados en el Congreso del Estado.
+XIX.- En cualquier momento, optar por un gobierno de coalición con uno o varios de los partidos políticos representados en el Congreso del Estado.
 
 *REFORMADO, P.O. 8 DE NOVIEMBRE DE 2016*
 
 El gobierno de coalición se regulará por el convenio y el programa respectivos, los cuales deberán ser aprobados por la mayoría de los miembros presentes del Congreso del Estado. El convenio establecerá las causas de la disolución del gobierno de coalición;
 
-XX. (DEROGADA, P.O. 14 DE ABRIL DE 2025)
+XX.- (DEROGADA, P.O. 14 DE ABRIL DE 2025)
 
 *REFORMADA, P.O. 11 DE NOVIEMBRE DE 2019*
 
-XXI. Promover el desarrollo rural integral sostenible del Estado, en los términos que le asignen las Leyes;
+XXI.- Promover el desarrollo rural integral sostenible del Estado, en los términos que le asignen las Leyes;
 
 *REFORMADA, P.O. 4 DE SEPTIEMBRE DE 2023*
 
-XXII. Fomentar, promover e impulsar valores sociales y políticas públicas destinadas a fortalecer el desarrollo armónico de la familia como núcleo de la sociedad.
+XXII.- Fomentar, promover e impulsar valores sociales y políticas públicas destinadas a fortalecer el desarrollo armónico de la familia como núcleo de la sociedad.
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 4 DE SEPTIEMBRE DE 2023*
 
-XXIII. Regir al Poder Ejecutivo bajo el principio de gobierno abierto, lo cual involucra un ejercicio gubernamental orientado en los principios de transparencia, rendición de cuentas, participación ciudadana, accesibilidad e innovación tecnológica; y
+XXIII.- Regir al Poder Ejecutivo bajo el principio de gobierno abierto, lo cual involucra un ejercicio gubernamental orientado en los principios de transparencia, rendición de cuentas, participación ciudadana, accesibilidad e innovación tecnológica; y
 
 *ADICIONADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-XXIV. Designar a una persona integrante del Órgano de Administración Judicial del Poder Judicial del Estado, conforme lo dispuesto (sic) esta Constitución.
+XXIV.- Designar a una persona integrante del Órgano de Administración Judicial del Poder Judicial del Estado, conforme lo dispuesto (sic) esta Constitución.
 
 *ADICIONADA [N. DE E. REUBICADA], P.O. 18 DE DICIEMBRE DE 2024*
 
-XXV. Las demás que esta Constitución, la Constitución Política de los Estados Unidos Mexicanos, los tratados internacionales de los que el Estado Mexicano sea parte y otras disposiciones jurídicas le confieran.
+XXV.- Las demás que esta Constitución, la Constitución Política de los Estados Unidos Mexicanos, los tratados internacionales de los que el Estado Mexicano sea parte y otras disposiciones jurídicas le confieran.
 
 ###### Artículo 47.
 
@@ -1280,7 +1295,9 @@ XXV. Las demás que esta Constitución, la Constitución Política de los Estado
 
 El cargo de Gobernador solo es renunciable por causa grave que calificará el Congreso, ante el que se presentará la renuncia.
 
-#### Capítulo UNDECIMO · Del Secretario General de Gobierno
+#### CAPITULO UNDECIMO · Del Secretario General de Gobierno
+
+*REFORMADA SU DENOMINACIÓN, P.O. 17 DE AGOSTO DE 2015*
 
 ###### Artículo 48.
 
@@ -1288,23 +1305,23 @@ El cargo de Gobernador solo es renunciable por causa grave que calificará el Co
 
 Para el Despacho de los negocios de la Administración Pública del Estado, habrá un Secretario General de Gobierno, quien deberá reunir los siguientes requisitos:
 
-I. Ser ciudadano mexicano por nacimiento, nativo del Estado o con residencia efectiva en él, no menor de cinco años inmediatamente anteriores al día de la designación;
+I.- Ser ciudadano mexicano por nacimiento, nativo del Estado o con residencia efectiva en él, no menor de cinco años inmediatamente anteriores al día de la designación;
 
 *REFORMADA, P.O. 5 DE JUNIO DE 2023*
 
-II. Estar en pleno goce y ejercicio de sus derechos;
+II.- Estar en pleno goce y ejercicio de sus derechos;
 
 *REFORMADA P.O. 5 DE JUNIO DE 2023*
 
-III. Ser mayor de 30 años;
+III.- Ser mayor de 30 años;
 
 *ADICIONADA, P.O. 5 DE JUNIO DE 2023*
 
-IV. No ser deudora o deudor alimentario moroso, salvo que acredite estar al corriente del pago o salde esa deuda; y
+IV.- No ser deudora o deudor alimentario moroso, salvo que acredite estar al corriente del pago o salde esa deuda; y
 
 *ADICIONADA, P.O. 5 DE JUNIO DE 2023*
 
-V. No haber sido condenado mediante sentencia ejecutoria por delito doloso de acoso, abuso sexual, violencia de género y/o violencia familiar, por delitos de hechos de corrupción o de los previstos como tipos penales protectores de la administración pública, por el delito o infracción a la normatividad electoral consistente en violencia política contra las mujeres en razón de género o por sentencia que haya causado estado por Faltas Administrativas Graves en términos de la Ley de Responsabilidades Administrativas del Estado de Aguascalientes, salvo que exista cabal cumplimiento de las penas y/o sanciones establecidas en la sentencia.
+V.- No haber sido condenado mediante sentencia ejecutoria por delito doloso de acoso, abuso sexual, violencia de género y/o violencia familiar, por delitos de hechos de corrupción o de los previstos como tipos penales protectores de la administración pública, por el delito o infracción a la normatividad electoral consistente en violencia política contra las mujeres en razón de género o por sentencia que haya causado estado por Faltas Administrativas Graves en términos de la Ley de Responsabilidades Administrativas del Estado de Aguascalientes, salvo que exista cabal cumplimiento de las penas y/o sanciones establecidas en la sentencia.
 
 ###### Artículo 49.
 
@@ -1322,7 +1339,9 @@ Los Decretos, acuerdos y reglamentos que el Gobernador del Estado promulgue, par
 
 Las ausencias del Secretario General de Gobierno serán suplidas conforme la normatividad reglamentaria, en cuyo caso la persona que lo supla deberá firmar los despachos del Gobernador.
 
-#### Capítulo UNDECIMO · A
+#### CAPITULO UNDECIMO A · Del Tribunal de Justicia Administrativa
+
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 8 DE AGOSTO DE 2023*
 
 ###### Artículo 50 A.
 
@@ -1334,27 +1353,67 @@ De igual forma, en los términos que disponga la ley, impondrá las sanciones a 
 
 El Tribunal ejercerá sus funciones bajo los principios de profesionalismo, excelencia, objetividad, imparcialidad, independencia, legalidad, razonabilidad, proporcionalidad, máxima publicidad, respeto a los derechos humanos y perspectiva de género.
 
-Estará integrado por cinco Magistraturas que durarán en su encargo siete años, pudiendo ser ratificadas por un periodo igual conforme al procedimiento de evaluación que determine la ley de la materia y con la intervención que corresponda a cargo de los poderes Ejecutivo y Legislativo del Estado.
+*REFORMADO, P.O. 3 DE DICIEMBRE DE 2026*
 
-En su integración se observará el principio de paridad de género.
+Estará integrado por cinco Magistraturas que durarán en su encargo siete años, pudiendo ser ratificadas por un periodo igual, debiendo hacer la solicitud correspondiente ante la persona titular del Poder Ejecutivo dentro de los sesenta días hábiles anteriores a que concluya su cargo y conforme al procedimiento que determine su ley orgánica, para efectos de lo establecido en el artículo 50 B de esta Constitución. La solicitud de ratificación otorgará únicamente a la persona solicitante el derecho a ser incluida en la terna que la persona titular del Poder Ejecutivo someta a consideración del Congreso del Estado. La designación para un periodo consecutivo estará sujeta al procedimiento previsto en esta Constitución, así como al cumplimiento de los requisitos de elegibilidad y a la valoración de la idoneidad de las personas integrantes de la terna.
 
 El presupuesto del Tribunal de Justicia Administrativa se ejercerá con autonomía y conforme a las disposiciones legales aplicables, bajo los principios de eficiencia, eficacia, economía, transparencia y honradez. El Tribunal remitirá anualmente su proyecto de presupuesto a la persona titular del Ejecutivo para su integración.
 
 ###### Artículo 50 B.
 
-*ADICIONADO, P.O. 8 DE AGOSTO DE 2023*
+*REFORMADO, P.O. 3 DE DICIEMBRE DE 2026*
 
-Para ser titular de una Magistratura del Tribunal de Justicia Administrativa, se requiere reunir los mismos requisitos que se establecen para ser titular de una Magistratura del Supremo Tribunal de Justicia del Estado.
+Para ser persona titular de una Magistratura del Tribunal de Justicia Administrativa, se requiere reunir los siguientes requisitos:
 
-Las personas titulares de las Magistraturas del Tribunal de Justicia Administrativa, se elegirán de manera escalonada de la siguiente forma:
+*ADICIONADO, P.O. 3 DE DICIEMBRE DE 2026*
 
-La persona titular del Poder Ejecutivo del Estado, someterá una terna a consideración del Congreso del Estado por cada Magistratura vacante, el cual, previa comparecencia de las personas propuestas, designará la Magistratura correspondiente, con la aprobación de la mayoría de los diputados que integren la legislatura.
+I.Contar con ciudadanía mexicana, ser originaria del Estado o con una residencia en él no menor de cinco años;
+
+*ADICIONADO, P.O. 3 DE DICIEMBRE DE 2026*
+
+II.Estar en pleno goce y ejercicio de sus derechos civiles y políticos;
+
+*ADICIONADO, P.O. 3 DE DICIEMBRE DE 2026*
+
+III.Contar con licenciatura en derecho con título registrado, expedido cuando menos cinco años antes del nombramiento;
+
+*ADICIONADO, P.O. 3 DE DICIEMBRE DE 2026*
+
+IV.Contar como mínimo con cinco años de experiencia, en materia fiscal, administrativa, de fiscalización, de responsabilidades administrativas, hechos de corrupción o rendición de cuentas;
+
+*ADICIONADO, P.O. 3 DE DICIEMBRE DE 2026*
+
+V.No pertenecer al estado eclesiástico ni ser ministro de ningún culto;
+
+*ADICIONADO, P.O. 3 DE DICIEMBRE DE 2026*
+
+VI.No haber tenido cargo de Secretario o su equivalente en el Poder Ejecutivo del Estado, Fiscal General del Estado, Senador, Diputado Federal o Local o dirigente de Partido Político durante el año previo al día de su designación;
+
+*ADICIONADO, P.O. 3 DE DICIEMBRE DE 2026*
+
+VII.No ser deudora o deudor alimentario moroso, salvo que acredite estar al corriente del pago o salde esa deuda; y
+
+*ADICIONADO, P.O. 3 DE DICIEMBRE DE 2026*
+
+VIII.No haber sido condenada por delito doloso con sanción privativa de la libertad o por sentencia que haya causado estado por faltas administrativas graves en términos de la Ley de Responsabilidades Administrativas del Estado de Aguascalientes, salvo que exista cabal cumplimiento de las penas y/o sanciones establecidas en la sentencia.
+
+*REFORMADO, P.O. 3 DE DICIEMBRE DE 2026*
+
+Las personas titulares de las Magistraturas del Tribunal de Justicia Administrativa, se elegirán de la siguiente forma:
+
+*REFORMADO, P.O. 3 DE DICIEMBRE DE 2026*
+
+La persona titular del Poder Ejecutivo del Estado, someterá una terna a consideración del Congreso del Estado por cada Magistratura vacante con su respectivo expediente, incluyendo aquellas solicitudes de ratificación, dentro de los treinta días hábiles anteriores a que se concluya el cargo, para que se designe a la persona que ocupara el cargo de persona titular de la Magistratura que corresponda, con la aprobación de la mayoría de los diputados que integren la Legislatura.
 
 Si dentro del término de siete días hábiles después de haber sometido la terna para ser titular de una Magistratura a la consideración del Congreso del Estado, éste nada resolviere, el derecho pasará a la persona titular del Poder Ejecutivo del Estado, quien nombrará a la persona que ocupará la Magistratura vacante y lo comunicará al Tribunal.
 
 Si dentro del término referido, el Congreso del Estado rechaza la terna propuesta por la persona titular del Poder Ejecutivo del Estado, ésta propondrá una nueva terna de entre la cual el Congreso del Estado deberá elegir al titular de la Magistratura en un término de cinco días hábiles.
 
 Las ausencias de las personas titulares de las Magistraturas del Tribunal de Justicia Administrativa, mayores a tres meses, se suplirán con un magistrado interino designado conforme al procedimiento establecido en este artículo. Las ausencias menores a tres meses serán suplidas conforme a lo que disponga la ley orgánica.
+
+*ADICIONADO, P.O. 3 DE DICIEMBRE DE 2026*
+
+Son causas de retiro forzoso de las personas que ocupen alguna de las Magistraturas del Tribunal de Justicia Administrativa, padecer incapacidad física o mental para desempeñar el cargo, así como cumplir setenta y cinco años de edad.
 
 ###### Artículo 50 C.
 
@@ -1364,7 +1423,9 @@ El Tribunal de Justicia Administrativa funcionará en Pleno y en Salas uniperson
 
 La ley contemplará los casos en que procedan mecanismos de mediación para la solución de conflictos administrativos, así como medidas cautelares cuando sea procedente.
 
-#### Capítulo DUODECIMO · Del Poder Judicial.
+#### CAPITULO DUODECIMO · Del Poder Judicial.
+
+*REFORMADO, P.O. 13 DE AGOSTO DE 1950*
 
 ###### Artículo 51.
 
@@ -1488,29 +1549,29 @@ Para ser titular de una Magistratura del Supremo Tribunal de Justicia y del Trib
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-I. Contar con ciudadanía mexicana por nacimiento, ser originaria del Estado o con residencia en él no menor de un año inmediatamente anteriores a la fecha de la publicación de la convocatoria a elección;
+I.- Contar con ciudadanía mexicana por nacimiento, ser originaria del Estado o con residencia en él no menor de un año inmediatamente anteriores a la fecha de la publicación de la convocatoria a elección;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-II. Poseer Título de Licenciatura en Derecho o equivalente, expedido legalmente, contar con un promedio general no menor a ocho puntos o su equivalente, y de nueve puntos o su equivalente en las materias relacionadas con el cargo al que se postula en la licenciatura, especialidad, maestría o doctorado; además, deberá acreditar que cuenta con experiencia práctica en el ejercicio de la actividad jurídica afín a su candidatura por una antigüedad mínima de tres años anteriores al día de la publicación de la convocatoria respectiva a la elección del cargo por el que se postule, conforme al proceso de evaluación establecido, con base en esta Constitución, en la Convocatoria del Congreso;
+II.- Poseer Título de Licenciatura en Derecho o equivalente, expedido legalmente, contar con un promedio general no menor a ocho puntos o su equivalente, y de nueve puntos o su equivalente en las materias relacionadas con el cargo al que se postula en la licenciatura, especialidad, maestría o doctorado; además, deberá acreditar que cuenta con experiencia práctica en el ejercicio de la actividad jurídica afín a su candidatura por una antigüedad mínima de tres años anteriores al día de la publicación de la convocatoria respectiva a la elección del cargo por el que se postule, conforme al proceso de evaluación establecido, con base en esta Constitución, en la Convocatoria del Congreso;
 
-III. (DEROGADA, P.O. 18 DE DICIEMBRE DE 2024)
+III.- (DEROGADA, P.O. 18 DE DICIEMBRE DE 2024)
 
 *REFORMADA, P.O. 5 DE JUNIO DE 2023*
 
-IV. No pertenecer al estado eclesiástico ni ser ministro de ningún culto;
+IV.- No pertenecer al estado eclesiástico ni ser ministro de ningún culto;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-V. No haber sido titular de una Secretaría o su equivalente en el Poder Ejecutivo del Estado, de la Fiscalía General del Estado, Senador o Senadora, o Diputado o Diputada Federal o Local, o dirigente de Partido Político durante el año previo al día de la publicación de la convocatoria señalada en la facción I del artículo 54 de esta Constitución;
+V.- No haber sido titular de una Secretaría o su equivalente en el Poder Ejecutivo del Estado, de la Fiscalía General del Estado, Senador o Senadora, o Diputado o Diputada Federal o Local, o dirigente de Partido Político durante el año previo al día de la publicación de la convocatoria señalada en la facción I del artículo 54 de esta Constitución;
 
 *ADICIONADA, P.O. 5 DE JUNIO DE 2023*
 
-VI. No ser deudora o deudor alimentario moroso, salvo que acredite estar al corriente del pago o salde esa deuda; y
+VI.- No ser deudora o deudor alimentario moroso, salvo que acredite estar al corriente del pago o salde esa deuda; y
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-VII. Gozar de buena reputación y no haber sido condenada por delito doloso con sanción privativa de la libertad o por sentencia que haya causado estado por faltas administrativas graves en términos de la Ley de Responsabilidades Administrativas del Estado de Aguascalientes, salvo que exista cabal cumplimiento de las penas y/o sanciones establecidas en la sentencia;
+VII.- Gozar de buena reputación y no haber sido condenada por delito doloso con sanción privativa de la libertad o por sentencia que haya causado estado por faltas administrativas graves en términos de la Ley de Responsabilidades Administrativas del Estado de Aguascalientes, salvo que exista cabal cumplimiento de las penas y/o sanciones establecidas en la sentencia;
 
 *ADICIONADA, P.O. 18 DE DICIEMBRE DE 2024*
 
@@ -1602,29 +1663,29 @@ Las personas que resulten electas durarán en su encargo nueve años y podrán s
 
 Para ser electo como persona Juzgadora se requiere:
 
-I. Contar con ciudadanía mexicana por nacimiento, originaria del Estado o con residencia en él no menor de un año inmediatamente anteriores a la fecha de la publicación de la convocatoria a elección.
+I.- Contar con ciudadanía mexicana por nacimiento, originaria del Estado o con residencia en él no menor de un año inmediatamente anteriores a la fecha de la publicación de la convocatoria a elección.
 
-II. Poseer Título de Licenciatura en Derecho expedido legalmente, contar con un promedio general no menor a ocho puntos o su equivalente, y de nueve puntos o su equivalente en las materias relacionadas con el cargo al que se postula en licenciatura, especialidad, maestría o doctorado; además, deberá acreditar que cuenta con experiencia práctica en el ejercicio de la actividad jurídica afín a su candidatura de cuando menos tres años anteriores al día de la publicación de la convocatoria respectiva a la elección del cargo por el que se postule, conforme al proceso de evaluación establecido, con base en esta Constitución y en la Convocatoria del Congreso;
+II.- Poseer Título de Licenciatura en Derecho expedido legalmente, contar con un promedio general no menor a ocho puntos o su equivalente, y de nueve puntos o su equivalente en las materias relacionadas con el cargo al que se postula en licenciatura, especialidad, maestría o doctorado; además, deberá acreditar que cuenta con experiencia práctica en el ejercicio de la actividad jurídica afín a su candidatura de cuando menos tres años anteriores al día de la publicación de la convocatoria respectiva a la elección del cargo por el que se postule, conforme al proceso de evaluación establecido, con base en esta Constitución y en la Convocatoria del Congreso;
 
-III. No pertenecer al estado eclesiástico ni ser ministro de ningún culto;
+III.- No pertenecer al estado eclesiástico ni ser ministro de ningún culto;
 
-IV. No ser persona titular de una Secretaría o su equivalente en el Poder Ejecutivo del Estado, de la Fiscalía General del Estado, personas Senadora, persona Diputada Federal o Local, o persona dirigente de Partido Político durante el año previo al día de la publicación de la convocatoria a elección;
+IV.- No ser persona titular de una Secretaría o su equivalente en el Poder Ejecutivo del Estado, de la Fiscalía General del Estado, personas Senadora, persona Diputada Federal o Local, o persona dirigente de Partido Político durante el año previo al día de la publicación de la convocatoria a elección;
 
-V. No ser persona o deudor alimentario moroso, salvo que acredite estar al corriente del pago o salde esa deuda;
+V.- No ser persona o deudor alimentario moroso, salvo que acredite estar al corriente del pago o salde esa deuda;
 
-VI. Gozar de buena reputación y no haber sido condenada por delito doloso con sanción privativa de la libertad o por sentencia que haya causado estado por faltas administrativas graves en términos de la Ley de Responsabilidades Administrativas del Estado de Aguascalientes, salvo que exista cabal cumplimiento de las penas y/o sanciones establecidas en la sentencia; y
+VI.- Gozar de buena reputación y no haber sido condenada por delito doloso con sanción privativa de la libertad o por sentencia que haya causado estado por faltas administrativas graves en términos de la Ley de Responsabilidades Administrativas del Estado de Aguascalientes, salvo que exista cabal cumplimiento de las penas y/o sanciones establecidas en la sentencia; y
 
-VII. Aprobar las evaluaciones que prevé esta Constitución.
+VII.- Aprobar las evaluaciones que prevé esta Constitución.
 
 Su número, categoría y especialidad se determinarán con base en, al menos, los siguientes parámetros:
 
-I. Conforme a las necesidades y la disponibilidad presupuestal, podrá haber, por lo menos, cinco partidos judiciales en el Estado. La ley establecerá los mecanismos para la creación de nuevos partidos judiciales. En los municipios que no sean sede de partido habrá una Unidad de Justicia que funcionará, al menos, como oficialía de partes, sede de audiencias, auxiliar de actuaría y recinto de auxilio en acceso a tecnologías de la información y comunicaciones.
+I.- Conforme a las necesidades y la disponibilidad presupuestal, podrá haber, por lo menos, cinco partidos judiciales en el Estado. La ley establecerá los mecanismos para la creación de nuevos partidos judiciales. En los municipios que no sean sede de partido habrá una Unidad de Justicia que funcionará, al menos, como oficialía de partes, sede de audiencias, auxiliar de actuaría y recinto de auxilio en acceso a tecnologías de la información y comunicaciones.
 
-II. Solo podrá haber rotación entre partidos judiciales, en el caso de las personas electas para los juzgados mixtos de primera instancia. No se entenderá como rotación el cambio de sede o partido para las personas juzgadoras electas en jurisdicción estatal.
+II.- Solo podrá haber rotación entre partidos judiciales, en el caso de las personas electas para los juzgados mixtos de primera instancia. No se entenderá como rotación el cambio de sede o partido para las personas juzgadoras electas en jurisdicción estatal.
 
-III. Conforme a las necesidades y la disponibilidad presupuestal, podrá haber cuando menos tres personas Juzgadoras en cada partido judicial, excepto en la capital del Estado en la que habrá al menos siete personas Juzgadoras mercantiles, cinco personas Juzgadoras civiles, ocho personas Juzgadoras familiares, doce personas Juzgadoras de oralidad penal, tres personas Juzgadoras laborales, y dos personas Juzgadoras de ejecución penal.
+III.- Conforme a las necesidades y la disponibilidad presupuestal, podrá haber cuando menos tres personas Juzgadoras en cada partido judicial, excepto en la capital del Estado en la que habrá al menos siete personas Juzgadoras mercantiles, cinco personas Juzgadoras civiles, ocho personas Juzgadoras familiares, doce personas Juzgadoras de oralidad penal, tres personas Juzgadoras laborales, y dos personas Juzgadoras de ejecución penal.
 
-IV. Se podrán habilitar juzgados auxiliares a efecto de evitar o disminuir rezago judicial en su caso, conforme a las reglas establecidas en la legislación secundaria. Las personas juzgadoras de estos juzgados serán las que hubieran obtenido el siguiente lugar en número de votos en las elecciones para personas Juzgadoras de primera instancia y que no hubieran accedido al cargo; en caso de declinación o imposibilidad, seguirán en orden de prelación las personas que haya obtenido mayor votación.
+IV.- Se podrán habilitar juzgados auxiliares a efecto de evitar o disminuir rezago judicial en su caso, conforme a las reglas establecidas en la legislación secundaria. Las personas juzgadoras de estos juzgados serán las que hubieran obtenido el siguiente lugar en número de votos en las elecciones para personas Juzgadoras de primera instancia y que no hubieran accedido al cargo; en caso de declinación o imposibilidad, seguirán en orden de prelación las personas que haya obtenido mayor votación.
 
 Si por necesidades del servicio se requiere la creación de juzgados y no estuviere cercano un proceso electoral ordinario para elegir personas juzgadoras, se seguirá el mismo procedimiento, en tanto se pueda convocar a elección para ese cargo. En ambas hipótesis, en caso de agotarse la lista de personas votadas sin que haya sido ocupado el cargo, una persona secretaria de Acuerdos en funciones, designada por el Órgano de Administración Judicial del Poder Judicial del Estado,, (sic) asumirá el cargo hasta en tanto se celebre la elección subsecuente. La legislación secundaria preverá el mecanismo de designación.
 
@@ -1732,23 +1793,23 @@ La controversia constitucional estatal es el mecanismo de control judicial que t
 
 La Controversia Constitucional procede dentro del plazo de 30 días naturales, contra los actos y disposiciones generales que violen esta Constitución, entre los siguientes poderes y órganos de la entidad federativa:
 
-I. El Poder Ejecutivo y el Congreso del Estado o en su caso, la Diputación Permanente;
+I.- El Poder Ejecutivo y el Congreso del Estado o en su caso, la Diputación Permanente;
 
-II. El Poder Ejecutivo y un Municipio;
+II.- El Poder Ejecutivo y un Municipio;
 
-III. El Congreso del Estado y un Municipio;
+III.- El Congreso del Estado y un Municipio;
 
-IV. Un Municipio y otro;
+IV.- Un Municipio y otro;
 
-V. Un órgano constitucional local autónomo y el Poder Ejecutivo;
+V.- Un órgano constitucional local autónomo y el Poder Ejecutivo;
 
-VI. Un órgano constitucional local autónomo y el Congreso;
+VI.- Un órgano constitucional local autónomo y el Congreso;
 
-VII. Un órgano constitucional local autónomo y otro;
+VII.- Un órgano constitucional local autónomo y otro;
 
-VIII. Un órgano constitucional autónomo local y un Municipio; y
+VIII.- Un órgano constitucional autónomo local y un Municipio; y
 
-IX. El equivalente al treinta y tres por ciento o más de las y los integrantes del Cabildo y el propio Ayuntamiento.
+IX.- El equivalente al treinta y tres por ciento o más de las y los integrantes del Cabildo y el propio Ayuntamiento.
 
 ###### Artículo 56 C.
 
@@ -1762,15 +1823,15 @@ La Acción de Inconstitucionalidad Estatal es la garantía judicial que tiene po
 
 La Acción de Inconstitucionalidad procede, dentro de los treinta días naturales siguientes a la publicación de la norma impugnada, por:
 
-I. El equivalente al treinta y tres por ciento de las y los integrantes del Congreso del Estado, en contra de las leyes estatales;
+I.- El equivalente al treinta y tres por ciento de las y los integrantes del Congreso del Estado, en contra de las leyes estatales;
 
-II. La persona titular del Poder Ejecutivo del Estado en contra de normas estatales o municipales;
+II.- La persona titular del Poder Ejecutivo del Estado en contra de normas estatales o municipales;
 
-III. La persona titular de la Fiscalía General del Estado, en contra de leyes estatales en materia sustantiva penal, así como las relacionadas en el ámbito de sus funciones que no se encuentren regulados por el Código Nacional de Procedimientos Penales;
+III.- La persona titular de la Fiscalía General del Estado, en contra de leyes estatales en materia sustantiva penal, así como las relacionadas en el ámbito de sus funciones que no se encuentren regulados por el Código Nacional de Procedimientos Penales;
 
-IV. El Municipio, por mayoría de las y los integrantes de su Ayuntamiento, en contra de leyes estatales o normas generales de otros municipios; y
+IV.- El Municipio, por mayoría de las y los integrantes de su Ayuntamiento, en contra de leyes estatales o normas generales de otros municipios; y
 
-V. Los órganos constitucionales autónomos, en contra de leyes o normas de carácter general del Congreso del Estado, del Poder Ejecutivo, otros poderes u órganos, así como de los municipios que vulneren esta Constitución.
+V.- Los órganos constitucionales autónomos, en contra de leyes o normas de carácter general del Congreso del Estado, del Poder Ejecutivo, otros poderes u órganos, así como de los municipios que vulneren esta Constitución.
 
 ###### Artículo 56 E.
 
@@ -1778,9 +1839,9 @@ V. Los órganos constitucionales autónomos, en contra de leyes o normas de car�
 
 El juicio para la protección de los derechos humanos de carácter local es procedente:
 
-I. Por leyes y normas generales, actos del Congreso del Estado, del Poder Ejecutivo y, en general, de cualquiera de las autoridades estatales, en sus respectivos casos, en ejercicio de las competencias atribuidas por la Constitución y leyes del Estado, que incidan en los derechos humanos reconocidos por esta Constitución; y
+I.- Por leyes y normas generales, actos del Congreso del Estado, del Poder Ejecutivo y, en general, de cualquiera de las autoridades estatales, en sus respectivos casos, en ejercicio de las competencias atribuidas por la Constitución y leyes del Estado, que incidan en los derechos humanos reconocidos por esta Constitución; y
 
-II. Por normas generales, actos u omisiones, de la autoridad municipal, que incidan en los derechos humanos reconocidos por esta Constitución; a excepción de actos relacionados con la resolución de conflictos jurisdiccionales y, en general, del Poder Judicial del Estado, así como en materia electoral.
+II.- Por normas generales, actos u omisiones, de la autoridad municipal, que incidan en los derechos humanos reconocidos por esta Constitución; a excepción de actos relacionados con la resolución de conflictos jurisdiccionales y, en general, del Poder Judicial del Estado, así como en materia electoral.
 
 Los jueces locales del orden común en cualquier materia tienen facultades y deberes dirigidos a aplicar e interpretar directamente los derechos humanos reconocidos en esta Constitución.
 
@@ -1790,33 +1851,33 @@ Los jueces locales del orden común en cualquier materia tienen facultades y deb
 
 Corresponde al Supremo Tribunal de Justicia del Estado:
 
-I. Conocer en los juicios civiles y penales de las instancias y recursos que sean de su competencia, conforme a las leyes secundarias.
+I.- Conocer en los juicios civiles y penales de las instancias y recursos que sean de su competencia, conforme a las leyes secundarias.
 
 *REFORMADA, P.O. 17 DE AGOSTO DE 2015*
 
-II. Conocer, en los términos de esta Constitución de los procesos que por ilícitos se sigan en contra del Gobernador, de los Diputados, del Secretario General de Gobierno, del Fiscal General del Estado, el Presidente Municipal, Regidores y Síndicos de los Ayuntamientos.
+II.- Conocer, en los términos de esta Constitución de los procesos que por ilícitos se sigan en contra del Gobernador, de los Diputados, del Secretario General de Gobierno, del Fiscal General del Estado, el Presidente Municipal, Regidores y Síndicos de los Ayuntamientos.
 
-III. (DEROGADA, P.O. 18 DE DICIEMBRE DE 2024)
+III.- (DEROGADA, P.O. 18 DE DICIEMBRE DE 2024)
 
 *REFORMADA, P.O. 8 DE AGOSTO DE 2023*
 
-IV. Resolver los medios de control de la constitucionalidad local, a través de su Sala Constitucional;
+IV.- Resolver los medios de control de la constitucionalidad local, a través de su Sala Constitucional;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-V. Conceder licencia a sus personas Magistradas en funciones para separarse de sus cargos, cuando no excedan de un mes.
+V.- Conceder licencia a sus personas Magistradas en funciones para separarse de sus cargos, cuando no excedan de un mes.
 
-VI. (DEROGADA, P.O. 8 DE AGOSTO DE 2023)
+VI.- (DEROGADA, P.O. 8 DE AGOSTO DE 2023)
 
-VII. (DEROGADA, P.O. 8 DE AGOSTO DE 2023)
+VII.- (DEROGADA, P.O. 8 DE AGOSTO DE 2023)
 
 *ADICIONADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-VIII. Expedir acuerdos generales, a fin de lograr una adecuada distribución de los asuntos de su competencia, así como para mayor prontitud en el despacho de éstos;
+VIII.- Expedir acuerdos generales, a fin de lograr una adecuada distribución de los asuntos de su competencia, así como para mayor prontitud en el despacho de éstos;
 
 *ADICIONADA [REUBICADA], P.O. 18 DE DICIEMBRE DE 2024*
 
-IX. Las demás facultades que le concede esta Constitución y las que establezca la ley que regule su estructura y funcionamiento, así como las que le confieran otros ordenamientos legales aplicables.
+IX.- Las demás facultades que le concede esta Constitución y las que establezca la ley que regule su estructura y funcionamiento, así como las que le confieran otros ordenamientos legales aplicables.
 
 ###### Artículo 58.
 
@@ -1824,7 +1885,9 @@ IX. Las demás facultades que le concede esta Constitución y las que establezca
 
 Las personas Magistradas del Supremo Tribunal de Justicia del Estado y del Tribunal de Disciplina Judicial de Aguascalientes, así como las personas Juzgadoras del Poder Judicial del Estado de Aguascalientes, antes de tomar posesión de sus cargos, deberán rendir la protesta de ley, ante el Congreso o la Diputación Permanente.
 
-#### Capítulo DECIMOTERCERO · De los Órganos Constitucionales Autónomos
+#### CAPÍTULO DECIMOTERCERO · De los Órganos Constitucionales Autónomos
+
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 8 DE NOVIEMBRE DE 2016*
 
 ###### Artículo 58 Bis.
 
@@ -1836,15 +1899,21 @@ Dichos órganos tienen como propósito atender funciones estatales coyunturales.
 
 Los órganos constitucionales autónomos del Estado de Aguascalientes, son:
 
-I. El Instituto Estatal Electoral y el Tribunal Electoral, previstos en el Artículo 17, Apartado B de esta Constitución;
+I.- El Instituto Estatal Electoral y el Tribunal Electoral, previstos en el Artículo 17, Apartado B de esta Constitución;
 
-II. La Fiscalía General del Estado, prevista en el Artículo 59 de esta Constitución;
+II.- La Fiscalía General del Estado, prevista en el Artículo 59 de esta Constitución;
 
-III. La Comisión Estatal de Derechos Humanos, prevista en el Artículo 62 de esta Constitución; y
+III.- La Comisión Estatal de Derechos Humanos, prevista en el Artículo 62 de esta Constitución; y
 
-IV. (DEROGADA, P.O. 14 DE ABRIL DE 2025)
+IV.- (DEROGADA, P.O. 14 DE ABRIL DE 2025)
 
-#### Capítulo DECIMOCUARTO · Del Sistema de Justicia Penal Acusatorio, el Ministerio Público, el Sistema de Seguridad Pública y los Derechos Humanos.
+*ADICIONADA, P.O. 3 DE DICIEMBRE DE 2026*
+
+V.-El Tribunal de Justicia Administrativa del Estado de Aguascalientes, previsto en el artículo 50 A de esta Constitución.
+
+*[N. DE E. REUBICADO -ANTES CAPÍTULO DÉCIMOTERCERO-, P.O. 8 DE NOVIEMBRE DE 2016]*
+
+#### CAPITULO DECIMOCUARTO · Del Sistema de Justicia Penal Acusatorio, el Ministerio Público, el Sistema de Seguridad Pública y los Derechos Humanos.
 
 ###### Artículo 58 A.
 
@@ -1866,31 +1935,31 @@ No podrá aplicarse pena alguna si la acción u omisión no han sido realizadas 
 
 El proceso penal será acusatorio y oral, y se regirá por los siguientes principios:
 
-I. El proceso penal tendrá por objeto el esclarecimiento de los hechos, proteger al inocente, procurar que el culpable no quede impune y que los daños causados por el delito se reparen;
+I.- El proceso penal tendrá por objeto el esclarecimiento de los hechos, proteger al inocente, procurar que el culpable no quede impune y que los daños causados por el delito se reparen;
 
-II. El proceso penal fomentará la aplicación de los criterios de oportunidad y evitará el ejercicio compulsivo de la acción penal;
+II.- El proceso penal fomentará la aplicación de los criterios de oportunidad y evitará el ejercicio compulsivo de la acción penal;
 
-III. Toda audiencia se desarrollará en presencia del juez, sin que pueda delegar en ninguna persona la producción o desahogo y la valoración de las pruebas, la cual deberá realizarse de manera libre y lógica;
+III.- Toda audiencia se desarrollará en presencia del juez, sin que pueda delegar en ninguna persona la producción o desahogo y la valoración de las pruebas, la cual deberá realizarse de manera libre y lógica;
 
-IV. Para los efectos de la sentencia sólo se considerarán como prueba aquellas que hayan sido producidas o desahogadas en la audiencia de juicio. La ley establecerá las excepciones y los requisitos para admitir en juicio la prueba anticipada, que por su naturaleza requiera desahogo previo. Los jueces tomarán conocimiento personal del material probatorio introducido en la audiencia y escucharán directamente los argumentos de las partes con la presencia interrumpida de los sujetos procesales que deben participar en ella conforme a la ley;
+IV.- Para los efectos de la sentencia sólo se considerarán como prueba aquellas que hayan sido producidas o desahogadas en la audiencia de juicio. La ley establecerá las excepciones y los requisitos para admitir en juicio la prueba anticipada, que por su naturaleza requiera desahogo previo. Los jueces tomarán conocimiento personal del material probatorio introducido en la audiencia y escucharán directamente los argumentos de las partes con la presencia interrumpida de los sujetos procesales que deben participar en ella conforme a la ley;
 
-V. El juicio se celebrará ante un juez que no haya conocido del caso previamente. La presentación de los argumentos y los elementos probatorios se desarrollará de manera pública, contradictoria y oral;
+V.- El juicio se celebrará ante un juez que no haya conocido del caso previamente. La presentación de los argumentos y los elementos probatorios se desarrollará de manera pública, contradictoria y oral;
 
-VI. La producción de las pruebas, el debate y la emisión de la resolución, se desarrollarán ante el juez y las partes en audiencia que será continua, sucesiva y secuencial, salvo casos excepcionales previstos en la ley;
+VI.- La producción de las pruebas, el debate y la emisión de la resolución, se desarrollarán ante el juez y las partes en audiencia que será continua, sucesiva y secuencial, salvo casos excepcionales previstos en la ley;
 
-VII. La carga de la prueba para demostrar la culpabilidad corresponde a la parte acusadora. Las partes tendrán igualdad procesal para sostener la acusación o la defensa, respectivamente;
+VII.- La carga de la prueba para demostrar la culpabilidad corresponde a la parte acusadora. Las partes tendrán igualdad procesal para sostener la acusación o la defensa, respectivamente;
 
-VIII. Ningún juzgador podrá tratar asuntos que estén sujetos a proceso con cualquiera de las partes sin que esté presente la otra, respetando en todo momento el principio de contradicción. Todo acto jurisdiccional debe ser público, salvo las excepciones fundadas que establezca la Constitución Política de los Estados Unidos Mexicanos;
+VIII.- Ningún juzgador podrá tratar asuntos que estén sujetos a proceso con cualquiera de las partes sin que esté presente la otra, respetando en todo momento el principio de contradicción. Todo acto jurisdiccional debe ser público, salvo las excepciones fundadas que establezca la Constitución Política de los Estados Unidos Mexicanos;
 
-IX. Las partes podrán debatir los hechos y argumentos de la contraparte, y controvertir cualquier medio de prueba durante el juicio;
+IX.- Las partes podrán debatir los hechos y argumentos de la contraparte, y controvertir cualquier medio de prueba durante el juicio;
 
-X. El Ministerio Público y el Juez garantizarán la asistencia, acompañamiento, protección e intervención de las víctimas del delito;
+X.- El Ministerio Público y el Juez garantizarán la asistencia, acompañamiento, protección e intervención de las víctimas del delito;
 
-XI. Una vez iniciado el proceso penal, siempre y cuando no exista oposición del imputado, se podrá decretar su terminación anticipada en los supuestos y bajo las modalidades que determine la ley. Si el imputado reconoce ante la autoridad judicial, voluntariamente y con conocimiento de las consecuencias, su participación en el hecho punible y existen medios de convicción suficientes para corroborar la imputación, el juez citará a audiencia donde emitirá sentencia. La ley establecerá los beneficios que se podrán otorgar al imputado cuando acepte su responsabilidad;
+XI.- Una vez iniciado el proceso penal, siempre y cuando no exista oposición del imputado, se podrá decretar su terminación anticipada en los supuestos y bajo las modalidades que determine la ley. Si el imputado reconoce ante la autoridad judicial, voluntariamente y con conocimiento de las consecuencias, su participación en el hecho punible y existen medios de convicción suficientes para corroborar la imputación, el juez citará a audiencia donde emitirá sentencia. La ley establecerá los beneficios que se podrán otorgar al imputado cuando acepte su responsabilidad;
 
-XII. El juez sólo condenará cuando exista convicción fundada y motivada de la existencia del delito y la culpabilidad del procesado; y
+XII.- El juez sólo condenará cuando exista convicción fundada y motivada de la existencia del delito y la culpabilidad del procesado; y
 
-XIII. El proceso penal se realizará respetando los derechos humanos, fundamentales y garantías de las personas, previstas en la Constitución Política de los Estados Unidos Mexicanos, en el Derecho Internacional de los Derechos Humanos del que el Estado Mexicano sea parte, ésta Constitución y toda normatividad que derive de ellos, para garantizar el respeto de la dignidad del ser humano. Cualquier prueba, audiencia o actuación procesal realizada, obtenida, incorporada o producida con violación de derechos humanos serán nulas. La ley sancionará la simulación o alteración de pruebas por las partes en el proceso.
+XIII.- El proceso penal se realizará respetando los derechos humanos, fundamentales y garantías de las personas, previstas en la Constitución Política de los Estados Unidos Mexicanos, en el Derecho Internacional de los Derechos Humanos del que el Estado Mexicano sea parte, ésta Constitución y toda normatividad que derive de ellos, para garantizar el respeto de la dignidad del ser humano. Cualquier prueba, audiencia o actuación procesal realizada, obtenida, incorporada o producida con violación de derechos humanos serán nulas. La ley sancionará la simulación o alteración de pruebas por las partes en el proceso.
 
 Estos principios se observarán también en las audiencias preliminares al juicio.
 
@@ -1948,23 +2017,23 @@ Para ser titular de la Fiscalía General del Estado se requiere:
 
 *REFORMADA, P.O. 4 DE DICIEMBRE DE 2025*
 
-I. Ser ciudadano mexicano por nacimiento, originario del Estado o con residencia en él no menor de cinco años inmediatamente anteriores a la fecha de la designación;
+I.- Ser ciudadano mexicano por nacimiento, originario del Estado o con residencia en él no menor de cinco años inmediatamente anteriores a la fecha de la designación;
 
 *REFORMADA, P.O. 4 DE DICIEMBRE DE 2025*
 
-II. Poseer Título de Licenciado en Derecho con una antigüedad mínima de diez años el día de la designación;
+II.- Poseer Título de Licenciado en Derecho con una antigüedad mínima de diez años el día de la designación;
 
 *REFORMADA, P.O. 4 DE DICIEMBRE DE 2025*
 
-III. Tener cuando menos 35 años cumplidos el día de la designación;
+III.- Tener cuando menos 35 años cumplidos el día de la designación;
 
 *REFORMADA, P.O. 4 DE DICIEMBRE DE 2025*
 
-IV. No pertenecer al estado eclesiástico ni ser ministro de ningún culto; y
+IV.- No pertenecer al estado eclesiástico ni ser ministro de ningún culto; y
 
 *REFORMADA [N. DE E. REPUBLICADA], P.O. 4 DE DICIEMBRE DE 2025*
 
-V. No haber tenido el cargo de Senador, Diputado Federal o Local o dirigente de Partido Político durante el año previo al día de su designación, ni haber sido titular de la Fiscalía General del estado de Aguascalientes o su equivalente.
+V.- No haber tenido el cargo de Senador, Diputado Federal o Local o dirigente de Partido Político durante el año previo al día de su designación, ni haber sido titular de la Fiscalía General del estado de Aguascalientes o su equivalente.
 
 ###### Artículo 59 A.
 
@@ -1972,35 +2041,33 @@ V. No haber tenido el cargo de Senador, Diputado Federal o Local o dirigente de 
 
 Para proteger los derechos de las mujeres a una vida libre de violencias, las instituciones de procuración de justicia deberán contar con fiscalías o unidades especializadas de investigación de delitos relacionados con las violencias de género contra las mujeres.
 
-###### Artículo 59 A.
-
-*[N. DE E. DEL ANALISIS AL PRESENTE ARTÍCULO SE ADVIERTE QUE SU CONTENIDO ACTUAL, FORMABA PARTE DEL ARTÍCULO 59, MISMO QUE FUE REFORMADO EN ESTA MISMA FECHA.]*
+[N. DE E. DEL ANALISIS AL PRESENTE ARTÍCULO SE ADVIERTE QUE SU CONTENIDO ACTUAL, FORMABA PARTE DEL ARTÍCULO 59, MISMO QUE FUE REFORMADO EN ESTA MISMA FECHA.]
 
 *ADICIONADO, P.O. 4 DE DICIEMBRE DE 2025*
 
-El Ministerio Público se organizará en una Fiscalía General del Estado como órgano autónomo con personalidad jurídica y patrimonio propio, misma que ejercerá las funciones previstas en el Artículo 21 de la Constitución Política de los Estados Unidos Mexicanos con apego a los principios de legalidad, objetividad, imparcialidad, eficiencia, profesionalismo, responsabilidad, honradez y respeto a los derechos humanos, en los términos que disponga la Ley del Servicio Profesional de Carrera Ministerial para el Estado de Aguascalientes y las demás leyes aplicables en la materia.
+Artículo 59 A.- El Ministerio Público se organizará en una Fiscalía General del Estado como órgano autónomo con personalidad jurídica y patrimonio propio, misma que ejercerá las funciones previstas en el Artículo 21 de la Constitución Política de los Estados Unidos Mexicanos con apego a los principios de legalidad, objetividad, imparcialidad, eficiencia, profesionalismo, responsabilidad, honradez y respeto a los derechos humanos, en los términos que disponga la Ley del Servicio Profesional de Carrera Ministerial para el Estado de Aguascalientes y las demás leyes aplicables en la materia.
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 26 DE FEBRERO DE 2026*
 
 El Fiscal General del Estado durará en su cargo nueve años y será designado y removido conforme a lo siguiente:
 
-I. Treinta días antes de concluir el período para el cual fue designado el Fiscal General del Estado, o en su caso, a partir de su ausencia definitiva, el Congreso del Estado tendrá quince días naturales para integrar una lista de cinco candidatos aprobada por las dos terceras partes de los diputados que integran el Congreso del Estado, misma que enviará al Poder Ejecutivo;
+I.- Treinta días antes de concluir el período para el cual fue designado el Fiscal General del Estado, o en su caso, a partir de su ausencia definitiva, el Congreso del Estado tendrá quince días naturales para integrar una lista de cinco candidatos aprobada por las dos terceras partes de los diputados que integran el Congreso del Estado, misma que enviará al Poder Ejecutivo;
 
-II. Recibida la lista a que se refiere la Fracción anterior, el Poder Ejecutivo formulará una terna y la remitirá al Congreso del Estado en un plazo no mayor a cinco días naturales contados a partir de que haya recibido la lista de candidatos.
+II.- Recibida la lista a que se refiere la Fracción anterior, el Poder Ejecutivo formulará una terna y la remitirá al Congreso del Estado en un plazo no mayor a cinco días naturales contados a partir de que haya recibido la lista de candidatos.
 
 Si el Poder Ejecutivo no recibe la lista en el plazo señalado en la Fracción I, enviará libremente al Congreso del Estado una terna;
 
-III. Recibida la terna por el Congreso del Estado, se turnará a la Comisión de Justicia para que, previa comparecencia de las personas propuestas, rinda el informe respectivo y el Pleno designe al Fiscal General del Estado con el voto de las dos terceras partes de los diputados que integran el Congreso. La designación deberá realizarse dentro del plazo de ocho días naturales contados a partir de que el Congreso reciba la terna.
+III.- Recibida la terna por el Congreso del Estado, se turnará a la Comisión de Justicia para que, previa comparecencia de las personas propuestas, rinda el informe respectivo y el Pleno designe al Fiscal General del Estado con el voto de las dos terceras partes de los diputados que integran el Congreso. La designación deberá realizarse dentro del plazo de ocho días naturales contados a partir de que el Congreso reciba la terna.
 
 En caso de que el Poder Ejecutivo no envíe la terna al Congreso del Estado, éste tendrá cinco días para designar al Fiscal General del Estado de entre los candidatos de la lista que señala la Fracción I.
 
 Si el Congreso del Estado no hace la designación en el plazo establecido, el Poder Ejecutivo, en un término no mayor a cinco días naturales, designará al Fiscal General del Estado de entre los candidatos que integren la lista referida en la Fracción I, o en su caso de la terna respectiva;
 
-IV. El Fiscal General del Estado podrá ser removido por el Ejecutivo Estatal por las causas graves que establezcan las Leyes. La remoción podrá ser objetada por el voto de la mayoría calificada de los miembros que integran el Congreso del Estado dentro de un plazo de diez días naturales, previo informe que para el efecto emita la Comisión de Justicia, en cuyo caso el Fiscal General del Estado será restituido en el ejercicio de sus funciones. Si el Congreso del Estado no se pronuncia al respecto, se entenderá que no existe objeción a la remoción;
+IV.- El Fiscal General del Estado podrá ser removido por el Ejecutivo Estatal por las causas graves que establezcan las Leyes. La remoción podrá ser objetada por el voto de la mayoría calificada de los miembros que integran el Congreso del Estado dentro de un plazo de diez días naturales, previo informe que para el efecto emita la Comisión de Justicia, en cuyo caso el Fiscal General del Estado será restituido en el ejercicio de sus funciones. Si el Congreso del Estado no se pronuncia al respecto, se entenderá que no existe objeción a la remoción;
 
-V. En los recesos del Congreso del Estado, la Diputación Permanente lo convocará de inmediato a período extraordinario para la designación o formulación de objeción a la remoción del Fiscal General del Estado; y
+V.- En los recesos del Congreso del Estado, la Diputación Permanente lo convocará de inmediato a período extraordinario para la designación o formulación de objeción a la remoción del Fiscal General del Estado; y
 
-VI. Las ausencias temporales del Fiscal General del Estado serán suplidas en los términos que determiné la ley. En caso de renuncia, esta deberá ser presentada al Congreso del Estado para su aprobación.
+VI.- Las ausencias temporales del Fiscal General del Estado serán suplidas en los términos que determiné la ley. En caso de renuncia, esta deberá ser presentada al Congreso del Estado para su aprobación.
 
 Si la renuncia o ausencia definitiva ocurre dentro de los primeros cinco años del nombramiento, será designado un sustituto para concluir el periodo. Si ocurre durante los últimos dos años, el Congreso nombrará al sustituto por un periodo de siete años.
 
@@ -2012,21 +2079,21 @@ Quien se haya desempeñado como Fiscal General del Estado, no podrá ser reelect
 
 El Ministerio Público estará sujeto a lo siguiente:
 
-I. La investigación de los delitos corresponde al Ministerio Público y a las policías, las cuáles actuarán bajo la conducción y mando de aquél en el ejercicio de esta función;
+I.- La investigación de los delitos corresponde al Ministerio Público y a las policías, las cuáles actuarán bajo la conducción y mando de aquél en el ejercicio de esta función;
 
 *REFORMADA, P.O. 28 DE JULIO DE 2014*
 
-II. El ejercicio de la acción penal ante los tribunales corresponde al Ministerio Público. La ley determinará los casos en que los particulares podrán ejercer la acción penal ante la autoridad judicial. El Ministerio Público podrá considerar criterios de oportunidad para el ejercicio de la acción penal, en los supuestos y condiciones que fije la ley;
+II.- El ejercicio de la acción penal ante los tribunales corresponde al Ministerio Público. La ley determinará los casos en que los particulares podrán ejercer la acción penal ante la autoridad judicial. El Ministerio Público podrá considerar criterios de oportunidad para el ejercicio de la acción penal, en los supuestos y condiciones que fije la ley;
 
-III. El Ministerio Público procurará que los juicios se sigan con toda regularidad para que la administración de justicia sea pronta y expedita, pedir la aplicación de las penas e intervenir en todos los negocios que la Ley determine;
+III.- El Ministerio Público procurará que los juicios se sigan con toda regularidad para que la administración de justicia sea pronta y expedita, pedir la aplicación de las penas e intervenir en todos los negocios que la Ley determine;
 
-IV. El Ministerio Público deberá garantizar la protección de las víctimas, ofendidos, testigos y en general de todos los sujetos que intervengan en el proceso. Los jueces deberán vigilar el cumplimiento de esta obligación;
+IV.- El Ministerio Público deberá garantizar la protección de las víctimas, ofendidos, testigos y en general de todos los sujetos que intervengan en el proceso. Los jueces deberán vigilar el cumplimiento de esta obligación;
 
-V. La Ley establecerá los casos en que proceda la impugnación de las resoluciones del Ministerio Público del Estado, así como las sanciones aplicables a aquellas personas que las interpongan de manera dolosa; y
+V.- La Ley establecerá los casos en que proceda la impugnación de las resoluciones del Ministerio Público del Estado, así como las sanciones aplicables a aquellas personas que las interpongan de manera dolosa; y
 
 *REFORMADA, P.O. 8 DE AGOSTO DE 2023*
 
-VI. Las condiciones para el ingreso, formación y permanencia, exámenes, sanciones y bajas de los agentes del Ministerio Público y del resto del personal que conforma la Fiscalía General se regirán por lo dispuesto en las leyes que emita el Congreso del Estado en materia del Servicio Profesional de Carrera Ministerial para el Estado de Aguascalientes, observando lo establecido en la legislación federal.
+VI.- Las condiciones para el ingreso, formación y permanencia, exámenes, sanciones y bajas de los agentes del Ministerio Público y del resto del personal que conforma la Fiscalía General se regirán por lo dispuesto en las leyes que emita el Congreso del Estado en materia del Servicio Profesional de Carrera Ministerial para el Estado de Aguascalientes, observando lo establecido en la legislación federal.
 
 ###### Artículo 60 A.
 
@@ -2042,23 +2109,23 @@ Las instituciones de seguridad pública serán de carácter civil, disciplinado 
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2010*
 
-I. Sus integrantes deberán coordinarse con las instituciones policiales federales, en los términos de la legislación aplicable;
+I.- Sus integrantes deberán coordinarse con las instituciones policiales federales, en los términos de la legislación aplicable;
 
 *REFORMADA, P.O. 8 DE AGOSTO DE 2023*
 
-II. Los integrantes de las instituciones de seguridad pública estatal estarán sujetos a un sistema de desarrollo policial que comprenderá los esquemas de servicio de carrera, profesionalización, certificación y su régimen disciplinario en los términos de la Ley de la materia. La ley establecerá un organismo de servicios periciales, dotado de autonomía técnica y de presupuesto para la prestación de servicios periciales.
+II.- Los integrantes de las instituciones de seguridad pública estatal estarán sujetos a un sistema de desarrollo policial que comprenderá los esquemas de servicio de carrera, profesionalización, certificación y su régimen disciplinario en los términos de la Ley de la materia. La ley establecerá un organismo de servicios periciales, dotado de autonomía técnica y de presupuesto para la prestación de servicios periciales.
 
 *REFORMADA, P.O. 12 DE AGOSTO DE 2024*
 
-III. Se deberán integrar y mantener actualizadas permanentemente las bases de datos criminalísticos y del personal de las instituciones de seguridad pública;
+III.- Se deberán integrar y mantener actualizadas permanentemente las bases de datos criminalísticos y del personal de las instituciones de seguridad pública;
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2010*
 
-IV. Se garantizará la formulación y ejecución de políticas públicas tendientes a prevenir la comisión de delitos, así como la participación social en los procesos de evaluación de dichas políticas de prevención del delito; y
+IV.- Se garantizará la formulación y ejecución de políticas públicas tendientes a prevenir la comisión de delitos, así como la participación social en los procesos de evaluación de dichas políticas de prevención del delito; y
 
 *REFORMADA, P.O. 28 DE DICIEMBRE DE 2010*
 
-V. Los agentes del Ministerio Público, los peritos y los miembros de las instituciones policiales del Estado y los Municipios, podrán ser separados de sus cargos si no cumplen con los requisitos que las leyes vigentes en el momento del acto señalen para permanecer en dichas instituciones, o removidos por incurrir en responsabilidad en el desempeño de sus funciones. Si la autoridad jurisdiccional resolviere que la separación, remoción, baja, cese o cualquier otra forma de terminación del servicio fue injustificada, el Estado sólo estará obligado a pagar la indemnización y demás prestaciones a que tenga derecho, sin que en ningún caso proceda su reincorporación al servicio, cualquiera que sea el resultado del juicio o medio de defensa que se hubiere promovido.
+V.- Los agentes del Ministerio Público, los peritos y los miembros de las instituciones policiales del Estado y los Municipios, podrán ser separados de sus cargos si no cumplen con los requisitos que las leyes vigentes en el momento del acto señalen para permanecer en dichas instituciones, o removidos por incurrir en responsabilidad en el desempeño de sus funciones. Si la autoridad jurisdiccional resolviere que la separación, remoción, baja, cese o cualquier otra forma de terminación del servicio fue injustificada, el Estado sólo estará obligado a pagar la indemnización y demás prestaciones a que tenga derecho, sin que en ningún caso proceda su reincorporación al servicio, cualquiera que sea el resultado del juicio o medio de defensa que se hubiere promovido.
 
 *REFORMADO, P.O. 28 DE DICIEMBRE DE 2010*
 
@@ -2124,7 +2191,9 @@ La Ley establecerá las bases del servicio profesional en el organismo.
 
 (DEROGADO, P.O. 14 DE ABRIL DE 2025)
 
-#### Capítulo DECIMOQUINTO · De la Hacienda Pública.
+*[N. DE E. REUBICADO -ANTES CAPÍTULO DÉCIMOCUARTO-, P.O. 8 DE NOVIEMBRE DE 2016]*
+
+#### CAPITULO DECIMOQUINTO · De la Hacienda Pública.
 
 ###### Artículo 63.
 
@@ -2172,7 +2241,9 @@ IV. Las remuneraciones y sus tabuladores serán públicos, y deberán especifica
 
 V. El Congreso del Estado expedirá las leyes para hacer efectivo el contenido del presente artículo y las disposiciones constitucionales relativas, y para sancionar penal y administrativamente las conductas que impliquen el incumplimiento o la elusión por simulación de lo establecido en este Artículo.
 
-#### Capítulo DECIMOSEXTO · Del Municipio.
+*[N. DE E. REUBICADO -ANTES CAPÍTULO DÉCIMOQUINTO-, P.O. 8 DE NOVIEMBRE DE 2016]*
+
+#### CAPITULO DECIMOSEXTO · Del Municipio.
 
 ###### Artículo 66.
 
@@ -2226,23 +2297,23 @@ Para ser Presidente Municipal, Regidor o Síndico de un Ayuntamiento se requiere
 
 *REFORMADA, P.O. 10 DE JUNIO DE 2024*
 
-I. Ser ciudadano mexicano, en goce y ejercicio de sus derechos;
+I.- Ser ciudadano mexicano, en goce y ejercicio de sus derechos;
 
 *REFORMADA, P.O. 5 DE JUNIO DE 2023*
 
-II. Tener 18 años cumplidos el día de la elección;
+II.- Tener 18 años cumplidos el día de la elección;
 
 *REFORMADA, P.O. 5 DE JUNIO DE 2023*
 
-III. Ser originario del Municipio o tener una residencia en él no menor de dos años, inmediatamente anteriores al día de la elección;
+III.- Ser originario del Municipio o tener una residencia en él no menor de dos años, inmediatamente anteriores al día de la elección;
 
 *ADICIONADA, P.O. 5 DE JUNIO DE 2023*
 
-IV. No ser deudora o deudor alimentario moroso, salvo que acredite estar al corriente del pago o salde esa deuda; y
+IV.- No ser deudora o deudor alimentario moroso, salvo que acredite estar al corriente del pago o salde esa deuda; y
 
 *ADICIONADA, P.O. 5 DE JUNIO DE 2023*
 
-V. No haber sido condenado mediante sentencia ejecutoria por delito doloso de acoso, abuso sexual violencia de género y/o violencia familiar, por delitos de hechos de corrupción o de los previstos como tipos penales protectores de la administración pública, por el delito o infracción a la normatividad electoral consistente en violencia política contra las mujeres en razón de género o por sentencia que haya causado estado por Faltas Administrativas Graves en términos de la Ley de Responsabilidades Administrativas del Estado de Aguascalientes, salvo que exista cabal cumplimiento de las penas y/o sanciones establecidas en la sentencia.
+V.- No haber sido condenado mediante sentencia ejecutoria por delito doloso de acoso, abuso sexual violencia de género y/o violencia familiar, por delitos de hechos de corrupción o de los previstos como tipos penales protectores de la administración pública, por el delito o infracción a la normatividad electoral consistente en violencia política contra las mujeres en razón de género o por sentencia que haya causado estado por Faltas Administrativas Graves en términos de la Ley de Responsabilidades Administrativas del Estado de Aguascalientes, salvo que exista cabal cumplimiento de las penas y/o sanciones establecidas en la sentencia.
 
 *REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
 
@@ -2306,15 +2377,15 @@ Para cualquier tipo de concesión de los servicios públicos municipales conside
 
 El objeto de las Leyes de competencia municipal, será establecer:
 
-I. Las bases generales de la administración pública municipal y del procedimiento administrativo, incluyendo los medios de impugnación y los órganos para dirimir las controversias entre dicha administración y los particulares, con sujeción a los principios de igualdad, publicidad, audiencia y legalidad.
+I.- Las bases generales de la administración pública municipal y del procedimiento administrativo, incluyendo los medios de impugnación y los órganos para dirimir las controversias entre dicha administración y los particulares, con sujeción a los principios de igualdad, publicidad, audiencia y legalidad.
 
-II. Los casos en que se requiera el acuerdo de las dos terceras partes de los miembros de los Ayuntamientos para dictar resoluciones que afecten el patrimonio inmobiliario municipal o para celebrar actos o convenios que comprometan al Municipio por un plazo mayor al periodo del Ayuntamiento.
+II.- Los casos en que se requiera el acuerdo de las dos terceras partes de los miembros de los Ayuntamientos para dictar resoluciones que afecten el patrimonio inmobiliario municipal o para celebrar actos o convenios que comprometan al Municipio por un plazo mayor al periodo del Ayuntamiento.
 
-III. Las normas de aplicación general para celebrar los convenios a que se refieren tanto las fracciones III y IV del Artículo 115, como el segundo párrafo de la fracción VII del Artículo 116, de la Constitución Política de los Estados Unidos Mexicanos.
+III.- Las normas de aplicación general para celebrar los convenios a que se refieren tanto las fracciones III y IV del Artículo 115, como el segundo párrafo de la fracción VII del Artículo 116, de la Constitución Política de los Estados Unidos Mexicanos.
 
-IV. El procedimiento y condiciones para que el Gobierno Estatal asuma una función o servicio municipal cuando, al no existir el convenio correspondiente, la Legislatura Estatal considere que el Municipio de que se trate esté imposibilitado para ejercerlo o prestarlo; en este caso, será necesaria solicitud previa del Ayuntamiento respectivo, aprobada por cuando menos las dos terceras partes de sus integrantes; y
+IV.- El procedimiento y condiciones para que el Gobierno Estatal asuma una función o servicio municipal cuando, al no existir el convenio correspondiente, la Legislatura Estatal considere que el Municipio de que se trate esté imposibilitado para ejercerlo o prestarlo; en este caso, será necesaria solicitud previa del Ayuntamiento respectivo, aprobada por cuando menos las dos terceras partes de sus integrantes; y
 
-V. Las disposiciones aplicables en los Municipios que no cuenten con los Bandos o Reglamentos correspondientes.
+V.- Las disposiciones aplicables en los Municipios que no cuenten con los Bandos o Reglamentos correspondientes.
 
 ###### Artículo 69.
 
@@ -2322,23 +2393,23 @@ V. Las disposiciones aplicables en los Municipios que no cuenten con los Bandos 
 
 Los Municipios tendrán a su cargo las funciones y servicios públicos siguientes:
 
-I. Agua potable, drenaje, alcantarillado, tratamiento y disposición de sus aguas residuales.
+I.- Agua potable, drenaje, alcantarillado, tratamiento y disposición de sus aguas residuales.
 
-II. Alumbrado público.
+II.- Alumbrado público.
 
-III. Limpia, recolección, traslado, tratamiento y disposición final de residuos.
+III.- Limpia, recolección, traslado, tratamiento y disposición final de residuos.
 
-IV. Mercados y centrales de abasto.
+IV.- Mercados y centrales de abasto.
 
-V. Panteones.
+V.- Panteones.
 
-VI. Rastro.
+VI.- Rastro.
 
-VII. Calles, parques, jardines y su equipamiento.
+VII.- Calles, parques, jardines y su equipamiento.
 
-VIII. Seguridad pública, en los términos del Artículo 21 de la Constitución Federal, policía preventiva municipal y tránsito; y
+VIII.- Seguridad pública, en los términos del Artículo 21 de la Constitución Federal, policía preventiva municipal y tránsito; y
 
-IX. Los demás que el Congreso del Estado determine, según las condiciones territoriales y socioeconómicas de cada Municipio, así como su capacidad administrativa y financiera.
+IX.- Los demás que el Congreso del Estado determine, según las condiciones territoriales y socioeconómicas de cada Municipio, así como su capacidad administrativa y financiera.
 
 Sin perjuicio de su competencia constitucional, en el desempeño de las funciones o la prestación de los servicios a su cargo, los Municipios observarán lo dispuesto por las Leyes Federales y Estatales.
 
@@ -2356,13 +2427,13 @@ Los Municipios se regirán por el principio de Gobierno Abierto, por lo cual tie
 
 Los Municipios administrarán libremente su Hacienda, la cual se formará de los rendimientos de los bienes que les pertenezcan, así como de las contribuciones y otros ingresos que el Congreso del Estado establezca a su favor, y en todo caso:
 
-I. Percibirán las contribuciones, incluyendo tasas adicionales, que establezca el estado sobre la propiedad inmobiliaria, de su fraccionamiento, división, consolidación, traslación y mejora, así como las que tengan por base el cambio de valor de los inmuebles.
+I.- Percibirán las contribuciones, incluyendo tasas adicionales, que establezca el estado sobre la propiedad inmobiliaria, de su fraccionamiento, división, consolidación, traslación y mejora, así como las que tengan por base el cambio de valor de los inmuebles.
 
 Los Municipios podrán celebrar convenios con el Estado para que éste se haga cargo de algunas de las funciones relacionadas con la administración de esas contribuciones.
 
-II. Las participaciones federales que serán cubiertas por la Federación a los Municipios con arreglo a las bases, montos y plazos que anualmente se determinen por el Congreso del Estado.
+II.- Las participaciones federales que serán cubiertas por la Federación a los Municipios con arreglo a las bases, montos y plazos que anualmente se determinen por el Congreso del Estado.
 
-III. Los ingresos derivados de la prestación de servicios públicos a su cargo.
+III.- Los ingresos derivados de la prestación de servicios públicos a su cargo.
 
 *REFORMADO, P.O. 10 DE DICIEMBRE DE 2018*
 
@@ -2384,37 +2455,37 @@ Los Municipios, en los términos de las Leyes Federales y Estatales relativas, e
 
 *REFORMADA, P.O. 27 DE DICIEMBRE DE 2021*
 
-I. Formular, aprobar y administrar la zonificación y planes de desarrollo urbano municipal, así como los planes en materia de movilidad y seguridad vial.
+I.- Formular, aprobar y administrar la zonificación y planes de desarrollo urbano municipal, así como los planes en materia de movilidad y seguridad vial.
 
-II. Participar en la creación y administración de sus reservas territoriales.
+II.- Participar en la creación y administración de sus reservas territoriales.
 
-III. Participar en la formulación de planes de desarrollo regional, los cuales deberán estar en concordancia con los planes generales de la materia. Cuando la Federación o el Estado elaboren proyectos de desarrollo regional deberán asegurar la participación de los Municipios.
+III.- Participar en la formulación de planes de desarrollo regional, los cuales deberán estar en concordancia con los planes generales de la materia. Cuando la Federación o el Estado elaboren proyectos de desarrollo regional deberán asegurar la participación de los Municipios.
 
-IV. Autorizar, controlar y vigilar la utilización del suelo, en el ámbito de su competencia, en sus jurisdicciones territoriales.
+IV.- Autorizar, controlar y vigilar la utilización del suelo, en el ámbito de su competencia, en sus jurisdicciones territoriales.
 
-V. Intervenir en la regularización de la tenencia de la tierra urbana.
+V.- Intervenir en la regularización de la tenencia de la tierra urbana.
 
-VI. Otorgar licencias y permisos para construcciones.
+VI.- Otorgar licencias y permisos para construcciones.
 
-VII. Participar en la creación y administración de zonas de reservas ecológicas, y en la elaboración y aplicación de programas de ordenamiento en esta materia.
+VII.- Participar en la creación y administración de zonas de reservas ecológicas, y en la elaboración y aplicación de programas de ordenamiento en esta materia.
 
-VIII. Intervenir en la formulación y aplicación de programas de transporte público de pasajeros cuando aquellos afecten su ámbito territorial.
+VIII.- Intervenir en la formulación y aplicación de programas de transporte público de pasajeros cuando aquellos afecten su ámbito territorial.
 
-IX. Celebrar convenios para la administración y custodia de las zonas federales.
+IX.- Celebrar convenios para la administración y custodia de las zonas federales.
 
 En lo conducente y de conformidad a los fines señalados en el párrafo tercero del Artículo 27 de la Constitución Política de los Estados Unidos Mexicanos, se expedirán los reglamentos y disposiciones administrativas que fueren necesarios.
 
 *REFORMADA, P.O. 24 DE JULIO DE 2023*
 
-X. Elaborar las tablas de valores unitarios de suelo y construcciones, y someterlas a la aprobación del Congreso, para que sirvan de base para el cobro de contribuciones sobre la propiedad inmobiliaria;
+X.- Elaborar las tablas de valores unitarios de suelo y construcciones, y someterlas a la aprobación del Congreso, para que sirvan de base para el cobro de contribuciones sobre la propiedad inmobiliaria;
 
 *REFORMADA, P.O. 4 DE DICIEMBRE DE 2025*
 
-XI. La Policía Preventiva Municipal estará al mando del Presidente Municipal, en los términos de la Ley del Sistema Estatal de Seguridad Pública del Estado. Aquélla acatará las órdenes que el Gobernador del Estado le transmita en los casos en que éste juzgue como de fuerza mayor o alteración grave del orden público y cuando así se disponga en los convenios o en las normas correspondientes.
+XI.- La Policía Preventiva Municipal estará al mando del Presidente Municipal, en los términos de la Ley del Sistema Estatal de Seguridad Pública del Estado. Aquélla acatará las órdenes que el Gobernador del Estado le transmita en los casos en que éste juzgue como de fuerza mayor o alteración grave del orden público y cuando así se disponga en los convenios o en las normas correspondientes.
 
 *ADICIONADA, P.O. 24 DE JULIO DE 2023*
 
-XII. Prevenir y erradicar la violencia contra las mujeres, así como la aplicación de los principios y modalidades para garantizar su acceso a una vida libre de violencia que favorezcan su desarrollo integral y bienestar conforme a los principios de igualdad y de no discriminación, el respeto a la dignidad humana, la libertad y su empoderamiento.
+XII.- Prevenir y erradicar la violencia contra las mujeres, así como la aplicación de los principios y modalidades para garantizar su acceso a una vida libre de violencia que favorezcan su desarrollo integral y bienestar conforme a los principios de igualdad y de no discriminación, el respeto a la dignidad humana, la libertad y su empoderamiento.
 
 *ADICIONADO, P.O. 24 DE JULIO DE 2023*
 
@@ -2426,7 +2497,7 @@ Para el cumplimiento de esta fracción, las instancias municipales de la mujer d
 
 *ADICIONADA, P.O. 4 DE DICIEMBRE DE 2025*
 
-XIII. Resguardar temporalmente para salvaguardar el interés público, en los términos de las leyes aplicables en la materia, los bienes inmuebles privados abandonados que pongan en riesgo la vida de las personas, sus bienes, la salud pública, la seguridad pública, o que generen afectaciones a la colectividad o al orden público.
+XIII.- Resguardar temporalmente para salvaguardar el interés público, en los términos de las leyes aplicables en la materia, los bienes inmuebles privados abandonados que pongan en riesgo la vida de las personas, sus bienes, la salud pública, la seguridad pública, o que generen afectaciones a la colectividad o al orden público.
 
 *ADICIONADO, P.O. 4 DE DICIEMBRE DE 2025*
 
@@ -2444,7 +2515,9 @@ Las personas titulares de las presidencias municipales, regidurías y sindicatur
 
 Las personas suplentes podrán ser electas para el período inmediato con el carácter de propietarias, siempre que no hubieren ejercido el cargo; pero las personas propietarias no podrán ser electas para el período inmediato con el carácter de suplentes.
 
-#### Capítulo DECIMOSEPTIMO · De la Responsabilidad de los Servidores Públicos.
+*[N. DE E. REUBICADO -ANTES CAPÍTULO DÉCIMOSEXTO-, P.O. 8 DE NOVIEMBRE DE 2016]*
+
+#### CAPITULO DECIMOSEPTIMO · De la Responsabilidad de los Servidores Públicos.
 
 ###### Artículo 73.
 
@@ -2584,7 +2657,7 @@ En el cumplimiento de sus atribuciones, a los órganos responsables de la invest
 
 El Sistema Estatal Anticorrupción es la instancia de coordinación entre las autoridades de los tres Poderes, las dependencias, entidades y organismos constitucionales autónomos del Estado y sus Municipios, competentes en la prevención, detección y sanción de responsabilidades administrativas y hechos de corrupción. Para el cumplimiento de su objeto se sujetará a las siguientes bases mínimas:
 
-I. La ley creará un Comité Coordinador del Sistema Estatal Anticorrupción, que estará integrado por los titulares de los organismos siguientes:
+I.- La ley creará un Comité Coordinador del Sistema Estatal Anticorrupción, que estará integrado por los titulares de los organismos siguientes:
 
 a) Un representante del Comité de Participación Ciudadana del propio Sistema, quien lo presidirá;
 
@@ -2604,7 +2677,7 @@ f) Una persona representante del Tribunal de Disciplina Judicial de Aguascalient
 
 g) (DEROGADO, P.O. 14 DE ABRIL DE 2025)
 
-II. Corresponderá al Comité Coordinador del Sistema Estatal Anticorrupción, en los términos que determine la Ley:
+II.- Corresponderá al Comité Coordinador del Sistema Estatal Anticorrupción, en los términos que determine la Ley:
 
 a) El establecimiento y adopción de mecanismos de coordinación con el Sistema Nacional Anticorrupción;
 
@@ -2620,15 +2693,17 @@ Derivado de este informe, podrá emitir recomendaciones no vinculantes a las aut
 
 f) Tendrán acceso a la información pública necesaria, adecuada y oportuna para el mejor desempeño de sus funciones.
 
-III. La ley creará el Comité de Participación Ciudadana del Sistema Estatal Anticorrupción, el cual se integrará por cinco ciudadanos que se hayan destacado por su contribución a la transparencia, la rendición de cuentas o el combate a la corrupción y serán designados en los términos que establezca la misma ley;
+III.- La ley creará el Comité de Participación Ciudadana del Sistema Estatal Anticorrupción, el cual se integrará por cinco ciudadanos que se hayan destacado por su contribución a la transparencia, la rendición de cuentas o el combate a la corrupción y serán designados en los términos que establezca la misma ley;
 
-IV. Se creará una Fiscalía Especializada en Combate a la Corrupción, dependiente de la Fiscalía General del Estado, la cual será competente para investigar y perseguir las conductas consideradas como hechos de corrupción que sancione la normatividad local, cuando no sea competencia de la Federación.
+IV.- Se creará una Fiscalía Especializada en Combate a la Corrupción, dependiente de la Fiscalía General del Estado, la cual será competente para investigar y perseguir las conductas consideradas como hechos de corrupción que sancione la normatividad local, cuando no sea competencia de la Federación.
 
 La comisión de delitos por parte de cualquier servidor público o particulares que incurran en hechos de corrupción, será sancionada en los términos de la legislación penal aplicable.
 
-V. El Órgano Superior de Fiscalización o los órganos de control interno respectivos, cuando detecten alguna irregularidad provocada por hechos de corrupción de acuerdo a la normatividad, deberá presentar la denuncia correspondiente ante la Fiscalía Especializada en Combate a la Corrupción.
+V.- El Órgano Superior de Fiscalización o los órganos de control interno respectivos, cuando detecten alguna irregularidad provocada por hechos de corrupción de acuerdo a la normatividad, deberá presentar la denuncia correspondiente ante la Fiscalía Especializada en Combate a la Corrupción.
 
-#### Capítulo DECIMOCTAVO · Prevenciones Generales.
+*[N. DE E. REUBICADO -ANTES CAPÍTULO DÉCIMOSEPTIMO-, P.O. 8 DE NOVIEMBRE DE 2016]*
+
+#### CAPITULO DECIMOCTAVO · Prevenciones Generales.
 
 ###### Artículo 83.
 
@@ -2718,7 +2793,11 @@ El Gobernador Provisional a que se refiere el artículo anterior, inmediatamente
 
 El Gobernador Provisional a que se refieren los dos artículos anteriores, ejercerá las funciones que esta Constitución concede al Congreso en materia electoral, y nombrará en su caso Magistrados Interinos del Supremo Tribunal de Justicia.
 
-#### Capítulo · DECIMONONO
+*[N. DE E. REUBICADO -ANTES CAPÍTULO DÉCIMOCTAVO-, P.O. 8 DE NOVIEMBRE DE 2016]*
+
+CAPITULO DECIMONONO
+
+De las Reformas a la Constitución.
 
 ###### Artículo 94.
 
@@ -2726,13 +2805,15 @@ El Gobernador Provisional a que se refieren los dos artículos anteriores, ejerc
 
 La presente Constitución puede ser adicionada o reformada con los requisitos siguientes:
 
-I. Iniciada la reforma y aprobada por los votos de las dos terceras partes del número total de Diputados, se pasará a los Ayuntamientos con los debates que hubiere provocado, para su discusión; si la mayoría de los Ayuntamientos aprobaren la reforma o adición, ésta será declarada parte de la Constitución;
+I.- Iniciada la reforma y aprobada por los votos de las dos terceras partes del número total de Diputados, se pasará a los Ayuntamientos con los debates que hubiere provocado, para su discusión; si la mayoría de los Ayuntamientos aprobaren la reforma o adición, ésta será declarada parte de la Constitución;
 
 *REFORMADA, P.O. 10 DE JUNIO DE 2024*
 
-II. Si transcurrieren quince días hábiles desde la fecha en que los Ayuntamientos hayan recibido el proyecto de reforma, sin que se hubiere recibido en el Congreso el resultado de la votación, se entenderá que aceptan la reforma o adición.
+II.- Si transcurrieren quince días hábiles desde la fecha en que los Ayuntamientos hayan recibido el proyecto de reforma, sin que se hubiere recibido en el Congreso el resultado de la votación, se entenderá que aceptan la reforma o adición.
 
-#### Capítulo VIGÉSIMO · De la Inviolabilidad de esta Constitución.
+*[N. DE E. REUBICADO -ANTES CAPÍTULO DÉCIMONONO-, P.O. 8 DE NOVIEMBRE DE 2016]*
+
+#### CAPITULO VIGÉSIMO · De la Inviolabilidad de esta Constitución.
 
 ###### Artículo 95.
 
@@ -2742,19 +2823,37 @@ Esta Constitución conservará su vigor, aunque un trastorno público interrumpa
 
 ## TRANSITORIOS
 
-**Artículo 2°.**
+1° Esta Constitución comenzará a regir el 10 de septiembre del presente año.
 
-El presente decreto comenzará a surtir sus efectos desde la fecha de su expedición.
+2° El actual Poder Legislativo durará hasta el 15 de Septiembre de 1918, y los Poderes actuales, Ejecutivo y Judicial, hasta el 30 de noviembre de 1920.
+
+3° El actual Congreso se ocupará de preferencia de las reformas de la Legislación del Estado en consonancia con la Constitución General del país, y la particular del Estado.
+
+Expedida en el Salón de sesiones del Congreso del Estado a los tres días del mes de septiembre de mil novecientos diecisiete.- Mariano Ramos, Diputado propietario por el 1er. Distrito electoral, Presidente.- Manuel S. Flores, Diputado propietario por el 13° Distrito electoral, Vicepresidente.- Juan Díaz Infante, Diputado propietario por el 3er. Distrito de la Capital.- Rafael Sotura, Diputado propietario por el 5° Distrito de la Capital.- Blas E. Romo, Diputado propietario por el 6° Distrito perteneciente a Rincón de Romos.- Manuel I. Ramírez, Diputado suplente por el 7° Distrito.- Jesús Díaz Infante, Diputado suplente por el 8° Distrito.- R. V. Romo, Diputado suplente por el 9° Distrito.- Ezequiel Palacio, Diputado propietario por el 10° Distrito perteneciente a Calvillo.- Rafael Morán, Diputado suplente por el 11° Distrito electoral perteneciente a Calvillo.- Juan E. López, Diputado propietario por el 12° Distrito perteneciente a Jesús María.- Gabriel Landín, Diputado propietario por el 14° Distrito.- Samuel G. García, Diputado propietario por el 15° Distrito.- Alberto E. Pedroza, Diputado propietario por el 4° Distrito electoral, Secretario.- Samuel J. Guerra, Diputado propietario por el 2° Distrito electoral, Secretario."
+
+Por tanto, mando se imprima, publique por bando y se circule para los fines consiguientes.
+
+Sancionada en Aguascalientes, capital del Estado del mismo nombre, a los seis días del mes de septiembre de mil novecientos diecisiete.- Aurelio L. González.- Lic. A. Delgado, Srio.
+
+*[N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.]*
+
+P.O. 25 DE JUNIO DE 1919.
+
+EL DECRETO DE REFORMAS CON ANTELACIÓN CITADO, NO SEÑALA DISPOSICIONES TRANSITORIAS EN RELACIÓN CON LA PUESTA EN VIGENCIA DE LOS TEXTOS MODIFICADOS, EN CONSECUENCIA, SERÁN APLICABLES SUPLETORIAMENTE LAS REGLAS GENERALES DE INTERPRETACIÓN DE LAS NORMAS PREVISTAS EN EL ARTÍCULO 3o. DEL CÓDIGO CIVIL VIGENTE PARA EL ESTADO DE AGUASCALIENTES.
+
+P.O. 15 DE ENERO DE 1926.
+
+Artículo 2°.- El presente decreto comenzará a surtir sus efectos desde la fecha de su expedición.
 
 P.O. 2 DE MAYO DE 1926.
 
-N. DE E. POR ANTICONSTITUCIONAL, SE DEROGA EL DECRETO No. 126, EXPEDIDO EL 26 DE ABRIL Y PUBLICADO EL 2 DE MAYO DE 1926, POR LO QUE LOS PRESENTES ARTÍCULOS QUEDAN SIN EFECTO ALGUNO P.O. 24 DE MARZO DE 1929.
+*N. DE E. POR ANTICONSTITUCIONAL, SE DEROGA EL DECRETO No. 126, EXPEDIDO EL 26 DE ABRIL Y PUBLICADO EL 2 DE MAYO DE 1926, POR LO QUE LOS PRESENTES ARTÍCULOS QUEDAN SIN EFECTO ALGUNO P.O. 24 DE MARZO DE 1929.*
 
-I. (DEROGADA, P.O. 22 DE JULIO DE 1926)
+I.- (DEROGADA, P.O. 22 DE JULIO DE 1926)
 
 *REFORMADA, P.O. 17 DE JUNIO DE 1928*
 
-II. En el año de 1928 se renovarán totalmente los miembros del H. Congreso, en las elecciones ordinarias que se verifiquen de conformidad con la Ley debiendo comenzar sus funciones los Diputados electos, el 16 de septiembre del propio año y durarán en su cargo, los de número impar dos años y los de número par cuatro años.
+II.- En el año de 1928 se renovarán totalmente los miembros del H. Congreso, en las elecciones ordinarias que se verifiquen de conformidad con la Ley debiendo comenzar sus funciones los Diputados electos, el 16 de septiembre del propio año y durarán en su cargo, los de número impar dos años y los de número par cuatro años.
 
 P.O. 22 DE JULIO DE 1926.
 
@@ -2766,65 +2865,45 @@ EL DECRETO DE REFORMAS CON ANTELACIÓN CITADO, NO SEÑALA DISPOSICIONES TRANSITO
 
 P.O. 10 DE JUNIO DE 1928.
 
-**Transitorio UNICO.**
-
-El presente decreto surtirá sus efectos desde la fecha de su expedición.
+UNICO.- El presente decreto surtirá sus efectos desde la fecha de su expedición.
 
 P.O. 17 DE JUNIO DE 1928.
 
-**Artículo 3°.**
-
-El presente decreto surtirá sus efectos desde la fecha de su expedición.
+Artículo 3°.- El presente decreto surtirá sus efectos desde la fecha de su expedición.
 
 P.O. 24 DE MARZO DE 1929.
 
-N. DE E. POR SU IMPORTANCIA SE TRANSCRIBEN LOS ARTÍCULOS DEL DECRETO NÚMERO 160.
+*N. DE E. POR SU IMPORTANCIA SE TRANSCRIBEN LOS ARTÍCULOS DEL DECRETO NÚMERO 160.*
 
-**Artículo 1°.**
+Artículo 1°- Por anticonstitucional, se deroga el decreto núm. 126 expedido por la H. Legislatura el 26 de abril del año de 1926.
 
-Por anticonstitucional, se deroga el decreto núm. 126 expedido por la H. Legislatura el 26 de abril del año de 1926.
+Artículo 2°- El H. Congreso en su oportunidad reformará la Constitución Política del Estado, de conformidad con lo preceptuado por su artículo 72.
 
-**Artículo 2°.**
-
-El H. Congreso en su oportunidad reformará la Constitución Política del Estado, de conformidad con lo preceptuado por su artículo 72.
-
-**Artículo 3°.**
-
-El presente decreto surtirá sus efectos desde la fecha de su publicación en el Periódico Oficial del Estado.
+Artículo 3°- El presente decreto surtirá sus efectos desde la fecha de su publicación en el Periódico Oficial del Estado.
 
 P.O. 19 DE MAYO DE 1929.
 
-**Artículo 3°.**
-
-El presente decreto surtirá sus efectos desde la fecha de su expedición.
+Artículo 3°.- El presente decreto surtirá sus efectos desde la fecha de su expedición.
 
 P.O. 18 DE AGOSTO DE 1929.
 
-**Artículo 3o.**
-
-El presente decreto surtirá sus efectos desde la fecha de su expedición.
+Artículo 3o.- El presente decreto surtirá sus efectos desde la fecha de su expedición.
 
 P.O. 8 DE DICIEMBRE DE 1929.
 
 DECRETO NÚMERO 192, POR EL QUE SE REFORMAN LOS ARTÍCULOS 15, 16 Y 30 DE LA CONSTITUCIÓN POLÍTICA LOCAL.
 
-**Artículo 3o.**
-
-El presente decreto surtirá sus efectos desde la fecha de su expedición.
+Artículo 3o.- El presente decreto surtirá sus efectos desde la fecha de su expedición.
 
 P.O. 8 DE DICIEMBRE DE 1929.
 
 DECRETO NÚMERO 193, POR EL QUE SE REFORMAN LOS ARTÍCULOS 19 Y 33 DE LA CONSTITUCIÓN POLÍTICA LOCAL.
 
-**Artículo 3o.**
-
-El presente decreto surte sus efectos desde la fecha de su expedición.
+Artículo 3o.- El presente decreto surte sus efectos desde la fecha de su expedición.
 
 P.O. 29 DE JUNIO DE 1930.
 
-**Artículo 3o.**
-
-El presente decreto surtirá sus efectos desde el 16 de septiembre del año actual.
+Artículo 3o.- El presente decreto surtirá sus efectos desde el 16 de septiembre del año actual.
 
 P.O. 1 DE SEPTIEMBRE DE 1935.
 
@@ -2856,15 +2935,11 @@ ARTICULO TRANSITORIO.- Esta reforma entrará en vigor tres días después de su 
 
 P.O. 27 DE JULIO DE 1947.
 
-**Transitorio UNICO.**
-
-Este Decreto entrará en vigor diez días después de su publicación en el Periódico Oficial del Gobierno del Estado.
+UNICO.- Este Decreto entrará en vigor diez días después de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 P.O. 20 DE JUNIO DE 1948.
 
-**Transitorio UNICO.**
-
-Este Decreto entrará en vigor diez días después de su publicación en el Periódico Oficial del Gobierno de Estado.
+UNICO.- Este Decreto entrará en vigor diez días después de su publicación en el Periódico Oficial del Gobierno de Estado.
 
 P.O. 25 DE JULIO DE 1948.
 
@@ -2914,9 +2989,7 @@ EL DECRETO DE REFORMAS CON ANTELACIÓN CITADO, NO SEÑALA DISPOSICIONES TRANSITO
 
 P.O. 23 DE AGOSTO DE 1964.
 
-**Transitorio UNICO.**
-
-El presente Decreto entrará en vigor, a partir de la fecha de su publicación en el Periódico Oficial del Estado.
+UNICO.- El presente Decreto entrará en vigor, a partir de la fecha de su publicación en el Periódico Oficial del Estado.
 
 P.O. 2 DE MAYO DE 1965.
 
@@ -2924,9 +2997,7 @@ EL DECRETO DE REFORMAS CON ANTELACIÓN CITADO, NO SEÑALA DISPOSICIONES TRANSITO
 
 P.O. 22 DE SEPTIEMBRE DE 1968.
 
-**Artículo 2o.**
-
-El presente Decreto surtirá sus efectos al día siguiente de su publicación en el Periódico Oficial del Estado.
+Artículo 2o.- El presente Decreto surtirá sus efectos al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 8 DE JULIO DE 1973.
 
@@ -2962,21 +3033,15 @@ EL DECRETO DE REFORMAS CON ANTELACIÓN CITADO, NO SEÑALA DISPOSICIONES TRANSITO
 
 P.O. 17 DE ABRIL DE 1977.
 
-**Artículo TERCERO.**
-
-El presente Decreto surtirá sus efectos a partir de la fecha de su publicación en el Periódico Oficial del Estado.
+ARTICULO TERCERO.- El presente Decreto surtirá sus efectos a partir de la fecha de su publicación en el Periódico Oficial del Estado.
 
 P.O. 18 DE JUNIO DE 1978.
 
-**Transitorio UNICO.**
-
-Las presentes reformas entrarán en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+UNICO.- Las presentes reformas entrarán en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 3 DE FEBRERO DE 1980.
 
-**Transitorio UNICO.**
-
-El presente Decreto entrará en vigor a partir del día siguiente de su publicación en el Periódico Oficial del Estado.
+UNICO.- El presente Decreto entrará en vigor a partir del día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 10 DE ENERO DE 1982.
 
@@ -2988,13 +3053,9 @@ EL DECRETO DE REFORMAS CON ANTELACIÓN CITADO, NO SEÑALA DISPOSICIONES TRANSITO
 
 P.O. 9 DE OCTUBRE DE 1983.
 
-**Transitorio PRIMERO.**
+PRIMERO.- La H. LII Legislatura del Estado ejercerá su encargo del 16 de septiembre de 1983, al 31 de octubre de 1986.
 
-La H. LII Legislatura del Estado ejercerá su encargo del 16 de septiembre de 1983, al 31 de octubre de 1986.
-
-**Transitorio SEGUNDO.**
-
-Dentro del término de un año contado a partir de la iniciación de vigencia del presente Decreto, deberán reformarse las leyes secundarias que provean al exacto cumplimiento de este Decreto.
+SEGUNDO.- Dentro del término de un año contado a partir de la iniciación de vigencia del presente Decreto, deberán reformarse las leyes secundarias que provean al exacto cumplimiento de este Decreto.
 
 P.O. 29 DE ENERO DE 1984.
 
@@ -3010,19 +3071,13 @@ P.O. 2 DE JUNIO DE 1985.
 
 DECRETO NÚMERO 55, QUE REFORMA EL ARTÍCULO 52 DE LA CONSTITUCIÓN POLÍTICA LOCAL.
 
-**Transitorio Unico.**
-
-El Supremo Tribunal de Justicia, sin perjuicio de lo dispuesto en el Artículo 30, Fracciones I y II de la Constitución Política del Estado, deberá promover dentro del plazo de nueve meses contados a partir de la vigencia del presente Decreto, la reforma de la Ley Orgánica del Poder Judicial en la parte conducente para proveer al exacto cumplimiento del presente Decreto. Mientras transcurre dicho plazo el Supremo Tribunal de Justicia acordará sobre la forma de su funcionamiento.
+Unico.- El Supremo Tribunal de Justicia, sin perjuicio de lo dispuesto en el Artículo 30, Fracciones I y II de la Constitución Política del Estado, deberá promover dentro del plazo de nueve meses contados a partir de la vigencia del presente Decreto, la reforma de la Ley Orgánica del Poder Judicial en la parte conducente para proveer al exacto cumplimiento del presente Decreto. Mientras transcurre dicho plazo el Supremo Tribunal de Justicia acordará sobre la forma de su funcionamiento.
 
 P.O. 16 DE JULIO DE 1989.
 
-**Artículo PRIMERO.**
+ARTICULO PRIMERO.- Las presentes reformas entrarán en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado y serán dadas a conocer mediante Bando Solemne simultáneamente en todas las Cabeceras Municipales del Estado.
 
-Las presentes reformas entrarán en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado y serán dadas a conocer mediante Bando Solemne simultáneamente en todas las Cabeceras Municipales del Estado.
-
-**Artículo SEGUNDO.**
-
-El ejercicio constitucional de la H. LIII Legislatura del Estado, concluirá al instalarse legalmente la H. LIV Legislatura.
+ARTICULO SEGUNDO.- El ejercicio constitucional de la H. LIII Legislatura del Estado, concluirá al instalarse legalmente la H. LIV Legislatura.
 
 P.O. 11 DE MARZO DE 1990.
 
@@ -3034,17 +3089,11 @@ EL DECRETO DE REFORMAS CON ANTELACIÓN CITADO, NO SEÑALA DISPOSICIONES TRANSITO
 
 P.O. 24 DE FEBRERO DE 1991.
 
-**Artículo PRIMERO.**
+ARTICULO PRIMERO.- Se derogan todas las disposiciones que se opongan a las presentes reformas y adiciones.
 
-Se derogan todas las disposiciones que se opongan a las presentes reformas y adiciones.
+ARTICULO SEGUNDO.- Los Comisionados Magistrados de la Comisión Estatal Electoral y los Magistrados del Tribunal Local Electoral, que fungirán durante los próximos comicios electorales, por esta única ocasión serán electos por el 80% de los integrantes de la Legislatura. De no darse este acuerdo parlamentario se procederá a la insaculación.
 
-**Artículo SEGUNDO.**
-
-Los Comisionados Magistrados de la Comisión Estatal Electoral y los Magistrados del Tribunal Local Electoral, que fungirán durante los próximos comicios electorales, por esta única ocasión serán electos por el 80% de los integrantes de la Legislatura. De no darse este acuerdo parlamentario se procederá a la insaculación.
-
-**Artículo TERCERO.**
-
-Las presentes reformas y adiciones entrarán en vigor el día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTICULO TERCERO.- Las presentes reformas y adiciones entrarán en vigor el día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 13 DE OCTUBRE DE 1991.
 
@@ -3052,199 +3101,119 @@ EL DECRETO DE REFORMAS CON ANTELACIÓN CITADO, NO SEÑALA DISPOSICIONES TRANSITO
 
 P.O. 1 DE MARZO DE 1992.
 
-**Artículo 1o.**
+ARTICULO 1o.- Los Ayuntamientos de los Municipios creados serán electos mediante el proceso electoral de 1992 y asumirán sus funciones el primero de enero de 1993.
 
-Los Ayuntamientos de los Municipios creados serán electos mediante el proceso electoral de 1992 y asumirán sus funciones el primero de enero de 1993.
+ARTICULO 2o.- A efecto de que los Municipios creados inicien sus labores, una vez aprobada su constitución, funcionarán por lo que resta del año de 1992, sendos Consejos Municipales por cada uno de ellos, integrados por un Presidente, un Secretario, un Tesorero y dos Vocales, quienes ejercerán sus funciones en base a las directrices que dicte el Congreso del Estado por conducto de la Gran Comisión.
 
-**Artículo 2o.**
+ARTICULO 3o.- Los Consejos Municipales dependerán de la Gran Comisión del Congreso del Estado y su integración se dará a los sesenta días de publicado el presente Decreto.
 
-Aefecto de que los Municipios creados inicien sus labores, una vez aprobada su constitución, funcionarán por lo que resta del año de 1992, sendos Consejos Municipales por cada uno de ellos, integrados por un Presidente, un Secretario, un Tesorero y dos Vocales, quienes ejercerán sus funciones en base a las directrices que dicte el Congreso del Estado por conducto de la Gran Comisión.
+ARTICULO 4o.- Los Consejos Municipales serán dotados de presupuesto propio que se determinará por la Gran Comisión del Congreso del Estado.
 
-**Artículo 3o.**
+ARTICULO 5o.- Hasta en tanto inicia funciones el Ayuntamiento electo, los servicios públicos estarán a cargo del Ayuntamiento del Municipio de Aguascalientes.
 
-Los Consejos Municipales dependerán de la Gran Comisión del Congreso del Estado y su integración se dará a los sesenta días de publicado el presente Decreto.
-
-**Artículo 4o.**
-
-Los Consejos Municipales serán dotados de presupuesto propio que se determinará por la Gran Comisión del Congreso del Estado.
-
-**Artículo 5o.**
-
-Hasta en tanto inicia funciones el Ayuntamiento electo, los servicios públicos estarán a cargo del Ayuntamiento del Municipio de Aguascalientes.
-
-**Artículo 6o.**
-
-Por esta única ocasión, el Congreso del Estado determinará la Ley de Ingresos y el Presupuesto de Egresos que aplicarán los Ayuntamientos electos de San Francisco de los Romo y El Llano, durante el ejercicio fiscal de 1993.
+ARTICULO 6o.- Por esta única ocasión, el Congreso del Estado determinará la Ley de Ingresos y el Presupuesto de Egresos que aplicarán los Ayuntamientos electos de San Francisco de los Romo y El Llano, durante el ejercicio fiscal de 1993.
 
 P.O. 13 DE DICIEMBRE DE 1992.
 
-**Artículo PRIMERO.**
+ARTICULO PRIMERO.- La presente reforma entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-La presente reforma entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
-
-**Artículo SEGUNDO.**
-
-Todo ordenamiento y demás escritos que refieran la denominación Tesorería General o Tesorero General, en lo sucesivo serán Secretaría de Finanzas o Secretario de Finanzas, según corresponda.
+ARTICULO SEGUNDO.- Todo ordenamiento y demás escritos que refieran la denominación Tesorería General o Tesorero General, en lo sucesivo serán Secretaría de Finanzas o Secretario de Finanzas, según corresponda.
 
 P.O. 6 DE JUNIO DE 1993.
 
-**Transitorio PRIMERO.**
+PRIMERO.- En virtud de que esta reforma eleva a rango Constitucional a la Procuraduría de Protección Ciudadana, como organismo expresamente para tutelar los derechos humanos se deja sin efecto el decreto que crea la Comisión Estatal de Derechos Humanos.
 
-En virtud de que esta reforma eleva a rango Constitucional a la Procuraduría de Protección Ciudadana, como organismo expresamente para tutelar los derechos humanos se deja sin efecto el decreto que crea la Comisión Estatal de Derechos Humanos.
-
-**Transitorio SEGUNDO.**
-
-El presente decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial del Estado.
+SEGUNDO.- El presente decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 20 DE FEBRERO DE 1994.
 
-**Transitorio UNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+UNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 24 DE JULIO DE 1994.
 
-**Transitorio PRIMERO.**
+PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+SEGUNDO.- En tanto no se apruebe la nueva Ley Orgánica del Poder Legislativo, se aplicará la vigente en lo que no contravenga al presente Decreto, la nueva Ley deberá ser expedida a más tardar el 31 de julio de 1994.
 
-**Transitorio SEGUNDO.**
+TERCERO.- Para los efectos del nuevo Artículo 28 de la Constitución, la nueva integración de la Diputación Permanente empezará a regir a partir del 1o. de agosto de 1994.
 
-En tanto no se apruebe la nueva Ley Orgánica del Poder Legislativo, se aplicará la vigente en lo que no contravenga al presente Decreto, la nueva Ley deberá ser expedida a más tardar el 31 de julio de 1994.
+CUARTO.- Conforme al nuevo texto del Artículo 24 de la Constitución, el Primer Período Ordinario de Sesiones correspondiente al Tercer Año de Ejercicio Constitucional de la LV Legislatura, comenzará el día 15 de octubre de 1994.
 
-**Transitorio TERCERO.**
-
-Para los efectos del nuevo Artículo 28 de la Constitución, la nueva integración de la Diputación Permanente empezará a regir a partir del 1o. de agosto de 1994.
-
-**Transitorio CUARTO.**
-
-Conforme al nuevo texto del Artículo 24 de la Constitución, el Primer Período Ordinario de Sesiones correspondiente al Tercer Año de Ejercicio Constitucional de la LV Legislatura, comenzará el día 15 de octubre de 1994.
-
-**Transitorio QUINTO.**
-
-De conformidad con el nuevo contenido del Artículo 23, y para efectos exclusivamente de la instalación e inauguración del Primer Período Ordinario de Sesiones del Primer Año de Ejercicio Constitucional de las subsecuentes legislaturas, éstas se efectuarán el 15 de noviembre del año de la elección.
+QUINTO.- De conformidad con el nuevo contenido del Artículo 23, y para efectos exclusivamente de la instalación e inauguración del Primer Período Ordinario de Sesiones del Primer Año de Ejercicio Constitucional de las subsecuentes legislaturas, éstas se efectuarán el 15 de noviembre del año de la elección.
 
 P.O. 23 DE OCTUBRE DE 1994.
 
-**Transitorio UNICO.**
-
-La presente reforma entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+UNICO.- La presente reforma entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 15 DE ENERO DE 1995.
 
-**Artículo PRIMERO.**
+ARTICULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTICULO SEGUNDO.- La presente reforma constitucional en materia electoral regirá a partir de 1995 los procesos electorales del Estado. Las reformas y adiciones a la Ley Electoral deberán ser expedidas antes del 31 de enero de 1995.
 
-**Artículo SEGUNDO.**
-
-La presente reforma constitucional en materia electoral regirá a partir de 1995 los procesos electorales del Estado. Las reformas y adiciones a la Ley Electoral deberán ser expedidas antes del 31 de enero de 1995.
-
-**Artículo TERCERO.**
-
-En tanto no se aprueben las reformas y adiciones a la Ley Orgánica del Congreso del Estado, se aplicará la vigente en lo que no contravenga al presente Decreto.
+ARTICULO TERCERO.- En tanto no se aprueben las reformas y adiciones a la Ley Orgánica del Congreso del Estado, se aplicará la vigente en lo que no contravenga al presente Decreto.
 
 P.O. 26 DE MARZO DE 1995.
 
-**Transitorio PRIMERO.**
+PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+SEGUNDO.- El actual Procurador General de Justicia en el Estado deberá ser ratificado por el H. Congreso del Estado o por la Diputación Permanente dentro de los 15 días posteriores a la entrada en vigor del presente Decreto.
 
-**Transitorio SEGUNDO.**
+TERCERO.- Los Magistrados, Jueces, Secretarios de Acuerdos y Actuarios que a la entrada en vigor de este Decreto se encuentren laborando, al servicio del Poder Judicial del Estado, o bien, que teniendo el nombramiento como tales tengan licencia concedida para no laborar en el mismo y no apueben (sic) el examen relativo o no se presenten al mismo, serán tratados conforme a las disposiciones legales del caso; en ambos casos dichos funcionarios no podrán separarse de su cargo hasta que sean nombrados los sustitutos respectivos.
 
-El actual Procurador General de Justicia en el Estado deberá ser ratificado por el H. Congreso del Estado o por la Diputación Permanente dentro de los 15 días posteriores a la entrada en vigor del presente Decreto.
+CUARTO.- Por única vez, los miembros del Consejo de la Judicatura Estatal, a excepción de quien funja como Presidente del mismo durarán en su encargo 24, 20, 16, 12, 8 y 4 meses, lo cual se determinará mediante sorteo entre quienes hayan sido designados como Consejeros. Una vez instalado el Consejo de la Judicatura del Estado, contará con un término de treinta días para elaborar el Reglamento respectivo.
 
-**Transitorio TERCERO.**
+QUINTO.- En tanto sea instalado el Consejo de la Judicatura Estatal, de inmediato convocará a los aspirantes para realizar los exámenes de selección del personal, que ocupará los cargos en su caso de Magistrado, Juez, Secretario de Acuerdos, Secretario de Estudio y Proyectos y Actuario, respetando el transitorio tercero de este Decreto. La elaboración y aplicación de los exámenes relativos por esta única ocasión, se hará por la Comisión para la reforma del Poder Judicial de Aguascalientes, misma que se auxiliará de la entidad académica externa que se designe. Hasta en tanto no se instale el Consejo de la Judicatura del Estado, la Comisión para la Reforma del Poder Judicial podrá convocar de inmediato a exámenes para cubrir las vacantes que pudieren existir en el Poder Judicial del Estado.
 
-Los Magistrados, Jueces, Secretarios de Acuerdos y Actuarios que a la entrada en vigor de este Decreto se encuentren laborando, al servicio del Poder Judicial del Estado, o bien, que teniendo el nombramiento como tales tengan licencia concedida para no laborar en el mismo y no apueben (sic) el examen relativo o no se presenten al mismo, serán tratados conforme a las disposiciones legales del caso; en ambos casos dichos funcionarios no podrán separarse de su cargo hasta que sean nombrados los sustitutos respectivos.
-
-**Transitorio CUARTO.**
-
-Por única vez, los miembros del Consejo de la Judicatura Estatal, a excepción de quien funja como Presidente del mismo durarán en su encargo 24, 20, 16, 12, 8 y 4 meses, lo cual se determinará mediante sorteo entre quienes hayan sido designados como Consejeros. Una vez instalado el Consejo de la Judicatura del Estado, contará con un término de treinta días para elaborar el Reglamento respectivo.
-
-**Transitorio QUINTO.**
-
-En tanto sea instalado el Consejo de la Judicatura Estatal, de inmediato convocará a los aspirantes para realizar los exámenes de selección del personal, que ocupará los cargos en su caso de Magistrado, Juez, Secretario de Acuerdos, Secretario de Estudio y Proyectos y Actuario, respetando el transitorio tercero de este Decreto. La elaboración y aplicación de los exámenes relativos por esta única ocasión, se hará por la Comisión para la reforma del Poder Judicial de Aguascalientes, misma que se auxiliará de la entidad académica externa que se designe. Hasta en tanto no se instale el Consejo de la Judicatura del Estado, la Comisión para la Reforma del Poder Judicial podrá convocar de inmediato a exámenes para cubrir las vacantes que pudieren existir en el Poder Judicial del Estado.
-
-**Transitorio SEXTO.**
-
-Se abrogan todas las disposiciones que se opongan al presente Decreto.
+SEXTO.- Se abrogan todas las disposiciones que se opongan al presente Decreto.
 
 P.O. 20 DE AGOSTO DE 1995.
 
-**Artículo UNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTICULO UNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 27 DE SEPTIEMBRE DE 1995.
 
-**Artículo PRIMERO.**
+ARTICULO PRIMERO.- La Cuenta Pública correspondiente al primer semestre de ejercicio fiscal de 1995, deberá ser revisada en los términos del contenido normativo de la fracción V del Artículo 27 de la Constitución Política Local, vigente hasta la presente reforma.
 
-La Cuenta Pública correspondiente al primer semestre de ejercicio fiscal de 1995, deberá ser revisada en los términos del contenido normativo de la fracción V del Artículo 27 de la Constitución Política Local, vigente hasta la presente reforma.
-
-**Artículo SEGUNDO.**
-
-El presente decreto surtirá sus efectos a partir del día de su publicación en el Periódico Oficial del Estado.
+ARTICULO SEGUNDO.- El presente decreto surtirá sus efectos a partir del día de su publicación en el Periódico Oficial del Estado.
 
 P.O. 26 DE NOVIEMBRE DE 1995.
 
-**Artículo UNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTICULO UNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 22 DE FEBRERO DE 1997.
 
-**Artículo PRIMERO.**
+ARTICULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
-
-**Artículo SEGUNDO.**
-
-En un término de ciento veinte días, contados a partir de la vigencia del presente Decreto, se reformará la Ley Electoral del Estado y demás relativas, conforme a la presente reforma constitucional.
+ARTICULO SEGUNDO.- En un término de ciento veinte días, contados a partir de la vigencia del presente Decreto, se reformará la Ley Electoral del Estado y demás relativas, conforme a la presente reforma constitucional.
 
 P.O. 23 DE MARZO DE 1997.
 
-**Transitorio UNICO.**
-
-La presente reforma constitucional entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+UNICO.- La presente reforma constitucional entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 23 DE AGOSTO DE 1998.
 
-**Transitorio UNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+UNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 19 DE SEPTIEMBRE DE 1999.
 
-**Artículo PRIMERO.**
+ARTICULO PRIMERO.- El presente decreto entrará en vigor el día 1° de enero del año 2000.
 
-El presente decreto entrará en vigor el día 1° de enero del año 2000.
-
-**Artículo SEGUNDO.**
-
-Se derogan las disposiciones que se opongan al presente Decreto.
+ARTICULO SEGUNDO.- Se derogan las disposiciones que se opongan al presente Decreto.
 
 P.O. 28 DE FEBRERO DE 2000.
 
-**Transitorio UNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+UNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 23 DE OCTUBRE DE 2000.
 
 DECRETO NÚMERO 122, POR EL QUE SE REFORMAN LOS ARTÍCULOS 10, 27, 31, 46, 63, 66, 67, 68, 69, 70 Y 71 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES.
 
-**Transitorio PRIMERO.**
+PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+SEGUNDO.- El Congreso del Estado deberá adecuar las leyes municipales conforme a lo dispuesto en este Decreto a más tardar el 22 de marzo del año 2001.
 
-**Transitorio SEGUNDO.**
-
-El Congreso del Estado deberá adecuar las leyes municipales conforme a lo dispuesto en este Decreto a más tardar el 22 de marzo del año 2001.
-
-**Transitorio TERCERO.**
-
-Tratándose de funciones y servicios que conforme al presente Decreto sean competencia de los Municipios y que a la entrada en vigor de las reformas a que se refiere el Artículo transitorio anterior sean prestados por el Gobierno del Estado, o de manera coordinada con los Municipios, éstos podrán asumirlos, previa aprobación del Ayuntamiento.
+TERCERO.- Tratándose de funciones y servicios que conforme al presente Decreto sean competencia de los Municipios y que a la entrada en vigor de las reformas a que se refiere el Artículo transitorio anterior sean prestados por el Gobierno del Estado, o de manera coordinada con los Municipios, éstos podrán asumirlos, previa aprobación del Ayuntamiento.
 
 El titular del Poder Ejecutivo dispondrá lo necesario para que la función o servicio público de que se trate, se transfiera al Municipio de manera ordenada, conforme al programa de transferencia que presente, en un plazo máximo de 90 días contados a partir de la recepción de la correspondiente solicitud.
 
@@ -3252,113 +3221,73 @@ En el caso de la fracción I del Artículo 69 dentro del plazo señalado en el p
 
 En tanto se realiza la transferencia a que se refiere el primer párrafo, las funciones y servicios públicos seguirán ejerciéndose o prestándose en los términos y condiciones vigentes.
 
-**Transitorio CUARTO.**
+CUARTO.- Antes del inicio del ejercicio fiscal del año 2002 el Congreso del Estado, en coordinación con los Municipios respectivos adoptarán las medidas conducentes a fin de que los valores unitarios de suelo que sirven de base para el cobro de las contribuciones sobre la propiedad inmobiliaria sean equiparables a los valores de mercado de dicha propiedad, y procederán en su caso a realizar las adecuaciones correspondientes a las tasas aplicables para el cobro de las mencionadas contribuciones, a fin de garantizar su apego a los principios de proporcionalidad y equidad.
 
-Antes del inicio del ejercicio fiscal del año 2002 el Congreso del Estado, en coordinación con los Municipios respectivos adoptarán las medidas conducentes a fin de que los valores unitarios de suelo que sirven de base para el cobro de las contribuciones sobre la propiedad inmobiliaria sean equiparables a los valores de mercado de dicha propiedad, y procederán en su caso a realizar las adecuaciones correspondientes a las tasas aplicables para el cobro de las mencionadas contribuciones, a fin de garantizar su apego a los principios de proporcionalidad y equidad.
+QUINTO.- El Estado y los Municipios realizarán los actos conducentes a efecto de que los convenios que, en su caso, hubiesen celebrado con anterioridad, se ajusten a lo establecido en este Decreto y a las Leyes Estatales.
 
-**Transitorio QUINTO.**
-
-El Estado y los Municipios realizarán los actos conducentes a efecto de que los convenios que, en su caso, hubiesen celebrado con anterioridad, se ajusten a lo establecido en este Decreto y a las Leyes Estatales.
-
-**Transitorio SEXTO.**
-
-En la realización de las acciones conducentes al cumplimiento del presente Decreto, se respetarán los derechos y obligaciones contraídos previamente con terceros, así como los derechos de los trabajadores estatales y municipales.
+SEXTO.- En la realización de las acciones conducentes al cumplimiento del presente Decreto, se respetarán los derechos y obligaciones contraídos previamente con terceros, así como los derechos de los trabajadores estatales y municipales.
 
 P.O. 23 DE OCTUBRE DE 2000.
 
 DECRETO NÚMERO 127, QUE REFORMA EL ARTÍCULO 17 DE LA CONSTITUCIÓN POLÍTICA LOCAL.
 
-**Transitorio PRIMERO.**
+PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
-
-**Transitorio SEGUNDO.**
-
-La Ley Estatal Electoral y el Consejo Estatal Electoral, conservarán su denominación, hasta en tanto, no se modifiquen al respecto las leyes de la materia.
+SEGUNDO.- La Ley Estatal Electoral y el Consejo Estatal Electoral, conservarán su denominación, hasta en tanto, no se modifiquen al respecto las leyes de la materia.
 
 P.O. 12 DE MARZO DE 2001.
 
-**Transitorio UNICO.**
-
-El presente Decreto entrará en vigor el 1° de noviembre del 2001.
+UNICO.- El presente Decreto entrará en vigor el 1° de noviembre del 2001.
 
 P.O. 27 DE AGOSTO DE 2001.
 
-**Transitorio UNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+UNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 29 DE OCTUBRE DE 2001.
 
-**Transitorio PRIMERO.**
+PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado, con excepción de las reformas y adiciones que se realizan en el presente Decreto a los Artículos 17; 27 Fracciones XV y XVI; 51; 52; 54; 55; 56 y 57 Fracción V de la Constitución Política del Estado de Aguascalientes, que entrarán en vigor a los sesenta días siguientes de su publicación.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado, con excepción de las reformas y adiciones que se realizan en el presente Decreto a los Artículos 17; 27 Fracciones XV y XVI; 51; 52; 54; 55; 56 y 57 Fracción V de la Constitución Política del Estado de Aguascalientes, que entrarán en vigor a los sesenta días siguientes de su publicación.
+SEGUNDO.- Los Magistrados del Supremo Tribunal de Justicia actualmente en funciones, concluirán su encargo al finalizar el plazo de diez años que se indica en su nombramiento, sin posibilidad de ser ratificados o extender su duración hasta completar quince años, pero tendrán derecho al haber por retiro previsto en el Artículo 56, sin que puedan ser reelectos bajo ninguna circunstancia.
 
-**Transitorio SEGUNDO.**
+TERCERO.- Los Jueces de Primera Instancia actualmente en funciones, que no resulten ascendidos en la carrera judicial, a la conclusión de su encargo, deberán sustituirse de manera sucesiva, en el orden que decida el Consejo de la Judicatura Estatal.
 
-Los Magistrados del Supremo Tribunal de Justicia actualmente en funciones, concluirán su encargo al finalizar el plazo de diez años que se indica en su nombramiento, sin posibilidad de ser ratificados o extender su duración hasta completar quince años, pero tendrán derecho al haber por retiro previsto en el Artículo 56, sin que puedan ser reelectos bajo ninguna circunstancia.
-
-**Transitorio TERCERO.**
-
-Los Jueces de Primera Instancia actualmente en funciones, que no resulten ascendidos en la carrera judicial, a la conclusión de su encargo, deberán sustituirse de manera sucesiva, en el orden que decida el Consejo de la Judicatura Estatal.
-
-**Transitorio CUARTO.**
-
-Con el fin de proveer una salida e ingreso alternado de los actuales Magistrados del Supremo Tribunal de Justicia del Estado, por única ocasión y al terminar su encargo de diez años, los dos magistrados más antiguos en el Poder Judicial serán sustituidos. Cada seis meses se aplicará el mismo procedimiento hasta completar la renovación total de los actuales magistrados.
+CUARTO.- Con el fin de proveer una salida e ingreso alternado de los actuales Magistrados del Supremo Tribunal de Justicia del Estado, por única ocasión y al terminar su encargo de diez años, los dos magistrados más antiguos en el Poder Judicial serán sustituidos. Cada seis meses se aplicará el mismo procedimiento hasta completar la renovación total de los actuales magistrados.
 
 P.O. 11 DE NOVIEMBRE DE 2002.
 
-**Transitorio PRIMERO.**
+PRIMERO.- La presente reforma constitucional entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-La presente reforma constitucional entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
-
-**Transitorio SEGUNDO.**
-
-La iniciativa que contenga los proyectos de Ley de Ingresos y Presupuesto de Egresos para el Ejercicio Fiscal del año 2003, deberán presentarse a más tardar el 15 de noviembre del año 2002.
+SEGUNDO.- La iniciativa que contenga los proyectos de Ley de Ingresos y Presupuesto de Egresos para el Ejercicio Fiscal del año 2003, deberán presentarse a más tardar el 15 de noviembre del año 2002.
 
 P.O. 3 DE MARZO DE 2003.
 
-**Transitorio UNICO.**
-
-La reforma a la fracción V del Artículo 29 de la Constitución Política del Estado entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+UNICO.- La reforma a la fracción V del Artículo 29 de la Constitución Política del Estado entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 17 DE MARZO DE 2003.
 
 DECRETO NÚMERO 86, QUE REFORMA EL PÁRRAFO TERCERO DEL ARTÍCULO 62 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES.
 
-**Transitorio PRIMERO.**
+PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
-
-**Transitorio SEGUNDO.**
-
-El primer Consejo Consultivo de la Comisión Estatal de Derechos Humanos nombrado por el Congreso del Estado deberá quedar constituido dentro de los seis meses posteriores a la entrada en vigencia de la presente reforma.
+SEGUNDO.- El primer Consejo Consultivo de la Comisión Estatal de Derechos Humanos nombrado por el Congreso del Estado deberá quedar constituido dentro de los seis meses posteriores a la entrada en vigencia de la presente reforma.
 
 P.O. 17 DE MARZO DE 2003.
 
 DECRETO NÚMERO 88, QUE REFORMA EL ARTÍCULO 24 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES.
 
-**Artículo UNICO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTICULO UNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 28 DE ABRIL DE 2003.
 
-**Transitorio UNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+UNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 21 DE JULIO DE 2003.
 
 DECRETO NÚMERO 99, QUE MODIFICA EL NOMBRE DEL CAPITULO XVI Y ADICIONA EL ARTICULO 73 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES.
 
-**Transitorio PRIMERO.**
+PRIMERO.- El presente Decreto entrará en vigor el 31 de diciembre del 2003.
 
-El presente Decreto entrará en vigor el 31 de diciembre del 2003.
-
-**Transitorio SEGUNDO.**
-
-El Estado y los Municipios contarán con el período comprendido entre la publicación del presente Decreto y su entrada en vigor, para proveer el debido cumplimiento del mismo, así como para incluir en sus respectivos presupuestos, una partida para hacer frente a su responsabilidad patrimonial.
+SEGUNDO.- El Estado y los Municipios contarán con el período comprendido entre la publicación del presente Decreto y su entrada en vigor, para proveer el debido cumplimiento del mismo, así como para incluir en sus respectivos presupuestos, una partida para hacer frente a su responsabilidad patrimonial.
 
 La aprobación de la reforma constitucional implicará necesariamente la adecuación a las disposiciones jurídicas secundarias estatales, conforme a los criterios siguientes:
 
@@ -3370,79 +3299,51 @@ P.O. 21 DE JULIO DE 2003.
 
 DECRETO NÚMERO 101 QUE REFORMA LOS PÁRRAFOS PRIMERO Y TERCERO DEL ARTÍCULO 32 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES.
 
-**Transitorio UNICO.**
-
-El presente Decreto entrará en vigencia el día primero de enero del año 2004.
+UNICO.- El presente Decreto entrará en vigencia el día primero de enero del año 2004.
 
 P.O. 25 DE AGOSTO DE 2003.
 
-**Transitorio PRIMERO.**
+PRIMERO.- La presente reforma entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-La presente reforma entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
-
-**Transitorio SEGUNDO.**
-
-La aprobación de la reforma constitucional implicará necesariamente la adecuación a la Ley Orgánica del Poder Judicial del Estado.
+SEGUNDO.- La aprobación de la reforma constitucional implicará necesariamente la adecuación a la Ley Orgánica del Poder Judicial del Estado.
 
 P.O. 29 DE SEPTIEMBRE DE 2003.
 
-**Transitorio UNICO.**
-
-La presente reforma entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+UNICO.- La presente reforma entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 21 DE MARZO DE 2005.
 
-**Artículo UNICO.**
-
-El presente decreto entrara en vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTICULO UNICO.- El presente decreto entrara en vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 4 DE ABRIL DE 2005.
 
-**Artículo UNICO.**
-
-El presente Decreto entrara en vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTICULO UNICO.- El presente Decreto entrara en vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 28 DE MAYO DE 2007.
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 17 DE NOVIEMBRE DE 2008.
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Estado.
-
-**Artículo SEGUNDO.**
-
-Intégrese el expediente respectivo y túrnese a todos y cada uno de los Ayuntamientos del Estado, para los efectos de lo dispuesto en el Artículo 94 de la Constitución Política local y Artículo 155 de la Ley Orgánica del Poder Legislativo.
+ARTÍCULO SEGUNDO.- Intégrese el expediente respectivo y túrnese a todos y cada uno de los Ayuntamientos del Estado, para los efectos de lo dispuesto en el Artículo 94 de la Constitución Política local y Artículo 155 de la Ley Orgánica del Poder Legislativo.
 
 P.O. 8 DE DICIEMBRE DE 2008.
 
-**Artículo PRIMERO.**
-
-El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Estado, salvo lo previsto en el Transitorio Quinto siguiente.
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Estado, salvo lo previsto en el Transitorio Quinto siguiente.
 
 *REFORMADO, P.O. 31 DE OCTUBRE DE 2011*
 
-**Artículo SEGUNDO.**
+ARTÍCULO SEGUNDO.- El Congreso del Estado expedirá las reformas a su Ley Orgánica, Reglamento Interior y demás disposiciones relacionadas y emitirá la Ley de Fiscalización Superior del Estado de Aguascalientes, a efecto de dar cumplimiento al presente Decreto.
 
-El Congreso del Estado expedirá las reformas a su Ley Orgánica, Reglamento Interior y demás disposiciones relacionadas y emitirá la Ley de Fiscalización Superior del Estado de Aguascalientes, a efecto de dar cumplimiento al presente Decreto.
+ARTÍCULO TERCERO.- Las referencias hechas a la Contaduría Mayor de Hacienda en los ordenamientos jurídicos y administrativos, contratos, convenios o actos respectivos, se entenderán realizadas al Órgano Superior de Fiscalización.
 
-**Artículo TERCERO.**
-
-Las referencias hechas a la Contaduría Mayor de Hacienda en los ordenamientos jurídicos y administrativos, contratos, convenios o actos respectivos, se entenderán realizadas al Órgano Superior de Fiscalización.
-
-**Artículo CUARTO.**
-
-En tanto se crea la Ley Superior de Fiscalización del Estado de Aguascalientes la Contaduría Mayor de Hacienda, pasará a ser el Órgano Superior de Fiscalización del Estado de Aguascalientes, con las facultades a que se refiere este Decreto y las que tenía con anterioridad a su entrada en vigencia en los términos de estas disposiciones transitorias
+ARTÍCULO CUARTO.- En tanto se crea la Ley Superior de Fiscalización del Estado de Aguascalientes la Contaduría Mayor de Hacienda, pasará a ser el Órgano Superior de Fiscalización del Estado de Aguascalientes, con las facultades a que se refiere este Decreto y las que tenía con anterioridad a su entrada en vigencia en los términos de estas disposiciones transitorias
 
 Para tales efectos, el Contador Mayor de Hacienda será el titular del Órgano Superior de Fiscalización, hasta en tanto el Congreso designe al Auditor Superior que cumplirá el plazo previsto en el Artículo 27 B.
 
-**Artículo QUINTO.**
-
-Las fechas aplicables para la presentación de las cuentas públicas, informes de avances de gestión financiera e informes del resultado sobre su revisión, se sujetarán a lo siguiente:
+ARTÍCULO QUINTO.- Las fechas aplicables para la presentación de las cuentas públicas, informes de avances de gestión financiera e informes del resultado sobre su revisión, se sujetarán a lo siguiente:
 
 I. Los Ejercicios Fiscales 2007 y 2008, serán revisados en los términos de las disposiciones aplicables en la materia antes de la entrada en vigencia de este Decreto. De igual forma se procederá con el Ejercicio Fiscal 2009, salvo disposición expresa que se establezca en la Ley Superior de Fiscalización del Estado de Aguascalientes.
 
@@ -3458,13 +3359,9 @@ C) El Órgano de Fiscalización Superior entregará el resultado de la revisión
 
 III. Para el ejercicio fiscal del 2011 y subsecuentes, serán aplicables los plazos y términos que para la presentación y revisión de las cuentas públicas de los sujetos obligados, se encuentren previstos en el presente decreto.
 
-**Artículo SEXTO.**
+ARTÍCULO SEXTO.- Los procedimientos que se encuentren en trámite ante la Contaduría Mayor de Hacienda al momento de entrar en vigencia el presente decreto, se tramitarán hasta su total resolución por el Órgano Superior de Fiscalización del Estado, sin necesidad de notificar sustitución alguna a los entes obligados.
 
-Los procedimientos que se encuentren en trámite ante la Contaduría Mayor de Hacienda al momento de entrar en vigencia el presente decreto, se tramitarán hasta su total resolución por el Órgano Superior de Fiscalización del Estado, sin necesidad de notificar sustitución alguna a los entes obligados.
-
-**Artículo SÉPTIMO.**
-
-El titular del Poder Ejecutivo, por medio de sus órganos competentes, determinará la inclusión en el Presupuesto de Egresos del próximo Ejercicio Fiscal, la partida presupuestal para garantizar el funcionamiento del Órgano Superior de Fiscalización.
+ARTÍCULO SÉPTIMO.- El titular del Poder Ejecutivo, por medio de sus órganos competentes, determinará la inclusión en el Presupuesto de Egresos del próximo Ejercicio Fiscal, la partida presupuestal para garantizar el funcionamiento del Órgano Superior de Fiscalización.
 
 Los recursos materiales, patrimoniales y presupuestales, documentos, expedientes, archivos, papeles y demás relativos, de la Contaduría Mayor de Hacienda pasarán a formar parte del Órgano Superior de Fiscalización del Estado.
 
@@ -3472,143 +3369,93 @@ Los recursos humanos pasarán a formar parte del Órgano Superior de Fiscalizaci
 
 Asimismo, el Órgano Superior de Fiscalización, se subroga en todos los derechos y obligaciones de la Contaduría Mayor de Hacienda.
 
-**Artículo OCTAVO.**
-
-En tanto se modifican las leyes secundarias, para los efectos de este Decreto y los ordenamientos respectivos, se entenderá por Comisión de Vigilancia, a la Comisión de Vigilancia de la Contaduría Mayor de Hacienda del Congreso del Estado, con todas las facultades inherentes.
+ARTÍCULO OCTAVO.- En tanto se modifican las leyes secundarias, para los efectos de este Decreto y los ordenamientos respectivos, se entenderá por Comisión de Vigilancia, a la Comisión de Vigilancia de la Contaduría Mayor de Hacienda del Congreso del Estado, con todas las facultades inherentes.
 
 P.O. 26 DE ENERO DE 2009.
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
-
-**Artículo SEGUNDO.**
-
-Intégrese el expediente respectivo y túrnese a todos y cada uno de los Ayuntamientos del Estado, para los efectos de lo dispuesto en el Artículo 94 de la Constitución Política local y Artículo 155 de la Ley Orgánica del Poder Legislativo.
+ARTÍCULO SEGUNDO.- Intégrese el expediente respectivo y túrnese a todos y cada uno de los Ayuntamientos del Estado, para los efectos de lo dispuesto en el Artículo 94 de la Constitución Política local y Artículo 155 de la Ley Orgánica del Poder Legislativo.
 
 P.O. 25 DE MAYO DE 2009.
 
 DECRETO NÚMERO 214, POR EL QUE SE REFORMA EL ARTÍCULO 68 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES.
 
-**Artículo PRIMERO.**
+ARTICULO PRIMERO.- Remítase la presente reforma a todos y cada uno de los Honorables Ayuntamientos del Estado, para los efectos de su aprobación o rechazo, en términos de lo dispuesto por el Artículo 94 de la Constitución Política del Estado, así como en lo establecido por el Artículo 155 de la Ley Orgánica del Poder Legislativo.
 
-Remítase la presente reforma a todos y cada uno de los Honorables Ayuntamientos del Estado, para los efectos de su aprobación o rechazo, en términos de lo dispuesto por el Artículo 94 de la Constitución Política del Estado, así como en lo establecido por el Artículo 155 de la Ley Orgánica del Poder Legislativo.
-
-**Artículo SEGUNDO.**
-
-El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTICULO SEGUNDO.- El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 25 DE MAYO DE 2009.
 
 DECRETO NÚMERO 228, POR EL QUE SE REFORMA EL ARTÍCULO 26 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES.
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Estado.
-
-**Artículo SEGUNDO.**
-
-Intégrese el expediente respectivo y túrnese a todos y cada uno de los Ayuntamientos del Estado, para los efectos de lo dispuesto en el Artículo 94 de la Constitución Política local y Artículo 155 de la Ley Orgánica del Poder Legislativo.
+ARTÍCULO SEGUNDO.- Intégrese el expediente respectivo y túrnese a todos y cada uno de los Ayuntamientos del Estado, para los efectos de lo dispuesto en el Artículo 94 de la Constitución Política local y Artículo 155 de la Ley Orgánica del Poder Legislativo.
 
 P.O. 19 DE JUNIO DE 2009.
 
-**Artículo PRIMERO.**
+ARTICULO PRIMERO.- El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
-
-**Artículo SEGUNDO.**
-
-Por única ocasión, los Consejeros Electorales que asuman su cargo el día 14 de marzo de 2010, durarán en el cargo cuatro años, concluyendo su función el día 13 de marzo del año 2014.
+ARTICULO SEGUNDO.- Por única ocasión, los Consejeros Electorales que asuman su cargo el día 14 de marzo de 2010, durarán en el cargo cuatro años, concluyendo su función el día 13 de marzo del año 2014.
 
 P.O. 13 DE JULIO DE 2009.
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Estado.
-
-**Artículo SEGUNDO.**
-
-Intégrese el expediente respectivo y túrnese a todos y cada uno de los Ayuntamientos del Estado, para los efectos de lo dispuesto en el Artículo 94 de la Constitución Política local y Artículo 155 de la Ley Orgánica del Poder Legislativo.
+ARTÍCULO SEGUNDO.- Intégrese el expediente respectivo y túrnese a todos y cada uno de los Ayuntamientos del Estado, para los efectos de lo dispuesto en el Artículo 94 de la Constitución Política local y Artículo 155 de la Ley Orgánica del Poder Legislativo.
 
 P.O. 21 DE JUNIO DE 2010.
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Estado.
 
 P.O. 26 DE JULIO DE 2010.
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- Túrnese el presente Decreto para su publicación en el Periódico Oficial del Estado, el cual iniciará su vigencia el día 1° de enero del año 2011.
 
-Túrnese el presente Decreto para su publicación en el Periódico Oficial del Estado, el cual iniciará su vigencia el día 1° de enero del año 2011.
-
-**Artículo SEGUNDO.**
-
-Las Comisiones Legislativas que tengan a su cargo las materias relacionadas con la reforma contenida en este Decreto, deberán coordinarse con el Organismo creado para la implementación del Sistema de Justicia Penal Acusatorio y Adversarial en el Estado.
+ARTÍCULO SEGUNDO.- Las Comisiones Legislativas que tengan a su cargo las materias relacionadas con la reforma contenida en este Decreto, deberán coordinarse con el Organismo creado para la implementación del Sistema de Justicia Penal Acusatorio y Adversarial en el Estado.
 
 P.O. 29 DE NOVIEMBRE DE 2010.
 
-**Artículo ÚNICO.**
-
-El presente Decreto iniciará su vigencia a partir del día siguiente al de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO.- El presente Decreto iniciará su vigencia a partir del día siguiente al de su publicación en el Periódico Oficial del Estado.
 
 P.O. 28 DE DICIEMBRE DE 2010.
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO SEGUNDO.- Se deja sin efecto el Decreto Número 396, por el que se reforman y adicionan los Artículos 46, Fracción X; 59; 60; 61 y 71, Fracción XI de la Constitución Política del Estado de Aguascalientes, publicado en el Periódico Oficial del Estado en fecha 26 de julio de 2010.
 
-**Artículo SEGUNDO.**
+ARTÍCULO TERCERO.- Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-Se deja sin efecto el Decreto Número 396, por el que se reforman y adicionan los Artículos 46, Fracción X; 59; 60; 61 y 71, Fracción XI de la Constitución Política del Estado de Aguascalientes, publicado en el Periódico Oficial del Estado en fecha 26 de julio de 2010.
-
-**Artículo TERCERO.**
-
-Se derogan todas las disposiciones que se opongan al presente Decreto.
-
-**Artículo CUARTO.**
-
-Para el cumplimiento del presente Decreto el Congreso del Estado llevará a cabo las reformas legales y reglamentarias correspondientes en un plazo de treinta días hábiles, contados a partir de su publicación. En tanto no se expidan dichas reformas, el Congreso del Estado y el Titular del Poder Ejecutivo resolverán de común acuerdo, los aspectos operativos que al efecto se requieran.
+ARTÍCULO CUARTO.- Para el cumplimiento del presente Decreto el Congreso del Estado llevará a cabo las reformas legales y reglamentarias correspondientes en un plazo de treinta días hábiles, contados a partir de su publicación. En tanto no se expidan dichas reformas, el Congreso del Estado y el Titular del Poder Ejecutivo resolverán de común acuerdo, los aspectos operativos que al efecto se requieran.
 
 P.O. 17 DE ENERO DE 2011.
 
 DECRETO NÚMERO 411. QUE ADICIONA EL ARTÍCULO 7 A DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES.
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Estado.
 
 P.O. 17 DE ENERO DE 2011.
 
 DECRETO NÚMERO 416. QUE ADICIONA LA FRACCIÓN XXXVI AL ARTÍCULO 27 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES.
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigencia al día siguiente al de su publicación en el Periódico Oficial del Estado.
 
 P.O. 17 DE ENERO DE 2011.
 
 DECRETO NÚMERO 478. QUE ADICIONA UN SEGUNDO PÁRRAFO A LA FRACCIÓN II DEL ARTÍCULO 27 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES.
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 17 DE ENERO DE 2011.
 
 DECRETO NÚMERO 486. QUE REFORMA LOS ARTÍCULOS 27, 65 Y 70 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES.
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente a la fecha de su publicación en el Periódico Oficial del Estado. Las disposiciones que contravengan el presente Decreto quedarán sin efecto.
 
-El presente Decreto entrará en vigor al día siguiente a la fecha de su publicación en el Periódico Oficial del Estado. Las disposiciones que contravengan el presente Decreto quedarán sin efecto.
+ARTÍCULO SEGUNDO.- Las remuneraciones que en el actual ejercicio sean superiores a la máxima establecida en el presente Decreto, deberán ser ajustadas o disminuidas en los presupuestos de egresos correspondientes al ejercicio fiscal del año siguiente a aquél en que haya entrado en vigor el presente Decreto.
 
-**Artículo SEGUNDO.**
-
-Las remuneraciones que en el actual ejercicio sean superiores a la máxima establecida en el presente Decreto, deberán ser ajustadas o disminuidas en los presupuestos de egresos correspondientes al ejercicio fiscal del año siguiente a aquél en que haya entrado en vigor el presente Decreto.
-
-**Artículo TERCERO.**
-
-A partir del ejercicio fiscal del año siguiente a aquél en que haya entrado en vigor el presente Decreto las percepciones de los magistrados del Supremo Tribunal de Justicia del Estado, los magistrados del Tribunal Electoral del Poder Judicial del Estado y Jueces de los Poderes Judiciales Estatales, que actualmente estén en funciones, se sujetarán a lo siguiente:
+ARTÍCULO TERCERO.- A partir del ejercicio fiscal del año siguiente a aquél en que haya entrado en vigor el presente Decreto las percepciones de los magistrados del Supremo Tribunal de Justicia del Estado, los magistrados del Tribunal Electoral del Poder Judicial del Estado y Jueces de los Poderes Judiciales Estatales, que actualmente estén en funciones, se sujetarán a lo siguiente:
 
 a) Las retribuciones nominales señaladas en los presupuestos vigentes superiores al monto máximo previsto en la fracción II del artículo 65 de la Constitución Política del Estado de Aguascalientes, se mantendrán durante el tiempo que dure su encargo.
 
@@ -3616,151 +3463,97 @@ b) Las remuneraciones adicionales a las nominales, tales como gratificaciones, p
 
 c) Los incrementos a las retribuciones nominales o adicionales sólo podrán realizarse si la remuneración total no excede el monto máximo antes referido.
 
-**Artículo CUARTO.**
-
-El Congreso del Estado de Aguascalientes deberá aprobar las reformas a las leyes que sean necesarias para dar cumplimiento a lo dispuesto en el presente Decreto, así como tipificar y sancionar penal y administrativamente las conductas de los servidores públicos cuya finalidad sea eludir lo dispuesto en el presente Decreto, dentro de los plazos que se establecen en los Artículos Cuarto y Quinto Transitorios del decreto publicado en el Diario Oficial de la Federación el veinticuatro del mes de agosto del 2009.
+ARTICULO CUARTO.- El Congreso del Estado de Aguascalientes deberá aprobar las reformas a las leyes que sean necesarias para dar cumplimiento a lo dispuesto en el presente Decreto, así como tipificar y sancionar penal y administrativamente las conductas de los servidores públicos cuya finalidad sea eludir lo dispuesto en el presente Decreto, dentro de los plazos que se establecen en los Artículos Cuarto y Quinto Transitorios del decreto publicado en el Diario Oficial de la Federación el veinticuatro del mes de agosto del 2009.
 
 P.O. 31 DE OCTUBRE DE 2011.
 
 DECRETO NÚMERO 98, POR EL QUE SE ADICIONA UN PÁRRAFO SEGUNDO A LA FRACCIÓN XXX DEL ARTÍCULO 27; ASIMISMO, SE REFORMAN LOS ARTÍCULOS 29, FRACCIÓN VI Y 62 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES.
 
-**Artículo PRIMERO.**
+ARTICULO PRIMERO.- El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO SEGUNDO.- El actual titular de la Comisión Estatal de Derechos Humanos continuará desempeñando el cargo hasta que termine el período por el que ya fue reelecto, luego del cual no podrá volver a reelegirse.
 
-**Artículo SEGUNDO.**
-
-El actual titular de la Comisión Estatal de Derechos Humanos continuará desempeñando el cargo hasta que termine el período por el que ya fue reelecto, luego del cual no podrá volver a reelegirse.
-
-**Artículo TERCERO.**
-
-El Congreso del Estado deberá realizar las reformas legales acordes al presente Decreto antes del 10 de junio del año 2012.
+ARTÍCULO TERCERO.- El Congreso del Estado deberá realizar las reformas legales acordes al presente Decreto antes del 10 de junio del año 2012.
 
 P.O. 31 DE OCTUBRE DE 2011.
 
 DECRETO NÚMERO 125, POR EL QUE SE DEROGA EL PÁRRAFO SEGUNDO Y SE REFORMA EL PÁRRAFO QUINTO DE LA FRACCIÓN V DEL ARTÍCULO 27; SE REFORMAN LOS PÁRRAFOS PRIMERO, TERCERO, SE DEROGA EL PÁRRAFO CUARTO Y SE REFORMA EL PÁRRAFO SÉPTIMO DE LA FRACCIÓN II, ASÍ MISMO SE REFORMA LA FRACCIÓN III DEL ARTÍCULO 27 C; Y SE REFORMA EL ARTÍCULO SEGUNDO DE LAS DISPOSICIONES TRANSITORIAS DEL DECRETO NUMERO 144 PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO, EL 8 DE DICIEMBRE DEL AÑO 2008 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES.
 
-**Artículo PRIMERO.**
+ARTICULO PRIMERO.- El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
-
-**Artículo SEGUNDO.**
-
-Toda referencia realizada en cualquier ordenamiento a la Ley Superior del Estado de Aguascalientes, se entenderá hecha a la Ley de Fiscalización Superior del Estado de Aguascalientes.
+ARTICULO SEGUNDO.- Toda referencia realizada en cualquier ordenamiento a la Ley Superior del Estado de Aguascalientes, se entenderá hecha a la Ley de Fiscalización Superior del Estado de Aguascalientes.
 
 P.O. 27 DE FEBRERO DE 2012.
 
-**Artículo ÚNICO.**
-
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO.- El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 25 DE JUNIO DE 2012.
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
-
-**Artículo SEGUNDO.**
-
-Las reformas a la Ley Orgánica del Poder Judicial del Estado y demás ordenamientos aplicables, deberán hacerse dentro de los treinta días siguientes a la entrada en vigencia del presente Decreto.
+ARTÍCULO SEGUNDO.- Las reformas a la Ley Orgánica del Poder Judicial del Estado y demás ordenamientos aplicables, deberán hacerse dentro de los treinta días siguientes a la entrada en vigencia del presente Decreto.
 
 En tanto no se realicen las adecuaciones normativas conducentes, toda referencia al Tribunal de lo Contencioso Administrativo o al Tribunal Electoral Local se entenderá hecha a la Sala Administrativa y Electoral.
 
-**Artículo TERCERO.**
-
-Dentro de los treinta días siguientes a la entrada en vigencia del presente Decreto, el Consejo de la Judicatura Estatal convocará a concurso de oposición para la designación de dos Magistrados de la Sala Administrativa y Electoral.
+ARTÍCULO TERCERO.- Dentro de los treinta días siguientes a la entrada en vigencia del presente Decreto, el Consejo de la Judicatura Estatal convocará a concurso de oposición para la designación de dos Magistrados de la Sala Administrativa y Electoral.
 
 En el concurso de oposición podrán participar elementos del Poder Judicial del Estado, peritos en derecho de otras dependencias del Estado y sus Municipios, o miembros del foro local que por su honorabilidad, competencia y antecedentes en otras ramas de la profesión jurídica lo deseen.
 
-**Artículo CUARTO.**
+ARTÍCULO CUARTO.- El actual Magistrado del Tribunal de lo Contencioso Administrativo será nombrado por el Congreso del Estado como Magistrado de la Sala Administrativa y Electoral, por el tiempo que reste para concluir el período para el cual fue designado originalmente, quien continuará percibiendo la remuneración que tiene asignada y conservará los derechos adquiridos.
 
-El actual Magistrado del Tribunal de lo Contencioso Administrativo será nombrado por el Congreso del Estado como Magistrado de la Sala Administrativa y Electoral, por el tiempo que reste para concluir el período para el cual fue designado originalmente, quien continuará percibiendo la remuneración que tiene asignada y conservará los derechos adquiridos.
+ARTÍCULO QUINTO.- La Sala Administrativa y Electoral iniciará sus funciones una vez que sean nombrados los Magistrados que la integrarán, y formará parte de la misma el personal que actualmente integra el Tribunal de lo Contencioso Administrativo.
 
-**Artículo QUINTO.**
-
-La Sala Administrativa y Electoral iniciará sus funciones una vez que sean nombrados los Magistrados que la integrarán, y formará parte de la misma el personal que actualmente integra el Tribunal de lo Contencioso Administrativo.
-
-**Artículo SEXTO.**
-
-El Congreso del Estado deberá aprobar la partida presupuestal que permita el funcionamiento de la Sala Administrativa Electoral durante el ejercicio fiscal dos mil doce, previa solicitud de reasignación presupuestal que dentro de los treinta días siguientes a la entrada en vigencia de este Decreto, envíe el Titular del Poder Ejecutivo a esta Legislatura.
+ARTÍCULO SEXTO.- El Congreso del Estado deberá aprobar la partida presupuestal que permita el funcionamiento de la Sala Administrativa Electoral durante el ejercicio fiscal dos mil doce, previa solicitud de reasignación presupuestal que dentro de los treinta días siguientes a la entrada en vigencia de este Decreto, envíe el Titular del Poder Ejecutivo a esta Legislatura.
 
 P.O. 6 DE MAYO DE 2013.
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto iniciará su vigencia, respecto de los Artículos 2°, 3°, 6°, párrafos segundo y tercero del 58 D y 58 E de la Constitución Política del Estado de Aguascalientes, al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-El presente Decreto iniciará su vigencia, respecto de los Artículos 2°, 3°, 6°, párrafos segundo y tercero del 58 D y 58 E de la Constitución Política del Estado de Aguascalientes, al día siguiente de su publicación en el Periódico Oficial del Estado.
-
-**Artículo SEGUNDO.**
-
-El presente Decreto iniciará su vigencia, respecto del sistema de justicia penal acusatorio establecido en los Artículos 58 A, 58 B, párrafos primero, cuarto y quinto del 58 D, y 58 F de la Constitución Política del Estado de Aguascalientes, cuando lo establezca la legislación secundaria correspondiente, sin que el término exceda del 18 de junio de 2016; salvo en el caso de que ya se hubiere incorporado alguna fase, principios procesales o derechos en legislaciones vigentes, siendo plenamente válidas las actuaciones procesales que se hubieren practicado con fundamento en tales ordenamientos, independientemente de la fecha en que éstos entraron en vigor.
+ARTÍCULO SEGUNDO.- El presente Decreto iniciará su vigencia, respecto del sistema de justicia penal acusatorio establecido en los Artículos 58 A, 58 B, párrafos primero, cuarto y quinto del 58 D, y 58 F de la Constitución Política del Estado de Aguascalientes, cuando lo establezca la legislación secundaria correspondiente, sin que el término exceda del 18 de junio de 2016; salvo en el caso de que ya se hubiere incorporado alguna fase, principios procesales o derechos en legislaciones vigentes, siendo plenamente válidas las actuaciones procesales que se hubieren practicado con fundamento en tales ordenamientos, independientemente de la fecha en que éstos entraron en vigor.
 
 En el momento en que se publique la legislación secundaria a que se refiere el párrafo anterior, el Poder Legislativo deberá emitir una declaratoria que se publicará en los órganos de difusión oficiales, en la que señale expresamente que el sistema procesal penal acusatorio ha sido incorporado en tales legislaciones y, en consecuencia, que los principios establecidos empezarán a regular la forma y términos en que se substanciarán los procedimientos penales.
 
-**Artículo TERCERO.**
-
-El Congreso del Estado deberá aprobar y destinar los recursos necesarios para la implementación de la reforma del sistema de justicia penal acusatorio, a través de las erogaciones que deberán señalarse en forma expresa en el presupuesto general de egresos del Estado del ejercicio presupuestal inmediato siguiente a la publicación del presente Decreto y en los subsecuentes presupuestos de egresos. Estas erogaciones se aplicarán al diseño de las reformas legales, los cambios organizacionales, la construcción y operación de la infraestructura, la capacitación y difusión que sean necesarias.
+ARTÍCULO TERCERO.- El Congreso del Estado deberá aprobar y destinar los recursos necesarios para la implementación de la reforma del sistema de justicia penal acusatorio, a través de las erogaciones que deberán señalarse en forma expresa en el presupuesto general de egresos del Estado del ejercicio presupuestal inmediato siguiente a la publicación del presente Decreto y en los subsecuentes presupuestos de egresos. Estas erogaciones se aplicarán al diseño de las reformas legales, los cambios organizacionales, la construcción y operación de la infraestructura, la capacitación y difusión que sean necesarias.
 
 P.O. 29 DE JULIO DE 2013.
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
-
-**Artículo SEGUNDO.**
-
-Dentro de los sesenta días siguientes a la entrada en vigencia del presente Decreto, el Ejecutivo del Estado emitirá el Decreto por el que se regule el otorgamiento del Premio Aguascalientes.
+ARTÍCULO SEGUNDO.- Dentro de los sesenta días siguientes a la entrada en vigencia del presente Decreto, el Ejecutivo del Estado emitirá el Decreto por el que se regule el otorgamiento del Premio Aguascalientes.
 
 P.O. 16 DE SEPTIEMBRE DE 2013.
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 11 DE NOVIEMBRE DE 2013.
 
 DECRETO NÚMERO 387, POR EL QUE SE REFORMAN LA FRACCIÓN XXXIV DEL ARTÍCULO 27; LA FRACCIÓN III DEL ARTÍCULO 46; EL ÚLTIMO PÁRRAFO DEL ARTÍCULO 70; EL SEGUNDO PÁRRAFO DEL ARTÍCULO 90; ASÍ MISMO, SE ADICIONA UN TERCER PÁRRAFO AL ARTÍCULO 90 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES.
 
-**Artículo ÚNICO.**
-
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO.- El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 11 DE NOVIEMBRE DE 2013.
 
 DECRETO NÚMERO 390, POR EL QUE SE REFORMA EL ARTÍCULO 17, APARTADO B, PÁRRAFOS NOVENO, DÉCIMO CUARTO Y DÉCIMO QUINTO EN SUS INCISOS C), D), F) Y G) DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES.
 
-**Artículo ÚNICO.**
-
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO.- El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 5 DE DICIEMBRE DE 2013.
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 28 DE JULIO DE 2014.
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado, salvo lo dispuesto en los transitorios siguientes.
 
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado, salvo lo dispuesto en los transitorios siguientes.
+ARTÍCULO SEGUNDO.- El Gobernador del Estado que resulte electo en la elección constitucional del año 2016, iniciará sus funciones el 1° de diciembre de ese mismo año y concluirá su período constitucional el 30 de septiembre del año 2022; y el que resulte electo en la elección constitucional del año 2022, iniciará sus funciones el 1° de octubre ese año y concluirá su período constitucional el 30 de septiembre del 2027.
 
-**Artículo SEGUNDO.**
-
-El Gobernador del Estado que resulte electo en la elección constitucional del año 2016, iniciará sus funciones el 1° de diciembre de ese mismo año y concluirá su período constitucional el 30 de septiembre del año 2022; y el que resulte electo en la elección constitucional del año 2022, iniciará sus funciones el 1° de octubre ese año y concluirá su período constitucional el 30 de septiembre del 2027.
-
-**Artículo TERCERO.**
-
-La reforma al Artículo 24 iniciará su vigencia el 15 de septiembre del 2017.
+ARTÍCULO TERCERO.- La reforma al Artículo 24 iniciará su vigencia el 15 de septiembre del 2017.
 
 Los diputados que resulten electos en la elección constitucional del año 2016, iniciarán sus funciones el 15 de noviembre del mismo año, y concluirán su período constitucional el 14 de septiembre del año 2018, los cuales tendrán derecho a la reelección consecutiva por un período más. La Legislatura electa en el año 2018 iniciará sus funciones el 15 de septiembre del mismo año.
 
-**Artículo CUARTO.**
+ARTÍCULO CUARTO.- Los presidentes municipales, regidores y síndicos que resulten electos en la elección constitucional del año 2016, iniciarán sus funciones el 1° de enero del año 2017 y concluirán su período constitucional el 14 de octubre del año 2019, los cuales tendrán derecho a la reelección consecutiva por un período más; y los electos en el año 2019 iniciarán sus funciones el 15 de octubre de ese mismo año y concluirán su período constitucional el 14 de octubre del año 2021.
 
-Los presidentes municipales, regidores y síndicos que resulten electos en la elección constitucional del año 2016, iniciarán sus funciones el 1° de enero del año 2017 y concluirán su período constitucional el 14 de octubre del año 2019, los cuales tendrán derecho a la reelección consecutiva por un período más; y los electos en el año 2019 iniciarán sus funciones el 15 de octubre de ese mismo año y concluirán su período constitucional el 14 de octubre del año 2021.
-
-**Artículo QUINTO.**
-
-Dentro de los ciento ochenta días naturales siguientes a la entrada en vigor del presente Decreto, se deberá reformar la Ley Orgánica del Poder Judicial y el Código Electoral del Estado de Aguascalientes para el efecto de separar la materia electoral de la materia administrativa, a fin de regular el funcionamiento del Tribunal Electoral. Los magistrados de la Sala Administrativa y Electoral que hubiesen sido nombrados por un término menor y se encuentren en funciones, durarán en su encargo el tiempo que señala el Artículo 56 de la Constitución Política del Estado de Aguascalientes, como magistrados de la Sala Administrativa del Poder Judicial del Estado.
+ARTÍCULO QUINTO.- Dentro de los ciento ochenta días naturales siguientes a la entrada en vigor del presente Decreto, se deberá reformar la Ley Orgánica del Poder Judicial y el Código Electoral del Estado de Aguascalientes para el efecto de separar la materia electoral de la materia administrativa, a fin de regular el funcionamiento del Tribunal Electoral. Los magistrados de la Sala Administrativa y Electoral que hubiesen sido nombrados por un término menor y se encuentren en funciones, durarán en su encargo el tiempo que señala el Artículo 56 de la Constitución Política del Estado de Aguascalientes, como magistrados de la Sala Administrativa del Poder Judicial del Estado.
 
 En la reforma al Código Electoral del Estado de Aguascalientes referida en el párrafo anterior, también se deberá prever, entre otras cosas, lo siguiente:
 
@@ -3786,125 +3579,87 @@ IV. La fórmula y procedimiento para la asignación de diputados según el princ
 
 V. El procedimiento por el que se elegirá al Presidente del Tribunal Electoral así como la duración de dicho cargo el cual deberá ser rotativo.
 
-**Artículo SEXTO.**
-
-La reforma al Artículo 59 iniciará su vigencia en la misma fecha en que lo haga la nueva Ley Orgánica del Ministerio Público que para el efecto emita el Congreso del Estado, siempre que se haga por el propio Congreso la declaratoria expresa de entrada en vigor de la autonomía constitucional de la Fiscalía General del Estado. Los asuntos se seguirán con base en la Ley Orgánica vigente al momento de iniciado su trámite,
+ARTÍCULO SEXTO.- La reforma al Artículo 59 iniciará su vigencia en la misma fecha en que lo haga la nueva Ley Orgánica del Ministerio Público que para el efecto emita el Congreso del Estado, siempre que se haga por el propio Congreso la declaratoria expresa de entrada en vigor de la autonomía constitucional de la Fiscalía General del Estado. Los asuntos se seguirán con base en la Ley Orgánica vigente al momento de iniciado su trámite,
 
 El Congreso del Estado iniciará el primer proceso de designación previsto en el Artículo 59 de la Constitución Política del Estado de Aguascalientes, cuando inicie su vigencia la autonomía constitucional de la Fiscalía General del Estado y por única ocasión, quien resulte electo durará en el cargo hasta el 28 de febrero del 2018.
 
-**Artículo SÉPTIMO.**
+ARTÍCULO SÉPTIMO.- Una vez que entre en vigor la autonomía de la Fiscalía General del Estado los recursos humanos, presupuestales, financieros y materiales de la Procuraduría General de Justicia del Estado, pasarán a la Fiscalía General del Estado.
 
-Una vez que entre en vigor la autonomía de la Fiscalía General del Estado los recursos humanos, presupuestales, financieros y materiales de la Procuraduría General de Justicia del Estado, pasarán a la Fiscalía General del Estado.
-
-**Artículo OCTAVO.**
-
-La reforma al Artículo 60, Fracción II, iniciará su vigencia conforme vaya entrando en vigor el Código Nacional de Procedimientos Penales en términos del Decreto número 63 publicado en el Periódico Oficial del Estado de Aguascalientes el 11 de junio del 2014.
+ARTÍCULO OCTAVO.- La reforma al Artículo 60, Fracción II, iniciará su vigencia conforme vaya entrando en vigor el Código Nacional de Procedimientos Penales en términos del Decreto número 63 publicado en el Periódico Oficial del Estado de Aguascalientes el 11 de junio del 2014.
 
 P.O. 10 DE NOVIEMBRE DE 2014.
 
-**Artículo ÚNICO.**
-
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO.- El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 20 DE ABRIL DE 2015.
 
 DECRETO NÚMERO 154, POR EL QUE SE REFORMAN LOS PÁRRAFOS SÉPTIMO Y OCTAVO EN SUS FRACCIONES I, II Y IV DEL ARTÍCULO 62 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES.
 
-**Artículo ÚNICO.**
-
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 20 DE ABRIL DE 2015.
 
 DECRETO NÚMERO 155, POR EL QUE SE REFORMA LA FRACCIÓN IV DEL ARTÍCULO 46 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES.
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto iniciará su vigencia a partir del día 1° de enero de 2017.
 
-El presente Decreto iniciará su vigencia a partir del día 1° de enero de 2017.
-
-**Artículo SEGUNDO.**
-
-En los años 2015 y 2016, el informe referido en el Artículo 46 Fracción IV, será entregado al Congreso del Estado dentro del período comprendido entre el 15 y el 30 de noviembre, posteriormente se entregará dentro del periodo comprendido entre el 15 y el 30 de septiembre.
+ARTÍCULO SEGUNDO.- En los años 2015 y 2016, el informe referido en el Artículo 46 Fracción IV, será entregado al Congreso del Estado dentro del período comprendido entre el 15 y el 30 de noviembre, posteriormente se entregará dentro del periodo comprendido entre el 15 y el 30 de septiembre.
 
 P.O. 22 DE JUNIO DE 2015.
 
-**Artículo ÚNICO.**
-
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO.- El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 6 DE JULIO DE 2015.
 
-**Artículo ÚNICO.**
-
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO.- El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 17 DE AGOSTO DE 2015.
 
-**Artículo ÚNICO.**
-
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO.- El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 14 DE MARZO DE 2016.
 
 *[N. DE E. TRANSITORIO POR EL QUE “SE REFORMA EL DECRETO NÚMERO 290”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO.- El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 23 DE MAYO DE 2016.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 304.- SE ADICIONA EL ARTÍCULO 6º DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO.- El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 8 DE AGOSTO DE 2016.
 
 *[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 342.- SE REFORMA Y ADICIONA EL ARTÍCULO 7° DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES; CERTIFICACIÓN DE PLAZO, DECLARATORIA CONSTITUCIONAL".]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- EI presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-EI presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
-
-**Artículo SEGUNDO.**
-
-Se deberán realizar las modificaciones normativas correspondientes para cumplimentar esta reforma, dentro de los 180 días naturales siguientes a su inicio de vigencia.
+ARTÍCULO SEGUNDO.- Se deberán realizar las modificaciones normativas correspondientes para cumplimentar esta reforma, dentro de los 180 días naturales siguientes a su inicio de vigencia.
 
 P.O. 5 DE SEPTIEMBRE DE 2016.
 
 *[N. DE E. TRANSITORIO DEL DECRETO NÚMERO 366.- SE REFORMA EL ARTÍCULO 27 C EN SU FRACCIÓN IV; SE ADICIONA UN PÁRRAFO CUARTO AL ARTÍCULO 73 EN SU SEGUNDO PÁRRAFO; SE ADICIONAN LOS ARTÍCULOS 82 A Y 82 B, DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto iniciará su vigencia una vez que entren en vigor las adecuaciones legales necesarias para su aplicación, lo cual deberá ocurrir a más tardar el 19 de julio de 2017.
+ARTÍCULO ÚNICO.- El presente Decreto iniciará su vigencia una vez que entren en vigor las adecuaciones legales necesarias para su aplicación, lo cual deberá ocurrir a más tardar el 19 de julio de 2017.
 
 P.O. 8 DE NOVIEMBRE DE 2016.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 335.- SE REFORMA EL ARTÍCULO 27, DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto Iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-El presente Decreto Iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO SEGUNDO.- El Instituto de Transparencia del Estado de Aguascalientes previsto en el Artículo 62 A, es el mismo organismo público autónomo a que se refiere el Artículo 42 de la Ley de Transparencia y Acceso a la Información Pública del Estado de Aguascalientes, publicada en el Periódico Oficial del Estado el 22 de mayo de 2006, mediante Decreto Número 169; en consecuencia, conservará los recursos financieros y materiales, así como sus trabajadores.
 
-**Artículo SEGUNDO.**
+ARTÍCULO TERCERO.- Quienes actualmente se desempeñen como Comisionados del Instituto de Transparencia del Estado de Aguascalientes, se les ratifica en el cargo únicamente para el periodo que comprende del 1° de enero al 31 de diciembre del 2017, esto con el propósito de que completen siete años (sic) ejercicio.
 
-El Instituto de Transparencia del Estado de Aguascalientes previsto en el Artículo 62 A, es el mismo organismo público autónomo a que se refiere el Artículo 42 de la Ley de Transparencia y Acceso a la Información Pública del Estado de Aguascalientes, publicada en el Periódico Oficial del Estado el 22 de mayo de 2006, mediante Decreto Número 169; en consecuencia, conservará los recursos financieros y materiales, así como sus trabajadores.
+ARTÍCULO CUARTO.- A más tardar el 15 de octubre de 2017, la Comisión de Gobierno del Congreso del Estado deberá emitir la convocatoria respectiva, a fin de designar a los Comisionados del Instituto de Transparencia del Estado de Aguascalientes que fungirán a partir del 1 de enero de 2018, tomando en consideración lo siguiente:
 
-**Artículo TERCERO.**
+I.- Se elegirá a un comisionado que durará en su encargo tres años;
 
-Quienes actualmente se desempeñen como Comisionados del Instituto de Transparencia del Estado de Aguascalientes, se les ratifica en el cargo únicamente para el periodo que comprende del 1° de enero al 31 de diciembre del 2017, esto con el propósito de que completen siete años (sic) ejercicio.
+II.- Se elegirá a un comisionado que durará en su encargo cinco años; y
 
-**Artículo CUARTO.**
-
-A más tardar el 15 de octubre de 2017, la Comisión de Gobierno del Congreso del Estado deberá emitir la convocatoria respectiva, a fin de designar a los Comisionados del Instituto de Transparencia del Estado de Aguascalientes que fungirán a partir del 1 de enero de 2018, tomando en consideración lo siguiente:
-
-I. Se elegirá a un comisionado que durará en su encargo tres años;
-
-II. Se elegirá a un comisionado que durará en su encargo cinco años; y
-
-III. Se elegirá a un comisionado que durará en su encargo siete años.
+III.- Se elegirá a un comisionado que durará en su encargo siete años.
 
 Los comisionados nombrados en términos de lo señalado en las fracciones anteriores, no tendrán derecho a reelegirse.
 
@@ -3912,255 +3667,175 @@ P.O. 5 DE DICIEMBRE DE 2016.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 408.- SE REFORMA Y ADICIONA EL ARTÍCULO 17 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES. (CERTIFICACIÓN DE PLAZO, DECLARATORIA CONSTITUCIONAL, DECRETO)”.]*
 
-**Artículo ÚNICO.**
-
-EI presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO.- EI presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 5 DE DICIEMBRE DE 2016.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 409.- SE REFORMA EL PÁRRAFO DÉCIMO TERCERO DEL APARTADO B DEL ARTÍCULO 17 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES. (CERTIFICACIÓN DE PLAZO, DECLARATORIA CONSTITUCIONAL, DECRETO)”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto iniciara su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO.- El presente Decreto iniciara su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 11 DE DICIEMBRE DE 2017.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 165.- REFORMA CONSTITUCIONAL: CERTIFICACIÓN DE PLAZO, DECLARATORIA CONSTITUCIONAL, DECRETO".]*
 
-**Artículo ÚNICO.**
-
-Cumplidos los extremos legales que establece el Artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- Cumplidos los extremos legales que establece el Artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 29 DE ENERO DE 2018.
 
 *[N. DE E. TRANSITORIO POR EL QUE "SE REFORMA EL DECRETO NÚMERO 212".]*
 
-**Artículo ÚNICO.**
-
-Cumplidos los extremos legales que establece el Artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- Cumplidos los extremos legales que establece el Artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 16 DE ABRIL DE 2018.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 233.- CERTIFICACIÓN DE PLAZO; DECLARATORIA CONSTITUCIONAL; SE REFORMA EL ARTÍCULO 46; SE ADICIONAN LOS ARTÍCULOS 7º Y 46 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO".]*
 
-**Artículo ÚNICO.**
-
-Cumplidos los extremos legales que establece el Artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- Cumplidos los extremos legales que establece el Artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 16 DE ABRIL DE 2018.
 
 *[N. DE E. TRANSITORIO DEL " DECRETO NÚMERO 234.- CERTIFICACIÓN DE PLAZO, DECLARATORIA CONSTITUCIONAL; SE REFORMA EL ARTÍCULO 6° DE LA CONSTITUCIÓN POLÍTICA DE AGUASCALIENTES".]*
 
-**Artículo ÚNICO.**
-
-Cumplidos los extremos legales que establece el Artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- Cumplidos los extremos legales que establece el Artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 11 DE JUNIO DE 2018.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 271.- SE REFORMA EL PRIMER Y SÉPTIMO PÁRRAFOS DEL ARTÍCULO 4°, Y EL PRIMER PÁRRAFO DEL ARTÍCULO 7°; ASÍ COMO SE ADICIONA UN ARTÍCULO 89 A, A LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES. (CERTIFICACIÓN DE PLAZO, DECLARATORIA CONSTITUCIONAL, DECRETO)".]*
 
-**Artículo ÚNICO.**
-
-Cumplidos los extremos legales que establece el Artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- Cumplidos los extremos legales que establece el Artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 11 DE JUNIO DE 2018.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 272.- SE REFORMAN EL ARTÍCULO 15; LOS INCISOS G) Y H) DEL APARTADO C DEL ARTÍCULO 17; Y SE ADICIONA UN INCISO I) AL APARTADO C DEL ARTÍCULO 17, A LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES. (CERTIFICACIÓN DE PLAZO, DECLARATORIA CONSTITUCIONAL, DECRETO)”.]*
 
-**Artículo ÚNICO.**
-
-Cumplidos los extremos legales que establece el Artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- Cumplidos los extremos legales que establece el Artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 17 DE SEPTIEMBRE DE 2018.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 322.- SE REFORMAN EL SEGUNDO PÁRRAFO DE LA FRACCIÓN III Y LA FRACCIÓN XXXIV DEL ARTÍCULO 27; ASÍ COMO SE ADICIONA UN QUINTO PÁRRAFO AL ARTÍCULO 69 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-Cumplidos los extremos legales que establece el Artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día (sic) su publicación en el Periódico Oficial del Estado de Aguascalientes, salvo lo dispuesto en el Artículo Transitorio siguiente.
+ARTICULO ÚNICO.- Cumplidos los extremos legales que establece el Artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día (sic) su publicación en el Periódico Oficial del Estado de Aguascalientes, salvo lo dispuesto en el Artículo Transitorio siguiente.
 
 P.O. 17 DE SEPTIEMBRE DE 2018.
 
 *[N. DE E. TRANSITORIO DEL DECRETO NÚMERO 344 "SE REFORMA EL SEGUNDO PÁRRAFO DEL ARTÍCULO 82, Y EL PRIMER PÁRRAFO DEL ARTÍCULO 82 A DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-Cumplidos los extremos legales que establece el Artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTICULO ÚNICO.- Cumplidos los extremos legales que establece el Artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 10 DE DICIEMBRE DE 2018.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 388, EXPEDIDO POR LA LXIII LEGISLATURA.- SE ADICIONA UN OCTAVO PÁRRAFO, RECORRIÉNDOSE LOS PÁRRAFOS SUBSECUENTES, AL ARTÍCULO 4° DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES, (CERTIFICACIÓN DE PLAZO, DECLARATORIA CONSTITUCIONAL, DECRETO)”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El Artículo Primero del presente Decreto iniciará su vigencia el día siguiente de la publicación en el Periódico Oficial del Estado de Aguascalientes, de la Declaratoria Constitucional respectiva, en términos del Artículo 94 de la Constitución Política del Estado de Aguascalientes.
 
-El Artículo Primero del presente Decreto iniciará su vigencia el día siguiente de la publicación en el Periódico Oficial del Estado de Aguascalientes, de la Declaratoria Constitucional respectiva, en términos del Artículo 94 de la Constitución Política del Estado de Aguascalientes.
+ARTÍCULO SEGUNDO.- El Artículo Segundo del presente Decreto iniciará su vigencia el día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes, no obstante lo dispuesto por el Artículo Tercero Transitorio
 
-**Artículo SEGUNDO.**
-
-El Artículo Segundo del presente Decreto iniciará su vigencia el día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes, no obstante lo dispuesto por el Artículo Tercero Transitorio
-
-**Artículo TERCERO.**
-
-El titular del Poder Ejecutivo del Estado, en un plazo máximo de 180 días hábiles contados a partir de la publicación de este Decreto, dispondrá lo necesario para crear uno o varios programas que cumplan con las reformas establecidas en el mismo.
+ARTÍCULO TERCERO.- El titular del Poder Ejecutivo del Estado, en un plazo máximo de 180 días hábiles contados a partir de la publicación de este Decreto, dispondrá lo necesario para crear uno o varios programas que cumplan con las reformas establecidas en el mismo.
 
 P.O. 10 DE DICIEMBRE DE 2018.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 390, EXPEDIDO POR LA LXIII LEGISLATURA.- SE REFORMA LA FRACCIÓN III DEL ARTÍCULO 20, LAS FRACCIONES XXXVII Y XXXVIII DEL ARTÍCULO 27, A LA FRACCIÓN II DEL ARTÍCULO 38, Y LA FRACCIÓN III DEL DÉCIMO PRIMER PÁRRAFO DEL ARTÍCULO 66; ASÍ COMO SE ADICIONA UNA FRACCIÓN XXXIX AL ARTÍCULO 27 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES. (CERTIFICACIÓN DE PLAZO, DECLARATORIA CONSTITUCIONAL, DECRETO)”.]*
+[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 390, EXPEDIDO POR LA LXIII LEGISLATURA.- SE REFORMA LA FRACCIÓN III DEL ARTÍCULO 20, LAS FRACCIONES XXXVII Y XXXVIII DEL ARTÍCULO 27, A LA FRACCIÓN II DEL ARTÍCULO 38, Y LA FRACCIÓN III DEL DÉCIMO PRIMER PÁRRAFO DEL ARTÍCULO 66; ASÍ COMO SE ADICIONA UNA FRACCIÓN XXXIX AL ARTÍCULO 27 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES. (CERTIFICACIÓN DE PLAZO, DECLARATORIA CONSTITUCIONAL, DECRETO)”.]
 
-**Artículo ÚNICO.**
-
-Cumplidos los extremos del Artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTICULO ÚNICO.- Cumplidos los extremos del Artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 10 DE DICIEMBRE DE 2018.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 22.- SE REFORMA EL SEGUNDO PÁRRAFO DEL ARTÍCULO 70 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES. (CERTIFICACIÓN DE PLAZO, DECLARATORIA CONSTITUCIONAL, DECRETO)”.]*
 
-**Artículo ÚNICO.**
-
-Cumplidos los extremos legales que establece el Artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- Cumplidos los extremos legales que establece el Artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 10 DE JUNIO DE 2019.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 141.- SE REFORMAN EL CUARTO Y QUINTO PÁRRAFOS DEL ARTÍCULO 6° DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 12 DE AGOSTO DE 2019.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 172.- SE REFORMA EL ARTÍCULO 49 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES. (CERTIFICACIÓN DE PLAZO, DECLARATORIA CONSTITUCIONAL, DECRETO)”.]*
 
-**Artículo ÚNICO.**
-
-Una vez cubiertos los extremos legales que establece el Artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- Una vez cubiertos los extremos legales que establece el Artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 11 DE NOVIEMBRE DE 2019.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 203.- ARTÍCULO PRIMERO.- SE REFORMAN LOS PÁRRAFOS PRIMERO Y SEGUNDO DEL ARTÍCULO 4° Y LAS FRACCIONES XXI Y XXII DEL ARTÍCULO 46 Y SE ADICIONA LA FRACCIÓN XXIII AL ARTÍCULO 46 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES.- ARTÍCULO SEGUNDO.- SE ADICIONAN UN PÁRRAFO SEGUNDO AL ARTÍCULO 3° DE LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL ESTADO DE AGUASCALIENTES.- ARTÍCULO TERCERO.- SE REFORMAN LOS ARTÍCULOS 4º FRACCIÓN I, EL ARTÍCULO 10, EL ARTÍCULO 16 PÁRRAFOS PRIMERO, SEGUNDO Y LAS FRACCIONES II, III Y IV DEL PÁRRAFO TERCERO Y EL ARTÍCULO 18 FRACCIÓN I; Y SE ADICIONA UNA FRACCIÓN V AL ARTÍCULO 16 DE LA LEY DEL SISTEMA ESTATAL DE ASISTENCIA SOCIAL Y DE INTEGRACIÓN FAMILIAR.- (CERTIFICACIÓN DE PLAZO, DECLARATORIA CONSTITUCIONAL, DECRETO)".]*
+[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 203.- ARTÍCULO PRIMERO.- SE REFORMAN LOS PÁRRAFOS PRIMERO Y SEGUNDO DEL ARTÍCULO 4° Y LAS FRACCIONES XXI Y XXII DEL ARTÍCULO 46 Y SE ADICIONA LA FRACCIÓN XXIII AL ARTÍCULO 46 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES.- ARTÍCULO SEGUNDO.- SE ADICIONAN UN PÁRRAFO SEGUNDO AL ARTÍCULO 3° DE LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL ESTADO DE AGUASCALIENTES.- ARTÍCULO TERCERO.- SE REFORMAN LOS ARTÍCULOS 4º FRACCIÓN I, EL ARTÍCULO 10, EL ARTÍCULO 16 PÁRRAFOS PRIMERO, SEGUNDO Y LAS FRACCIONES II, III Y IV DEL PÁRRAFO TERCERO Y EL ARTÍCULO 18 FRACCIÓN I; Y SE ADICIONA UNA FRACCIÓN V AL ARTÍCULO 16 DE LA LEY DEL SISTEMA ESTATAL DE ASISTENCIA SOCIAL Y DE INTEGRACIÓN FAMILIAR.- (CERTIFICACIÓN DE PLAZO, DECLARATORIA CONSTITUCIONAL, DECRETO)".]
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO SEGUNDO. El Ejecutivo Estatal, en un plazo no mayor a un año calendario contado a partir de la entrada en vigor del presente Decreto, deberá expedir todos aquellos actos administrativos, jurídicos y financieros necesarios para garantizar la protección, organización y desarrollo de los derechos de la familia como núcleo de la sociedad.
 
-**Artículo SEGUNDO.**
-
-El Ejecutivo Estatal, en un plazo no mayor a un año calendario contado a partir de la entrada en vigor del presente Decreto, deberá expedir todos aquellos actos administrativos, jurídicos y financieros necesarios para garantizar la protección, organización y desarrollo de los derechos de la familia como núcleo de la sociedad.
-
-**Artículo TERCERO.**
-
-Para dar cumplimiento al Artículo Segundo Transitorio del presente Decreto, el Ejecutivo Estatal, en un plazo de 30 días a partir de su entrada en vigor, deberá llevar a cabo la conformación de un Órgano Colegiado Estratégico, cuyos miembros tendrán un encargo honorifico, no debiendo generar gasto operativo alguno, y que tenga por objeto realizar el estudio, análisis, definición y demás acciones necesarias para su implementación, mismo que deberá desaparecer una vez cumplidos sus fines, sin mayor necesidad de declaración administrativa o legislativa.
+ARTÍCULO TERCERO. Para dar cumplimiento al Artículo Segundo Transitorio del presente Decreto, el Ejecutivo Estatal, en un plazo de 30 días a partir de su entrada en vigor, deberá llevar a cabo la conformación de un Órgano Colegiado Estratégico, cuyos miembros tendrán un encargo honorifico, no debiendo generar gasto operativo alguno, y que tenga por objeto realizar el estudio, análisis, definición y demás acciones necesarias para su implementación, mismo que deberá desaparecer una vez cumplidos sus fines, sin mayor necesidad de declaración administrativa o legislativa.
 
 P.O. 13 DE ENERO DE 2020.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 230.- ARTÍCULO ÚNICO.- SE REFORMAN LA FRACCIÓN VI DEL ARTÍCULO 27 Y LA FRACCIÓN IX DEL ARTÍCULO 46, AMBOS DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES. (CERTIFICACIÓN DE PLAZO, DECLARATORIA CONSTITUCIONAL, DECRETO)”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO.- El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 P.O. 13 DE ENERO DE 2020.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 231.- ARTÍCULO PRIMERO.- SE REFORMA EL ÚLTIMO PÁRRAFO DEL ARTÍCULO 69 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES. (CERTIFICACIÓN DE PLAZO, DECLARATORIA CONSTITUCIONAL, DECRETO)”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 2 DE MARZO DE 2020.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO 301.- ARTÍCULO ÚNICO.- SE ADICIONA UN PÁRRAFO DÉCIMO SEGUNDO AL ARTICULO 4º DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES.- (CERTIFICACIÓN DE PLAZO, DECLARATORIA CONSTITUCIONAL, DECRETO).”]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 18 DE MAYO DE 2020.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 317.- ARTICULO ÚNICO.- SE REFORMA EL ARTÍCULO 24 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES”]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado (sic) Aguascalientes y será aplicable a partir del segundo periodo ordinario del segundo año constitucional de sesiones del H. Congreso del Estado de Aguascalientes de la LXIV Legislatura.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado (sic) Aguascalientes y será aplicable a partir del segundo periodo ordinario del segundo año constitucional de sesiones del H. Congreso del Estado de Aguascalientes de la LXIV Legislatura.
+ARTÍCULO SEGUNDO.- Se dejan sin efecto todas las disposiciones legales de igual o menor jerarquía, que se opongan al presente Decreto.
 
-**Artículo SEGUNDO.**
-
-Se dejan sin efecto todas las disposiciones legales de igual o menor jerarquía, que se opongan al presente Decreto.
-
-**Artículo TERCERO.**
-
-Dentro de los siguientes 90 días naturales, contados a partir del inicio de vigencia del presente decreto, se realizarán las adecuaciones a la Ley Orgánica del Poder Legislativo del Estado de Aguascalientes y su Reglamento.
+ARTÍCULO TERCERO.- Dentro de los siguientes 90 días naturales, contados a partir del inicio de vigencia del presente decreto, se realizarán las adecuaciones a la Ley Orgánica del Poder Legislativo del Estado de Aguascalientes y su Reglamento.
 
 P.O. 8 DE FEBRERO DE 2021.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 446.- REFORMAS, DEROGACIONES Y ADICIONES A LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES (CERTIFICACIÓN DE PLAZO, DECLARATORIA CONSTITUCIONAL, DECRETO) Y LA LEY ORGÁNICA DEL PODER JUDICIAL DEL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO SEGUNDO. Los Poderes Públicos en el Estado, deberán considerar las asignaciones presupuestales necesarias para la implementación de la reforma del sistema de justicia laboral.
 
-**Artículo SEGUNDO.**
+ARTÍCULO TERCERO. Dentro del primer semestre del año 2021, se deberá expedir la Ley del Centro de Conciliación Laboral del Estado de Aguascalientes.
 
-Los Poderes Públicos en el Estado, deberán considerar las asignaciones presupuestales necesarias para la implementación de la reforma del sistema de justicia laboral.
+ARTÍCULO CUARTO. Los Juzgados Laborales y el Centro de Conciliación Laboral del Estado de Aguascalientes entrarán en funciones una vez que el H. Congreso del Estado emita la declaratoria correspondiente, en términos del Artículo Vigésimo Cuarto Transitorio del Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal del Trabajo, de la Ley Orgánica del Poder Judicial de la Federación, de la Ley Federal de la Defensoría Pública, de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores y de la Ley del Seguro Social, en materia de Justicia Laboral, Libertad Sindical y Negociación Colectiva, publicado en el Diario Oficial de la Federación de fecha 01 mayo de 2019. El Centro de Conciliación Laboral del Estado de Aguascalientes deberá entrar en operación, en la misma fecha en que lo hagan los Juzgados Laborales, conforme a las disposiciones previstas en el presente Decreto.
 
-**Artículo TERCERO.**
+ARTÍCULO QUINTO. La Comisión Ejecutiva para la Implementación de la Reforma en materia de Justicia Laboral en el Estado de Aguascalientes, quien funge como el grupo interinstitucional que tiene por objeto ejecutar y coordinar las políticas, programas y acciones tendientes a la implementación de la reforma en materia de Justicia Laboral, en términos de la Estrategia Nacional para la Implementación del Sistema de Justicia Laboral, deberá establecer las acciones necesarias para dar cumplimiento en tiempo y forma a cada una de las estrategias que deban implementarse en el Estado, con pleno respeto a las atribuciones de los Poderes en la Entidad, así como de las instituciones y autoridades que intervengan.
 
-Dentro del primer semestre del año 2021, se deberá expedir la Ley del Centro de Conciliación Laboral del Estado de Aguascalientes.
-
-**Artículo CUARTO.**
-
-Los Juzgados Laborales y el Centro de Conciliación Laboral del Estado de Aguascalientes entrarán en funciones una vez que el H. Congreso del Estado emita la declaratoria correspondiente, en términos del Artículo Vigésimo Cuarto Transitorio del Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal del Trabajo, de la Ley Orgánica del Poder Judicial de la Federación, de la Ley Federal de la Defensoría Pública, de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores y de la Ley del Seguro Social, en materia de Justicia Laboral, Libertad Sindical y Negociación Colectiva, publicado en el Diario Oficial de la Federación de fecha 01 mayo de 2019. El Centro de Conciliación Laboral del Estado de Aguascalientes deberá entrar en operación, en la misma fecha en que lo hagan los Juzgados Laborales, conforme a las disposiciones previstas en el presente Decreto.
-
-**Artículo QUINTO.**
-
-La Comisión Ejecutiva para la Implementación de la Reforma en materia de Justicia Laboral en el Estado de Aguascalientes, quien funge como el grupo interinstitucional que tiene por objeto ejecutar y coordinar las políticas, programas y acciones tendientes a la implementación de la reforma en materia de Justicia Laboral, en términos de la Estrategia Nacional para la Implementación del Sistema de Justicia Laboral, deberá establecer las acciones necesarias para dar cumplimiento en tiempo y forma a cada una de las estrategias que deban implementarse en el Estado, con pleno respeto a las atribuciones de los Poderes en la Entidad, así como de las instituciones y autoridades que intervengan.
-
-**Artículo SEXTO.**
-
-Los procedimientos que se encuentren en trámite ante la Junta Local de Conciliación y Arbitraje, serán concluidos por ésta de conformidad con las disposiciones vigentes al momento de su inicio.
+ARTÍCULO SEXTO. Los procedimientos que se encuentren en trámite ante la Junta Local de Conciliación y Arbitraje, serán concluidos por ésta de conformidad con las disposiciones vigentes al momento de su inicio.
 
 La Junta Local de Conciliación y Arbitraje, continuará conociendo de los procedimientos individuales, colectivos y registrales que se inicien con posterioridad a la entrada en vigor del presente Decreto y la Procuraduría de la Defensa del Trabajo así como la Dirección General del Trabajo continuarán desahogando los trámites de conciliación de comienzo posterior al inicio de vigencia del mismo, lo anterior hasta en tanto entren en funciones los Juzgados Laborales y el Centro de Conciliación Laboral del Estado de Aguascalientes, respectivamente, conforme a los plazos previstos en las disposiciones transitorias del presente Decreto; la competencia de la Junta Local en materia registral quedará sujeta, además, a las disposiciones que emita el Consejo de Coordinación para la Implementación de la Reforma al Sistema de Justicia Laboral.
 
-**Artículo SÉPTIMO.**
+ARTÍCULO SÉPTIMO. Las convocatorias a concurso para la selección de personal de los Juzgados Laborales serán de carácter abierto y garantizarán el derecho de participar en igualdad de oportunidades al personal de la Junta Local de Conciliación y Arbitraje.
 
-Las convocatorias a concurso para la selección de personal de los Juzgados Laborales serán de carácter abierto y garantizarán el derecho de participar en igualdad de oportunidades al personal de la Junta Local de Conciliación y Arbitraje.
+ARTÍCULO OCTAVO. Los derechos laborales de las y los trabajadores de las instituciones que se vean involucradas en esta transición deberán ser respetados en su totalidad. Las autoridades llevarán a cabo todas las acciones de carácter administrativo para garantizar que se protejan y conserven los derechos de seguridad social, de acuerdo con las leyes aplicables.
 
-**Artículo OCTAVO.**
-
-Los derechos laborales de las y los trabajadores de las instituciones que se vean involucradas en esta transición deberán ser respetados en su totalidad. Las autoridades llevarán a cabo todas las acciones de carácter administrativo para garantizar que se protejan y conserven los derechos de seguridad social, de acuerdo con las leyes aplicables.
-
-**Artículo NOVENO.**
-
-Se derogan las disposiciones legales, administrativas y reglamentarias que se opongan a las contenidas en el presente Decreto.
+ARTÍCULO NOVENO. Se derogan las disposiciones legales, administrativas y reglamentarias que se opongan a las contenidas en el presente Decreto.
 
 P.O. 29 DE MARZO DE 2021.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 475.- SE REFORMAN LOS PÁRRAFOS TERCERO Y CUARTO DEL ARTÍCULO 2°, Y SE ADICIONAN LOS PÁRRAFOS QUINTO Y SEXTO AL ARTÍCULO 2° DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES. (CERTIFICACIÓN DE PLAZO, DECLARATORIA CONSTITUCIONAL Y DECRETO)”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
-
-**Artículo SEGUNDO.**
-
-La presente reforma no deroga ninguna de las excusas absolutorias contempladas en la legislación penal.
+ARTÍCULO SEGUNDO.- La presente reforma no deroga ninguna de las excusas absolutorias contempladas en la legislación penal.
 
 P.O. 2 DE AGOSTO DE 2021.
 
 *[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 575.- SE ADICIONA UN SEGUNDO Y TERCER PÁRRAFO AL ARTÍCULO 8° DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES. (CERTIFICACIÓN DE PLAZO, DECLARATORIA CONSTITUCIONAL Y DECRETO)".]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+ARTÍCULO SEGUNDO.- Los Poderes Ejecutivo, Judicial y Organismos Constitucionales Autónomos deberán, en un plazo improrrogable de un año a partir de la entrada en vigor del presente Decreto, realizar las adecuaciones normativas correspondientes a efecto de observar el contenido del Párrafo Segundo del artículo 8° de esta Constitución.
 
-**Artículo SEGUNDO.**
-
-Los Poderes Ejecutivo, Judicial y Organismos Constitucionales Autónomos deberán, en un plazo improrrogable de un año a partir de la entrada en vigor del presente Decreto, realizar las adecuaciones normativas correspondientes a efecto de observar el contenido del Párrafo Segundo del artículo 8° de esta Constitución.
-
-**Artículo TERCERO.**
-
-La observancia del contenido del artículo 41 de la Constitución Política de los Estados Unidos Mexicanos, y el artículo 8° de la Constitución Política del Estado de Aguascalientes, será aplicable a las siguientes administraciones que tomen posesión de su encargo, misma que habrá de realizarse de manera progresiva a partir de las nuevas designaciones y nombramientos que correspondan, de conformidad con la ley correspondiente, a partir del proceso electoral siguiente a la entrada en vigor del presente Decreto, según corresponda, de la siguiente manera:
+ARTÍCULO TERCERO.- La observancia del contenido del artículo 41 de la Constitución Política de los Estados Unidos Mexicanos, y el artículo 8° de la Constitución Política del Estado de Aguascalientes, será aplicable a las siguientes administraciones que tomen posesión de su encargo, misma que habrá de realizarse de manera progresiva a partir de las nuevas designaciones y nombramientos que correspondan, de conformidad con la ley correspondiente, a partir del proceso electoral siguiente a la entrada en vigor del presente Decreto, según corresponda, de la siguiente manera:
 
 A. Para el Poder Legislativo, a partir del 15 de septiembre del 2021;
 
@@ -4172,181 +3847,131 @@ D. Para el Poder Judicial a partir del 1° de enero de 2022.
 
 E. Por lo que hace a los Organismos Constitucionales Autónomos, su integración y designación habrá de realizarse de manera progresiva a partir de las nuevas designaciones y nombramientos que corresponda, de conformidad con la legislación correspondiente.
 
-**Artículo CUARTO.**
-
-Las referencias o alusiones en la redacción de la Constitución Política del Estado de Aguascalientes y de las leyes que de ella emanen, hechas hacia mujeres u hombres, representa a ambos sexos, salvo que de la misma naturaleza de la norma se desprenda la individualización hacia un sexo determinado, que en ningún caso deberá implicar discriminación o trato diferenciado injusto.
+ARTÍCULO CUARTO.- Las referencias o alusiones en la redacción de la Constitución Política del Estado de Aguascalientes y de las leyes que de ella emanen, hechas hacia mujeres u hombres, representa a ambos sexos, salvo que de la misma naturaleza de la norma se desprenda la individualización hacia un sexo determinado, que en ningún caso deberá implicar discriminación o trato diferenciado injusto.
 
 P.O. 4 DE OCTUBRE DE 2021.
 
-[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 591.- SE ADICIONA UN ARTÍCULO 2o A A LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES (CERTIFICACIÓN DE PLAZO, DECLARATORIA CONSTITUCIONAL Y DECRETO)”.
+*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 591.- SE ADICIONA UN ARTÍCULO 2o A A LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES (CERTIFICACIÓN DE PLAZO, DECLARATORIA CONSTITUCIONAL Y DECRETO)”.*
 
 *[N. DE E. EL DECRETO DE REFORMAS CON ANTELACIÓN CITADO, NO SEÑALA DISPOSICIONES TRANSITORIAS EN RELACIÓN CON LA PUESTA EN VIGENCIA DE LOS TEXTOS MODIFICADOS, EN CONSECUENCIA, SERÁN APLICABLES SUPLETORIAMENTE LAS REGLAS GENERALES DE INTERPRETACIÓN DE LAS NORMAS PREVISTAS EN EL ARTÍCULO 3o. DEL CÓDIGO CIVIL VIGENTE PARA EL ESTADO DE AGUASCALIENTES”.]*
 
 P.O. 27 DE DICIEMBRE DE 2021.
 
-[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 23.- SE REFORMA LA FRACCIÓN I DEL ARTÍCULO 71 Y SE ADICIONAN DOS ÚLTIMOS PÁRRAFOS AL ARTÍCULO 4 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES. (CERTIFICACIÓN DE PLAZO, DECLARATORIA CONSTITUCIONAL Y DECRETO)
+*[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 23.- SE REFORMA LA FRACCIÓN I DEL ARTÍCULO 71 Y SE ADICIONAN DOS ÚLTIMOS PÁRRAFOS AL ARTÍCULO 4 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES. (CERTIFICACIÓN DE PLAZO, DECLARATORIA CONSTITUCIONAL Y DECRETO*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTICULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 9 DE MAYO DE 2022.
 
 *[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 85.- SE REFORMA EL PRIMER PÁRRAFO Y SE ADICIONA UN SÉPTIMO PÁRRAFO AL ARTÍCULO 2° DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES. (CERTIFICACIÓN DE PLAZO, DECLARATORIA CONSTITUCIONAL Y DECRETO)".]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- Una vez cubiertos los extremos legales que establece el Artículo 94 de la Constitución Política del Estado de Aguascalientes, el Artículo Primero del presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-Una vez cubiertos los extremos legales que establece el Artículo 94 de la Constitución Política del Estado de Aguascalientes, el Artículo Primero del presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
-
-**Artículo SEGUNDO.**
-
-El Artículo Segundo del presente Decreto iniciará su vigencia el día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO SEGUNDO.- El Artículo Segundo del presente Decreto iniciará su vigencia el día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 9 DE MAYO DE 2022.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 89.- SE REFORMA LA FRACCIÓN XXXVIII DEL ARTÍCULO 27 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTICULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 23 DE MAYO DE 2022.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 94.- SE REFORMA EL PÁRRAFO DÉCIMO PRIMERO DEL ARTÍCULO 4° DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES”.]*
 
-**Transitorio ÚNICO.**
-
-Una vez cubiertos los extremos legales que establece el Artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ÚNICO.- Una vez cubiertos los extremos legales que establece el Artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 13 DE JUNIO DE 2022.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 114.- SE ADICIONA UN PÁRRAFO DÉCIMO QUINTO AL ARTÍCULO 4° DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- Una vez cubiertos los extremos legales que establece el Artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-Una vez cubiertos los extremos legales que establece el Artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
-
-**Artículo SEGUNDO.**
-
-Quedan sin efecto todas aquellas disposiciones que se opongan al presente Decreto.
+ARTÍCULO SEGUNDO.- Quedan sin efecto todas aquellas disposiciones que se opongan al presente Decreto.
 
 P.O. 18 DE JULIO DE 2022.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 118.- SE REFORMA LA FRACCIÓN II DEL ARTÍCULO 19 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES. (CERTIFICACIÓN DE PLAZO, DECLARATORIA CONSTITUCIONAL Y DECRETO)”.]*
 
-**Artículo ÚNICO.**
-
-Una vez cubiertos los extremos legales que establece el Artículo 94 de la Constitución Política del Estado de Aguascalientes, el Artículo Primero del presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- Una vez cubiertos los extremos legales que establece el Artículo 94 de la Constitución Política del Estado de Aguascalientes, el Artículo Primero del presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 15 DE AGOSTO DE 2022.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 159.- SE REFORMA EL PÁRRAFO PRIMERO Y SE ADICIONAN LOS PÁRRAFOS TERCERO, CUARTO Y QUINTO AL ARTÍCULO 61 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES (CERTIFICACIÓN DE PLAZO, DECLARATORIA CONSTITUCIONAL Y DECRETO), Y SE REFORMAN LOS ARTÍCULOS 7° FRACCIÓN XXI Y 14 FRACCIONES XXIII Y XXIV; Y SE ADICIONA UNA FRACCIÓN XXII DEL ARTÍCULO 7° Y LA FRACCIÓN XXV AL ARTÍCULO 14 DE LA LEY DEL SISTEMA ESTATAL DE SEGURIDAD PÚBLICA DE AGUASCALIENTES”.]*
+[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 159.- SE REFORMA EL PÁRRAFO PRIMERO Y SE ADICIONAN LOS PÁRRAFOS TERCERO, CUARTO Y QUINTO AL ARTÍCULO 61 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES (CERTIFICACIÓN DE PLAZO, DECLARATORIA CONSTITUCIONAL Y DECRETO), Y SE REFORMAN LOS ARTÍCULOS 7° FRACCIÓN XXI Y 14 FRACCIONES XXIII Y XXIV; Y SE ADICIONA UNA FRACCIÓN XXII DEL ARTÍCULO 7° Y LA FRACCIÓN XXV AL ARTÍCULO 14 DE LA LEY DEL SISTEMA ESTATAL DE SEGURIDAD PÚBLICA DE AGUASCALIENTES”.]
 
-**Artículo PRIMERO.**
+ARTICULO PRIMERO. Una vez cubiertos los extremos legales que establece el Articulo 94 de la Constitución Política del Estado de Aguascalientes, el presente decreto entrara en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-Una vez cubiertos los extremos legales que establece el Articulo 94 de la Constitución Política del Estado de Aguascalientes, el presente decreto entrara en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTICULO SEGUNDO. Tratándose de las reformas y adiciones realizadas a la Ley del Sistema Estatal de Seguridad Pública de Aguascalientes, las medidas de seguridad y protección a que hace referencia el párrafo tercero del artículo 61 de la Constitución, deberán ser decretadas por el Consejo del Sistema Estatal de Seguridad Pública, cuando menos 15 días antes de la finalización del encargo ostentado por el servidor público de que se trate.
 
-**Artículo SEGUNDO.**
-
-Tratándose de las reformas y adiciones realizadas a la Ley del Sistema Estatal de Seguridad Pública de Aguascalientes, las medidas de seguridad y protección a que hace referencia el párrafo tercero del artículo 61 de la Constitución, deberán ser decretadas por el Consejo del Sistema Estatal de Seguridad Pública, cuando menos 15 días antes de la finalización del encargo ostentado por el servidor público de que se trate.
-
-**Artículo TERCERO.**
-
-El Consejo del Sistema Estatal de Seguridad Publica deberá emitir, dentro de los 180 días siguientes a la entrada en vigor del presente Decreto, la normatividad necesaria para dar cumplimiento al mismo.
+ARTICULO TERCERO. El Consejo del Sistema Estatal de Seguridad Publica deberá emitir, dentro de los 180 días siguientes a la entrada en vigor del presente Decreto, la normatividad necesaria para dar cumplimiento al mismo.
 
 P.O. 28 DE OCTUBRE DE 2022.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 169. SE REFORMA LA FRACCIÓN XXXVII DEL ARTÍCULO 27 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo ÚNICO.**
-
-Una vez cubiertos los extremos legales que establece el Artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO. - Una vez cubiertos los extremos legales que establece el Artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 2 DE ENERO DE 2023.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 206.- SE REFORMA EL PÁRRAFO TRECE Y CATORCE DEL ARTÍCULO 4° DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES.- SE REFORMA EL ARTÍCULO 2° PRIMER PÁRRAFO DE LA LEY DE MOVILIDAD DEL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo ÚNICO.**
-
-Una vez cubiertos los extremos legales que establece el Artículo 94 de la Constitución Política del Estado de Aguascalientes, el Artículo Primero del presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO. - Una vez cubiertos los extremos legales que establece el Artículo 94 de la Constitución Política del Estado de Aguascalientes, el Artículo Primero del presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 23 DE ENERO DE 2023.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 250.- SE REFORMA LA CONSTITUCIÓN POLITICA DEL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO. Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 30 DE ENERO DE 2023.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 227.- SE ADICIONA UN PÁRRAFO DÉCIMO SEXTO AL ARTÍCULO 4º DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-Una vez cubiertos los extremos legales que establece el Artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente decreto entrara en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- Una vez cubiertos los extremos legales que establece el Artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente decreto entrara en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 30 DE ENERO DE 2023.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 228.- SE REFORMA EL PÁRRAFO TERCERO DEL ARTÍCULO 73 Y EL PÁRRAFO QUINTO DEL ARTÍCULO 74 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo ÚNICO.**
-
-Una vez cubiertos los extremos legales que establece el Artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente decreto entrara en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- Una vez cubiertos los extremos legales que establece el Artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente decreto entrara en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 5 DE JUNIO DE 2023.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 307.- SE REFORMA LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES.- SE REFORMA LA LEY DE LA COMISIÓN DE DERECHOS HUMANOS DEL ESTADO DE AGUASCALIENTES.- SE REFORMA LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA ESTATAL.- SE REFORMA LA LEY ORGÁNICA DEL PODER LEGISLATIVO DEL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de la publicación de su Declaratoria respectiva en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de la publicación de su Declaratoria respectiva en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 5 DE JUNIO DE 2023.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 319.- SE REFORMA LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de la publicación de su Declaratoria respectiva en el Periódico Oficial del Estado de Aguascalientes.
 
-Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de la publicación de su Declaratoria respectiva en el Periódico Oficial del Estado de Aguascalientes.
-
-**Artículo SEGUNDO.**
-
-Dentro de los sesenta días naturales siguientes a la entrada en vigor del presente Decreto, la Sala Administrativa del Poder Judicial del Estado de Aguascalientes, deberá realizar las adecuaciones correspondientes al Reglamento Interior de la Sala Administrativa del Poder Judicial del Estado de Aguascalientes, a efecto de cumplimentar esta reforma.
+ARTÍCULO SEGUNDO.- Dentro de los sesenta días naturales siguientes a la entrada en vigor del presente Decreto, la Sala Administrativa del Poder Judicial del Estado de Aguascalientes, deberá realizar las adecuaciones correspondientes al Reglamento Interior de la Sala Administrativa del Poder Judicial del Estado de Aguascalientes, a efecto de cumplimentar esta reforma.
 
 P.O. 24 DE JULIO DE 2023.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 363.- SE REFORMA LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-Una vez cubiertos los extremos legales que establece el Artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente decreto entrara en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- Una vez cubiertos los extremos legales que establece el Artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente decreto entrara en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 8 DE AGOSTO DE 2023.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 405.- SE REFORMA LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
-
-**Artículo SEGUNDO.**
-
-Quedan derogadas todas las disposiciones que se opongan al presente Decreto. Hasta en tanto se emita la legislación secundaria necesaria para la instrumentación del presente Decreto, se seguirán aplicando las disposiciones que rigen la impartición de justicia administrativa, entre ellas, la Ley del Procedimiento Administrativo del Estado de Aguascalientes y la Ley del Procedimiento Contencioso Administrativo para el Estado de Aguascalientes.
+ARTÍCULO SEGUNDO.- Quedan derogadas todas las disposiciones que se opongan al presente Decreto. Hasta en tanto se emita la legislación secundaria necesaria para la instrumentación del presente Decreto, se seguirán aplicando las disposiciones que rigen la impartición de justicia administrativa, entre ellas, la Ley del Procedimiento Administrativo del Estado de Aguascalientes y la Ley del Procedimiento Contencioso Administrativo para el Estado de Aguascalientes.
 
 Hasta en tanto entre en funcionamiento el Tribunal de Justicia Administrativa del Estado de Aguascalientes, seguirá funcionando la Sala Administrativa del Supremo Tribunal de Justicia del Estado de Aguascalientes.
 
-**Artículo TERCERO.**
-
-Las personas que actualmente ocupan las magistraturas del Supremo Tribunal de Justicia del Estado de Aguascalientes conservarán sus derechos en los términos dispuestos en la Constitución y en la legislación aplicable al momento de su designación.
+ARTÍCULO TERCERO.- Las personas que actualmente ocupan las magistraturas del Supremo Tribunal de Justicia del Estado de Aguascalientes conservarán sus derechos en los términos dispuestos en la Constitución y en la legislación aplicable al momento de su designación.
 
 Los magistrados del Poder Judicial del Estado integrantes de la Sala Administrativa a la entrada en vigor del presente decreto, conservarán sus derechos en los términos dispuestos en la Constitución y en la legislación aplicable al momento de su designación, e integrarán Pleno.
 
 La persona que ocupa la presidencia del Supremo Tribunal de Justicia del Estado de Aguascalientes a la entrada en vigor del presente Decreto, se mantendrá en el cargo por el periodo de su designación.
 
-**Artículo CUARTO.**
-
-Para la designación de las vacantes del Supremo Tribunal de Justicia del Estado de Aguascalientes, que se derivan del presente decreto, por única ocasión en tanto se instala el Consejo de la Judicatura, la persona titular del Poder Ejecutivo formulará las ternas, sin la intervención del Consejo de la Judicatura. Para la integración de las ternas, la persona titular del poder ejecutivo observara los criterios establecidos en el artículo 116, fracción III, párrafo cuarto, de la Constitución Política de los Estados Unidos Mexicanos.
+ARTÍCULO CUARTO.- Para la designación de las vacantes del Supremo Tribunal de Justicia del Estado de Aguascalientes, que se derivan del presente decreto, por única ocasión en tanto se instala el Consejo de la Judicatura, la persona titular del Poder Ejecutivo formulará las ternas, sin la intervención del Consejo de la Judicatura. Para la integración de las ternas, la persona titular del poder ejecutivo observara los criterios establecidos en el artículo 116, fracción III, párrafo cuarto, de la Constitución Política de los Estados Unidos Mexicanos.
 
 Para alcanzar la integración escalonada del Pleno del Supremo Tribunal de Justicia del Estado de Aguascalientes, en las designaciones derivadas de la entrada en vigor del presente Decreto se estará a lo siguiente:
 
@@ -4356,21 +3981,15 @@ b) Cuatro de las vacantes a designar, tendrán una temporalidad de tres años. P
 
 c) Si, por cualquier caso, se requiere nombrar otras vacantes para la integración del Pleno del Supremo Tribunal de Justicia del Estado de Aguascalientes derivadas de la entrada en vigor de este Decreto, la temporalidad será de 4 años y podrá volver a ser ratificado para un solo periodo más en los términos del artículo 51 de esta Constitución.
 
-**Artículo QUINTO.**
-
-La propuesta de ternas para las vacantes de las magistraturas del Supremo Tribunal de Justicia del Estado de Aguascalientes deberán estar formuladas por la persona titular del Poder Ejecutivo en un periodo no mayor a 30 días naturales a partir de la entrada en vigor del presente Decreto.
+ARTÍCULO QUINTO.- La propuesta de ternas para las vacantes de las magistraturas del Supremo Tribunal de Justicia del Estado de Aguascalientes deberán estar formuladas por la persona titular del Poder Ejecutivo en un periodo no mayor a 30 días naturales a partir de la entrada en vigor del presente Decreto.
 
 Hasta en tanto quede integrado el Pleno del Supremo Tribunal de Justicia del Estado de Aguascalientes en los términos previstos en este decreto, el Poder Judicial del Estado funcionará con la integración de Pleno existente a la entrada en vigor de esta reforma.
 
-**Artículo SEXTO.**
-
-El Congreso del Estado deberá iniciar el proceso de designación de las magistraturas vacantes que le proponga la persona titular del Poder Ejecutivo en el momento en que las reciba. Ese proceso de designación deberá quedar concluido en un plazo máximo de 30 días naturales. De ser el caso, se convocará a un periodo extraordinario de sesiones para tratar este asunto.
+ARTÍCULO SEXTO.- El Congreso del Estado deberá iniciar el proceso de designación de las magistraturas vacantes que le proponga la persona titular del Poder Ejecutivo en el momento en que las reciba. Ese proceso de designación deberá quedar concluido en un plazo máximo de 30 días naturales. De ser el caso, se convocará a un periodo extraordinario de sesiones para tratar este asunto.
 
 El Congreso del Estado hará las designaciones conforme a los periodos propuestos por la persona titular del Poder Ejecutivo.
 
-**Artículo SÉPTIMO.**
-
-Una vez designadas las vacantes de las magistraturas del Supremo Tribunal de Justicia del Estado de Aguascalientes, el Pleno del Tribunal designará a los integrantes del Consejo de la Judicatura que correspondan a sus atribuciones.
+ARTÍCULO SÉPTIMO.- Una vez designadas las vacantes de las magistraturas del Supremo Tribunal de Justicia del Estado de Aguascalientes, el Pleno del Tribunal designará a los integrantes del Consejo de la Judicatura que correspondan a sus atribuciones.
 
 Para la integración de la primera conformación del Consejo de la Judicatura y en tanto entra en operación el sistema de evaluación del servicio profesional de carrera judicial previsto en este Decreto, el nombramiento del Consejero designado de entre los jueces del Poder Judicial recaerá en el Juez de mayor antigüedad en el cargo de juez.
 
@@ -4390,17 +4009,11 @@ El Congreso del Estado y el Poder Ejecutivo harán las designaciones en cuanto q
 
 El Consejo de la Judicatura se instalará en cuanto quede debidamente conformado y ejercerá sus atribuciones de inmediato.
 
-**Artículo OCTAVO.**
+ARTÍCULO OCTAVO.- A fin de salvaguardar el orden público e interés social que involucra el respeto a una tutela judicial efectiva y hasta en tanto se integre el Consejo de la Judicatura del Estado y se emita la ley secundaria correspondiente, el Poder Judicial del Estado, dentro de los 30 días naturales siguientes a la entrada en vigor del presente Decreto, de manera fundada y motivada y en respeto a las garantías jurisdiccionales, deberá hacer efectivo lo dispuesto por su artículo 55, fracción II de esta Constitución, en los supuestos que por excepción así se requiera.
 
-A fin de salvaguardar el orden público e interés social que involucra el respeto a una tutela judicial efectiva y hasta en tanto se integre el Consejo de la Judicatura del Estado y se emita la ley secundaria correspondiente, el Poder Judicial del Estado, dentro de los 30 días naturales siguientes a la entrada en vigor del presente Decreto, de manera fundada y motivada y en respeto a las garantías jurisdiccionales, deberá hacer efectivo lo dispuesto por su artículo 55, fracción II de esta Constitución, en los supuestos que por excepción así se requiera.
+ARTÍCULO NOVENO.- Para la designación de las magistraturas vacantes del Tribunal de Justicia Administrativa del Estado de Aguascalientes, la persona titular del Poder Ejecutivo formulará las ternas para las vacantes de las magistraturas en un periodo máximo (sic) 30 días naturales a partir de la entrada en vigor del presente Decreto.
 
-**Artículo NOVENO.**
-
-Para la designación de las magistraturas vacantes del Tribunal de Justicia Administrativa del Estado de Aguascalientes, la persona titular del Poder Ejecutivo formulará las ternas para las vacantes de las magistraturas en un periodo máximo (sic) 30 días naturales a partir de la entrada en vigor del presente Decreto.
-
-**Artículo DÉCIMO.**
-
-El Congreso del Estado deberá iniciar el proceso de designación de las magistraturas vacantes del Tribunal de Justicia Administrativa del Estado de Aguascalientes que le proponga la persona titular del Poder Ejecutivo, en el momento en que las reciba. De ser el caso, se convocará a un periodo extraordinario de sesiones para tratar este asunto.
+ARTÍCULO DÉCIMO.- El Congreso del Estado deberá iniciar el proceso de designación de las magistraturas vacantes del Tribunal de Justicia Administrativa del Estado de Aguascalientes que le proponga la persona titular del Poder Ejecutivo, en el momento en que las reciba. De ser el caso, se convocará a un periodo extraordinario de sesiones para tratar este asunto.
 
 El Congreso del Estado hará las designaciones conforme a los periodos propuestos por la persona titular del Poder Ejecutivo para generar el escalonamiento que prevé el presente Decreto, conforme a lo siguiente:
 
@@ -4408,187 +4021,127 @@ a) Dos de las vacantes a designar tendrán una temporalidad de tres años. Por l
 
 b) Dos de las vacantes a designar tendrá una temporalidad de cuatro años. Por lo tanto, su periodo concluirá en el día y mes correspondiente del 2027. Una de las vacantes a designar tendrá una temporalidad de siete años. Por lo tanto, su periodo concluirá en el día y mes correspondiente del 2030.
 
-**Artículo DÉCIMO PRIMERO.**
+ARTÍCULO DÉCIMO PRIMERO.- La Secretaría de Finanzas implementará las medidas pertinentes conforme a la legislación aplicable para dotar de suficiencia presupuestal al Tribunal de Justicia Administrativa del Estado de Aguascalientes en el transcurso del Ejercicio Fiscal 2023. En su caso, el Congreso del Estado podrá aprobar la modificación presupuestaria que sea necesaria a solicitud del Tribunal.
 
-La Secretaría de Finanzas implementará las medidas pertinentes conforme a la legislación aplicable para dotar de suficiencia presupuestal al Tribunal de Justicia Administrativa del Estado de Aguascalientes en el transcurso del Ejercicio Fiscal 2023. En su caso, el Congreso del Estado podrá aprobar la modificación presupuestaria que sea necesaria a solicitud del Tribunal.
+ARTÍCULO DÉCIMO SEGUNDO.- Para los Ejercicios Fiscales 2023 y 2024, el Congreso del Estado aprobará la partida presupuestaria que sea necesaria para el arranque de los trabajos de instrumentación del presente Decreto.
 
-**Artículo DÉCIMO SEGUNDO.**
+ARTÍCULO DÉCIMO TERCERO.- Una vez instalado el Pleno del Supremo Tribunal de Justicia del Estado de Aguascalientes, por acuerdo general, se establecerán las reglas de trámite para los asuntos que se encuentren radicados en las salas que funcionaban hasta la entrada en vigor del presente Decreto.
 
-Para los Ejercicios Fiscales 2023 y 2024, el Congreso del Estado aprobará la partida presupuestaria que sea necesaria para el arranque de los trabajos de instrumentación del presente Decreto.
+ARTÍCULO DÉCIMO CUARTO.- La Sala Administrativa del Supremo Tribunal de Justicia del Estado de Aguascalientes deberá transferir los procedimientos, expedientes y documentación que, en el ámbito de su competencia, tenga bajo su atención o resguardo al Tribunal de Justicia Administrativa del Estado de Aguascalientes, dentro de un término de diez días hábiles a partir de que éste quede instalado.
 
-**Artículo DÉCIMO TERCERO.**
-
-Una vez instalado el Pleno del Supremo Tribunal de Justicia del Estado de Aguascalientes, por acuerdo general, se establecerán las reglas de trámite para los asuntos que se encuentren radicados en las salas que funcionaban hasta la entrada en vigor del presente Decreto.
-
-**Artículo DÉCIMO CUARTO.**
-
-La Sala Administrativa del Supremo Tribunal de Justicia del Estado de Aguascalientes deberá transferir los procedimientos, expedientes y documentación que, en el ámbito de su competencia, tenga bajo su atención o resguardo al Tribunal de Justicia Administrativa del Estado de Aguascalientes, dentro de un término de diez días hábiles a partir de que éste quede instalado.
-
-**Artículo DÉCIMO QUINTO.**
-
-El Congreso del Estado deberá realizar las adecuaciones normativas y expedir las nuevas normas que sean necesarias para el funcionamiento de los órganos y procedimientos previstos en el presente Decreto en un plazo máximo de 180 días a partir de la entrada en vigor del presente Decreto, por lo que deberán quedar aprobadas las modificaciones legales correspondientes, entre ellas, la Ley Orgánica del Poder Judicial del Estado de Aguascalientes, a la Ley del Servicio Profesional de la Carrera Judicial, a Ley del Servicio Profesional Ministerial, a la defensoría y al organismo de servicios periciales, la legislación en materia de seguridad privada y videovigilancia y, en general, las normas que sean necesarias para la instrumentación del presente Decreto, considerando la implementación del Código Nacional de Procedimientos Civiles y Familiares.
+ARTÍCULO DÉCIMO QUINTO.- El Congreso del Estado deberá realizar las adecuaciones normativas y expedir las nuevas normas que sean necesarias para el funcionamiento de los órganos y procedimientos previstos en el presente Decreto en un plazo máximo de 180 días a partir de la entrada en vigor del presente Decreto, por lo que deberán quedar aprobadas las modificaciones legales correspondientes, entre ellas, la Ley Orgánica del Poder Judicial del Estado de Aguascalientes, a la Ley del Servicio Profesional de la Carrera Judicial, a Ley del Servicio Profesional Ministerial, a la defensoría y al organismo de servicios periciales, la legislación en materia de seguridad privada y videovigilancia y, en general, las normas que sean necesarias para la instrumentación del presente Decreto, considerando la implementación del Código Nacional de Procedimientos Civiles y Familiares.
 
 El Congreso, en la legislación secundaria, deberá emitir las reglas relacionadas con el procedimiento de evaluación para el proceso de ratificación.
 
-**Artículo DÉCIMO SEXTO.**
+ARTÍCULO DÉCIMO SEXTO.- El Consejo de la Judicatura deberá presentar al Pleno del Supremo Tribunal de Justicia y al Congreso del Estado un plan de instrumentación de la presente reforma en un periodo de 90 días posteriores a la fecha de su instalación para efectos de programación y presupuestación.
 
-El Consejo de la Judicatura deberá presentar al Pleno del Supremo Tribunal de Justicia y al Congreso del Estado un plan de instrumentación de la presente reforma en un periodo de 90 días posteriores a la fecha de su instalación para efectos de programación y presupuestación.
+ARTÍCULO DÉCIMO SÉPTIMO.- El Pleno del Tribunal de Justicia Administrativa del Estado de Aguascalientes deberá presentar al Congreso del Estado un plan de instrumentación de la presente reforma en un periodo de 90 días posteriores a la fecha de su instalación para efectos de programación y presupuestación.
 
-**Artículo DÉCIMO SÉPTIMO.**
+ARTÍCULO DÉCIMO OCTAVO.- La paridad de género en el Poder Judicial del Estado de Aguascalientes se alcanzará de manera gradual y en la medida en que las nuevas designaciones de jueces y magistrados lo permitan.
 
-El Pleno del Tribunal de Justicia Administrativa del Estado de Aguascalientes deberá presentar al Congreso del Estado un plan de instrumentación de la presente reforma en un periodo de 90 días posteriores a la fecha de su instalación para efectos de programación y presupuestación.
-
-**Artículo DÉCIMO OCTAVO.**
-
-La paridad de género en el Poder Judicial del Estado de Aguascalientes se alcanzará de manera gradual y en la medida en que las nuevas designaciones de jueces y magistrados lo permitan.
-
-**Artículo DÉCIMO NOVENO.**
-
-Los derechos laborales del personal que, con su consentimiento, se transfiera del Poder Judicial del Estado de Aguascalientes al Tribunal de Justicia Administrativa, no se verán afectados.
+ARTÍCULO DÉCIMO NOVENO.- Los derechos laborales del personal que, con su consentimiento, se transfiera del Poder Judicial del Estado de Aguascalientes al Tribunal de Justicia Administrativa, no se verán afectados.
 
 P.O. 14 DE AGOSTO DE 2023.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 386.- SE REFORMA LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo ÚNICO.**
-
-Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de la publicación de su Declaratoria respectiva en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de la publicación de su Declaratoria respectiva en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 4 DE SEPTIEMBRE DE 2023.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 398.- SE REFORMA LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de la publicación de su Declaratoria respectiva en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de la publicación de su Declaratoria respectiva en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 18 DE DICIEMBRE DE 2023.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 446.- SE REFORMA.LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES”.]*
+*[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 446.- SE REFORMA .LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto iniciara su vigencia al día siguiente de la publicación de su Declaratoria respectiva en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO. Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto iniciara su vigencia al día siguiente de la publicación de su Declaratoria respectiva en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 18 DE DICIEMBRE DE 2023.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 447.- SE REFORMA LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-Una vez cubiertos los extremos legales que establece el Artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente decreto entrara en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTICULO ÚNICO.- Una vez cubiertos los extremos legales que establece el Artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente decreto entrara en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 18 DE DICIEMBRE DE 2023.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 471.- SE REFORMA LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
-
-**Artículo SEGUNDO.**
-
-El Fiscal General del Estado de Aguascalientes que hubiese sido nombrado por un término menor y se encuentre en funciones, durará en su encargo el tiempo que señala el artículo 59 de la Constitución Política del Estado de Aguascalientes.
+ARTÍCULO SEGUNDO.- El Fiscal General del Estado de Aguascalientes que hubiese sido nombrado por un término menor y se encuentre en funciones, durará en su encargo el tiempo que señala el artículo 59 de la Constitución Política del Estado de Aguascalientes.
 
 P.O. 8 DE ENERO DE 2024.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 457.- SE REFORMA LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto iniciara su vigencia al día siguiente de la publicación de su Declaratoria respectiva en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto iniciara su vigencia al día siguiente de la publicación de su Declaratoria respectiva en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 8 DE ENERO DE 2024.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 458.- SE ADICIONA LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 8 DE ENERO DE 2024.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 470.- SE ADICIONA LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo ÚNICO.**
-
-Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de la publicación de su Declaratoria respectiva en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de la publicación de su Declaratoria respectiva en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 11 DE MARZO DE 2024.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 592.- SE REFORMA LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de la publicación de su Declaratoria respectiva en el Periódico Oficial del Estado de Aguascalientes.
 
-Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de la publicación de su Declaratoria respectiva en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO SEGUNDO.- Con la entrada en vigor del presente Decreto, quedan sin efectos todas las disposiciones normativas que se opongan al mismo.
 
-**Artículo SEGUNDO.**
-
-Con la entrada en vigor del presente Decreto, quedan sin efectos todas las disposiciones normativas que se opongan al mismo.
-
-**Artículo TERCERO.**
-
-En tanto se concreta lo establecido en el Artículo Décimo Cuarto Transitorio del Decreto número 405, publicando (sic) en el Periódico Oficial del Estado el 14 de agosto de 2023, las referencias hechas en esta Constitución al Tribunal de Justicia Administrativa se entenderán realizadas a la Sala Administrativa del Poder Judicial del Estado.
+ARTÍCULO TERCERO.- En tanto se concreta lo establecido en el Artículo Décimo Cuarto Transitorio del Decreto número 405, publicando (sic) en el Periódico Oficial del Estado el 14 de agosto de 2023, las referencias hechas en esta Constitución al Tribunal de Justicia Administrativa se entenderán realizadas a la Sala Administrativa del Poder Judicial del Estado.
 
 P.O. 3 DE JUNIO DE 2024.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 633.- SE REFORMA LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 10 DE JUNIO DE 2024.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 648.- SE REFORMA LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de la publicación de su Declaratoria respectiva en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO. - Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de la publicación de su Declaratoria respectiva en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 10 DE JUNIO DE 2024.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 653.- SE REFORMA LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de la publicación de su Declaración respectiva en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de la publicación de su Declaración respectiva en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 12 DE AGOSTO DE 2024.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 680.- SE REFORMAN LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES; EL CÓDIGO DE ÉTICA LEGISLATIVA DEL HONORABLE CONGRESO DEL ESTADO DE AGUASCALIENTES; Y, LA LEY DE ADQUISICIONES, ARRENDAMIENTOS Y SERVICIOS DEL ESTADO DE AGUASCALIENTES Y SUS MUNICIPIOS”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- Una vez cubiertos los extremos legales que establece el Artículo 94 de la Constitución Política del Estado de Aguascalientes, el Artículo Primero del presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-Una vez cubiertos los extremos legales que establece el Artículo 94 de la Constitución Política del Estado de Aguascalientes, el Artículo Primero del presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
-
-**Artículo SEGUNDO.**
-
-Los Artículos Segundo y Tercero del presente Decreto iniciarán su vigencia el día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO SEGUNDO.- Los Artículos Segundo y Tercero del presente Decreto iniciarán su vigencia el día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 12 DE AGOSTO DE 2024.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 689.- SE REFORMA LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 18 DE DICIEMBRE DE 2024.
 
 *[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 79.- SE REFORMA LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO SEGUNDO.- Los Poderes Públicos del Estado deberán considerar las asignaciones presupuestales necesarias para la implementación de la presente reforma al Poder Judicial.
 
-**Artículo SEGUNDO.**
-
-Los Poderes Públicos del Estado deberán considerar las asignaciones presupuestales necesarias para la implementación de la presente reforma al Poder Judicial.
-
-**Artículo TERCERO.**
-
-El proceso electoral extraordinario 2024-2025 para elegir la totalidad de Magistraturas del Supremo Tribunal de Justicia del Estado, del Tribunal de Disciplina Judicial de Aguascalientes y titulares de Juzgados del Poder Judicial del Estado de Aguascalientes, incluyendo los del Centro de Justicia Auxiliar, dará inicio el día de la entrada en vigor del presente decreto; la elección extraordinaria se llevará a cabo el primer domingo de junio de 2025 o de manera concurrente con la elección de los integrantes del Poder Judicial de la Federación conforme a las bases establecidas en el presente artículo:
+ARTÍCULO TERCERO.- El proceso electoral extraordinario 2024-2025 para elegir la totalidad de Magistraturas del Supremo Tribunal de Justicia del Estado, del Tribunal de Disciplina Judicial de Aguascalientes y titulares de Juzgados del Poder Judicial del Estado de Aguascalientes, incluyendo los del Centro de Justicia Auxiliar, dará inicio el día de la entrada en vigor del presente decreto; la elección extraordinaria se llevará a cabo el primer domingo de junio de 2025 o de manera concurrente con la elección de los integrantes del Poder Judicial de la Federación conforme a las bases establecidas en el presente artículo:
 
 Las personas que se encuentren en funciones en los cargos señalados en el párrafo anterior al cierre de la convocatoria que emita el Congreso del Estado serán incorporadas a los listados para participar en la elección extraordinaria del año 2025, excepto cuando manifiesten la declinación de su candidatura previo al cierre de la convocatoria o se postulen para un cargo o partido judicial diverso. En caso de no resultar electas por la ciudadanía para ejercer su encargo por un nuevo periodo, concluirán en la fecha que tomen protesta las personas que emanen de la elección extraordinaria conforme a las disposiciones transitorias aplicables del presente Decreto.
 
@@ -4618,9 +4171,7 @@ El Órgano de Administración Judicial adscribirá a las personas electas al ór
 
 El Consejo General del Instituto Estatal Electoral podrá ajustar los plazos y acciones de manera razonable respecto de los establecidos en el artículo 54 del presente Decreto a fin de que se pueda llevar a cabo la elección en el mes de junio de 2025, o de manera concurrente con la elección de los integrantes del Poder Judicial de la Federación así como la toma de protesta de las personas electas.
 
-**Artículo CUARTO.**
-
-El periodo de ejercicio de las y los Magistrados del Supremo Tribunal de Justicia del Estado, del Tribunal de Disciplina Judicial de Aguascalientes y las y los Jueces que resulten electos en el proceso extraordinario de 2025, por única ocasión, será de ocho años, para concluir su encargo en el año 2033, con posibilidad de ser reelectos para un periodo de nueve años.
+ARTÍCULO CUARTO.- El periodo de ejercicio de las y los Magistrados del Supremo Tribunal de Justicia del Estado, del Tribunal de Disciplina Judicial de Aguascalientes y las y los Jueces que resulten electos en el proceso extraordinario de 2025, por única ocasión, será de ocho años, para concluir su encargo en el año 2033, con posibilidad de ser reelectos para un periodo de nueve años.
 
 No obstante, para efectos del escalonamiento en el Tribunal de Disciplina Judicial de Aguascalientes a que se refiere el tercer párrafo del apartado A del artículo 55 A de esta Constitución, se estará a lo siguiente:
 
@@ -4638,13 +4189,9 @@ a) Cuando el periodo del nombramiento concluya el mismo año en que se realice l
 
 b) Cuando el periodo del nombramiento no concluya el mismo año en que se realice la elección federal ordinaria que corresponda, el periodo del nombramiento se prorrogará por el tiempo adicional hasta la próxima elección.
 
-**Artículo QUINTO.**
+ARTÍCULO QUINTO. El Consejo de la Judicatura Estatal continuará ejerciendo las facultades y atribuciones de administración, vigilancia y disciplina del Poder Judicial, con excepción esta última del Supremo Tribunal de Justicia y su personal, hasta en tanto sean creados el Tribunal de Disciplina Judicial de Aguascalientes y el Órgano de Administración Judicial Estatal, y será quien ejerza las atribuciones de ambos órganos hasta en tanto se encuentren conformados. Será también el Consejo de la Judicatura Estatal quien realice la evaluación prevista en la fracción IV del artículo 54 de esta Constitución, hasta en tanto entre en funciones el Órgano de Administración de Justicia del Poder Judicial del Estado.
 
-El Consejo de la Judicatura Estatal continuará ejerciendo las facultades y atribuciones de administración, vigilancia y disciplina del Poder Judicial, con excepción esta última del Supremo Tribunal de Justicia y su personal, hasta en tanto sean creados el Tribunal de Disciplina Judicial de Aguascalientes y el Órgano de Administración Judicial Estatal, y será quien ejerza las atribuciones de ambos órganos hasta en tanto se encuentren conformados. Será también el Consejo de la Judicatura Estatal quien realice la evaluación prevista en la fracción IV del artículo 54 de esta Constitución, hasta en tanto entre en funciones el Órgano de Administración de Justicia del Poder Judicial del Estado.
-
-**Artículo SEXTO.**
-
-El Tribunal de Disciplina Judicial de Aguascalientes y el Órgano de Administración Judicial del Poder Judicial del Estado, iniciarán sus funciones en la fecha en que tomen protesta las Magistradas y Magistrados del Tribunal de Disciplina Judicial de Aguascalientes que emanen de la elección extraordinaria que se celebre en el año 2025. En esta misma fecha, el Consejo de la Judicatura Estatal quedará extinto.
+ARTÍCULO SEXTO.- El Tribunal de Disciplina Judicial de Aguascalientes y el Órgano de Administración Judicial del Poder Judicial del Estado, iniciarán sus funciones en la fecha en que tomen protesta las Magistradas y Magistrados del Tribunal de Disciplina Judicial de Aguascalientes que emanen de la elección extraordinaria que se celebre en el año 2025. En esta misma fecha, el Consejo de la Judicatura Estatal quedará extinto.
 
 Durante el periodo de transición referido en el párrafo anterior, el Consejo de la Judicatura Estatal deberá implementar un plan de trabajo para la transferencia de los recursos materiales, humanos, financieros y presupuestales al Tribunal de Disciplina Judicial de Aguascalientes en lo que respecta a las funciones de disciplina y control interno de los integrantes del Poder Judicial Estatal; y al Órgano de Administración Judicial del Poder Judicial del Estado en lo que corresponde a sus funciones administrativas y de carrera judicial.
 
@@ -4678,19 +4225,13 @@ Las Magistraturas que integran el Pleno del Supremo Tribunal de Justicia y que c
 
 Las personas que integren el Pleno del Órgano de Administración Judicial Órgano de Administración Judicial del Poder Judicial del Estado a que se refiere el artículo 55 A del presente Decreto y que no están consideradas en este artículo, deberán ser designadas para iniciar sus funciones el mismo día en que tomen protesta las Magistradas y Magistrados del Tribunal de Disciplina Judicial de Aguascalientes, atendiendo a lo dispuesto en este artículo.
 
-**Artículo SÉPTIMO.**
-
-El Congreso del Estado tendrá un plazo de 15 días naturales a partir de la entrada en vigor del presente Decreto para realizar las adecuaciones a las leyes locales que correspondan para dar cumplimiento al mismo. Entre tanto, se aplicarán en lo conducente de manera directa las disposiciones constitucionales en la materia y, supletoriamente, las leyes en materia electoral en todo lo que no se contraponga al presente Decreto.
+ARTÍCULO SÉPTIMO.- El Congreso del Estado tendrá un plazo de 15 días naturales a partir de la entrada en vigor del presente Decreto para realizar las adecuaciones a las leyes locales que correspondan para dar cumplimiento al mismo. Entre tanto, se aplicarán en lo conducente de manera directa las disposiciones constitucionales en la materia y, supletoriamente, las leyes en materia electoral en todo lo que no se contraponga al presente Decreto.
 
 En atención a lo dispuesto en el último párrafo del artículo octavo transitorio del Decreto de reforma constitucional publicado en el Diario Oficial de la Federación el 15 de septiembre de 2024, que determina que para efectos de la organización del proceso electoral extraordinario del año 2025, no será aplicable lo dispuesto en el penúltimo párrafo de la fracción II, del artículo 105 de la Constitución Federal, el Instituto Estatal Electoral y demás autoridades observarán las leyes que se emitan en los términos del presente Decreto.
 
-**Artículo OCTAVO.**
+ARTÍCULO OCTAVO.- Los procedimientos que al momento de la entrada en vigor del presente Decreto excedan de los plazos previstos en el artículo 7B del presente Decreto, deberán observar el procedimiento establecido en estos.
 
-Los procedimientos que al momento de la entrada en vigor del presente Decreto excedan de los plazos previstos en el artículo 7B del presente Decreto, deberán observar el procedimiento establecido en estos.
-
-**Artículo NOVENO.**
-
-Los derechos laborales de las personas trabajadoras del Poder Judicial del Estado serán respetados en su totalidad y el régimen para sus jubilaciones, se regirá conforme a la Ley de Seguridad y Servicios Sociales para los Servidores Públicos del Estado de Aguascalientes vigente a la fecha en que ingresaron al servicio público estatal. El presupuesto de egresos del Poder Judicial del ejercicio fiscal que corresponda considerará los recursos necesarios para el pago de pensiones complementarias, apoyos médicos y otras obligaciones de carácter laboral, en los términos que establezcan las leyes o las condiciones generales de trabajo aplicables.
+ARTÍCULO NOVENO.- Los derechos laborales de las personas trabajadoras del Poder Judicial del Estado serán respetados en su totalidad y el régimen para sus jubilaciones, se regirá conforme a la Ley de Seguridad y Servicios Sociales para los Servidores Públicos del Estado de Aguascalientes vigente a la fecha en que ingresaron al servicio público estatal. El presupuesto de egresos del Poder Judicial del ejercicio fiscal que corresponda considerará los recursos necesarios para el pago de pensiones complementarias, apoyos médicos y otras obligaciones de carácter laboral, en los términos que establezcan las leyes o las condiciones generales de trabajo aplicables.
 
 Las Magistradas y Magistrados y Juezas y Jueces de Primera Instancia del Poder Judicial del Estado, que concluyan su encargo al 31 de agosto de 2025 por haber declinado su candidatura o no resultar electas por la ciudadanía para un nuevo periodo, serán acreedoras al pago de un importe equivalente a tres meses de salario, a veinte días de salario por cada año de servicios prestados y a las demás prestaciones a que tengan derecho.
 
@@ -4698,9 +4239,7 @@ Los órganos del Poder Judicial del Estado llevarán a cabo los actos y procesos
 
 Los recursos a que se refiere el párrafo anterior deberán ser concentrados por concepto de aprovechamientos en la Secretaría de Finanzas y se destinarán a la implementación del presente Decreto y a los demás fines que esta determine.
 
-**Artículo DÉCIMO.**
-
-Las personas juzgadoras y magistradas que, en el proceso electoral de 2025, no resulten electas para continuar ejerciendo la función jurisdiccional o bien que hayan declinado su candidatura y que, al 31 de agosto de 2027 tuvieran el derecho a su jubilación por vejez o por antigüedad, conforme a la Ley de Seguridad y Servicios Sociales para los Servidores Públicos del Estado de Aguascalientes vigente a la fecha en que ingresaron al servicio público estatal, podrán acceder a una pensión, con base en el porcentaje que les corresponda por los años de servicio efectivamente laborados e igual tiempo de cotización ante el Instituto de Seguridad y Servicios Sociales para los Servidores Públicos del Estado de Aguascalientes al 31 de agosto de 2025, y de acuerdo a la cantidad que les corresponda de conformidad con la legislación que les resulte aplicable, en términos de la siguiente tabla:
+ARTÍCULO DÉCIMO.- Las personas juzgadoras y magistradas que, en el proceso electoral de 2025, no resulten electas para continuar ejerciendo la función jurisdiccional o bien que hayan declinado su candidatura y que, al 31 de agosto de 2027 tuvieran el derecho a su jubilación por vejez o por antigüedad, conforme a la Ley de Seguridad y Servicios Sociales para los Servidores Públicos del Estado de Aguascalientes vigente a la fecha en que ingresaron al servicio público estatal, podrán acceder a una pensión, con base en el porcentaje que les corresponda por los años de servicio efectivamente laborados e igual tiempo de cotización ante el Instituto de Seguridad y Servicios Sociales para los Servidores Públicos del Estado de Aguascalientes al 31 de agosto de 2025, y de acuerdo a la cantidad que les corresponda de conformidad con la legislación que les resulte aplicable, en términos de la siguiente tabla:
 
 15 años de aportación 50%
 
@@ -4728,9 +4267,7 @@ Las personas juzgadoras y magistradas que, en el proceso electoral de 2025, no r
 
 27 años de aportación 96%.
 
-**Artículo DÉCIMO PRIMERO.**
-
-Las personas magistradas que, en el proceso electoral de 2027, no resulten electas para continuar ejerciendo la función jurisdiccional o bien que hayan declinado su candidatura y que tengan la edad mínima de 50 años cumplidos a esa fecha y 20 años de servicio efectivamente laborados e igual tiempo de cotización ante el Instituto de Seguridad y Servicios Sociales para los Servidores Públicos del Estado de Aguascalientes, podrán acceder a una pensión, con base en los años de servicio efectivamente laborados e igual tiempo de cotización ante el Instituto de Seguridad y Servicios Sociales para los Servidores Públicos del Estado de Aguascalientes al 31 de agosto de 2027, y de acuerdo a la cantidad que les corresponda de conformidad con la legislación que les resulte aplicable, en términos de la siguiente tabla:
+ARTÍCULO DÉCIMO PRIMERO.- Las personas magistradas que, en el proceso electoral de 2027, no resulten electas para continuar ejerciendo la función jurisdiccional o bien que hayan declinado su candidatura y que tengan la edad mínima de 50 años cumplidos a esa fecha y 20 años de servicio efectivamente laborados e igual tiempo de cotización ante el Instituto de Seguridad y Servicios Sociales para los Servidores Públicos del Estado de Aguascalientes, podrán acceder a una pensión, con base en los años de servicio efectivamente laborados e igual tiempo de cotización ante el Instituto de Seguridad y Servicios Sociales para los Servidores Públicos del Estado de Aguascalientes al 31 de agosto de 2027, y de acuerdo a la cantidad que les corresponda de conformidad con la legislación que les resulte aplicable, en términos de la siguiente tabla:
 
 20 años de aportación 68%
 
@@ -4748,285 +4285,197 @@ Las personas magistradas que, en el proceso electoral de 2027, no resulten elect
 
 27 años de aportación 96%
 
-**Artículo DÉCIMO SEGUNDO.**
+ARTÍCULO DÉCIMO SEGUNDO.- Para la interpretación y aplicación de este Decreto, los órganos del Estado y toda autoridad jurisdiccional deberán atenerse a su literalidad y no habrá lugar a interpretaciones análogas o extensivas que pretendan inaplicar, suspender, modificar o hacer nugatorios sus términos o su vigencia, ya sea de manera total o parcial.
 
-Para la interpretación y aplicación de este Decreto, los órganos del Estado y toda autoridad jurisdiccional deberán atenerse a su literalidad y no habrá lugar a interpretaciones análogas o extensivas que pretendan inaplicar, suspender, modificar o hacer nugatorios sus términos o su vigencia, ya sea de manera total o parcial.
-
-**Artículo DÉCIMO TERCERO.**
-
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+ARTÍCULO DÉCIMO TERCERO.- Se derogan todas las disposiciones que se opongan al presente Decreto.
 
 P.O. 27 DE ENERO DE 2025.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 42.- SE ADICIONA UN PÁRRAFO DÉCIMO OCTAVO AL ARTÍCULO 4° DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo ÚNICO.**
-
-Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO. - Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 10 DE MARZO DE 2025.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 72.- SE REFORMA LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 14 DE ABRIL DE 2025.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 140.- SE REFORMA LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
-
-**Artículo SEGUNDO.**
-
-Las atribuciones del Instituto de Transparencia del Estado de Aguascalientes, serán asumidas, según corresponda, por el Poder Ejecutivo a través la Contraloría del Estado, quien conocerá también de los asuntos en materia de transparencia y protección de datos personales de los Municipios del Estado de Aguascalientes; por lo que respecta a los Poderes Judicial y Legislativo será por conducto de sus Órganos Internos de Control respectivamente; y en lo competente a los demás sujetos obligados responsables de garantizar el derecho de acceso a la información pública y de protección de datos personales en posesión de los sujetos obligados, será en los términos que establezca la Constitución y demás leyes locales en las materias de acceso a la información y protección de datos personales.
+ARTÍCULO SEGUNDO.- Las atribuciones del Instituto de Transparencia del Estado de Aguascalientes, serán asumidas, según corresponda, por el Poder Ejecutivo a través la Contraloría del Estado, quien conocerá también de los asuntos en materia de transparencia y protección de datos personales de los Municipios del Estado de Aguascalientes; por lo que respecta a los Poderes Judicial y Legislativo será por conducto de sus Órganos Internos de Control respectivamente; y en lo competente a los demás sujetos obligados responsables de garantizar el derecho de acceso a la información pública y de protección de datos personales en posesión de los sujetos obligados, será en los términos que establezca la Constitución y demás leyes locales en las materias de acceso a la información y protección de datos personales.
 
 Para ello, el Congreso del Estado contará con un plazo de treinta días naturales contados a partir de la entrada en vigor del presente Decreto, para llevar a cabo las adecuaciones necesarias a las leyes secundarias que correspondan para su cumplimiento.
 
-**Artículo TERCERO.**
-
-El procedimiento de extinción del Instituto de Transparencia del Estado de Aguascalientes se deberá iniciar al día siguiente de la publicación de este Decreto, y deberá de concluir en un plazo no mayor a treinta días naturales contados a partir de su entrada en vigor.
+ARTÍCULO TERCERO.- El procedimiento de extinción del Instituto de Transparencia del Estado de Aguascalientes se deberá iniciar al día siguiente de la publicación de este Decreto, y deberá de concluir en un plazo no mayor a treinta días naturales contados a partir de su entrada en vigor.
 
 Las personas comisionadas que integran el Instituto de Transparencia del Estado de Aguascalientes, deberán llevar a cabo todos los actos y procesos administrativos y legales necesarios, que permitan la entrega a (sic) recepción, según corresponda, a la Contraloría del Estado de Aguascalientes, a los órganos internos de control de los Poderes Legislativo y Judicial, a los órganos constitucionales autónomos y a los municipios.
 
 Asimismo, deberá llevar a cabo los actos y procedimientos necesarios para extinguir o cancelar los fondos, mandatos o contratos análogos que no se encuentren previstos en una ley o demás ordenamientos legales o jurídicos, a fin de dar cumplimiento al término establecido en el presente artículo, por lo que deberá enterar a la Secretaría de Finanzas del Estado sobre la totalidad de los recursos financieros, así como los productos y aprovechamientos derivados de los mismos.
 
-**Artículo CUARTO.**
-
-Hasta en tanto no se expida la legislación secundaria para dar cumplimiento al presente Decreto, se seguirán aplicando las disposiciones normativas en materia de acceso a la información y protección de datos personales que sean vigentes.
+ARTÍCULO CUARTO.- Hasta en tanto no se expida la legislación secundaria para dar cumplimiento al presente Decreto, se seguirán aplicando las disposiciones normativas en materia de acceso a la información y protección de datos personales que sean vigentes.
 
 Los actos jurídicos emitidos por el Instituto de Transparencia del Estado de Aguascalientes, con anterioridad a que entre en vigor la legislación secundaria, surtirán todos sus efectos legales.
 
-**Artículo QUINTO.**
+ARTÍCULO QUINTO.- Los derechos laborales de las personas trabajadoras del Instituto de Transparencia del Estado de Aguascalientes serán respetados en su totalidad, de conformidad con las disposiciones del Estatuto Jurídico de los Trabajadores al Servicio de los Gobiernos del Estado de Aguascalientes, sus Municipios, Órganos Constitucionales Autónomos y Organismos Descentralizados, reglamentación interna y demás disposiciones aplicables para tal efecto.
 
-Los derechos laborales de las personas trabajadoras del Instituto de Transparencia del Estado de Aguascalientes serán respetados en su totalidad, de conformidad con las disposiciones del Estatuto Jurídico de los Trabajadores al Servicio de los Gobiernos del Estado de Aguascalientes, sus Municipios, Órganos Constitucionales Autónomos y Organismos Descentralizados, reglamentación interna y demás disposiciones aplicables para tal efecto.
-
-**Artículo SEXTO.**
-
-A la entrada en vigor del presente Decreto, en caso de ser necesario, se realizarán las transferencias de personal, de recursos financieros y materiales del Instituto de Transparencia del Estado de Aguascalientes a la Contraloría del Estado, a través de los acuerdos y procedimientos administrativos que según procedan.
+ARTÍCULO SEXTO.- A la entrada en vigor del presente Decreto, en caso de ser necesario, se realizarán las transferencias de personal, de recursos financieros y materiales del Instituto de Transparencia del Estado de Aguascalientes a la Contraloría del Estado, a través de los acuerdos y procedimientos administrativos que según procedan.
 
 Para efecto de lo anterior, la Secretaría de Administración del Estado, Secretaría de Finanzas del Estado y la Contraloría del Estado, según corresponda, deberán de coordinar y vigilar su cumplimiento.
 
-**Artículo SÉPTIMO.**
-
-Quedan sin efecto todas las disposiciones que se opongan al presente Decreto.
+ARTÍCULO SÉPTIMO.- Quedan sin efecto todas las disposiciones que se opongan al presente Decreto.
 
 P.O. 25 DE ABRIL DE 2025.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 171.- SE REFORMA LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.– Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 2 DE JUNIO DE 2025.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 197.- SE REFORMA LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 21 DE JULIO DE 2025.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 207.- SE REFORMA LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo ÚNICO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes, una vez cubiertos los extremos del artículo 94 de la Constitución Político (sic) del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes, una vez cubiertos los extremos del artículo 94 de la Constitución Político (sic) del Estado de Aguascalientes.
 
 P.O. 25 DE AGOSTO DE 2025.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 237.- SE ADICIONA UN PÁRRAFO SEXTO, RECORRIÉNDOSE LOS SUBSECUENTES, AL ARTÍCULO 4º DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- El presente Decreto, entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes, una vez cubiertos los extremos legales del artículo 94 de la Constitución Política del Estado de Aguascalientes.
 
-El presente Decreto, entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes, una vez cubiertos los extremos legales del artículo 94 de la Constitución Política del Estado de Aguascalientes.
-
-**Artículo SEGUNDO.**
-
-Para dar cumplimiento a las disposiciones del presente Decreto, las autoridades en el Estado, deberán llevar a cabo las adecuaciones normativas necesarias, en un término que no exceda de 180 días hábiles posteriores a su entrada en vigor.
+ARTÍCULO SEGUNDO.- Para dar cumplimiento a las disposiciones del presente Decreto, las autoridades en el Estado, deberán llevar a cabo las adecuaciones normativas necesarias, en un término que no exceda de 180 días hábiles posteriores a su entrada en vigor.
 
 P.O. 30 DE SEPTIEMBRE DE 2025.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 250.- SE REFORMA LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes, una vez cubiertos los extremos del artículo 94 de la Constitución Política del Estado de Aguascalientes.
+ARTÍCULO ÚNICO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes, una vez cubiertos los extremos del artículo 94 de la Constitución Política del Estado de Aguascalientes.
 
 P.O. 4 DE DICIEMBRE DE 2025.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 259.- SE REFORMA LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes, una vez cubiertos los extremos del artículo 94 de la Constitución Política del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes, una vez cubiertos los extremos del artículo 94 de la Constitución Política del Estado de Aguascalientes.
 
 P.O. 4 DE DICIEMBRE DE 2025.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 271.- SE REFORMA LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 2 DE FEBRERO DE 2026.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 353.- SE REFORMA EL ARTÍCULO 4° DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 2 DE FEBRERO DE 2026.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 354.- SE ADICIONAN LOS PÁRRAFOS AL ARTÍCULO 7o. A DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes, una vez cubiertos los extremos del artículo 94 de la Constitución Política del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes, una vez cubiertos los extremos del artículo 94 de la Constitución Política del Estado de Aguascalientes.
 
 P.O. 16 DE FEBRERO DE 2026.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 339.- SE REFORMA EL PÁRRAFO TERCERO DEL ARTÍCULO 4° DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes, una vez cubiertos los extremos del artículo 94 de la Constitución Política del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes, una vez cubiertos los extremos del artículo 94 de la Constitución Política del Estado de Aguascalientes.
 
 P.O. 16 DE FEBRERO DE 2026.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 340.- SE REFORMAN LAS FRACCIONES XXVIII Y XXIX DEL ARTÍCULO 27 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes, una vez cubiertos los extremos del artículo 94 de la Constitución Política del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes, una vez cubiertos los extremos del artículo 94 de la Constitución Política del Estado de Aguascalientes.
 
 P.O. 26 DE FEBRERO DE 2026.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 398.- SE REFORMAN LOS PÁRRAFOS PRIMERO, SEGUNDO Y LA FRACCIÓN V Y SE ADICIONA UNA FRACCIÓN VI AL ARTÍCULO 27 B DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
-
-**Artículo SEGUNDO.**
-
-El inicio del proceso para nombrar a la persona titular del órgano superior de fiscalización del congreso del Estado, será con la publicación de la convocatoria que emita el congreso.
+ARTÍCULO SEGUNDO.- El inicio del proceso para nombrar a la persona titular del órgano superior de fiscalización del congreso del Estado, será con la publicación de la convocatoria que emita el congreso.
 
 P.O. 26 DE FEBRERO DE 2026.
 
 *[N. DE E. TRANSITORIOS DEL DECRETO NÚMERO 399 POR EL QUE “SE REFORMA EL SEGUNDO PÁRRAFO DEL ARTÍCULO 59 A (SIC) DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- Una vez cubiertos en su totalidad los extremos legales y procedimentales previstos en el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
-Una vez cubiertos en su totalidad los extremos legales y procedimentales previstos en el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO SEGUNDO.- Lo dispuesto en el presente Decreto será aplicable al periodo del cargo de la persona titular de la Fiscalía General del Estado de Aguascalientes en funciones, a partir de la entrada en vigor del mismo, en términos del artículo transitorio anterior.
 
-**Artículo SEGUNDO.**
-
-Lo dispuesto en el presente Decreto será aplicable al periodo del cargo de la persona titular de la Fiscalía General del Estado de Aguascalientes en funciones, a partir de la entrada en vigor del mismo, en términos del artículo transitorio anterior.
-
-**Artículo TERCERO.**
-
-Con la entrada en vigor del presente Decreto, quedan sin efecto todas aquellas disposiciones que se opongan al mismo.
+ARTÍCULO TERCERO.- Con la entrada en vigor del presente Decreto, quedan sin efecto todas aquellas disposiciones que se opongan al mismo.
 
 P.O. 18 DE MAYO DE 2026.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 425.- SE REFORMA LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes, una vez cubiertos los extremos del artículo 94 de la Constitución Política del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes, una vez cubiertos los extremos del artículo 94 de la Constitución Política del Estado de Aguascalientes.
 
 P.O. 29 DE JUNIO DE 2026.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 455.- SE REFORMA LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-Una vez cubiertos los extremos legales que establece el Artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO. - Una vez cubiertos los extremos legales que establece el Artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 29 DE JUNIO DE 2026.
 
 *[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 473.- SE ADICIONA EL ARTÍCULO 7° C A LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo ÚNICO.**
-
-Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 2 DE JULIO DE 2026.
 
 *[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 545.- SE REFORMA LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES”.]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO SEGUNDO.- El Congreso del Estado deberá realizar las adecuaciones a la legislación secundaria correspondiente, a efecto de armonizar el marco jurídico estatal con lo dispuesto en el presente Decreto.
 
-**Artículo SEGUNDO.**
+ARTÍCULO TERCERO.- La integración de los Ayuntamientos prevista en el presente Decreto será aplicable a partir del siguiente proceso electoral local 2026-2027.
 
-El Congreso del Estado deberá realizar las adecuaciones a la legislación secundaria correspondiente, a efecto de armonizar el marco jurídico estatal con lo dispuesto en el presente Decreto.
-
-**Artículo TERCERO.**
-
-La integración de los Ayuntamientos prevista en el presente Decreto será aplicable a partir del siguiente proceso electoral local 2026-2027.
-
-**Artículo CUARTO.**
-
-El Congreso del Estado deberá realizar los ajustes presupuestarios necesarios para dar cumplimiento al límite establecido en el presente Decreto, a partir del inicio de la Legislatura siguiente a la entrada en vigor del mismo.
+ARTÍCULO CUARTO.- El Congreso del Estado deberá realizar los ajustes presupuestarios necesarios para dar cumplimiento al límite establecido en el presente Decreto, a partir del inicio de la Legislatura siguiente a la entrada en vigor del mismo.
 
 En ningún caso podrán autorizarse incrementos presupuestarios reales que excedan el porcentaje establecido, ni realizar adecuaciones que tengan por objeto eludir dicho límite.
 
-**Artículo QUINTO.**
+ARTÍCULO QUINTO.- Las disposiciones en materia de austeridad y uso de recursos públicos se aplicarán sin afectar derechos laborales adquiridos conforme a las condiciones de trabajo aplicables.
 
-Las disposiciones en materia de austeridad y uso de recursos públicos se aplicarán sin afectar derechos laborales adquiridos conforme a las condiciones de trabajo aplicables.
-
-**Artículo SEXTO.**
-
-Las disposiciones en materia de no reelección y nepotismo electoral contenidas en los artículos 12, fracción II; 18 párrafo primero; 20, fracción VI; 38, fracción VI y 66, párrafos séptimo, décimo primero fracciones V, VI y VII, y 72, serán aplicables a partir del proceso electoral local ordinario correspondiente al año 2030, en términos de las disposiciones transitorias del DECRETO por el que se reforman y adicionan los artículos 55, 59, 82, 115, 116 y 122 de la Constitución Política de los Estados Unidos Mexicanos, en materia de no reelección y nepotismo electoral, publicado en (sic) Diario Oficial de la Federación, Edición Vespertina de fecha 1 de abril de 2025.
+ARTÍCULO SEXTO.- Las disposiciones en materia de no reelección y nepotismo electoral contenidas en los artículos 12, fracción II; 18 párrafo primero; 20, fracción VI; 38, fracción VI y 66, párrafos séptimo, décimo primero fracciones V, VI y VII, y 72, serán aplicables a partir del proceso electoral local ordinario correspondiente al año 2030, en términos de las disposiciones transitorias del DECRETO por el que se reforman y adicionan los artículos 55, 59, 82, 115, 116 y 122 de la Constitución Política de los Estados Unidos Mexicanos, en materia de no reelección y nepotismo electoral, publicado en (sic) Diario Oficial de la Federación, Edición Vespertina de fecha 1 de abril de 2025.
 
 P.O. 3 DE JULIO DE 2026.
 
 *[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 554.- SE REFORMA LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO.- Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO SEGUNDO.- La nueva integración del Ayuntamiento del Municipio de Aguascalientes prevista en el presente Decreto será aplicable a partir del proceso electoral local y del periodo constitucional de la administración municipal inmediato siguiente a su entrada en vigor.
 
-**Artículo SEGUNDO.**
-
-La nueva integración del Ayuntamiento del Municipio de Aguascalientes prevista en el presente Decreto será aplicable a partir del proceso electoral local y del periodo constitucional de la administración municipal inmediato siguiente a su entrada en vigor.
-
-**Artículo TERCERO.**
-
-El Congreso del Estado realizará las adecuaciones que en su caso estime necesarias en materia electoral y municipal, según corresponda.
+ARTÍCULO TERCERO.- El Congreso del Estado realizará las adecuaciones que en su caso estime necesarias en materia electoral y municipal, según corresponda.
 
 P.O. 20 DE JULIO DE 2026.
 
 *[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 544.- SE REFORMA LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo ÚNICO.**
-
-Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
+ARTÍCULO ÚNICO.- Una vez cubiertos los extremos legales que establece el artículo 94 de la Constitución Política del Estado de Aguascalientes, el presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes.
 
 P.O. 7 DE SEPTIEMBRE DE 2026.
 
 *[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 566.- SE CREA EL MUNICIPIO DE VILLA JUÁREZ, CON SU EXTENSIÓN TERRITORIAL, LÍMITES, COLINDANCIAS Y COORDENADAS GEODÉSICAS; SE ESTABLECE LA EXTENSIÓN TERRITORIAL, LÍMITES, COLINDANCIAS Y COORDENADAS GEODÉSICAS DEL MUNICIPIO DE ASIENTOS; Y, SE REFORMA EL ARTÍCULO 9° DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE AGUASCALIENTES".]*
 
-**Artículo PRIMERO.**
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes, una vez agotado el procedimiento previsto en la fracción VIII del artículo 13 de la Ley Municipal para el Estado de Aguascalientes y el artículo 94 de la Constitución Política del Estado de Aguascalientes.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Aguascalientes, una vez agotado el procedimiento previsto en la fracción VIII del artículo 13 de la Ley Municipal para el Estado de Aguascalientes y el artículo 94 de la Constitución Política del Estado de Aguascalientes.
+ARTÍCULO SEGUNDO. El primer Ayuntamiento del Municipio de Villa Juárez será electo en el proceso electoral local ordinario del dos mil veintisiete, e iniciará el ejercicio de sus funciones el quince de octubre del dos mil veintisiete.
 
-**Artículo SEGUNDO.**
-
-El primer Ayuntamiento del Municipio de Villa Juárez será electo en el proceso electoral local ordinario del dos mil veintisiete, e iniciará el ejercicio de sus funciones el quince de octubre del dos mil veintisiete.
-
-**Artículo TERCERO.**
-
-En tanto se celebra el proceso electoral ordinario correspondiente al año dos mil veintisiete y se instala el Ayuntamiento electo del Municipio de Villa Juárez, el Congreso del Estado designará un Concejo Municipal Provisional, que fungirá como órgano de gobierno transitorio del nuevo Municipio y tendrá a su cargo las funciones necesarias para llevar a cabo las acciones preparatorias para su integración administrativa, financiera, jurídica y operativa.
+ARTÍCULO TERCERO. En tanto se celebra el proceso electoral ordinario correspondiente al año dos mil veintisiete y se instala el Ayuntamiento electo del Municipio de Villa Juárez, el Congreso del Estado designará un Concejo Municipal Provisional, que fungirá como órgano de gobierno transitorio del nuevo Municipio y tendrá a su cargo las funciones necesarias para llevar a cabo las acciones preparatorias para su integración administrativa, financiera, jurídica y operativa.
 
 El Concejo Municipal Provisional estará integrado por siete concejales, de entre los cuales se designará a una persona que ejercerá la Presidencia del Concejo y tendrá la representación legal del Municipio para los efectos correspondientes al ejercicio de sus atribuciones.
 
@@ -5044,9 +4493,7 @@ El Concejo Municipal Provisional cesará automáticamente en sus funciones en el
 
 Durante el periodo comprendido del primero de enero al catorce de octubre de dos mil veintisiete, el Concejo Municipal Provisional ejercerá las atribuciones que le confieran el presente Decreto y las demás disposiciones jurídicas aplicables, exclusivamente para garantizar la continuidad institucional, administrativa y financiera del nuevo Municipio, así como para preparar la transición hacia el Ayuntamiento electo.
 
-**Artículo CUARTO.**
-
-El Concejo Municipal Provisional tendrá las siguientes atribuciones:
+ARTÍCULO CUARTO. El Concejo Municipal Provisional tendrá las siguientes atribuciones:
 
 I. Realizar las acciones necesarias para la integración administrativa y organizacional del nuevo Municipio;
 
@@ -5058,31 +4505,19 @@ IV. Elaboración de los proyectos de su Ley de Ingresos para el periodo comprend
 
 V. Las demás que le confieran las disposiciones jurídicas aplicables.
 
-**Artículo QUINTO.**
+ARTÍCULO QUINTO. El Ayuntamiento de Asientos deberá seguir ejerciendo y prestando las funciones y servicios públicos municipales a que hacer referencia el artículo 115 de la Constitución Política de los Estados Unidos Mexicanos y 69 de la Constitución Política del Estado de Aguascalientes, hasta el momento de la instalación del Ayuntamiento electo de Villa Juárez para el periodo constitucional 2027–2030.
 
-El Ayuntamiento de Asientos deberá seguir ejerciendo y prestando las funciones y servicios públicos municipales a que hacer referencia el artículo 115 de la Constitución Política de los Estados Unidos Mexicanos y 69 de la Constitución Política del Estado de Aguascalientes, hasta el momento de la instalación del Ayuntamiento electo de Villa Juárez para el periodo constitucional 2027–2030.
-
-**Artículo SEXTO.**
-
-Para los efectos de administración y gobierno del nuevo municipio, a partir de su designación, los integrantes del Concejo Municipal Provisional recibirán del Ayuntamiento de Asientos la información y documentación que corresponda.
+ARTÍCULO SEXTO. Para los efectos de administración y gobierno del nuevo municipio, a partir de su designación, los integrantes del Concejo Municipal Provisional recibirán del Ayuntamiento de Asientos la información y documentación que corresponda.
 
 Además, el Ayuntamiento de Asientos, procederá a darle la posesión y transferirle las oficinas, archivos, documentos y bienes municipales destinados al servicio de la comunidad del nuevo Municipio, a través de los procedimientos legales y administrativos correspondientes.
 
-**Artículo SÉPTIMO.**
+ARTÍCULO SÉPTIMO. El Concejo Municipal Provisional deberá rendir informe sobre su gestión, el día que inicie formalmente sus funciones el Ayuntamiento de Villa Juárez.
 
-El Concejo Municipal Provisional deberá rendir informe sobre su gestión, el día que inicie formalmente sus funciones el Ayuntamiento de Villa Juárez.
+ARTÍCULO OCTAVO. Entrando en funciones el Concejo Municipal Provisional, los Delegados Municipales que comprenden la demarcación del nuevo municipio cesarán en sus funciones hasta en tanto se procede a la división territorial del nuevo municipio y se eligen en su caso los delegados municipales correspondientes.
 
-**Artículo OCTAVO.**
+ARTÍCULO NOVENO. A partir de la entrada en vigencia del presente Decreto, las personas que, de manera definitiva, temporal o transitoria, tengan residencia dentro del territorio correspondiente al nuevo Municipio, se considerarán vecinos y habitantes del mismo, quedando sujetas a la jurisdicción de las autoridades de éste.
 
-Entrando en funciones el Concejo Municipal Provisional, los Delegados Municipales que comprenden la demarcación del nuevo municipio cesarán en sus funciones hasta en tanto se procede a la división territorial del nuevo municipio y se eligen en su caso los delegados municipales correspondientes.
-
-**Artículo NOVENO.**
-
-A partir de la entrada en vigencia del presente Decreto, las personas que, de manera definitiva, temporal o transitoria, tengan residencia dentro del territorio correspondiente al nuevo Municipio, se considerarán vecinos y habitantes del mismo, quedando sujetas a la jurisdicción de las autoridades de éste.
-
-**Artículo DÉCIMO.**
-
-Una vez designados los integrantes del Concejo Municipal Provisional, se integrará una Comisión de Transición Interinstitucional conformada por:
+ARTÍCULO DÉCIMO. Una vez designados los integrantes del Concejo Municipal Provisional, se integrará una Comisión de Transición Interinstitucional conformada por:
 
 I. La persona titular de la Secretaría General de Gobierno del Estado de Aguascalientes.
 
@@ -5102,28 +4537,16 @@ La Comisión de Transición Interinstitucional realizará los trabajos necesario
 
 Además, auxiliará al Concejo Municipal Provisional para la preparación y elaboración de los proyectos de su Ley de Ingresos para el periodo comprendido del quince de octubre al treinta y uno de diciembre del ejercicio fiscal 2027 y la Ley de Ingresos y Presupuesto de Egresos para el ejercicio fiscal 2028.
 
-**Artículo DÉCIMO PRIMERO.**
-
-El Ayuntamiento del Municipio de Asientos deberá realizar las acciones necesarias, dentro del ámbito de sus atribuciones y conforme a las disposiciones jurídicas aplicables, a efecto de que, en la medida de lo posible, al término de su periodo constitucional y previo a la instalación de los nuevos Ayuntamientos de los Municipios de Asientos y Villa Juárez, se encuentren liquidadas las obligaciones financieras y los adeudos exigibles a su cargo.
+ARTÍCULO DÉCIMO PRIMERO. El Ayuntamiento del Municipio de Asientos deberá realizar las acciones necesarias, dentro del ámbito de sus atribuciones y conforme a las disposiciones jurídicas aplicables, a efecto de que, en la medida de lo posible, al término de su periodo constitucional y previo a la instalación de los nuevos Ayuntamientos de los Municipios de Asientos y Villa Juárez, se encuentren liquidadas las obligaciones financieras y los adeudos exigibles a su cargo.
 
 Lo anterior, con la finalidad de que ambos Municipios inicien el ejercicio de sus respectivos periodos constitucionales, a partir del quince de octubre de dos mil veintisiete, sin obligaciones financieras vencidas o exigibles que correspondan al periodo constitucional que concluye y que pudieran afectar los recursos destinados a la prestación de los servicios públicos y al funcionamiento de sus respectivas administraciones municipales.
 
-**Artículo DÉCIMO SEGUNDO.**
+ARTÍCULO DÉCIMO SEGUNDO. El Congreso del Estado en coordinación con el Poder Ejecutivo a través de la Secretaría de Finanzas del Estado, garantizarán la asignación y suficiencia presupuestal necesaria para la instalación, operación y debido funcionamiento del Concejo Municipal Provisional, durante el periodo comprendido del 1 de enero al 14 de octubre del 2027.
 
-El Congreso del Estado en coordinación con el Poder Ejecutivo a través de la Secretaría de Finanzas del Estado, garantizarán la asignación y suficiencia presupuestal necesaria para la instalación, operación y debido funcionamiento del Concejo Municipal Provisional, durante el periodo comprendido del 1 de enero al 14 de octubre del 2027.
+ARTÍCULO DÉCIMO TERCERO. El Congreso del Estado expedirá, a más tardar el último día del mes de septiembre de 2027, la Ley de Ingresos del nuevo Municipio de Villa Juárez para el periodo comprendido del quince de octubre al treinta y uno de diciembre del ejercicio fiscal 2027, tomando como referencia el proyecto que para tal efecto le remita el Consejo Municipal Provisional, con al menos un mes de anticipación.
 
-**Artículo DÉCIMO TERCERO.**
+ARTÍCULO DÉCIMO CUARTO. El Congreso del Estado deberá comunicar, tanto a la Secretaría de Hacienda y Crédito Público del Gobierno Federal como a la Secretaría de Finanzas del Estado de Aguascalientes, el inicio de funciones del Municipio de Villa Juárez, precisando la fecha a partir de la cual entrará en operación, a fin de que dichas autoridades lleven a cabo, en el ámbito de sus respectivas competencias, las adecuaciones correspondientes en la distribución de las participaciones y, en su caso, aportaciones federales que le correspondan a partir de esa fecha.
 
-El Congreso del Estado expedirá, a más tardar el último día del mes de septiembre de 2027, la Ley de Ingresos del nuevo Municipio de Villa Juárez para el periodo comprendido del quince de octubre al treinta y uno de diciembre del ejercicio fiscal 2027, tomando como referencia el proyecto que para tal efecto le remita el Consejo Municipal Provisional, con al menos un mes de anticipación.
+ARTÍCULO DÉCIMO QUINTO. En virtud de las modificaciones territoriales que sufrirá el territorio del Municipio de Asientos, perteneciente al Estado de Aguascalientes, con motivo de la creación del Municipio de Villa Juárez, hágase de inmediato conocimiento del contenido del presente Decreto, al Instituto Nacional Electoral, al Instituto Estatal Electoral del (sic) Aguascalientes, al Registro Agrario Nacional, al Poder Judicial del Estado de Aguascalientes, a los Órganos Constitucionales Autónomos del Estado de Aguascalientes, así como a la Secretaría de Gobernación del Gobierno de la República, a fin de que en el ámbito de sus respectivas competencias hagan las adecuaciones normativas correspondientes.
 
-**Artículo DÉCIMO CUARTO.**
-
-El Congreso del Estado deberá comunicar, tanto a la Secretaría de Hacienda y Crédito Público del Gobierno Federal como a la Secretaría de Finanzas del Estado de Aguascalientes, el inicio de funciones del Municipio de Villa Juárez, precisando la fecha a partir de la cual entrará en operación, a fin de que dichas autoridades lleven a cabo, en el ámbito de sus respectivas competencias, las adecuaciones correspondientes en la distribución de las participaciones y, en su caso, aportaciones federales que le correspondan a partir de esa fecha.
-
-**Artículo DÉCIMO QUINTO.**
-
-En virtud de las modificaciones territoriales que sufrirá el territorio del Municipio de Asientos, perteneciente al Estado de Aguascalientes, con motivo de la creación del Municipio de Villa Juárez, hágase de inmediato conocimiento del contenido del presente Decreto, al Instituto Nacional Electoral, al Instituto Estatal Electoral del (sic) Aguascalientes, al Registro Agrario Nacional, al Poder Judicial del Estado de Aguascalientes, a los Órganos Constitucionales Autónomos del Estado de Aguascalientes, así como a la Secretaría de Gobernación del Gobierno de la República, a fin de que en el ámbito de sus respectivas competencias hagan las adecuaciones normativas correspondientes.
-
-**Artículo DÉCIMO SEXTO.**
-
-El Congreso del Estado tendrá facultad para dictar normas interpretativas y aclaratorias del presente Decreto, para resolver cualquier controversia que su aplicación motive y para dictar los acuerdos y disposiciones no previstas en el mismo.
+ARTÍCULO DÉCIMO SEXTO. El Congreso del Estado tendrá facultad para dictar normas interpretativas y aclaratorias del presente Decreto, para resolver cualquier controversia que su aplicación motive y para dictar los acuerdos y disposiciones no previstas en el mismo.

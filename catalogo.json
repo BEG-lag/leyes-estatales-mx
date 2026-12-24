@@ -4,12 +4,11 @@
 "titulo": "Código Civil del Estado de Aguascalientes",
 "estado": "Aguascalientes",
 "tipo": "codigo",
-"ultima_reforma": "2026-11-30",
-"articulos": 2989,
+"ultima_reforma": "2026-12-07",
+"articulos": 2988,
 "vigencia": "coincide",
 "nota": "El congreso no publica en ese documento los transitorios de la última reforma. El congreso aprobó el 10-12-2026 los decretos 729 y 730, que lo reforman. No se pudo confirmar si ya se publicó: revisa el periódico oficial.",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=2592&tPub=1",
-"fuente_congreso": "https://congresoags.gob.mx/agenda_legislativa/leyes/descargarPdf/474"
+"fuente": "https://congresoags.gob.mx/agenda_legislativa/leyes/descargarDoc/474"
 },
 {
 "archivo": "estados/aguascalientes/aguascalientes_codigo_de_conducta_del_poder_legislativo_del_estado_de_aguascalientes.md",
@@ -60,7 +59,7 @@
 "ultima_reforma": "2018-11-12",
 "articulos": 924,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=2593&tPub=1"
+"fuente": "https://congresoags.gob.mx/agenda_legislativa/leyes/descargarDoc/162"
 },
 {
 "archivo": "estados/aguascalientes/aguascalientes_codigo_electoral_del_estado_de_aguascalientes.md",
@@ -80,7 +79,7 @@
 "ultima_reforma": "2025-12-26",
 "articulos": 310,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=11979&tPub=1"
+"fuente": "https://congresoags.gob.mx/agenda_legislativa/leyes/descargarDoc/404"
 },
 {
 "archivo": "estados/aguascalientes/aguascalientes_codigo_penal.md",
@@ -91,8 +90,7 @@
 "articulos": 242,
 "vigencia": "coincide",
 "nota": "El congreso no publica en ese documento los transitorios de la última reforma.",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=94225&tPub=1",
-"fuente_congreso": "https://congresoags.gob.mx/agenda_legislativa/leyes/descargarPdf/2481"
+"fuente": "https://congresoags.gob.mx/agenda_legislativa/leyes/descargarDoc/2481"
 },
 {
 "archivo": "estados/aguascalientes/aguascalientes_codigo_urbano_para_el_estado_de_aguascalientes.md",
@@ -109,11 +107,11 @@
 "titulo": "Constitución Política del Estado de Aguascalientes",
 "estado": "Aguascalientes",
 "tipo": "constitucion",
-"ultima_reforma": "2026-09-07",
-"articulos": 133,
+"ultima_reforma": "2026-12-03",
+"articulos": 132,
 "vigencia": "coincide",
 "nota": "El congreso aprobó el 03-12-2026 los decretos 714, 715 y 716, que la reforman. No se pudo confirmar si ya se publicó: revisa el periódico oficial.",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=2653&tPub=1"
+"fuente": "https://congresoags.gob.mx/agenda_legislativa/leyes/descargarDoc/2492"
 },
 {
 "archivo": "estados/aguascalientes/aguascalientes_estatuto_de_la_ley_organica_de_la_universidad_tecnologica_de_aguascalientes.md",
@@ -419,7 +417,7 @@
 "ultima_reforma": "2025-05-26",
 "articulos": 143,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=10055&tPub=1"
+"fuente": "https://congresoags.gob.mx/agenda_legislativa/leyes/descargarDoc/198"
 },
 {
 "archivo": "estados/aguascalientes/aguascalientes_ley_de_hacienda_del_municipio_de_aguascalientes_aguascalientes.md",
@@ -716,7 +714,7 @@
 "articulos": 393,
 "vigencia": "coincide",
 "nota": "El congreso aprobó el 03-12-2026 el decreto 718, que la reforma. No se pudo confirmar si ya se publicó: revisa el periódico oficial.",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=182861&tPub=1"
+"fuente": "https://congresoags.gob.mx/agenda_legislativa/leyes/descargarDoc/397"
 },
 {
 "archivo": "estados/aguascalientes/aguascalientes_ley_de_notariado_para_el_estado_de_aguascalientes.md",
@@ -961,7 +959,7 @@
 "ultima_reforma": "2026-01-12",
 "articulos": 104,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=180449&tPub=1"
+"fuente": "https://congresoags.gob.mx/agenda_legislativa/leyes/descargarDoc/2486"
 },
 {
 "archivo": "estados/aguascalientes/aguascalientes_ley_de_turismo_del_estado_de_aguascalientes.md",
@@ -1194,8 +1192,7 @@
 "articulos": 193,
 "vigencia": "coincide",
 "nota": "El congreso no publica en ese documento los transitorios de la última reforma.",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=34210&tPub=1",
-"fuente_congreso": "https://congresoags.gob.mx/agenda_legislativa/leyes/descargarPdf/2484"
+"fuente": "https://congresoags.gob.mx/agenda_legislativa/leyes/descargarDoc/2484"
 },
 {
 "archivo": "estados/aguascalientes/aguascalientes_ley_organica_de_la_administracion_publica_estatal_de_aguascalientes.md",
@@ -2440,7 +2437,7 @@
 "ultima_reforma": "2025-10-03",
 "articulos": 260,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=142411&tPub=1"
+"fuente": "https://www.congresobc.gob.mx/Documentos/ProcesoParlamentario/Leyes/TOMO_VII/20251003_LEYMOVILIDAD.DOC"
 },
 {
 "archivo": "estados/baja-california/baja_california_ley_de_obras_publicas_equipamientos_suministros_y_servicios_relacionados_con_la__21d3bc84.md",
@@ -2684,7 +2681,7 @@
 "ultima_reforma": "2025-09-16",
 "articulos": 168,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=181644&tPub=1"
+"fuente": "https://www.congresobc.gob.mx/Documentos/ProcesoParlamentario/Leyes/TOMO_I/20250916_LEYDETRANSPARENCIA-2.DOC"
 },
 {
 "archivo": "estados/baja-california/baja_california_ley_de_turismo_del_estado_de_baja_california.md",
@@ -3037,7 +3034,7 @@
 "ultima_reforma": "2023-12-08",
 "articulos": 39,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=84489&tPub=1"
+"fuente": "https://www.congresobc.gob.mx/Documentos/ProcesoParlamentario/Leyes/TOMO_VI/20231208_LEYFAMILIA.DOC"
 },
 {
 "archivo": "estados/baja-california/baja_california_ley_para_la_igualdad_entre_mujeres_y_hombres_del_estado_de_baja_california.md",
@@ -3477,7 +3474,7 @@
 "ultima_reforma": "2026-09-08",
 "articulos": 3022,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=13563&tPub=1"
+"fuente": "https://www.cbcs.gob.mx/LEYES-BCS/CCivilBCS.doc"
 },
 {
 "archivo": "estados/baja-california-sur/baja_california_sur_codigo_de_etica_de_las_personas_servidoras_publicas_del_poder_legislativo_del_es_39308eae.md",
@@ -3507,7 +3504,7 @@
 "ultima_reforma": "2024-12-20",
 "articulos": 320,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=47668&tPub=1"
+"fuente": "https://www.cbcs.gob.mx/LEYES-BCS/CFiscalBCS.doc"
 },
 {
 "archivo": "estados/baja-california-sur/baja_california_sur_codigo_penal.md",
@@ -3517,7 +3514,7 @@
 "ultima_reforma": "2026-10-28",
 "articulos": 440,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=103894&tPub=1"
+"fuente": "https://www.cbcs.gob.mx/LEYES-BCS/CPenalBCS.doc"
 },
 {
 "archivo": "estados/baja-california-sur/baja_california_sur_constitucion.md",
@@ -3899,7 +3896,7 @@
 "ultima_reforma": "2025-12-31",
 "articulos": 148,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=49474&tPub=1"
+"fuente": "https://www.cbcs.gob.mx/LEYES-BCS/LHaciendaBCS.doc"
 },
 {
 "archivo": "estados/baja-california-sur/baja_california_sur_ley_de_hacienda_para_el_municipio_de_la_paz_baja_california_sur.md",
@@ -4096,7 +4093,7 @@
 "ultima_reforma": "2023-07-26",
 "articulos": 73,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=167080&tPub=1"
+"fuente": "https://www.cbcs.gob.mx/LEYES-BCS/LMovilidadSegVialBCS-.doc"
 },
 {
 "archivo": "estados/baja-california-sur/baja_california_sur_ley_de_obras_publicas_y_servicios_relacionados_con_las_mismas_del_estado_y_munic_068f328a.md",
@@ -4387,7 +4384,7 @@
 "ultima_reforma": "2026-01-31",
 "articulos": 88,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=44507&tPub=1"
+"fuente": "https://www.cbcs.gob.mx/LEYES-BCS/LTransitoTerrestreBCS-.doc"
 },
 {
 "archivo": "estados/baja-california-sur/baja_california_sur_ley_de_transparencia.md",
@@ -4397,7 +4394,7 @@
 "ultima_reforma": "2025-11-21",
 "articulos": 208,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=182466&tPub=1"
+"fuente": "https://www.cbcs.gob.mx/LEYES-BCS/LTransparenciaAccesoBCS-.doc"
 },
 {
 "archivo": "estados/baja-california-sur/baja_california_sur_ley_de_transporte_para_el_estado_de_baja_california_sur.md",
@@ -4697,7 +4694,7 @@
 "ultima_reforma": "2026-11-23",
 "articulos": 232,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=57967&tPub=1"
+"fuente": "https://www.cbcs.gob.mx/LEYES-BCS/LOrgGobMunicipalBCS.doc"
 },
 {
 "archivo": "estados/baja-california-sur/baja_california_sur_ley_para_el_desarrollo_y_la_creacion_artesanal_del_estado_de_baja_california_sur.md",
@@ -5102,7 +5099,7 @@
 "ultima_reforma": "2025-12-29",
 "articulos": 248,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=65708&tPub=1"
+"fuente": "https://legislacion.congresocam.gob.mx/~documents/codigos/codigo-fiscal-del-estado/?layout=file"
 },
 {
 "archivo": "estados/campeche/campeche_codigo_fiscal_municipal_del_estado_de_campeche.md",
@@ -5122,7 +5119,7 @@
 "ultima_reforma": "2026-10-14",
 "articulos": 452,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=88922&tPub=1"
+"fuente": "https://legislacion.congresocam.gob.mx/~documents/anticorrupcion/codigo-penal-del-estado-de-campeche/?layout=file"
 },
 {
 "archivo": "estados/campeche/campeche_condiciones_generales_de_trabajo_del_poder_legislativo_del_gobierno_del_estado_de_campeche.md",
@@ -5142,7 +5139,7 @@
 "ultima_reforma": "2026-10-12",
 "articulos": 157,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=16238&tPub=1"
+"fuente": "https://legislacion.congresocam.gob.mx/~documents/anticorrupcion/constitucion-politica-del-estado-de-camp/?layout=file"
 },
 {
 "archivo": "estados/campeche/campeche_ley_agricola_del_estado_de_campeche.md",
@@ -5548,7 +5545,7 @@
 "ultima_reforma": "2025-12-29",
 "articulos": 154,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=72269&tPub=1"
+"fuente": "https://legislacion.congresocam.gob.mx/~documents/leyes/ley-de-hacienda-del-estado-de-campeche/?layout=file"
 },
 {
 "archivo": "estados/campeche/campeche_ley_de_hacienda_municipal.md",
@@ -6812,10 +6809,12 @@
 "titulo": "Código Fiscal del Estado de Chiapas",
 "estado": "Chiapas",
 "tipo": "codigo",
-"ultima_reforma": "2025-12-10",
+"ultima_reforma": "2026-12-16",
 "articulos": 555,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=116190&tPub=1"
+"nota": "El texto ya incluye la reforma publicada el 16-12-2026. Las de los artículos 232 (segundo párrafo), 235 (segundo párrafo), 240 (fracciones I a III), 261 A y 261 C rigen a partir del 01-01-2027: antes de esa fecha se aplica el texto anterior.",
+"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=116190&tPub=1",
+"fuente_congreso": "https://www.congresochiapas.gob.mx/new/Info-Parlamentaria/LEY_0007.pdf?v=MzE="
 },
 {
 "archivo": "estados/chiapas/chiapas_codigo_fiscal_municipal.md",
@@ -7007,7 +7006,7 @@
 "ultima_reforma": "2015-12-31",
 "articulos": 127,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=83650&tPub=1"
+"fuente": "https://www.congresochiapas.gob.mx/new/Info-Parlamentaria/LEY_0087.pdf?v=Mw=="
 },
 {
 "archivo": "estados/chiapas/chiapas_ley_de_control_constitucional_para_el_estado_de_chiapas.md",
@@ -7290,7 +7289,7 @@
 "ultima_reforma": "2009-12-31",
 "articulos": 148,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=11585&tPub=1"
+"fuente": "https://www.congresochiapas.gob.mx/new/Info-Parlamentaria/ley%20de%20hacienda%20municipal.pdf?v=Mw=="
 },
 {
 "archivo": "estados/chiapas/chiapas_ley_de_instituciones_y_procedimientos_electorales_del_estado_de_chiapas.md",
@@ -7381,7 +7380,7 @@
 "ultima_reforma": "2026-02-05",
 "articulos": 164,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=144707&tPub=1"
+"fuente": "https://www.congresochiapas.gob.mx/new/Info-Parlamentaria/LEY_0055.pdf?v=OQ=="
 },
 {
 "archivo": "estados/chiapas/chiapas_ley_de_municipalizacion_para_el_estado_de_chiapas.md",
@@ -7552,7 +7551,7 @@
 "ultima_reforma": "2026-06-17",
 "articulos": 190,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=180494&tPub=1"
+"fuente": "https://www.congresochiapas.gob.mx/new/Info-Parlamentaria/LEY_0084.pdf?v=MTM="
 },
 {
 "archivo": "estados/chiapas/chiapas_ley_de_turismo_para_el_estado_de_chiapas.md",
@@ -8189,7 +8188,7 @@
 "ultima_reforma": "2017-02-22",
 "articulos": 671,
 "vigencia": "publicado",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=101795&tPub=1"
+"fuente": "https://www.congresochihuahua2.gob.mx/biblioteca/codigos/archivosCodigos/72.doc"
 },
 {
 "archivo": "estados/chihuahua/chihuahua_codigo_de_procedimientos_familiares_del_estado.md",
@@ -8240,9 +8239,8 @@
 "tipo": "constitucion",
 "ultima_reforma": "2026-10-17",
 "articulos": 220,
-"vigencia": "mas_reciente",
-"nota": "Incluye una reforma posterior a la que muestra el congreso del estado en su propia versión.",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=4560&tPub=1"
+"vigencia": "coincide",
+"fuente": "https://www.congresochihuahua.gob.mx/biblioteca/constitucion/archivosConstitucion/actual.doc"
 },
 {
 "archivo": "estados/chihuahua/chihuahua_ley_de_adopciones_del_estado_de_chihuahua.md",
@@ -8875,9 +8873,8 @@
 "tipo": "ley",
 "ultima_reforma": "2026-11-21",
 "articulos": 118,
-"vigencia": "mas_reciente",
-"nota": "Incluye una reforma posterior a la que muestra el congreso del estado en su propia versión.",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=174784&tPub=1"
+"vigencia": "coincide",
+"fuente": "https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1452.doc"
 },
 {
 "archivo": "estados/chihuahua/chihuahua_ley_de_notariado_del_estado_de_chihuahua.md",
@@ -9057,9 +9054,9 @@
 "tipo": "ley",
 "ultima_reforma": "2024-01-10",
 "articulos": 187,
-"vigencia": "mas_reciente",
-"nota": "Incluye una reforma posterior a la que muestra el congreso del estado en su propia versión. La Ley General de Transparencia y Acceso a la Información Pública (DOF 20-03-2025) cambió las reglas y las autoridades de la materia. No abroga por sí sola esta ley, pero no se encontró que el congreso local la haya armonizado: confirma qué autoridad y qué procedimiento aplican.",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=109620&tPub=1"
+"vigencia": "coincide",
+"nota": "La Ley General de Transparencia y Acceso a la Información Pública (DOF 20-03-2025) cambió las reglas y las autoridades de la materia. No abroga por sí sola esta ley, pero no se encontró que el congreso local la haya armonizado: confirma qué autoridad y qué procedimiento aplican.",
+"fuente": "https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1063.doc"
 },
 {
 "archivo": "estados/chihuahua/chihuahua_ley_de_transporte_del_estado_de_chihuahua.md",
@@ -9959,7 +9956,9 @@
 "tipo": "codigo",
 "ultima_reforma": "2026-08-20",
 "articulos": 3198,
-"vigencia": "publicado",
+"vigencia": "atrasado",
+"reforma_pendiente": "2026-12-21",
+"nota": "La reforma publicada el 21-12-2026 entra en vigor «a los 180 días siguientes de su publicación»: el 19-06-2027 si se cuentan días naturales.",
 "fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=25996&tPub=1"
 },
 {
@@ -9981,7 +9980,8 @@
 "tipo": "codigo",
 "ultima_reforma": "2026-10-08",
 "articulos": 624,
-"vigencia": "publicado",
+"vigencia": "atrasado",
+"reforma_pendiente": "2026-12-21",
 "fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=71178&tPub=1"
 },
 {
@@ -10013,7 +10013,7 @@
 "ultima_reforma": "2023-08-04",
 "articulos": 89,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=78798&tPub=1"
+"fuente": "https://www.congresocdmx.gob.mx/archivo-3b5e5877053512f273886e1609b8280eefd61f8c.pdf"
 },
 {
 "archivo": "estados/ciudad-de-mexico/cdmx_ley_de_movilidad.md",
@@ -11950,7 +11950,7 @@
 "articulos": 490,
 "vigencia": "atrasado",
 "reforma_pendiente": "2026-12-15",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=124261&tPub=1"
+"fuente": "https://congresocoahuila.gob.mx/transparencia/03/Leyes_Coahuila/coa08_Nuevo_Codigo.docx"
 },
 {
 "archivo": "estados/coahuila/coahuila_constitucion.md",
@@ -12152,7 +12152,7 @@
 "ultima_reforma": "2020-03-27",
 "articulos": 42,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=4697&tPub=1"
+"fuente": "https://congresocoahuila.gob.mx/transparencia/03/Leyes_Coahuila/coa90.docx"
 },
 {
 "archivo": "estados/coahuila/coahuila_ley_de_cooperacion_para_obras_publicas_del_estado_de_coahuila_de_zaragoza.md",
@@ -12838,7 +12838,7 @@
 "articulos": 382,
 "vigencia": "atrasado",
 "reforma_pendiente": "2026-12-04",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=127505&tPub=1"
+"fuente": "https://congresocoahuila.gob.mx/transparencia/03/Leyes_Coahuila/coa259.docx"
 },
 {
 "archivo": "estados/coahuila/coahuila_ley_de_turismo_para_el_estado_de_coahuila_de_zaragoza.md",
@@ -13334,7 +13334,7 @@
 "articulos": 655,
 "vigencia": "atrasado",
 "reforma_pendiente": "2026-12-04",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=110810&tPub=1"
+"fuente": "https://congresocoahuila.gob.mx/transparencia/03/Leyes_Coahuila/coa233.docx"
 },
 {
 "archivo": "estados/coahuila/coahuila_ley_para_la_implementacion_de_los_sistemas_de_pensiones_de_los_municipios_del_estado_de_co.md",
@@ -14027,7 +14027,7 @@
 "ultima_reforma": "2025-07-12",
 "articulos": 211,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=34314&tPub=1"
+"fuente": "https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/Codigos/codigo_fiscal_estatal_12JULIO2025_.doc"
 },
 {
 "archivo": "estados/colima/colima_codigo_fiscal_municipal_del_estado_de_colima.md",
@@ -14487,7 +14487,7 @@
 "ultima_reforma": "2023-05-20",
 "articulos": 44,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=3956&tPub=1"
+"fuente": "https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/condominios_20mayo2023.doc"
 },
 {
 "archivo": "estados/colima/colima_ley_de_control_del_tabaco_del_estado_de_colima.md",
@@ -14595,7 +14595,7 @@
 "ultima_reforma": "2026-08-01",
 "articulos": 421,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=118706&tPub=1"
+"fuente": "https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/LEY_MOVILIDAD_SUSTENTABLE_01agosto2026.docx"
 },
 {
 "archivo": "estados/colima/colima_ley_de_pensiones_de_los_servidores_publicos_del_estado_de_colima.md",
@@ -14691,7 +14691,7 @@
 "ultima_reforma": "2025-11-10",
 "articulos": 175,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=182282&tPub=1"
+"fuente": "https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/Nueva_Ley_Transparencia_Accesoalainformacion_10_noviembre_2025.docx"
 },
 {
 "archivo": "estados/colima/colima_ley_del_instituto_para_el_registro_del_territorio_del_estado_de_colima.md",
@@ -15493,7 +15493,7 @@
 "ultima_reforma": "2018-05-31",
 "articulos": 1022,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=4706&tPub=1"
+"fuente": "https://congresodurango.gob.mx/Archivos/legislacion/CODIGO%20DE%20PROC.%20CIVILES.docx"
 },
 {
 "archivo": "estados/durango/durango_codigo_fiscal.md",
@@ -15504,7 +15504,7 @@
 "articulos": 266,
 "vigencia": "atrasado",
 "reforma_pendiente": "2026-12-17",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=15557&tPub=1"
+"fuente": "https://congresodurango.gob.mx/Archivos/legislacion/CODIGO%20FISCAL.docx"
 },
 {
 "archivo": "estados/durango/durango_codigo_fiscal_municipal.md",
@@ -15542,11 +15542,12 @@
 "titulo": "Constitución Política del Estado Libre y Soberano de Durango",
 "estado": "Durango",
 "tipo": "constitucion",
-"ultima_reforma": "2026-05-31",
+"ultima_reforma": "2026-11-26",
 "articulos": 192,
-"vigencia": "atrasado",
-"reforma_pendiente": "2026-11-26",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=4887&tPub=1"
+"vigencia": "coincide",
+"nota": "El texto ya incluye el decreto 522 (26-11-2026). Lee sus transitorios Segundo, Tercero y Quinto: la elección judicial es en 2028 y las magistraturas del Tribunal de Disciplina Judicial en funciones terminan su periodo.",
+"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=4887&tPub=1",
+"fuente_congreso": "https://congresodurango.gob.mx/Archivos/legislacion/CONSTITUCION%20POLITICA%20DEL%20ESTADO%20(NUEVA).docx"
 },
 {
 "archivo": "estados/durango/durango_ley_de_accesibilidad_para_el_estado_de_durango.md",
@@ -15733,7 +15734,7 @@
 "ultima_reforma": "2022-11-20",
 "articulos": 91,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=96941&tPub=1"
+"fuente": "https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20CONDOMINIOS.docx"
 },
 {
 "archivo": "estados/durango/durango_ley_de_consulta_indigena_para_el_estado_y_municipios_de_durango.md",
@@ -15955,7 +15956,7 @@
 "articulos": 151,
 "vigencia": "atrasado",
 "reforma_pendiente": "2026-12-17",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=182846&tPub=1"
+"fuente": "https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20HACIENDA%20DEL%20ESTADO%20DE%20DURANGO.docx"
 },
 {
 "archivo": "estados/durango/durango_ley_de_hacienda_municipal.md",
@@ -15965,7 +15966,7 @@
 "ultima_reforma": "2026-06-07",
 "articulos": 196,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=51504&tPub=1"
+"fuente": "https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20HACIENDA%20PARA%20LOS%20MUNICIPIOS.docx"
 },
 {
 "archivo": "estados/durango/durango_ley_de_igualdad_entre_mujeres_y_hombres_del_estado_de_durango.md",
@@ -16153,7 +16154,7 @@
 "ultima_reforma": "2025-10-23",
 "articulos": 80,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=167082&tPub=1"
+"fuente": "https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20MOVILIDAD%20Y%20SEGURIDAD%20VIAL.docx"
 },
 {
 "archivo": "estados/durango/durango_ley_de_obra_publica_y_servicios_relacionados_con_la_misma_para_el_estado_de_dura_793cff73.md",
@@ -16356,7 +16357,7 @@
 "ultima_reforma": "2025-10-23",
 "articulos": 60,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=10418&tPub=1"
+"fuente": "https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20TRANSITO.docx"
 },
 {
 "archivo": "estados/durango/durango_ley_de_transparencia.md",
@@ -16700,10 +16701,9 @@
 "titulo": "Ley Orgánica del Municipio Libre del Estado de Durango",
 "estado": "Durango",
 "tipo": "ley",
-"ultima_reforma": "2026-06-02",
-"articulos": 247,
-"vigencia": "atrasado",
-"reforma_pendiente": "2026-10-29",
+"ultima_reforma": "2026-10-29",
+"articulos": 248,
+"vigencia": "coincide",
 "fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=102041&tPub=1",
 "fuente_congreso": "https://congresodurango.gob.mx/Archivos/legislacion/LEY%20ORGANICA%20DEL%20MUNICIPIO%20LIBRE.docx"
 },
@@ -17046,7 +17046,7 @@
 "ultima_reforma": "2021-05-14",
 "articulos": 1066,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=25392&tPub=1"
+"fuente": "https://legislacion.edomex.gob.mx/sites/legislacion.edomex.gob.mx/files/files/pdf/ley/doc/codvig003.doc"
 },
 {
 "archivo": "estados/estado-de-mexico/edomex_codigo_financiero.md",
@@ -17067,7 +17067,7 @@
 "ultima_reforma": "2026-11-24",
 "articulos": 442,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=16225&tPub=1"
+"fuente": "https://legislacion.edomex.gob.mx/sites/legislacion.edomex.gob.mx/files/files/pdf/cod/vig/codvig006.pdf"
 },
 {
 "archivo": "estados/estado-de-mexico/edomex_constitucion.md",
@@ -17087,7 +17087,7 @@
 "ultima_reforma": "2024-04-29",
 "articulos": 64,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=24658&tPub=1"
+"fuente": "https://legislacion.edomex.gob.mx/sites/legislacion.edomex.gob.mx/files/files/pdf/ley/doc/leyvig088.doc"
 },
 {
 "archivo": "estados/estado-de-mexico/edomex_ley_de_movilidad.md",
@@ -17097,7 +17097,7 @@
 "ultima_reforma": "2026-11-24",
 "articulos": 110,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=173140&tPub=1"
+"fuente": "https://legislacion.edomex.gob.mx/sites/legislacion.edomex.gob.mx/files/files/pdf/ley/doc/leyvig222.doc"
 },
 {
 "archivo": "estados/estado-de-mexico/edomex_ley_de_transparencia.md",
@@ -17107,7 +17107,7 @@
 "ultima_reforma": "2026-10-01",
 "articulos": 181,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=190219&tPub=1"
+"fuente": "https://legislacion.edomex.gob.mx/sites/legislacion.edomex.gob.mx/files/files/pdf/ley/doc/leyvig233.docx"
 },
 {
 "archivo": "estados/estado-de-mexico/edomex_ley_organica_municipal.md",
@@ -17118,8 +17118,7 @@
 "articulos": 246,
 "vigencia": "atrasado",
 "reforma_pendiente": "2026-12-17",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=6081&tPub=1",
-"fuente_congreso": "https://legislacion.edomex.gob.mx/sites/legislacion.edomex.gob.mx/files/files/pdf/ley/vig/leyvig022.pdf"
+"fuente": "https://legislacion.edomex.gob.mx/sites/legislacion.edomex.gob.mx/files/files/pdf/ley/vig/leyvig022.pdf"
 },
 {
 "archivo": "estados/estado-de-mexico/estado_de_mexico_codigo_administrativo_del_estado_de_mexico.md",
@@ -19180,8 +19179,7 @@
 "ultima_reforma": "2026-11-25",
 "articulos": 3106,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=9891&tPub=1",
-"fuente_congreso": "https://congreso-gto.s3.amazonaws.com/uploads/reforma/word/3755/CCG_REF_25Nov2026.doc"
+"fuente": "https://congreso-gto.s3.amazonaws.com/uploads/reforma/word/3755/CCG_REF_25Nov2026.doc"
 },
 {
 "archivo": "estados/guanajuato/guanajuato_codigo_de_procedimiento_y_justicia_administrativa_para_el_estado_y_los_municipio_9147adbb.md",
@@ -19202,7 +19200,7 @@
 "ultima_reforma": "2026-07-03",
 "articulos": 942,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=39958&tPub=1"
+"fuente": "https://congreso-gto.s3.amazonaws.com/uploads/reforma/word/3725/4531a0bb-fd51-402e-9ed0-c594e486eb1f.doc"
 },
 {
 "archivo": "estados/guanajuato/guanajuato_codigo_fiscal.md",
@@ -19212,7 +19210,7 @@
 "ultima_reforma": "2025-12-31",
 "articulos": 257,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=139681&tPub=1"
+"fuente": "https://congreso-gto.s3.amazonaws.com/uploads/reforma/word/3693/CFEG_REF_31Diciembre2025.docx"
 },
 {
 "archivo": "estados/guanajuato/guanajuato_codigo_penal.md",
@@ -19222,7 +19220,7 @@
 "ultima_reforma": "2026-05-14",
 "articulos": 407,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=22399&tPub=1"
+"fuente": "https://congreso-gto.s3.amazonaws.com/uploads/reforma/word/3712/CPEG_REF_14Mayo2026.doc"
 },
 {
 "archivo": "estados/guanajuato/guanajuato_codigo_territorial_para_el_estado_y_los_municipios_de_guanajuato.md",
@@ -19242,7 +19240,7 @@
 "ultima_reforma": "2026-11-06",
 "articulos": 148,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=5327&tPub=1"
+"fuente": "https://congreso-gto.s3.amazonaws.com/uploads/reforma/word/3744/CPELYSG_REF_06Nov2026.doc"
 },
 {
 "archivo": "estados/guanajuato/guanajuato_ley_arancelaria_para_el_cobro_de_honorarios_profesionales_de_abogados_y_notarios_4cf2f2b7.md",
@@ -19332,7 +19330,7 @@
 "ultima_reforma": "2022-11-30",
 "articulos": 83,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=89380&tPub=1"
+"fuente": "https://congreso-gto.s3.amazonaws.com/uploads/reforma/word/3427/LPCIEG_REF_30Nov2022.doc"
 },
 {
 "archivo": "estados/guanajuato/guanajuato_ley_de_contrataciones_publicas_para_el_estado_de_guanajuato.md",
@@ -19526,7 +19524,7 @@
 "ultima_reforma": "2025-12-31",
 "articulos": 165,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=141405&tPub=1"
+"fuente": "https://congreso-gto.s3.amazonaws.com/uploads/reforma/word/3692/034155ce-9f02-4f7e-84a3-c467c1b471bf.doc"
 },
 {
 "archivo": "estados/guanajuato/guanajuato_ley_de_hospedaje_a_traves_de_plataformas_digitales_del_estado_de_guanajuato.md",
@@ -20365,7 +20363,7 @@
 "ultima_reforma": "2025-12-23",
 "articulos": 237,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=162710&tPub=1"
+"fuente": "https://congresogro.gob.mx/legislacion/codigos/ARCHI/codigo-fiscal-del-estado-de-guerrero-numero-420.pdf"
 },
 {
 "archivo": "estados/guerrero/guerrero_codigo_fiscal_municipal_numero_152.md",
@@ -20428,7 +20426,7 @@
 "ultima_reforma": "2025-05-27",
 "articulos": 102,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=180185&tPub=1"
+"fuente": "https://congresogro.gob.mx/legislacion/ordinarias/ARCHI/ley-propiedad-en-condominio-240.pdf"
 },
 {
 "archivo": "estados/guerrero/guerrero_ley_de_divorcio_del_estado_de_guerrero.md",
@@ -20467,10 +20465,9 @@
 "estado": "Guerrero",
 "tipo": "ley",
 "ultima_reforma": "2019-12-13",
-"articulos": 101,
+"articulos": 103,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=124753&tPub=1",
-"fuente_congreso": "https://congresogro.gob.mx/legislacion/ordinarias/ARCHI/LEY-DE-HACIENDA-MUNICIPAL-DEL-ESTADO-DE-GUERRERO-492-2021-03-10.pdf"
+"fuente": "https://congresogro.gob.mx/legislacion/ordinarias/ARCHI/LEY-DE-HACIENDA-MUNICIPAL-DEL-ESTADO-DE-GUERRERO-492-2021-03-10.pdf"
 },
 {
 "archivo": "estados/guerrero/guerrero_ley_de_justicia_en_materia_de_faltas_de_policia_y_buen_gobierno_del_estado.md",
@@ -20500,7 +20497,7 @@
 "ultima_reforma": "2026-03-13",
 "articulos": 102,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=174093&tPub=1"
+"fuente": "https://congresogro.gob.mx/legislacion/ordinarias/ARCHI/LEY-NUMERO-849-DE-MOVILIDAD-Y-SEGURIDAD-VIAL-DEL-ESTADO-DE-GUERRERO.pdf"
 },
 {
 "archivo": "estados/guerrero/guerrero_ley_de_obras_publicas_y_sus_servicios_del_estado_de_guerrero_numero_266.md",
@@ -21751,11 +21748,12 @@
 "titulo": "Ley Orgánica del Municipio Libre del Estado de Guerrero",
 "estado": "Guerrero",
 "tipo": "ley",
-"ultima_reforma": "2026-02-13",
-"articulos": 333,
-"vigencia": "atrasado",
-"reforma_pendiente": "2026-11-06",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=5165&tPub=1"
+"ultima_reforma": "2026-11-06",
+"articulos": 334,
+"vigencia": "coincide",
+"nota": "El texto ya incluye el decreto 584 (06-11-2026), que se aplica por etapas: la integración de los Ayuntamientos, desde el proceso electoral de 2027; la prohibición de reelección inmediata y las restricciones por parentesco, desde el de 2030. Lee sus transitorios Tercero a Quinto.",
+"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=5165&tPub=1",
+"fuente_congreso": "https://congresogro.gob.mx/legislacion/organicas/ARCHI/LEY-ORGANICA-DEL-MUNICIPIO-LIBRE-DEL-ESTADO-DE-GUERRERO.pdf"
 },
 {
 "archivo": "estados/guerrero/guerrero_ley_que_crea_el_organismo_publico_descentralizado_del_ayuntamiento_de_acapulco_d_503c447a.md",
@@ -22028,7 +22026,7 @@
 "ultima_reforma": "2024-04-18",
 "articulos": 86,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=89282&tPub=1"
+"fuente": "https://www.congreso-hidalgo.gob.mx/biblioteca_legislativa/leyes_cintillo/Ley%20de%20Propiedad%20en%20Condominio%20de%20Inmuebles%20para%20el%20Estado.doc"
 },
 {
 "archivo": "estados/hidalgo/hidalgo_ley_de_control_vehicular_para_el_estado_de_hidalgo.md",
@@ -22286,9 +22284,9 @@
 "estado": "Hidalgo",
 "tipo": "ley",
 "ultima_reforma": "2025-12-31",
-"articulos": 137,
+"articulos": 138,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=35998&tPub=1"
+"fuente": "https://www.congreso-hidalgo.gob.mx/biblioteca_legislativa/leyes_cintillo/Ley%20de%20Hacienda%20del%20Estado%20de%20Hidalgo.docx"
 },
 {
 "archivo": "estados/hidalgo/hidalgo_ley_de_hacienda_municipal.md",
@@ -22715,7 +22713,7 @@
 "ultima_reforma": "2026-10-06",
 "articulos": 173,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=190268&tPub=1"
+"fuente": "https://www.congreso-hidalgo.gob.mx/biblioteca_legislativa/leyes_cintillo/Ley%20de%20Transparencia%20y%20Acceso%20a%20la%20Informacion%20Publica%20para%20el%20Estado%20de%20Hidalgo.docx"
 },
 {
 "archivo": "estados/hidalgo/hidalgo_ley_de_turismo_sustentable_del_estado_de_hidalgo.md",
@@ -24697,7 +24695,7 @@
 "ultima_reforma": "2026-05-14",
 "articulos": 227,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=12023&tPub=1"
+"fuente": "https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/C%C3%B3digos/C%C3%B3digo%20Fiscal%20del%20Estado%20de%20Jalisco-220726.doc"
 },
 {
 "archivo": "estados/jalisco/jalisco_codigo_penal.md",
@@ -24728,8 +24726,7 @@
 "articulos": 125,
 "vigencia": "coincide",
 "nota": "El congreso no publica en ese documento los transitorios de la última reforma.",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=5809&tPub=1",
-"fuente_congreso": "http://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Constitución/Constitución Política del Estado de Jalisco-041226.doc"
+"fuente": "https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Constituci%C3%B3n/Constituci%C3%B3n%20Pol%C3%ADtica%20del%20Estado%20de%20Jalisco-041226.doc"
 },
 {
 "archivo": "estados/jalisco/jalisco_decreto_17114_regularizacion_de_predios_rusticos_del_estado_de_jalisco.md",
@@ -25120,7 +25117,7 @@
 "ultima_reforma": "2024-02-24",
 "articulos": 94,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=17570&tPub=1"
+"fuente": "https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20de%20Hacienda%20del%20Estado%20de%20Jalisco%20-160424.doc"
 },
 {
 "archivo": "estados/jalisco/jalisco_ley_de_hacienda_municipal.md",
@@ -25130,7 +25127,7 @@
 "ultima_reforma": "2025-10-16",
 "articulos": 336,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=5833&tPub=1"
+"fuente": "https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20de%20Hacienda%20Municipal%20del%20Estado%20de%20Jalisco%20-111125.doc"
 },
 {
 "archivo": "estados/jalisco/jalisco_ley_de_incompatibilidades_para_los_servidores_publicos_reglamentaria_del_articul_1bd612b6.md",
@@ -25239,11 +25236,11 @@
 "titulo": "Ley de Movilidad, Seguridad Vial y Transporte del Estado de Jalisco",
 "estado": "Jalisco",
 "tipo": "ley",
-"ultima_reforma": "2026-10-29",
-"articulos": 430,
-"vigencia": "atrasado",
-"reforma_pendiente": "2026-12-04",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=160670&tPub=1"
+"ultima_reforma": "2026-12-04",
+"articulos": 431,
+"vigencia": "coincide",
+"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=160670&tPub=1",
+"fuente_congreso": "https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20de%20Movilidad,%20Seguridad%20Vial%20y%20Transporte%20del%20Estado%20de%20Jalisco-141226.doc"
 },
 {
 "archivo": "estados/jalisco/jalisco_ley_de_nutricion_adecuada_y_estilos_de_vida_saludables_del_estado_de_jalisco.md",
@@ -29159,7 +29156,7 @@
 "ultima_reforma": "2026-03-02",
 "articulos": 284,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=110750&tPub=1"
+"fuente": "https://marcojuridico.morelos.gob.mx/documentos/1773/download-word"
 },
 {
 "archivo": "estados/morelos/morelos_codigo_penal.md",
@@ -29308,7 +29305,7 @@
 "ultima_reforma": "2015-04-01",
 "articulos": 58,
 "vigencia": "publicado",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=22267&tPub=1"
+"fuente": "https://marcojuridico.morelos.gob.mx/documentos/2748/download-word"
 },
 {
 "archivo": "estados/morelos/morelos_ley_de_coordinacion_hacendaria_del_estado_de_morelos.md",
@@ -29717,7 +29714,7 @@
 "ultima_reforma": "2026-04-23",
 "articulos": 215,
 "vigencia": "publicado",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=182504&tPub=1"
+"fuente": "https://marcojuridico.morelos.gob.mx/documentos/2864/download-word"
 },
 {
 "archivo": "estados/morelos/morelos_ley_de_ordenamiento_territorial_y_desarrollo_urbano_sustentable_del_estado_de_morelos.md",
@@ -29979,7 +29976,7 @@
 "ultima_reforma": "2017-03-01",
 "articulos": 17,
 "vigencia": "publicado",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=6713&tPub=1"
+"fuente": "https://marcojuridico.morelos.gob.mx/documentos/2792/download-word"
 },
 {
 "archivo": "estados/morelos/morelos_ley_de_transparencia.md",
@@ -30713,7 +30710,7 @@
 "ultima_reforma": "2025-12-17",
 "articulos": 2965,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=6805&tPub=1"
+"fuente": "https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/codigos/codigo_civil_estado_de_nayarit.doc"
 },
 {
 "archivo": "estados/nayarit/nayarit_codigo_de_procedimientos_civiles.md",
@@ -30723,7 +30720,7 @@
 "ultima_reforma": "2022-06-13",
 "articulos": 689,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=6808&tPub=1"
+"fuente": "https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/codigos/codigo_procedimientos_civiles_estado_nayarit.doc"
 },
 {
 "archivo": "estados/nayarit/nayarit_codigo_fiscal.md",
@@ -30733,7 +30730,7 @@
 "ultima_reforma": "2022-12-19",
 "articulos": 183,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=161525&tPub=1"
+"fuente": "https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/codigos/codigo_fiscal_estado_nayarit.docx"
 },
 {
 "archivo": "estados/nayarit/nayarit_codigo_penal.md",
@@ -30754,7 +30751,7 @@
 "articulos": 144,
 "vigencia": "atrasado",
 "reforma_pendiente": "2026-11-27",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=6823&tPub=1"
+"fuente": "https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/constitucion/Constitucion_Politica_del_Estado_Libre_y_Soberano_de_Nayarit.doc"
 },
 {
 "archivo": "estados/nayarit/nayarit_ley_arancelaria_de_los_abogados_para_el_estado_de_nayarit.md",
@@ -30915,7 +30912,7 @@
 "ultima_reforma": "2016-11-08",
 "articulos": 70,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=25089&tPub=1"
+"fuente": "https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/leyes/regula_el_regimen_de_propiedad_en_condominio_bienes_inmuebles_para_el_estado_de_nayarit_ley_que.doc"
 },
 {
 "archivo": "estados/nayarit/nayarit_ley_de_conservacion_proteccion_y_puesta_en_valor_del_patrimonio_historico_y_cult_ae061db2.md",
@@ -31197,7 +31194,7 @@
 "ultima_reforma": "2025-12-26",
 "articulos": 143,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=90652&tPub=1"
+"fuente": "https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/leyes/hacienda_del_estado_de_nayarit_ley_de.docx"
 },
 {
 "archivo": "estados/nayarit/nayarit_ley_de_hacienda_municipal.md",
@@ -31313,8 +31310,9 @@
 "tipo": "ley",
 "ultima_reforma": "2026-07-20",
 "articulos": 467,
-"vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=139839&tPub=1"
+"vigencia": "atrasado",
+"reforma_pendiente": "2026-12-14",
+"fuente": "https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/leyes/movilidad_del_estado_de_nayarit_ley_de-1.docx"
 },
 {
 "archivo": "estados/nayarit/nayarit_ley_de_obra_publica_del_estado_de_nayarit.md",
@@ -32157,9 +32155,9 @@
 "estado": "Nuevo León",
 "tipo": "codigo",
 "ultima_reforma": "2022-06-10",
-"articulos": 1292,
+"articulos": 1290,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=26460&tPub=1"
+"fuente": "https://www.hcnl.gob.mx/trabajo_legislativo/leyes/pdf/CODIGO%20DE%20PROCEDIMIENTOS%20CIVILES%20DEL%20ESTADO%20DE%20NUEVO%20LEON.docx"
 },
 {
 "archivo": "estados/nuevo-leon/nl_codigo_fiscal.md",
@@ -32169,7 +32167,7 @@
 "ultima_reforma": "2023-01-13",
 "articulos": 266,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=7448&tPub=1"
+"fuente": "https://www.hcnl.gob.mx/trabajo_legislativo/leyes/pdf/CODIGO%20FISCAL%20DEL%20ESTADO%20DE%20NUEVO%20LEON.doc"
 },
 {
 "archivo": "estados/nuevo-leon/nl_codigo_penal.md",
@@ -32199,7 +32197,7 @@
 "ultima_reforma": "2023-10-11",
 "articulos": 64,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=121234&tPub=1"
+"fuente": "https://www.hcnl.gob.mx/trabajo_legislativo/leyes/pdf/LEY%20DE%20PROPIEDAD%20EN%20CONDOMINIO%20DE%20INMUEBLES%20PARA%20EL%20ESTADO%20DE%20NUEVO%20LEON.docx"
 },
 {
 "archivo": "estados/nuevo-leon/nl_ley_de_hacienda.md",
@@ -32219,8 +32217,7 @@
 "ultima_reforma": "2026-12-08",
 "articulos": 172,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=7749&tPub=1",
-"fuente_congreso": "https://www.hcnl.gob.mx/trabajo_legislativo/leyes/pdf/LEY DE HACIENDA PARA LOS MUNICIPIOS DEL ESTADO DE NUEVO LEON.docx"
+"fuente": "https://www.hcnl.gob.mx/trabajo_legislativo/leyes/pdf/LEY%20DE%20HACIENDA%20PARA%20LOS%20MUNICIPIOS%20DEL%20ESTADO%20DE%20NUEVO%20LEON.docx"
 },
 {
 "archivo": "estados/nuevo-leon/nl_ley_de_movilidad.md",
@@ -32230,7 +32227,7 @@
 "ultima_reforma": "2026-10-30",
 "articulos": 294,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=139831&tPub=1"
+"fuente": "https://www.hcnl.gob.mx/trabajo_legislativo/leyes/pdf/LEY%20DE%20MOVILIDAD%20SOSTENIBLE%2C%20DE%20ACCESIBILIDAD%20Y%20SEGURIDAD%20VIAL%20PARA%20EL%20ESTADO%20DE%20NUEVO%20LEON.doc"
 },
 {
 "archivo": "estados/nuevo-leon/nl_ley_de_transparencia.md",
@@ -32241,7 +32238,7 @@
 "articulos": 210,
 "vigencia": "coincide",
 "nota": "La Ley General de Transparencia y Acceso a la Información Pública (DOF 20-03-2025) cambió las reglas y las autoridades de la materia. No abroga por sí sola esta ley, pero no se encontró que el congreso local la haya armonizado: confirma qué autoridad y qué procedimiento aplican.",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=115455&tPub=1"
+"fuente": "https://www.hcnl.gob.mx/trabajo_legislativo/leyes/pdf/LEY%20DE%20TRANSPARENCIA%20Y%20ACCESO%20A%20LA%20INFORMACION%20PUBLICA%20DEL%20ESTADO%20DE%20NUEVO%20LEON.docx"
 },
 {
 "archivo": "estados/nuevo-leon/nl_ley_municipal.md",
@@ -32251,7 +32248,7 @@
 "ultima_reforma": "2025-11-07",
 "articulos": 243,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=108317&tPub=1"
+"fuente": "https://www.hcnl.gob.mx/trabajo_legislativo/leyes/pdf/LEY%20DE%20GOBIERNO%20MUNICIPAL%20DEL%20ESTADO%20DE%20NUEVO%20LEON.docx"
 },
 {
 "archivo": "estados/nuevo-leon/nuevo_leon_arancel_de_abogados.md",
@@ -33999,8 +33996,7 @@
 "ultima_reforma": "2026-09-26",
 "articulos": 1077,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=153298&tPub=1",
-"fuente_congreso": "https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/Codigo_Familiar_para_el_Estado_de_Oaxaca_(ref_dto_1655_aprob_LXVI_Legis_18_agosto_2026_PO_39_9a_seccion_26_septiembre_2026).pdf"
+"fuente": "https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/Codigo_Familiar_para_el_Estado_de_Oaxaca_(ref_dto_1655_aprob_LXVI_Legis_18_agosto_2026_PO_39_9a_seccion_26_septiembre_2026).pdf"
 },
 {
 "archivo": "estados/oaxaca/oaxaca_codigo_fiscal.md",
@@ -34008,10 +34004,10 @@
 "estado": "Oaxaca",
 "tipo": "codigo",
 "ultima_reforma": "2025-12-10",
-"articulos": 300,
+"articulos": 299,
 "vigencia": "coincide",
 "nota": "El congreso aprobó el 08-12-2026 el decreto 1786, que cambia los artículos 81, 81-A, 107, 129, 173, 219, 249, 272 y 273 desde el 01-01-2027. No se pudo confirmar si ya se publicó: revisa el periódico oficial.",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=92358&tPub=1"
+"fuente": "https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/Codigo_Fiscal_para_el_Estado_de_Oaxaca_(Dto_ref_887_aprob_LXVI_Legis_8_dic_2025_PO_Extra_10_dic_2025).pdf"
 },
 {
 "archivo": "estados/oaxaca/oaxaca_codigo_fiscal_municipal_del_estado_de_oaxaca.md",
@@ -34907,7 +34903,7 @@
 "ultima_reforma": "2025-12-31",
 "articulos": 215,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=183146&tPub=1"
+"fuente": "https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/Ley_de_Transparencia_y_acceso_a_la_Informacion_Publica_con_sentido_social_y_buen_gobierno_del_estado_de_Oaxaca_(txt_orig_dto_867_aprob_LXVI_Legis_26_nov_2025_PO_Extra_31_dic_2025).pdf"
 },
 {
 "archivo": "estados/oaxaca/oaxaca_ley_de_turismo_del_estado_de_oaxaca.md",
@@ -35823,7 +35819,7 @@
 "ultima_reforma": "2017-12-29",
 "articulos": 889,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=40961&tPub=1"
+"fuente": "https://ojp.puebla.gob.mx/media/k2/attachments/Codigo_de_Procedimientos_Civiles-_para_el_Estado_Libre_y_Soberano_de_Puebla_29122017.pdf"
 },
 {
 "archivo": "estados/puebla/puebla_codigo_de_procedimientos_en_materia_de_defensa_social_para_el_estado_libre_y_sob_9beb2718.md",
@@ -36031,7 +36027,7 @@
 "ultima_reforma": "2021-01-07",
 "articulos": 67,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=82715&tPub=1"
+"fuente": "https://ojp.puebla.gob.mx/media/k2/attachments/Ley_que_Regula_el_Regimen_de_Propiedad_en_Condominio_para_el_Estado_de_Puebla_7ene2021.pdf"
 },
 {
 "archivo": "estados/puebla/puebla_ley_de_construcciones_para_el_estado_y_municipios_de_puebla.md",
@@ -36407,7 +36403,7 @@
 "ultima_reforma": "2025-06-18",
 "articulos": 175,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=168725&tPub=1"
+"fuente": "https://ojp.puebla.gob.mx/media/k2/attachments/Ley_de_Movilidad_y_Seguridad_Vial_del_Estado_de_Puebla_EV_18062025.pdf"
 },
 {
 "archivo": "estados/puebla/puebla_ley_de_obra_publica_y_servicios_relacionados_con_la_misma_para_el_estado_de_puebla.md",
@@ -36607,7 +36603,7 @@
 "ultima_reforma": "2026-06-30",
 "articulos": 195,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=180951&tPub=1"
+"fuente": "https://ojp.puebla.gob.mx/media/k2/attachments/Ley_de_Transparencia_y_Acceso_a_la_Informaci%C3%B3n_P%C3%BAblica_del_Estado_de_Puebla_28072026.pdf"
 },
 {
 "archivo": "estados/puebla/puebla_ley_de_transporte_del_estado_de_puebla.md",
@@ -37259,8 +37255,9 @@
 "tipo": "codigo",
 "ultima_reforma": "2025-12-23",
 "articulos": 228,
-"vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=101805&tPub=1"
+"vigencia": "atrasado",
+"reforma_pendiente": "2026-12-21",
+"fuente": "http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Codigos/COD-ID-05.pdf"
 },
 {
 "archivo": "estados/queretaro/queretaro_codigo_penal.md",
@@ -37289,8 +37286,10 @@
 "tipo": "constitucion",
 "ultima_reforma": "2026-07-15",
 "articulos": 46,
-"vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=31893&tPub=1"
+"vigencia": "atrasado",
+"reforma_pendiente": "2026-12-18",
+"nota": "La reforma publicada el 18-12-2026 cambia también los transitorios Segundo a Sexto de la reforma judicial publicada el 30-04-2026.",
+"fuente": "http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Leyes/CON-ID-001.pdf"
 },
 {
 "archivo": "estados/queretaro/queretaro_ley_de_adquisiciones_enajenaciones_arrendamientos_y_contratacion_de_servicios_de_5d96824e.md",
@@ -37531,8 +37530,8 @@
 "tipo": "ley",
 "ultima_reforma": "2026-07-17",
 "articulos": 234,
-"vigencia": "mas_reciente",
-"nota": "Incluye una reforma posterior a la que muestra el congreso del estado en su propia versión.",
+"vigencia": "atrasado",
+"reforma_pendiente": "2026-12-21",
 "fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=101804&tPub=1"
 },
 {
@@ -37543,7 +37542,7 @@
 "ultima_reforma": "2024-09-20",
 "articulos": 188,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=96299&tPub=1"
+"fuente": "http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Leyes/LEY-ID-027.pdf"
 },
 {
 "archivo": "estados/queretaro/queretaro_ley_de_igualdad_sustantiva_entre_mujeres_y_hombres_del_estado_de_queretaro.md",
@@ -40312,7 +40311,7 @@
 "ultima_reforma": "2026-12-03",
 "articulos": 569,
 "vigencia": "atrasado",
-"reforma_pendiente": "2026-12-17",
+"reforma_pendiente": "2026-12-22",
 "fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=65689&tPub=1"
 },
 {
@@ -40526,7 +40525,7 @@
 "ultima_reforma": "2026-10-09",
 "articulos": 140,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=107552&tPub=1"
+"fuente": "http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2026/10/Ley%20sobre%20el%20Regimen%20de%20Propiedad%20en%20Condominio%20%28al%2009%20de%20octubre%20de%202026%29.pdf"
 },
 {
 "archivo": "estados/san-luis-potosi/san_luis_potosi_ley_de_consulta_indigena_para_el_estado_y_municipios_de_san_luis_potosi.md",
@@ -40727,7 +40726,8 @@
 "tipo": "ley",
 "ultima_reforma": "2026-11-20",
 "articulos": 168,
-"vigencia": "coincide",
+"vigencia": "atrasado",
+"reforma_pendiente": "2026-12-23",
 "fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=13181&tPub=1"
 },
 {
@@ -40738,7 +40738,7 @@
 "ultima_reforma": "2026-11-19",
 "articulos": 106,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=26384&tPub=1"
+"fuente": "http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2026/11/Ley%20de%20Hacienda%20para%20los%20Municipios%20del%20Estado%20%28al%2019%20de%20noviembre%20de%202026%29.pdf"
 },
 {
 "archivo": "estados/san-luis-potosi/san_luis_potosi_ley_de_instituciones_de_desarrollo_humano_y_de_bienestar_social_para_el_estado_de_san_luis.md",
@@ -41084,7 +41084,8 @@
 "tipo": "ley",
 "ultima_reforma": "2026-11-20",
 "articulos": 126,
-"vigencia": "coincide",
+"vigencia": "atrasado",
+"reforma_pendiente": "2026-12-22",
 "fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=84076&tPub=1"
 },
 {
@@ -41095,7 +41096,7 @@
 "ultima_reforma": "2025-10-02",
 "articulos": 219,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=114679&tPub=1"
+"fuente": "http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2025/10/Ley%20de%20Transparencia%20y%20Acceso%20a%20la%20Informacion%20%28al%2002%20octubre%202025%29.pdf"
 },
 {
 "archivo": "estados/san-luis-potosi/san_luis_potosi_ley_de_transporte_publico_del_estado_de_san_luis_potosi.md",
@@ -41727,7 +41728,7 @@
 "ultima_reforma": "2026-09-04",
 "articulos": 1214,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=92146&tPub=1"
+"fuente": "https://gaceta.congresosinaloa.gob.mx:3001/pdfs/leyes/Leyword_4.doc"
 },
 {
 "archivo": "estados/sinaloa/sinaloa_codigo_fiscal.md",
@@ -41920,7 +41921,7 @@
 "ultima_reforma": "1992-01-17",
 "articulos": 50,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=13717&tPub=1"
+"fuente": "https://gaceta.congresosinaloa.gob.mx:3001/pdfs/leyes/Leyword_134.docx"
 },
 {
 "archivo": "estados/sinaloa/sinaloa_ley_de_contratos_de_colaboracion_publico_privada.md",
@@ -42305,7 +42306,7 @@
 "ultima_reforma": "2026-07-22",
 "articulos": 478,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=131102&tPub=1"
+"fuente": "https://gaceta.congresosinaloa.gob.mx:3001/pdfs/leyes/Leyword_59.docx"
 },
 {
 "archivo": "estados/sinaloa/sinaloa_ley_de_obras_publicas_y_servicios_relacionados_con_las_mismas.md",
@@ -42559,7 +42560,7 @@
 "articulos": 217,
 "vigencia": "coincide",
 "nota": "El congreso aprobó el 17-12-2026 el decreto 652, que expide otra Ley de Transparencia. No se pudo confirmar si ya se publicó: revisa el periódico oficial.",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=114491&tPub=1"
+"fuente": "https://gaceta.congresosinaloa.gob.mx:3001/pdfs/leyes/Leyword_83.doc"
 },
 {
 "archivo": "estados/sinaloa/sinaloa_ley_de_vivienda.md",
@@ -43215,9 +43216,9 @@
 "estado": "Sonora",
 "tipo": "codigo",
 "ultima_reforma": "2018-10-01",
-"articulos": 923,
+"articulos": 924,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=8454&tPub=1"
+"fuente": "https://gestion.api.congresoson.gob.mx/assets/archivos/2026/11/JysQEyxVwzvQjMSbMuwwmanXFYgugnW.doc"
 },
 {
 "archivo": "estados/sonora/sonora_codigo_fiscal.md",
@@ -43228,7 +43229,7 @@
 "articulos": 292,
 "vigencia": "atrasado",
 "reforma_pendiente": "2026-12-07",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=16554&tPub=1"
+"fuente": "https://gestion.api.congresoson.gob.mx/assets/archivos/2026/02/hm5BlNC5wCBhXVEIzBm2Qxi3OG30u_z1.doc"
 },
 {
 "archivo": "estados/sonora/sonora_codigo_penal.md",
@@ -43718,7 +43719,7 @@
 "ultima_reforma": "2018-06-21",
 "articulos": 84,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=118833&tPub=1"
+"fuente": "https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/wAPuwgYCJIxo_VPdueR3d2Cd7bdZ8ECn.doc"
 },
 {
 "archivo": "estados/sonora/sonora_ley_de_contabilidad_gubernamental_del_estado_de_sonora.md",
@@ -45854,7 +45855,7 @@
 "ultima_reforma": "2017-07-05",
 "articulos": 70,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=49742&tPub=1"
+"fuente": "https://congresotabasco.gob.mx/wp/wp-content/uploads/2019/02/Ley-de-Condominios-del-Estado-de-Tabasco.pdf"
 },
 {
 "archivo": "estados/tabasco/tabasco_ley_de_consulta_popular_e_iniciativa_ciudadana_para_el_estado_de_tabasco.md",
@@ -46185,7 +46186,7 @@
 "ultima_reforma": "2026-09-19",
 "articulos": 251,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=139282&tPub=1"
+"fuente": "https://congresotabasco.gob.mx/wp-content/uploads/2026/09/Ley-de-Movilidad-para-el-Estado-de-Tabasco.pdf"
 },
 {
 "archivo": "estados/tabasco/tabasco_ley_de_obras_publicas_y_servicios_relacionados_con_las_mismas_del_estado_de_tabasco.md",
@@ -46359,7 +46360,7 @@
 "ultima_reforma": "2025-11-19",
 "articulos": 192,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=180424&tPub=1"
+"fuente": "https://congresotabasco.gob.mx/wp-content/uploads/2025/11/Ley-de-Transparencia-y-Acceso-a-la-Informacion-Publica-del-Estado-de-Tabasco.pdf"
 },
 {
 "archivo": "estados/tabasco/tabasco_ley_de_usos_de_agua_del_estado_de_tabasco.md",
@@ -46987,7 +46988,7 @@
 "ultima_reforma": "2017-12-18",
 "articulos": 980,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=8449&tPub=1"
+"fuente": "https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Codigos/Codigo%20de%20Procedimientos%20Civiles%20del%20Estado%20de%20Tamaulipas.docx"
 },
 {
 "archivo": "estados/tamaulipas/tamaulipas_codigo_de_procedimientos_penales_del_estado_de_tamaulipas_vigente_a_partir_del_1_79d60095.md",
@@ -47022,7 +47023,7 @@
 "articulos": 212,
 "vigencia": "atrasado",
 "reforma_pendiente": "2026-12-18",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=8048&tPub=1"
+"fuente": "https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Codigos/Codigo%20Fiscal%20%2016%20dic%202025-1%20(1)-1.docx"
 },
 {
 "archivo": "estados/tamaulipas/tamaulipas_codigo_municipal.md",
@@ -47054,7 +47055,7 @@
 "articulos": 624,
 "vigencia": "atrasado",
 "reforma_pendiente": "2026-12-18",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=7985&tPub=1"
+"fuente": "https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Codigos/Codigo%20Penal%20para%20el%20Estado%20de%20Tamaulipas%2004-12-2026.docx"
 },
 {
 "archivo": "estados/tamaulipas/tamaulipas_constitucion.md",
@@ -47065,7 +47066,7 @@
 "articulos": 174,
 "vigencia": "atrasado",
 "reforma_pendiente": "2026-12-18",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=8069&tPub=1"
+"fuente": "https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Constituciones/Const%20Pol%20del%20Edo%20POE%2012-octubre%202026.docx"
 },
 {
 "archivo": "estados/tamaulipas/tamaulipas_ley_amnistia_del_estado_de_tamaulipas.md",
@@ -47249,7 +47250,7 @@
 "ultima_reforma": "2021-12-21",
 "articulos": 77,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=32168&tPub=1"
+"fuente": "https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20de%20propiedad%20en%20condominio%20de%20bienes%20inmueblesene%207-12-21%20F.docx"
 },
 {
 "archivo": "estados/tamaulipas/tamaulipas_ley_de_coordinacion_fiscal_del_estado_de_tamaulipas.md",
@@ -47594,8 +47595,7 @@
 "ultima_reforma": "2026-12-07",
 "articulos": 115,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=165827&tPub=1",
-"fuente_congreso": "http://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley de Movilidad del Estado de Tamaulipas 07-12-2026.docx"
+"fuente": "https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20de%20Movilidad%20del%20Estado%20de%20Tamaulipas%2007-12-2026.docx"
 },
 {
 "archivo": "estados/tamaulipas/tamaulipas_ley_de_obras_publicas_y_servicios_relacionados_con_las_mismas_para_el_estado_de_tamaulipas.md",
@@ -47786,8 +47786,7 @@
 "ultima_reforma": "2026-11-20",
 "articulos": 79,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=8214&tPub=1",
-"fuente_congreso": "https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20de%20Transito%2020-11-2026.docx"
+"fuente": "https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20de%20Transito%2020-11-2026.docx"
 },
 {
 "archivo": "estados/tamaulipas/tamaulipas_ley_de_transparencia.md",
@@ -47797,7 +47796,7 @@
 "ultima_reforma": "2026-08-18",
 "articulos": 176,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=180865&tPub=1"
+"fuente": "https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20de%20Transparencia%20y%20Acceso%20a%20la%20Informacion%20Publica%2018-08-2026.docx"
 },
 {
 "archivo": "estados/tamaulipas/tamaulipas_ley_de_transporte_del_estado_de_tamaulipas.md",
@@ -50507,7 +50506,7 @@
 "ultima_reforma": "2018-09-04",
 "articulos": 1614,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=8467&tPub=1"
+"fuente": "https://congresodetlaxcala.gob.mx/archivo/leyes2020/doc/2_codigo_de_proced.docx"
 },
 {
 "archivo": "estados/tlaxcala/tlaxcala_codigo_financiero.md",
@@ -50529,7 +50528,7 @@
 "ultima_reforma": "2026-06-05",
 "articulos": 483,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=94534&tPub=1"
+"fuente": "https://congresodetlaxcala.gob.mx/archivo/leyes2020/doc/4_codigo_penal_par.docx"
 },
 {
 "archivo": "estados/tlaxcala/tlaxcala_constitucion.md",
@@ -50731,7 +50730,7 @@
 "ultima_reforma": "2016-12-08",
 "articulos": 88,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=118227&tPub=1"
+"fuente": "https://congresodetlaxcala.gob.mx/archivo/leyes2020/doc/138_Ley_que_regula.docx"
 },
 {
 "archivo": "estados/tlaxcala/tlaxcala_ley_de_consulta_ciudadana_para_el_estado_de_tlaxcala.md",
@@ -51064,7 +51063,7 @@
 "ultima_reforma": "2024-04-04",
 "articulos": 120,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=172463&tPub=1"
+"fuente": "https://congresodetlaxcala.gob.mx/archivo/leyes2020/doc/60_Ley_de_Movilid.docx"
 },
 {
 "archivo": "estados/tlaxcala/tlaxcala_ley_de_obras_publicas_para_el_estado_de_tlaxcala_y_sus_municipios.md",
@@ -51275,7 +51274,7 @@
 "ultima_reforma": "2026-03-12",
 "articulos": 188,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=186485&tPub=1"
+"fuente": "https://congresodetlaxcala.gob.mx/archivo/leyes2020/doc/82_Ley_de_transpar.docx"
 },
 {
 "archivo": "estados/tlaxcala/tlaxcala_ley_de_turismo_del_estado_de_tlaxcala.md",
@@ -51445,7 +51444,7 @@
 "ultima_reforma": "2026-05-15",
 "articulos": 172,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=23157&tPub=1"
+"fuente": "https://congresodetlaxcala.gob.mx/archivo/leyes2020/doc/99_Ley_municipal_d.docx"
 },
 {
 "archivo": "estados/tlaxcala/tlaxcala_ley_organica_de_la_administracion_publica_del_estado_de_tlaxcala.md",
@@ -51938,7 +51937,7 @@
 "ultima_reforma": "2026-09-18",
 "articulos": 499,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=26777&tPub=1"
+"fuente": "https://www.legisver.gob.mx/leyes/LeyesPDF/CODIGOHACENDARIOMUNICIPALPARAELESTADODEVERACRUZ18092026.pdf"
 },
 {
 "archivo": "estados/veracruz/veracruz_codigo_hacendario_municipal_para_el_municipio_de_cotaxtla_estado_de_veracruz_de_ignacio_de.md",
@@ -52381,7 +52380,7 @@
 "ultima_reforma": "2009-04-15",
 "articulos": 77,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=68077&tPub=1"
+"fuente": "https://www.legisver.gob.mx/leyes/LeyesPDF/CONDOMINIOS.pdf"
 },
 {
 "archivo": "estados/veracruz/veracruz_ley_de_control_constitucional_para_el_estado_de_veracruz_de_ignacio_de_la_llave.md",
@@ -52909,8 +52908,7 @@
 "articulos": 169,
 "vigencia": "coincide",
 "nota": "La Suprema Corte invalidó porciones de los artículos 2, 3, 6, 58, 61, 149 y 162 (controversia 205/2025).",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=180668&tPub=1",
-"fuente_congreso": "https://www.legisver.gob.mx/leyes/LeyesPDF/LEYDETRANSPARENCIAACCESOALAINFORMACIONPUBLICA24112026.pdf"
+"fuente": "https://www.legisver.gob.mx/leyes/LeyesPDF/LEYDETRANSPARENCIAACCESOALAINFORMACIONPUBLICA24112026.pdf"
 },
 {
 "archivo": "estados/veracruz/veracruz_ley_de_turismo_del_estado_de_veracruz_de_ignacio_de_la_llave.md",
@@ -55211,7 +55209,7 @@
 "ultima_reforma": "2025-04-17",
 "articulos": 68,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=102901&tPub=1"
+"fuente": "https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/826657_LEY%20DE%20R%C3%89GIMEN%20DE%20PROPIEDAD%20EN%20CONDOMINIO%20(%C3%BAltima%20ref%2017-04-2025).docx"
 },
 {
 "archivo": "estados/yucatan/yucatan_ley_de_conservacion_y_desarrollo_del_arbolado_urbano_del_estado_de_yucatan.md",
@@ -56360,7 +56358,7 @@
 "ultima_reforma": "2020-06-24",
 "articulos": 175,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=110806&tPub=1"
+"fuente": "https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/f2d65b_LEY%20DE%20HACIENDA%20MUNICIPAL%20DEL%20ESTADO%20DE%20YUCAT%C3%81N%20(%C3%BAltima%20reforma%2024-JUNIO-2020).docx"
 },
 {
 "archivo": "estados/yucatan/yucatan_ley_de_hacienda_para_el_municipio_de_sacalum_yucatan.md",
@@ -56852,7 +56850,7 @@
 "ultima_reforma": "2025-08-28",
 "articulos": 95,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=181436&tPub=1"
+"fuente": "https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/ff7f99_Ley%20de%20Transparencia%20y%20Acceso%20a%20la%20Informaci%C3%B3n%20P%C3%BAblica%20del%20Estado%20de%20Yucat%C3%A1n%20(Nueva%20publicaci%C3%B3n%2028-agosto-2025).docx"
 },
 {
 "archivo": "estados/yucatan/yucatan_ley_de_vias_terrestres_del_estado_de_yucatan.md",
@@ -57078,7 +57076,7 @@
 "articulos": 316,
 "vigencia": "atrasado",
 "reforma_pendiente": "2026-12-08",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=48342&tPub=1"
+"fuente": "https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/e09356_Ley%20de%20Gobierno%20de%20los%20Municipios%20del%20Estado%20de%20Yucat%C3%A1n%20(%C3%9Altima%20ref%2028-julio-2026).docx"
 },
 {
 "archivo": "estados/yucatan/yucatan_ley_organica_de_asistencia_social_del_estado_de_yucatan.md",
@@ -57684,7 +57682,7 @@
 "ultima_reforma": "2026-07-18",
 "articulos": 2549,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=8277&tPub=1"
+"fuente": "https://www.congresozac.gob.mx/65/ley&cual=101&tipo=doc"
 },
 {
 "archivo": "estados/zacatecas/zacatecas_codigo_de_procedimientos_civiles.md",
@@ -57694,8 +57692,7 @@
 "ultima_reforma": "2018-02-21",
 "articulos": 919,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=8281&tPub=1",
-"fuente_congreso": "https://www.congresozac.gob.mx/65/ley&cual=102&tipo=doc"
+"fuente": "https://www.congresozac.gob.mx/65/ley&cual=102&tipo=doc"
 },
 {
 "archivo": "estados/zacatecas/zacatecas_codigo_de_procedimientos_penales_para_el_estado_de_zacatecas.md",
@@ -57716,7 +57713,7 @@
 "ultima_reforma": "2026-08-22",
 "articulos": 782,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=8211&tPub=1"
+"fuente": "https://www.congresozac.gob.mx/65/ley&cual=104&tipo=doc"
 },
 {
 "archivo": "estados/zacatecas/zacatecas_codigo_fiscal.md",
@@ -57734,11 +57731,10 @@
 "titulo": "Código Penal para el Estado de Zacatecas",
 "estado": "Zacatecas",
 "tipo": "codigo",
-"ultima_reforma": "2026-09-16",
+"ultima_reforma": "2026-10-24",
 "articulos": 478,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=8288&tPub=1",
-"fuente_congreso": "https://www.congresozac.gob.mx/65/ley&cual=103&tipo=doc"
+"fuente": "https://www.congresozac.gob.mx/65/ley&cual=103&tipo=doc"
 },
 {
 "archivo": "estados/zacatecas/zacatecas_codigo_procesal_penal_para_el_estado_de_zacatecas.md",
@@ -58126,10 +58122,10 @@
 "titulo": "Ley de Hacienda del Estado de Zacatecas",
 "estado": "Zacatecas",
 "tipo": "ley",
-"ultima_reforma": "2026-08-22",
+"ultima_reforma": "2026-08-28",
 "articulos": 153,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=118769&tPub=1"
+"fuente": "https://www.congresozac.gob.mx/65/ley&cual=57&tipo=doc"
 },
 {
 "archivo": "estados/zacatecas/zacatecas_ley_de_hacienda_municipal.md",
@@ -58139,7 +58135,7 @@
 "ultima_reforma": "2014-12-03",
 "articulos": 78,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=8238&tPub=1"
+"fuente": "https://www.congresozac.gob.mx/65/ley&cual=20&tipo=doc"
 },
 {
 "archivo": "estados/zacatecas/zacatecas_ley_de_justicia_administrativa_del_estado_de_zacatecas.md",
@@ -58461,7 +58457,7 @@
 "ultima_reforma": "2026-07-18",
 "articulos": 173,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=181979&tPub=1"
+"fuente": "https://www.congresozac.gob.mx/65/ley&cual=162&tipo=doc"
 },
 {
 "archivo": "estados/zacatecas/zacatecas_ley_de_transporte.md",
@@ -58472,7 +58468,7 @@
 "articulos": 147,
 "vigencia": "atrasado",
 "reforma_pendiente": "2026-11-25",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=96734&tPub=1"
+"fuente": "https://www.congresozac.gob.mx/65/ley&cual=141&tipo=doc"
 },
 {
 "archivo": "estados/zacatecas/zacatecas_ley_de_turismo_del_estado_de_zacatecas.md",
@@ -58763,7 +58759,7 @@
 "ultima_reforma": "2026-10-31",
 "articulos": 270,
 "vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=117705&tPub=1"
+"fuente": "https://www.congresozac.gob.mx/65/ley&cual=67&tipo=doc"
 },
 {
 "archivo": "estados/zacatecas/zacatecas_ley_para_el_bienestar_y_proteccion_de_los_animales_en_el_estado_de_zacatecas.md",

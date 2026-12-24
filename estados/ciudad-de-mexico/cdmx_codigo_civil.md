@@ -10,11 +10,22 @@ articles: 3198
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=25996&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-10-13'
-audit: publicado
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-23'
 numbering_gaps:
   missing: 0
   duplicated: 1
+audit_note: 'La reforma publicada el 21-12-2026 entra en vigor «a los 180 días siguientes de su publicación»: el 19-06-2027 si se cuentan días naturales.'
+pending_reforms:
+- published: '2026-12-21'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2027-06-19'
+  exceptions: true
+  articles:
+  - '2398'
+  - '2448'
+  - 2448 C
+  - 2448 D
 ---
 
 # Código Civil para el Distrito Federal
